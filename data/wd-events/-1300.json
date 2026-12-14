@@ -1,0 +1,48 @@
+[
+	{
+		"wd": "Q203729",
+		"name": "Battle of Kadesh",
+		"wiki": "Battle_of_Kadesh",
+		"importance": 57,
+		"kind": "battle",
+		"from": "-1273-05",
+		"parts": [
+			"hittite-empire"
+		]
+	},
+	{
+		"wd": "Q1629242",
+		"name": "Siege of Dapur",
+		"wiki": "Siege_of_Dapur",
+		"importance": 11,
+		"kind": "siege",
+		"from": "-1270",
+		"parts": [
+			"hittite-empire"
+		]
+	},
+	{
+		"wd": "Q253155",
+		"name": "Egyptian–Hittite peace treaty",
+		"wiki": "Egyptian–Hittite_peace_treaty",
+		"importance": 30,
+		"kind": "treaty",
+		"from": "-1258",
+		"parts": [
+			"ancient-egypt",
+			"hittite-empire"
+		]
+	},
+	{
+		"wd": "Q906834",
+		"name": "Battle of Nihriya",
+		"wiki": "Battle_of_Nihriya",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-1236",
+		"parts": [
+			"hittite-empire",
+			"middle-assyrian-empire"
+		]
+	}
+]

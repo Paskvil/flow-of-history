@@ -13,6 +13,7 @@ npm run dev
 ## data
 
 - `pipeline/fetch.mjs` (`npm run data:fetch`) pulls polities, their succession links and their heads of state from [Wikidata](https://www.wikidata.org/) into `data/wd/`, one file per polity. queries are cached in `.cache/wdqs/`, delete it to refetch
+- `pipeline/fetch-events.mjs` (also run by `npm run data:fetch`) pulls the wars, battles, sieges and treaties our polities took part in into `data/wd-events/`, one file per century
 - `data/overrides/<id>.json` fixes a polity by hand: its top-level keys replace the fetched ones, `"exclude": true` drops it, `"keep": true` keeps it below the importance cut
 - `data/regions.json` holds the regions and their boxes, a polity gets every region whose box holds its coordinates (or its capital's)
 - `pipeline/build.mjs` (`npm run data:build`, `--min-importance N`) writes the app's data: `manifest.json` plus content-hashed chunks, so they can be cached forever

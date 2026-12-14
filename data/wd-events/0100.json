@@ -1,0 +1,239 @@
+[
+	{
+		"wd": "Q4349810",
+		"name": "First Dacian War",
+		"wiki": "Trajan's_First_Dacian_War",
+		"importance": 6,
+		"kind": "war",
+		"from": "101",
+		"to": "102",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q723608"
+		]
+	},
+	{
+		"wd": "Q723608",
+		"name": "Trajan's Dacian Wars",
+		"wiki": "Trajan's_Dacian_Wars",
+		"importance": 35,
+		"kind": "war",
+		"from": "101",
+		"to": "106",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q2887810",
+		"name": "Battle of Adamclisi",
+		"wiki": "Battle_of_Adamclisi",
+		"importance": 9,
+		"kind": "battle",
+		"from": "101",
+		"to": "102",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q4349810"
+		]
+	},
+	{
+		"wd": "Q2707263",
+		"name": "Third Battle of Tapae",
+		"wiki": "Third_Battle_of_Tapae",
+		"importance": 15,
+		"kind": "battle",
+		"from": "101-09",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q4349810"
+		]
+	},
+	{
+		"wd": "Q2078442",
+		"name": "Second Dacian War",
+		"wiki": "Trajan's_Second_Dacian_War",
+		"importance": 9,
+		"kind": "war",
+		"from": "105",
+		"to": "106",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q723608"
+		]
+	},
+	{
+		"wd": "Q3494883",
+		"name": "Battle of Sarmisegetusa",
+		"wiki": "Battle_of_Sarmizegetusa",
+		"importance": 12,
+		"kind": "battle",
+		"from": "106",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q2078442"
+		]
+	},
+	{
+		"wd": "Q6254",
+		"name": "Diaspora Revolt",
+		"wiki": "Diaspora_Revolt",
+		"importance": 31,
+		"kind": "war",
+		"from": "115",
+		"to": "117",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q4205368"
+		]
+	},
+	{
+		"wd": "Q3651751",
+		"name": "Trajan's Parthian campaign",
+		"wiki": "Trajan's_Parthian_campaign",
+		"importance": 11,
+		"kind": "war",
+		"from": "115",
+		"to": "117",
+		"parts": [
+			"ancient-rome",
+			"greater-armenia-kingdom",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q334502",
+		"name": "Bar Kokhba revolt",
+		"wiki": "Bar_Kokhba_Revolt",
+		"importance": 52,
+		"kind": "war",
+		"from": "132",
+		"to": "136",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q4205368"
+		]
+	},
+	{
+		"wd": "Q1790268",
+		"name": "Roman–Parthian War of 161–166",
+		"wiki": "Roman–Parthian_War_of_161–166",
+		"importance": 17,
+		"kind": "war",
+		"from": "161",
+		"to": "166",
+		"parts": [
+			"ancient-rome",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q4870814",
+		"name": "Battle of Ctesiphon",
+		"wiki": "Battle_of_Ctesiphon_(165)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "165",
+		"parts": [
+			"parthian-empire",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1790268"
+		]
+	},
+	{
+		"wd": "Q933963",
+		"name": "Marcomannic Wars",
+		"wiki": "Marcomannic_Wars",
+		"importance": 36,
+		"kind": "war",
+		"from": "166",
+		"to": "180",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q17515447",
+		"name": "Battle of Carnuntum",
+		"wiki": "Battle_of_Carnuntum",
+		"importance": 6,
+		"kind": "battle",
+		"from": "170",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q933963"
+		]
+	},
+	{
+		"wd": "Q11893060",
+		"name": "Roman–Parthian War of 195–198",
+		"wiki": "Septimius_Severus'_Parthian_campaigns",
+		"importance": 7,
+		"kind": "war",
+		"from": "195",
+		"to": "198",
+		"parts": [
+			"ancient-rome",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q653482",
+		"name": "Battle of Lugdunum",
+		"wiki": "Battle_of_Lugdunum",
+		"importance": 22,
+		"kind": "battle",
+		"from": "197-02-18",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q2671354",
+		"name": "Battle of Ctesiphon",
+		"wiki": "Battle_of_Ctesiphon_(198)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "198",
+		"parts": [
+			"parthian-empire",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q11893060"
+		]
+	}
+]

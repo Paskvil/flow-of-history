@@ -1,0 +1,1026 @@
+[
+	{
+		"wd": "Q3403266",
+		"name": "Battle of Catraeth",
+		"wiki": "Battle_of_Catraeth",
+		"importance": 8,
+		"kind": "battle",
+		"from": "600",
+		"parts": [
+			"gododdin"
+		]
+	},
+	{
+		"wd": "Q2326099",
+		"name": "Byzantine–Sassanid War of 602–628",
+		"wiki": "Byzantine–Sasanian_War_of_602–628",
+		"importance": 37,
+		"kind": "war",
+		"from": "602",
+		"to": "628",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q2712138",
+		"name": "Battle of Degsastan",
+		"wiki": "Battle_of_Degsastan",
+		"importance": 10,
+		"kind": "battle",
+		"from": "603",
+		"parts": [
+			"bernicia",
+			"dal-riata"
+		]
+	},
+	{
+		"wd": "Q2563105",
+		"name": "Hephthalite–Gokturk raids of 614–616",
+		"wiki": "Hephthalite–Göktürk_raids_of_614–616",
+		"importance": 13,
+		"kind": "war",
+		"from": "606~d",
+		"parts": [
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q4870314",
+		"name": "Battle of Antioch",
+		"wiki": "Battle_of_Antioch_(613)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "613",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q2915236",
+		"name": "Sasanian conquest of Jerusalem",
+		"wiki": "Sasanian_conquest_of_Jerusalem",
+		"importance": 17,
+		"kind": "siege",
+		"from": "614-04",
+		"to": "614-05",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q7509892",
+		"name": "Siege of Caesarea Maritima",
+		"wiki": "Siege_of_Caesarea_Maritima_(614)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "614",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q9172529",
+		"name": "Battle of the River Idle",
+		"wiki": "Battle_of_the_River_Idle",
+		"importance": 6,
+		"kind": "battle",
+		"from": "616",
+		"parts": [
+			"bernicia",
+			"kingdom-of-east-anglia"
+		]
+	},
+	{
+		"wd": "Q486124",
+		"name": "Battle of Badr",
+		"wiki": "Battle_of_Badr",
+		"importance": 81,
+		"kind": "battle",
+		"from": "624-03-15",
+		"parts": [
+			"first-islamic-state"
+		]
+	},
+	{
+		"wd": "Q2237733",
+		"name": "Battle of Sarus",
+		"wiki": "Battle_of_Sarus",
+		"importance": 11,
+		"kind": "battle",
+		"from": "625-04",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q312268",
+		"name": "Siege of Constantinople",
+		"wiki": "Siege_of_Constantinople_(626)",
+		"importance": 34,
+		"kind": "battle",
+		"from": "626-06",
+		"to": "626-07",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099",
+			"Q25198592"
+		]
+	},
+	{
+		"wd": "Q2312422",
+		"name": "Third Perso-Turkic War",
+		"wiki": "Perso-Turkic_war_of_627–629",
+		"importance": 13,
+		"kind": "war",
+		"from": "627",
+		"to": "629",
+		"parts": [
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q16379713",
+		"name": "Siege of Tbilisi",
+		"wiki": "Siege_of_Tbilisi_(627–628)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "627",
+		"to": "628",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2312422",
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q755966",
+		"name": "Battle of Nineveh",
+		"wiki": "Battle_of_Nineveh_(627)",
+		"importance": 35,
+		"kind": "battle",
+		"from": "627-12-15",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326099"
+		]
+	},
+	{
+		"wd": "Q29100",
+		"name": "Arab–Byzantine wars",
+		"wiki": "Arab–Byzantine_wars",
+		"importance": 52,
+		"kind": "war",
+		"from": "629",
+		"to": "1050~d",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire",
+			"emirate-of-bari",
+			"emirate-of-crete",
+			"first-bulgarian-empire",
+			"ghassanids",
+			"hamdanid-dynasty",
+			"kingdom-of-italy-holy-roman-empire",
+			"muslim-sicily",
+			"rashidun-caliphate",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q1639459",
+		"name": "Battle of Mu'tah",
+		"wiki": "Battle_of_Mu'tah",
+		"importance": 44,
+		"kind": "battle",
+		"from": "629",
+		"parts": [
+			"byzantine-empire",
+			"first-islamic-state",
+			"ghassanids"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q115105",
+		"name": "Battle of Wogastisburg",
+		"wiki": "Battle_of_Wogastisburg",
+		"importance": 19,
+		"kind": "battle",
+		"from": "631",
+		"parts": [
+			"francia",
+			"samo-s-empire"
+		]
+	},
+	{
+		"wd": "Q1348630",
+		"name": "Ridda Wars",
+		"wiki": "Ridda_Wars",
+		"importance": 36,
+		"kind": "war",
+		"from": "632",
+		"to": "633",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q124958496",
+		"name": "Battle of Abraq",
+		"wiki": "Battle_of_Abraq",
+		"importance": 5,
+		"kind": "battle",
+		"from": "632-08",
+		"parts": [
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q1348630"
+		]
+	},
+	{
+		"wd": "Q2026625",
+		"name": "Battle of Chains",
+		"wiki": "Battle_of_Chains",
+		"importance": 22,
+		"kind": "battle",
+		"from": "633-04",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2671590",
+		"name": "Battle of River",
+		"wiki": "Battle_of_the_River",
+		"importance": 16,
+		"kind": "battle",
+		"from": "633-04",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2599625",
+		"name": "Battle of Hira",
+		"wiki": "Battle_of_Hira",
+		"importance": 19,
+		"kind": "battle",
+		"from": "633-05",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2542813",
+		"name": "Battle of Ullais",
+		"wiki": "Battle_of_Ullais",
+		"importance": 18,
+		"kind": "battle",
+		"from": "633-05",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2542830",
+		"name": "Battle of Walaja",
+		"wiki": "Battle_of_Walaja",
+		"importance": 18,
+		"kind": "battle",
+		"from": "633-05",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q887684",
+		"name": "Muslim conquest of Persia",
+		"wiki": "Muslim_conquest_of_Persia",
+		"importance": 57,
+		"kind": "war",
+		"from": "633",
+		"to": "654",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q248984",
+		"name": "Muslim conquest of the Levant",
+		"wiki": "Muslim_conquest_of_Syria",
+		"importance": 37,
+		"kind": "war",
+		"from": "633",
+		"to": "640",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2576269",
+		"name": "Battle of Ayn al-Tamr",
+		"wiki": "Battle_of_Ayn_al-Tamr",
+		"importance": 15,
+		"kind": "battle",
+		"from": "633",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q109255406",
+		"name": "Battle of Husayd",
+		"wiki": "Battle_of_Husayd",
+		"importance": 6,
+		"kind": "battle",
+		"from": "633",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q48791350",
+		"name": "Battle of Babylon",
+		"importance": 7,
+		"kind": "battle",
+		"from": "634-05-16",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q888904",
+		"name": "Battle of Ajnadayn",
+		"wiki": "Battle_of_Ajnadayn",
+		"importance": 29,
+		"kind": "battle",
+		"from": "634",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q956923",
+		"name": "Battle of Heavenfield",
+		"wiki": "Battle_of_Heavenfield",
+		"importance": 14,
+		"kind": "battle",
+		"from": "634",
+		"parts": [
+			"kingdom-of-gwynedd",
+			"northumbria"
+		]
+	},
+	{
+		"wd": "Q4871856",
+		"name": "Battle of Namaraq",
+		"wiki": "Battle_of_Namaraq",
+		"importance": 8,
+		"kind": "battle",
+		"from": "634",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q18890189",
+		"name": "Battle of al-Yaqusah",
+		"importance": 5,
+		"kind": "battle",
+		"from": "634-08",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q3625476",
+		"name": "Siege of Emesa",
+		"wiki": "Siege_of_Emesa",
+		"importance": 13,
+		"kind": "siege",
+		"from": "635-12",
+		"to": "636-03",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q18920218",
+		"name": "Battle of Burs",
+		"wiki": "Battle_of_Burs",
+		"importance": 5,
+		"kind": "battle",
+		"from": "636",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q836844",
+		"name": "Battle of al-Qadisiyyah",
+		"wiki": "Battle_of_al-Qadisiyyah",
+		"importance": 43,
+		"kind": "battle",
+		"from": "636-11-19",
+		"to": "636-11-22",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2700721",
+		"name": "Battle of Jalula",
+		"wiki": "Battle_of_Jalula",
+		"importance": 14,
+		"kind": "battle",
+		"from": "637-04",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q2089132",
+		"name": "Battle of Hazir",
+		"wiki": "Battle_of_Hazir",
+		"importance": 12,
+		"kind": "battle",
+		"from": "637-06",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q2563208",
+		"name": "Siege of Aleppo",
+		"wiki": "Siege_of_Aleppo_(637)",
+		"importance": 19,
+		"kind": "siege",
+		"from": "637-08",
+		"to": "637-10",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q108899257",
+		"name": "Siege of Emesa",
+		"wiki": "Siege_of_Emesa_(638)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "638",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q248984"
+		]
+	},
+	{
+		"wd": "Q2237576",
+		"name": "Battle of Heliopolis",
+		"wiki": "Battle_of_Heliopolis",
+		"importance": 18,
+		"kind": "battle",
+		"from": "640-07-09",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q815105",
+		"name": "Siege of Alexandria",
+		"wiki": "Siege_of_Alexandria_(641)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "641-03",
+		"to": "641-09",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q5951820",
+		"name": "Siege of Shushtar",
+		"wiki": "Siege_of_Shushtar",
+		"importance": 11,
+		"kind": "siege",
+		"from": "641",
+		"to": "642",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q3621258",
+		"name": "Arab conquest of Armenia",
+		"wiki": "Arab_invasion_of_Armenia",
+		"importance": 25,
+		"kind": "war",
+		"from": "642",
+		"to": "744",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q3621718",
+		"name": "Arab–Khazar Wars",
+		"wiki": "Arab–Khazar_wars",
+		"importance": 21,
+		"kind": "war",
+		"from": "642",
+		"to": "799",
+		"parts": [
+			"abbasid-caliphate",
+			"rashidun-caliphate",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q603549",
+		"name": "Battle of Nahāvand",
+		"wiki": "Battle_of_Nahavand",
+		"importance": 32,
+		"kind": "battle",
+		"from": "642",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q16822633",
+		"name": "Battle of Spahan",
+		"wiki": "Battle_of_Spahan",
+		"importance": 8,
+		"kind": "battle",
+		"from": "642",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q5452509",
+		"name": "First battle of Dongola",
+		"wiki": "First_battle_of_Dongola",
+		"importance": 10,
+		"kind": "battle",
+		"from": "642",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q1818410",
+		"name": "Battle of Maserfield",
+		"wiki": "Battle_of_Maserfield",
+		"importance": 16,
+		"kind": "battle",
+		"from": "642-08-05",
+		"parts": [
+			"bernicia",
+			"mercia"
+		]
+	},
+	{
+		"wd": "Q1855781",
+		"name": "Battle of Nikiou",
+		"wiki": "Battle_of_Nikiou",
+		"importance": 13,
+		"kind": "battle",
+		"from": "646-05",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q925960",
+		"name": "Muslim conquest of the Maghreb",
+		"wiki": "Muslim_conquest_of_the_Maghreb",
+		"importance": 33,
+		"kind": "war",
+		"from": "647",
+		"to": "709",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q12244179",
+		"name": "Battle of Sufetula",
+		"wiki": "Battle_of_Sufetula_(647)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "647",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	},
+	{
+		"wd": "Q4871964",
+		"name": "Battle of Oxus River",
+		"wiki": "Battle_of_Oxus_River",
+		"importance": 11,
+		"kind": "battle",
+		"from": "651",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q16207249",
+		"name": "Battle of Ray",
+		"wiki": "Battle_of_Ray_(651)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "651",
+		"parts": [
+			"rashidun-caliphate",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q887684"
+		]
+	},
+	{
+		"wd": "Q4870393",
+		"name": "Battle of Balanjar",
+		"wiki": "Battle_of_Balanjar_(652)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "652",
+		"parts": [
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q3621718"
+		]
+	},
+	{
+		"wd": "Q16207231",
+		"name": "Battle of Nishapur",
+		"wiki": "Battle_of_Nishapur",
+		"importance": 8,
+		"kind": "battle",
+		"from": "652",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q7443083",
+		"name": "Second battle of Dongola",
+		"wiki": "Second_battle_of_Dongola",
+		"importance": 13,
+		"kind": "battle",
+		"from": "652",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q3625485",
+		"name": "Siege of Herat",
+		"wiki": "Siege_of_Herat_(652)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "652",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q16208711",
+		"name": "Battle of Badghis",
+		"wiki": "Revolt_of_Karen_(654)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "654",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q1278576",
+		"name": "Battle of the Masts",
+		"wiki": "Battle_of_the_Masts",
+		"importance": 29,
+		"kind": "battle",
+		"from": "655",
+		"parts": [
+			"byzantine-empire",
+			"rashidun-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q735876",
+		"name": "Battle of Siffin",
+		"wiki": "Battle_of_Siffin",
+		"importance": 41,
+		"kind": "battle",
+		"from": "657-07-24",
+		"to": "657-07-28",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q137441847",
+		"name": "Ali's Eastern Campaigns",
+		"wiki": "Ali's_Eastern_Campaigns",
+		"importance": 8,
+		"kind": "war",
+		"from": "658",
+		"to": "661",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q399482",
+		"name": "Siege of Constantinople",
+		"wiki": "Siege_of_Constantinople_(674–678)",
+		"importance": 37,
+		"kind": "siege",
+		"from": "674",
+		"to": "678",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2288144",
+		"name": "Byzantine–Bulgarian Wars",
+		"wiki": "Byzantine–Bulgarian_wars",
+		"importance": 35,
+		"kind": "war",
+		"from": "680",
+		"to": "1355",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire",
+			"second-bulgarian-empire"
+		]
+	},
+	{
+		"wd": "Q2237785",
+		"name": "Battle of Vescera",
+		"wiki": "Battle_of_Vescera",
+		"importance": 14,
+		"kind": "battle",
+		"from": "682",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	},
+	{
+		"wd": "Q3023525",
+		"name": "Siege of Mecca",
+		"wiki": "Siege_of_Mecca_(683)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "683-09-27",
+		"to": "683-11-29",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q961243",
+		"name": "Battle of Dun Nechtain",
+		"wiki": "Battle_of_Dun_Nechtain",
+		"importance": 17,
+		"kind": "battle",
+		"from": "685-05-23",
+		"parts": [
+			"northumbria"
+		]
+	},
+	{
+		"wd": "Q27940416",
+		"name": "Battle of Khazir",
+		"wiki": "Battle_of_Khazir",
+		"importance": 12,
+		"kind": "battle",
+		"from": "686-08-06",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q22690044",
+		"name": "Battle of Mamma",
+		"wiki": "Battle_of_Mamma",
+		"importance": 7,
+		"kind": "battle",
+		"from": "688",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	},
+	{
+		"wd": "Q4871691",
+		"name": "Battle of Maskin",
+		"wiki": "Battle_of_Maskin",
+		"importance": 11,
+		"kind": "battle",
+		"from": "691-10",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q2237769",
+		"name": "Battle of Sebastopolis",
+		"wiki": "Battle_of_Sebastopolis",
+		"importance": 20,
+		"kind": "battle",
+		"from": "692",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q1478970",
+		"name": "Battle of Carthage",
+		"wiki": "Battle_of_Carthage_(698)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "698",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	},
+	{
+		"wd": "Q55595759",
+		"name": "Battle of Meskiana",
+		"wiki": "Battle_of_Meskiana",
+		"importance": 7,
+		"kind": "battle",
+		"from": "698",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	}
+]

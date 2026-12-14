@@ -34,6 +34,21 @@ export interface Polity extends Span {
 	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
 }
 
+/** a war, battle, siege or treaty with at least one of our polities taking part */
+export interface HistEvent {
+	id: string; // Wikidata id
+	name: string;
+	wiki?: string;
+	imp: number; // number of Wikipedia languages with an article
+	kind: "war" | "battle" | "siege" | "treaty";
+	f: number;
+	ff: number;
+	t?: number;
+	tf?: number;
+	parts: string[]; // polity ids, no sides (Wikidata only lists participants)
+	of?: string; // the war a battle belongs to
+}
+
 export interface Region {
 	id: string;
 	name: string;
@@ -45,6 +60,7 @@ interface Manifest {
 	regions: Region[];
 	polities: string;
 	rulers: Record<string, string>;
+	events?: string;
 }
 
 const BASE = "/data/";
@@ -78,6 +94,19 @@ export function loadRulers(manifest: Manifest, chunk: string, byId: Map<string, 
 				}),
 		);
 	return loaded.get(chunk)!;
+}
+
+let eventsLoad: Promise<HistEvent[]> | null = null;
+
+/** fetches the events chunk once (only when a polity is selected or something is pinned) */
+export function loadEvents(manifest: Manifest) {
+	return (eventsLoad ??= manifest.events ? fetch(BASE + manifest.events).then((r) => r.json() as Promise<HistEvent[]>) : Promise.resolve([]));
+}
+
+/** "1453", "1337 – 1453" */
+export function eventDates(e: HistEvent) {
+	const y = (v: number) => formatYear(Math.floor(v));
+	return e.t !== undefined && Math.floor(e.t) !== Math.floor(e.f) ? `${y(e.f)} – ${y(e.t)}` : y(e.f);
 }
 
 /** greedy interval packing: assigns `row` so overlapping terms don't share a row, returns the row count */

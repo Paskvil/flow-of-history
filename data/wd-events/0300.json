@@ -1,0 +1,391 @@
+[
+	{
+		"wd": "Q3651739",
+		"name": "German and Sarmatian campaigns of Constantine",
+		"wiki": "German_and_Sarmatian_campaigns_of_Constantine",
+		"importance": 7,
+		"kind": "war",
+		"from": "306",
+		"to": "336",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q1547153",
+		"name": "Battle of Verona",
+		"wiki": "Battle_of_Verona_(312)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "312",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q339321",
+		"name": "Battle of the Milvian Bridge",
+		"wiki": "Battle_of_the_Milvian_Bridge",
+		"importance": 46,
+		"kind": "battle",
+		"from": "312-10-29",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q1132306",
+		"name": "Battle of Tzirallum",
+		"wiki": "Battle_of_Tzirallum",
+		"importance": 12,
+		"kind": "battle",
+		"from": "313-05-01",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1281436",
+		"name": "Battle of Mardia",
+		"wiki": "Battle_of_Mardia",
+		"importance": 17,
+		"kind": "battle",
+		"from": "316",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1264908",
+		"name": "Battle of Chrysopolis",
+		"wiki": "Battle_of_Chrysopolis",
+		"importance": 24,
+		"kind": "battle",
+		"from": "324-09-18",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q16934187",
+		"name": "Shapur II's Arab campaign",
+		"wiki": "Shapur_II's_Arab_campaign",
+		"importance": 7,
+		"kind": "war",
+		"from": "325",
+		"parts": [
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q55629507",
+		"name": "Perso-Roman wars of 337–361",
+		"wiki": "Perso-Roman_wars_of_337–361",
+		"importance": 5,
+		"kind": "war",
+		"from": "337",
+		"to": "361",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q2666515",
+		"name": "Battle of Singara",
+		"wiki": "Battle_of_Singara_(344)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "344",
+		"parts": [
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q3778588",
+		"name": "Roman civil war of 350–353",
+		"wiki": "Roman_civil_war_of_350–353",
+		"importance": 8,
+		"kind": "war",
+		"from": "350",
+		"to": "353",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q1424076",
+		"name": "Battle of Mursa Major",
+		"wiki": "Battle_of_Mursa_Major",
+		"importance": 17,
+		"kind": "battle",
+		"from": "351-09-29",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q3778588"
+		]
+	},
+	{
+		"wd": "Q1784785",
+		"name": "Battle of Mons Seleucus",
+		"wiki": "Battle_of_Mons_Seleucus",
+		"importance": 15,
+		"kind": "battle",
+		"from": "353-08",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q3778588"
+		]
+	},
+	{
+		"wd": "Q1583689",
+		"name": "Battle of Brumath",
+		"wiki": "Battle_of_Brumath",
+		"importance": 9,
+		"kind": "battle",
+		"from": "356",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q585291",
+		"name": "Siege of Autun",
+		"wiki": "Siege_of_Autun_(356)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "356",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q1367199",
+		"name": "Battle of Strasbourg",
+		"wiki": "Battle_of_Strasbourg",
+		"importance": 27,
+		"kind": "battle",
+		"from": "357-08",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q815110",
+		"name": "Siege of Amida",
+		"wiki": "Siege_of_Amida_(359)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "359",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q55629507"
+		]
+	},
+	{
+		"wd": "Q1229305",
+		"name": "Julian's Persian expedition",
+		"wiki": "Julian's_Persian_expedition",
+		"importance": 12,
+		"kind": "war",
+		"from": "363-03",
+		"to": "363-07",
+		"parts": [
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q767124",
+		"name": "Battle of Ctesiphon",
+		"wiki": "Battle_of_Ctesiphon_(363)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "363-05-30",
+		"parts": [
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q1229305"
+		]
+	},
+	{
+		"wd": "Q2479447",
+		"name": "Battle of Thyatira",
+		"wiki": "Battle_of_Thyatira",
+		"importance": 15,
+		"kind": "battle",
+		"from": "366",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q12273303",
+		"name": "Battle of Noviodunum",
+		"wiki": "Battle_of_Noviodunum",
+		"importance": 5,
+		"kind": "battle",
+		"from": "369",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q4870386",
+		"name": "Battle of Bagavan",
+		"wiki": "Battle_of_Bagavan",
+		"importance": 10,
+		"kind": "battle",
+		"from": "371",
+		"parts": [
+			"caucasian-albania",
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q1366196",
+		"name": "Gothic War of 376–382",
+		"wiki": "Gothic_War_(376–382)",
+		"importance": 29,
+		"kind": "war",
+		"from": "376",
+		"to": "382",
+		"parts": [
+			"byzantine-empire",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q9173231",
+		"name": "Battle of Marcianople",
+		"wiki": "Battle_of_Marcianople",
+		"importance": 12,
+		"kind": "battle",
+		"from": "376",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q1366196"
+		]
+	},
+	{
+		"wd": "Q49000401",
+		"name": "Battle of Dibaltum",
+		"wiki": "Battle_of_Dibaltum",
+		"importance": 8,
+		"kind": "battle",
+		"from": "377",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1366196"
+		]
+	},
+	{
+		"wd": "Q2154977",
+		"name": "Battle of the Willows",
+		"wiki": "Battle_of_the_Willows",
+		"importance": 14,
+		"kind": "battle",
+		"from": "377",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1366196"
+		]
+	},
+	{
+		"wd": "Q767605",
+		"name": "Battle of Argentovaria",
+		"wiki": "Battle_of_Argentovaria",
+		"importance": 13,
+		"kind": "battle",
+		"from": "378-05",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q192473",
+		"name": "Battle of Adrianople",
+		"wiki": "Battle_of_Adrianople",
+		"importance": 52,
+		"kind": "battle",
+		"from": "378-08-10",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q1366196"
+		]
+	},
+	{
+		"wd": "Q16931381",
+		"name": "Siege of Adrianople",
+		"wiki": "Siege_of_Adrianople_(378)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "378-08-11",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q1366196",
+			"Q192473"
+		]
+	},
+	{
+		"wd": "Q389540",
+		"name": "Battle of the Save",
+		"wiki": "Battle_of_Poetovio",
+		"importance": 17,
+		"kind": "battle",
+		"from": "388",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q836944",
+		"name": "Battle of the Frigidus",
+		"wiki": "Battle_of_the_Frigidus",
+		"importance": 37,
+		"kind": "battle",
+		"from": "394-09-06",
+		"to": "394-09-07",
+		"parts": [
+			"byzantine-empire",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1891307",
+		"name": "Gildonic revolt",
+		"wiki": "Gildonic_War",
+		"importance": 7,
+		"kind": "war",
+		"from": "397",
+		"to": "398",
+		"parts": [
+			"western-roman-empire"
+		]
+	}
+]

@@ -1,0 +1,148 @@
+[
+	{
+		"wd": "Q1249250",
+		"name": "First Sacred War",
+		"wiki": "First_Sacred_War",
+		"importance": 18,
+		"kind": "war",
+		"from": "-594",
+		"to": "-584",
+		"parts": [
+			"sicyon"
+		]
+	},
+	{
+		"wd": "Q30648004",
+		"name": "Battle of Halys",
+		"wiki": "Battle_of_the_Eclipse",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-584-05-22",
+		"parts": [
+			"lydia",
+			"median-kingdom"
+		]
+	},
+	{
+		"wd": "Q1235331",
+		"name": "Greek-Punic Wars",
+		"wiki": "Sicilian_Wars",
+		"importance": 24,
+		"kind": "war",
+		"from": "-579",
+		"to": "-264",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q3436196",
+		"name": "Medo-Persian conflict",
+		"wiki": "Medo-Persian_conflict",
+		"importance": 17,
+		"kind": "war",
+		"from": "-552",
+		"to": "-549",
+		"parts": [
+			"median-kingdom"
+		]
+	},
+	{
+		"wd": "Q3434134",
+		"name": "Battle of Hyrba",
+		"wiki": "Battle_of_Hyrba",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-551",
+		"parts": [
+			"median-kingdom"
+		],
+		"partOf": [
+			"Q3436196"
+		]
+	},
+	{
+		"wd": "Q4872912",
+		"name": "Battle of the Fetters",
+		"wiki": "Battle_of_the_Fetters",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-550~c",
+		"parts": [
+			"sparta",
+			"tegea"
+		]
+	},
+	{
+		"wd": "Q3281712",
+		"name": "Battle of the Persian Border",
+		"wiki": "Battle_of_the_Persian_Border",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-550",
+		"parts": [
+			"median-kingdom"
+		],
+		"partOf": [
+			"Q3436196"
+		]
+	},
+	{
+		"wd": "Q195881",
+		"name": "Battle of the 300 Champions",
+		"wiki": "Battle_of_the_300_Champions",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-545",
+		"parts": [
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q28169617",
+		"name": "Fall of Babylon",
+		"wiki": "Fall_of_Babylon",
+		"importance": 21,
+		"kind": "battle",
+		"from": "-538",
+		"parts": [
+			"achaemenid-empire",
+			"neo-babylonian-empire"
+		]
+	},
+	{
+		"wd": "Q20717681",
+		"name": "European Scythian campaign of Darius I",
+		"wiki": "Scythian_campaign_of_Darius_I",
+		"importance": 13,
+		"kind": "war",
+		"from": "-512",
+		"to": "-512",
+		"parts": [
+			"achaemenid-empire"
+		]
+	},
+	{
+		"wd": "Q128293",
+		"name": "Battle of Silva Arsia",
+		"wiki": "Battle_of_Silva_Arsia",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-508",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q17354928",
+		"name": "Siege of Rome",
+		"wiki": "Siege_of_Rome_(508_BC)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-507",
+		"parts": [
+			"ancient-rome",
+			"clusium"
+		]
+	}
+]

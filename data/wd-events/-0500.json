@@ -1,0 +1,388 @@
+[
+	{
+		"wd": "Q76026",
+		"name": "Greco-Persian Wars",
+		"wiki": "Greco-Persian_Wars",
+		"importance": 79,
+		"kind": "war",
+		"from": "-498",
+		"to": "-448",
+		"parts": [
+			"achaemenid-empire",
+			"classical-athens",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q208261",
+		"name": "Ionian Revolt",
+		"wiki": "Ionian_Revolt",
+		"importance": 43,
+		"kind": "war",
+		"from": "-498",
+		"to": "-492",
+		"parts": [
+			"achaemenid-empire",
+			"athens"
+		],
+		"partOf": [
+			"Q76026"
+		]
+	},
+	{
+		"wd": "Q12356285",
+		"name": "First Latin War",
+		"wiki": "Latin_War_(498–493_BC)",
+		"importance": 7,
+		"kind": "war",
+		"from": "-497",
+		"to": "-492",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q737907"
+		]
+	},
+	{
+		"wd": "Q720100",
+		"name": "Battle of Sepeia",
+		"wiki": "Battle_of_Sepeia",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-493",
+		"parts": [
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q1644792",
+		"name": "Battle of Lake Regillus",
+		"wiki": "Battle_of_Lake_Regillus",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-496~d",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q12356285"
+		]
+	},
+	{
+		"wd": "Q2362482",
+		"name": "First Persian invasion of Greece",
+		"wiki": "First_Persian_invasion_of_Greece",
+		"importance": 22,
+		"kind": "war",
+		"from": "-491",
+		"to": "-489",
+		"parts": [
+			"achaemenid-empire",
+			"athens"
+		],
+		"partOf": [
+			"Q76026"
+		]
+	},
+	{
+		"wd": "Q31900",
+		"name": "Battle of Marathon",
+		"wiki": "Battle_of_Marathon",
+		"importance": 76,
+		"kind": "battle",
+		"from": "-489-09-07",
+		"parts": [
+			"achaemenid-empire",
+			"classical-athens",
+			"plataea"
+		],
+		"partOf": [
+			"Q2362482"
+		]
+	},
+	{
+		"wd": "Q1122337",
+		"name": "Second Persian invasion of Greece",
+		"wiki": "Second_Persian_invasion_of_Greece",
+		"importance": 25,
+		"kind": "war",
+		"from": "-479",
+		"to": "-478",
+		"parts": [
+			"achaemenid-empire",
+			"athens",
+			"sparta"
+		],
+		"partOf": [
+			"Q76026"
+		]
+	},
+	{
+		"wd": "Q747679",
+		"name": "Battle of Artemisium",
+		"wiki": "Battle_of_Artemisium",
+		"importance": 34,
+		"kind": "battle",
+		"from": "-479",
+		"parts": [
+			"achaemenid-empire",
+			"ancient-corinth",
+			"classical-athens",
+			"epidaurus",
+			"sicyon",
+			"sparta"
+		],
+		"partOf": [
+			"Q1122337",
+			"Q76026"
+		]
+	},
+	{
+		"wd": "Q131969",
+		"name": "Battle of Thermopylae",
+		"wiki": "Battle_of_Thermopylae",
+		"importance": 83,
+		"kind": "battle",
+		"from": "-479-07",
+		"parts": [
+			"achaemenid-empire",
+			"sparta",
+			"thespiae"
+		],
+		"partOf": [
+			"Q1122337"
+		]
+	},
+	{
+		"wd": "Q178850",
+		"name": "Battle of Salamis",
+		"wiki": "Battle_of_Salamis",
+		"importance": 67,
+		"kind": "battle",
+		"from": "-479-09-24",
+		"parts": [
+			"achaemenid-empire"
+		],
+		"partOf": [
+			"Q1122337"
+		]
+	},
+	{
+		"wd": "Q6131190",
+		"name": "Siege of Byzantium",
+		"importance": 5,
+		"kind": "siege",
+		"from": "-477",
+		"parts": [
+			"achaemenid-empire"
+		],
+		"partOf": [
+			"Q76026"
+		]
+	},
+	{
+		"wd": "Q2487876",
+		"name": "Battle of the Cremera",
+		"wiki": "Battle_of_the_Cremera",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-476",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1892581",
+		"name": "Battle of Cumae",
+		"wiki": "Battle_of_Cumae_(474_BC)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "-473",
+		"parts": [
+			"cumae"
+		]
+	},
+	{
+		"wd": "Q2705449",
+		"name": "Battle of Mount Algidus",
+		"wiki": "Battle_of_Mount_Algidus",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-457",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q1187461",
+		"name": "Battle of Tanagra",
+		"wiki": "Battle_of_Tanagra_(457_BC)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "-456",
+		"parts": [
+			"classical-athens",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q2466308",
+		"name": "Battle of Salamis of Cyprus",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-449",
+		"parts": [
+			"achaemenid-empire"
+		]
+	},
+	{
+		"wd": "Q233553",
+		"name": "Second Sacred War",
+		"wiki": "Second_Sacred_War",
+		"importance": 18,
+		"kind": "war",
+		"from": "-448",
+		"to": "-447",
+		"parts": [
+			"classical-athens",
+			"delphi",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q370709",
+		"name": "Peace of Callias",
+		"wiki": "Peace_of_Callias",
+		"importance": 31,
+		"kind": "treaty",
+		"from": "-448",
+		"parts": [
+			"persian-empire"
+		]
+	},
+	{
+		"wd": "Q787429",
+		"name": "Thirty Years' Peace",
+		"wiki": "Thirty_Years'_Peace",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "-445",
+		"parts": [
+			"classical-athens",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q926514",
+		"name": "Samian War",
+		"wiki": "Samian_War",
+		"importance": 17,
+		"kind": "war",
+		"from": "-439",
+		"to": "-438",
+		"parts": [
+			"classical-athens",
+			"samos"
+		]
+	},
+	{
+		"wd": "Q951932",
+		"name": "Battle of Sybota",
+		"wiki": "Battle_of_Sybota",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-432",
+		"parts": [
+			"ancient-corinth",
+			"classical-athens",
+			"corcyra-polis"
+		],
+		"partOf": [
+			"Q33745"
+		]
+	},
+	{
+		"wd": "Q33745",
+		"name": "Peloponnesian War",
+		"wiki": "Peloponnesian_War",
+		"importance": 82,
+		"kind": "war",
+		"from": "-430",
+		"to": "-403-04-20",
+		"parts": [
+			"achaemenid-empire"
+		]
+	},
+	{
+		"wd": "Q4871707",
+		"name": "Battle of Megara",
+		"wiki": "Battle_of_Megara",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-423",
+		"parts": [
+			"classical-athens"
+		],
+		"partOf": [
+			"Q33745"
+		]
+	},
+	{
+		"wd": "Q1738188",
+		"name": "Battle of Abydos",
+		"wiki": "Battle_of_Abydos",
+		"importance": 17,
+		"kind": "battle",
+		"from": "-410",
+		"parts": [
+			"classical-athens",
+			"sparta"
+		],
+		"partOf": [
+			"Q33745"
+		]
+	},
+	{
+		"wd": "Q2119676",
+		"name": "Battle of Cynossema",
+		"wiki": "Battle_of_Cynossema",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-410",
+		"parts": [
+			"classical-athens",
+			"sparta"
+		],
+		"partOf": [
+			"Q33745"
+		]
+	},
+	{
+		"wd": "Q1766951",
+		"name": "Battle of Syme",
+		"wiki": "Battle_of_Syme",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-410",
+		"parts": [
+			"classical-athens",
+			"sparta"
+		],
+		"partOf": [
+			"Q33745"
+		]
+	},
+	{
+		"wd": "Q540205",
+		"name": "Battle of Veii",
+		"wiki": "Battle_of_Veii",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-405",
+		"to": "-395",
+		"parts": [
+			"ancient-rome"
+		]
+	}
+]

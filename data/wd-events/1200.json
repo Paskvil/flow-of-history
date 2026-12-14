@@ -1,0 +1,1873 @@
+[
+	{
+		"wd": "Q319893",
+		"name": "Battle of Stellau",
+		"wiki": "Battle_of_Stellau",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1201",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q16933898",
+		"name": "French invasion of Normandy",
+		"wiki": "Invasion_of_Normandy_by_Philip_II_of_France",
+		"importance": 10,
+		"kind": "war",
+		"from": "1202",
+		"to": "1204",
+		"parts": [
+			"duchy-of-brittany",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q4763630"
+		]
+	},
+	{
+		"wd": "Q2920414",
+		"name": "Battle of Basian",
+		"wiki": "Battle_of_Basiani",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1202-08-03",
+		"parts": [
+			"kingdom-of-georgia",
+			"sultanate-of-rum",
+			"zakarid-armenia"
+		]
+	},
+	{
+		"wd": "Q604739",
+		"name": "Siege of Zara",
+		"wiki": "Siege_of_Zara",
+		"importance": 30,
+		"kind": "siege",
+		"from": "1202-11-17",
+		"to": "1202-12-01",
+		"parts": [
+			"croatia-in-personal-union-with-hungary",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q48001373",
+		"name": "Georgian expedition to Chaldia",
+		"wiki": "Georgian_expedition_to_Chaldia",
+		"importance": 5,
+		"kind": "war",
+		"from": "1204",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q3544805",
+		"name": "Partitio terrarum imperii Romaniae",
+		"wiki": "Partitio_terrarum_imperii_Romaniae",
+		"importance": 22,
+		"kind": "treaty",
+		"from": "1204",
+		"parts": [
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q4087407",
+		"name": "Battle of Adramyttium",
+		"wiki": "Battle_of_Adramyttion_(1205)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1205-03-26",
+		"parts": [
+			"empire-of-nicaea",
+			"latin-empire"
+		]
+	},
+	{
+		"wd": "Q1427630",
+		"name": "Battle of Adrianople",
+		"wiki": "Battle_of_Adrianople_(1205)",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1205-04-21",
+		"parts": [
+			"bulgarian-empire",
+			"latin-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q3544422",
+		"name": "Battle of Serres",
+		"wiki": "Battle_of_Serres_(1205)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1205-06",
+		"parts": [
+			"latin-empire",
+			"second-bulgarian-empire"
+		]
+	},
+	{
+		"wd": "Q2037147",
+		"name": "Battle of Zawichost",
+		"wiki": "Battle_of_Zawichost",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1205-06-26",
+		"parts": [
+			"poland"
+		]
+	},
+	{
+		"wd": "Q3485813",
+		"name": "Siege of Antalya",
+		"wiki": "Siege_of_Attaleia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1207-03",
+		"parts": [
+			"empire-of-nicaea",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q367025",
+		"name": "Battle of Lena",
+		"wiki": "Battle_of_Lena",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1208-01-31",
+		"parts": [
+			"denmark",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q3656971",
+		"name": "Battle of Boruy",
+		"wiki": "Battle_of_Beroia_(1208)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1208-06",
+		"parts": [
+			"latin-empire",
+			"second-bulgarian-empire"
+		]
+	},
+	{
+		"wd": "Q107629208",
+		"name": "Irghiz River skirmish",
+		"wiki": "Irghiz_River_skirmish",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1209",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q4890612",
+		"name": "Siege of Al-Dāmūs",
+		"wiki": "Siege_of_al-Dāmūs",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1210",
+		"parts": [
+			"crown-of-aragon"
+		],
+		"partOf": [
+			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q1364027",
+		"name": "Battle of Antioch on the Meander",
+		"wiki": "Battle_of_Antioch_on_the_Meander",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1211-06-24",
+		"parts": [
+			"empire-of-nicaea",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q219697",
+		"name": "Battle of Las Navas de Tolosa",
+		"wiki": "Battle_of_Las_Navas_de_Tolosa",
+		"importance": 47,
+		"kind": "battle",
+		"from": "1212-07-23",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-castile",
+			"kingdom-of-navarre"
+		],
+		"partOf": [
+			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q1575254",
+		"name": "Battle of Roche-au-Moine",
+		"wiki": "Siege_of_La_Roche-aux-Moines",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1214-07-09",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q830626",
+		"name": "Battle of Bouvines",
+		"wiki": "Battle_of_Bouvines",
+		"importance": 33,
+		"kind": "battle",
+		"from": "1214-08-03",
+		"parts": [
+			"county-of-flanders",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2512587",
+		"name": "Treaty of Nymphaeum",
+		"wiki": "Treaty_of_Nymphaeum_(1214)",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "1214-12",
+		"parts": [
+			"empire-of-nicaea",
+			"latin-empire"
+		]
+	},
+	{
+		"wd": "Q1855461",
+		"name": "Battle of Lincoln",
+		"wiki": "Battle_of_Lincoln_(1217)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1217-05-27",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2665664",
+		"name": "Prussian Crusade",
+		"wiki": "Prussian_Crusade",
+		"importance": 26,
+		"kind": "war",
+		"from": "1217",
+		"to": "1274",
+		"parts": [
+			"duchy-of-masovia",
+			"duchy-of-pomerania",
+			"grand-duchy-of-lithuania",
+			"holy-roman-empire",
+			"kingdom-of-galicia-volhynia"
+		]
+	},
+	{
+		"wd": "Q65173868",
+		"name": "Siege of Alcácer do Sal",
+		"wiki": "Siege_of_Alcácer_do_Sal",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1217-08-06",
+		"to": "1217-10-25",
+		"parts": [
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q742693",
+		"name": "Siege of Damietta",
+		"wiki": "Siege_of_Damietta_(1218–1219)",
+		"importance": 24,
+		"kind": "siege",
+		"from": "1218-05",
+		"to": "1219-11-12",
+		"parts": [
+			"ayyubid-sultanate",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-jerusalem",
+			"latin-empire",
+			"papal-states"
+		]
+	},
+	{
+		"wd": "Q113151289",
+		"name": "Mongol invasion of Persia and Mesopotamia",
+		"wiki": "Mongol_conquest_of_Persia_and_Mesopotamia",
+		"importance": 11,
+		"kind": "war",
+		"from": "1219",
+		"to": "1258",
+		"parts": [
+			"abbasid-caliphate",
+			"khwarazmian-empire",
+			"nizari-ismaili-state"
+		]
+	},
+	{
+		"wd": "Q111943842",
+		"name": "Otrar Catastrophe",
+		"wiki": "Otrar_Catastrophe",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1219-12",
+		"to": "1220-02",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q110970851",
+		"name": "Siege of Bukhara (1220)",
+		"wiki": "Siege_of_Bukhara",
+		"importance": 20,
+		"kind": "siege",
+		"from": "1220-02",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q85969799",
+		"name": "Mongol invasion of Khorasan",
+		"wiki": "Mongol_invasion_of_Khorasan",
+		"importance": 5,
+		"kind": "war",
+		"from": "1220",
+		"to": "1221",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q7510363",
+		"name": "Siege of Samarkand",
+		"wiki": "Siege_of_Samarkand_(1220)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1220",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q111181659",
+		"name": "Siege of Gurganj",
+		"wiki": "Siege_of_Gurganj",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1220-10",
+		"to": "1221-04",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q5961259",
+		"name": "Siege of Nishapur",
+		"wiki": "Siege_of_Nishapur_(1221)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1220-11",
+		"to": "1221-04",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q39081822",
+		"name": "Siege of Merv",
+		"wiki": "Siege_of_Merv_(1221)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1221-04",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q3269746",
+		"name": "Battle of Parwan",
+		"wiki": "Battle_of_Parwan",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1221",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q4548218",
+		"name": "Siege of Bamyan",
+		"wiki": "Siege_of_Bamyan",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1221",
+		"to": "1221",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q108841631",
+		"name": "Battle of Mansurah",
+		"wiki": "Battle_of_Mansurah_(1221)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1221-09-02",
+		"to": "1221-09-04",
+		"parts": [
+			"egypt-in-the-middle-ages",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3269760",
+		"name": "Battle of Indus",
+		"wiki": "Battle_of_the_Indus",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1221-12-01",
+		"parts": [
+			"khwarazmian-empire"
+		]
+	},
+	{
+		"wd": "Q7510460",
+		"name": "Siege of Trebizond",
+		"wiki": "Siege_of_Trebizond_(1222–1223)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1222",
+		"to": "1223",
+		"parts": [
+			"empire-of-trebizond"
+		]
+	},
+	{
+		"wd": "Q30641116",
+		"name": "Battle of Khunan",
+		"wiki": "Battle_of_Khunan",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1222-09",
+		"parts": [
+			"zakarid-armenia"
+		]
+	},
+	{
+		"wd": "Q1355254",
+		"name": "Battle of Poimanenon",
+		"wiki": "Battle_of_Poimanenon",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1224",
+		"parts": [
+			"empire-of-nicaea",
+			"latin-empire"
+		]
+	},
+	{
+		"wd": "Q2916261",
+		"name": "Battle of Garni",
+		"wiki": "Battle_of_Garni",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1225-08",
+		"parts": [
+			"khwarazmian-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q2353212",
+		"name": "Siege of Avignon",
+		"wiki": "Siege_of_Avignon_(1226)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1226-06-17",
+		"to": "1226-09-19",
+		"parts": [
+			"county-of-provence",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q490223",
+		"name": "Battle of Bornhöved",
+		"wiki": "Battle_of_Bornhöved_(1227)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1227-07-29",
+		"parts": [
+			"free-city-of-lubeck"
+		]
+	},
+	{
+		"wd": "Q110363021",
+		"name": "War of the Keys",
+		"wiki": "War_of_the_Keys",
+		"importance": 6,
+		"kind": "war",
+		"from": "1228",
+		"to": "1230",
+		"parts": [
+			"papal-states"
+		]
+	},
+	{
+		"wd": "Q510588",
+		"name": "War of the Lombards",
+		"wiki": "War_of_the_Lombards",
+		"importance": 9,
+		"kind": "war",
+		"from": "1228",
+		"to": "1243",
+		"parts": [
+			"county-of-tripoli",
+			"holy-roman-empire",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch",
+			"republic-of-genoa",
+			"republic-of-pisa"
+		]
+	},
+	{
+		"wd": "Q16366324",
+		"name": "Battle of Bolnisi",
+		"wiki": "Battle_of_Bolnisi",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1228",
+		"parts": [
+			"khwarazmian-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q2792009",
+		"name": "Battle of Portopí",
+		"wiki": "Battle_of_Portopí",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1229-09-19",
+		"parts": [
+			"crown-of-aragon"
+		]
+	},
+	{
+		"wd": "Q1459494",
+		"name": "Battle of Klokotnitsa",
+		"wiki": "Battle_of_Klokotnitsa",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1230-03-16",
+		"parts": [
+			"empire-of-thessalonica",
+			"second-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q929537",
+		"name": "Battle of Yassıçemen",
+		"wiki": "Battle_of_Yassıçemen",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1230-08-17",
+		"to": "1230-08-19",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"ayyubid-sultanate",
+			"empire-of-trebizond",
+			"khwarazmian-empire",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q2888869",
+		"name": "Battle of Jerez",
+		"wiki": "Battle_of_Jerez",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1231",
+		"parts": [
+			"crown-of-castile",
+			"taifa-of-murcia"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2236788",
+		"name": "Battle of Agridi",
+		"wiki": "Battle_of_Agridi",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1232-06-22",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q510588"
+		]
+	},
+	{
+		"wd": "Q20949098",
+		"name": "Bosnian Crusade",
+		"wiki": "Bosnian_Crusade",
+		"importance": 13,
+		"kind": "war",
+		"from": "1235",
+		"to": "1241",
+		"parts": [
+			"banate-of-bosnia",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q12216248",
+		"name": "Siege of Córdoba",
+		"wiki": "Siege_of_Córdoba_(1236)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1235-12-30",
+		"to": "1236-07-06",
+		"parts": [
+			"crown-of-castile",
+			"taifa-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2890815",
+		"name": "Battle of the Puig",
+		"wiki": "Battle_of_the_Puig",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1237-08-22",
+		"parts": [
+			"crown-of-aragon"
+		]
+	},
+	{
+		"wd": "Q1169274",
+		"name": "Battle of Cortenuova",
+		"wiki": "Battle_of_Cortenuova",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1237-12-04",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q9078168",
+		"name": "Siege of Valencia",
+		"wiki": "Conquest_of_Valencia_(1238)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1238-04-29",
+		"to": "1238-10-16",
+		"parts": [
+			"crown-of-aragon"
+		]
+	},
+	{
+		"wd": "Q109285058",
+		"name": "Battle at Gaza",
+		"wiki": "Battle_at_Gaza_(1239)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1239-11-20",
+		"parts": [
+			"ayyubid-sultanate"
+		]
+	},
+	{
+		"wd": "Q4261059",
+		"name": "1240 Izborsk and Pskov campaign",
+		"importance": 6,
+		"kind": "war",
+		"from": "1240",
+		"to": "1242",
+		"parts": [
+			"novgorod-republic",
+			"vladimir-suzdal"
+		]
+	},
+	{
+		"wd": "Q2667645",
+		"name": "Mongol invasion of Poland",
+		"wiki": "First_Mongol_invasion_of_Poland",
+		"importance": 17,
+		"kind": "war",
+		"from": "1240",
+		"to": "1241",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q521799",
+		"name": "Battle of the Neva",
+		"wiki": "Battle_of_the_Neva",
+		"importance": 43,
+		"kind": "battle",
+		"from": "1240-07-22",
+		"parts": [
+			"novgorod-republic",
+			"sweden"
+		],
+		"partOf": [
+			"Q1073446"
+		]
+	},
+	{
+		"wd": "Q2615532",
+		"name": "Battle of Chmielnik",
+		"wiki": "Battle_of_Chmielnik",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1241-04-01",
+		"parts": [
+			"duchy-of-poland-1138-1227"
+		],
+		"partOf": [
+			"Q2667645"
+		]
+	},
+	{
+		"wd": "Q159512",
+		"name": "Battle of Legnica",
+		"wiki": "Battle_of_Legnica",
+		"importance": 43,
+		"kind": "battle",
+		"from": "1241-04-16",
+		"parts": [
+			"golden-horde",
+			"margraviate-of-moravia"
+		],
+		"partOf": [
+			"Q2667645"
+		]
+	},
+	{
+		"wd": "Q481552",
+		"name": "Battle of Giglio",
+		"wiki": "Battle_of_Giglio",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1241-05-10",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-sicily",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-pisa"
+		]
+	},
+	{
+		"wd": "Q14689",
+		"name": "Battle of the Ice",
+		"wiki": "Battle_on_the_Ice",
+		"importance": 49,
+		"kind": "battle",
+		"from": "1242-04-12",
+		"parts": [
+			"novgorod-republic"
+		]
+	},
+	{
+		"wd": "Q48805821",
+		"name": "Mongol invasion of the Latin Empire",
+		"wiki": "Mongol_invasion_of_the_Latin_Empire",
+		"importance": 8,
+		"kind": "war",
+		"from": "1242",
+		"parts": [
+			"latin-empire"
+		]
+	},
+	{
+		"wd": "Q1669489",
+		"name": "Battle of Taillebourg",
+		"wiki": "Battle_of_Taillebourg",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1242-07-28",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q136344",
+		"name": "Battle of Köse Dağ",
+		"wiki": "Battle_of_Köse_Dağ",
+		"importance": 30,
+		"kind": "battle",
+		"from": "1243-07-03",
+		"parts": [
+			"empire-of-trebizond",
+			"principality-of-khachen",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q2984671",
+		"name": "Treaty of Almizra",
+		"wiki": "Treaty_of_Almizra",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "1244-04-02",
+		"parts": [
+			"crown-of-aragon",
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q3849563",
+		"name": "Siege of Jerusalem",
+		"wiki": "Siege_of_Jerusalem_(1244)",
+		"importance": 27,
+		"kind": "siege",
+		"from": "1244-07-22",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q578201",
+		"name": "Battle of Forbie",
+		"wiki": "Battle_of_Forbie",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1244-10-24",
+		"to": "1244-10-25",
+		"parts": [
+			"ayyubid-dynasty",
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q5708040",
+		"name": "Siege of Jaén",
+		"wiki": "Siege_of_Jaén_(1245–1246)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1245",
+		"to": "1246-03-07",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q17326070",
+		"name": "Battle of Frankfurt",
+		"wiki": "Battle_of_Frankfurt_(1246)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1246-08-12",
+		"parts": [
+			"kingdom-of-germany"
+		]
+	},
+	{
+		"wd": "Q7510393",
+		"name": "Siege of Seville",
+		"wiki": "Siege_of_Seville",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1247-08",
+		"to": "1248-11-30",
+		"parts": [
+			"crown-of-castile"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q521285",
+		"name": "Battle of Parma",
+		"wiki": "Siege_and_battle_of_Parma",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1248-02-25",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q51661",
+		"name": "Seventh Crusade",
+		"wiki": "Seventh_Crusade",
+		"importance": 57,
+		"kind": "war",
+		"from": "1248",
+		"to": "1254",
+		"parts": [
+			"egypt-in-the-middle-ages"
+		]
+	},
+	{
+		"wd": "Q25446956",
+		"name": "Siege of Faro",
+		"wiki": "Siege_of_Faro_(1249)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1249-04-03",
+		"parts": [
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q1283205",
+		"name": "Battle of Fossalta",
+		"wiki": "Battle_of_Fossalta",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1249-06-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1876031",
+		"name": "Siege of Damietta",
+		"wiki": "Siege_of_Damietta_(1249)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1249-06-12",
+		"to": "1249-06-13",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q51661"
+		]
+	},
+	{
+		"wd": "Q2528398",
+		"name": "Battle of Mansurah",
+		"wiki": "Battle_of_Mansurah_(1250)",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1250-02-15",
+		"to": "1250-02-18",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q51661"
+		]
+	},
+	{
+		"wd": "Q92987578",
+		"name": "Mongol campaign against the Nizaris",
+		"wiki": "Mongol_campaign_against_the_Nizaris",
+		"importance": 13,
+		"kind": "war",
+		"from": "1253",
+		"to": "1257",
+		"parts": [
+			"golden-horde",
+			"nizari-ismaili-state"
+		]
+	},
+	{
+		"wd": "Q2471587",
+		"name": "Venetian–Genoese Wars",
+		"wiki": "Venetian–Genoese_Wars",
+		"importance": 18,
+		"kind": "war",
+		"from": "1256",
+		"to": "1381",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q1305130",
+		"name": "War of Saint Sabas",
+		"wiki": "War_of_Saint_Sabas",
+		"importance": 15,
+		"kind": "war",
+		"from": "1256",
+		"to": "1270",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2471587"
+		]
+	},
+	{
+		"wd": "Q17586779",
+		"name": "Siege of Alamut",
+		"wiki": "Siege_of_Alamut_(1256)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1256-12",
+		"parts": [
+			"nizari-ismaili-state"
+		],
+		"partOf": [
+			"Q92987578"
+		]
+	},
+	{
+		"wd": "Q3401002",
+		"name": "Battle of Cadfan",
+		"wiki": "Battle_of_Cadfan",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1257",
+		"parts": [
+			"kingdom-of-england",
+			"principality-of-wales"
+		]
+	},
+	{
+		"wd": "Q369560",
+		"name": "Siege of Baghdad",
+		"wiki": "Siege_of_Baghdad",
+		"importance": 56,
+		"kind": "battle",
+		"from": "1258-02-05",
+		"to": "1258-02-17",
+		"parts": [
+			"abbasid-caliphate",
+			"armenian-kingdom-of-cilicia",
+			"ilkhanate",
+			"kingdom-of-georgia"
+		],
+		"partOf": [
+			"Q113151289"
+		]
+	},
+	{
+		"wd": "Q11688119",
+		"name": "Battle of Acre",
+		"wiki": "Battle_of_Acre_(1258)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1258-07-02",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1305130"
+		]
+	},
+	{
+		"wd": "Q394387",
+		"name": "Treaty of Paris",
+		"wiki": "Treaty_of_Paris_(1259)",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1259-12-11",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q7509797",
+		"name": "Siege of Aleppo",
+		"wiki": "Siege_of_Aleppo_(1260)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1260-01-25",
+		"to": "1260-01-31",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"ayyubid-dynasty",
+			"ilkhanate",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q239133",
+		"name": "Mongol raids into Palestine",
+		"wiki": "Mongol_raids_into_Palestine",
+		"importance": 23,
+		"kind": "war",
+		"from": "1260",
+		"to": "1300",
+		"parts": [
+			"ilkhanate",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q244356",
+		"name": "Battle of Ain Jalut",
+		"wiki": "Battle_of_Ain_Jalut",
+		"importance": 52,
+		"kind": "battle",
+		"from": "1260-09-10",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"ayyubid-dynasty",
+			"ilkhanate",
+			"kingdom-of-georgia",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2388708",
+		"name": "Battle of Salé",
+		"wiki": "Battle_of_Salé",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1260-09-17",
+		"to": "1260-09-30",
+		"parts": [
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q939358",
+		"name": "First Battle of Homs",
+		"wiki": "First_Battle_of_Homs",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1260-12-17",
+		"parts": [
+			"ilkhanate",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q138037968",
+		"name": "Siege of Mosul",
+		"wiki": "Siege_of_Mosul_(1261)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1261",
+		"to": "1262-07",
+		"parts": [
+			"ilkhanate",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2476810",
+		"name": "Treaty of Nymphaeum",
+		"wiki": "Treaty_of_Nymphaeum_(1261)",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1261",
+		"parts": [
+			"empire-of-nicaea",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q2799746",
+		"name": "Battle of Hausbergen",
+		"wiki": "Battle_of_Hausbergen",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1262-03-08",
+		"parts": [
+			"prince-bishopric-of-strasbourg"
+		]
+	},
+	{
+		"wd": "Q4117235",
+		"name": "Berke–Hulegu war",
+		"wiki": "Berke–Hulegu_war",
+		"importance": 15,
+		"kind": "war",
+		"from": "1262",
+		"to": "1266",
+		"parts": [
+			"golden-horde",
+			"ilkhanate"
+		]
+	},
+	{
+		"wd": "Q430572",
+		"name": "Scottish–Norwegian War",
+		"wiki": "Scottish–Norwegian_War",
+		"importance": 17,
+		"kind": "war",
+		"from": "1262",
+		"to": "1266",
+		"parts": [
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q2889207",
+		"name": "Battle of Makryplagi",
+		"wiki": "Battle_of_Makryplagi",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1263",
+		"parts": [
+			"byzantine-empire",
+			"principality-of-achaea"
+		]
+	},
+	{
+		"wd": "Q2097266",
+		"name": "Battle of Largs",
+		"wiki": "Battle_of_Largs",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1263-10-09",
+		"parts": [
+			"kingdom-of-scotland",
+			"norway"
+		],
+		"partOf": [
+			"Q430572"
+		]
+	},
+	{
+		"wd": "Q47452670",
+		"name": "Mudéjar revolt of 1264–1266",
+		"wiki": "Mudéjar_revolt_of_1264–1266",
+		"importance": 10,
+		"kind": "war",
+		"from": "1264-04",
+		"to": "1266-09",
+		"parts": [
+			"crown-of-aragon",
+			"crown-of-castile",
+			"emirate-of-granada"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q5432145",
+		"name": "Fall of Arsuf",
+		"wiki": "Fall_of_Arsuf",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1265-03-28",
+		"to": "1265-05-06",
+		"parts": [
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q98077954",
+		"name": "Siege of Safed",
+		"wiki": "Siege_of_Safed_(1266)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1266-06-20",
+		"to": "1266-07-30",
+		"parts": [
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2571558",
+		"name": "Battle of Mari",
+		"wiki": "Battle_of_Mari",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1266-08-31",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2841560",
+		"name": "Treaty of Badajoz",
+		"wiki": "Treaty_of_Badajoz_(1267)",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1267-02-23",
+		"parts": [
+			"crown-of-castile",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q60785914",
+		"name": "Byzantine–Venetian treaty of 1268",
+		"wiki": "Byzantine–Venetian_treaty_of_1268",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1268-04-11",
+		"parts": [
+			"byzantine-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q815112",
+		"name": "Siege of Antioch",
+		"wiki": "Siege_of_Antioch_(1268)",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1268-05-21",
+		"to": "1268-05-25",
+		"parts": [
+			"mamluk-sultanate",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q20987759",
+		"name": "Kaidu–Kublai War",
+		"wiki": "Kaidu–Kublai_war",
+		"importance": 9,
+		"kind": "war",
+		"from": "1268",
+		"to": "1301",
+		"parts": [
+			"golden-horde",
+			"ilkhanate"
+		]
+	},
+	{
+		"wd": "Q264915",
+		"name": "Fall of Krak des Chevaliers",
+		"wiki": "Fall_of_Krak_des_Chevaliers",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1271-03-10",
+		"to": "1271-04-15",
+		"parts": [
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q7510468",
+		"name": "Siege of Tripoli",
+		"wiki": "Truce_of_Tripoli_(1271)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1271-05-16",
+		"parts": [
+			"county-of-tripoli",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q1791222",
+		"name": "War of the Cow",
+		"wiki": "War_of_the_Cow",
+		"importance": 11,
+		"kind": "war",
+		"from": "1272",
+		"to": "1278",
+		"parts": [
+			"county-of-namur",
+			"prince-bishopric-of-liege"
+		]
+	},
+	{
+		"wd": "Q49000444",
+		"name": "Battle of Martos",
+		"wiki": "Battle_of_Martos",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1275-10-21",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q11956522",
+		"name": "6000-Mark War",
+		"wiki": "6000-mark_war",
+		"importance": 6,
+		"kind": "war",
+		"from": "1276",
+		"to": "1278",
+		"parts": [
+			"denmark",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q110192510",
+		"name": "Battle of Dongola",
+		"wiki": "Battle_of_Dongola_(1276)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1276",
+		"parts": [
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q4870261",
+		"name": "Battle of Algeciras",
+		"wiki": "Battle_of_Algeciras_(1278)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1278-08-01",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q2527770",
+		"name": "Battle of Devina",
+		"wiki": "Battle_of_Devina",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1279-07-17",
+		"parts": [
+			"byzantine-empire",
+			"second-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q4871751",
+		"name": "Battle of Moclín",
+		"wiki": "Battle_of_Moclín_(1280)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1280-06-23",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2726734",
+		"name": "Second Battle of Homs",
+		"wiki": "Second_Battle_of_Homs",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1281-11-05",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"ilkhanate",
+			"kingdom-of-georgia",
+			"mamluk-sultanate",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q7510462",
+		"name": "Siege of Trebizond",
+		"wiki": "Siege_of_Trebizond_(1282)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1282-04",
+		"parts": [
+			"empire-of-trebizond"
+		]
+	},
+	{
+		"wd": "Q2599340",
+		"name": "War of the Sicilian Vespers",
+		"wiki": "War_of_the_Sicilian_Vespers",
+		"importance": 18,
+		"kind": "war",
+		"from": "1282",
+		"to": "1302",
+		"parts": [
+			"byzantine-empire",
+			"crown-of-aragon",
+			"kingdom-of-france",
+			"kingdom-of-majorca",
+			"kingdom-of-naples",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q1057681",
+		"name": "Battle of Lake Hód",
+		"wiki": "Battle_of_Lake_Hód",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1282",
+		"parts": [
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q1488817",
+		"name": "Battle of Orewin Bridge",
+		"wiki": "Battle_of_Orewin_Bridge",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1282-12-18",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q16362506",
+		"name": "Lithuanian Crusade",
+		"wiki": "Lithuanian_Crusade",
+		"importance": 18,
+		"kind": "war",
+		"from": "1283",
+		"to": "1410",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		]
+	},
+	{
+		"wd": "Q2889222",
+		"name": "Battle of Malta",
+		"wiki": "Battle_of_Malta_(1283)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1283-07-15",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-naples"
+		],
+		"partOf": [
+			"Q2599340"
+		]
+	},
+	{
+		"wd": "Q625133",
+		"name": "Aragonese Crusade",
+		"wiki": "Aragonese_Crusade",
+		"importance": 31,
+		"kind": "war",
+		"from": "1283-09-03",
+		"to": "1286-02",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-france",
+			"kingdom-of-majorca",
+			"kingdom-of-naples",
+			"kingdom-of-navarre",
+			"papal-states",
+			"republic-of-genoa"
+		],
+		"partOf": [
+			"Q2599340"
+		]
+	},
+	{
+		"wd": "Q4872926",
+		"name": "Battle of the Gulf of Naples",
+		"wiki": "Battle_of_the_Gulf_of_Naples",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1284-06-12",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-naples"
+		],
+		"partOf": [
+			"Q2599340"
+		]
+	},
+	{
+		"wd": "Q118951",
+		"name": "Battle of Meloria",
+		"wiki": "Battle_of_Meloria_(1284)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1284-08-13",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-pisa"
+		]
+	},
+	{
+		"wd": "Q103813821",
+		"name": "Siege of Kulaca Hisar",
+		"wiki": "Siege_of_Kulaca_Hisar",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1285",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q2890678",
+		"name": "Battle of Les Formigues",
+		"wiki": "Battle_of_Les_Formigues",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1285-09-04",
+		"to": "1285-09-11",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-france",
+			"republic-of-genoa"
+		],
+		"partOf": [
+			"Q625133"
+		]
+	},
+	{
+		"wd": "Q2890887",
+		"name": "Battle of the Col de Panissars",
+		"wiki": "Battle_of_the_Col_de_Panissars",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1285-10-07",
+		"to": "1285-10-08",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q625133"
+		]
+	},
+	{
+		"wd": "Q32119001",
+		"name": "Battle of Domaniç",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1287",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q152295",
+		"name": "Battle of Worringen",
+		"wiki": "Battle_of_Worringen",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1288-06-12",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q5432166",
+		"name": "Fall of Tripoli",
+		"wiki": "Fall_of_Tripoli_(1289)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "1289-03",
+		"to": "1289-05-03",
+		"parts": [
+			"county-of-tripoli",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q325985",
+		"name": "Siege of Acre",
+		"wiki": "Siege_of_Acre_(1291)",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1291-04-11",
+		"to": "1291-05-25",
+		"parts": [
+			"ayyubid-dynasty",
+			"kingdom-of-jerusalem",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q16533921",
+		"name": "Gascon War",
+		"wiki": "Gascon_War",
+		"importance": 11,
+		"kind": "war",
+		"from": "1294-05-26",
+		"to": "1303-05-28",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q771662",
+		"name": "Auld Alliance",
+		"wiki": "Auld_Alliance",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1295",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q5036985",
+		"name": "Capture of Berwick",
+		"wiki": "Sack_of_Berwick_(1296)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1296-03-29",
+		"to": "1296-04-06",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q3242848"
+		]
+	},
+	{
+		"wd": "Q1509663",
+		"name": "Battle of Dunbar",
+		"wiki": "Battle_of_Dunbar_(1296)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1296-04-27",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q3242848"
+		]
+	},
+	{
+		"wd": "Q3242848",
+		"name": "First War of Scottish Independence",
+		"wiki": "First_War_of_Scottish_Independence",
+		"importance": 24,
+		"kind": "war",
+		"from": "1296",
+		"to": "1328",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q3778732",
+		"name": "Byzantine–Venetian War of 1296–1302",
+		"wiki": "Byzantine–Venetian_War_(1296–1302)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1296-07",
+		"to": "1302-10-12",
+		"parts": [
+			"byzantine-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2471587"
+		]
+	},
+	{
+		"wd": "Q499626",
+		"name": "Battle of Stirling Bridge",
+		"wiki": "Battle_of_Stirling_Bridge",
+		"importance": 43,
+		"kind": "battle",
+		"from": "1297-09-11",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q1365483",
+		"name": "Treaty of Alcañices",
+		"wiki": "Treaty_of_Alcañices",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1297-09-19",
+		"parts": [
+			"crown-of-castile",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q534990",
+		"name": "Battle of Göllheim",
+		"wiki": "Battle_of_Göllheim",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1298-07-09",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2139987",
+		"name": "Battle of Curzola",
+		"wiki": "Battle_of_Curzola",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1298-09-15",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2290814",
+		"name": "Battle of Wadi al-Khaznadar",
+		"wiki": "Battle_of_Wadi_al-Khaznadar",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1299-12-29",
+		"to": "1299-12-30",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"ilkhanate",
+			"kingdom-of-georgia",
+			"mamluk-sultanate"
+		]
+	}
+]

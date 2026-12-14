@@ -1,0 +1,14 @@
+[
+	{
+		"wd": "Q2407681",
+		"name": "War between Lagash and Umma",
+		"wiki": "Umma–Lagash_war",
+		"importance": 8,
+		"kind": "war",
+		"from": "-2500~c",
+		"parts": [
+			"lagash",
+			"umma"
+		]
+	}
+]

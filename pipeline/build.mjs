@@ -142,6 +142,21 @@ function buildRulers(s, sp) {
 	return out;
 }
 
+// events: kept when one of the emitted polities takes part, participants not emitted are dropped
+const MIN_EVENT_IMPORTANCE = 10; // the app filters further ("detail": 30 / 20 / 10)
+const emitted = new Set(polities.map((p) => p.id));
+const events = [];
+for (const f of await readDir("data/wd-events/"))
+	for (const e of await readJson(`data/wd-events/${f}`)) {
+		if (e.importance < MIN_EVENT_IMPORTANCE) continue;
+		const parts = e.parts.filter((id) => emitted.has(id));
+		if (!parts.length) continue;
+		const sp = span(e.from, e.to);
+		if (sp.t !== null && sp.t < sp.f) continue;
+		events.push({ id: e.wd, name: e.name, ...(e.wiki && { wiki: e.wiki }), imp: e.importance, kind: e.kind, f: sp.f, ff: sp.ff, ...(sp.t !== null && { t: sp.t, tf: sp.tf }), parts, ...(e.partOf && { of: e.partOf[0] }) });
+	}
+events.sort((a, b) => a.f - b.f);
+
 // write: hashed immutable chunks + an uncached manifest pointing at them
 const OUT = new URL("public/data/", root);
 // clear the old files but keep the folder (the dev server stops serving a re-created public/ subfolder)
@@ -156,6 +171,8 @@ const emit = async (name, data) => {
 const sizes = {};
 const [polFile, polSize] = await emit("polities", polities);
 sizes[polFile] = polSize;
+const [evFile, evSize] = await emit("events", events);
+sizes[evFile] = evSize;
 const rulers = {};
 for (const [chunk, data] of [...rulerChunks].sort()) {
 	const [file, size] = await emit(`rulers.${chunk}`, data);
@@ -163,10 +180,10 @@ for (const [chunk, data] of [...rulerChunks].sort()) {
 	sizes[file] = size;
 }
 const regionsOut = regions.map(({ id, name, hue, children }) => ({ id, name, hue, children: children.map(({ id, name }) => ({ id, name })) }));
-await writeFile(new URL("manifest.json", OUT), JSON.stringify({ v: 1, built: new Date().toISOString(), regions: regionsOut, polities: polFile, rulers }));
+await writeFile(new URL("manifest.json", OUT), JSON.stringify({ v: 1, built: new Date().toISOString(), regions: regionsOut, polities: polFile, rulers, events: evFile }));
 await writeFile(new URL(".cache/build-report.json", root), JSON.stringify(report, null, 1));
 
 const nRulers = [...rulerChunks.values()].reduce((n, c) => n + Object.values(c).reduce((m, r) => m + r.length, 0), 0);
-console.log(`importance >= ${MIN_IMPORTANCE}: ${polities.length} polities, ${polities.filter((p) => p.rc).length} with rulers, ${nRulers} ruler terms`);
+console.log(`importance >= ${MIN_IMPORTANCE}: ${polities.length} polities, ${polities.filter((p) => p.rc).length} with rulers, ${nRulers} ruler terms, ${events.length} events`);
 console.log(`  dropped polities: ${report.dropped.length}, ruler terms dropped: ${report.rulersDropped}, ends inferred: ${report.rulersEndInferred}, merged: ${report.rulersMerged} (see .cache/build-report.json)`);
 for (const [f, n] of Object.entries(sizes)) console.log(`  ${f}  ${(n / 1024).toFixed(0)} KB`);

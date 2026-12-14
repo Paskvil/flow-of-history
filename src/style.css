@@ -525,3 +525,19 @@ button:focus-visible {
 	pointer-events: auto;
 	cursor: ew-resize;
 }
+
+/* events */
+
+#panel .note {
+	margin: 0.25rem 0 0;
+	font-size: 0.75rem;
+	color: var(--text-dim);
+}
+
+#panel .events small {
+	white-space: nowrap;
+}
+
+#panel .events li.current a {
+	color: var(--gold);
+}

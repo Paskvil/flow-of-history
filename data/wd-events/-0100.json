@@ -1,0 +1,793 @@
+[
+	{
+		"wd": "Q677316",
+		"name": "Social War of 91-87 BCE",
+		"wiki": "Social_War_(91–87_BC)",
+		"importance": 41,
+		"kind": "war",
+		"from": "-90",
+		"to": "-87",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q137567",
+		"name": "Battle of Asculum",
+		"wiki": "Siege_of_Asculum_(90–89_BC)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-88",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q677316"
+		]
+	},
+	{
+		"wd": "Q2708535",
+		"name": "Battle of the River Amnias",
+		"wiki": "Battle_of_the_River_Amnias",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-88",
+		"parts": [
+			"kingdom-of-pontus"
+		]
+	},
+	{
+		"wd": "Q1616064",
+		"name": "Mithridatic Wars",
+		"wiki": "Mithridatic_Wars",
+		"importance": 38,
+		"kind": "war",
+		"from": "-87",
+		"to": "-62",
+		"parts": [
+			"ancient-rome",
+			"kingdom-of-pontus"
+		]
+	},
+	{
+		"wd": "Q968551",
+		"name": "Battle of Mount Scorobas",
+		"wiki": "Battle_of_Mount_Scorobas",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-87",
+		"parts": [
+			"kingdom-of-pontus"
+		]
+	},
+	{
+		"wd": "Q4793354",
+		"name": "Armenian–Parthian War",
+		"wiki": "Armenian–Parthian_War",
+		"importance": 10,
+		"kind": "war",
+		"from": "-86",
+		"to": "-84",
+		"parts": [
+			"greater-armenia-kingdom",
+			"parthian-empire"
+		]
+	},
+	{
+		"wd": "Q815117",
+		"name": "Siege of Athens",
+		"wiki": "Siege_of_Athens_and_Piraeus_(87–86_BC)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "-86-09",
+		"to": "-85-02-27",
+		"parts": [
+			"classical-athens",
+			"kingdom-of-pontus",
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q233352",
+		"name": "Battle of Chaeronea",
+		"wiki": "Battle_of_Chaeronea_(86_BC)",
+		"importance": 23,
+		"kind": "battle",
+		"from": "-85",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1509221",
+		"name": "Battle of Orchomenus",
+		"wiki": "Battle_of_Orchomenus",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-85",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q17277303",
+		"name": "Battle of Halys",
+		"wiki": "Battle_of_Halys",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-81",
+		"parts": [
+			"kingdom-of-pontus",
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q2331925",
+		"name": "Battle of Chalcedon",
+		"wiki": "Battle_of_Chalcedon_(74_BC)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-73",
+		"parts": [
+			"kingdom-of-pontus",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q1764124",
+		"name": "Third Mithridatic War",
+		"wiki": "Third_Mithridatic_War",
+		"importance": 25,
+		"kind": "war",
+		"from": "-72",
+		"to": "-62",
+		"parts": [
+			"ancient-rome",
+			"bosporan-kingdom",
+			"kingdom-of-cappadocia",
+			"kingdom-of-pontus",
+			"odrysian-kingdom"
+		],
+		"partOf": [
+			"Q1616064"
+		]
+	},
+	{
+		"wd": "Q194378",
+		"name": "Third Servile War",
+		"wiki": "Third_Servile_War",
+		"importance": 55,
+		"kind": "war",
+		"from": "-72",
+		"to": "-70",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q11475544"
+		]
+	},
+	{
+		"wd": "Q972445",
+		"name": "Siege of Cyzicus",
+		"wiki": "Siege_of_Cyzicus",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-72",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q604993",
+		"name": "Battle of Cabira",
+		"wiki": "Battle_of_Cabira",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-71",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q233344",
+		"name": "Battle of the Silarius River",
+		"wiki": "Battle_of_the_Silarius_River",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-70",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q194378"
+		]
+	},
+	{
+		"wd": "Q2299845",
+		"name": "Battle of Tigranocerta",
+		"wiki": "Battle_of_Tigranocerta",
+		"importance": 26,
+		"kind": "battle",
+		"from": "-68-10-06",
+		"parts": [
+			"ancient-rome",
+			"greater-armenia-kingdom"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q647463",
+		"name": "Battle of Artaxata",
+		"wiki": "Battle_of_Artaxata",
+		"importance": 19,
+		"kind": "battle",
+		"from": "-67",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q3778709",
+		"name": "Pompey's campaign against pirates",
+		"wiki": "Pompey's_campaign_against_the_pirates",
+		"importance": 6,
+		"kind": "war",
+		"from": "-66",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q3310201",
+		"name": "Battle of Korakesion",
+		"wiki": "Battle_of_Korakesion",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-66",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3778709"
+		]
+	},
+	{
+		"wd": "Q1192043",
+		"name": "Roman–Parthian Wars",
+		"wiki": "Roman–Parthian_Wars",
+		"importance": 30,
+		"kind": "war",
+		"from": "-65",
+		"to": "217",
+		"parts": [
+			"ancient-rome",
+			"atropatene",
+			"commagene",
+			"greater-armenia-kingdom",
+			"judea",
+			"kingdom-of-cappadocia",
+			"kingdom-of-iberia",
+			"kingdom-of-pontus",
+			"nabataean-kingdom",
+			"osroene",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q500409"
+		]
+	},
+	{
+		"wd": "Q2707112",
+		"name": "Battle of the Lycus",
+		"wiki": "Battle_of_the_Lycus",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-65",
+		"parts": [
+			"kingdom-of-pontus",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q3650934",
+		"name": "Caucasian campaign of Pompey",
+		"wiki": "Caucasian_campaign_of_Pompey",
+		"importance": 6,
+		"kind": "war",
+		"from": "-64",
+		"to": "-64",
+		"parts": [
+			"caucasian-albania",
+			"kingdom-of-iberia",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q1764124"
+		]
+	},
+	{
+		"wd": "Q3566991",
+		"name": "Siege of Jerusalem",
+		"wiki": "Siege_of_Jerusalem_(63_BC)",
+		"importance": 18,
+		"kind": "siege",
+		"from": "-62",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1862056",
+		"name": "Battle of Pistoria",
+		"wiki": "Battle_of_Pistoria",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-61",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q202161",
+		"name": "Gallic War",
+		"wiki": "Gallic_Wars",
+		"importance": 60,
+		"kind": "war",
+		"from": "-57",
+		"to": "-50",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q635028",
+		"name": "Battle of Bibracte",
+		"wiki": "Battle_of_Bibracte",
+		"importance": 26,
+		"kind": "battle",
+		"from": "-57",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q1274566",
+		"name": "Battle of the Arar",
+		"wiki": "Battle_of_the_Arar",
+		"importance": 22,
+		"kind": "battle",
+		"from": "-57",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q664365",
+		"name": "Battle of Octodurus",
+		"wiki": "Battle_of_Octodurus",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-56",
+		"to": "-55",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q1260622",
+		"name": "Battle of the Axona",
+		"wiki": "Battle_of_the_Axona",
+		"importance": 22,
+		"kind": "battle",
+		"from": "-56",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q1268733",
+		"name": "Battle of the Sabis",
+		"wiki": "Battle_of_the_Sabis",
+		"importance": 23,
+		"kind": "battle",
+		"from": "-56",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q742306",
+		"name": "Caesar's invasions of Britain",
+		"wiki": "Julius_Caesar's_invasions_of_Britain",
+		"importance": 28,
+		"kind": "war",
+		"from": "-55",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q2462109",
+		"name": "Battle of Morbihan",
+		"wiki": "Battle_of_Morbihan",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-55",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q500409",
+		"name": "Roman–Persian Wars",
+		"wiki": "Roman–Persian_wars",
+		"importance": 52,
+		"kind": "war",
+		"from": "-53",
+		"to": "628",
+		"parts": [
+			"ancient-rome",
+			"byzantine-empire",
+			"parthian-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q2505574",
+		"name": "Ambiorix's Revolt",
+		"wiki": "Ambiorix's_revolt",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-53-10",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q205887",
+		"name": "Battle of Carrhae",
+		"wiki": "Battle_of_Carrhae",
+		"importance": 49,
+		"kind": "battle",
+		"from": "-52-06-07",
+		"parts": [
+			"ancient-rome",
+			"parthian-empire"
+		]
+	},
+	{
+		"wd": "Q280868",
+		"name": "Battle of Gergovia",
+		"wiki": "Battle_of_Gergovia",
+		"importance": 30,
+		"kind": "siege",
+		"from": "-51",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q131386",
+		"name": "Battle of Alesia",
+		"wiki": "Battle_of_Alesia",
+		"importance": 50,
+		"kind": "battle",
+		"from": "-51-07",
+		"to": "-51-09",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q202161"
+		]
+	},
+	{
+		"wd": "Q2127400",
+		"name": "Siege of Massilia",
+		"wiki": "Siege_of_Massilia",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-48-04-17",
+		"to": "-48-09-04",
+		"parts": [
+			"massalia"
+		]
+	},
+	{
+		"wd": "Q2889520",
+		"name": "Battle of Nicopolis",
+		"wiki": "Battle_of_Nicopolis_(48_BC)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-47",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q9377266",
+		"name": "Alexandrian War",
+		"wiki": "Alexandrian_war",
+		"importance": 13,
+		"kind": "war",
+		"from": "-47-08-30",
+		"to": "-47-12-30",
+		"parts": [
+			"ancient-rome",
+			"ptolemaic-kingdom"
+		]
+	},
+	{
+		"wd": "Q971507",
+		"name": "Battle of Zela",
+		"wiki": "Battle_of_Zela_(47_BC)",
+		"importance": 27,
+		"kind": "battle",
+		"from": "-46-06",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1975400",
+		"name": "Battle of the Nile",
+		"wiki": "Battle_of_the_Nile_(47_BC)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-46",
+		"parts": [
+			"hasmonean-judea",
+			"pergamon",
+			"ptolemaic-kingdom",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q9377266"
+		]
+	},
+	{
+		"wd": "Q16208146",
+		"name": "Siege of Alexandria",
+		"wiki": "Siege_of_Alexandria_(47_BC)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "-46",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q9377266"
+		]
+	},
+	{
+		"wd": "Q741777",
+		"name": "War of Mutina",
+		"wiki": "War_of_Mutina",
+		"importance": 18,
+		"kind": "war",
+		"from": "-43",
+		"to": "-41",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1003174",
+		"name": "Battle of Forum Gallorum",
+		"wiki": "Battle_of_Forum_Gallorum",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-42-04-14",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q18353917",
+		"name": "Battle of Mutina",
+		"wiki": "Battle_of_Mutina",
+		"importance": 18,
+		"kind": "battle",
+		"from": "-42-04-19",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q741777"
+		]
+	},
+	{
+		"wd": "Q643987",
+		"name": "Perusine War",
+		"wiki": "Perusine_War",
+		"importance": 23,
+		"kind": "war",
+		"from": "-40",
+		"to": "-39",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q55630237",
+		"name": "Pompeian–Parthian Invasion of 40 BCE",
+		"wiki": "Parthian_invasion_of_40_BC",
+		"importance": 5,
+		"kind": "war",
+		"from": "-39",
+		"to": "-37",
+		"parts": [
+			"ancient-rome",
+			"commagene",
+			"judea",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q4870287",
+		"name": "Battle of Amanus Pass",
+		"wiki": "Battle_of_Amanus_Pass",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-38",
+		"parts": [
+			"parthian-empire",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q55630237"
+		]
+	},
+	{
+		"wd": "Q4872891",
+		"name": "Battle of the Cilician Gates",
+		"wiki": "Battle_of_the_Cilician_Gates",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-38",
+		"parts": [
+			"parthian-empire",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q55630237"
+		]
+	},
+	{
+		"wd": "Q3498428",
+		"name": "Battle of Mount Gindarus",
+		"wiki": "Battle_of_Mount_Gindarus",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-37",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q55630237"
+		]
+	},
+	{
+		"wd": "Q2334699",
+		"name": "Antony's Parthian War",
+		"wiki": "Antony's_Atropatene_campaign",
+		"importance": 17,
+		"kind": "war",
+		"from": "-35",
+		"parts": [
+			"parthian-empire",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q2935356",
+		"name": "Octavian's military campaigns in Illyricum",
+		"wiki": "Octavian's_military_campaigns_in_Illyricum",
+		"importance": 12,
+		"kind": "war",
+		"from": "-34",
+		"to": "-32",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q1340107",
+		"name": "Cantabrian Wars",
+		"wiki": "Cantabrian_Wars",
+		"importance": 22,
+		"kind": "war",
+		"from": "-28",
+		"to": "-18",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q11703924",
+		"name": "Siege of Aracillum",
+		"wiki": "Siege_of_Aracillum",
+		"importance": 6,
+		"kind": "siege",
+		"from": "-24",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1340107"
+		]
+	},
+	{
+		"wd": "Q1094641",
+		"name": "Clades Lolliana",
+		"wiki": "Clades_Lolliana",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-15",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q2237314",
+		"name": "Battle of Arbalo",
+		"wiki": "Battle_of_Arbalo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-10",
+		"parts": [
+			"ancient-rome"
+		]
+	}
+]

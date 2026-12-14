@@ -1,0 +1,1041 @@
+[
+	{
+		"wd": "Q3984897",
+		"name": "Third Samnite War",
+		"importance": 5,
+		"kind": "war",
+		"from": "-297",
+		"to": "-289",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q109251"
+		]
+	},
+	{
+		"wd": "Q2890214",
+		"name": "Battle of Tifernum",
+		"wiki": "Battle_of_Tifernum",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-296",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3984897"
+		]
+	},
+	{
+		"wd": "Q1799032",
+		"name": "Battle of Camerinum",
+		"wiki": "Battle_of_Camerinum",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-294",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3984897"
+		]
+	},
+	{
+		"wd": "Q635839",
+		"name": "Battle of Sentinum",
+		"wiki": "Battle_of_Sentinum",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-294",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3984897"
+		]
+	},
+	{
+		"wd": "Q1936973",
+		"name": "Battle of Aquilonia",
+		"wiki": "Battle_of_Aquilonia",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-292",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3984897"
+		]
+	},
+	{
+		"wd": "Q2292431",
+		"name": "Battle of Arretium",
+		"wiki": "Battle_of_Arretium",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-282",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3417663"
+		]
+	},
+	{
+		"wd": "Q1482311",
+		"name": "Battle of Lake Vadimo",
+		"wiki": "Battle_of_Lake_Vadimon_(283_BC)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-282",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3417663"
+		]
+	},
+	{
+		"wd": "Q2889686",
+		"name": "Battle of Populonia",
+		"wiki": "Battle_of_Populonia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-281",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q596373",
+		"name": "Pyrrhic War",
+		"wiki": "Pyrrhic_War",
+		"importance": 36,
+		"kind": "war",
+		"from": "-279",
+		"to": "-274",
+		"parts": [
+			"ancient-rome",
+			"carthage",
+			"taranto"
+		]
+	},
+	{
+		"wd": "Q744611",
+		"name": "Battle of Heraclea",
+		"wiki": "Battle_of_Heraclea",
+		"importance": 31,
+		"kind": "battle",
+		"from": "-279",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q756413",
+		"name": "Battle of Asculum",
+		"wiki": "Battle_of_Asculum",
+		"importance": 29,
+		"kind": "battle",
+		"from": "-278",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q18924894",
+		"name": "Siege of Syracuse",
+		"wiki": "Siege_of_Syracuse_(278_BC)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "-277",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q24933842",
+		"name": "Battle of Lysimachia",
+		"wiki": "Battle_of_Lysimachia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-276",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q4872895",
+		"name": "Battle of the Cranita hills",
+		"wiki": "Battle_of_the_Cranita_hills",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-276",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q20009178",
+		"name": "Siege of Eryx",
+		"wiki": "Battle_of_Eryx",
+		"importance": 6,
+		"kind": "siege",
+		"from": "-276",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q4873050",
+		"name": "Battle of the Strait of Messina",
+		"wiki": "Battle_of_the_Strait_of_Messina",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-275",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q7510190",
+		"name": "Siege of Lilybaeum",
+		"wiki": "Siege_of_Lilybaeum_(c._277_BC)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "-275",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q1160070",
+		"name": "Battle of Beneventum",
+		"wiki": "Battle_of_Beneventum_(275_BC)",
+		"importance": 31,
+		"kind": "battle",
+		"from": "-274",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q596373"
+		]
+	},
+	{
+		"wd": "Q1326280",
+		"name": "Elephant Battle",
+		"wiki": "Battle_of_the_Elephants",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-274",
+		"parts": [
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q936803",
+		"name": "First Syrian War",
+		"importance": 11,
+		"kind": "war",
+		"from": "-273",
+		"to": "-270",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	},
+	{
+		"wd": "Q1330607",
+		"name": "Syrian Wars",
+		"wiki": "Syrian_Wars",
+		"importance": 35,
+		"kind": "war",
+		"from": "-273",
+		"to": "-167",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q581393",
+		"name": "Siege of Sparta",
+		"wiki": "Siege_of_Sparta",
+		"importance": 10,
+		"kind": "siege",
+		"from": "-271",
+		"parts": [
+			"macedonia-ancient-kingdom",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q1076902",
+		"name": "Chremonidean War",
+		"wiki": "Chremonidean_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "-266",
+		"to": "-260",
+		"parts": [
+			"classical-athens",
+			"macedonia-ancient-kingdom",
+			"ptolemaic-kingdom",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q6286",
+		"name": "First Punic War",
+		"wiki": "First_Punic_War",
+		"importance": 64,
+		"kind": "war",
+		"from": "-263",
+		"to": "-240",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q124988"
+		]
+	},
+	{
+		"wd": "Q124988",
+		"name": "Punic Wars",
+		"wiki": "Punic_Wars",
+		"importance": 84,
+		"kind": "war",
+		"from": "-263",
+		"to": "-145",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q917376",
+		"name": "Battle of Agrigentum",
+		"wiki": "Battle_of_Agrigentum",
+		"importance": 28,
+		"kind": "battle",
+		"from": "-260",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6286"
+		]
+	},
+	{
+		"wd": "Q34103",
+		"name": "Second Syrian War",
+		"importance": 12,
+		"kind": "war",
+		"from": "-259",
+		"to": "-252",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	},
+	{
+		"wd": "Q1432659",
+		"name": "Battle of the Lipari Islands",
+		"wiki": "Battle_of_the_Lipari_Islands",
+		"importance": 21,
+		"kind": "battle",
+		"from": "-259",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6286"
+		]
+	},
+	{
+		"wd": "Q815118",
+		"name": "Siege of Aspis",
+		"wiki": "Siege_of_Aspis",
+		"importance": 10,
+		"kind": "siege",
+		"from": "-254",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6286"
+		]
+	},
+	{
+		"wd": "Q590014",
+		"name": "Battle of Drepana",
+		"wiki": "Battle_of_Drepana",
+		"importance": 25,
+		"kind": "battle",
+		"from": "-248",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6286"
+		]
+	},
+	{
+		"wd": "Q34145",
+		"name": "Third Syrian War",
+		"importance": 12,
+		"kind": "war",
+		"from": "-245",
+		"to": "-240",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	},
+	{
+		"wd": "Q1132393",
+		"name": "Mercenary War",
+		"wiki": "Mercenary_War",
+		"importance": 37,
+		"kind": "war",
+		"from": "-239",
+		"to": "-237",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q124988"
+		]
+	},
+	{
+		"wd": "Q2888088",
+		"name": "Battle of the Bagradas River",
+		"wiki": "Battle_of_the_Bagradas_River_(240_BC)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-239",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q928903",
+		"name": "Battle of Utica",
+		"wiki": "Battle_of_Utica",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-239",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q5644734",
+		"name": "Hamilcar's victory with Naravas",
+		"wiki": "Hamilcar's_defeat_of_Spendius_and_Autaritus",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-239",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q4207759",
+		"name": "Seleucid–Parthian Wars",
+		"wiki": "Seleucid–Parthian_Wars",
+		"importance": 10,
+		"kind": "war",
+		"from": "-237",
+		"to": "-128",
+		"parts": [
+			"parthian-empire",
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q2890774",
+		"name": "Battle of the Saw",
+		"wiki": "Battle_of_the_Saw",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-237",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q3070000",
+		"name": "Siege of Tunis",
+		"wiki": "Siege_of_Tunis_(Mercenary_War)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "-237-10",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q1474893",
+		"name": "Cleomenean War",
+		"wiki": "Cleomenean_War",
+		"importance": 23,
+		"kind": "war",
+		"from": "-228",
+		"to": "-221",
+		"parts": [
+			"elis-city",
+			"macedonia-ancient-kingdom",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q11688183",
+		"name": "Battle of Helike",
+		"wiki": "Battle_of_Helike",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-227",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q18149403",
+		"name": "Battle of Paxos",
+		"wiki": "Battle_of_Paxos",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-227",
+		"parts": [
+			"illyria"
+		]
+	},
+	{
+		"wd": "Q188322",
+		"name": "Ebro Treaty",
+		"wiki": "Ebro_Treaty",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "-225",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q3623158",
+		"name": "Battle of Faesulae",
+		"wiki": "Battle_of_Faesulae_(225_BC)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-224",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3417663"
+		]
+	},
+	{
+		"wd": "Q175985",
+		"name": "Battle of Telamon",
+		"wiki": "Battle_of_Telamon",
+		"importance": 22,
+		"kind": "battle",
+		"from": "-224",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q675000",
+		"name": "Battle of Clastidium",
+		"wiki": "Battle_of_Clastidium",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-221",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3417663"
+		]
+	},
+	{
+		"wd": "Q3118998",
+		"name": "War against Lyctus",
+		"wiki": "Lyttian_War",
+		"importance": 10,
+		"kind": "war",
+		"from": "-220",
+		"to": "-218",
+		"parts": [
+			"gortyna",
+			"knossos",
+			"kydonia",
+			"lyktos",
+			"macedonia-ancient-kingdom",
+			"rhodes"
+		]
+	},
+	{
+		"wd": "Q1006077",
+		"name": "Social War of 220-217 BCE",
+		"wiki": "Social_War_(220–217_BC)",
+		"importance": 15,
+		"kind": "war",
+		"from": "-219",
+		"to": "-216",
+		"parts": [
+			"macedonia-ancient-kingdom",
+			"messene",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q16489592",
+		"name": "Battle of the Tagus",
+		"wiki": "Battle_of_the_Tagus_(220_BC)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-219",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q815210",
+		"name": "Siege of Saguntum",
+		"wiki": "Siege_of_Saguntum",
+		"importance": 27,
+		"kind": "siege",
+		"from": "-218-05",
+		"to": "-218-12",
+		"parts": [
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q1418062",
+		"name": "Fourth Syrian War",
+		"importance": 11,
+		"kind": "war",
+		"from": "-218",
+		"to": "-216",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	},
+	{
+		"wd": "Q85750594",
+		"name": "Capture of Malta",
+		"wiki": "Capture_of_Malta_(218_BC)",
+		"importance": 6,
+		"kind": "war",
+		"from": "-217",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q6271",
+		"name": "Second Punic War",
+		"wiki": "Second_Punic_War",
+		"importance": 76,
+		"kind": "war",
+		"from": "-217",
+		"to": "-200",
+		"parts": [
+			"ancient-carthage",
+			"macedonia-ancient-kingdom",
+			"pergamon",
+			"roman-republic",
+			"syracuse-sicily"
+		],
+		"partOf": [
+			"Q124988"
+		]
+	},
+	{
+		"wd": "Q1500211",
+		"name": "Battle of Cissa",
+		"wiki": "Battle_of_Cissa",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-217",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q630781",
+		"name": "Battle of Raphia",
+		"wiki": "Battle_of_Raphia",
+		"importance": 29,
+		"kind": "battle",
+		"from": "-216-06-18",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1418062"
+		]
+	},
+	{
+		"wd": "Q925828",
+		"name": "Battle of Nola",
+		"wiki": "Battle_of_Nola_(216_BC)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "-215",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q179591",
+		"name": "Battle of Cannae",
+		"wiki": "Battle_of_Cannae",
+		"importance": 68,
+		"kind": "battle",
+		"from": "-215-07-29",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q17622605",
+		"name": "Battle of Cumae",
+		"wiki": "Battle_of_Cumae_(215_BC)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "-214",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q233402",
+		"name": "Battle of Nola",
+		"wiki": "Battle_of_Nola_(215_BC)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-214-08",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q75626",
+		"name": "First Macedonian War",
+		"wiki": "First_Macedonian_War",
+		"importance": 35,
+		"kind": "war",
+		"from": "-213",
+		"to": "-204",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom",
+			"messenia-ancient-region",
+			"sparta"
+		],
+		"partOf": [
+			"Q75813"
+		]
+	},
+	{
+		"wd": "Q75813",
+		"name": "Macedonian Wars",
+		"wiki": "Macedonian_Wars",
+		"importance": 46,
+		"kind": "war",
+		"from": "-213",
+		"to": "-147",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q533090",
+		"name": "Siege of Syracuse",
+		"wiki": "Siege_of_Syracuse_(213–212_BC)",
+		"importance": 23,
+		"kind": "siege",
+		"from": "-213",
+		"to": "-211",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q1184835",
+		"name": "Battle of Numistro",
+		"wiki": "Battle_of_Numistro",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-209",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q21234831",
+		"name": "Battle of Sapriportis",
+		"wiki": "Battle_of_Sapriportis",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-209",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q1591145",
+		"name": "Battle of New Carthage",
+		"wiki": "Battle_of_New_Carthage",
+		"importance": 21,
+		"kind": "battle",
+		"from": "-208",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q2498565",
+		"name": "First Battle of Lamia",
+		"wiki": "First_Battle_of_Lamia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-208",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q75626"
+		]
+	},
+	{
+		"wd": "Q2498572",
+		"name": "Second Battle of Lamia",
+		"wiki": "Second_Battle_of_Lamia",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-208",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q75626"
+		]
+	},
+	{
+		"wd": "Q2761397",
+		"name": "Battle of the Arius",
+		"wiki": "Battle_of_the_Arius",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-207",
+		"parts": [
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q2330778",
+		"name": "Battle of Mantinea",
+		"wiki": "Battle_of_Mantinea_(207_BC)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-206",
+		"parts": [
+			"sparta"
+		],
+		"partOf": [
+			"Q75626"
+		]
+	},
+	{
+		"wd": "Q848056",
+		"name": "Battle of the Metaurus",
+		"wiki": "Battle_of_the_Metaurus",
+		"importance": 28,
+		"kind": "battle",
+		"from": "-206",
+		"parts": [
+			"ancient-rome",
+			"carthage"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q97196973",
+		"name": "Great Revolt of Egypt",
+		"wiki": "Great_Theban_Revolt",
+		"importance": 6,
+		"kind": "war",
+		"from": "-205",
+		"to": "-185",
+		"parts": [
+			"ptolemaic-kingdom"
+		]
+	},
+	{
+		"wd": "Q3822486",
+		"name": "Battle of Carteia",
+		"wiki": "Battle_of_Carteia_(naval)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-205",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q1055755",
+		"name": "Battle of Ilipa",
+		"wiki": "Battle_of_Ilipa",
+		"importance": 27,
+		"kind": "battle",
+		"from": "-205",
+		"parts": [
+			"ancient-carthage",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6271"
+		]
+	},
+	{
+		"wd": "Q2338771",
+		"name": "Cretan War of 205-200 BCE",
+		"wiki": "Cretan_War_(205–200_BC)",
+		"importance": 21,
+		"kind": "war",
+		"from": "-204",
+		"to": "-199",
+		"parts": [
+			"athens",
+			"byzantium",
+			"cyzicus",
+			"knossos",
+			"macedonia-ancient-kingdom",
+			"olous",
+			"pergamon",
+			"rhodes",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q372330",
+		"name": "Fifth Syrian War",
+		"importance": 9,
+		"kind": "war",
+		"from": "-201",
+		"to": "-194",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	}
+]

@@ -1,0 +1,7844 @@
+[
+	{
+		"wd": "Q151616",
+		"name": "Great Northern War",
+		"wiki": "Great_Northern_War",
+		"importance": 79,
+		"kind": "war",
+		"from": "1700-02-22",
+		"to": "1721-09-10",
+		"parts": [
+			"crimean-khanate",
+			"denmark-norway",
+			"dutch-republic",
+			"electorate-of-saxony",
+			"kingdom-of-great-britain",
+			"kingdom-of-prussia",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2803538",
+		"name": "Treaty of London",
+		"wiki": "Treaty_of_London_(1700)",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1700-03-24",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q732064",
+		"name": "Treaty of Constantinople",
+		"wiki": "Treaty_of_Constantinople_(1700)",
+		"importance": 25,
+		"kind": "treaty",
+		"from": "1700-07-13",
+		"parts": [
+			"ottoman-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q701663",
+		"name": "Peace of Travendal",
+		"wiki": "Peace_of_Travendal",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1700-08-18",
+		"parts": [
+			"denmark-norway",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q155726",
+		"name": "Battle of Narva",
+		"wiki": "Battle_of_Narva_(1700)",
+		"importance": 42,
+		"kind": "battle",
+		"from": "1700-11-30",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q150701",
+		"name": "War of the Spanish Succession",
+		"wiki": "War_of_the_Spanish_Succession",
+		"importance": 78,
+		"kind": "war",
+		"from": "1701-03",
+		"to": "1714-09-07",
+		"parts": [
+			"duchy-of-mantua",
+			"duchy-of-savoy",
+			"dutch-republic",
+			"electorate-of-bavaria",
+			"electorate-of-cologne",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-hungary-1526-1867",
+			"kingdom-of-portugal",
+			"kingdom-of-prussia",
+			"prince-bishopric-of-liege",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q30742449",
+		"name": "Battle of Chelif",
+		"wiki": "Battle_of_Chelif",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1701-04-28",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q638845",
+		"name": "Treaty of The Hague",
+		"wiki": "Treaty_of_The_Hague_(1701)",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1701-09-07",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q815153",
+		"name": "Siege of Kaiserswerth",
+		"wiki": "Siege_of_Kaiserswerth",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1702-04-18",
+		"to": "1702-06-15",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q18216901",
+		"name": "Siege of Landau",
+		"wiki": "Siege_of_Landau_(1702)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1702-06-16",
+		"to": "1702-09-12",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q4871024",
+		"name": "Battle of Flint River",
+		"wiki": "Battle_of_Flint_River",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1702",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q9172660",
+		"name": "Battle of Vilnius",
+		"wiki": "Battle_of_Vilnius_(1702)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1702",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q704762",
+		"name": "Battle of Klissow",
+		"wiki": "Battle_of_Kliszów",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1702-07-19",
+		"parts": [
+			"electorate-of-saxony",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q5977822",
+		"name": "Newfoundland Expedition",
+		"wiki": "Newfoundland_expedition_(1702)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1702-08",
+		"to": "1702-10",
+		"parts": [
+			"france",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q552225",
+		"name": "Battle of Cádiz",
+		"wiki": "Battle_of_Cádiz_(1702)",
+		"importance": 17,
+		"kind": "siege",
+		"from": "1702-08-23",
+		"to": "1702-09-30",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2666730",
+		"name": "Action of August 1702",
+		"wiki": "Action_of_August_1702",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1702-09-04",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q552351",
+		"name": "Battle of Friedlingen",
+		"wiki": "Battle_of_Friedlingen",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1702-10-14",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q311759",
+		"name": "Battle of Vigo Bay",
+		"wiki": "Battle_of_Vigo_Bay",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1702-10-23",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q12717504",
+		"name": "Siege of St. Augustine",
+		"wiki": "Siege_of_St._Augustine_(1702)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1702-11-10",
+		"to": "1702-12-30",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q552277",
+		"name": "Siege of Kehl",
+		"wiki": "Siege_of_Kehl_(1703)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1703-02-20",
+		"to": "1703-03-10",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q7510061",
+		"name": "Siege of Guadeloupe",
+		"wiki": "Siege_of_Guadeloupe",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1703-03-19",
+		"to": "1703-05-15",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2984988",
+		"name": "Battle of Cap de la Roque",
+		"wiki": "Battle_of_Cap_de_la_Roque",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1703-05-22",
+		"parts": [
+			"dutch-republic",
+			"france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q55627998",
+		"name": "Ottoman invasion of Western Georgia",
+		"wiki": "Ottoman_invasion_of_western_Georgia_(1703)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1703",
+		"parts": [
+			"kingdom-of-imereti",
+			"ottoman-empire",
+			"principality-of-guria"
+		]
+	},
+	{
+		"wd": "Q7283755",
+		"name": "Raid on Nassau",
+		"wiki": "Raid_on_Nassau",
+		"importance": 8,
+		"kind": "war",
+		"from": "1703-10",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q571861",
+		"name": "Battle of Speyerbach",
+		"wiki": "Battle_of_Speyerbach",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1703-11-15",
+		"parts": [
+			"dutch-republic",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q1435156",
+		"name": "Methuen Treaty",
+		"wiki": "Methuen_Treaty",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1703-12-27",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-portugal",
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q3046548",
+		"name": "Raid on Deerfield",
+		"wiki": "Raid_on_Deerfield",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1704-02-29",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q645939",
+		"name": "Siege of Tartu",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1704-06-04",
+		"to": "1704-07-13",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q16858564",
+		"name": "Battle of Koroncó",
+		"wiki": "Battle_of_Koroncó",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1704-06-13",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2866993",
+		"name": "Raid on Grand Pré",
+		"wiki": "Raid_on_Grand_Pré",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1704",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q696945",
+		"name": "Battle of Schellenberg",
+		"wiki": "Battle_of_Schellenberg",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1704-07-02",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q154635",
+		"name": "Battle of Blenheim",
+		"wiki": "Battle_of_Blenheim",
+		"importance": 41,
+		"kind": "battle",
+		"from": "1704-08-13",
+		"parts": [
+			"dutch-republic",
+			"electorate-of-bavaria",
+			"habsburg-monarchy",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-prussia",
+			"landgraviate-of-hesse-kassel",
+			"prussia"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q694502",
+		"name": "Battle of Málaga",
+		"wiki": "Battle_of_Málaga_(1704)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1704-08-24",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2994995",
+		"name": "Treaty of Narva",
+		"wiki": "Treaty_of_Narva",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1704-08-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q317718",
+		"name": "Treaty of Ilbersheim",
+		"wiki": "Treaty_of_Ilbesheim",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1704-11-05",
+		"parts": [
+			"austrian-empire",
+			"kingdom-of-bavaria"
+		]
+	},
+	{
+		"wd": "Q12717499",
+		"name": "Siege of Colonia del Sacramento",
+		"wiki": "Siege_of_Colonia_del_Sacramento",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1704-12",
+		"to": "1705-02",
+		"parts": [
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2889254",
+		"name": "Battle of Cabrita Point",
+		"wiki": "Battle_of_Cabrita_Point",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1705-03-21",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q1148483",
+		"name": "Battle of Elixheim",
+		"wiki": "Battle_of_Elixheim",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1705-07-18",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q481334",
+		"name": "Battle of Warsaw",
+		"wiki": "Battle_of_Warsaw_(1705)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1705-07-21",
+		"parts": [
+			"electorate-of-saxony",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q27957773",
+		"name": "Siege of Badajoz",
+		"wiki": "Siege_of_Badajoz_(1705)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1705-10-04",
+		"to": "1705-10-17",
+		"parts": [
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q481342",
+		"name": "Treaty of Warsaw",
+		"wiki": "Treaty_of_Warsaw_(1705)",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1705-11-29",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q161325",
+		"name": "Battle of Ramillies",
+		"wiki": "Battle_of_Ramillies",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1706-05-23",
+		"parts": [
+			"dutch-republic",
+			"electorate-of-bavaria",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q5082999",
+		"name": "Lefebvre's Charles Town expedition",
+		"wiki": "Lefebvre's_Charles_Town_expedition",
+		"importance": 6,
+		"kind": "war",
+		"from": "1706-09",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1915417",
+		"name": "Battle of Santa Cruz de Tenerife",
+		"wiki": "Battle_of_Santa_Cruz_de_Tenerife_(1706)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1706-11-06",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q320394",
+		"name": "Battle of Almansa",
+		"wiki": "Battle_of_Almansa",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1707-04-25",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2890852",
+		"name": "Action of 2 May 1707",
+		"wiki": "Action_of_2_May_1707",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1707-05-02",
+		"to": "1707-05-03",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q708610",
+		"name": "Siege of Toulon",
+		"wiki": "Siege_of_Toulon_(1707)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1707-07-29",
+		"to": "1707-08-21",
+		"parts": [
+			"duchy-of-savoy",
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2890859",
+		"name": "Battle at The Lizard",
+		"wiki": "Battle_at_The_Lizard",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1707-10-21",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q7959512",
+		"name": "Wager's Action",
+		"wiki": "Wager's_Action",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1708-06-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q316139",
+		"name": "Battle of Oudenarde",
+		"wiki": "Battle_of_Oudenarde",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1708-07-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q663359",
+		"name": "Battle of Holowczyn",
+		"wiki": "Battle_of_Holowczyn",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1708-07-14",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q720641",
+		"name": "Battle of Trencsén",
+		"wiki": "Battle_of_Trencsén",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1708-08-03",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3133556",
+		"name": "Capture of Minorca",
+		"wiki": "Capture_of_Minorca_(1708)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1708-09-14",
+		"to": "1708-09-21",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q46003",
+		"name": "Battle of Rajovka",
+		"wiki": "Battle_of_Rajovka",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1708-09-20",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q1898572",
+		"name": "Battle of Wijnendale",
+		"wiki": "Battle_of_Wijnendale",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1708-09-28",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q138025",
+		"name": "Siege of Vepryk",
+		"wiki": "Siege_of_Vepryk",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1708-12-24",
+		"to": "1709-01-07",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q3403846",
+		"name": "Battle of St. John's",
+		"wiki": "Battle_of_St._John's",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1709-01-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2890537",
+		"name": "Battle of La Gudiña",
+		"wiki": "Battle_of_La_Gudiña",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1709-05-07",
+		"parts": [
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q152486",
+		"name": "Battle of Poltava",
+		"wiki": "Battle_of_Poltava",
+		"importance": 62,
+		"kind": "battle",
+		"from": "1709-07-08",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q316897",
+		"name": "Battle of Malplaquet",
+		"wiki": "Battle_of_Malplaquet",
+		"importance": 31,
+		"kind": "battle",
+		"from": "1709-09-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2331686",
+		"name": "Treaty of Copenhagen",
+		"wiki": "Treaty_of_Copenhagen_(1709)",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1709-10-22",
+		"parts": [
+			"denmark-norway"
+		]
+	},
+	{
+		"wd": "Q705409",
+		"name": "Battle of Helsingborg",
+		"wiki": "Battle_of_Helsingborg",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1710-03-10",
+		"parts": [
+			"denmark",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q697267",
+		"name": "Battle of Almenar",
+		"wiki": "Battle_of_Almenar",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1710-07-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q833861",
+		"name": "Battle of Saragossa",
+		"wiki": "Battle_of_Saragossa",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1710-08-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4872188",
+		"name": "Battle of Rio de Janeiro",
+		"wiki": "Battle_of_Rio_de_Janeiro_(1710)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1710-09-19",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q2080397",
+		"name": "Battle of Syracuse",
+		"wiki": "Battle_of_Syracuse_(1710)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1710-11-09",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q1328499",
+		"name": "Battle of Brihuega",
+		"wiki": "Battle_of_Brihuega",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1710-12-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q390286",
+		"name": "Battle of Villaviciosa",
+		"wiki": "Battle_of_Villaviciosa",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1710-12-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q4870505",
+		"name": "Battle of Bloody Creek",
+		"wiki": "Battle_of_Bloody_Creek_(1711)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1711-06-10",
+		"to": "1711-06-21",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q313349",
+		"name": "Treaty of the Pruth",
+		"wiki": "Treaty_of_the_Pruth",
+		"importance": 26,
+		"kind": "treaty",
+		"from": "1711-07-23",
+		"parts": [
+			"ottoman-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q1075264",
+		"name": "Siege of Bouchain",
+		"wiki": "Siege_of_Bouchain_(1711)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1711-08-05",
+		"to": "1711-09-12",
+		"parts": [
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-prussia"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q732992",
+		"name": "Quebec Expedition",
+		"wiki": "Quebec_expedition_(1711)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1711-08-22",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2038126",
+		"name": "Tuscarora War",
+		"wiki": "Tuscarora_War",
+		"importance": 13,
+		"kind": "war",
+		"from": "1711-09-10",
+		"to": "1715-02-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q849680"
+		]
+	},
+	{
+		"wd": "Q820269",
+		"name": "Battle of Rio de Janeiro",
+		"wiki": "Battle_of_Rio_de_Janeiro",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1711-09-12",
+		"to": "1711-09-22",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q638601",
+		"name": "Skirmish at Bender",
+		"wiki": "Skirmish_at_Bender",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1713-02-01",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q30717015",
+		"name": "Rhine campaign of 1713",
+		"wiki": "Rhine_campaign_of_1713",
+		"importance": 5,
+		"kind": "war",
+		"from": "1713-05",
+		"to": "1713-11",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q700238",
+		"name": "Treaty of Adrianople",
+		"wiki": "Treaty_of_Adrianople_(1713)",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "1713-06-24",
+		"parts": [
+			"ottoman-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q154674",
+		"name": "Peace of Utrecht",
+		"wiki": "Peace_of_Utrecht",
+		"importance": 64,
+		"kind": "treaty",
+		"from": "1713",
+		"parts": [
+			"dutch-republic"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
+		"wd": "Q3606777",
+		"name": "Action of 22 July 1713",
+		"wiki": "Battle_of_Hogland_(1713)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1713-07-10",
+		"to": "1713-07-11",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q3823095",
+		"name": "Treaty of Schwedt",
+		"wiki": "Treaty_of_Schwedt",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1713-10-06",
+		"parts": [
+			"brandenburg-prussia",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q694122",
+		"name": "Battle of Napue",
+		"wiki": "Battle_of_Napue",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1714-03-02",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q163236",
+		"name": "Treaty of Rastatt",
+		"wiki": "Treaty_of_Rastatt",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1714-03-06",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q688939",
+		"name": "Treaty of Baden",
+		"wiki": "Treaty_of_Baden_(1714)",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1714-09-07",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q694835",
+		"name": "Seventh Ottoman–Venetian War",
+		"wiki": "Ottoman–Venetian_War_(1714–1718)",
+		"importance": 30,
+		"kind": "war",
+		"from": "1714-12-09",
+		"to": "1718-07-21",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q1780316",
+		"name": "Action of 24 April 1715",
+		"wiki": "Battle_of_Fehmarn_(1715)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1715-04-24",
+		"parts": [
+			"denmark",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q819975",
+		"name": "Battle of Rügen",
+		"wiki": "Battle_of_Rügen_(1715)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1715-08-08",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q3636587",
+		"name": "Battle of Preston",
+		"wiki": "Battle_of_Preston_(1715)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1715-11-09",
+		"to": "1715-11-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2744242",
+		"name": "Battle of Sheriffmuir",
+		"wiki": "Battle_of_Sheriffmuir",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1715-11-13",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q26799687",
+		"name": "Austro-Turkish War of 1716–1718",
+		"wiki": "Austro-Turkish_War_(1716–1718)",
+		"importance": 27,
+		"kind": "war",
+		"from": "1716-01",
+		"to": "1718-07-21",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q4677406",
+		"name": "Action of 8 July 1716",
+		"wiki": "Action_of_8_July_1716",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1716-07-08",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q694835"
+		]
+	},
+	{
+		"wd": "Q1844815",
+		"name": "Battle of Dynekilen",
+		"wiki": "Battle_of_Dynekilen",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1716-07-08",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q11794876",
+		"name": "Siege of Corfu",
+		"wiki": "Siege_of_Corfu_(1716)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1716-07-08",
+		"to": "1716-08-21",
+		"parts": [
+			"grand-duchy-of-tuscany",
+			"kingdom-of-portugal",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q694835"
+		]
+	},
+	{
+		"wd": "Q690391",
+		"name": "Battle of Petrovaradin",
+		"wiki": "Battle_of_Petrovaradin",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1716-08-05",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q283511",
+		"name": "Triple Alliance",
+		"wiki": "Triple_Alliance_(1717)",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1717-01-04",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4871269",
+		"name": "Battle of Imbros",
+		"wiki": "Battle_of_Imbros_(1717)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1717-06-12",
+		"to": "1717-06-16",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q694835"
+		]
+	},
+	{
+		"wd": "Q2631076",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1717)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1717-06-18",
+		"to": "1717-08-21",
+		"parts": [
+			"crimean-khanate",
+			"electorate-of-bavaria",
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q26799687"
+		]
+	},
+	{
+		"wd": "Q4552486",
+		"name": "1717 Omani invasion of Bahrain",
+		"wiki": "1717_Omani_invasion_of_Bahrain",
+		"importance": 5,
+		"kind": "war",
+		"from": "1717",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q691729",
+		"name": "Battle of Matapan",
+		"wiki": "Battle_of_Matapan",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1717-07-19",
+		"parts": [
+			"grand-duchy-of-tuscany",
+			"kingdom-of-portugal",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q694835"
+		]
+	},
+	{
+		"wd": "Q211395",
+		"name": "treaty of Passarowitz",
+		"wiki": "Treaty_of_Passarowitz",
+		"importance": 43,
+		"kind": "treaty",
+		"from": "1718-07-21",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q221941",
+		"name": "War of the Quadruple Alliance",
+		"wiki": "War_of_the_Quadruple_Alliance",
+		"importance": 34,
+		"kind": "war",
+		"from": "1718-08-02",
+		"to": "1720-02-17",
+		"parts": [
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q241110",
+		"name": "Battle of Cape Passaro",
+		"wiki": "Battle_of_Cape_Passaro",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1718-08-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q2053203",
+		"name": "Battle of Milazzo",
+		"wiki": "Battle_of_Milazzo_(1718)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1718-10-15",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q5037051",
+		"name": "Capture of Pensacola",
+		"wiki": "Capture_of_Pensacola_(1719)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1719-05",
+		"parts": [
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q645723",
+		"name": "Battle of Ösel Island",
+		"wiki": "Battle_of_Ösel_Island",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1719-06-04",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q2485365",
+		"name": "Battle of Glen Shiel",
+		"wiki": "Battle_of_Glen_Shiel",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1719-06-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q47004504"
+		]
+	},
+	{
+		"wd": "Q2477582",
+		"name": "Battle of Francavilla",
+		"wiki": "Battle_of_Francavilla",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1719-06-20",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q47004504",
+		"name": "Jacobite rising of 1719",
+		"wiki": "Jacobite_rising_of_1719",
+		"importance": 9,
+		"kind": "war",
+		"from": "1719",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q700067",
+		"name": "Treaties of Stockholm",
+		"wiki": "Treaties_of_Stockholm_(Great_Northern_War)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1719",
+		"parts": [
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q3500708",
+		"name": "Battle of Stäket",
+		"wiki": "Battle_of_Stäket",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1719-08-24",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q5037074",
+		"name": "Capture of Vigo and Pontevedra",
+		"wiki": "Capture_of_Vigo_and_Pontevedra",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1719-10-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q4870652",
+		"name": "Battle of Cape St. Vincent",
+		"wiki": "Battle_of_Cape_St._Vincent_(1719)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1719-12-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q1893619",
+		"name": "Treaty of The Hague",
+		"wiki": "Treaty_of_The_Hague_(1720)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1720-02-17",
+		"parts": [
+			"duchy-of-savoy",
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"spanish-empire",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q4871872",
+		"name": "Battle of Nassau",
+		"wiki": "Raid_on_Nassau_(1720)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1720-02-24",
+		"to": "1720-03-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q221941"
+		]
+	},
+	{
+		"wd": "Q338370",
+		"name": "Battle of Grengam",
+		"wiki": "Battle_of_Grengam",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1720-08-07",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q151616"
+		]
+	},
+	{
+		"wd": "Q153286",
+		"name": "Treaty of Nystad",
+		"wiki": "Treaty_of_Nystad",
+		"importance": 49,
+		"kind": "treaty",
+		"from": "1721-09-10",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q21187309",
+		"name": "Capture of Rasht",
+		"wiki": "Peter_the_Great's_capture_of_Rasht",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1722-12",
+		"to": "1723-03-28",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q4360220",
+		"name": "Treaty of Saint Petersburg (1723)",
+		"wiki": "Treaty_of_Saint_Petersburg_(1723)",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1723",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q425882",
+		"name": "Treaty of Constantinople",
+		"wiki": "Treaty_of_Constantinople_(1724)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1724-06-12",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q698176",
+		"name": "Treaty of Vienna",
+		"wiki": "Treaty_of_Vienna_(1725)",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1725-04-30",
+		"parts": [
+			"holy-roman-empire",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q2472006",
+		"name": "Treaty of Hanover",
+		"wiki": "Treaty_of_Hanover_(1725)",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1725-09-03",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-prussia",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q604204",
+		"name": "Anglo-Spanish War of 1727–1729",
+		"wiki": "Anglo-Spanish_War_(1727–1729)",
+		"importance": 20,
+		"kind": "war",
+		"from": "1727-02-11",
+		"to": "1729-11-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q25212290",
+		"name": "Battle of Herat",
+		"wiki": "Battle_of_Herat_(1729)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1729-07",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1195251",
+		"name": "Treaty of Seville",
+		"wiki": "Treaty_of_Seville",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1729-11-09",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q18205173",
+		"name": "Battle of Murche-Khort",
+		"wiki": "Battle_of_Murche-Khort",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1729-11-12",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q18210700",
+		"name": "Western Persia campaign of 1730",
+		"wiki": "Western_Iran_campaign_of_1730",
+		"importance": 7,
+		"kind": "war",
+		"from": "1730-03",
+		"to": "1730-08",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q2913821",
+		"name": "Ottoman–Persian War of 1730–1735",
+		"wiki": "Ottoman–Persian_War_(1730–1735)",
+		"importance": 21,
+		"kind": "war",
+		"from": "1730",
+		"to": "1735",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q18210470",
+		"name": "Tahmasp's campaign of 1731",
+		"wiki": "Tahmasp_II's_campaign_of_1731",
+		"importance": 7,
+		"kind": "war",
+		"from": "1731",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q7836956",
+		"name": "Treaty of Ahmet Pasha",
+		"wiki": "Treaty_of_Ahmet_Pasha",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1732-01-10",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1964224",
+		"name": "Treaty of Rasht",
+		"wiki": "Treaty_of_Resht",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1732-02-01",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q7573364",
+		"name": "Spanish expedition to Oran",
+		"wiki": "Spanish_conquest_of_Oran_(1732)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1732-06-15",
+		"to": "1732-07-02",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q2264833",
+		"name": "Battle of Damietta",
+		"wiki": "Battle_of_Damietta_(1732)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1732-08-16",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q18358461",
+		"name": "Siege of Baghdad (1733)",
+		"wiki": "Siege_of_Baghdad_(1733)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1733-02",
+		"to": "1733-07",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q18162704",
+		"name": "Battle of Samarra",
+		"wiki": "Battle_of_Samarra_(1733)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1733-07-19",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q628086",
+		"name": "Siege of Gaeta",
+		"wiki": "Siege_of_Gaeta_(1734)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1734-04-08",
+		"to": "1734-08-06",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q3625460",
+		"name": "Siege of Capua",
+		"wiki": "Siege_of_Capua_(1734)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1734-04",
+		"to": "1734-11-30",
+		"parts": [
+			"habsburg-monarchy"
+		]
+	},
+	{
+		"wd": "Q574881",
+		"name": "Battle of Bitonto",
+		"wiki": "Battle_of_Bitonto",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1734-05-25",
+		"parts": [
+			"habsburg-monarchy"
+		]
+	},
+	{
+		"wd": "Q18162521",
+		"name": "Siege of Ganja",
+		"wiki": "Siege_of_Ganja_(1734–1735)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1734-11-03",
+		"to": "1735-07-09",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q18162511",
+		"name": "Battle of Yeghevārd",
+		"wiki": "Battle_of_Yeghevārd",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1735-06-19",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2913821"
+		]
+	},
+	{
+		"wd": "Q1349425",
+		"name": "Spanish–Portuguese War of 1735-1737",
+		"wiki": "Spanish–Portuguese_War_(1735–1737)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1735-10-14",
+		"to": "1737-08",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q3636401",
+		"name": "Battle of Clausen",
+		"wiki": "Battle_of_Clausen",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1735-10-20",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q638587",
+		"name": "Fifth Russo-Turkish War",
+		"wiki": "Russo-Turkish_War_(1735–1739)",
+		"importance": 43,
+		"kind": "war",
+		"from": "1736",
+		"to": "1739-09-18",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q7510145",
+		"name": "Siege of Kandahar",
+		"wiki": "Siege_of_Kandahar",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1737-04",
+		"to": "1738-03-24",
+		"parts": [
+			"afsharid-iran"
+		]
+	},
+	{
+		"wd": "Q4833104",
+		"name": "Battle of Banja Luka",
+		"wiki": "Battle_of_Banja_Luka",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1737-08-04",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q638587"
+		]
+	},
+	{
+		"wd": "Q6957844",
+		"name": "Nadir Shah's invasion of India",
+		"wiki": "Nader_Shah's_invasion_of_India",
+		"importance": 19,
+		"kind": "war",
+		"from": "1738-05-10",
+		"to": "1740",
+		"parts": [
+			"afsharid-iran"
+		]
+	},
+	{
+		"wd": "Q699271",
+		"name": "Treaty of Vienna",
+		"wiki": "Treaty_of_Vienna_(1738)",
+		"importance": 26,
+		"kind": "treaty",
+		"from": "1738-11-18",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q18124347",
+		"name": "Battle of Khyber Pass",
+		"wiki": "Battle_of_Khyber_Pass_(1738)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1738-11-26",
+		"parts": [
+			"afsharid-iran"
+		],
+		"partOf": [
+			"Q6957844"
+		]
+	},
+	{
+		"wd": "Q4872652",
+		"name": "Battle of Vasai",
+		"wiki": "Battle_of_Vasai",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1739-02-17",
+		"to": "1739-05-16",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q4438379",
+		"name": "Battle of Stavuchany",
+		"wiki": "Battle_of_Stavuchany",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1739",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q638587"
+		]
+	},
+	{
+		"wd": "Q5036987",
+		"name": "Capture of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1739)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1739-07",
+		"to": "1739-09-18",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q700866",
+		"name": "Battle of Grocka",
+		"wiki": "Battle_of_Grocka",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1739-07-22",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q638587"
+		]
+	},
+	{
+		"wd": "Q11821309",
+		"name": "Treaty of Belgrade",
+		"wiki": "Treaty_of_Belgrade",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1739-09-18",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q54434",
+		"name": "War of Jenkins' Ear",
+		"wiki": "War_of_Jenkins'_Ear",
+		"importance": 40,
+		"kind": "war",
+		"from": "1739-10-22",
+		"to": "1748-10-18",
+		"parts": [
+			"kingdom-of-great-britain",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q3024756",
+		"name": "Battle of Porto Bello",
+		"wiki": "Battle_of_Porto_Bello_(1739)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1739-11-22",
+		"parts": [
+			"kingdom-of-great-britain",
+			"spain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q4677387",
+		"name": "Action of 8 April 1740",
+		"wiki": "Action_of_8_April_1740",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1740-04-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q3486020",
+		"name": "Siege of St. Augustine",
+		"wiki": "Siege_of_St._Augustine_(1740)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1740-06-13",
+		"to": "1740-07-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q699849",
+		"name": "Silesian Wars",
+		"wiki": "Silesian_Wars",
+		"importance": 38,
+		"kind": "war",
+		"from": "1740",
+		"to": "1763",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q65168385",
+		"name": "Capture of Samarkand by Nader Shah Afshar",
+		"wiki": "Capture_of_Samarkand_(1740)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1740",
+		"parts": [
+			"afsharid-iran"
+		]
+	},
+	{
+		"wd": "Q559181",
+		"name": "First Silesian War",
+		"wiki": "First_Silesian_War",
+		"importance": 26,
+		"kind": "war",
+		"from": "1740-12-16",
+		"to": "1742-06-11",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q6165029",
+		"name": "Java War of 1743-1741",
+		"wiki": "Java_War_(1741–1743)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1741-02",
+		"to": "1743",
+		"parts": [
+			"dutch-colonial-empire"
+		]
+	},
+	{
+		"wd": "Q2366970",
+		"name": "Battle of Cartagena de Indias",
+		"wiki": "Battle_of_Cartagena_de_Indias",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1741-03-13",
+		"to": "1741-05-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q876806",
+		"name": "Vertrag von Nymphenburg",
+		"wiki": "Treaty_of_Nymphenburg",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1741-05-28",
+		"parts": [
+			"electorate-of-bavaria",
+			"electorate-of-saxony",
+			"kingdom-of-france",
+			"kingdom-of-saxony",
+			"prussia",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q682482",
+		"name": "Russo-Swedish War of 1741-1743",
+		"wiki": "Russo-Swedish_War_(1741–1743)",
+		"importance": 29,
+		"kind": "war",
+		"from": "1741",
+		"to": "1743",
+		"parts": [
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q4872309",
+		"name": "Battle of Santiago de Cuba",
+		"wiki": "Invasion_of_Cuba_(1741)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1741-12-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q4872232",
+		"name": "Battle of Sahay",
+		"wiki": "Battle_of_Sahay",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1742-05-24",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4677256",
+		"name": "Action of 14 June 1742",
+		"wiki": "Action_of_14_June_1742",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1742-06-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q700160",
+		"name": "Treaty of Breslau",
+		"wiki": "Treaty_of_Breslau",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1742",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q402312",
+		"name": "Battle of Dettingen",
+		"wiki": "Battle_of_Dettingen",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1743-06-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4465891",
+		"name": "Ottoman–Persian War of 1743–46",
+		"wiki": "Ottoman–Persian_War_(1743–1746)",
+		"importance": 13,
+		"kind": "war",
+		"from": "1743",
+		"to": "1746",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q1141485",
+		"name": "Treaty of Åbo",
+		"wiki": "Treaty_of_Åbo",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1743-08-07",
+		"parts": [
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q22947760",
+		"name": "Siege of Mosul",
+		"wiki": "Siege_of_Mosul_(1743)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1743-09-13",
+		"to": "1743-10-20",
+		"parts": [
+			"afsharid-iran",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4465891"
+		]
+	},
+	{
+		"wd": "Q677929",
+		"name": "Battle of Toulon",
+		"wiki": "Battle_of_Toulon_(1744)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1744-02-21",
+		"to": "1744-02-22",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4872675",
+		"name": "Battle of Villafranca",
+		"wiki": "Siege_of_Villafranca_(1744)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1744-04-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2280582",
+		"name": "Battle of Velletri",
+		"wiki": "Battle_of_Velletri",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1744-06-16",
+		"to": "1744-08-11",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-naples"
+		]
+	},
+	{
+		"wd": "Q233702",
+		"name": "Second Silesian War",
+		"wiki": "Second_Silesian_War",
+		"importance": 25,
+		"kind": "war",
+		"from": "1744-08-07",
+		"to": "1745-12-25",
+		"parts": [
+			"electorate-of-saxony",
+			"habsburg-monarchy",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q4104094",
+		"name": "Treaty of Warsaw",
+		"wiki": "Treaty_of_Warsaw_(1745)",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1745-01-08",
+		"parts": [
+			"dutch-republic",
+			"habsburg-monarchy",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q571556",
+		"name": "Treaty of Füssen",
+		"wiki": "Treaty_of_Füssen",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1745-04-22",
+		"parts": [
+			"archduchy-of-austria",
+			"electorate-of-bavaria"
+		]
+	},
+	{
+		"wd": "Q16677044",
+		"name": "Siege of Tournai",
+		"wiki": "Siege_of_Tournai_(1745)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1745-04-25",
+		"to": "1745-06-19",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q569953",
+		"name": "Battle of Fontenoy",
+		"wiki": "Battle_of_Fontenoy",
+		"importance": 32,
+		"kind": "battle",
+		"from": "1745-05-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1049945",
+		"name": "Jacobite rising of 1745",
+		"wiki": "Jacobite_rising_of_1745",
+		"importance": 26,
+		"kind": "war",
+		"from": "1745",
+		"to": "1746",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2889310",
+		"name": "Battle of Melle",
+		"wiki": "Battle_of_Melle",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1745-07-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q18356954",
+		"name": "Battle of Kars",
+		"wiki": "Battle_of_Kars_(1745)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1745-08-09",
+		"to": "1745-08-19",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4465891"
+		]
+	},
+	{
+		"wd": "Q22947522",
+		"name": "Battle of Mosul",
+		"wiki": "Battle_of_Mosul_(1745)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1745-08",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4465891"
+		]
+	},
+	{
+		"wd": "Q546317",
+		"name": "Battle of Prestonpans",
+		"wiki": "Battle_of_Prestonpans",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1745-09-21",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q700716",
+		"name": "Treaty of Dresden",
+		"wiki": "Treaty_of_Dresden",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1745-12-25",
+		"parts": [
+			"austria",
+			"electorate-of-saxony",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q1417580",
+		"name": "Battle of Falkirk Muir",
+		"wiki": "Battle_of_Falkirk_Muir",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1746-01-28",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1924575",
+		"name": "Siege of Brussels",
+		"wiki": "Siege_of_Brussels",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1746-01-29",
+		"to": "1746-02-22",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q651919",
+		"name": "Battle of Culloden",
+		"wiki": "Battle_of_Culloden",
+		"importance": 41,
+		"kind": "battle",
+		"from": "1746-04-27",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q976827",
+		"name": "Carnatic Wars",
+		"wiki": "Carnatic_wars",
+		"importance": 33,
+		"kind": "war",
+		"from": "1746",
+		"to": "1763",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q1362162",
+		"name": "First Carnatic War",
+		"wiki": "First_Carnatic_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "1746",
+		"to": "1748",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q976827"
+		]
+	},
+	{
+		"wd": "Q2889560",
+		"name": "Action of 6 July 1746",
+		"wiki": "Action_of_6_July_1746",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1746-07-06",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q3625481",
+		"name": "Siege of Genoa",
+		"wiki": "Siege_of_Genoa_(1747)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1747-04",
+		"to": "1747-06",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"kingdom-of-sardinia",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q695673",
+		"name": "First Battle of Cape Finisterre",
+		"wiki": "First_Battle_of_Cape_Finisterre_(1747)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1747-05-14",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q6644998",
+		"name": "list of wars involving Saudi Arabia",
+		"wiki": "List_of_wars_involving_Saudi_Arabia",
+		"importance": 7,
+		"kind": "war",
+		"from": "1747",
+		"parts": [
+			"saudi-arabia"
+		]
+	},
+	{
+		"wd": "Q696699",
+		"name": "Battle of Lauffeld",
+		"wiki": "Battle_of_Lauffeld",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1747-07-02",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2713453",
+		"name": "Voyage of the Glorioso",
+		"wiki": "Voyage_of_the_Glorioso",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1747-07-25",
+		"to": "1747-10-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q233430",
+		"name": "Second Battle of Cape Finisterre",
+		"wiki": "Second_Battle_of_Cape_Finisterre",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1747-10-25",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1136414",
+		"name": "Battle of Havana",
+		"wiki": "Battle_of_Havana_(1748)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1748-10-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q54434"
+		]
+	},
+	{
+		"wd": "Q156086",
+		"name": "Treaty of Aix-la-Chapelle",
+		"wiki": "Treaty_of_Aix-la-Chapelle_(1748)",
+		"importance": 45,
+		"kind": "treaty",
+		"from": "1748-10-18",
+		"parts": [
+			"austria",
+			"british-empire",
+			"duchy-of-modena-and-reggio",
+			"kingdom-of-france",
+			"kingdom-of-sardinia",
+			"netherlands",
+			"republic-of-genoa",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q3118940",
+		"name": "Father Le Loutre's War",
+		"wiki": "Conflicts_in_Nova_Scotia,_1749–1755",
+		"importance": 10,
+		"kind": "war",
+		"from": "1749",
+		"to": "1755",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1422396",
+		"name": "Treaty of Madrid",
+		"wiki": "Treaty_of_Madrid_(13_January_1750)",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1750-01-13",
+		"parts": [
+			"portuguese-empire",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q16377676",
+		"name": "Battle of Kirkhbulakh",
+		"wiki": "Battle_of_Kirkhbulakh",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1751-07-28",
+		"parts": [
+			"kingdom-of-kakheti",
+			"kingdom-of-kartli"
+		]
+	},
+	{
+		"wd": "Q154697",
+		"name": "French and Indian War",
+		"wiki": "French_and_Indian_War",
+		"importance": 56,
+		"kind": "war",
+		"from": "1754-05-28",
+		"to": "1763-10-07",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q695485",
+		"name": "Battle of Jumonville Glen",
+		"wiki": "Battle_of_Jumonville_Glen",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1754-05-28",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697"
+		]
+	},
+	{
+		"wd": "Q2427419",
+		"name": "Guaraní War",
+		"wiki": "Guaraní_War",
+		"importance": 18,
+		"kind": "war",
+		"from": "1754",
+		"to": "1756-02",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q2449358",
+		"name": "Battle of Fort Necessity",
+		"wiki": "Battle_of_Fort_Necessity",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1754-07-03",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697"
+		]
+	},
+	{
+		"wd": "Q4677389",
+		"name": "Action of 8 June 1755",
+		"wiki": "Action_of_8_June_1755",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1755-06-08",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697"
+		]
+	},
+	{
+		"wd": "Q2346041",
+		"name": "Battle of Fort Beauséjour",
+		"wiki": "Battle_of_Fort_Beauséjour",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1755-06-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q524828",
+		"name": "Battle of the Monongahela",
+		"wiki": "Battle_of_the_Monongahela",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1755-07-09",
+		"parts": [
+			"kingdom-of-great-britain",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q579971",
+		"name": "Battle of Lake George",
+		"wiki": "Battle_of_Lake_George",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1755-09-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q544653",
+		"name": "Treaty of Westminster",
+		"wiki": "Treaty_of_Westminster_(1756)",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1756-01-16",
+		"parts": [
+			"kingdom-of-great-britain",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q2888540",
+		"name": "Battle of Fort Bull",
+		"wiki": "Battle_of_Fort_Bull",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1756-03-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3756324",
+		"name": "Siege of Fort St Philip",
+		"wiki": "Siege_of_Fort_St_Philip_(1756)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1756-04-20",
+		"to": "1756-06-29",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q375717",
+		"name": "Treaty of Versailles",
+		"wiki": "Treaty_of_Versailles_(1756)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1756-05-01",
+		"parts": [
+			"archduchy-of-austria",
+			"france"
+		]
+	},
+	{
+		"wd": "Q33143",
+		"name": "Seven Years' War",
+		"wiki": "Seven_Years'_War",
+		"importance": 98,
+		"kind": "war",
+		"from": "1756-05-17",
+		"to": "1763-02-15",
+		"parts": [
+			"electorate-of-bavaria",
+			"electorate-of-hanover",
+			"electorate-of-saxony",
+			"habsburg-monarchy",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-ireland",
+			"kingdom-of-portugal",
+			"kingdom-of-prussia",
+			"landgraviate-of-hesse-kassel",
+			"principality-of-brunswick-wolfenbuttel",
+			"schaumburg-lippe",
+			"spanish-empire",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q1196554",
+		"name": "Battle of Minorca",
+		"wiki": "Battle_of_Minorca_(1756)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1756-05-20",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2888583",
+		"name": "Battle of Fort Oswego",
+		"wiki": "Battle_of_Fort_Oswego",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1756-08-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q37467350",
+		"name": "Third Silesian War",
+		"wiki": "Third_Silesian_War",
+		"importance": 11,
+		"kind": "war",
+		"from": "1756-08-29",
+		"to": "1763-02-15",
+		"parts": [
+			"electorate-of-saxony",
+			"habsburg-monarchy",
+			"kingdom-of-france",
+			"kingdom-of-prussia"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q4873073",
+		"name": "Battle on Snowshoes",
+		"wiki": "Battle_on_Snowshoes_(1757)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1757-01-21",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697"
+		]
+	},
+	{
+		"wd": "Q211220",
+		"name": "Battle of Chandannagar",
+		"wiki": "Battle_of_Chandannagar",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1757-03-23",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q1639638",
+		"name": "Treaty of Versailles",
+		"wiki": "Treaty_of_Versailles_(1757)",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1757-05-01",
+		"parts": [
+			"archduchy-of-austria",
+			"france"
+		]
+	},
+	{
+		"wd": "Q203233",
+		"name": "Battle of Plassey",
+		"wiki": "Battle_of_Plassey",
+		"importance": 58,
+		"kind": "battle",
+		"from": "1757-06-23",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4872229",
+		"name": "Battle of Sabbath Day Point",
+		"wiki": "Battle_of_Sabbath_Day_Point",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1757-07-23",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697"
+		]
+	},
+	{
+		"wd": "Q677959",
+		"name": "Battle of Hastenbeck",
+		"wiki": "Battle_of_Hastenbeck",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1757-07-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2471586",
+		"name": "Pomeranian War",
+		"wiki": "Pomeranian_War",
+		"importance": 14,
+		"kind": "war",
+		"from": "1757-09-13",
+		"to": "1762-05-22",
+		"parts": [
+			"kingdom-of-prussia",
+			"sweden"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q20988268",
+		"name": "1757 Hajj caravan raid",
+		"wiki": "1757_Hajj_caravan_raid",
+		"importance": 6,
+		"kind": "war",
+		"from": "1757-09",
+		"to": "1757-10",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q3417631",
+		"name": "Raid on Rochefort",
+		"wiki": "Raid_on_Rochefort",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1757-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q322882",
+		"name": "1757 Berlin raid",
+		"wiki": "1757_raid_on_Berlin",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1757-10-16",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-prussia"
+		],
+		"partOf": [
+			"Q37467350"
+		]
+	},
+	{
+		"wd": "Q2888245",
+		"name": "Battle of Cap-Français",
+		"wiki": "Battle_of_Cap-Français",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1757-10-21",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q573972",
+		"name": "Battle of Rossbach",
+		"wiki": "Battle_of_Rossbach",
+		"importance": 31,
+		"kind": "battle",
+		"from": "1757-11-05",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"prussia"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q695312",
+		"name": "Battle of Breslau",
+		"wiki": "Battle_of_Breslau_(1757)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1757-11-22",
+		"parts": [
+			"archduchy-of-austria",
+			"kingdom-of-prussia"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q313435",
+		"name": "Battle of Leuthen",
+		"wiki": "Battle_of_Leuthen",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1757-12-05",
+		"parts": [
+			"habsburg-monarchy",
+			"kingdom-of-prussia"
+		],
+		"partOf": [
+			"Q33143",
+			"Q699849"
+		]
+	},
+	{
+		"wd": "Q4871427",
+		"name": "Battle of Khresili",
+		"wiki": "Battle_of_Khresili",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1757-12-14",
+		"parts": [
+			"kingdom-of-imereti",
+			"ottoman-empire",
+			"principality-of-guria",
+			"principality-of-mingrelia"
+		]
+	},
+	{
+		"wd": "Q2888252",
+		"name": "Battle of Cartagena",
+		"wiki": "Battle_of_Cartagena_(1758)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1758-02-28",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q4763659",
+		"name": "Anglo-Prussian Convention",
+		"wiki": "Anglo-Prussian_Convention",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1758-04-11",
+		"parts": [
+			"kingdom-of-great-britain",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q2606331",
+		"name": "Battle of Cuddalore",
+		"wiki": "Battle_of_Cuddalore_(1758)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1758-04-29",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3417630",
+		"name": "Raid on St Malo",
+		"wiki": "Raid_on_St_Malo",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1758-06-05",
+		"to": "1758-06-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2889775",
+		"name": "Battle of Rheinberg",
+		"wiki": "Battle_of_Rheinberg",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1758-06-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q663450",
+		"name": "Battle of Krefeld",
+		"wiki": "Battle_of_Krefeld",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1758-06-23",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3817778",
+		"name": "Anglo-Cherokee War",
+		"wiki": "Anglo-Cherokee_War",
+		"importance": 7,
+		"kind": "war",
+		"from": "1758",
+		"to": "1761",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q5037057",
+		"name": "Capture of Senegal",
+		"wiki": "British_capture_of_Senegal",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1758",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q697897",
+		"name": "Battle of Carillon",
+		"wiki": "Battle_of_Carillon",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1758-07-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2606313",
+		"name": "Battle of Negapatam",
+		"wiki": "Battle_of_Negapatam_(1758)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1758-08-03",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3417632",
+		"name": "Raid on Cherbourg",
+		"wiki": "Cherbourg_raid",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1758-08-07",
+		"to": "1758-08-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2888548",
+		"name": "Battle of Fort Frontenac",
+		"wiki": "Battle_of_Fort_Frontenac",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1758-08-26",
+		"to": "1758-08-28",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2889853",
+		"name": "Battle of Saint Cast",
+		"wiki": "Battle_of_Saint-Cast",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1758-09-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2391801",
+		"name": "Battle of Fort Duquesne",
+		"wiki": "Battle_of_Fort_Duquesne",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1758-09-13",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q427891",
+		"name": "Battle of Fort Ligonier",
+		"wiki": "Battle_of_Fort_Ligonier",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1758-10-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q656522",
+		"name": "Battle of Condore",
+		"wiki": "Battle_of_Condore",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1758-12-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3403823",
+		"name": "Capture of Gorée",
+		"wiki": "Capture_of_Gorée",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1758-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3153838",
+		"name": "Invasion of Martinique",
+		"wiki": "Invasion_of_Martinique_(1759)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1759-01-16",
+		"to": "1759-01-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3153837",
+		"name": "Invasion of Guadeloupe",
+		"wiki": "Invasion_of_Guadeloupe_(1759)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1759-01-22",
+		"to": "1759-05-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q571694",
+		"name": "Battle of Bergen",
+		"wiki": "Battle_of_Bergen_(1759)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1759-04-13",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q1537392",
+		"name": "Treaty of Versailles",
+		"wiki": "Treaty_of_Versailles_(1758)",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1759-05",
+		"parts": [
+			"archduchy-of-austria",
+			"france"
+		]
+	},
+	{
+		"wd": "Q7283750",
+		"name": "Raid on Le Havre",
+		"wiki": "Le_Havre_raid",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1759-07-03",
+		"to": "1759-07-05",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2888557",
+		"name": "Battle of Fort Niagara",
+		"wiki": "Battle_of_Fort_Niagara",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1759-07-06",
+		"to": "1759-07-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697",
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q328447",
+		"name": "Battle of La Belle-Famille",
+		"wiki": "Battle_of_La_Belle-Famille",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1759-07-24",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q154697",
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q663574",
+		"name": "Battle of Ticonderoga",
+		"wiki": "Battle_of_Ticonderoga_(1759)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1759-07-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2659387",
+		"name": "Battle of Beauport",
+		"wiki": "Battle_of_Beauport",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1759-07-31",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q683044",
+		"name": "Battle of Minden",
+		"wiki": "Battle_of_Minden",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1759-08-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q170400",
+		"name": "Battle of Kunersdorf",
+		"wiki": "Battle_of_Kunersdorf",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1759-08-12",
+		"parts": [
+			"archduchy-of-austria",
+			"prussia"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q464226",
+		"name": "Battle of Lagos",
+		"wiki": "Battle_of_Lagos",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1759-08-19",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2662144",
+		"name": "Battle of Pondicherry",
+		"wiki": "Battle_of_Pondicherry",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1759-09-10",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q311726",
+		"name": "Battle of the Plains of Abraham",
+		"wiki": "Battle_of_the_Plains_of_Abraham",
+		"importance": 31,
+		"kind": "battle",
+		"from": "1759-09-13",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q450318",
+		"name": "Battle of Quiberon Bay",
+		"wiki": "Battle_of_Quiberon_Bay",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1759-11-20",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q211219",
+		"name": "Battle of Chinsurah",
+		"wiki": "Battle_of_Chinsurah",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1759-11-24",
+		"to": "1759-11-25",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q658845",
+		"name": "Battle of Wandiwash",
+		"wiki": "Battle_of_Wandiwash",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1760-01-22",
+		"parts": [
+			"kingdom-of-great-britain",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q4870662",
+		"name": "Battle of Carrickfergus",
+		"wiki": "Battle_of_Carrickfergus_(1760)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1760-02-21",
+		"to": "1760-02-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q689183",
+		"name": "Battle of Sainte-Foy",
+		"wiki": "Battle_of_Sainte-Foy",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1760-04-28",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q315310",
+		"name": "Battle of Restigouche",
+		"wiki": "Battle_of_Restigouche",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1760-07-08",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q4870790",
+		"name": "Battle of Corbach",
+		"wiki": "Battle_of_Corbach",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1760-07-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q561824",
+		"name": "Battle of Emsdorf",
+		"wiki": "Battle_of_Emsdorf",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1760-07-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q506909",
+		"name": "Battle of Warburg",
+		"wiki": "Battle_of_Warburg",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1760-07-31",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2890697",
+		"name": "Battle of the Thousand Islands",
+		"wiki": "Battle_of_the_Thousand_Islands",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1760-08-24",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3073029",
+		"name": "Siege of Pondicherry",
+		"wiki": "Siege_of_Pondicherry_(1760)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1760-09-04",
+		"to": "1761-01-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q573963",
+		"name": "Battle of Kloster Kampen",
+		"wiki": "Battle_of_Kloster_Kampen",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1760-10-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q74119",
+		"name": "Battle of Langensalza",
+		"wiki": "Battle_of_Langensalza_(1761)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1761-02-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q3403807",
+		"name": "Capture of Belle Île",
+		"wiki": "Capture_of_Belle_Île",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1761-04-07",
+		"to": "1761-06-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q74009",
+		"name": "Invasion of Dominica",
+		"wiki": "Invasion_of_Dominica_(1761)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1761-06",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q689007",
+		"name": "Battle of Villinghausen",
+		"wiki": "Battle_of_Villinghausen",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1761-07-15",
+		"to": "1761-07-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q19871866",
+		"name": "Battle of Cape Finisterre",
+		"wiki": "Battle_of_Cape_Finisterre_(1761)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1761-08-13",
+		"to": "1761-08-14",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q63431",
+		"name": "Invasion of Martinique",
+		"wiki": "Invasion_of_Martinique_(1762)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1762-01-05",
+		"to": "1762-02-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q7573405",
+		"name": "Spanish invasion of Portugal",
+		"wiki": "Spanish_invasion_of_Portugal_(1762)",
+		"importance": 8,
+		"kind": "war",
+		"from": "1762-05-05",
+		"to": "1762-11-24",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q431001"
+		]
+	},
+	{
+		"wd": "Q562277",
+		"name": "Battle of Havana",
+		"wiki": "Siege_of_Havana",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1762-06-06",
+		"to": "1762-08-13",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q616846"
+		]
+	},
+	{
+		"wd": "Q644004",
+		"name": "Battle of Wilhelmsthal",
+		"wiki": "Battle_of_Wilhelmsthal",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1762-06-24",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q616846",
+		"name": "Anglo-Spanish War",
+		"wiki": "Anglo-Spanish_War_(1762–1763)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1762",
+		"to": "1763",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q431001",
+		"name": "Spanish–Portuguese War of 1762–1763",
+		"wiki": "Fantastic_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "1762",
+		"to": "1763",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2890281",
+		"name": "Battle of Valencia de Alcántara",
+		"wiki": "Battle_of_Valencia_de_Alcántara",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1762-08-27",
+		"parts": [
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q74391",
+		"name": "Battle of Nauheim",
+		"wiki": "Battle_of_Nauheim",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1762-08-30",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q251184",
+		"name": "Battle of Signal Hill",
+		"wiki": "Battle_of_Signal_Hill",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1762-09-15",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2617813",
+		"name": "Battle of Manila",
+		"wiki": "Battle_of_Manila_(1762)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1762-09-24",
+		"to": "1762-10-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q616846"
+		]
+	},
+	{
+		"wd": "Q335174",
+		"name": "Battle of Vila Velha",
+		"wiki": "Battle_of_Vila_Velha",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1762-10-05",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q33143"
+		]
+	},
+	{
+		"wd": "Q2628377",
+		"name": "Treaty of Fontainebleau",
+		"wiki": "Treaty_of_Fontainebleau_(1762)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1762-11-03",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q156211",
+		"name": "Treaty of Paris (1763)",
+		"wiki": "Treaty_of_Paris_(1763)",
+		"importance": 48,
+		"kind": "treaty",
+		"from": "1763-02-10",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-portugal",
+			"portugal",
+			"spain",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q698686",
+		"name": "Treaty of Hubertusburg",
+		"wiki": "Treaty_of_Hubertusburg",
+		"importance": 31,
+		"kind": "treaty",
+		"from": "1763-02-15",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-prussia",
+			"kingdom-of-saxony"
+		]
+	},
+	{
+		"wd": "Q382116",
+		"name": "Caucasian War",
+		"wiki": "Caucasian_War",
+		"importance": 52,
+		"kind": "war",
+		"from": "1763",
+		"to": "1864-06-02",
+		"parts": [
+			"caucasian-imamate",
+			"principality-of-guria",
+			"principality-of-mingrelia",
+			"principality-of-svaneti"
+		]
+	},
+	{
+		"wd": "Q179077",
+		"name": "Pontiac's War",
+		"wiki": "Pontiac's_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "1763",
+		"to": "1765",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2355467",
+		"name": "Battle of Buxar",
+		"wiki": "Battle_of_Buxar",
+		"importance": 35,
+		"kind": "battle",
+		"from": "1764-11-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q123070",
+		"name": "Sixth Russo-Turkish War",
+		"wiki": "Russo-Turkish_War_(1768–1774)",
+		"importance": 46,
+		"kind": "war",
+		"from": "1768",
+		"to": "1774",
+		"parts": [
+			"kingdom-of-imereti",
+			"kingdom-of-kartli-kakheti",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2888176",
+		"name": "Battle of Borgo",
+		"wiki": "Battle_of_Borgo",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1768-10-08",
+		"to": "1768-10-10",
+		"parts": [
+			"corsican-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q246501",
+		"name": "Treaty of Fort Stanwix",
+		"wiki": "Treaty_of_Fort_Stanwix_(1768)",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1768-11-05",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2342985",
+		"name": "Battle of Ponte Novu",
+		"wiki": "Battle_of_Ponte_Novu",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1769-05-08",
+		"to": "1769-05-09",
+		"parts": [
+			"corsican-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q5452603",
+		"name": "First Carib War",
+		"wiki": "First_Carib_War",
+		"importance": 5,
+		"kind": "war",
+		"from": "1769",
+		"to": "1773",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2887900",
+		"name": "Battle of Aspindza",
+		"wiki": "Battle_of_Aspindza",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1770-04-20",
+		"parts": [
+			"kingdom-of-kartli-kakheti",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q4677333",
+		"name": "Battle of Nauplia",
+		"wiki": "Battle_of_Nauplia_(1770)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1770-05-27",
+		"to": "1770-05-28",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q4872696",
+		"name": "Battle of Vromopigada",
+		"wiki": "Battle_of_Vromopigada",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1770",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2456110",
+		"name": "Battle of Larga",
+		"wiki": "Battle_of_Larga",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1770-07-07",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1620408",
+		"name": "Battle of Chesma",
+		"wiki": "Battle_of_Chesma",
+		"importance": 32,
+		"kind": "battle",
+		"from": "1770-07-16",
+		"to": "1770-07-18",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q700218",
+		"name": "Battle of Kagul",
+		"wiki": "Battle_of_Kagul",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1770-08-01",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2040773",
+		"name": "Action of 6 November 1772",
+		"wiki": "Battle_of_Patras_(1772)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1772-11-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q1985387",
+		"name": "Battle of Kozludzha",
+		"wiki": "Battle_of_Kozludzha",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1774-06-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q4303326",
+		"name": "Action of 20 June 1774",
+		"wiki": "Battle_of_Kerch_Strait_(1774)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1774",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123070"
+		]
+	},
+	{
+		"wd": "Q123227",
+		"name": "Treaty of Küçük Kaynarca",
+		"wiki": "Treaty_of_Küçük_Kaynarca",
+		"importance": 48,
+		"kind": "treaty",
+		"from": "1774-07-21",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q40949",
+		"name": "American Revolutionary War",
+		"wiki": "American_Revolutionary_War",
+		"importance": 115,
+		"kind": "war",
+		"from": "1775-04-19",
+		"to": "1783-09-03",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q778010",
+		"name": "Battles of Lexington and Concord",
+		"wiki": "Battles_of_Lexington_and_Concord",
+		"importance": 39,
+		"kind": "battle",
+		"from": "1775-04-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1546173",
+		"name": "Capture of Fort Ticonderoga",
+		"wiki": "Capture_of_Fort_Ticonderoga",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1775-05-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4204344",
+		"name": "Battle of Chelsea Creek",
+		"wiki": "Battle_of_Chelsea_Creek",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1775-05-28",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q952774",
+		"name": "Invasion of Quebec (1775)",
+		"wiki": "Invasion_of_Quebec_(1775)",
+		"importance": 19,
+		"kind": "war",
+		"from": "1775-06",
+		"to": "1776-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q334029",
+		"name": "Battle of Bunker Hill",
+		"wiki": "Battle_of_Bunker_Hill",
+		"importance": 38,
+		"kind": "battle",
+		"from": "1775-06-17",
+		"parts": [
+			"kingdom-of-great-britain",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1362209",
+		"name": "First Anglo-Maratha War",
+		"wiki": "First_Anglo-Maratha_War",
+		"importance": 29,
+		"kind": "war",
+		"from": "1775",
+		"to": "1782",
+		"parts": [
+			"british-empire"
+		]
+	},
+	{
+		"wd": "Q32198",
+		"name": "Battle of Gloucester",
+		"wiki": "Battle_of_Gloucester_(1775)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1775",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2425434",
+		"name": "Battle of Longue-Pointe",
+		"wiki": "Battle_of_Longue-Pointe",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1775-09-25",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4871413",
+		"name": "Battle of Kemp's Landing",
+		"wiki": "Battle_of_Kemp's_Landing",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1775-11-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q906018",
+		"name": "Battle of Great Bridge",
+		"wiki": "Battle_of_Great_Bridge",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1775-12-09",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1840117",
+		"name": "Battle of Quebec",
+		"wiki": "Battle_of_Quebec_(1775)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1775-12-31",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4204142",
+		"name": "Spanish–Portuguese War of 1776-1777",
+		"wiki": "Spanish–Portuguese_War_(1776–1777)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1776-02",
+		"to": "1777-02-24",
+		"parts": [
+			"portuguese-empire",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q1518787",
+		"name": "Battle of Moore's Creek Bridge",
+		"wiki": "Battle_of_Moore's_Creek_Bridge",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1776-02-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2113284",
+		"name": "Battle of the Rice Boats",
+		"wiki": "Battle_of_the_Rice_Boats",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1776-03-02",
+		"to": "1776-03-03",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4392087",
+		"name": "Battle of Saint-Pierre",
+		"wiki": "Battle_of_Saint-Pierre",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1776-03-25",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q731564",
+		"name": "Battle of Block Island",
+		"wiki": "Battle_of_Block_Island",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1776-04-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1779439",
+		"name": "Battle of The Cedars",
+		"wiki": "Battle_of_the_Cedars",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1776-05-18",
+		"to": "1776-05-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q952774"
+		]
+	},
+	{
+		"wd": "Q1247957",
+		"name": "Battle of Trois-Rivières",
+		"wiki": "Battle_of_Trois-Rivières",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1776-06-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4071933",
+		"name": "Battle of Sullivan's Island",
+		"wiki": "Battle_of_Sullivan's_Island",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1776-06-28",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q862751",
+		"name": "Battle of Long Island",
+		"wiki": "Battle_of_Long_Island",
+		"importance": 34,
+		"kind": "battle",
+		"from": "1776-08-27",
+		"parts": [
+			"kingdom-of-great-britain",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q692137",
+		"name": "Landing at Kip's Bay",
+		"wiki": "Landing_at_Kip's_Bay",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1776-09-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q668595",
+		"name": "Battle of Harlem Heights",
+		"wiki": "Battle_of_Harlem_Heights",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1776-09-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q63313",
+		"name": "Battle of Pell's Point",
+		"wiki": "Battle_of_Pell's_Point",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1776-10-18",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q960723",
+		"name": "Battle of White Plains",
+		"wiki": "Battle_of_White_Plains",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1776-10-28",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q706755",
+		"name": "Battle of Fort Washington",
+		"wiki": "Battle_of_Fort_Washington",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1776-11-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4871284",
+		"name": "Battle of Iron Works Hill",
+		"wiki": "Battle_of_Iron_Works_Hill",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1776-12-22",
+		"to": "1776-12-23",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q233417",
+		"name": "Battle of the Assunpink Creek",
+		"wiki": "Battle_of_the_Assunpink_Creek",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1777-01-02",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q3271228",
+		"name": "Battle of Bound Brook",
+		"wiki": "Battle_of_Bound_Brook",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1777-04-13",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4872181",
+		"name": "Battle of Ridgefield",
+		"wiki": "Battle_of_Ridgefield",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1777-04-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q126876",
+		"name": "Saratoga campaign",
+		"wiki": "Saratoga_campaign",
+		"importance": 21,
+		"kind": "war",
+		"from": "1777-06-14",
+		"to": "1777-10-17",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2889989",
+		"name": "Battle of Short Hills",
+		"wiki": "Battle_of_Short_Hills",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1777-06-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q922790",
+		"name": "Battle of Hubbardton",
+		"wiki": "Battle_of_Hubbardton",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1777-07-07",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1238033",
+		"name": "Battle of Fort Anne",
+		"wiki": "Battle_of_Fort_Anne",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1777-07-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1375813",
+		"name": "Battle of Oriskany",
+		"wiki": "Battle_of_Oriskany",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1777-08-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1754313",
+		"name": "Battle of Bennington",
+		"wiki": "Battle_of_Bennington",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1777-08-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2112104",
+		"name": "Battle of Staten Island",
+		"wiki": "Battle_of_Staten_Island",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1777-08-22",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4870787",
+		"name": "Battle of Cooch's Bridge",
+		"wiki": "Battle_of_Cooch's_Bridge",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1777-09-03",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q301487",
+		"name": "Battle of Brandywine",
+		"wiki": "Battle_of_Brandywine",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1777-09-11",
+		"parts": [
+			"kingdom-of-great-britain",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4871984",
+		"name": "Battle of Paoli",
+		"wiki": "Battle_of_Paoli",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1777-09-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q580765",
+		"name": "First Treaty of San Ildefonso",
+		"wiki": "First_Treaty_of_San_Ildefonso",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1777-10-01",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q523857",
+		"name": "Battle of Germantown",
+		"wiki": "Battle_of_Germantown",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1777-10-04",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2237194",
+		"name": "Battle of Forts Clinton and Montgomery",
+		"wiki": "Battle_of_Forts_Clinton_and_Montgomery",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1777-10-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2889754",
+		"name": "Battle of Red Bank",
+		"wiki": "Battle_of_Red_Bank",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1777-10-22",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2890385",
+		"name": "Battle of White Marsh",
+		"wiki": "Battle_of_White_Marsh",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1777-12-05",
+		"to": "1777-12-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1923018",
+		"name": "Treaty of El Pardo",
+		"wiki": "Treaty_of_El_Pardo_(1778)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1778-03-11",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q2888104",
+		"name": "Battle of Barren Hill",
+		"wiki": "Battle_of_Barren_Hill",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1778-05-20",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q6921294",
+		"name": "Mount Hope Bay raids",
+		"wiki": "Mount_Hope_Bay_raids",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1778-05-25",
+		"to": "1778-05-30",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q3651696",
+		"name": "Anglo-French War of 1778–1783",
+		"wiki": "Anglo-French_War_(1778–1783)",
+		"importance": 13,
+		"kind": "war",
+		"from": "1778-06",
+		"to": "1783-09",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1638488",
+		"name": "Battle of Monmouth",
+		"wiki": "Battle_of_Monmouth",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1778-06-28",
+		"parts": [
+			"kingdom-of-great-britain",
+			"landgraviate-of-hesse-kassel"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q19600366",
+		"name": "Battle of Ghartiskari",
+		"wiki": "Battle_of_Ghartiskari",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1778",
+		"parts": [
+			"kingdom-of-kartli-kakheti"
+		]
+	},
+	{
+		"wd": "Q1343040",
+		"name": "Battle of Ushant",
+		"wiki": "Battle_of_Ushant_(1778)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1778-07-27",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696"
+		]
+	},
+	{
+		"wd": "Q2575889",
+		"name": "Battle of Rhode Island",
+		"wiki": "Battle_of_Rhode_Island",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1778-08-29",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2890526",
+		"name": "Invasion of Dominica",
+		"wiki": "Invasion_of_Dominica_(1778)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1778-09-07",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q5092505",
+		"name": "Cherry Valley massacre",
+		"wiki": "Cherry_Valley_massacre",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1778-11-11",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2671443",
+		"name": "Battle of St. Lucia",
+		"wiki": "Battle_of_St._Lucia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1778-12-15",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1949707",
+		"name": "Battle of Beaufort",
+		"wiki": "Battle_of_Beaufort",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1779-02-03",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4583774",
+		"name": "Battle of Kettle Creek",
+		"wiki": "Battle_of_Kettle_Creek",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1779-02-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q7836974",
+		"name": "Treaty of Aynalıkavak",
+		"wiki": "Treaty_of_Aynalıkavak",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "1779-03-21",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q681391",
+		"name": "Treaty of Teschen",
+		"wiki": "Treaty_of_Teschen",
+		"importance": 22,
+		"kind": "treaty",
+		"from": "1779-05-13",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q26809259",
+		"name": "Anglo-Spanish War",
+		"wiki": "Spain_and_the_American_Revolutionary_War",
+		"importance": 10,
+		"kind": "war",
+		"from": "1779-06",
+		"to": "1783-09",
+		"parts": [
+			"british-empire",
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q5037055",
+		"name": "Capture of Saint Vincent",
+		"wiki": "Capture_of_Saint_Vincent",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1779-06-16",
+		"to": "1779-06-18",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696"
+		]
+	},
+	{
+		"wd": "Q1426614",
+		"name": "Sullivan Expedition",
+		"wiki": "Sullivan_Expedition",
+		"importance": 11,
+		"kind": "war",
+		"from": "1779-06-18",
+		"to": "1779-10-03",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q815145",
+		"name": "Great Siege of Gibraltar",
+		"wiki": "Great_Siege_of_Gibraltar",
+		"importance": 18,
+		"kind": "siege",
+		"from": "1779-06-24",
+		"to": "1783-02-07",
+		"parts": [
+			"electorate-of-hanover",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2984945",
+		"name": "Battle of Martinique",
+		"wiki": "Battle_of_Martinique_(1779)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1779",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q3403859",
+		"name": "Capture of Grenada",
+		"wiki": "Capture_of_Grenada_(1779)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1779-07-02",
+		"to": "1779-07-04",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1970159",
+		"name": "Battle of Grenada",
+		"wiki": "Battle_of_Grenada",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1779-07-06",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q111648",
+		"name": "Battle of Stony Point",
+		"wiki": "Battle_of_Stony_Point",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1779-07-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4871999",
+		"name": "Battle of Paulus Hook",
+		"wiki": "Battle_of_Paulus_Hook",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1779-08-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q528183",
+		"name": "Battle of Newtown",
+		"wiki": "Battle_of_Newtown",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1779-08-29",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q3097919",
+		"name": "Capture of Fort Bute",
+		"wiki": "Capture_of_Fort_Bute",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1779-09-07",
+		"parts": [
+			"kingdom-of-great-britain",
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4204624",
+		"name": "Battle of Lake Pontchartrain",
+		"wiki": "Battle_of_Lake_Pontchartrain",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1779-09-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2888231",
+		"name": "Battle of Baton Rouge",
+		"wiki": "Battle_of_Baton_Rouge_(1779)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1779-09-20",
+		"to": "1779-09-21",
+		"parts": [
+			"kingdom-of-great-britain",
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2888502",
+		"name": "Battle of Flamborough Head",
+		"wiki": "Battle_of_Flamborough_Head",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1779-09-23",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4202297",
+		"name": "Affair of Fielding and Bylandt",
+		"wiki": "Affair_of_Fielding_and_Bylandt",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1779-12-31",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4090282",
+		"name": "Action of 8 January 1780",
+		"wiki": "Action_of_8_January_1780",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1780-01-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q178912",
+		"name": "Battle of Cape St. Vincent",
+		"wiki": "Battle_of_Cape_St._Vincent_(1780)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1780-01-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26809259"
+		]
+	},
+	{
+		"wd": "Q2583204",
+		"name": "Battle of Martinique",
+		"wiki": "Battle_of_Martinique_(1780)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1780-04-17",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2729621",
+		"name": "Battle of St. Louis",
+		"wiki": "Battle_of_St._Louis",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1780-05-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1811438",
+		"name": "Battle of Waxhaws",
+		"wiki": "Battle_of_Waxhaws",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1780-05-29",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4872426",
+		"name": "Battle of Springfield",
+		"wiki": "Battle_of_Springfield",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1780-06-23",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q233663",
+		"name": "Second Anglo-Mysore War",
+		"wiki": "Second_Anglo-Mysore_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "1780",
+		"to": "1784",
+		"parts": [
+			"dutch-republic",
+			"electorate-of-hanover",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2574010",
+		"name": "Action of 9 August 1780",
+		"wiki": "Action_of_9_August_1780",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1780-08-09",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1539513",
+		"name": "Battle of Camden",
+		"wiki": "Battle_of_Camden",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1780-08-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2501743",
+		"name": "Battle of Jersey",
+		"wiki": "Battle_of_Jersey",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1781-01-06",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696"
+		]
+	},
+	{
+		"wd": "Q3355796",
+		"name": "Battle of Mobile",
+		"wiki": "Battle_at_The_Village",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1781-01-07",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q425773",
+		"name": "Battle of Guilford Court House",
+		"wiki": "Battle_of_Guilford_Court_House",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1781-03-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2890866",
+		"name": "Battle of Cape Henry",
+		"wiki": "Battle_of_Cape_Henry",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1781-03-16",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2732287",
+		"name": "Battle of Porto Praya",
+		"wiki": "Battle_of_Porto_Praya",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1781-04-16",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696",
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4870497",
+		"name": "Battle of Blandford",
+		"wiki": "Battle_of_Blandford",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1781-04-25",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1780931",
+		"name": "Battle of Fort Royal",
+		"wiki": "Battle_of_Fort_Royal",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1781-04-30",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q536360",
+		"name": "Invasion of Tobago",
+		"wiki": "Invasion_of_Tobago",
+		"importance": 5,
+		"kind": "war",
+		"from": "1781-05-24",
+		"to": "1781-06-02",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696"
+		]
+	},
+	{
+		"wd": "Q4872089",
+		"name": "Battle of Porto Novo",
+		"wiki": "Battle_of_Porto_Novo",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1781-07-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q233663"
+		]
+	},
+	{
+		"wd": "Q2888688",
+		"name": "Battle of Green Spring",
+		"wiki": "Battle_of_Green_Spring",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1781-07-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1444121",
+		"name": "Action of 21 July 1781",
+		"wiki": "Action_of_21_July_1781",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1781-07-21",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1860316",
+		"name": "Battle of Dogger Bank",
+		"wiki": "Battle_of_Dogger_Bank_(1781)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1781-08-05",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2576215",
+		"name": "Invasion of Minorca",
+		"wiki": "Invasion_of_Minorca_(1781)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1781-08-19",
+		"to": "1782-02-05",
+		"parts": [
+			"electorate-of-hanover",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4872075",
+		"name": "Battle of Pollilur",
+		"wiki": "Battle_of_Pollilur_(1781)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1781-08-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q233663"
+		]
+	},
+	{
+		"wd": "Q1419459",
+		"name": "Battle of the Chesapeake",
+		"wiki": "Battle_of_the_Chesapeake",
+		"importance": 30,
+		"kind": "battle",
+		"from": "1781-09-05",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4871143",
+		"name": "Battle of Groton Heights",
+		"wiki": "Battle_of_Groton_Heights",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1781-09-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2888486",
+		"name": "Battle of Eutaw Springs",
+		"wiki": "Battle_of_Eutaw_Springs",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1781-09-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q459447",
+		"name": "Siege of Yorktown",
+		"wiki": "Siege_of_Yorktown",
+		"importance": 45,
+		"kind": "battle",
+		"from": "1781-09-28",
+		"to": "1781-10-19",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"landgraviate-of-hesse-kassel",
+			"principality-of-ansbach"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2578358",
+		"name": "Battle of Ushant",
+		"wiki": "Battle_of_Ushant_(1781)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1781-12-12",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q1431266",
+		"name": "Battle of Saint Kitts",
+		"wiki": "Battle_of_Saint_Kitts",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1782-01-25",
+		"to": "1782-01-26",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2601126",
+		"name": "Battle of Sadras",
+		"wiki": "Battle_of_Sadras",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1782-02-17",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4872193",
+		"name": "Battle of Roatán",
+		"wiki": "Battle_of_Roatán",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1782-03-16",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26809259"
+		]
+	},
+	{
+		"wd": "Q1850800",
+		"name": "Battle of the Saintes",
+		"wiki": "Battle_of_the_Saintes",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1782-04-09",
+		"to": "1782-04-12",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2601189",
+		"name": "Battle of Providien",
+		"wiki": "Battle_of_Providien",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1782-04-12",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4090287",
+		"name": "Battle of the Mona Passage",
+		"wiki": "Battle_of_the_Mona_Passage",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1782-04-19",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4090280",
+		"name": "Third Battle of Ushant",
+		"wiki": "Battle_of_Ushant_(1782)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1782-04-20",
+		"to": "1782-04-21",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2601178",
+		"name": "Battle of Negapatam",
+		"wiki": "Battle_of_Negapatam_(1782)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1782-07-06",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q3062432",
+		"name": "Hudson Bay expedition",
+		"wiki": "Hudson_Bay_expedition",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1782-08-08",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q325486",
+		"name": "Battle of Blue Licks",
+		"wiki": "Battle_of_Blue_Licks",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1782-08-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q849680"
+		]
+	},
+	{
+		"wd": "Q2601158",
+		"name": "Battle of Trincomalee",
+		"wiki": "Battle_of_Trincomalee",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1782-08-25",
+		"to": "1782-09-03",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696",
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q2984963",
+		"name": "Action of 18 October 1782",
+		"wiki": "Action_of_18_October_1782",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1782-10-18",
+		"to": "1782-10-19",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q3651696"
+		]
+	},
+	{
+		"wd": "Q1781080",
+		"name": "Battle of Cape Spartel",
+		"wiki": "Battle_of_Cape_Spartel",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1782-10-20",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q12976096",
+		"name": "Siege of Cuddalore",
+		"wiki": "Siege_of_Cuddalore",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1783-06-07",
+		"to": "1783-07-25",
+		"parts": [
+			"electorate-of-hanover",
+			"kingdom-of-france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q233663"
+		]
+	},
+	{
+		"wd": "Q1649183",
+		"name": "Battle of Cuddalore",
+		"wiki": "Battle_of_Cuddalore_(1783)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1783-06-20",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q40949"
+		]
+	},
+	{
+		"wd": "Q4940496",
+		"name": "Bombardment of Algiers",
+		"wiki": "Bombardment_of_Algiers_(1783)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1783-08-04",
+		"to": "1783-08-08",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q525997",
+		"name": "Treaty of Georgievsk",
+		"wiki": "Treaty_of_Georgievsk",
+		"importance": 33,
+		"kind": "treaty",
+		"from": "1783-08-04",
+		"parts": [
+			"kingdom-of-kartli-kakheti"
+		]
+	},
+	{
+		"wd": "Q217450",
+		"name": "Treaty of Paris (1783)",
+		"wiki": "Treaty_of_Paris_(1783)",
+		"importance": 60,
+		"kind": "treaty",
+		"from": "1783-09-03",
+		"parts": [
+			"british-empire",
+			"dutch-republic",
+			"kingdom-of-france",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q4940494",
+		"name": "Bombardment of Algiers",
+		"wiki": "Bombardment_of_Algiers_(1784)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1784-07-12",
+		"parts": [
+			"kingdom-of-naples",
+			"kingdom-of-portugal",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q28001553",
+		"name": "Venetian bombardments of the Beylik of Tunis",
+		"wiki": "Venetian_bombardments_of_the_Beylik_of_Tunis",
+		"importance": 6,
+		"kind": "war",
+		"from": "1784-10-05",
+		"to": "1788",
+		"parts": [
+			"beylik-of-tunis",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q122639374",
+		"name": "American-Algerian War",
+		"wiki": "American-Algerian_War",
+		"importance": 5,
+		"kind": "war",
+		"from": "1785",
+		"to": "1795",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q2656995",
+		"name": "Northwest Indian War",
+		"wiki": "Northwest_Indian_War",
+		"importance": 21,
+		"kind": "war",
+		"from": "1785",
+		"to": "1795",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2300843",
+		"name": "Treaty of Fontainebleau",
+		"wiki": "Treaty_of_Fontainebleau_(1785)",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1785-11-08",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q7837279",
+		"name": "Treaty of Versailles",
+		"wiki": "Treaty_of_Versailles_(1787)",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1787",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q123210",
+		"name": "Seventh Russo-Turkish War",
+		"wiki": "Russo-Turkish_War_(1787–1792)",
+		"importance": 38,
+		"kind": "war",
+		"from": "1787-08-24",
+		"to": "1792-01-09",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2109300",
+		"name": "Prussian invasion of Holland",
+		"wiki": "Prussian_invasion_of_Holland",
+		"importance": 9,
+		"kind": "war",
+		"from": "1787-09-13",
+		"to": "1787-10-10",
+		"parts": [
+			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q2914954",
+		"name": "Battle of Kinburn",
+		"wiki": "Battle_of_Kinburn_(1787)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1787-10-12",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q6542740",
+		"name": "Austro-Turkish War of 1788–1791",
+		"wiki": "Austro-Turkish_War_(1788–1791)",
+		"importance": 33,
+		"kind": "war",
+		"from": "1788-02",
+		"to": "1791-08-04",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q870196",
+		"name": "Russo-Swedish War of 1788–1790",
+		"wiki": "Russo-Swedish_War_(1788–1790)",
+		"importance": 32,
+		"kind": "war",
+		"from": "1788-06",
+		"to": "1790-08",
+		"parts": [
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q9173377",
+		"name": "Naval actions at the siege of Ochakov",
+		"wiki": "Naval_actions_at_the_Siege_of_Ochakov_(1788)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1788",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q2008820",
+		"name": "Battle of Fidonisi",
+		"wiki": "Battle_of_Fidonisi",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1788-07-14",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q2657874",
+		"name": "Battle of Hogland",
+		"wiki": "Battle_of_Hogland",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1788-07-17",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q870196"
+		]
+	},
+	{
+		"wd": "Q2309898",
+		"name": "Battle of Karánsebes",
+		"wiki": "Battle_of_Karánsebes",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1788-09-21",
+		"parts": [
+			"austrian-empire"
+		],
+		"partOf": [
+			"Q6542740"
+		]
+	},
+	{
+		"wd": "Q2096286",
+		"name": "Theater War",
+		"wiki": "Theatre_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "1788-09-24",
+		"to": "1789-07-09",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q870196"
+		]
+	},
+	{
+		"wd": "Q6539",
+		"name": "Storming of the Bastille",
+		"wiki": "Storming_of_the_Bastille",
+		"importance": 62,
+		"kind": "war",
+		"from": "1789-07-14",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1025134",
+		"name": "Battle of Focșani",
+		"wiki": "Battle_of_Focșani",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1789-08-01",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q2564536",
+		"name": "First Battle of Svensksund",
+		"wiki": "Battle_of_Svensksund_(1789)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1789-08-24",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q870196"
+		]
+	},
+	{
+		"wd": "Q7509870",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1789)",
+		"importance": 12,
+		"kind": "siege",
+		"from": "1789-09-15",
+		"to": "1789-10-08",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q6542740"
+		]
+	},
+	{
+		"wd": "Q2234632",
+		"name": "Battle of Rymnik",
+		"wiki": "Battle_of_Rymnik",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1789-09-22",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210",
+			"Q6542740"
+		]
+	},
+	{
+		"wd": "Q326676",
+		"name": "Polish–Prussian alliance",
+		"wiki": "Polish–Prussian_alliance",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1790-03-29",
+		"parts": [
+			"kingdom-of-prussia",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q12881604",
+		"name": "Battle of Andros",
+		"wiki": "Battle_of_Andros_(1790)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1790-05-18",
+		"parts": [
+			"ottoman-empire",
+			"regency-of-algiers"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q617350",
+		"name": "Third Anglo-Mysore War",
+		"wiki": "Third_Anglo-Mysore_War",
+		"importance": 21,
+		"kind": "war",
+		"from": "1790",
+		"to": "1792-03-18",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q72454",
+		"name": "Battle of Kerch Strait",
+		"wiki": "Battle_of_Kerch_Strait_(1790)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1790",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q2578430",
+		"name": "Battle of Svensksund",
+		"wiki": "Battle_of_Svensksund",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1790-07-09",
+		"to": "1790-07-10",
+		"parts": [
+			"sweden"
+		],
+		"partOf": [
+			"Q870196"
+		]
+	},
+	{
+		"wd": "Q4438427",
+		"name": "Battle of Tendra",
+		"wiki": "Battle_of_Tendra",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1790-09-08",
+		"to": "1790-09-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q2897258",
+		"name": "Battle of Măcin",
+		"wiki": "Battle_of_Măcin",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1791-07-10",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q697368",
+		"name": "Treaty of Sistova",
+		"wiki": "Treaty_of_Sistova",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1791-08-04",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q648223",
+		"name": "Battle of Cape Kaliakra",
+		"wiki": "Battle_of_Cape_Kaliakra",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1791-08-11",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q123210"
+		]
+	},
+	{
+		"wd": "Q122442",
+		"name": "Treaty of Jassy",
+		"wiki": "Treaty_of_Jassy",
+		"importance": 36,
+		"kind": "treaty",
+		"from": "1792-01-09",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q15053704",
+		"name": "Coalition Wars",
+		"wiki": "French_Revolutionary_and_Napoleonic_Wars",
+		"importance": 32,
+		"kind": "war",
+		"from": "1792-04-20",
+		"to": "1815-11-20",
+		"parts": [
+			"austrian-empire",
+			"first-french-empire",
+			"french-first-republic",
+			"holy-roman-empire",
+			"kingdom-of-great-britain",
+			"kingdom-of-prussia",
+			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q207318",
+		"name": "French Revolutionary Wars",
+		"wiki": "French_Revolutionary_Wars",
+		"importance": 58,
+		"kind": "war",
+		"from": "1792-04-20",
+		"to": "1802-03-25",
+		"parts": [
+			"denmark-norway",
+			"dutch-republic",
+			"french-first-republic",
+			"helvetic-republic",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"kingdom-of-naples",
+			"kingdom-of-portugal",
+			"kingdom-of-prussia",
+			"kingdom-of-sardinia",
+			"malta",
+			"ottoman-empire",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q1352215",
+		"name": "Polish–Russian War of 1792",
+		"wiki": "Polish–Russian_War_of_1792",
+		"importance": 26,
+		"kind": "war",
+		"from": "1792-05-18",
+		"to": "1792-07-27",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q9173384",
+		"name": "Battle of Opsa",
+		"wiki": "Battle_of_Opsa",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-05-26",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q9173579",
+		"name": "Battle of Stołpcami",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1792-06-10",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q4871742",
+		"name": "Battle of Mir",
+		"wiki": "Battle_of_Mir_(1792)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1792-06-11",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q5289222",
+		"name": "Battle of Boruszkowce",
+		"wiki": "Battle_of_Boruszkowce",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1792-06-14",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q2628049",
+		"name": "Battle of Zieleńce",
+		"wiki": "Battle_of_Zieleńce",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1792-06-18",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q140443",
+		"name": "Battle of Zelva",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-07-04",
+		"to": "1792-07-05",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q9173713",
+		"name": "Battle of Wojszki",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-07-14",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q2888467",
+		"name": "Battle of Dubienka",
+		"wiki": "Battle_of_Dubienka",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1792-07-18",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q9172826",
+		"name": "Battle of Brest (1792)",
+		"wiki": "Battle_of_Brest_(1792)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-07-23",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q9173129",
+		"name": "Battle of Krzemień",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-07-24",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q140439",
+		"name": "Battle of Markuszów",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1792-07-26",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q1352215"
+		]
+	},
+	{
+		"wd": "Q18219624",
+		"name": "Siege of Mainz",
+		"wiki": "Siege_of_Mainz_(1792)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1792-10-18",
+		"to": "1792-10-21",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2887849",
+		"name": "Battle of Anderlecht",
+		"wiki": "Battle_of_Anderlecht",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1792-11-13",
+		"parts": [
+			"french-first-republic",
+			"habsburg-monarchy"
+		]
+	},
+	{
+		"wd": "Q1283625",
+		"name": "French expedition to Sardinia",
+		"wiki": "French_expedition_to_Sardinia",
+		"importance": 10,
+		"kind": "war",
+		"from": "1792-12-21",
+		"to": "1793-05-25",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q27027120",
+		"name": "Siege of Breda",
+		"wiki": "Siege_of_Breda_(1793)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1793-02-21",
+		"to": "1793-02-27",
+		"parts": [
+			"dutch-republic",
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q8628",
+		"name": "War in the Vendée",
+		"wiki": "War_in_the_Vendée",
+		"importance": 54,
+		"kind": "war",
+		"from": "1793-03-03",
+		"to": "1796-07-16",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q324438",
+		"name": "War of the Pyrenees",
+		"wiki": "War_of_the_Pyrenees",
+		"importance": 16,
+		"kind": "war",
+		"from": "1793-03-07",
+		"to": "1795-07-22",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q558435",
+		"name": "Siege of Mainz",
+		"wiki": "Siege_of_Mainz_(1793)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1793-04-14",
+		"to": "1793-07-23",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4872152",
+		"name": "Battle of Raismes",
+		"wiki": "Battle_of_Raismes",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1793-05-08",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q63652",
+		"name": "Siege of Bellegarde",
+		"wiki": "Siege_of_Bellegarde_(1793)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1793-05-23",
+		"to": "1793-06-24",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q815228",
+		"name": "Siege of Toulon",
+		"wiki": "Siege_of_Toulon_(1793)",
+		"importance": 33,
+		"kind": "siege",
+		"from": "1793-08-29",
+		"to": "1793-12-19",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain",
+			"kingdom-of-naples",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q1054868",
+		"name": "Battle of Hondschoote",
+		"wiki": "Battle_of_Hondschoote",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1793-09-08",
+		"parts": [
+			"electorate-of-hanover",
+			"french-first-republic",
+			"kingdom-of-great-britain",
+			"landgraviate-of-hesse-kassel"
+		]
+	},
+	{
+		"wd": "Q3403821",
+		"name": "Capture of Fort-Dauphin",
+		"wiki": "Capture_of_Fort-Dauphin_(1794)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-01-28",
+		"to": "1794-01-29",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q2890743",
+		"name": "Battle of Boulou",
+		"wiki": "Second_Battle_of_Boulou",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1794-04-30",
+		"to": "1794-05-01",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q4555138",
+		"name": "Atlantic campaign of May 1794",
+		"wiki": "Atlantic_campaign_of_May_1794",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1794-05-02",
+		"to": "1794-06-01",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2890666",
+		"name": "Battle of Gonaïves",
+		"wiki": "Battle_of_Gonaïves",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-05-05",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q9173439",
+		"name": "Battle of Polanami",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-05-07",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q9651049",
+		"name": "Battle at Courtrai",
+		"wiki": "Battle_of_Courtrai_(1794)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-05-10",
+		"to": "1794-05-12",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q303998",
+		"name": "Battle of Tourcoing",
+		"wiki": "Battle_of_Tourcoing",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1794-05-18",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1083872",
+		"name": "Glorious First of June",
+		"wiki": "Glorious_First_of_June",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1794-06-01",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q1268596",
+		"name": "Siege of Kerman",
+		"wiki": "Siege_of_Kerman",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1794",
+		"parts": [
+			"zand-iran"
+		]
+	},
+	{
+		"wd": "Q2984742",
+		"name": "Battle of the Baztan Valley",
+		"wiki": "Battle_of_the_Baztan_Valley",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-07-24",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q9173542",
+		"name": "Battle of Saločiai (1794)",
+		"wiki": "Battle_of_Saločiai_(1794)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1794-07-29",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2889339",
+		"name": "Australian frontier wars",
+		"wiki": "Australian_frontier_wars",
+		"importance": 11,
+		"kind": "war",
+		"from": "1794-09-01",
+		"to": "1899",
+		"parts": [
+			"british-empire",
+			"united-kingdom-of-great-britain-and-ireland"
+		]
+	},
+	{
+		"wd": "Q4785855",
+		"name": "Battle of Boxtel",
+		"wiki": "Battle_of_Boxtel",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-09-14",
+		"to": "1794-09-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2888014",
+		"name": "Battle of Orbaizeta",
+		"wiki": "Battle_of_Orbaizeta",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1794-10-15",
+		"to": "1794-10-17",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q16209172",
+		"name": "Battle of the Black Mountain",
+		"wiki": "Battle_of_the_Black_Mountain",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1794-11-17",
+		"to": "1794-11-20",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q1568837",
+		"name": "Jay's Treaty",
+		"wiki": "Jay_Treaty",
+		"importance": 24,
+		"kind": "treaty",
+		"from": "1794-11-19",
+		"parts": [
+			"british-empire"
+		]
+	},
+	{
+		"wd": "Q3486014",
+		"name": "Siege of Roses",
+		"wiki": "Siege_of_Roses_(1794–1795)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1794-11-28",
+		"to": "1795-02-04",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q324438"
+		]
+	},
+	{
+		"wd": "Q338792",
+		"name": "Battle of Genoa",
+		"wiki": "Battle_of_Genoa_(1795)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1795-03-13",
+		"to": "1795-03-14",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain",
+			"kingdom-of-naples"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q4340192",
+		"name": "Cornwallis's Retreat",
+		"wiki": "Cornwallis's_Retreat",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1795-06-16",
+		"to": "1795-06-17",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q1028247",
+		"name": "Battle of Groix",
+		"wiki": "Battle_of_Groix",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1795-06-23",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q7443152",
+		"name": "Second Carib War",
+		"wiki": "Second_Carib_War",
+		"importance": 5,
+		"kind": "war",
+		"from": "1795",
+		"to": "1797",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q742187",
+		"name": "Battle of Hyères Islands",
+		"wiki": "Battle_of_the_Hyères_Islands",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1795-07-13",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain",
+			"kingdom-of-naples"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q1403189",
+		"name": "Peace of Basel",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1795-07-22",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q2615347",
+		"name": "Battle of Krtsanisi",
+		"wiki": "Battle_of_Krtsanisi",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1795-09-08",
+		"to": "1795-09-11",
+		"parts": [
+			"kingdom-of-imereti",
+			"kingdom-of-kartli-kakheti",
+			"qajar-iran"
+		]
+	},
+	{
+		"wd": "Q1728621",
+		"name": "Battle of Saldanha Bay",
+		"wiki": "Capitulation_of_Saldanha_Bay",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1796-08-17",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q15053704"
+		]
+	},
+	{
+		"wd": "Q4065191",
+		"name": "Anglo-Spanish War",
+		"wiki": "Anglo-Spanish_War_(1796–1808)",
+		"importance": 12,
+		"kind": "war",
+		"from": "1796-08-18",
+		"to": "1802-03-25",
+		"parts": [
+			"first-french-empire",
+			"french-first-republic",
+			"kingdom-of-great-britain",
+			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q15053704"
+		]
+	},
+	{
+		"wd": "Q1881990",
+		"name": "Second Treaty of San Ildefonso",
+		"wiki": "Second_Treaty_of_San_Ildefonso",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1796-08-19",
+		"parts": [
+			"french-first-republic",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q15262148",
+		"name": "Newfoundland expedition",
+		"wiki": "Newfoundland_expedition",
+		"importance": 6,
+		"kind": "war",
+		"from": "1796-08-28",
+		"to": "1796-09-05",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q3512730",
+		"name": "Battle of Krusi",
+		"wiki": "Battle_of_Krusi",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1796-10-03",
+		"parts": [
+			"prince-bishopric-of-montenegro"
+		]
+	},
+	{
+		"wd": "Q3636359",
+		"name": "Battle of Caldiero",
+		"wiki": "Battle_of_Caldiero_(1796)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1796-11-12",
+		"parts": [
+			"french-first-republic",
+			"habsburg-monarchy"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2113036",
+		"name": "Expédition d'Irlande",
+		"wiki": "French_expedition_to_Ireland_(1796)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1796-12-15",
+		"to": "1796-12-30",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q3061033",
+		"name": "Action of 13 January 1797",
+		"wiki": "Action_of_13_January_1797",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1797-01-13",
+		"to": "1797-01-16",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q4677314",
+		"name": "Action of 25 January 1797",
+		"wiki": "Action_of_25_January_1797",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1797-01-25",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q20011866",
+		"name": "Bali Strait Incident",
+		"wiki": "Bali_Strait_incident",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1797-01-28",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q373401",
+		"name": "Battle of Cape St. Vincent",
+		"wiki": "Battle_of_Cape_St._Vincent_(1797)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1797-02-14",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q4065191"
+		]
+	},
+	{
+		"wd": "Q2888504",
+		"name": "Battle of Fishguard",
+		"wiki": "Battle_of_Fishguard",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1797-02-22",
+		"to": "1797-02-24",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4871314",
+		"name": "Battle of Jean-Rabel",
+		"wiki": "Battle_of_Jean-Rabel",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1797-04-15",
+		"to": "1797-04-21",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q656046",
+		"name": "Battle of San Juan",
+		"wiki": "Battle_of_San_Juan_(1797)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1797-05-02",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2866987",
+		"name": "Assault on Cadiz",
+		"wiki": "Assault_on_Cádiz_(1797)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1797-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q577081",
+		"name": "Battle of Camperdown",
+		"wiki": "Battle_of_Camperdown",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1797-10-11",
+		"parts": [
+			"batavian-republic",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q206752",
+		"name": "Treaty of Campo Formio",
+		"wiki": "Treaty_of_Campo_Formio",
+		"importance": 51,
+		"kind": "treaty",
+		"from": "1797-10-18",
+		"parts": [
+			"french-first-republic",
+			"habsburg-monarchy"
+		]
+	},
+	{
+		"wd": "Q20050713",
+		"name": "Raid on Manila",
+		"wiki": "Raid_on_Manila",
+		"importance": 6,
+		"kind": "war",
+		"from": "1798-01",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q944941",
+		"name": "Irish Rebellion of 1798",
+		"wiki": "Irish_Rebellion_of_1798",
+		"importance": 34,
+		"kind": "war",
+		"from": "1798-05-24",
+		"to": "1798-09-24",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain",
+			"kingdom-of-ireland"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q3636589",
+		"name": "Battle of Prosperous",
+		"wiki": "Battle_of_Prosperous",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1798-05-24",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q944941"
+		]
+	},
+	{
+		"wd": "Q16630286",
+		"name": "French invasion of Malta",
+		"wiki": "French_invasion_of_Malta",
+		"importance": 8,
+		"kind": "war",
+		"from": "1798-06-10",
+		"to": "1798-06-12",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q26749",
+		"name": "War of the Second Coalition",
+		"wiki": "War_of_the_Second_Coalition",
+		"importance": 46,
+		"kind": "war",
+		"from": "1798-06-28",
+		"to": "1802-03-25",
+		"parts": [
+			"batavian-republic",
+			"cisalpine-republic",
+			"french-first-republic",
+			"grand-duchy-of-tuscany",
+			"helvetic-republic",
+			"holy-roman-empire",
+			"kingdom-of-naples",
+			"kingdom-of-portugal",
+			"ligurian-republic",
+			"ottoman-empire",
+			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q15053704"
+		]
+	},
+	{
+		"wd": "Q3403790",
+		"name": "Capture of Alexandria",
+		"wiki": "Capture_of_Alexandria_(1798)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1798-07-02",
+		"parts": [
+			"french-first-republic",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q655480",
+		"name": "Quasi-War",
+		"wiki": "Quasi-War",
+		"importance": 32,
+		"kind": "war",
+		"from": "1798-07-07",
+		"to": "1800-09-30",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2888305",
+		"name": "Battle of Shubra Khit",
+		"wiki": "Battle_of_Shubra_Khit",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1798-07-13",
+		"parts": [
+			"french-first-republic"
+		]
+	},
+	{
+		"wd": "Q4677263",
+		"name": "Action of 15 July 1798",
+		"wiki": "Action_of_15_July_1798",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1798-07-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q332543",
+		"name": "Battle of the Pyramids",
+		"wiki": "Battle_of_the_Pyramids",
+		"importance": 45,
+		"kind": "battle",
+		"from": "1798-07-21",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q243979",
+		"name": "Battle of the Nile",
+		"wiki": "Battle_of_the_Nile",
+		"importance": 47,
+		"kind": "battle",
+		"from": "1798-08-01",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2890055",
+		"name": "Battle of St. George's Caye",
+		"wiki": "Battle_of_St._George's_Caye",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1798-09-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q568387",
+		"name": "Peasants' War",
+		"wiki": "Peasants'_War_(1798)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1798-10-12",
+		"to": "1798-12-05",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q1134191",
+		"name": "Battle of Tory Island",
+		"wiki": "Battle_of_Tory_Island",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1798-10-12",
+		"parts": [
+			"france",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318",
+			"Q944941"
+		]
+	},
+	{
+		"wd": "Q3559235",
+		"name": "Battle of Nicopolis",
+		"wiki": "Battle_of_Nicopolis_(1798)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1798-10-23",
+		"parts": [
+			"french-first-republic"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q4120811",
+		"name": "Siege of Corfu",
+		"wiki": "Siege_of_Corfu_(1798–1799)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1798-11-04",
+		"to": "1799-03-03",
+		"parts": [
+			"french-first-republic",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q5037035",
+		"name": "Capture of Minorca",
+		"wiki": "Capture_of_Minorca_(1798)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1798-11-07",
+		"to": "1798-11-15",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q4065191"
+		]
+	},
+	{
+		"wd": "Q20870400",
+		"name": "Macau Incident",
+		"wiki": "Macau_Incident_(1799)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1799-01-27",
+		"parts": [
+			"french-first-republic",
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q2984928",
+		"name": "USS Constellation vs L'Insurgente",
+		"wiki": "USS_Constellation_vs_L'Insurgente",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1799-02-09",
+		"parts": [
+			"france"
+		],
+		"partOf": [
+			"Q655480"
+		]
+	},
+	{
+		"wd": "Q122890272",
+		"name": "Italian and Swiss expedition",
+		"wiki": "Italian_and_Swiss_expedition_of_1799",
+		"importance": 5,
+		"kind": "war",
+		"from": "1799-03",
+		"to": "1799-12",
+		"parts": [
+			"french-first-republic",
+			"habsburg-monarchy",
+			"helvetic-republic"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q18194756",
+		"name": "Suvorov's Italian campaign",
+		"importance": 7,
+		"kind": "war",
+		"from": "1799-04-15",
+		"to": "1799-09-11",
+		"parts": [
+			"cisalpine-republic",
+			"french-first-republic",
+			"habsburg-monarchy",
+			"ligurian-republic"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q3485946",
+		"name": "Siege of Mantua",
+		"wiki": "Siege_of_Mantua_(1799)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1799-04",
+		"to": "1799-07",
+		"parts": [
+			"france"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q2420811",
+		"name": "Battle of Mount Tabor",
+		"wiki": "Battle_of_Mount_Tabor_(1799)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1799-04-16",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1497900",
+		"name": "Battle of Frauenfeld",
+		"wiki": "Battle_of_Frauenfeld",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1799-05-25",
+		"parts": [
+			"french-first-republic",
+			"habsburg-monarchy",
+			"helvetic-republic"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q778800",
+		"name": "First Battle of Abukir",
+		"wiki": "Battle_of_Abukir_(1799)",
+		"importance": 30,
+		"kind": "battle",
+		"from": "1799-07-25",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2936697",
+		"name": "Battle of Callantsoog",
+		"wiki": "Battle_of_Callantsoog",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1799-08-27",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q1297380",
+		"name": "Vlieter incident",
+		"wiki": "Vlieter_incident",
+		"importance": 6,
+		"kind": "war",
+		"from": "1799-08-30",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q2931306",
+		"name": "Battle of Krabbendam",
+		"wiki": "Battle_of_Krabbendam",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1799-09-10",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q793448",
+		"name": "Battle of Bergen",
+		"wiki": "Battle_of_Bergen_(1799)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1799-09-19",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q207318"
+		]
+	},
+	{
+		"wd": "Q1933601",
+		"name": "Battle of Alkmaar",
+		"wiki": "Battle_of_Alkmaar_(1799)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1799-10-02",
+		"parts": [
+			"kingdom-of-great-britain"
+		],
+		"partOf": [
+			"Q26749"
+		]
+	},
+	{
+		"wd": "Q370376",
+		"name": "Battle of Castricum",
+		"wiki": "Battle_of_Castricum",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1799-10-06",
+		"parts": [
+			"kingdom-of-great-britain"
+		]
+	}
+]

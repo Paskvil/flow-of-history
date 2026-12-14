@@ -1,0 +1,1952 @@
+[
+	{
+		"wd": "Q844919",
+		"name": "Patent Law Treaty",
+		"wiki": "Patent_Law_Treaty",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "2000-06-01",
+		"parts": [
+			"austria",
+			"belgium",
+			"croatia",
+			"czech-republic",
+			"danish-realm",
+			"estonia",
+			"france",
+			"germany",
+			"greece",
+			"hungary",
+			"israel",
+			"italy",
+			"latvia",
+			"lebanon",
+			"luxembourg",
+			"moldova",
+			"monaco",
+			"netherlands",
+			"poland",
+			"portugal",
+			"republic-of-ireland",
+			"romania",
+			"san-marino",
+			"slovenia",
+			"spain",
+			"sweden",
+			"switzerland",
+			"turkey",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q49106",
+		"name": "Second Intifada",
+		"wiki": "Second_Intifada",
+		"importance": 50,
+		"kind": "war",
+		"from": "2000-09-28",
+		"to": "2005-02-08",
+		"parts": [
+			"iraq",
+			"israel"
+		]
+	},
+	{
+		"wd": "Q180240",
+		"name": "Algiers Agreement (2000)",
+		"wiki": "Algiers_Agreement_(2000)",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "2000-12-12",
+		"parts": [
+			"eritrea"
+		]
+	},
+	{
+		"wd": "Q817137",
+		"name": "2001 insurgency in Macedonia",
+		"wiki": "2001_insurgency_in_Macedonia",
+		"importance": 38,
+		"kind": "war",
+		"from": "2001-01-22",
+		"to": "2001-08-13",
+		"parts": [
+			"north-macedonia"
+		]
+	},
+	{
+		"wd": "Q4872534",
+		"name": "Battle of Tetovo",
+		"wiki": "Battle_of_Tetovo",
+		"importance": 10,
+		"kind": "battle",
+		"from": "2001-03-16",
+		"to": "2001-08-13",
+		"parts": [
+			"north-macedonia"
+		],
+		"partOf": [
+			"Q817137"
+		]
+	},
+	{
+		"wd": "Q20563350",
+		"name": "Aračinovo crisis",
+		"wiki": "Aračinovo_crisis",
+		"importance": 7,
+		"kind": "battle",
+		"from": "2001-06-12",
+		"to": "2001-06-25",
+		"parts": [
+			"north-macedonia"
+		],
+		"partOf": [
+			"Q817137"
+		]
+	},
+	{
+		"wd": "Q20567764",
+		"name": "Battle of Raduša",
+		"wiki": "Battle_of_Raduša",
+		"importance": 7,
+		"kind": "battle",
+		"from": "2001-06-20",
+		"to": "2001-08-13",
+		"parts": [
+			"north-macedonia"
+		],
+		"partOf": [
+			"Q817137"
+		]
+	},
+	{
+		"wd": "Q185729",
+		"name": "War on Terrorism",
+		"wiki": "War_on_terror",
+		"importance": 74,
+		"kind": "war",
+		"from": "2001-09-11",
+		"parts": [
+			"france",
+			"islamic-state",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q3152953",
+		"name": "2001 uprising in Herat",
+		"wiki": "2001_uprising_in_Herat",
+		"importance": 11,
+		"kind": "war",
+		"from": "2001-10-07",
+		"to": "2001-11-12",
+		"parts": [
+			"iran",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q182865",
+		"name": "War in Afghanistan (2001–2021)",
+		"wiki": "War_in_Afghanistan_(2001–2021)",
+		"importance": 84,
+		"kind": "war",
+		"from": "2001-10-07",
+		"to": "2021-08-30",
+		"parts": [
+			"denmark",
+			"france",
+			"georgia-country",
+			"germany",
+			"italy",
+			"norway",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q185729"
+		]
+	},
+	{
+		"wd": "Q1093069",
+		"name": "Convention on Cybercrime",
+		"wiki": "Budapest_Convention_on_Cybercrime",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "2001-11-08",
+		"parts": [
+			"israel"
+		]
+	},
+	{
+		"wd": "Q3180637",
+		"name": "Battle of Qala-i-Jangi",
+		"wiki": "Battle_of_Qala-i-Jangi",
+		"importance": 13,
+		"kind": "battle",
+		"from": "2001-11-25",
+		"to": "2001-12-01",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q2237280",
+		"name": "Battle of Tora Bora",
+		"wiki": "Battle_of_Tora_Bora",
+		"importance": 23,
+		"kind": "battle",
+		"from": "2001-12-06",
+		"to": "2001-12-17",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q1476042",
+		"name": "Operation Anaconda",
+		"wiki": "Operation_Anaconda",
+		"importance": 22,
+		"kind": "battle",
+		"from": "2002-03-01",
+		"to": "2002-03-18",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q632787",
+		"name": "Insurgency in the Maghreb",
+		"wiki": "Insurgency_in_the_Maghreb_(2002–present)",
+		"importance": 21,
+		"kind": "war",
+		"from": "2002-04-11",
+		"parts": [
+			"france",
+			"islamic-state"
+		],
+		"partOf": [
+			"Q185729"
+		]
+	},
+	{
+		"wd": "Q2079683",
+		"name": "Perejil Island crisis",
+		"wiki": "Perejil_Island_crisis",
+		"importance": 13,
+		"kind": "war",
+		"from": "2002-07-11",
+		"to": "2002-07-18",
+		"parts": [
+			"spain"
+		]
+	},
+	{
+		"wd": "Q111444006",
+		"name": "Treaty between Ukraine and the Russian Federation on the Ukrainian-Russian State border",
+		"wiki": "Treaty_on_the_Russian–Ukrainian_border",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "2003-01-28",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q107802",
+		"name": "2003 invasion of Iraq",
+		"wiki": "2003_invasion_of_Iraq",
+		"importance": 49,
+		"kind": "war",
+		"from": "2003-03-20",
+		"to": "2003-05-01",
+		"parts": [
+			"ba-athist-iraq",
+			"poland",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q545449"
+		]
+	},
+	{
+		"wd": "Q545449",
+		"name": "Iraq War",
+		"wiki": "Iraq_War",
+		"importance": 111,
+		"kind": "war",
+		"from": "2003-03-20",
+		"to": "2011-12-15",
+		"parts": [
+			"albania",
+			"armenia",
+			"azerbaijan",
+			"bosnia-and-herzegovina",
+			"bulgaria",
+			"czech-republic",
+			"denmark",
+			"estonia",
+			"georgia-country",
+			"hungary",
+			"iraq",
+			"italy",
+			"latvia",
+			"lithuania",
+			"moldova",
+			"netherlands",
+			"north-macedonia",
+			"norway",
+			"poland",
+			"portugal",
+			"romania",
+			"slovakia",
+			"spain",
+			"ukraine",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q185729"
+		]
+	},
+	{
+		"wd": "Q1930510",
+		"name": "Battle of Al Faw",
+		"wiki": "Battle_of_Al_Faw_(2003)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "2003-03-20",
+		"to": "2003-03-24",
+		"parts": [
+			"ba-athist-iraq",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q107802"
+		]
+	},
+	{
+		"wd": "Q2585300",
+		"name": "Battle of Basra",
+		"wiki": "Battle_of_Basra_(2003)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "2003-03-21",
+		"to": "2003-04-06",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q107802"
+		]
+	},
+	{
+		"wd": "Q2237268",
+		"name": "Battle of Umm Qasr",
+		"wiki": "Battle_of_Umm_Qasr",
+		"importance": 18,
+		"kind": "battle",
+		"from": "2003-03-21",
+		"to": "2003-03-25",
+		"parts": [
+			"ba-athist-iraq",
+			"poland",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q107802"
+		]
+	},
+	{
+		"wd": "Q1804983",
+		"name": "Battle of Baghdad",
+		"wiki": "Battle_of_Baghdad_(2003)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "2003-04-03",
+		"to": "2003-04-12",
+		"parts": [
+			"iraq"
+		],
+		"partOf": [
+			"Q545449"
+		]
+	},
+	{
+		"wd": "Q814930",
+		"name": "Treaty of Accession 2003",
+		"wiki": "Treaty_of_Accession_2003",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "2003-04-16",
+		"parts": [
+			"czech-republic",
+			"estonia",
+			"hungary",
+			"latvia",
+			"lithuania",
+			"malta",
+			"poland",
+			"slovakia",
+			"slovenia"
+		]
+	},
+	{
+		"wd": "Q9364717",
+		"name": "Common Economic Zone Agreement",
+		"wiki": "Common_Economic_Zone_Agreement",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "2003-09-19",
+		"parts": [
+			"belarus",
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q60755292",
+		"name": "Treaty Between the Russian Federation and Ukraine on Cooperation in the Use of the Sea of Azov and the Kerch Strait",
+		"wiki": "Treaty_Between_the_Russian_Federation_and_Ukraine_on_Cooperation_in_the_Use_of_the_Sea_of_Azov_and_the_Kerch_Strait",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2003-12-24",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q1094356",
+		"name": "South Thailand insurgency",
+		"wiki": "Southern_Thailand_insurgency",
+		"importance": 23,
+		"kind": "war",
+		"from": "2004-01-04",
+		"parts": [
+			"islamic-state"
+		],
+		"partOf": [
+			"Q185729"
+		]
+	},
+	{
+		"wd": "Q2822788",
+		"name": "Agadir Agreement",
+		"wiki": "Agadir_Agreement",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2004-02-25",
+		"parts": [
+			"egypt",
+			"jordan"
+		]
+	},
+	{
+		"wd": "Q179275",
+		"name": "insurgency in Khyber Pakhtunkhwa",
+		"wiki": "Insurgency_in_Khyber_Pakhtunkhwa",
+		"importance": 39,
+		"kind": "war",
+		"from": "2004-03-16",
+		"parts": [
+			"islamic-state",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q185729"
+		]
+	},
+	{
+		"wd": "Q255997",
+		"name": "Houthi insurgency",
+		"wiki": "Houthi_insurgency",
+		"importance": 27,
+		"kind": "war",
+		"from": "2004-06",
+		"parts": [
+			"jordan"
+		]
+	},
+	{
+		"wd": "Q47359",
+		"name": "Kyoto Protocol",
+		"wiki": "Kyoto_Protocol",
+		"importance": 94,
+		"kind": "treaty",
+		"from": "2005-02-16",
+		"parts": [
+			"austria",
+			"belgium",
+			"bulgaria",
+			"croatia",
+			"czech-republic",
+			"danish-realm",
+			"egypt",
+			"estonia",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"israel",
+			"italy",
+			"kingdom-of-the-netherlands",
+			"latvia",
+			"liechtenstein",
+			"lithuania",
+			"luxembourg",
+			"malta",
+			"monaco",
+			"norway",
+			"poland",
+			"portugal",
+			"republic-of-ireland",
+			"romania",
+			"slovakia",
+			"slovenia",
+			"spain",
+			"sweden",
+			"switzerland",
+			"turkmenistan",
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q7523142",
+		"name": "Singapore Treaty on the Law of Trademarks",
+		"wiki": "Singapore_Treaty_on_the_Law_of_Trademarks",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "2006-03-28",
+		"parts": [
+			"austria",
+			"belgium",
+			"bosnia-and-herzegovina",
+			"croatia",
+			"czech-republic",
+			"danish-realm",
+			"estonia",
+			"finland",
+			"france",
+			"hungary",
+			"italy",
+			"latvia",
+			"lebanon",
+			"lithuania",
+			"luxembourg",
+			"moldova",
+			"north-macedonia",
+			"portugal",
+			"romania",
+			"spain",
+			"switzerland",
+			"turkey",
+			"ukraine",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q2377715",
+		"name": "Operation Sharp and Smooth",
+		"wiki": "2006_Baalbek_hospital_raid",
+		"importance": 7,
+		"kind": "war",
+		"from": "2006-08-01",
+		"to": "2006-08-02",
+		"parts": [
+			"israel"
+		]
+	},
+	{
+		"wd": "Q2628926",
+		"name": "Tyre raid",
+		"wiki": "Tyre_raid",
+		"importance": 9,
+		"kind": "war",
+		"from": "2006-08-05",
+		"parts": [
+			"israel"
+		]
+	},
+	{
+		"wd": "Q746993",
+		"name": "Treaty of Accession 2005",
+		"wiki": "Treaty_of_Accession_2005",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "2007-01-01",
+		"parts": [
+			"austria",
+			"belgium",
+			"bulgaria",
+			"czech-republic",
+			"denmark",
+			"estonia",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"hungary",
+			"italy",
+			"kingdom-of-the-netherlands",
+			"latvia",
+			"lithuania",
+			"luxembourg",
+			"malta",
+			"poland",
+			"portugal",
+			"republic-of-ireland",
+			"romania",
+			"slovakia",
+			"slovenia",
+			"spain",
+			"sweden",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q4872168",
+		"name": "Battle of Ras Kamboni",
+		"wiki": "Battle_of_Ras_Kamboni_(2007)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "2007-01-05",
+		"to": "2007-01-12",
+		"parts": [
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q1485258",
+		"name": "Battle of Chora",
+		"wiki": "Battle_of_Chora",
+		"importance": 10,
+		"kind": "battle",
+		"from": "2007-06-15",
+		"to": "2007-06-19",
+		"parts": [
+			"netherlands"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q2638382",
+		"name": "Battle of Musa Qala",
+		"wiki": "Battle_of_Musa_Qala",
+		"importance": 12,
+		"kind": "battle",
+		"from": "2007-12-07",
+		"to": "2007-12-12",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q2888122",
+		"name": "Battle of Basra",
+		"wiki": "Battle_of_Basra_(2008)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "2008-03-25",
+		"to": "2008-03-31",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q545449"
+		]
+	},
+	{
+		"wd": "Q1354920",
+		"name": "Djiboutian–Eritrean border conflict",
+		"wiki": "Djiboutian–Eritrean_border_conflict",
+		"importance": 19,
+		"kind": "war",
+		"from": "2008-06-10",
+		"to": "2008-06-13",
+		"parts": [
+			"eritrea"
+		]
+	},
+	{
+		"wd": "Q620735",
+		"name": "Russo-Georgian War",
+		"wiki": "Russo-Georgian_War",
+		"importance": 84,
+		"kind": "war",
+		"from": "2008-08-07",
+		"to": "2008-08-12",
+		"parts": [
+			"georgia-country"
+		]
+	},
+	{
+		"wd": "Q267418",
+		"name": "Uzbin Valley ambush",
+		"wiki": "Uzbin_Valley_ambush",
+		"importance": 9,
+		"kind": "battle",
+		"from": "2008-08-18",
+		"to": "2008-08-19",
+		"parts": [
+			"france"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q170682",
+		"name": "Gaza War (2008–2009)",
+		"wiki": "Gaza_War_(2008–2009)",
+		"importance": 62,
+		"kind": "war",
+		"from": "2008-12-27",
+		"to": "2009-01-18",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q553184"
+		]
+	},
+	{
+		"wd": "Q29413225",
+		"name": "Council of Europe Convention on Access to Official Documents",
+		"wiki": "Council_of_Europe_Convention_on_Access_to_Official_Documents",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2009-06-18",
+		"parts": [
+			"albania",
+			"armenia",
+			"belgium",
+			"bosnia-and-herzegovina",
+			"estonia",
+			"finland",
+			"georgia-country",
+			"hungary",
+			"lithuania",
+			"moldova",
+			"montenegro",
+			"north-macedonia",
+			"norway",
+			"san-marino",
+			"serbia",
+			"slovenia",
+			"sweden",
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q2888379",
+		"name": "Battle of Dahaneh",
+		"wiki": "Battle_of_Dahaneh",
+		"importance": 5,
+		"kind": "battle",
+		"from": "2009-08-12",
+		"to": "2009-08-15",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q843588",
+		"name": "Operation Moshtarak",
+		"wiki": "Operation_Moshtarak",
+		"importance": 25,
+		"kind": "battle",
+		"from": "2010-02-13",
+		"to": "2010-12-07",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q2077856",
+		"name": "Kharkiv Pact",
+		"wiki": "Kharkiv_Pact",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "2010-04-21",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q2526639",
+		"name": "Treaty of Accession 2011",
+		"wiki": "Treaty_of_Accession_2011",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "2011-12-09",
+		"parts": [
+			"austria",
+			"belgium",
+			"bulgaria",
+			"croatia",
+			"czech-republic",
+			"danish-realm",
+			"estonia",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"hungary",
+			"italy",
+			"kingdom-of-the-netherlands",
+			"latvia",
+			"lithuania",
+			"luxembourg",
+			"malta",
+			"poland",
+			"portugal",
+			"republic-of-ireland",
+			"romania",
+			"slovakia",
+			"slovenia",
+			"spain",
+			"sweden",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q4881201",
+		"name": "Beijing Treaty on Audiovisual Performances",
+		"wiki": "Beijing_Treaty_on_Audiovisual_Performances",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "2012-06-26",
+		"parts": [
+			"austria",
+			"belgium",
+			"bulgaria",
+			"czech-republic",
+			"danish-realm",
+			"estonia",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"hungary",
+			"italy",
+			"jordan",
+			"luxembourg",
+			"moldova",
+			"montenegro",
+			"netherlands",
+			"poland",
+			"qatar",
+			"republic-of-ireland",
+			"romania",
+			"slovenia",
+			"spain",
+			"sweden",
+			"switzerland",
+			"syria",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q2094032",
+		"name": "Battle of Damascus",
+		"wiki": "Battle_of_Damascus_(2012)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "2012-07-15",
+		"to": "2012-08-04",
+		"parts": [
+			"ba-athist-syria"
+		]
+	},
+	{
+		"wd": "Q17386637",
+		"name": "Israeli–Syrian ceasefire line incidents during the Syrian civil war",
+		"wiki": "Israeli–Syrian_ceasefire_line_incidents_during_the_Syrian_civil_war",
+		"importance": 8,
+		"kind": "war",
+		"from": "2012-11-11",
+		"parts": [
+			"israel",
+			"syria"
+		]
+	},
+	{
+		"wd": "Q53692",
+		"name": "2012 Gaza War",
+		"wiki": "2012_Gaza_War",
+		"importance": 43,
+		"kind": "war",
+		"from": "2012-11-14",
+		"to": "2012-11-21",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q553184"
+		]
+	},
+	{
+		"wd": "Q15991255",
+		"name": "Marrakesh Treaty to Facilitate Access to Published Works for Persons Who Are Blind, Visually Impaired or Otherwise Print Disabled",
+		"wiki": "Marrakesh_VIP_Treaty",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "2013-06-27",
+		"parts": [
+			"austria",
+			"belgium",
+			"bosnia-and-herzegovina",
+			"czech-republic",
+			"denmark",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"iran",
+			"jordan",
+			"lebanon",
+			"lithuania",
+			"luxembourg",
+			"moldova",
+			"norway",
+			"poland",
+			"republic-of-ireland",
+			"slovenia",
+			"switzerland",
+			"syria",
+			"turkey",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q61126993",
+		"name": "Iran–Israel conflict during the Syrian civil war",
+		"wiki": "Iran–Israel_conflict_during_the_Syrian_civil_war",
+		"importance": 10,
+		"kind": "war",
+		"from": "2013",
+		"parts": [
+			"iran",
+			"israel"
+		],
+		"partOf": [
+			"Q15059994"
+		]
+	},
+	{
+		"wd": "Q22935835",
+		"name": "Timeline of terrorism in Egypt (2013–present)",
+		"wiki": "Timeline_of_terrorism_in_Egypt_(2013–present)",
+		"importance": 7,
+		"kind": "war",
+		"from": "2013-07-03",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q15095260",
+		"name": "Aleppo Offensive",
+		"wiki": "Aleppo_offensive_(October–December_2013)",
+		"importance": 5,
+		"kind": "war",
+		"from": "2013-10-03",
+		"to": "2013-12-01",
+		"parts": [
+			"islamic-state",
+			"syria"
+		]
+	},
+	{
+		"wd": "Q17984356",
+		"name": "Iraqi Civil War of 2014–2017",
+		"wiki": "War_in_Iraq_(2013–2017)",
+		"importance": 32,
+		"kind": "war",
+		"from": "2014-01-01",
+		"to": "2017-12-09",
+		"parts": [
+			"iran",
+			"islamic-state",
+			"syria"
+		]
+	},
+	{
+		"wd": "Q16335075",
+		"name": "War in Donbas",
+		"wiki": "War_in_Donbas",
+		"importance": 73,
+		"kind": "war",
+		"from": "2014-04-12",
+		"to": "2022-02-24",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q1697391",
+		"name": "Convention on preventing and combating violence against women and domestic violence",
+		"wiki": "Istanbul_Convention",
+		"importance": 54,
+		"kind": "treaty",
+		"from": "2014-08-01",
+		"parts": [
+			"armenia",
+			"bulgaria",
+			"czech-republic",
+			"hungary",
+			"latvia",
+			"liechtenstein",
+			"lithuania",
+			"moldova",
+			"slovakia",
+			"turkey",
+			"ukraine",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q18071930",
+		"name": "عين العرب",
+		"wiki": "Siege_of_Kobanî",
+		"importance": 31,
+		"kind": "battle",
+		"from": "2014-09-13",
+		"to": "2015-01-26",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q18639122",
+		"name": "Battle of Ramadi",
+		"wiki": "Battle_of_Ramadi_(2014–2015)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "2014-11-21",
+		"parts": [
+			"iraq",
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q18920712",
+		"name": "War in Afghanistan (2015–2021)",
+		"wiki": "War_in_Afghanistan_(2015–2021)",
+		"importance": 10,
+		"kind": "war",
+		"from": "2015-01-01",
+		"to": "2021-08-30",
+		"parts": [
+			"czech-republic",
+			"georgia-country",
+			"germany",
+			"italy",
+			"poland",
+			"romania",
+			"turkey",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q19407785",
+		"name": "Second Battle of Tikrit",
+		"wiki": "Second_Battle_of_Tikrit",
+		"importance": 13,
+		"kind": "war",
+		"from": "2015-03-02",
+		"to": "2015-04-17",
+		"parts": [
+			"islamic-state"
+		],
+		"partOf": [
+			"Q17984356"
+		]
+	},
+	{
+		"wd": "Q20087579",
+		"name": "Tell Abyad offensive",
+		"wiki": "Tell_Abyad_offensive",
+		"importance": 8,
+		"kind": "war",
+		"from": "2015-05",
+		"to": "2015-07",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q21685887",
+		"name": "Battle of Ramadi",
+		"wiki": "Battle_of_Ramadi_(2015–2016)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "2015-12-08",
+		"parts": [
+			"iraq",
+			"islamic-state"
+		],
+		"partOf": [
+			"Q17984356"
+		]
+	},
+	{
+		"wd": "Q21707860",
+		"name": "Paris Agreement",
+		"wiki": "Paris_Agreement",
+		"importance": 90,
+		"kind": "treaty",
+		"from": "2015-12-12",
+		"parts": [
+			"andorra",
+			"czech-republic",
+			"france",
+			"germany",
+			"iran",
+			"turkey"
+		]
+	},
+	{
+		"wd": "Q22894201",
+		"name": "Al-Shaddadi offensive",
+		"wiki": "Al-Shaddadi_offensive_(2016)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "2016-02-17",
+		"to": "2016-02-22",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q23701422",
+		"name": "Battle of al-Qaryatayn",
+		"wiki": "Battle_of_al-Qaryatayn_(2016)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "2016-03-03",
+		"to": "2016-04-03",
+		"parts": [
+			"islamic-state",
+			"syria"
+		]
+	},
+	{
+		"wd": "Q23057866",
+		"name": "Palmyra offensive",
+		"wiki": "Palmyra_offensive_(March_2016)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "2016-03-09",
+		"to": "2016-03-27",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q23701421",
+		"name": "Manbij offensive",
+		"wiki": "Manbij_offensive_(2016)",
+		"importance": 18,
+		"kind": "war",
+		"from": "2016-03-30",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q23688698",
+		"name": "2016 Nagorno-Karabakh conflict",
+		"wiki": "2016_Nagorno-Karabakh_conflict",
+		"importance": 30,
+		"kind": "war",
+		"from": "2016-04-02",
+		"to": "2016-04-05",
+		"parts": [
+			"armenia",
+			"azerbaijan",
+			"republic-of-artsakh"
+		]
+	},
+	{
+		"wd": "Q24467647",
+		"name": "2016 Sirte offensive",
+		"wiki": "Battle_of_Sirte_(2016)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "2016-05-12",
+		"parts": [
+			"islamic-state",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q24205448",
+		"name": "Battle of Fallujah",
+		"wiki": "Third_Battle_of_Fallujah",
+		"importance": 16,
+		"kind": "battle",
+		"from": "2016-05-22",
+		"to": "2016-06-26",
+		"parts": [
+			"iran",
+			"iraq",
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q30970873",
+		"name": "Canada-Ukraine Free Trade Agreement",
+		"wiki": "Canada–Ukraine_Free_Trade_Agreement",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2016-07-11",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q27429856",
+		"name": "Battle of Mosul",
+		"wiki": "Battle_of_Mosul_(2016–2017)",
+		"importance": 37,
+		"kind": "battle",
+		"from": "2016-10-16",
+		"to": "2017-07-20",
+		"parts": [
+			"iraq",
+			"islamic-state"
+		],
+		"partOf": [
+			"Q17984356"
+		]
+	},
+	{
+		"wd": "Q27502384",
+		"name": "2016 Kirkuk raid",
+		"wiki": "Battle_of_Kirkuk_(2016)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "2016-10-21",
+		"to": "2016-10-24",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q28716912",
+		"name": "raid on Yakla",
+		"wiki": "Raid_on_Yakla",
+		"importance": 6,
+		"kind": "battle",
+		"from": "2017-01-29",
+		"parts": [
+			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q29385187",
+		"name": "April 2017 Achin airstrike",
+		"wiki": "2017_Nangarhar_airstrike",
+		"importance": 15,
+		"kind": "war",
+		"from": "2017-04-13",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q30140821",
+		"name": "Battle of Raqqa",
+		"wiki": "Battle_of_Raqqa_(2017)",
+		"importance": 22,
+		"kind": "battle",
+		"from": "2017-06-06",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q44812560",
+		"name": "Eastern Syria campaign",
+		"wiki": "Eastern_Syria_campaign",
+		"importance": 5,
+		"kind": "war",
+		"from": "2017-09-14",
+		"parts": [
+			"iran",
+			"islamic-state",
+			"syria"
+		]
+	},
+	{
+		"wd": "Q28130514",
+		"name": "Treaty on the Prohibition of Nuclear Weapons",
+		"wiki": "Treaty_on_the_Prohibition_of_Nuclear_Weapons",
+		"importance": 47,
+		"kind": "treaty",
+		"from": "2017-09-20",
+		"parts": [
+			"austria",
+			"france",
+			"liechtenstein",
+			"malta",
+			"palestine",
+			"republic-of-ireland",
+			"san-marino"
+		]
+	},
+	{
+		"wd": "Q44407676",
+		"name": "Battle of Sana'a",
+		"wiki": "Battle_of_Sanaa_(2017)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "2017-11-29",
+		"to": "2017-12-04",
+		"parts": [
+			"saudi-arabia",
+			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q47465940",
+		"name": "Turkish military operation in Afrin",
+		"wiki": "Operation_Olive_Branch",
+		"importance": 37,
+		"kind": "battle",
+		"from": "2018-01-20",
+		"parts": [
+			"turkey"
+		]
+	},
+	{
+		"wd": "Q49413597",
+		"name": "Rif Dimashq offensive (February–April 2018)",
+		"wiki": "Rif_Dimashq_offensive_(February–April_2018)",
+		"importance": 13,
+		"kind": "war",
+		"from": "2018-02-18",
+		"parts": [
+			"syria"
+		]
+	},
+	{
+		"wd": "Q50822331",
+		"name": "African Continental Free Trade Agreement",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "2018-03-21",
+		"parts": [
+			"egypt"
+		]
+	},
+	{
+		"wd": "Q51139646",
+		"name": "2018–2019 Gaza border protests",
+		"wiki": "2018–2019_Gaza_border_protests",
+		"importance": 33,
+		"kind": "war",
+		"from": "2018-03-30",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q553184"
+		]
+	},
+	{
+		"wd": "Q106959326",
+		"name": "Ethiopian civil conflict (2018–present)",
+		"wiki": "Ethiopian_civil_conflict_(2018–present)",
+		"importance": 10,
+		"kind": "war",
+		"from": "2018-04-02",
+		"parts": [
+			"eritrea"
+		]
+	},
+	{
+		"wd": "Q51844684",
+		"name": "April 2018 missile strikes against Syria",
+		"wiki": "April_2018_missile_strikes_against_Syria",
+		"importance": 29,
+		"kind": "war",
+		"from": "2018-04-14",
+		"parts": [
+			"france",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q53865794",
+		"name": "Battle of Derna",
+		"wiki": "Battle_of_Derna_(2018–2019)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "2018-05-07",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q48735086",
+		"name": "Battle of Al Hudaydah",
+		"wiki": "Battle_of_Hodeidah",
+		"importance": 8,
+		"kind": "battle",
+		"from": "2018-06-13",
+		"parts": [
+			"saudi-arabia",
+			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q55153903",
+		"name": "Prespa agreement",
+		"wiki": "Prespa_Agreement",
+		"importance": 33,
+		"kind": "treaty",
+		"from": "2018-06-17",
+		"parts": [
+			"greece",
+			"north-macedonia"
+		]
+	},
+	{
+		"wd": "Q48852287",
+		"name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+		"wiki": "Comprehensive_and_Progressive_Agreement_for_Trans-Pacific_Partnership",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "2018",
+		"parts": [
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q56062455",
+		"name": "Convention on the legal status of the Caspian Sea",
+		"wiki": "Convention_on_the_legal_status_of_the_Caspian_Sea",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "2018-08-12",
+		"parts": [
+			"azerbaijan",
+			"iran",
+			"turkmenistan"
+		]
+	},
+	{
+		"wd": "Q60727566",
+		"name": "Treaty of Aachen",
+		"wiki": "Aachen_Treaty",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "2019-01-22",
+		"parts": [
+			"france",
+			"germany"
+		]
+	},
+	{
+		"wd": "Q63078193",
+		"name": "Regional Roaming Agreement",
+		"wiki": "Regional_Roaming_Agreement",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "2019-04-04",
+		"parts": [
+			"albania",
+			"bosnia-and-herzegovina",
+			"kosovo",
+			"montenegro",
+			"north-macedonia",
+			"serbia"
+		]
+	},
+	{
+		"wd": "Q65920364",
+		"name": "Persian Gulf crisis (2019–2020)",
+		"wiki": "Persian_Gulf_crisis_(2019–present)",
+		"importance": 26,
+		"kind": "war",
+		"from": "2019-05-05",
+		"to": "2020-01-12",
+		"parts": [
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q22948406"
+		]
+	},
+	{
+		"wd": "Q79401903",
+		"name": "Riyadh Agreement",
+		"wiki": "Riyadh_Agreement",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "2019-11-05",
+		"parts": [
+			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q98371472",
+		"name": "Israel–United Arab Emirates normalization agreement",
+		"wiki": "Israel–United_Arab_Emirates_normalization_agreement",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "2020-09-15",
+		"parts": [
+			"israel",
+			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q101305942",
+		"name": "Battle of Shusha",
+		"wiki": "Battle_of_Shusha_(2020)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "2020-11",
+		"parts": [
+			"armenia",
+			"azerbaijan",
+			"republic-of-artsakh"
+		]
+	},
+	{
+		"wd": "Q104469222",
+		"name": "EU–UK Trade and Cooperation Agreement",
+		"wiki": "EU–UK_Trade_and_Cooperation_Agreement",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "2020-12-24",
+		"parts": [
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q107190583",
+		"name": "Battle of Sambisa Forest (2021)",
+		"wiki": "Battle_of_Sambisa_Forest_(2021)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "2021-05-14",
+		"to": "2021-05-19",
+		"parts": [
+			"islamic-state"
+		]
+	},
+	{
+		"wd": "Q109860738",
+		"name": "2021 Afghanistan–Iran clashes",
+		"wiki": "2021_Afghanistan–Iran_clashes",
+		"importance": 10,
+		"kind": "war",
+		"from": "2021-12-01",
+		"parts": [
+			"iran"
+		]
+	},
+	{
+		"wd": "Q110999040",
+		"name": "full-scale Russo-Ukrainian war",
+		"wiki": "Russo-Ukrainian_war_(2022–present)",
+		"importance": 176,
+		"kind": "war",
+		"from": "2022-02-24",
+		"parts": [
+			"belarus",
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q111012552",
+		"name": "Snake Island campaign",
+		"wiki": "Snake_Island_campaign",
+		"importance": 41,
+		"kind": "battle",
+		"from": "2022-02-24",
+		"parts": [
+			"ukraine"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q118779713",
+		"name": "2023 Afghanistan–Iran clash",
+		"wiki": "2023_Afghanistan–Iran_clash",
+		"importance": 16,
+		"kind": "war",
+		"from": "2022-05-27",
+		"parts": [
+			"iran"
+		]
+	},
+	{
+		"wd": "Q113295397",
+		"name": "Black Sea Grain Initiative",
+		"wiki": "Black_Sea_Grain_Initiative",
+		"importance": 26,
+		"kind": "treaty",
+		"from": "2022-07-22",
+		"parts": [
+			"turkey",
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q113865480",
+		"name": "2022 Kharkiv counteroffensive",
+		"wiki": "2022_Kharkiv_counteroffensive",
+		"importance": 24,
+		"kind": "war",
+		"from": "2022-09-06",
+		"to": "2022-10-02",
+		"parts": [
+			"ukraine"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q114037745",
+		"name": "Battle of Kupiansk",
+		"wiki": "Battle_of_Kupiansk",
+		"importance": 10,
+		"kind": "battle",
+		"from": "2022-09-08",
+		"to": "2022-09-16",
+		"parts": [
+			"ukraine"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q116930211",
+		"name": "Windsor framework",
+		"wiki": "Windsor_Framework",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "2023-02-27",
+		"parts": [
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q48780688",
+		"name": "Biodiversity Beyond National Jurisdiction Treaty",
+		"wiki": "High_Seas_Treaty",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "2023-03-04",
+		"parts": [
+			"austria",
+			"belgium",
+			"bulgaria",
+			"croatia",
+			"czech-republic",
+			"danish-realm",
+			"egypt",
+			"estonia",
+			"finland",
+			"france",
+			"germany",
+			"greece",
+			"hungary",
+			"italy",
+			"kingdom-of-the-netherlands",
+			"latvia",
+			"lithuania",
+			"luxembourg",
+			"malta",
+			"monaco",
+			"norway",
+			"palestine",
+			"poland",
+			"portugal",
+			"republic-of-ireland",
+			"romania",
+			"slovakia",
+			"slovenia",
+			"spain",
+			"sweden",
+			"turkey",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q122852318",
+		"name": "2023 Nagorno-Karabakh ceasefire agreement",
+		"wiki": "2023_Nagorno-Karabakh_ceasefire_agreement",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "2023-09-20",
+		"parts": [
+			"azerbaijan",
+			"republic-of-artsakh"
+		]
+	},
+	{
+		"wd": "Q124618378",
+		"name": "bombing of the Gaza Strip",
+		"wiki": "Israeli_bombing_of_the_Gaza_Strip",
+		"importance": 10,
+		"kind": "war",
+		"from": "2023-10-07",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q122962941"
+		]
+	},
+	{
+		"wd": "Q122962941",
+		"name": "Gaza War",
+		"wiki": "Gaza_war",
+		"importance": 120,
+		"kind": "war",
+		"from": "2023-10-07",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q553184"
+		]
+	},
+	{
+		"wd": "Q122971969",
+		"name": "Battle of Re'im",
+		"wiki": "Battle_of_Re'im",
+		"importance": 16,
+		"kind": "battle",
+		"from": "2023-10-07",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q122962941"
+		]
+	},
+	{
+		"wd": "Q123285238",
+		"name": "Red Sea crisis",
+		"wiki": "Red_Sea_crisis",
+		"importance": 36,
+		"kind": "war",
+		"from": "2023-10-19",
+		"parts": [
+			"israel",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q124254493",
+		"name": "US–UK airstrikes on Yemen",
+		"wiki": "US–UK_airstrikes_on_Yemen",
+		"importance": 28,
+		"kind": "war",
+		"from": "2024-01-12",
+		"parts": [
+			"israel",
+			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q125464497",
+		"name": "April 2024 Iranian strikes on Israel",
+		"wiki": "April_2024_Iranian_strikes_on_Israel",
+		"importance": 50,
+		"kind": "war",
+		"from": "2024-04-13",
+		"to": "2024-04-14",
+		"parts": [
+			"iran"
+		],
+		"partOf": [
+			"Q122962941",
+			"Q15059994",
+			"Q61126993"
+		]
+	},
+	{
+		"wd": "Q131364168",
+		"name": "Operation Dawn of Freedom",
+		"wiki": "Operation_Dawn_of_Freedom",
+		"importance": 9,
+		"kind": "war",
+		"from": "2024-11-30",
+		"to": "2024-12-12",
+		"parts": [
+			"syria"
+		]
+	},
+	{
+		"wd": "Q133663544",
+		"name": "2025 Sumy offensive",
+		"wiki": "2025_Sumy_offensive",
+		"importance": 7,
+		"kind": "war",
+		"from": "2025-02-19",
+		"parts": [
+			"ukraine"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q134294970",
+		"name": "Southern Syria clashes (April–May 2025)",
+		"wiki": "Southern_Syria_clashes_(April–May_2025)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "2025-04-28",
+		"to": "2025-05-02",
+		"parts": [
+			"israel",
+			"syria",
+			"turkey"
+		]
+	},
+	{
+		"wd": "Q134900605",
+		"name": "Twelve-Day War",
+		"wiki": "Twelve-Day_War",
+		"importance": 77,
+		"kind": "war",
+		"from": "2025-06-13",
+		"to": "2025-06-24",
+		"parts": [
+			"iran",
+			"israel"
+		]
+	},
+	{
+		"wd": "Q126113055",
+		"name": "2025 Israel–Hamas war ceasefire",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2025",
+		"parts": [
+			"israel"
+		],
+		"partOf": [
+			"Q122962941"
+		]
+	},
+	{
+		"wd": "Q135319143",
+		"name": "Southern Syria clashes",
+		"wiki": "Southern_Syria_clashes_(July–September_2025)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "2025-07-13",
+		"to": "2025-07-20",
+		"parts": [
+			"israel"
+		]
+	},
+	{
+		"wd": "Q133821305",
+		"name": "Armenia-Azerbaijan peace agreement",
+		"wiki": "Armenia–Azerbaijan_peace_agreement",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "2025-08-08",
+		"parts": [
+			"armenia",
+			"azerbaijan"
+		]
+	},
+	{
+		"wd": "Q136202496",
+		"name": "2025 Russian drone incursion into Poland",
+		"wiki": "2025_Russian_drone_incursion_into_Poland",
+		"importance": 23,
+		"kind": "battle",
+		"from": "2025-09-09",
+		"parts": [
+			"poland"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q136332482",
+		"name": "Strategic Mutual Defense Agreement",
+		"wiki": "Strategic_Mutual_Defence_Agreement",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "2025-09-17",
+		"parts": [
+			"saudi-arabia"
+		]
+	},
+	{
+		"wd": "Q139257567",
+		"name": "2026 Ukrainian counteroffensive",
+		"wiki": "2026_Ukrainian_counteroffensives",
+		"importance": 7,
+		"kind": "war",
+		"from": "2026-02-11",
+		"parts": [
+			"ukraine"
+		]
+	},
+	{
+		"wd": "Q138521081",
+		"name": "2026 Lebanon war",
+		"wiki": "2026_Lebanon_war",
+		"importance": 30,
+		"kind": "war",
+		"from": "2026-03-02",
+		"parts": [
+			"israel"
+		]
+	},
+	{
+		"wd": "Q141655522",
+		"name": "Operation Dawn of Yemen",
+		"wiki": "Operation_Dawn_of_Yemen",
+		"importance": 5,
+		"kind": "war",
+		"from": "2026-10-05",
+		"parts": [
+			"saudi-arabia",
+			"turkey"
+		]
+	}
+]

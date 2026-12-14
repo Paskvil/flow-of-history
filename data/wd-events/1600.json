@@ -1,0 +1,6401 @@
+[
+	{
+		"wd": "Q598774",
+		"name": "Polish–Swedish War of 1600–11",
+		"wiki": "Polish–Swedish_War_(1600–1611)",
+		"importance": 25,
+		"kind": "war",
+		"from": "1600",
+		"to": "1611",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q30602197",
+		"name": "Thessaly Rebellion",
+		"wiki": "Thessaly_rebellion_(1600)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1600",
+		"to": "1601",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q1392",
+		"name": "Battle of Nieuwpoort",
+		"wiki": "Battle_of_Nieuwpoort",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1600-07-02",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q722205",
+		"name": "Battle of Mirăslău",
+		"wiki": "Battle_of_Mirăslău",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1600-09-18",
+		"parts": [
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q15977779",
+		"name": "Battle of Bucov",
+		"wiki": "Battle_of_Bucov",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1600-10-20",
+		"parts": [
+			"moldavia",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q16822637",
+		"name": "Battle of Karksi",
+		"wiki": "Battle_of_Karksi_(1600)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1600-10-29",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q1413158",
+		"name": "Battle of Wenden",
+		"wiki": "Battle_of_Wenden_(1601)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1601-01-07",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q717073",
+		"name": "Battle of Kokenhausen",
+		"wiki": "Battle_of_Kokenhausen",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1601-06-23",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q646895",
+		"name": "Siege of Ostend",
+		"wiki": "Siege_of_Ostend",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1601-07-04",
+		"to": "1604-09-22",
+		"parts": [
+			"dutch-republic",
+			"habsburg-spain"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q3565441",
+		"name": "Battle of Guruslău",
+		"wiki": "Battle_of_Guruslău",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1601-08-03",
+		"parts": [
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q4822495",
+		"name": "Siege of Nagykanizsa",
+		"wiki": "Siege_of_Kanizsa_(1601)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1601-09-09",
+		"to": "1601-11-18",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q7510519",
+		"name": "Siege of Wolmar",
+		"wiki": "Siege_of_Wolmar",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1601-10-18",
+		"to": "1601-12-18",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q4337460",
+		"name": "Siege of Fellin",
+		"wiki": "Siege_of_Fellin",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1602-03-25",
+		"to": "1602-05-17",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q2330878",
+		"name": "Siege of Weissenstein",
+		"wiki": "Siege_of_Weissenstein",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1602-05-31",
+		"to": "1602-09-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q775401",
+		"name": "Battle of Reval",
+		"wiki": "Battle_of_Reval_(1602)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1602-06-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q4087364",
+		"name": "Battle of Rakvere",
+		"wiki": "Battle_of_Rakvere_(1603)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1603-03-05",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q2114424",
+		"name": "Battle of Sluis",
+		"wiki": "Battle_of_Sluis_(1603)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1603-05-26",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2578094",
+		"name": "Ottoman–Safavid War",
+		"wiki": "Ottoman–Safavid_war_(1603–1612)",
+		"importance": 17,
+		"kind": "war",
+		"from": "1603",
+		"to": "1618",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q3565434",
+		"name": "Battle of Braşov",
+		"wiki": "Battle_of_Brașov",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1603-07-17",
+		"parts": [
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q2662407",
+		"name": "Traité de Saint-Julien",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1603-07-31",
+		"parts": [
+			"duchy-of-savoy"
+		]
+	},
+	{
+		"wd": "Q27673363",
+		"name": "Siege of Buda",
+		"wiki": "Siege_of_Buda_(1603)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1603-09-20",
+		"to": "1603-11-20",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q5935848",
+		"name": "Safavid capture of Tabriz",
+		"wiki": "Safavid_capture_of_Tabriz_(1603)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1603-09-26",
+		"to": "1603-10-21",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2578094"
+		]
+	},
+	{
+		"wd": "Q2014021",
+		"name": "Treaty of London",
+		"wiki": "Treaty_of_London_(1604)",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "1604",
+		"parts": [
+			"kingdom-of-england",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q643027",
+		"name": "Battle of Weissenstein",
+		"wiki": "Battle_of_Weissenstein",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1604-09-25",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q1044829",
+		"name": "Polish–Muscovite War",
+		"wiki": "Polish–Russian_War_(1609–1618)",
+		"importance": 39,
+		"kind": "war",
+		"from": "1605",
+		"to": "1618",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden",
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q7510198",
+		"name": "Siege of Lingen",
+		"wiki": "Siege_of_Lingen_(1605)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1605-08-10",
+		"to": "1605-08-19",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q18385359",
+		"name": "Battle of Urmia",
+		"wiki": "Battle_of_Urmia_(1604)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1605-09-09",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2578094"
+		]
+	},
+	{
+		"wd": "Q937332",
+		"name": "Battle of Kircholm",
+		"wiki": "Battle_of_Kircholm",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1605-09-27",
+		"parts": [
+			"duchy-of-courland-and-semigallia",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q7510146",
+		"name": "Siege of Kandahar",
+		"wiki": "Siege_of_Kandahar_(1605–1606)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1605-11",
+		"to": "1606-01",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q20473264",
+		"name": "Siege of Ganja",
+		"wiki": "Siege_of_Ganja_(1606)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1606-04",
+		"to": "1606-07-05",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q67212705",
+		"name": "Battle of Cape St. Vincent",
+		"wiki": "Battle_of_Cape_St._Vincent_(1606)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1606-06-16",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q679843",
+		"name": "Siege of Groenlo",
+		"wiki": "Siege_of_Groenlo_(1606)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1606-08-03",
+		"to": "1606-11-09",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q1953346",
+		"name": "Battle of Cape Rachado",
+		"wiki": "Battle_of_Cape_Rachado",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1606-08-18",
+		"parts": [
+			"dutch-republic",
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q695212",
+		"name": "Peace of Zsitvatorok",
+		"wiki": "Peace_of_Zsitvatorok",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1606-11-11",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q667179",
+		"name": "Battle of Gibraltar",
+		"wiki": "Battle_of_Gibraltar_(1607)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1607-04-25",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q5037007",
+		"name": "Capture of Daugavgrīva",
+		"wiki": "Capture_of_Daugavgrīva",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1608-07-27",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q4110458",
+		"name": "Siege of Pärnu",
+		"wiki": "Siege_of_Pärnu",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1609-02-28",
+		"to": "1609-03-02",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q748173",
+		"name": "Battle of Salis",
+		"wiki": "Battle_of_Salis",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1609-03-23",
+		"to": "1609-03-24",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q934238",
+		"name": "Twelve Years' Truce",
+		"wiki": "Twelve_Years'_Truce",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1609-04-09",
+		"to": "1621",
+		"parts": [
+			"county-of-flanders",
+			"dutch-republic",
+			"kingdom-of-france",
+			"spain",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q4872517",
+		"name": "Battle of Tashiskari",
+		"wiki": "Battle_of_Tashiskari",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1609-06-16",
+		"parts": [
+			"crimean-khanate",
+			"kingdom-of-kartli",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q849680",
+		"name": "American Indian Wars",
+		"wiki": "American_Indian_Wars",
+		"importance": 48,
+		"kind": "war",
+		"from": "1609",
+		"to": "1924",
+		"parts": [
+			"british-empire",
+			"dutch-colonial-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"spanish-empire",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q937828",
+		"name": "Siege of Smolensk",
+		"wiki": "Siege_of_Smolensk_(1609–1611)",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1609-09-29",
+		"to": "1611-06-13",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1044829"
+		]
+	},
+	{
+		"wd": "Q1008542",
+		"name": "Battle of Daugavgriva",
+		"wiki": "Battle_of_Daugavgrīva_(1609)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1609-10-06",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q598774"
+		]
+	},
+	{
+		"wd": "Q2236880",
+		"name": "Battle of DimDim",
+		"wiki": "Siege_of_Dimdim",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1609-11",
+		"to": "1610",
+		"parts": [
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2578094"
+		]
+	},
+	{
+		"wd": "Q11325648",
+		"name": "Nossa Senhora da Graça incident",
+		"wiki": "Nossa_Senhora_da_Graça_incident",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1610-01-03",
+		"to": "1610-01-06",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q1962709",
+		"name": "Ingrian War",
+		"wiki": "Ingrian_War",
+		"importance": 29,
+		"kind": "war",
+		"from": "1610",
+		"to": "1617",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q932228",
+		"name": "Battle of Klushino",
+		"wiki": "Battle_of_Klushino",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1610-07-04",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1044829"
+		]
+	},
+	{
+		"wd": "Q11688235",
+		"name": "Battle of Cornul lui Sas",
+		"wiki": "Battle_of_Cornul_lui_Sas",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1612-07-09",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q951270",
+		"name": "Battle of Kringen",
+		"wiki": "Battle_of_Kringen",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1612-08-26",
+		"parts": [
+			"kingdom-of-scotland",
+			"norway"
+		]
+	},
+	{
+		"wd": "Q4303874",
+		"name": "Battle of Moscow",
+		"wiki": "Battle_of_Moscow_(1612)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1612-09-03",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1044829"
+		]
+	},
+	{
+		"wd": "Q2620022",
+		"name": "Treaty of Nasuh Pasha",
+		"wiki": "Treaty_of_Nasuh_Pasha",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1612-11-20",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q2092338",
+		"name": "Battle of Swally",
+		"wiki": "Battle_of_Swally",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1612-12-09",
+		"to": "1612-12-10",
+		"parts": [
+			"kingdom-of-england",
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q16640422",
+		"name": "War of the Montferrat Succession",
+		"wiki": "War_of_the_Montferrat_Succession",
+		"importance": 7,
+		"kind": "war",
+		"from": "1613",
+		"to": "1617",
+		"parts": [
+			"duchy-of-mantua",
+			"duchy-of-savoy",
+			"grand-duchy-of-tuscany",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"republic-of-genoa",
+			"republic-of-venice",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q4870641",
+		"name": "Battle of Cape Corvo",
+		"wiki": "Battle_of_Cape_Corvo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1613-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q5037061",
+		"name": "Abbas I's Kakhetian and Kartlian campaigns",
+		"wiki": "Abbas_I's_Kakhetian_and_Kartlian_campaigns",
+		"importance": 9,
+		"kind": "war",
+		"from": "1614",
+		"to": "1617",
+		"parts": [
+			"kingdom-of-kakheti",
+			"kingdom-of-kartli",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q2578094"
+		]
+	},
+	{
+		"wd": "Q17014851",
+		"name": "Raid on Żejtun",
+		"wiki": "Raid_on_Żejtun",
+		"importance": 8,
+		"kind": "war",
+		"from": "1614-07-06",
+		"to": "1614-07-07",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q693496",
+		"name": "Treaty of Xanten",
+		"wiki": "Treaty_of_Xanten",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1614-11-12",
+		"parts": [
+			"margraviate-of-brandenburg",
+			"palatinate-neuburg"
+		]
+	},
+	{
+		"wd": "Q41864284",
+		"name": "Cossack raid on Istanbul (1615)",
+		"wiki": "Cossack_raid_on_Istanbul_(1615)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1615",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q598089",
+		"name": "Uskok War",
+		"wiki": "Uskok_War",
+		"importance": 16,
+		"kind": "war",
+		"from": "1615-12",
+		"to": "1617-09-26",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"republic-of-ragusa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2890849",
+		"name": "Battle of Cape Celidonia",
+		"wiki": "Battle_of_Cape_Gelidonya",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1616-07-14",
+		"to": "1616-07-16",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q928848",
+		"name": "Treaty of Stolbovo",
+		"wiki": "Treaty_of_Stolbovo",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1617-03-07",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q1933282",
+		"name": "Battle of Playa Honda",
+		"wiki": "Battle_of_Playa_Honda",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1617-04-14",
+		"to": "1617-04-15",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2373506",
+		"name": "Polish–Swedish War of 1617-18",
+		"wiki": "Polish–Swedish_War_(1617–1618)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1617",
+		"to": "1618",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q111208948",
+		"name": "Sack of Madeira",
+		"wiki": "Sack_of_Madeira",
+		"importance": 5,
+		"kind": "war",
+		"from": "1617-08",
+		"parts": [
+			"portuguese-empire",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q4295462",
+		"name": "Peace of Busza",
+		"wiki": "Peace_of_Busza",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1617-09-23",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q870205",
+		"name": "Bündner Wirren",
+		"wiki": "Bündner_Wirren",
+		"importance": 12,
+		"kind": "war",
+		"from": "1618",
+		"to": "1639",
+		"parts": [
+			"duchy-of-savoy",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2487",
+		"name": "Thirty Years' War",
+		"wiki": "Thirty_Years'_War",
+		"importance": 133,
+		"kind": "war",
+		"from": "1618",
+		"to": "1648",
+		"parts": [
+			"brandenburg-prussia",
+			"denmark-norway",
+			"duchy-of-brunswick-luneburg",
+			"dutch-republic",
+			"electoral-palatinate",
+			"electorate-of-saxony",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-hungary-1526-1867",
+			"kingdom-of-scotland",
+			"lands-of-the-bohemian-crown",
+			"principality-of-transylvania-1570-1711",
+			"spanish-empire",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q16683527",
+		"name": "Siege of Moscow",
+		"wiki": "Siege_of_Moscow_(1618)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1618-09",
+		"to": "1618-10",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1044829"
+		]
+	},
+	{
+		"wd": "Q944855",
+		"name": "Siege of Pilsen",
+		"wiki": "Siege_of_Pilsen",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1618-09-19",
+		"to": "1618-11-21",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2356821",
+		"name": "Treaty of Serav",
+		"wiki": "Treaty_of_Serav",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1618-09-26",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q2088781",
+		"name": "Battle of Lomnice",
+		"wiki": "Battle_of_Lomnice",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1618-11-09",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q542169",
+		"name": "Truce of Deulino",
+		"wiki": "Truce_of_Deulino",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "1618-12-11",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q513007",
+		"name": "Battle of Sablat",
+		"wiki": "Battle_of_Sablat",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1619-06-10",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-bohemia"
+		]
+	},
+	{
+		"wd": "Q2530804",
+		"name": "Battle of Wisternitz",
+		"wiki": "Battle_of_Wisternitz",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1619-08-05",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q723957",
+		"name": "Battle of Humenné",
+		"wiki": "Battle_of_Humenné",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1619-11-23",
+		"parts": [
+			"habsburg-monarchy",
+			"principality-of-transylvania-1570-1711"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q277392",
+		"name": "Polish–Ottoman War of 1620–1621",
+		"wiki": "Polish–Ottoman_War_(1620–1621)",
+		"importance": 24,
+		"kind": "war",
+		"from": "1620",
+		"to": "1621",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q112801307"
+		]
+	},
+	{
+		"wd": "Q7126801",
+		"name": "Palatinate campaign",
+		"wiki": "Palatinate_campaign",
+		"importance": 10,
+		"kind": "war",
+		"from": "1620-08-30",
+		"to": "1623-08-27",
+		"parts": [
+			"dutch-republic",
+			"electoral-palatinate",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"margraviate-of-baden-durlach"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q650411",
+		"name": "Battle of Cecora",
+		"wiki": "Battle_of_Cecora_(1620)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1620-09-17",
+		"to": "1620-10-07",
+		"parts": [
+			"crimean-khanate",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q277392"
+		]
+	},
+	{
+		"wd": "Q4373",
+		"name": "Battle of White Mountain",
+		"wiki": "Battle_of_White_Mountain",
+		"importance": 52,
+		"kind": "battle",
+		"from": "1620-11-08",
+		"parts": [
+			"electoral-palatinate",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-bohemia"
+		]
+	},
+	{
+		"wd": "Q7210108",
+		"name": "Polish–Swedish War of 1621–25",
+		"wiki": "Polish–Swedish_War_(1621–1625)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1621",
+		"to": "1625",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2618761",
+		"name": "Treaty of Khotyn",
+		"wiki": "Treaty_of_Khotyn",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1621",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2890865",
+		"name": "Battle of Gibraltar",
+		"wiki": "Battle_of_Gibraltar_(1621)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1621-08-10",
+		"parts": [
+			"denmark-norway",
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432",
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q10428015",
+		"name": "Siege of Riga",
+		"wiki": "Siege_of_Riga_(1621)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1621-08-13",
+		"to": "1621-09-15",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"swedish-empire"
+		],
+		"partOf": [
+			"Q7210108"
+		]
+	},
+	{
+		"wd": "Q860981",
+		"name": "Battle of Khotyn",
+		"wiki": "Battle_of_Khotyn_(1621)",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1621-09-02",
+		"to": "1621-10-09",
+		"parts": [
+			"crimean-khanate",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q835585",
+		"name": "Battle of Mingolsheim",
+		"wiki": "Battle_of_Mingolsheim",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1622-04-27",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q661764",
+		"name": "Battle of Wimpfen",
+		"wiki": "Battle_of_Wimpfen",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1622-05-06",
+		"parts": [
+			"habsburg-spain",
+			"holy-roman-empire",
+			"margraviate-of-baden-durlach"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q661686",
+		"name": "Battle of Höchst",
+		"wiki": "Battle_of_Höchst",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1622-06-20",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q15094110",
+		"name": "Abaza rebellion",
+		"wiki": "Abaza_rebellion",
+		"importance": 9,
+		"kind": "war",
+		"from": "1622",
+		"to": "1628-09-18",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q6932168",
+		"name": "Mughal–Safavid War",
+		"wiki": "Mughal–Safavid_war_(1622–1623)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1622",
+		"to": "1623",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q7510077",
+		"name": "Siege of Heidelberg",
+		"wiki": "Siege_of_Heidelberg_(1622)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1622-07-23",
+		"to": "1622-09-19",
+		"parts": [
+			"electoral-palatinate",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q1642290",
+		"name": "Battle of Fleurus",
+		"wiki": "Battle_of_Fleurus_(1622)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1622-08-29",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q163476",
+		"name": "Ottoman–Safavid War",
+		"wiki": "Ottoman–Safavid_War_(1623–1639)",
+		"importance": 21,
+		"kind": "war",
+		"from": "1623",
+		"to": "1639",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q708574",
+		"name": "Battle of Stadtlohn",
+		"wiki": "Battle_of_Stadtlohn",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1623-08-06",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q7126801"
+		]
+	},
+	{
+		"wd": "Q4870306",
+		"name": "Battle of Anjar",
+		"wiki": "Battle_of_Anjar",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1623-11-01",
+		"parts": [
+			"grand-duchy-of-tuscany",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q5036984",
+		"name": "Capture of Baghdad (1624)",
+		"wiki": "Capture_of_Baghdad_(1624)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1624-01-14",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1357802",
+		"name": "Treaty of Compiègne",
+		"wiki": "Treaty_of_Compiègne_(1624)",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1624-06-10",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2340087",
+		"name": "Battle of Martynów",
+		"wiki": "Battle_of_Martynów",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1624-06-20",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q431488",
+		"name": "Siege of Breda",
+		"wiki": "Siege_of_Breda_(1624)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1624-08-28",
+		"to": "1625-06-05",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"spain"
+		],
+		"partOf": [
+			"Q164432",
+			"Q168442"
+		]
+	},
+	{
+		"wd": "Q2567256",
+		"name": "Battle off Hormuz",
+		"wiki": "Battle_off_Hormuz_(1625)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1625-02-11",
+		"to": "1625-02-12",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q4871687",
+		"name": "Battle of Martqopi",
+		"wiki": "Battle_of_Martkopi",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1625-03-25",
+		"parts": [
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q4870223",
+		"name": "Battle of Aghaiani",
+		"wiki": "Battle_of_Aghaiani",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1625",
+		"parts": [
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q763198",
+		"name": "Treaty of The Hague",
+		"wiki": "Treaty_of_The_Hague_(1625)",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1625",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q4871672",
+		"name": "Battle of Marabda",
+		"wiki": "Battle_of_Marabda",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1625-07-01",
+		"parts": [
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q168442",
+		"name": "Anglo-Spanish War of 1625–1630",
+		"wiki": "Anglo-Spanish_War_(1625–1630)",
+		"importance": 17,
+		"kind": "war",
+		"from": "1625-11-01",
+		"to": "1630-11-15",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2563398",
+		"name": "Treaty of Kurukove",
+		"wiki": "Treaty_of_Kurukove",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1625-11-05",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q5959281",
+		"name": "Siege of Baghdad",
+		"wiki": "Siege_of_Baghdad_(1625–1626)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1625-11-13",
+		"to": "1626-07-03",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q609536",
+		"name": "Battle of Wallhof",
+		"wiki": "Battle_of_Wallhof",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1626-01-07",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q7210108"
+		]
+	},
+	{
+		"wd": "Q2985977",
+		"name": "Polish–Swedish War of 1626–1629",
+		"wiki": "Polish–Swedish_War_(1626–1629)",
+		"importance": 15,
+		"kind": "war",
+		"from": "1626",
+		"to": "1629",
+		"parts": [
+			"holy-roman-empire",
+			"polish-lithuanian-commonwealth",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q629302",
+		"name": "Battle of Lutter am Barenberge",
+		"wiki": "Battle_of_Lutter",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1626-08-27",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q4871120",
+		"name": "Battle of Gniew",
+		"wiki": "Battle_of_Gniew",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1626-09-22",
+		"to": "1626-10-01",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q9172788",
+		"name": "Battle of Bila Tserkva (1626)",
+		"wiki": "Battle_of_Bila_Tserkva_(1626)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1626-10-09",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2149737",
+		"name": "Turkish Abductions",
+		"wiki": "Turkish_Abductions",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1627-06-20",
+		"to": "1627-07-17",
+		"parts": [
+			"denmark-norway"
+		]
+	},
+	{
+		"wd": "Q8445685",
+		"name": "Naval Battle near Hel",
+		"wiki": "Naval_battle_near_Hel",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1627-07-29",
+		"parts": [
+			"danish-realm",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q4870883",
+		"name": "Battle of Dirschau",
+		"wiki": "Battle_of_Dirschau",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1627-08-17",
+		"to": "1627-08-18",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q2985977"
+		]
+	},
+	{
+		"wd": "Q815170",
+		"name": "Siege of La Rochelle",
+		"wiki": "Siege_of_La_Rochelle",
+		"importance": 27,
+		"kind": "siege",
+		"from": "1627-09-10",
+		"to": "1628-10-28",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1967790",
+		"name": "Battle of Oliwa",
+		"wiki": "Battle_of_Oliwa",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1627-11-28",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q2985977"
+		]
+	},
+	{
+		"wd": "Q2612839",
+		"name": "Siege of Stralsund",
+		"wiki": "Siege_of_Stralsund_(1628)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1628-05",
+		"to": "1628-08",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q653561",
+		"name": "Battle of Wolgast",
+		"wiki": "Battle_of_Wolgast",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1628-09-02",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2610822",
+		"name": "Battle in the Bay of Matanzas",
+		"wiki": "Battle_in_the_Bay_of_Matanzas",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1628-09-07",
+		"to": "1628-09-08",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q4871170",
+		"name": "Battle of Górzno",
+		"wiki": "Battle_of_Górzno",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1629-02-12",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q2985977"
+		]
+	},
+	{
+		"wd": "Q4872428",
+		"name": "Battle of St. Kitts",
+		"wiki": "Battle_of_St._Kitts_(1629)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1629-06-17",
+		"to": "1629-09-07",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q380067",
+		"name": "Battle of Trzciana",
+		"wiki": "Battle_of_Trzciana",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1629-06-25",
+		"parts": [
+			"holy-roman-empire",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q1347605",
+		"name": "Truce of Altmark",
+		"wiki": "Truce_of_Altmark",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1629-09-26",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q2027489",
+		"name": "Treaty of Pereyaslav",
+		"wiki": "Treaty_of_Pereiaslav_(1630)",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1630-05-29",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q1753007",
+		"name": "treaty of Bärwalde",
+		"wiki": "Treaty_of_Bärwalde",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "1631-01-23",
+		"parts": [
+			"kingdom-of-france",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q3636439",
+		"name": "Battle of Frankfurt an der Oder",
+		"wiki": "Battle_of_Frankfurt_an_der_Oder",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1631-04-13",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q698045",
+		"name": "Sack of Magdeburg",
+		"wiki": "Sack_of_Magdeburg",
+		"importance": 23,
+		"kind": "siege",
+		"from": "1631-05-20",
+		"to": "1631-05-24",
+		"parts": [
+			"holy-roman-empire",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q653487",
+		"name": "Battle of Werben",
+		"wiki": "Battle_of_Werben",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1631-07-22",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2890640",
+		"name": "Battle of Abrolhos",
+		"wiki": "Battle_of_Abrolhos",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1631-09-12",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q205379",
+		"name": "Battle of Breitenfeld",
+		"wiki": "Battle_of_Breitenfeld_(1631)",
+		"importance": 35,
+		"kind": "battle",
+		"from": "1631-09-17",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q703436",
+		"name": "Battle of Rain",
+		"wiki": "Battle_of_Rain",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1632-04-14",
+		"to": "1632-04-15",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q1140492",
+		"name": "Smolensk War",
+		"wiki": "Smolensk_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "1632",
+		"to": "1634",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q15727825",
+		"name": "Battle of Fürth",
+		"wiki": "Battle_of_Fürth",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1632-09-03",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2002331",
+		"name": "Battle of the Alte Veste",
+		"wiki": "Battle_of_the_Alte_Veste",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1632-09-09",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q7510414",
+		"name": "Siege of Smolensk",
+		"wiki": "Siege_of_Smolensk_(1632–1633)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1632-10-28",
+		"to": "1633-10-04",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1140492"
+		]
+	},
+	{
+		"wd": "Q167259",
+		"name": "Battle of Lützen",
+		"wiki": "Battle_of_Lützen_(1632)",
+		"importance": 38,
+		"kind": "battle",
+		"from": "1632-11-16",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q5037054",
+		"name": "Capture of Saint Martin",
+		"wiki": "Capture_of_Saint_Martin_(1633)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1633-06-25",
+		"to": "1633-07-01",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q74302",
+		"name": "Polish–Ottoman War of 1633–34",
+		"wiki": "Polish–Ottoman_War_(1633–1634)",
+		"importance": 16,
+		"kind": "war",
+		"from": "1633",
+		"to": "1634",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q112801307"
+		]
+	},
+	{
+		"wd": "Q2025874",
+		"name": "Battle of Liaoluo Bay",
+		"wiki": "Battle_of_Liaoluo_Bay",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1633-07-07",
+		"to": "1633-10-22",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q481354",
+		"name": "Battle of Oldendorf",
+		"wiki": "Battle_of_Oldendorf",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1633-07-08",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q20628217",
+		"name": "Siege of Yakutsk",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1634-01-09",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q4329624",
+		"name": "Siege of Belaya",
+		"wiki": "Siege_of_Belaya",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1634-02",
+		"to": "1634-03",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1140492"
+		]
+	},
+	{
+		"wd": "Q1383153",
+		"name": "Treaty of Polyanovka",
+		"wiki": "Treaty_of_Polyanovka",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1634-06-14",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q312212",
+		"name": "Battle of Nördlingen",
+		"wiki": "Battle_of_Nördlingen_(1634)",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1634-09-05",
+		"to": "1634-09-06",
+		"parts": [
+			"duchy-of-lorraine",
+			"electorate-of-bavaria",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"swedish-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q617333",
+		"name": "Franco-Spanish War",
+		"wiki": "Franco-Spanish_War_(1635–1659)",
+		"importance": 31,
+		"kind": "war",
+		"from": "1635-05-19",
+		"to": "1659-11-07",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q7510387",
+		"name": "Siege of Schenkenschans",
+		"wiki": "Siege_of_Schenkenschans",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1635-07-30",
+		"to": "1636-04-30",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q573173",
+		"name": "Treaty of Stuhmsdorf",
+		"wiki": "Treaty_of_Stuhmsdorf",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1635-09-12",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q428972",
+		"name": "Battle of Wittstock",
+		"wiki": "Battle_of_Wittstock",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1636-10-04",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2589203",
+		"name": "Battle off Lizard Point",
+		"wiki": "Battle_off_Lizard_Point",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1637-02-18",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q127604703",
+		"name": "Mughal–Safavid War",
+		"wiki": "Mughal–Safavid_War_(1637–1638)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1637",
+		"to": "1638",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q4058439",
+		"name": "Siege of Azov (1637–1642)",
+		"wiki": "Siege_of_Azov_(1637–1642)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1637",
+		"to": "1642",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2330975",
+		"name": "Siege of Breda",
+		"wiki": "Siege_of_Breda_(1637)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1637-07-21",
+		"to": "1637-10-11",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2377749",
+		"name": "Siege of Venlo",
+		"wiki": "Siege_of_Venlo_(1637)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1637-08-20",
+		"to": "1637-08-25",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2889138",
+		"name": "Siege of Leucate",
+		"wiki": "Siege_of_Leucate",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1637-08-27",
+		"to": "1637-09-29",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q331518",
+		"name": "Battle of Rheinfelden",
+		"wiki": "Battle_of_Rheinfelden",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1638-02-28",
+		"to": "1638-03-02",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2888520",
+		"name": "Siege of Fuenterrabía",
+		"wiki": "Siege_of_Fuenterrabía_(1638)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1638-06",
+		"to": "1638-09-07",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q2065551",
+		"name": "Ostryanyn Uprising",
+		"wiki": "Ostryanyn_uprising",
+		"importance": 6,
+		"kind": "war",
+		"from": "1638",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2577772",
+		"name": "Wars of the Three Kingdoms",
+		"wiki": "Wars_of_the_Three_Kingdoms",
+		"importance": 33,
+		"kind": "war",
+		"from": "1638",
+		"to": "1651",
+		"parts": [
+			"confederate-ireland"
+		]
+	},
+	{
+		"wd": "Q4871118",
+		"name": "Battle of Goa",
+		"wiki": "Battle_of_Goa_(1638)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1638",
+		"to": "1639",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q331565",
+		"name": "Siege of Breisach",
+		"wiki": "Siege_of_Breisach",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1638-08-18",
+		"to": "1638-12-17",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q1795012",
+		"name": "Battle of Getaria",
+		"wiki": "Battle_of_Getaria",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1638-08-22",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q1411470",
+		"name": "Battle of Vlotho",
+		"wiki": "Battle_of_Vlotho",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1638-10-17",
+		"parts": [
+			"kingdom-of-england",
+			"united-kingdom"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q5036981",
+		"name": "Capture of Baghdad (1638)",
+		"wiki": "Siege_of_Baghdad_(1638)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1638-11-15",
+		"to": "1638-12-25",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q163476"
+		]
+	},
+	{
+		"wd": "Q807843",
+		"name": "Bishops' Wars",
+		"wiki": "Bishops'_Wars",
+		"importance": 25,
+		"kind": "war",
+		"from": "1639-03-21",
+		"to": "1640-09",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q2577772"
+		]
+	},
+	{
+		"wd": "Q245811",
+		"name": "Battle of Chemnitz",
+		"wiki": "Battle_of_Chemnitz",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1639-04-14",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2060524",
+		"name": "Treaty of Zuhab",
+		"wiki": "Treaty_of_Zuhab",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "1639-05-17",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q675999",
+		"name": "Battle of the Downs",
+		"wiki": "Battle_of_the_Downs",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1639-10-21",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432",
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q1348955",
+		"name": "Reapers' War",
+		"wiki": "Reapers'_War",
+		"importance": 26,
+		"kind": "war",
+		"from": "1640-06-07",
+		"to": "1659-10-13",
+		"parts": [
+			"habsburg-spain",
+			"kingdom-of-france",
+			"principality-of-catalonia"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q4337398",
+		"name": "Siege of Malacca",
+		"wiki": "Siege_of_Malacca_(1640–1641)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1640-08-03",
+		"to": "1641-01-14",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q976820",
+		"name": "Battle of Newburn",
+		"wiki": "Battle_of_Newburn",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1640-08-28",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q807843"
+		]
+	},
+	{
+		"wd": "Q1501724",
+		"name": "Portuguese Restoration War",
+		"wiki": "Portuguese_Restoration_War",
+		"importance": 33,
+		"kind": "war",
+		"from": "1640-12-01",
+		"to": "1668-02-13",
+		"parts": [
+			"dutch-republic",
+			"habsburg-spain",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2886888",
+		"name": "Battle of Cambrils",
+		"wiki": "Battle_of_Cambrils",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1640-12-13",
+		"to": "1640-12-16",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"principality-of-catalonia"
+		],
+		"partOf": [
+			"Q1348955"
+		]
+	},
+	{
+		"wd": "Q20966109",
+		"name": "Battle of Preßnitz",
+		"wiki": "Battle_of_Preßnitz",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1641-03-27",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q7970865",
+		"name": "Wars of Castro",
+		"wiki": "Wars_of_Castro",
+		"importance": 11,
+		"kind": "war",
+		"from": "1641",
+		"to": "1649",
+		"parts": [
+			"duchy-of-castro",
+			"duchy-of-parma-and-piacenza"
+		]
+	},
+	{
+		"wd": "Q830246",
+		"name": "Battle of La Marfée",
+		"wiki": "Battle_of_La_Marfée",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1641-07-06",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"principality-of-sedan"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q1672808",
+		"name": "Irish Confederate Wars",
+		"wiki": "Irish_Confederate_Wars",
+		"importance": 16,
+		"kind": "war",
+		"from": "1641-10",
+		"to": "1653-04",
+		"parts": [
+			"confederate-ireland"
+		],
+		"partOf": [
+			"Q2577772"
+		]
+	},
+	{
+		"wd": "Q2890861",
+		"name": "Battle of Cape St. Vincent",
+		"wiki": "Battle_of_Cape_St._Vincent_(1641)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1641-11-04",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q3080946",
+		"name": "Siege of Perpignan",
+		"wiki": "Siege_of_Perpignan_(1642)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1641-11-04",
+		"to": "1642-09-09",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"principality-of-catalonia"
+		],
+		"partOf": [
+			"Q1348955"
+		]
+	},
+	{
+		"wd": "Q1740516",
+		"name": "Battle of Honnecourt",
+		"wiki": "Battle_of_Honnecourt",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1642-05-26",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q2888111",
+		"name": "Battle of Barcelona",
+		"wiki": "Battle_of_Barcelona",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1642-06-29",
+		"to": "1642-07-03",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q261345",
+		"name": "Battle of Lleida",
+		"wiki": "Battle_of_Lleida_(1642)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1642-10-07",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"principality-of-catalonia"
+		],
+		"partOf": [
+			"Q1348955"
+		]
+	},
+	{
+		"wd": "Q1754785",
+		"name": "Battle of Breitenfeld",
+		"wiki": "Battle_of_Breitenfeld_(1642)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1642-10-23",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q728480",
+		"name": "Battle of Rocroi",
+		"wiki": "Battle_of_Rocroi",
+		"importance": 34,
+		"kind": "battle",
+		"from": "1643-05-19",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q2659382",
+		"name": "Battle of Cartagena",
+		"wiki": "Battle_of_Cartagena_(1643)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1643-09-03",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q1436705",
+		"name": "Battle of Tuttlingen",
+		"wiki": "Battle_of_Tuttlingen",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1643-11-24",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q4871933",
+		"name": "Battle of Ochmatów",
+		"wiki": "Battle_of_Okhmativ_(1644)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1644-01-30",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q551218",
+		"name": "Action of 16 May 1644",
+		"wiki": "Battle_of_Listerdyb",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1644-05-16",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q423522",
+		"name": "Battle of Colberger Heide",
+		"wiki": "Battle_of_Colberger_Heide",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1644-07-01",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q392121",
+		"name": "Battle of Fehmarn",
+		"wiki": "Battle_of_Fehmarn_(1644)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1644-10-13",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q1584586",
+		"name": "Battle of Jüterbog",
+		"wiki": "Battle_of_Jüterbog",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1644-12-03",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q1415925",
+		"name": "Battle of Jankau",
+		"wiki": "Battle_of_Jankau",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1645-03-06",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q913821",
+		"name": "Battle of Herbsthausen",
+		"wiki": "Battle_of_Herbsthausen",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1645-05-02",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q699602",
+		"name": "Cretan War of 1645-1669",
+		"wiki": "Cretan_War_(1645–1669)",
+		"importance": 36,
+		"kind": "war",
+		"from": "1645-06-23",
+		"to": "1669",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q630142",
+		"name": "Battle of Nördlingen",
+		"wiki": "Battle_of_Nördlingen_(1645)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1645-08-03",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q850497",
+		"name": "Second Treaty of Brömsebro",
+		"wiki": "Treaty_of_Brömsebro_(1645)",
+		"importance": 24,
+		"kind": "treaty",
+		"from": "1645-08-23",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2013484",
+		"name": "Siege of Hulst",
+		"wiki": "Siege_of_Hulst_(1645)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1645-10-07",
+		"to": "1645-11-04",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2888024",
+		"name": "Battle of Orbetello",
+		"wiki": "Battle_of_Orbetello",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1646-06-14",
+		"to": "1646-06-16",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q3485880",
+		"name": "Siege of Dunkirk",
+		"wiki": "Siege_of_Dunkirk_(1646)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1646-09-07",
+		"to": "1646-10-11",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q164432",
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q494896",
+		"name": "Battle of Dungan's Hill",
+		"wiki": "Battle_of_Dungan's_Hill",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1647-08",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q1672808"
+		]
+	},
+	{
+		"wd": "Q681800",
+		"name": "Peace of Münster",
+		"wiki": "Peace_of_Münster",
+		"importance": 30,
+		"kind": "treaty",
+		"from": "1648-03-01",
+		"parts": [
+			"dutch-republic",
+			"spain"
+		],
+		"partOf": [
+			"Q150995"
+		]
+	},
+	{
+		"wd": "Q1073645",
+		"name": "Battle of Zhovti Vody",
+		"wiki": "Battle_of_Zhovti_Vody",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1648-04-29",
+		"to": "1648-05-16",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q701094",
+		"name": "Siege of Candia",
+		"wiki": "Siege_of_Candia",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1648-05-01",
+		"to": "1669-09-27",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q519818",
+		"name": "Battle of Zusmarshausen",
+		"wiki": "Battle_of_Zusmarshausen",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1648-05-17",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q2443770",
+		"name": "Battle of Korsuń",
+		"wiki": "Battle_of_Korsuń",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1648-05-26",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2484797",
+		"name": "Treaty of Concordia",
+		"wiki": "Treaty_of_Concordia",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1648",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q7302285",
+		"name": "Recapture of Angola",
+		"wiki": "Recapture_of_Angola",
+		"importance": 5,
+		"kind": "war",
+		"from": "1648-07-12",
+		"to": "1648-08-15",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q3494380",
+		"name": "Battle of Prague",
+		"wiki": "Battle_of_Prague_(1648)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1648-07-25",
+		"to": "1648-11-01",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q2487"
+		]
+	},
+	{
+		"wd": "Q501922",
+		"name": "Battle of Starokostiantyniv",
+		"wiki": "Battle_of_Kostiantyniv",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1648-07-26",
+		"to": "1648-07-28",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q510943",
+		"name": "Battle of Preston",
+		"wiki": "Battle_of_Preston_(1648)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1648-08-17",
+		"to": "1648-08-19",
+		"parts": [
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q1973061",
+		"name": "Battle of Pyliavtsi",
+		"wiki": "Battle_of_Pyliavtsi",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1648-09-13",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q150995",
+		"name": "Peace of Westph",
+		"wiki": "Peace_of_Westphalia",
+		"importance": 81,
+		"kind": "treaty",
+		"from": "1648-10-24",
+		"parts": [
+			"dutch-republic",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"spanish-empire",
+			"swedish-empire",
+			"switzerland"
+		]
+	},
+	{
+		"wd": "Q501828",
+		"name": "Battle of Mazyr",
+		"wiki": "Battle_of_Mazyr",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1649-02-08",
+		"to": "1649-02-09",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2888513",
+		"name": "Battle of Focchies",
+		"wiki": "Battle_of_Focchies",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1649-05-12",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q16931483",
+		"name": "Mughal–Safavid War",
+		"wiki": "Mughal–Safavid_war_(1649–1653)",
+		"importance": 12,
+		"kind": "war",
+		"from": "1649",
+		"to": "1653",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q831792",
+		"name": "Siege of Zbarazh",
+		"wiki": "Siege_of_Zbarazh",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1649-07-10",
+		"to": "1649-08-22",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2660862",
+		"name": "Battle of Loyew",
+		"wiki": "Battle_of_Loyew_(1649)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1649-07-31",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q1461766",
+		"name": "Battle of Rathmines",
+		"wiki": "Battle_of_Rathmines",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1649-08-02",
+		"parts": [
+			"commonwealth-of-england"
+		],
+		"partOf": [
+			"Q1672808"
+		]
+	},
+	{
+		"wd": "Q2470292",
+		"name": "Battle of Zboriv",
+		"wiki": "Battle_of_Zboriv_(1649)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1649-08-15",
+		"to": "1649-08-17",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2605977",
+		"name": "Battle of Dunbar",
+		"wiki": "Battle_of_Dunbar_(1650)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1650-09-03",
+		"parts": [
+			"commonwealth-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q2577772"
+		]
+	},
+	{
+		"wd": "Q593045",
+		"name": "Battle of Berestechko",
+		"wiki": "Battle_of_Berestechko",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1651-06-28",
+		"to": "1651-06-30",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q8543350",
+		"name": "Russo-Persian Wars",
+		"wiki": "Russo-Persian_Wars",
+		"importance": 26,
+		"kind": "war",
+		"from": "1651",
+		"to": "1828",
+		"parts": [
+			"afsharid-iran",
+			"safavid-iran",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q982754",
+		"name": "Battle of Loyew",
+		"wiki": "Battle_of_Loyew_(1651)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1651-07-06",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2889584",
+		"name": "Action of 10 July 1651",
+		"wiki": "Action_of_10_July_1651",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1651-07-10",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q2887993",
+		"name": "Battle of Inverkeithing",
+		"wiki": "Battle_of_Inverkeithing",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1651-07-20",
+		"parts": [
+			"commonwealth-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q2577772"
+		]
+	},
+	{
+		"wd": "Q675324",
+		"name": "Battle of Wigan Lane",
+		"wiki": "Battle_of_Wigan_Lane",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1651-08-25",
+		"parts": [
+			"commonwealth-of-england"
+		]
+	},
+	{
+		"wd": "Q1116626",
+		"name": "Battle of Worcester",
+		"wiki": "Battle_of_Worcester",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1651-09-03",
+		"parts": [
+			"commonwealth-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q2577772"
+		]
+	},
+	{
+		"wd": "Q2379459",
+		"name": "Treaty of Bila Tserkva",
+		"wiki": "Treaty_of_Bila_Tserkva",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1651-09-18",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q4087362",
+		"name": "Battle of Bila Tserkva",
+		"wiki": "Battle_of_Bila_Tserkva_(1651)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1651-09-24",
+		"to": "1651-09-25",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2236860",
+		"name": "Battle of Batih",
+		"wiki": "Battle_of_Batih",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1652-06-01",
+		"to": "1652-06-02",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q755170",
+		"name": "Anglo-Dutch Wars",
+		"wiki": "Anglo-Dutch_wars",
+		"importance": 49,
+		"kind": "war",
+		"from": "1652",
+		"to": "1784",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2890900",
+		"name": "Battle of the Faubourg St Antoine",
+		"wiki": "Battle_of_the_Faubourg_St_Antoine",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1652-07-02",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q654441",
+		"name": "Battle of Vezekény",
+		"wiki": "Battle_of_Vezekény",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1652-08-26",
+		"parts": [
+			"kingdom-of-hungary",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q1814482",
+		"name": "Battle of Elba",
+		"wiki": "Battle_of_Elba",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1652-09-06",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q1814494",
+		"name": "Battle of the Kentish Knock",
+		"wiki": "Battle_of_the_Kentish_Knock",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1652-10-08",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q1576717",
+		"name": "Battle of Dungeness",
+		"wiki": "Battle_of_Dungeness",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1652-12-10",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q2003416",
+		"name": "Battle of Portland",
+		"wiki": "Battle_of_Portland",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1653-02-28",
+		"to": "1653-03-02",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q2204664",
+		"name": "Battle of Leghorn",
+		"wiki": "Battle_of_Leghorn",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1653-03-14",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q2576318",
+		"name": "Battle of Finta",
+		"wiki": "Battle_of_Finta",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1653-05-27",
+		"parts": [
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q2063617",
+		"name": "Battle of the Gabbard",
+		"wiki": "Battle_of_the_Gabbard",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1653-06-12",
+		"to": "1653-06-13",
+		"parts": [
+			"commonwealth-of-england",
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q12134924",
+		"name": "Siege of Suczawa",
+		"wiki": "Siege_of_Suceava_(1653)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1653-08-21",
+		"to": "1653-10-09",
+		"parts": [
+			"moldavia",
+			"polish-lithuanian-commonwealth",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q4087375",
+		"name": "Battle of Zhvanets",
+		"wiki": "Siege_of_Zhvanets",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1653-09",
+		"to": "1653-12-15",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q486511",
+		"name": "Treaty of Westminster",
+		"wiki": "Treaty_of_Westminster_(1654)",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1654-04-15",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q201587",
+		"name": "Act of Seclusion",
+		"wiki": "Act_of_Seclusion",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1654-05-04",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q4816420",
+		"name": "Battle of the Dardanelles",
+		"wiki": "Battle_of_the_Dardanelles_(1654)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1654-05-16",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q369291",
+		"name": "Anglo-Spanish War",
+		"wiki": "Anglo-Spanish_War_(1654–1660)",
+		"importance": 23,
+		"kind": "war",
+		"from": "1654",
+		"to": "1660",
+		"parts": [
+			"commonwealth-of-england",
+			"habsburg-spain",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q631991",
+		"name": "Russo-Polish War",
+		"wiki": "Polish–Russian_War_(1654–1667)",
+		"importance": 40,
+		"kind": "war",
+		"from": "1654",
+		"to": "1667",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q65164848",
+		"name": "Siege of Mstislav",
+		"wiki": "Siege_of_Mstsislaw",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1654",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2657186",
+		"name": "Battle of Shklow",
+		"wiki": "Battle_of_Shklow",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1654-08-12",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2459908",
+		"name": "Battle of Shepeleviche",
+		"wiki": "Battle_of_Shepeleviche",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1654-08-24",
+		"to": "1654-08-25",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2467168",
+		"name": "Battle of Okhmativ",
+		"wiki": "Battle_of_Okhmativ_(1655)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1655-01-29",
+		"to": "1655-02-01",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4872903",
+		"name": "Battle of the Dardanelles",
+		"wiki": "Battle_of_the_Dardanelles_(1655)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1655-06-21",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q631163",
+		"name": "Deluge",
+		"wiki": "Deluge_(history)",
+		"importance": 36,
+		"kind": "war",
+		"from": "1655",
+		"to": "1660",
+		"parts": [
+			"brandenburg-prussia",
+			"crimean-khanate",
+			"denmark-norway",
+			"dutch-republic",
+			"grand-duchy-of-lithuania",
+			"habsburg-monarchy",
+			"kingdom-of-hungary",
+			"moldavia",
+			"polish-lithuanian-commonwealth",
+			"principality-of-transylvania-1570-1711",
+			"swedish-empire",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q654006",
+		"name": "Second Northern War",
+		"wiki": "Northern_War_of_1655–1660",
+		"importance": 42,
+		"kind": "war",
+		"from": "1655",
+		"to": "1660",
+		"parts": [
+			"denmark-norway",
+			"dutch-republic",
+			"habsburg-monarchy",
+			"margraviate-of-brandenburg",
+			"polish-lithuanian-commonwealth",
+			"principality-of-transylvania-1570-1711",
+			"sweden",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q540918",
+		"name": "Battle of Ujście",
+		"wiki": "Battle_of_Ujście",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1655-07-24",
+		"to": "1655-07-25",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q4087367",
+		"name": "Battle of Vilnius",
+		"wiki": "Battle_of_Vilnius_(1655)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1655-08-08",
+		"to": "1655-08-10",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4872407",
+		"name": "Battle of Sobota",
+		"wiki": "Battle_of_Sobota",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1655-08-23",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q2615519",
+		"name": "Battle of Żarnów",
+		"wiki": "Battle_of_Żarnów",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1655-09-16",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q2615524",
+		"name": "Battle of Nowy Dwór Mazowiecki",
+		"wiki": "Battle_of_Nowy_Dwór_Mazowiecki",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1655-09-20",
+		"to": "1655-09-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q608163",
+		"name": "Siege of Kraków",
+		"wiki": "Siege_of_Kraków",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1655-09-25",
+		"to": "1655-10-13",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q2453661",
+		"name": "Battle of Horodok",
+		"wiki": "Battle_of_Horodok_(1655)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1655-09-29",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4872752",
+		"name": "Battle of Wojnicz",
+		"wiki": "Battle_of_Wojnicz",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1655-10-03",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q4087390",
+		"name": "Battle of Ozerna",
+		"wiki": "Battle_of_Ozerna",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1655-11-20",
+		"to": "1655-11-22",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q815146",
+		"name": "Siege of Jasna Góra",
+		"wiki": "Siege_of_Jasna_Góra",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1655-11-28",
+		"to": "1655-12-27",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q720886",
+		"name": "Battle of Gołąb",
+		"wiki": "Battle_of_Gołąb",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1656-02-18",
+		"to": "1656-02-19",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q1195414",
+		"name": "Battle of Jarosław",
+		"wiki": "Battle_of_Jarosław_(1656)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1656-03-15",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q721676",
+		"name": "Battle of Warka",
+		"wiki": "Battle_of_Warka",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1656-04-07",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q964544",
+		"name": "Siege of Warsaw",
+		"wiki": "Siege_of_Warsaw_(1656)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1656-04-24",
+		"to": "1656-07-01",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163"
+		]
+	},
+	{
+		"wd": "Q4871509",
+		"name": "Battle of Kłecko",
+		"wiki": "Battle_of_Kłecko",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1656-05-07",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q256563",
+		"name": "Battle of the Dardanelles",
+		"wiki": "Battle_of_the_Dardanelles_(1656)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1656-06-26",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q426926",
+		"name": "Battle of Warsaw",
+		"wiki": "Battle_of_Warsaw_(1656)",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1656-07-28",
+		"to": "1656-07-30",
+		"parts": [
+			"brandenburg-prussia",
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q1033722",
+		"name": "Battle of Łowicz",
+		"wiki": "Battle_of_Łowicz",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1656-08-25",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q767980",
+		"name": "Treaty of Butre",
+		"wiki": "Treaty_of_Butre",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1656-08-27",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q4870824",
+		"name": "Battle of Cádiz",
+		"wiki": "Battle_of_Cádiz_(1656)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1656-09-09",
+		"parts": [
+			"commonwealth-of-england",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q369291"
+		]
+	},
+	{
+		"wd": "Q693388",
+		"name": "Battle of Prostken",
+		"wiki": "Battle_of_Prostki",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1656-10-08",
+		"parts": [
+			"brandenburg-prussia",
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q4871016",
+		"name": "Battle of Filipów",
+		"wiki": "Battle_of_Filipów",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1656-10-22",
+		"parts": [
+			"brandenburg-prussia",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q631163",
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q1502680",
+		"name": "Truce of Vilna",
+		"wiki": "Truce_of_Vilna",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1656-11-03",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q319554",
+		"name": "Treaty of Labiau",
+		"wiki": "Treaty_of_Labiau",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1656-11-20",
+		"parts": [
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q4870737",
+		"name": "Battle of Chojnice",
+		"wiki": "Battle_of_Chojnice_(1656)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1656-12-25",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q1325495",
+		"name": "Battle of Santa Cruz de Tenerife",
+		"wiki": "Battle_of_Santa_Cruz_de_Tenerife_(1657)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1657-04-20",
+		"parts": [
+			"commonwealth-of-england",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q369291"
+		]
+	},
+	{
+		"wd": "Q11794882",
+		"name": "Siege of Kraków",
+		"wiki": "Siege_of_Kraków_(1657)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1657-07-01",
+		"to": "1657-08-01",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q2890660",
+		"name": "Battle of the Dardanelles",
+		"wiki": "Battle_of_the_Dardanelles_(1657)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1657-07-17",
+		"to": "1657-07-19",
+		"parts": [
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q699602"
+		]
+	},
+	{
+		"wd": "Q12113288",
+		"name": "Treaty of Korsun",
+		"wiki": "Treaty_of_Korsun",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1657-10-16",
+		"parts": [
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q212234",
+		"name": "Treaty of Roskilde",
+		"wiki": "Treaty_of_Roskilde",
+		"importance": 40,
+		"kind": "treaty",
+		"from": "1658-03-08",
+		"parts": [
+			"denmark-norway",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q1526883",
+		"name": "Battle of the Dunes",
+		"wiki": "Battle_of_the_Dunes_(1658)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1658-06-14",
+		"parts": [
+			"commonwealth-of-england",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q369291",
+			"Q617333"
+		]
+	},
+	{
+		"wd": "Q3118988",
+		"name": "Carib Expulsion",
+		"wiki": "Carib_expulsion_from_Martinique",
+		"importance": 5,
+		"kind": "war",
+		"from": "1658",
+		"to": "1660-03-31",
+		"parts": [
+			"french-colonial-empire"
+		]
+	},
+	{
+		"wd": "Q386038",
+		"name": "Treaty of Hadiach",
+		"wiki": "Treaty_of_Hadiach",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1658-09-16",
+		"parts": [
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q4087366",
+		"name": "Battle of Werki",
+		"wiki": "Battle_of_Verkiai",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1658-09-24",
+		"to": "1658-10-11",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2068144",
+		"name": "Treaty of Valiesar",
+		"wiki": "Treaty_of_Valiesar",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1658-12-20",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q541566",
+		"name": "Battle of Kolding",
+		"wiki": "Siege_of_Kolding_(1658)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1658-12-25",
+		"parts": [
+			"denmark",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q654006"
+		]
+	},
+	{
+		"wd": "Q4087389",
+		"name": "Battle of Myadel",
+		"wiki": "Battle_of_Myadel",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1659-02-08",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4130830",
+		"name": "Concert of The Hague",
+		"wiki": "Concert_of_The_Hague_(1659)",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1659",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q2620862",
+		"name": "Battle of Konotop",
+		"wiki": "Battle_of_Konotop",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1659-07-08",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4849424",
+		"name": "Bakhtrioni Uprising",
+		"wiki": "Bakhtrioni_uprising",
+		"importance": 6,
+		"kind": "war",
+		"from": "1659-09",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q221670",
+		"name": "Treaty of the Pyrenees",
+		"wiki": "Treaty_of_the_Pyrenees",
+		"importance": 42,
+		"kind": "treaty",
+		"from": "1659-11-07",
+		"parts": [
+			"habsburg-spain",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4337397",
+		"name": "Siege of Lyakhavichy",
+		"wiki": "Siege_of_Lyakhavichy",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1660-03-23",
+		"to": "1660-06-28",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q17335",
+		"name": "Treaty of Oliva",
+		"wiki": "Treaty_of_Oliva",
+		"importance": 38,
+		"kind": "treaty",
+		"from": "1660-05-03",
+		"parts": [
+			"brandenburg-prussia",
+			"habsburg-monarchy",
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q829702",
+		"name": "Treaty of Copenhagen",
+		"wiki": "Treaty_of_Copenhagen_(1660)",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "1660-05-27",
+		"parts": [
+			"denmark-norway",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q2011225",
+		"name": "Battle of Polonka",
+		"wiki": "Battle_of_Polonka",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1660-06-29",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q11794848",
+		"name": "Siege of Borysowa",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1660-07",
+		"to": "1660-08",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2065565",
+		"name": "Battle of Lyubar",
+		"wiki": "Battle_of_Lyubar",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1660-09-14",
+		"to": "1660-09-27",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4087352",
+		"name": "Battle of Basya",
+		"wiki": "Battle_of_the_Basya_River",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1660-09-24",
+		"to": "1660-10-10",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2042800",
+		"name": "Battle of Chudniv",
+		"wiki": "Battle_of_Chudniv",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1660-09-27",
+		"to": "1660-11-02",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4087400",
+		"name": "Battle of Slobodyshche",
+		"wiki": "Battle_of_Slobodyshche",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1660-10-07",
+		"to": "1660-10-08",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q6510220",
+		"name": "Mogilev uprising (1661)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1661-02-01",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2383784",
+		"name": "Treaty of The Hague",
+		"wiki": "Treaty_of_The_Hague_(1661)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1661-08-06",
+		"parts": [
+			"dutch-republic",
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q2065680",
+		"name": "Battle of Kushliki",
+		"wiki": "Battle_of_Kushliki",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1661-11-04",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q258679",
+		"name": "Austro-Turkish War of 1663–1664",
+		"wiki": "Austro-Turkish_War_(1663–1664)",
+		"importance": 24,
+		"kind": "war",
+		"from": "1663",
+		"to": "1664",
+		"parts": [
+			"duchy-of-savoy",
+			"holy-roman-empire",
+			"kingdom-of-croatia-habsburg",
+			"kingdom-of-hungary",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q269479",
+		"name": "Battle of Köbölkút",
+		"wiki": "Battle_of_Köbölkút",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1663-08-06",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q258679"
+		]
+	},
+	{
+		"wd": "Q1470965",
+		"name": "Siege of Érsekújvár",
+		"wiki": "Siege_of_Érsekújvár_(1663)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1663-08-13",
+		"to": "1663-09-26",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q258679"
+		]
+	},
+	{
+		"wd": "Q9173569",
+		"name": "Battle of Stavishche",
+		"wiki": "Battle_of_Stavyshche",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1664-01-16",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q2065069",
+		"name": "Siege of Hlukhiv",
+		"wiki": "Siege_of_Hlukhiv",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1664-01-22",
+		"to": "1664-02-09",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q4087361",
+		"name": "Battle of Vitebsk (1664)",
+		"wiki": "Battle_of_Vitebsk_(1664)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1664-06-05",
+		"to": "1664-06-06",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q631991"
+		]
+	},
+	{
+		"wd": "Q1160506",
+		"name": "Siege of Léva",
+		"wiki": "Siege_of_Léva",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1664-07-19",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q258679"
+		]
+	},
+	{
+		"wd": "Q170113",
+		"name": "Battle of Saint Gotthard",
+		"wiki": "Battle_of_Saint_Gotthard_(1664)",
+		"importance": 32,
+		"kind": "battle",
+		"from": "1664-08-01",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q258679"
+		]
+	},
+	{
+		"wd": "Q681401",
+		"name": "Peace of Vasvár",
+		"wiki": "Peace_of_Vasvár",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1664-08-10",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q916495",
+		"name": "Second Anglo-Dutch War",
+		"wiki": "Second_Anglo-Dutch_War",
+		"importance": 38,
+		"kind": "war",
+		"from": "1665-03-04",
+		"to": "1667-07-31",
+		"parts": [
+			"denmark-norway",
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-scotland",
+			"prince-bishopric-of-munster"
+		],
+		"partOf": [
+			"Q755170"
+		]
+	},
+	{
+		"wd": "Q1568932",
+		"name": "Battle of Lowestoft",
+		"wiki": "Battle_of_Lowestoft",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1665-06-13",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q916495"
+		]
+	},
+	{
+		"wd": "Q2889383",
+		"name": "Battle of Montes Claros",
+		"wiki": "Battle_of_Montes_Claros",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1665-06-17",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q1501724"
+		]
+	},
+	{
+		"wd": "Q1752752",
+		"name": "Battle of Mbwila",
+		"wiki": "Battle_of_Mbwila",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1665-10-29",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q4303995",
+		"name": "Moscow Articles of 1665",
+		"wiki": "Moscow_Articles_of_1665",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1665-10-31",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q944506",
+		"name": "St. James's Day Battle",
+		"wiki": "St._James'_Day_Battle",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1666-08-04",
+		"to": "1666-08-05",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q916495"
+		]
+	},
+	{
+		"wd": "Q2340910",
+		"name": "Battle of Ścianą",
+		"wiki": "Battle_of_Brailov_(1666)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1666-12-19",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q721168",
+		"name": "Truce of Andrusovo",
+		"wiki": "Truce_of_Andrusovo",
+		"importance": 32,
+		"kind": "treaty",
+		"from": "1667-01-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q25857",
+		"name": "War of Devolution",
+		"wiki": "War_of_Devolution",
+		"importance": 37,
+		"kind": "war",
+		"from": "1667-05-24",
+		"to": "1668-05-02",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q331740",
+		"name": "Raid on the Medway",
+		"wiki": "Raid_on_the_Medway",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1667-06-09",
+		"to": "1667-06-14",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q916495"
+		]
+	},
+	{
+		"wd": "Q3486044",
+		"name": "Siege of Tournai",
+		"wiki": "Siege_of_Tournai_(1667)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1667-06-21",
+		"to": "1667-06-26",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q25857"
+		]
+	},
+	{
+		"wd": "Q1628339",
+		"name": "Razin's Rebellion",
+		"importance": 11,
+		"kind": "war",
+		"from": "1667",
+		"to": "1671",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q1431007",
+		"name": "Treaty of Breda",
+		"wiki": "Treaty_of_Breda_(1667)",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1667-07-31",
+		"parts": [
+			"denmark-norway",
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q897302",
+		"name": "Battle of Podhajce",
+		"wiki": "Battle_of_Podhajce_(1667)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1667-10-06",
+		"to": "1667-10-16",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q1456443",
+		"name": "Treaty of Lisbon",
+		"wiki": "Treaty_of_Lisbon_(1668)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1668-02-13",
+		"parts": [
+			"portugal",
+			"spain"
+		]
+	},
+	{
+		"wd": "Q327270",
+		"name": "treaty of Aix-la-Chapelle",
+		"wiki": "Treaty_of_Aix-la-Chapelle_(1668)",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1668-05-02",
+		"parts": [
+			"kingdom-of-france",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q2198292",
+		"name": "Triple Alliance",
+		"wiki": "Triple_Alliance_(1668)",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "1668",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q25414493",
+		"name": "Henry Morgan's raid on Porto Bello",
+		"wiki": "Henry_Morgan's_raid_on_Porto_Bello",
+		"importance": 5,
+		"kind": "war",
+		"from": "1668-07-10",
+		"to": "1668-08-02",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q11688154",
+		"name": "Henry Morgan's Panama expedition",
+		"wiki": "Henry_Morgan's_Panama_expedition",
+		"importance": 8,
+		"kind": "war",
+		"from": "1670-12-16",
+		"to": "1671-03-05",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q1808375",
+		"name": "Battle of Solebay",
+		"wiki": "Battle_of_Solebay",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1672-05-28",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q755170"
+		]
+	},
+	{
+		"wd": "Q74298",
+		"name": "Polish–Ottoman War of 1672–1676",
+		"wiki": "Polish–Ottoman_War_(1672–1676)",
+		"importance": 27,
+		"kind": "war",
+		"from": "1672",
+		"to": "1676",
+		"parts": [
+			"crimean-khanate",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q112801307"
+		]
+	},
+	{
+		"wd": "Q681814",
+		"name": "Siege of Groningen",
+		"wiki": "Siege_of_Groningen_(1672)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1672-07-09",
+		"to": "1672-08-17",
+		"parts": [
+			"dutch-republic",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4087382",
+		"name": "Battle of Ładyżyn",
+		"wiki": "Battle_of_Ładyżyn",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1672-07-18",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q949294",
+		"name": "Siege of Kamenets",
+		"wiki": "Siege_of_Kamenets",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1672-08-18",
+		"to": "1672-08-27",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q11688191",
+		"name": "Battle of Komarno",
+		"wiki": "Battle_of_Komarno",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1672-10-09",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q2165429",
+		"name": "Treaty of Buchach",
+		"wiki": "Treaty_of_Buchach",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1672-10-18",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q2622403",
+		"name": "Second Battle of Schooneveld",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1673-06-14",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2064362",
+		"name": "Battle of Texel",
+		"wiki": "Battle_of_Texel",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1673-08-21",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q557258",
+		"name": "Siege of Bonn in 1673",
+		"wiki": "Siege_of_Bonn_(1673)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1673-11-03",
+		"to": "1673-11-12",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3636391",
+		"name": "Battle of Khotyn",
+		"wiki": "Battle_of_Khotyn_(1673)",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1673-11-11",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q672198",
+		"name": "Battle of Sinsheim",
+		"wiki": "Battle_of_Sinsheim",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1674-06-16",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q953063",
+		"name": "Treaty of Westminster",
+		"wiki": "Treaty_of_Westminster_(1674)",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1674",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q760026",
+		"name": "Messina revolt",
+		"wiki": "Messina_revolt",
+		"importance": 8,
+		"kind": "war",
+		"from": "1674-07",
+		"to": "1678-04",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q1783252",
+		"name": "Battle of Seneffe",
+		"wiki": "Battle_of_Seneffe",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1674-08-11",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1143181",
+		"name": "Battle of Entzheim",
+		"wiki": "Battle_of_Entzheim",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1674-10-04",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1717438",
+		"name": "Swedish invasion of Brandenburg",
+		"wiki": "Swedish_invasion_of_Brandenburg",
+		"importance": 7,
+		"kind": "war",
+		"from": "1674-12-25",
+		"to": "1675-06-28",
+		"parts": [
+			"holy-roman-empire",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2889422",
+		"name": "Battle of Mulhouse",
+		"wiki": "Battle_of_Mulhouse_(1674)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1674-12-29",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q166001",
+		"name": "Scanian War",
+		"wiki": "Scanian_War",
+		"importance": 34,
+		"kind": "war",
+		"from": "1675",
+		"to": "1679",
+		"parts": [
+			"brandenburg-prussia",
+			"denmark-norway",
+			"dutch-republic",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q303445",
+		"name": "Battle of Salzbach",
+		"wiki": "Battle_of_Salzbach",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1675-07-27",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q542191",
+		"name": "Battle of Konzer Brücke",
+		"wiki": "Battle_of_Konzer_Brücke",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1675-08-11",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q716425",
+		"name": "Battle of Lwów",
+		"wiki": "Battle_of_Lwów_(1675)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1675-08-24",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q885253",
+		"name": "Battle of Bloody Brook",
+		"wiki": "Battle_of_Bloody_Brook",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1675-09-18",
+		"parts": [
+			"british-empire"
+		]
+	},
+	{
+		"wd": "Q4337457",
+		"name": "Battle of Trembowla",
+		"wiki": "Battle_of_Trembowla",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1675-09-20",
+		"to": "1675-10-11",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q1814863",
+		"name": "Battle of Stromboli",
+		"wiki": "Battle_of_Stromboli",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1676-01-08",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q939845",
+		"name": "Battle of Augusta",
+		"wiki": "Battle_of_Augusta",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1676-04-22",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q717322",
+		"name": "Battle of Palermo",
+		"wiki": "Battle_of_Palermo",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1676-06-02",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4809918",
+		"name": "Battle of Żurawno",
+		"wiki": "Battle_of_Żurawno",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1676-09-25",
+		"to": "1676-10-14",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q1779177",
+		"name": "Treaty of Żurawno",
+		"wiki": "Treaty_of_Żurawno",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1676-10-17",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74298"
+		]
+	},
+	{
+		"wd": "Q3108282",
+		"name": "Siege of Valenciennes",
+		"wiki": "Siege_of_Valenciennes_(1676–1677)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1676-11",
+		"to": "1677-03-17",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1635922",
+		"name": "First Battle of Tobago",
+		"wiki": "Battles_of_Tobago",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1677-03-03",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2888498",
+		"name": "Battle of Møn",
+		"wiki": "Battle_of_Møn",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1677-05-31",
+		"to": "1677-06-01",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q166001"
+		]
+	},
+	{
+		"wd": "Q2265621",
+		"name": "Battle of Køge Bay",
+		"wiki": "Battle_of_Køge_Bay_(1677)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1677-07-01",
+		"to": "1677-07-02",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		],
+		"partOf": [
+			"Q166001"
+		]
+	},
+	{
+		"wd": "Q128388",
+		"name": "Treaty of Bakhchisarai",
+		"wiki": "Treaty_of_Bakhchisarai",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1681-01-03",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q1453186",
+		"name": "Action of 30 September 1681",
+		"wiki": "Action_of_30_September_1681",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1681-09-30",
+		"parts": [
+			"brandenburg-prussia",
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q2909585",
+		"name": "Bombardment of Algiers",
+		"wiki": "Bombardment_of_Algiers_(1682)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1682-07-23",
+		"to": "1682-09-12",
+		"parts": [
+			"kingdom-of-france",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q16010253",
+		"name": "Bombardment of Algiers",
+		"wiki": "Bombardment_of_Algiers_(1683)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1683-06-26",
+		"to": "1683-07-29",
+		"parts": [
+			"kingdom-of-france",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q74623",
+		"name": "Great Turkish War",
+		"wiki": "Great_Turkish_War",
+		"importance": 54,
+		"kind": "war",
+		"from": "1683",
+		"to": "1699",
+		"parts": [
+			"duchy-of-mantua",
+			"habsburg-monarchy",
+			"holy-roman-empire",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"prince-bishopric-of-montenegro",
+			"republic-of-venice",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q200855",
+		"name": "Battle of Vienna",
+		"wiki": "Battle_of_Vienna",
+		"importance": 65,
+		"kind": "battle",
+		"from": "1683-09-12",
+		"parts": [
+			"crimean-khanate",
+			"holy-roman-empire",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q694911",
+		"name": "Battle of Párkány",
+		"wiki": "Battle_of_Párkány",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1683-10-07",
+		"to": "1683-10-09",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q2309409",
+		"name": "Morean War",
+		"wiki": "Morean_War",
+		"importance": 27,
+		"kind": "war",
+		"from": "1684-04-25",
+		"to": "1699-01-26",
+		"parts": [
+			"duchy-of-savoy",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q815171",
+		"name": "Siege of Luxembourg",
+		"wiki": "Siege_of_Luxembourg_(1684)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1684-04-27",
+		"to": "1684-06-07",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2909600",
+		"name": "Bombardment of Genoa",
+		"wiki": "Bombardment_of_Genoa",
+		"importance": 9,
+		"kind": "war",
+		"from": "1684-05-18",
+		"to": "1684-05-28",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q4872699",
+		"name": "Battle of Vác",
+		"wiki": "Battle_of_Vác_(1684)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1684-06-27",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q29075499",
+		"name": "Siege of Santa Maura",
+		"wiki": "Siege_of_Santa_Maura_(1684)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1684-07-21",
+		"to": "1684-08-06",
+		"parts": [
+			"grand-duchy-of-tuscany",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q4300304",
+		"name": "Moldavian campaign (1684–1691)",
+		"wiki": "Moldavian_campaign_(1684–1691)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1684-08",
+		"to": "1691-10",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q126902909",
+		"name": "Siege of Coron (1685)",
+		"wiki": "Conquest_of_Coron_(1685)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1685-06-25",
+		"to": "1685-08-11",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q3273985",
+		"name": "Siege of Érsekújvár",
+		"wiki": "Siege_of_Érsekújvár_(1685)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1685-07-07",
+		"to": "1685-08-17",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q2557155",
+		"name": "Battle of Sedgemoor",
+		"wiki": "Battle_of_Sedgemoor",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1685-07-16",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q4871398",
+		"name": "Battle of Kassa",
+		"wiki": "Battle_of_Kassa",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1685-10-18",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q697654",
+		"name": "Battle of Buda",
+		"wiki": "Siege_of_Buda_(1686)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1686-06-18",
+		"to": "1686-09-02",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q7483226",
+		"name": "Siege of Pécs",
+		"wiki": "Siege_of_Pécs_(1686)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1686-10-14",
+		"to": "1686-10-22",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q690470",
+		"name": "Battle of Mohács",
+		"wiki": "Battle_of_Mohács_(1687)",
+		"importance": 35,
+		"kind": "battle",
+		"from": "1687-08-12",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q109857770",
+		"name": "Siege of the Acropolis",
+		"wiki": "Siege_of_the_Acropolis_(1687)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1687-09-23",
+		"to": "1687-09-29",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q1070342",
+		"name": "King William's War",
+		"wiki": "King_William's_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "1688-04",
+		"to": "1697-09-20",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218",
+			"Q849680"
+		]
+	},
+	{
+		"wd": "Q233559",
+		"name": "Second Hundred Years' War",
+		"wiki": "Second_Hundred_Years'_War",
+		"importance": 22,
+		"kind": "war",
+		"from": "1688",
+		"to": "1815",
+		"parts": [
+			"british-empire",
+			"first-french-empire",
+			"france",
+			"french-first-republic",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-great-britain",
+			"united-kingdom-of-great-britain-and-ireland"
+		]
+	},
+	{
+		"wd": "Q16931442",
+		"name": "Siege of Negroponte",
+		"wiki": "Siege_of_Negroponte_(1688)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1688-07-13",
+		"to": "1688-10-21",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q699902",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1688)",
+		"importance": 17,
+		"kind": "siege",
+		"from": "1688-07-30",
+		"to": "1688-09-06",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q152218",
+		"name": "Nine Years' War",
+		"wiki": "Nine_Years'_War",
+		"importance": 53,
+		"kind": "war",
+		"from": "1688-09",
+		"to": "1697-09",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q815188",
+		"name": "Siege of Philippsburg",
+		"wiki": "Siege_of_Philippsburg_(1688)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1688-09-24",
+		"to": "1688-10-29",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q1772463",
+		"name": "Battle of Reading",
+		"wiki": "Battle_of_Reading_(1688)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1688-12-09",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-ireland"
+		]
+	},
+	{
+		"wd": "Q2320981",
+		"name": "Williamite War in Ireland",
+		"wiki": "Williamite_War_in_Ireland",
+		"importance": 27,
+		"kind": "war",
+		"from": "1689-03-12",
+		"to": "1691-10-03",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2096337",
+		"name": "Battle of Bantry Bay",
+		"wiki": "Battle_of_Bantry_Bay",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1689-05-11",
+		"parts": [
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218",
+			"Q2320981"
+		]
+	},
+	{
+		"wd": "Q3485921",
+		"name": "Siege of Larache",
+		"wiki": "Siege_of_Larache_(1689)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1689-08",
+		"to": "1689-11-11",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q2890372",
+		"name": "Battle of Walcourt",
+		"wiki": "Battle_of_Walcourt",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1689-08-25",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q4438396",
+		"name": "Battle of Batočina",
+		"wiki": "Battle_of_Batočina",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1689-08-29",
+		"to": "1689-08-30",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q696094",
+		"name": "Treaty of Nerchinsk",
+		"wiki": "Treaty_of_Nerchinsk",
+		"importance": 40,
+		"kind": "treaty",
+		"from": "1689-09-06",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q4438417",
+		"name": "Battle of Niš",
+		"wiki": "Battle_of_Niš_(1689)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1689-09-24",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q26709211",
+		"name": "Karposh's Rebellion",
+		"wiki": "Karposh's_rebellion",
+		"importance": 12,
+		"kind": "war",
+		"from": "1689-10",
+		"to": "1689-12",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1612417",
+		"name": "Battle of Fleurus",
+		"wiki": "Battle_of_Fleurus_(1690)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1690-07-01",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q1248605",
+		"name": "Battle of Beachy Head",
+		"wiki": "Battle_of_Beachy_Head_(1690)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1690-07-10",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q644960",
+		"name": "Battle of the Boyne",
+		"wiki": "Battle_of_the_Boyne",
+		"importance": 39,
+		"kind": "battle",
+		"from": "1690-07-11",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q2320981"
+		]
+	},
+	{
+		"wd": "Q4872808",
+		"name": "Battle of Zernest",
+		"wiki": "Battle_of_Zernest",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1690-08-11",
+		"parts": [
+			"habsburg-monarchy",
+			"holy-roman-empire",
+			"ottoman-empire",
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q4677392",
+		"name": "Battle of Mytilene",
+		"wiki": "Battle_of_Mytilene_(1690)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1690-09-08",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q7509869",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1690)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1690-10-02",
+		"to": "1690-10-08",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q1708064",
+		"name": "Battle of Quebec",
+		"wiki": "Battle_of_Quebec_(1690)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1690-10-16",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q1070342"
+		]
+	},
+	{
+		"wd": "Q3485965",
+		"name": "Siege of Mons",
+		"wiki": "Siege_of_Mons_(1691)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1691-03-15",
+		"to": "1691-04-10",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q690481",
+		"name": "Battle of Slankamen",
+		"wiki": "Battle_of_Slankamen",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1691-08-19",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q4087393",
+		"name": "Battle of Pererîta",
+		"wiki": "Battle_of_Pererîta",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1691-09-13",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q608608",
+		"name": "Battle of Leuze",
+		"wiki": "Battle_of_Leuze",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1691-09-18",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2265686",
+		"name": "Battles of Barfleur and La Hougue",
+		"wiki": "Battles_of_Barfleur_and_La_Hougue",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1692-05-29",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q1636652",
+		"name": "Battle of Steenkerque",
+		"wiki": "Battle_of_Steenkerque",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1692-08-03",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q1164835",
+		"name": "Battle of Lagos",
+		"wiki": "Battle_of_Lagos_(1693)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1693-06-27",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q1767332",
+		"name": "Battle of Landen",
+		"wiki": "Battle_of_Landen",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1693-07-29",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2701128",
+		"name": "Battle of Torroella",
+		"wiki": "Battle_of_Torroella",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1694-05-27",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q3276834",
+		"name": "Battle of Hodów",
+		"wiki": "Battle_of_Hodów",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1694-06-11",
+		"parts": [
+			"crimean-khanate",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2888238",
+		"name": "Battle of Camaret",
+		"wiki": "Battle_of_Camaret",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1694-06-18",
+		"parts": [
+			"dutch-republic",
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2724014",
+		"name": "Battle of Texel",
+		"wiki": "Battle_of_Texel_(1694)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1694-06-29",
+		"parts": [
+			"dutch-republic",
+			"france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2690126",
+		"name": "Battle of Ustechko",
+		"wiki": "Battle_of_Ustechko",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1694-10-06",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q18149882",
+		"name": "Sieges of Ceuta",
+		"wiki": "Sieges_of_Ceuta_(1694–1727)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1694-10-23",
+		"to": "1727-04-22",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q4872983",
+		"name": "Battle of the Oinousses Islands",
+		"wiki": "Battle_of_the_Oinousses_Islands",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1695-02-09",
+		"to": "1695-02-19",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q20712931",
+		"name": "Battle of Sant Esteve d'en Bas",
+		"wiki": "Battle_of_Sant_Esteve_d'en_Bas",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1695-03-10",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q577353",
+		"name": "Siege of Namur",
+		"wiki": "Siege_of_Namur_(1695)",
+		"importance": 12,
+		"kind": "siege",
+		"from": "1695-07-02",
+		"to": "1695-09-05",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q636264",
+		"name": "Bombardment of Brussels",
+		"wiki": "Bombardment_of_Brussels",
+		"importance": 13,
+		"kind": "war",
+		"from": "1695-08-13",
+		"to": "1695-08-15",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4871614",
+		"name": "Battle of Lugos",
+		"wiki": "Battle_of_Lugos",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1695-09-21",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q17070460",
+		"name": "Siege of Mombasa",
+		"wiki": "Siege_of_Mombasa_(1696–1698)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1696-03-13",
+		"to": "1698-12-13",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q2496259",
+		"name": "Battle of Dogger Bank",
+		"wiki": "Battle_of_Dogger_Bank_(1696)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1696-06-17",
+		"parts": [
+			"dutch-republic",
+			"france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q4870686",
+		"name": "Battle of Cenei",
+		"wiki": "Battle_of_Cenei",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1696",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q2890597",
+		"name": "Battle of Fundy Bay",
+		"wiki": "Naval_battle_off_St._John_(1696)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1696-07-14",
+		"parts": [
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q1070342"
+		]
+	},
+	{
+		"wd": "Q9172327",
+		"name": "Battle of Andros (1696)",
+		"wiki": "Battle_of_Andros_(1696)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1696-08-22",
+		"parts": [
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q2237649",
+		"name": "Battle of Ulaş",
+		"wiki": "Battle_of_Olasch",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1696-08-26",
+		"parts": [
+			"habsburg-monarchy",
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q2663104",
+		"name": "Raid on Cartagena de Indias",
+		"wiki": "Raid_on_Cartagena_de_Indias_(1697)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1697-04-13",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q3485835",
+		"name": "Siege of Barcelona",
+		"wiki": "Siege_of_Barcelona_(1697)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1697-06-12",
+		"to": "1697-08-10",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q2890600",
+		"name": "Battle of Hudson's Bay",
+		"wiki": "Battle_of_Hudson's_Bay",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1697-09-05",
+		"parts": [
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q152218"
+		]
+	},
+	{
+		"wd": "Q517486",
+		"name": "Battle of Zenta",
+		"wiki": "Battle_of_Zenta",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1697-09-11",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q164393",
+		"name": "Treaty of Ryswick",
+		"wiki": "Peace_of_Ryswick",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1697-10-30",
+		"parts": [
+			"dutch-republic",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"netherlands",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q2633088",
+		"name": "Battle of Podhajce",
+		"wiki": "Battle_of_Podhajce_(1698)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1698-09-08",
+		"to": "1698-09-09",
+		"parts": [
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
+		"wd": "Q4872262",
+		"name": "Battle of Samothrace",
+		"wiki": "Battle_of_Samothrace_(1698)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1698-09-20",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2309409"
+		]
+	},
+	{
+		"wd": "Q2119018",
+		"name": "Treaty of The Hague",
+		"wiki": "Treaty_of_The_Hague_(1698)",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1698-10-11",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2346023",
+		"name": "Treaty of Dresden",
+		"wiki": "Treaty_of_Dresden_(1699)",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1699-09-14",
+		"parts": [
+			"denmark-norway",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q973764",
+		"name": "Treaty of Preobrazhenskoye",
+		"wiki": "Treaty_of_Preobrazhenskoye",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1699-11-21",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	}
+]

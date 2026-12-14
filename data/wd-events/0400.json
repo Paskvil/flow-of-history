@@ -1,0 +1,524 @@
+[
+	{
+		"wd": "Q3625654",
+		"name": "Gothic War of 401–403",
+		"wiki": "Gothic_War_(401–403)",
+		"importance": 12,
+		"kind": "war",
+		"from": "401",
+		"to": "403",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q762717",
+		"name": "Battle of Pollentia",
+		"wiki": "Battle_of_Pollentia",
+		"importance": 15,
+		"kind": "battle",
+		"from": "402-04-06",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3625654"
+		]
+	},
+	{
+		"wd": "Q1890225",
+		"name": "Battle of Verona",
+		"wiki": "Battle_of_Verona_(402)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "402-06",
+		"parts": [
+			"western-roman-empire"
+		],
+		"partOf": [
+			"Q3625654"
+		]
+	},
+	{
+		"wd": "Q7509826",
+		"name": "Siege of Asti",
+		"wiki": "Siege_of_Asti_(402)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "402",
+		"parts": [
+			"western-roman-empire"
+		],
+		"partOf": [
+			"Q3625654"
+		]
+	},
+	{
+		"wd": "Q7510002",
+		"name": "Siege of Florence",
+		"wiki": "Siege_of_Florence_(405)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "405",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q444590",
+		"name": "Battle of Faesulae",
+		"wiki": "Battle_of_Faesulae_(406)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "406",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4872963",
+		"name": "Battle of the Nervasos Mountains",
+		"wiki": "Asterius_campaign_in_Gallaecia",
+		"importance": 7,
+		"kind": "battle",
+		"from": "419",
+		"parts": [
+			"kingdom-of-the-suebi",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2407716",
+		"name": "Roman–Sasanian War",
+		"wiki": "Roman–Sasanian_War_of_421–422",
+		"importance": 14,
+		"kind": "war",
+		"from": "421",
+		"to": "422",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q125120594",
+		"name": "Vandal War (422)",
+		"wiki": "Vandal_war_of_422",
+		"importance": 6,
+		"kind": "war",
+		"from": "422",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q122459937",
+		"name": "Gothic revolt of Theodoric I",
+		"wiki": "Gothic_revolt_of_Theodoric_I",
+		"importance": 6,
+		"kind": "war",
+		"from": "425",
+		"to": "426",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q122453766",
+		"name": "Roman civil war of 427-429",
+		"wiki": "Roman_civil_war_of_427–429",
+		"importance": 6,
+		"kind": "war",
+		"from": "427",
+		"to": "429",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q7510087",
+		"name": "Siege of Hippo Regius",
+		"wiki": "Siege_of_Hippo_Regius",
+		"importance": 7,
+		"kind": "siege",
+		"from": "430-06",
+		"to": "431-08",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q124154559",
+		"name": "Roman civil war of 432",
+		"wiki": "Roman_civil_war_of_432",
+		"importance": 5,
+		"kind": "war",
+		"from": "432",
+		"to": "433",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2700950",
+		"name": "Burgundian Revolt of Gunther",
+		"wiki": "Burgundian_Revolt_of_Gunther",
+		"importance": 6,
+		"kind": "war",
+		"from": "435",
+		"to": "437",
+		"parts": [
+			"history-of-the-huns",
+			"kingdom-of-the-burgundians",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q122421806",
+		"name": "Gothic War (436-439)",
+		"wiki": "Gothic_War_(436–439)",
+		"importance": 7,
+		"kind": "war",
+		"from": "436",
+		"to": "439",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1098377",
+		"name": "Battle of Narbonne",
+		"wiki": "Battle_of_Narbonne_(436)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "436",
+		"to": "437",
+		"parts": [
+			"western-roman-empire"
+		],
+		"partOf": [
+			"Q122421806"
+		]
+	},
+	{
+		"wd": "Q123956303",
+		"name": "Vandal War (439-442)",
+		"wiki": "Vandal_War_(439–442)",
+		"importance": 8,
+		"kind": "war",
+		"from": "439",
+		"to": "442",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q30742713",
+		"name": "Capture of Carthage",
+		"wiki": "Capture_of_Carthage_(439)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "439-10-20",
+		"parts": [
+			"vandal-kingdom",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q16208236",
+		"name": "Byzantine–Sasanian War",
+		"wiki": "Byzantine–Sasanian_War_of_440",
+		"importance": 7,
+		"kind": "war",
+		"from": "440",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q13427006",
+		"name": "Battle of Vicus Helena",
+		"wiki": "Battle_of_Vicus_Helena",
+		"importance": 5,
+		"kind": "battle",
+		"from": "440~d",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q734700",
+		"name": "Battle of Avarayr",
+		"wiki": "Battle_of_Avarayr",
+		"importance": 31,
+		"kind": "battle",
+		"from": "451-05-27",
+		"parts": [
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q139808",
+		"name": "Battle of the Maureaco Fields",
+		"wiki": "Battle_of_the_Catalaunian_Plains",
+		"importance": 59,
+		"kind": "battle",
+		"from": "451-06-21",
+		"parts": [
+			"history-of-the-huns",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q7396805",
+		"name": "Sack of Aquileia",
+		"wiki": "Sack_of_Aquileia",
+		"importance": 6,
+		"kind": "battle",
+		"from": "452-07-19",
+		"parts": [
+			"history-of-the-huns",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q841211",
+		"name": "Battle of Nedao",
+		"wiki": "Battle_of_Nedao",
+		"importance": 30,
+		"kind": "battle",
+		"from": "454",
+		"parts": [
+			"history-of-the-huns"
+		]
+	},
+	{
+		"wd": "Q60524387",
+		"name": "Battle of Campi Cannini",
+		"wiki": "Battle_of_Campi_Cannini",
+		"importance": 5,
+		"kind": "battle",
+		"from": "456",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q766072",
+		"name": "Battle of Órbigo",
+		"wiki": "Battle_of_Órbigo_(456)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "456-10-06",
+		"parts": [
+			"kingdom-of-the-suebi"
+		]
+	},
+	{
+		"wd": "Q121010008",
+		"name": "Gothic War",
+		"wiki": "Gothic_War_(457–458)",
+		"importance": 6,
+		"kind": "war",
+		"from": "457",
+		"to": "458",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4870331",
+		"name": "Battle of Arelate",
+		"wiki": "Battle_of_Arelate",
+		"importance": 5,
+		"kind": "battle",
+		"from": "458",
+		"parts": [
+			"visigothic-kingdom",
+			"western-roman-empire"
+		],
+		"partOf": [
+			"Q121010008"
+		]
+	},
+	{
+		"wd": "Q125739404",
+		"name": "Vandal War (461-468)",
+		"wiki": "Vandal_War_(461–468)",
+		"importance": 5,
+		"kind": "war",
+		"from": "461",
+		"to": "468",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1566468",
+		"name": "Battle of Cartagena",
+		"wiki": "Battle_of_Cartagena_(461)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "461",
+		"parts": [
+			"vandal-kingdom",
+			"western-roman-empire"
+		],
+		"partOf": [
+			"Q125739404"
+		]
+	},
+	{
+		"wd": "Q2457256",
+		"name": "Battle of Orleans",
+		"wiki": "Battle_of_Orléans_(463)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "463",
+		"parts": [
+			"kingdom-of-soissons"
+		]
+	},
+	{
+		"wd": "Q612221",
+		"name": "Battle of Cape Bon",
+		"wiki": "Battle_of_Cape_Bon_(468)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "468",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom",
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4872170",
+		"name": "Battle of Ravenna",
+		"wiki": "Battle_of_Ravenna_(476)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "476-09-03",
+		"parts": [
+			"western-roman-empire"
+		]
+	},
+	{
+		"wd": "Q892169",
+		"name": "Battle of the Utus",
+		"wiki": "Battle_of_the_Utus",
+		"importance": 16,
+		"kind": "battle",
+		"from": "477",
+		"parts": [
+			"byzantine-empire",
+			"history-of-the-huns"
+		]
+	},
+	{
+		"wd": "Q39154",
+		"name": "Battle of Soissons",
+		"wiki": "Battle_of_Soissons_(486)",
+		"importance": 23,
+		"kind": "battle",
+		"from": "486",
+		"parts": [
+			"kingdom-of-soissons"
+		]
+	},
+	{
+		"wd": "Q1281559",
+		"name": "Battle of Isonzo",
+		"wiki": "Battle_of_Isonzo_(489)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "489-08-29",
+		"parts": [
+			"kingdom-of-odoacer"
+		]
+	},
+	{
+		"wd": "Q368842",
+		"name": "Battle of Verona",
+		"wiki": "Battle_of_Verona_(489)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "489-10-01",
+		"parts": [
+			"kingdom-of-odoacer"
+		]
+	},
+	{
+		"wd": "Q354560",
+		"name": "Siege of Ravenna",
+		"wiki": "Siege_of_Ravenna_(490–493)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "490",
+		"to": "493-03-06",
+		"parts": [
+			"kingdom-of-odoacer"
+		]
+	},
+	{
+		"wd": "Q3147058",
+		"name": "Battle of the Adda River",
+		"wiki": "Battle_of_the_Adda_River",
+		"importance": 6,
+		"kind": "battle",
+		"from": "490-08-12",
+		"parts": [
+			"kingdom-of-odoacer"
+		]
+	},
+	{
+		"wd": "Q60760993",
+		"name": "Franco-Visigothic Wars",
+		"wiki": "Franco-Visigothic_Wars",
+		"importance": 9,
+		"kind": "war",
+		"from": "492",
+		"to": "589",
+		"parts": [
+			"francia",
+			"visigothic-kingdom"
+		]
+	},
+	{
+		"wd": "Q1605229",
+		"name": "Isaurian War",
+		"wiki": "Isaurian_War",
+		"importance": 15,
+		"kind": "war",
+		"from": "492",
+		"to": "497",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q4870796",
+		"name": "Battle of Cotyaeum",
+		"wiki": "Battle_of_Cotyaeum",
+		"importance": 6,
+		"kind": "battle",
+		"from": "492",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q1605229"
+		]
+	}
+]

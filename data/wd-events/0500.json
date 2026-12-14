@@ -1,0 +1,826 @@
+[
+	{
+		"wd": "Q2576016",
+		"name": "Anastasian War",
+		"wiki": "Anastasian_War",
+		"importance": 21,
+		"kind": "war",
+		"from": "502",
+		"to": "506",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q16916509",
+		"name": "Siege of Theodosiopolis",
+		"wiki": "Siege_of_Theodosiopolis",
+		"importance": 5,
+		"kind": "siege",
+		"from": "502-08",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2576016"
+		]
+	},
+	{
+		"wd": "Q16206566",
+		"name": "Siege of Amida",
+		"wiki": "Siege_of_Amida_(502–503)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "502-10",
+		"to": "503-01",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2576016"
+		]
+	},
+	{
+		"wd": "Q1016077",
+		"name": "Burgundy War",
+		"importance": 8,
+		"kind": "war",
+		"from": "523",
+		"to": "524",
+		"parts": [
+			"francia"
+		]
+	},
+	{
+		"wd": "Q966386",
+		"name": "Battle of Vézeronce",
+		"wiki": "Battle_of_Vézeronce",
+		"importance": 17,
+		"kind": "battle",
+		"from": "524-06-25",
+		"parts": [
+			"kingdom-of-the-burgundians"
+		],
+		"partOf": [
+			"Q1016077"
+		]
+	},
+	{
+		"wd": "Q2326066",
+		"name": "Iberian War",
+		"wiki": "Iberian_War",
+		"importance": 23,
+		"kind": "war",
+		"from": "526",
+		"to": "532",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"kingdom-of-aksum",
+			"kingdom-of-iberia",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q85745883",
+		"name": "Battle of Mindouos",
+		"wiki": "Battle_of_Mindouos",
+		"importance": 5,
+		"kind": "battle",
+		"from": "528",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326066"
+		]
+	},
+	{
+		"wd": "Q37644827",
+		"name": "Battle of Thannuris",
+		"wiki": "Battle_of_Thannuris",
+		"importance": 11,
+		"kind": "battle",
+		"from": "528",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326066"
+		]
+	},
+	{
+		"wd": "Q385604",
+		"name": "Battle of Dara",
+		"wiki": "Battle_of_Dara",
+		"importance": 29,
+		"kind": "battle",
+		"from": "530-06",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326066"
+		]
+	},
+	{
+		"wd": "Q1637986",
+		"name": "Battle of Satala",
+		"wiki": "Battle_of_Satala_(530)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "530",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326066"
+		]
+	},
+	{
+		"wd": "Q1265750",
+		"name": "Battle of Callinicum",
+		"wiki": "Battle_of_Callinicum",
+		"importance": 21,
+		"kind": "battle",
+		"from": "531-04-21",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2326066"
+		]
+	},
+	{
+		"wd": "Q30939712",
+		"name": "Siege of Martyropolis",
+		"wiki": "Siege_of_Martyropolis_(531)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "531",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q162665",
+		"name": "Nika Riots",
+		"wiki": "Nika_riots",
+		"importance": 49,
+		"kind": "war",
+		"from": "532-01",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q1285884",
+		"name": "Eternal Peace",
+		"wiki": "Perpetual_Peace_(532)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "532",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q1136575",
+		"name": "Vandalic War",
+		"wiki": "Vandalic_War",
+		"importance": 35,
+		"kind": "war",
+		"from": "533-06",
+		"to": "534-03",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom"
+		]
+	},
+	{
+		"wd": "Q1127353",
+		"name": "Battle of Ad Decimum",
+		"wiki": "Battle_of_Ad_Decimum",
+		"importance": 27,
+		"kind": "battle",
+		"from": "533-09-15",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom"
+		],
+		"partOf": [
+			"Q1136575"
+		]
+	},
+	{
+		"wd": "Q598261",
+		"name": "Battle of Tricamarum",
+		"wiki": "Battle_of_Tricamarum",
+		"importance": 23,
+		"kind": "battle",
+		"from": "533-12-17",
+		"parts": [
+			"byzantine-empire",
+			"vandal-kingdom"
+		],
+		"partOf": [
+			"Q1136575"
+		]
+	},
+	{
+		"wd": "Q477973",
+		"name": "Gothic War of 535–554",
+		"wiki": "Gothic_War_(535–554)",
+		"importance": 49,
+		"kind": "war",
+		"from": "535",
+		"to": "554",
+		"parts": [
+			"byzantine-empire",
+			"francia",
+			"ostrogothic-kingdom",
+			"visigothic-kingdom"
+		]
+	},
+	{
+		"wd": "Q18745372",
+		"name": "Siege of Panormus",
+		"wiki": "Siege_of_Panormus",
+		"importance": 8,
+		"kind": "siege",
+		"from": "535-11",
+		"to": "535-12",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q86750701",
+		"name": "Battle of the Bagradas River",
+		"wiki": "Battle_of_the_Bagradas_River_(536)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "536",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q3625499",
+		"name": "Siege of Naples",
+		"wiki": "Siege_of_Naples_(536)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "536-10",
+		"to": "536-11",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q1834148",
+		"name": "Siege of Rome",
+		"wiki": "Siege_of_Rome_(537–538)",
+		"importance": 22,
+		"kind": "siege",
+		"from": "537-03-04",
+		"to": "538-03-14",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q56327895",
+		"name": "Siege of Ariminum",
+		"wiki": "Siege_of_Ariminum_(538)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "538-03",
+		"to": "538-07-26",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q3625516",
+		"name": "Siege of Ravenna",
+		"wiki": "Siege_of_Ravenna_(539–540)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "539",
+		"to": "540-05",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q2082222",
+		"name": "Lazic War",
+		"wiki": "Lazic_War",
+		"importance": 22,
+		"kind": "war",
+		"from": "541",
+		"to": "562",
+		"parts": [
+			"byzantine-empire",
+			"lazica",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q20312996",
+		"name": "Battle of Treviso",
+		"wiki": "Battle_of_Treviso",
+		"importance": 6,
+		"kind": "battle",
+		"from": "541",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q4263465",
+		"name": "Siege of Verona",
+		"wiki": "Siege_of_Verona",
+		"importance": 9,
+		"kind": "siege",
+		"from": "541",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q1895789",
+		"name": "Battle of Faventia",
+		"wiki": "Battle_of_Faventia",
+		"importance": 12,
+		"kind": "battle",
+		"from": "542",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q2237629",
+		"name": "Battle of Mucellium",
+		"wiki": "Battle_of_Mucellium",
+		"importance": 8,
+		"kind": "battle",
+		"from": "542",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q3625498",
+		"name": "Siege of Naples",
+		"wiki": "Siege_of_Naples_(542–543)",
+		"importance": 12,
+		"kind": "siege",
+		"from": "542-11",
+		"to": "543-03",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q60793107",
+		"name": "Battle of Anglon",
+		"wiki": "Battle_of_Anglon",
+		"importance": 8,
+		"kind": "battle",
+		"from": "543",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q65007372",
+		"name": "Siege of Edessa",
+		"wiki": "Siege_of_Edessa_(544)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "544",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q12868103",
+		"name": "Siege of Petra",
+		"wiki": "Siege_of_Petra_(549)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "548-09",
+		"to": "549-01",
+		"parts": [
+			"byzantine-empire",
+			"lazica",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q13554386",
+		"name": "Siege of Rome",
+		"wiki": "Siege_of_Rome_(549–550)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "549-06",
+		"to": "550-01-18",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q61889639",
+		"name": "Siege of Petra",
+		"wiki": "Siege_of_Petra_(550–551)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "550",
+		"to": "551",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q769358",
+		"name": "Battle of Taginae",
+		"wiki": "Battle_of_Taginae",
+		"importance": 27,
+		"kind": "battle",
+		"from": "552-07",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q1137764",
+		"name": "Battle of Mons Lactarius",
+		"wiki": "Battle_of_Mons_Lactarius",
+		"importance": 26,
+		"kind": "battle",
+		"from": "552-10",
+		"parts": [
+			"byzantine-empire",
+			"ostrogothic-kingdom"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q22066401",
+		"name": "Yawm Halima",
+		"wiki": "Yawm_Halima",
+		"importance": 5,
+		"kind": "battle",
+		"from": "554-06",
+		"parts": [
+			"ghassanids"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q1458166",
+		"name": "Battle of the Volturnus",
+		"wiki": "Battle_of_the_Volturnus_(554)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "554-10",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q477973"
+		]
+	},
+	{
+		"wd": "Q67203695",
+		"name": "Siege of Onoguris",
+		"wiki": "Siege_of_Onoguris",
+		"importance": 6,
+		"kind": "battle",
+		"from": "555",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q7510308",
+		"name": "Siege of Phasis",
+		"wiki": "Siege_of_Phasis",
+		"importance": 9,
+		"kind": "siege",
+		"from": "555-07",
+		"to": "556-06",
+		"parts": [
+			"byzantine-empire",
+			"lazica",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2082222"
+		]
+	},
+	{
+		"wd": "Q34588915",
+		"name": "Battle of Melantias",
+		"wiki": "Battle_of_Melantias",
+		"importance": 8,
+		"kind": "battle",
+		"from": "559-03",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q25303287",
+		"name": "Lombard–Gepid War",
+		"wiki": "Lombard–Gepid_War_(567)",
+		"importance": 7,
+		"kind": "war",
+		"from": "567",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q25198592",
+		"name": "Avar–Byzantine Wars",
+		"wiki": "Avar–Byzantine_wars",
+		"importance": 12,
+		"kind": "war",
+		"from": "568",
+		"to": "626",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q3778771",
+		"name": "Byzantine–Lombard Wars",
+		"wiki": "Byzantine–Lombard_wars",
+		"importance": 8,
+		"kind": "war",
+		"from": "568",
+		"to": "751",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q7510296",
+		"name": "Siege of Pavia",
+		"wiki": "Siege_of_Pavia_(569–72)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "569",
+		"to": "572",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-the-lombards"
+		],
+		"partOf": [
+			"Q3778771"
+		]
+	},
+	{
+		"wd": "Q15211574",
+		"name": "Aksumite–Persian Wars",
+		"wiki": "Aksumite–Persian_wars",
+		"importance": 8,
+		"kind": "war",
+		"from": "570",
+		"to": "578",
+		"parts": [
+			"himyar",
+			"kingdom-of-aksum",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q2320020",
+		"name": "Byzantine–Sassanid War of 572–591",
+		"wiki": "Byzantine–Sasanian_War_of_572–591",
+		"importance": 19,
+		"kind": "war",
+		"from": "572",
+		"to": "591",
+		"parts": [
+			"byzantine-empire",
+			"ghassanids",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q858108"
+		]
+	},
+	{
+		"wd": "Q48803101",
+		"name": "Siege of Nisibis",
+		"wiki": "Siege_of_Nisibis_(573)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "573",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2320020"
+		]
+	},
+	{
+		"wd": "Q1235371",
+		"name": "Battle of Melitene",
+		"wiki": "Battle_of_Melitene_(576)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "576",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2320020"
+		]
+	},
+	{
+		"wd": "Q1429157",
+		"name": "Battle of Deorham",
+		"wiki": "Battle_of_Deorham",
+		"importance": 18,
+		"kind": "battle",
+		"from": "577",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q7510408",
+		"name": "Siege of Sirmium",
+		"wiki": "Siege_of_Sirmium",
+		"importance": 10,
+		"kind": "siege",
+		"from": "580-05",
+		"to": "582",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q25198592"
+		]
+	},
+	{
+		"wd": "Q805050",
+		"name": "Maurice's Balkan campaigns",
+		"wiki": "Maurice's_Balkan_campaigns",
+		"importance": 18,
+		"kind": "war",
+		"from": "582",
+		"to": "602",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q25198592"
+		]
+	},
+	{
+		"wd": "Q2237614",
+		"name": "Battle of Martyropolis",
+		"wiki": "Battle_of_Martyropolis_(588)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "588",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q2320020"
+		]
+	},
+	{
+		"wd": "Q16931639",
+		"name": "Sasanian Civil War of 589–591",
+		"wiki": "Sasanian_civil_war_of_589–591",
+		"importance": 12,
+		"kind": "war",
+		"from": "589",
+		"to": "591",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q1233768",
+		"name": "Battle of the Blarathon",
+		"wiki": "Battle_of_Blarathon",
+		"importance": 11,
+		"kind": "battle",
+		"from": "591-08",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q16931639",
+			"Q2320020"
+		]
+	}
+]

@@ -1,0 +1,461 @@
+[
+	{
+		"wd": "Q3651744",
+		"name": "Roman invasion of Caledonia",
+		"wiki": "Roman_invasion_of_Caledonia_(208–211)",
+		"importance": 6,
+		"kind": "war",
+		"from": "208",
+		"to": "211",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q3651748",
+		"name": "Parthian War of Caracalla",
+		"wiki": "Parthian_war_of_Caracalla",
+		"importance": 11,
+		"kind": "war",
+		"from": "216",
+		"to": "217",
+		"parts": [
+			"parthian-empire",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q2588587",
+		"name": "Battle of Nisibis",
+		"wiki": "Battle_of_Nisibis_(217)",
+		"importance": 21,
+		"kind": "battle",
+		"from": "217",
+		"parts": [
+			"parthian-empire",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q3651748"
+		]
+	},
+	{
+		"wd": "Q2255524",
+		"name": "Battle of Antioch",
+		"wiki": "Battle_of_Antioch_(218)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "218-06-08",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q2887977",
+		"name": "Battle of Hormozdgan",
+		"wiki": "Battle_of_Hormozdgan",
+		"importance": 18,
+		"kind": "battle",
+		"from": "224-04-28",
+		"parts": [
+			"parthian-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q3651745",
+		"name": "First Mesopotamian campaign of Ardashir I",
+		"wiki": "First_Mesopotamian_campaign_of_Ardashir_I",
+		"importance": 5,
+		"kind": "war",
+		"from": "229",
+		"to": "233",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q555463",
+		"name": "Battle at the Harzhorn",
+		"wiki": "Battle_at_the_Harzhorn",
+		"importance": 11,
+		"kind": "battle",
+		"from": "235",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q3625503",
+		"name": "Siege of Nisibis",
+		"wiki": "Siege_of_Nisibis_(237)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "235",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q3651745"
+		]
+	},
+	{
+		"wd": "Q3651727",
+		"name": "Sasanian campaign of Gordian III",
+		"wiki": "Sasanian_campaign_of_Gordian_III",
+		"importance": 8,
+		"kind": "war",
+		"from": "242",
+		"to": "244",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q2243653",
+		"name": "Battle of Resaena",
+		"wiki": "Battle_of_Resaena",
+		"importance": 16,
+		"kind": "battle",
+		"from": "243",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q3651727"
+		]
+	},
+	{
+		"wd": "Q1583991",
+		"name": "Battle of Misiche",
+		"wiki": "Battle_of_Misiche",
+		"importance": 15,
+		"kind": "battle",
+		"from": "244",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q3651727"
+		]
+	},
+	{
+		"wd": "Q11924841",
+		"name": "Gothic War of 248–253",
+		"wiki": "Gothic_War_(248–253)",
+		"importance": 13,
+		"kind": "war",
+		"from": "248",
+		"to": "253",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1421082",
+		"name": "Battle of Abritus",
+		"wiki": "Battle_of_Abritus",
+		"importance": 27,
+		"kind": "battle",
+		"from": "251",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q11924841"
+		]
+	},
+	{
+		"wd": "Q2665461",
+		"name": "Battle of Barbalissos",
+		"wiki": "Battle_of_Barbalissos",
+		"importance": 14,
+		"kind": "battle",
+		"from": "252",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q53813053",
+		"name": "Siege of Nisibis",
+		"wiki": "Siege_of_Nisibis_(252)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "252",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q3625439",
+		"name": "Siege of Antioch",
+		"wiki": "Siege_of_Antioch_(253)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "253",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q1125035",
+		"name": "Siege of Dura-Europos",
+		"wiki": "Siege_of_Dura-Europos_(256)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "250~d",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q1165502",
+		"name": "Battle of Edessa",
+		"wiki": "Battle_of_Edessa",
+		"importance": 35,
+		"kind": "battle",
+		"from": "260",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q3651752",
+		"name": "Odaenathus' Sasanian campaigns",
+		"wiki": "Odaenathus'_Sasanian_campaigns",
+		"importance": 5,
+		"kind": "war",
+		"from": "261",
+		"to": "265",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q16209451",
+		"name": "Battle of Ctesiphon",
+		"wiki": "Siege_of_Ctesiphon_(263)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "263",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q3651752"
+		]
+	},
+	{
+		"wd": "Q1267656",
+		"name": "Battle of Lake Benacus",
+		"wiki": "Battle_of_Lake_Benacus",
+		"importance": 16,
+		"kind": "battle",
+		"from": "268",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q929265",
+		"name": "Battle of Naissus",
+		"wiki": "Battle_of_Naissus",
+		"importance": 29,
+		"kind": "battle",
+		"from": "268-09",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q20008219",
+		"name": "Palmyrene invasion of Egypt",
+		"wiki": "Palmyrene_invasion_of_Egypt",
+		"importance": 5,
+		"kind": "war",
+		"from": "270-10",
+		"to": "271-02",
+		"parts": [
+			"palmyrene-empire",
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q762600",
+		"name": "Battle of Fano",
+		"wiki": "Battle_of_Fano",
+		"importance": 15,
+		"kind": "battle",
+		"from": "271",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1289831",
+		"name": "Battle of Pavia",
+		"wiki": "Battle_of_Pavia_(271)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "271",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1289843",
+		"name": "Battle of Placentia",
+		"wiki": "Battle_of_Placentia_(271)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "271",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q2530973",
+		"name": "Battle of Emesa",
+		"wiki": "Battle_of_Emesa",
+		"importance": 12,
+		"kind": "battle",
+		"from": "272",
+		"parts": [
+			"ancient-rome",
+			"palmyrene-empire"
+		]
+	},
+	{
+		"wd": "Q2273280",
+		"name": "Battle of Immae",
+		"wiki": "Battle_of_Immae",
+		"importance": 12,
+		"kind": "battle",
+		"from": "272",
+		"parts": [
+			"palmyrene-empire"
+		]
+	},
+	{
+		"wd": "Q1231684",
+		"name": "Battle of Châlons",
+		"wiki": "Battle_of_Châlons_(274)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "274",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q3651726",
+		"name": "Carus and Numerian's Sasanian campaign",
+		"wiki": "Carus'_Sasanian_campaign",
+		"importance": 5,
+		"kind": "war",
+		"from": "283",
+		"parts": [
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q858108",
+		"name": "Byzantine–Sassanian Wars",
+		"wiki": "Byzantine–Sasanian_wars",
+		"importance": 18,
+		"kind": "war",
+		"from": "285",
+		"to": "628",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q500409"
+		]
+	},
+	{
+		"wd": "Q250254",
+		"name": "Sasanian campaigns of Galerius",
+		"wiki": "Galerius'_Sasanian_campaigns",
+		"importance": 5,
+		"kind": "war",
+		"from": "296",
+		"to": "298",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		]
+	},
+	{
+		"wd": "Q16208506",
+		"name": "Battle of Carrhae",
+		"wiki": "Battle_of_Carrhae_(296)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "296",
+		"parts": [
+			"greater-armenia-kingdom",
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q250254"
+		]
+	},
+	{
+		"wd": "Q1759500",
+		"name": "Battle of Lingones",
+		"wiki": "Battle_of_Lingones",
+		"importance": 13,
+		"kind": "battle",
+		"from": "298",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q503605",
+		"name": "Battle of Satala",
+		"wiki": "Battle_of_Satala_(298)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "298",
+		"parts": [
+			"roman-empire",
+			"sasanian-empire"
+		],
+		"partOf": [
+			"Q250254"
+		]
+	},
+	{
+		"wd": "Q1512205",
+		"name": "Battle of Vindonissa",
+		"wiki": "Battle_of_Vindonissa",
+		"importance": 10,
+		"kind": "battle",
+		"from": "298",
+		"parts": [
+			"ancient-rome"
+		]
+	}
+]

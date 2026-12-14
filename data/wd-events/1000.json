@@ -1,0 +1,970 @@
+[
+	{
+		"wd": "Q27918505",
+		"name": "Siege of Lastovo",
+		"wiki": "Siege_of_Lastovo",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1000-05",
+		"parts": [
+			"kingdom-of-croatia-925-1102",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q4870698",
+		"name": "Battle of Cervera",
+		"wiki": "Battle_of_Cervera",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1000-08-04",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-leon",
+			"kingdom-of-pamplona"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q1807089",
+		"name": "Battle of Calatañazor",
+		"wiki": "Battle_of_Calatañazor",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1002-07",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-leon",
+			"kingdom-of-pamplona"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q597533",
+		"name": "German–Polish Wars",
+		"wiki": "Polish–German_Wars_(1003–1018)",
+		"importance": 9,
+		"kind": "war",
+		"from": "1003",
+		"to": "1018-02-05",
+		"parts": [
+			"civitas-schinesghe",
+			"duchy-of-bohemia",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1896360",
+		"name": "Battle of Skopje",
+		"wiki": "Battle_of_Skopje",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1004",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		]
+	},
+	{
+		"wd": "Q3623115",
+		"name": "Battle of Kreta",
+		"wiki": "Battle_of_Kreta",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1009",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q3302805",
+		"name": "Battle of Aqbat al-Bakr",
+		"wiki": "Battle_of_Aqbat_al-Bakr",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1010-06-08",
+		"parts": [
+			"caliphate-of-cordoba",
+			"county-of-barcelona",
+			"county-of-empuries",
+			"county-of-urgell"
+		]
+	},
+	{
+		"wd": "Q868027",
+		"name": "Battle of Clontarf",
+		"wiki": "Battle_of_Clontarf",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1014-04-29",
+		"parts": [
+			"kingdom-of-dublin"
+		]
+	},
+	{
+		"wd": "Q3966454",
+		"name": "Mujahid's invasion of Sardinia",
+		"wiki": "Mujahid's_invasion_of_Sardinia",
+		"importance": 7,
+		"kind": "war",
+		"from": "1014",
+		"to": "1017",
+		"parts": [
+			"judicate-of-cagliari",
+			"judicate-of-gallura",
+			"judicate-of-logudoro",
+			"republic-of-genoa",
+			"republic-of-pisa",
+			"taifa-of-denia"
+		]
+	},
+	{
+		"wd": "Q2575960",
+		"name": "Battle of Carham",
+		"wiki": "Battle_of_Carham",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1010~d",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland",
+			"kingdom-of-strathclyde"
+		]
+	},
+	{
+		"wd": "Q28739696",
+		"name": "Kievan succession crisis of 1015–1019",
+		"wiki": "Kievan_succession_crisis_of_1015–1019",
+		"importance": 5,
+		"kind": "war",
+		"from": "1015",
+		"to": "1019",
+		"parts": [
+			"civitas-schinesghe"
+		]
+	},
+	{
+		"wd": "Q2888155",
+		"name": "Battle of Bitola",
+		"wiki": "Battle_of_Bitola_(1015)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1015",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q30512324",
+		"name": "Cnut the Great's invasion of England",
+		"wiki": "Cnut's_invasion_of_England",
+		"importance": 9,
+		"kind": "war",
+		"from": "1016",
+		"parts": [
+			"denmark"
+		]
+	},
+	{
+		"wd": "Q3636352",
+		"name": "Battle of Brentford",
+		"wiki": "Battle_of_Brentford_(1016)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1016",
+		"parts": [
+			"danish-realm",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q1704268",
+		"name": "Battle of Assandun",
+		"wiki": "Battle_of_Assandun",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1016-10-24",
+		"parts": [
+			"denmark",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3658075",
+		"name": "Battle of Setina",
+		"wiki": "Battle_of_Setina",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1017",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q149734",
+		"name": "Peace of Bautzen",
+		"wiki": "Peace_of_Bautzen",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "1018-02-05",
+		"parts": [
+			"civitas-schinesghe",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q608438",
+		"name": "Battle of Cannae (1018)",
+		"wiki": "Battle_of_Cannae_(1018)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1018",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q2119849",
+		"name": "Battle of Vlaardingen",
+		"wiki": "Battle_of_Vlaardingen",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1018-08-04",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1638751",
+		"name": "Battle of Shirimni",
+		"wiki": "Battle_of_Shirimni",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1021-09-17",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q532544",
+		"name": "Battle of Svindax",
+		"wiki": "Battle_of_Svindax",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1022",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q2394391",
+		"name": "Battle of Lemnos",
+		"wiki": "Battle_of_Lemnos_(1024)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1024",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q499768",
+		"name": "Battle of Helgeå",
+		"wiki": "Battle_of_Helgeå",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1026",
+		"parts": [
+			"north-sea-empire",
+			"norway"
+		]
+	},
+	{
+		"wd": "Q2887924",
+		"name": "Battle of Azaz",
+		"wiki": "Battle_of_Azaz_(1030)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1030-08-14",
+		"to": "1030-08-16",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q3544388",
+		"name": "Battle of Tamarón",
+		"wiki": "Battle_of_Tamarón",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1037-09-10",
+		"parts": [
+			"kingdom-of-leon",
+			"kingdom-of-pamplona"
+		]
+	},
+	{
+		"wd": "Q327150",
+		"name": "Byzantine–Norman Wars",
+		"wiki": "Byzantine–Norman_wars",
+		"importance": 21,
+		"kind": "war",
+		"from": "1039",
+		"to": "1189",
+		"parts": [
+			"byzantine-empire",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"kingdom-of-sicily",
+			"papal-states",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q3656928",
+		"name": "Battle of Thessalonica",
+		"wiki": "Battle_of_Thessalonica_(2nd_1040)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1040",
+		"parts": [
+			"bulgarian-empire",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q15844349",
+		"name": "Battle at Brůdek",
+		"wiki": "Battle_at_Brůdek",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1040-08-22",
+		"to": "1040-08-23",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3636556",
+		"name": "Battle of Olivento",
+		"wiki": "Battle_of_Olivento",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1041-03-23",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q3636538",
+		"name": "Battle of Montepeloso",
+		"wiki": "Battle_of_Montepeloso",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1041-09-09",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q4870309",
+		"name": "Battle of Ani",
+		"wiki": "Battle_of_Ani",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1042",
+		"parts": [
+			"bagratid-armenia",
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q2637246",
+		"name": "Battle of Sasireti",
+		"wiki": "Battle_of_Sasireti",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1042",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-georgia"
+		]
+	},
+	{
+		"wd": "Q3442989",
+		"name": "Battle of Bar",
+		"wiki": "Battle_of_Bar",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1042-10-13",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q47985",
+		"name": "Rus'–Byzantine War of 1043",
+		"wiki": "Rus'–Byzantine_War_(1043)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1043",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q938980",
+		"name": "Battle of Ménfő",
+		"wiki": "Battle_of_Ménfő",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1044-07-12",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q2628015",
+		"name": "Battle of Kapetron",
+		"wiki": "Battle_of_Kapetron",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1048-09-24",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-georgia",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q5722237",
+		"name": "Siege of Pozsony",
+		"wiki": "Siege_of_Pozsony_(1052)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1052",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q68371",
+		"name": "Battle of Mortemer",
+		"wiki": "Battle_of_Mortemer",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1054",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q3636516",
+		"name": "Siege of Manzikert",
+		"wiki": "Siege_of_Manzikert_(1054)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1054",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q4871616",
+		"name": "Battle of Lumphanan",
+		"wiki": "Battle_of_Lumphanan",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1057-08-21",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3353388",
+		"name": "Battle of Niså",
+		"wiki": "Battle_of_Niså",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1062-08-15",
+		"parts": [
+			"denmark",
+			"norway"
+		]
+	},
+	{
+		"wd": "Q1187406",
+		"name": "Battle of Graus",
+		"wiki": "Battle_of_Graus",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1063-05-14",
+		"parts": [
+			"kingdom-of-aragon",
+			"kingdom-of-leon",
+			"taifa-of-zaragoza"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q85859789",
+		"name": "Battle of Cerami",
+		"wiki": "Battle_of_Cerami",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1063-06",
+		"parts": [
+			"county-of-apulia-and-calabria",
+			"zirid-dynasty"
+		]
+	},
+	{
+		"wd": "Q23640826",
+		"name": "Battle of Damghan",
+		"wiki": "Battle_of_Damghan_(1063)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1063",
+		"parts": [
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q1218354",
+		"name": "War of the Three Sanchos",
+		"wiki": "War_of_the_Three_Sanchos",
+		"importance": 8,
+		"kind": "war",
+		"from": "1065",
+		"to": "1067",
+		"parts": [
+			"kingdom-of-aragon",
+			"kingdom-of-castile",
+			"kingdom-of-pamplona"
+		]
+	},
+	{
+		"wd": "Q203225",
+		"name": "Battle of Stamford Bridge",
+		"wiki": "Battle_of_Stamford_Bridge",
+		"importance": 55,
+		"kind": "battle",
+		"from": "1066-09-25",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q1113659",
+		"name": "Battle of Fulford",
+		"wiki": "Battle_of_Fulford",
+		"importance": 31,
+		"kind": "battle",
+		"from": "1066-09-26",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q83224",
+		"name": "Battle of Hastings",
+		"wiki": "Battle_of_Hastings",
+		"importance": 81,
+		"kind": "battle",
+		"from": "1066-10-20",
+		"parts": [
+			"duchy-of-normandy",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2418597",
+		"name": "Battle on the Nemiga River",
+		"wiki": "Battle_on_the_Nemiga_River",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1067-03-09",
+		"parts": [
+			"principality-of-chernigov",
+			"principality-of-kiev",
+			"principality-of-polotsk"
+		]
+	},
+	{
+		"wd": "Q2394805",
+		"name": "Norman invasion of Wales",
+		"wiki": "Norman_invasion_of_Wales",
+		"importance": 15,
+		"kind": "war",
+		"from": "1067",
+		"to": "1165",
+		"parts": [
+			"deheubarth",
+			"kingdom-of-england",
+			"kingdom-of-gwynedd",
+			"principality-of-wales"
+		]
+	},
+	{
+		"wd": "Q2888373",
+		"name": "Battle of Caesarea",
+		"wiki": "Raid_on_Caesarea",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1067",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q11688201",
+		"name": "Battle of Misilmeri",
+		"wiki": "Battle_of_Misilmeri",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1068",
+		"parts": [
+			"county-of-apulia-and-calabria",
+			"zirid-dynasty"
+		]
+	},
+	{
+		"wd": "Q815120",
+		"name": "Siege of Bari",
+		"wiki": "Siege_of_Bari",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1068-08-11",
+		"to": "1071-04-21",
+		"parts": [
+			"byzantine-empire",
+			"county-of-apulia-and-calabria"
+		],
+		"partOf": [
+			"Q327150"
+		]
+	},
+	{
+		"wd": "Q2887981",
+		"name": "Battle of Iconium",
+		"wiki": "Battle_of_Iconium_(1069)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1069",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q117987101",
+		"name": "Battle of Sebastia",
+		"wiki": "Battle_of_Sebasteia_(1070)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1070",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q2889598",
+		"name": "Battle of Pedroso",
+		"wiki": "Battle_of_Pedroso",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1071-01-24",
+		"parts": [
+			"county-of-portugal",
+			"kingdom-of-galicia"
+		]
+	},
+	{
+		"wd": "Q200032",
+		"name": "Battle of Manzikert",
+		"wiki": "Battle_of_Manzikert",
+		"importance": 65,
+		"kind": "battle",
+		"from": "1071-09-01",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q1243260",
+		"name": "Battle of Golpejera",
+		"wiki": "Battle_of_Golpejera",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1072-01-18",
+		"parts": [
+			"kingdom-of-castile",
+			"kingdom-of-leon"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2226033",
+		"name": "Battle of Langensalza",
+		"wiki": "Battle_of_Langensalza_(1075)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1075-06-09",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q178219",
+		"name": "Battle of Mellrichstadt",
+		"wiki": "Battle_of_Mellrichstadt",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1078-08-13",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2237394",
+		"name": "Battle of Cabra",
+		"wiki": "Battle_of_Cabra",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1079",
+		"parts": [
+			"taifa-of-granada",
+			"taifa-of-seville"
+		]
+	},
+	{
+		"wd": "Q322345",
+		"name": "Battle of Flarchheim",
+		"wiki": "Battle_of_Flarchheim",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1080-02-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q541564",
+		"name": "Battle on the Elster",
+		"wiki": "Battle_on_the_Elster",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1080-10-20",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1987213",
+		"name": "Battle of Dyrrhachium",
+		"wiki": "Battle_of_Dyrrhachium_(1081)",
+		"importance": 31,
+		"kind": "battle",
+		"from": "1081-10-24",
+		"parts": [
+			"byzantine-empire",
+			"county-of-apulia-and-calabria"
+		],
+		"partOf": [
+			"Q327150"
+		]
+	},
+	{
+		"wd": "Q2259892",
+		"name": "Sack of Rome",
+		"wiki": "Sack_of_Rome_(1084)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1084-05",
+		"parts": [
+			"county-of-apulia-and-calabria",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q9172722",
+		"name": "Battle of Ain Salm",
+		"wiki": "Battle_of_Ain_Salm",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1086-06-11",
+		"parts": [
+			"seljuk-empire",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q2079072",
+		"name": "Mahdia campaign of 1087",
+		"wiki": "Mahdia_campaign_of_1087",
+		"importance": 11,
+		"kind": "war",
+		"from": "1087",
+		"parts": [
+			"duchy-of-amalfi",
+			"republic-of-genoa",
+			"republic-of-pisa",
+			"zirid-dynasty"
+		]
+	},
+	{
+		"wd": "Q952260",
+		"name": "Battle of Levounion",
+		"wiki": "Battle_of_Levounion",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1091-05-05",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q56276752",
+		"name": "Norman invasion of Malta",
+		"wiki": "Norman_invasion_of_Malta",
+		"importance": 7,
+		"kind": "war",
+		"from": "1091-07",
+		"parts": [
+			"county-of-sicily"
+		]
+	},
+	{
+		"wd": "Q3195891",
+		"name": "Battle of Alnwick",
+		"wiki": "Battle_of_Alnwick_(1093)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1093-11-19",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q51649",
+		"name": "First Crusade",
+		"wiki": "First_Crusade",
+		"importance": 86,
+		"kind": "war",
+		"from": "1096",
+		"to": "1099",
+		"parts": [
+			"armenian-kingdom-of-cilicia",
+			"county-of-flanders",
+			"county-of-sicily",
+			"danishmendids",
+			"duchy-of-brittany",
+			"duchy-of-normandy",
+			"lower-lotharingia",
+			"principality-of-taranto",
+			"republic-of-genoa",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q2888093",
+		"name": "Battle of Bairén",
+		"wiki": "Battle_of_Bairén",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1097",
+		"parts": [
+			"kingdom-of-aragon",
+			"kingdom-of-castile"
+		]
+	},
+	{
+		"wd": "Q842361",
+		"name": "Battle of Gvozd Mountain",
+		"wiki": "Battle_of_Gvozd_Mountain",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1097",
+		"parts": [
+			"kingdom-of-croatia-925-1102",
+			"kingdom-of-hungary"
+		]
+	},
+	{
+		"wd": "Q741098",
+		"name": "Siege of Antioch",
+		"wiki": "Siege_of_Antioch",
+		"importance": 37,
+		"kind": "siege",
+		"from": "1097-10-26",
+		"to": "1098-07-04",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
+		],
+		"partOf": [
+			"Q51649"
+		]
+	},
+	{
+		"wd": "Q42376384",
+		"name": "Expedition to Samosata",
+		"wiki": "Expedition_to_Samosata",
+		"importance": 5,
+		"kind": "war",
+		"from": "1098",
+		"parts": [
+			"county-of-edessa"
+		],
+		"partOf": [
+			"Q51649"
+		]
+	},
+	{
+		"wd": "Q29075428",
+		"name": "First Siege of Arsuf 1099",
+		"wiki": "First_siege_of_Arsuf",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1099-10",
+		"to": "1099-12",
+		"parts": [
+			"kingdom-of-jerusalem"
+		]
+	}
+]

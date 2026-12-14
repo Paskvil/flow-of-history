@@ -1,0 +1,563 @@
+[
+	{
+		"wd": "Q3417663",
+		"name": "Roman–Gallic Wars",
+		"wiki": "Roman–Gallic_wars",
+		"importance": 16,
+		"kind": "war",
+		"from": "-400~c",
+		"to": "84",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q651008",
+		"name": "Corinthian War",
+		"wiki": "Corinthian_War",
+		"importance": 43,
+		"kind": "war",
+		"from": "-394",
+		"to": "-386",
+		"parts": [
+			"achaemenid-empire",
+			"ancient-corinth",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q733113",
+		"name": "Battle of Coronea",
+		"wiki": "Battle_of_Coronea_(394_BC)",
+		"importance": 18,
+		"kind": "battle",
+		"from": "-393",
+		"parts": [
+			"sparta"
+		],
+		"partOf": [
+			"Q651008"
+		]
+	},
+	{
+		"wd": "Q15054314",
+		"name": "Roman-Aequian Wars",
+		"wiki": "Roman–Aequian_wars",
+		"importance": 8,
+		"kind": "war",
+		"from": "-388",
+		"to": "-387",
+		"parts": [
+			"roman-kingdom"
+		]
+	},
+	{
+		"wd": "Q1132922",
+		"name": "Peace of Antalcidas",
+		"wiki": "Peace_of_Antalcidas",
+		"importance": 30,
+		"kind": "treaty",
+		"from": "-386",
+		"parts": [
+			"achaemenid-empire",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q655777",
+		"name": "Battle of the Allia",
+		"wiki": "Battle_of_the_Allia",
+		"importance": 32,
+		"kind": "battle",
+		"from": "-386-07-13",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3417663"
+		]
+	},
+	{
+		"wd": "Q4797364",
+		"name": "Cadusian campaign of Artaxerxes II",
+		"wiki": "Cadusian_campaign_of_Artaxerxes_II",
+		"importance": 7,
+		"kind": "war",
+		"from": "-384",
+		"parts": [
+			"achaemenid-empire"
+		]
+	},
+	{
+		"wd": "Q1362205",
+		"name": "First Olynthian War",
+		"wiki": "First_Olynthian_War",
+		"importance": 7,
+		"kind": "war",
+		"from": "-381",
+		"to": "-378",
+		"parts": [
+			"chalcidian-league",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q461599",
+		"name": "Battle of Leuctra",
+		"wiki": "Battle_of_Leuctra",
+		"importance": 41,
+		"kind": "battle",
+		"from": "-370-07-01",
+		"parts": [
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q16207157",
+		"name": "Battle of Erigon Valley",
+		"wiki": "Battle_of_Erigon_Valley",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-357",
+		"parts": [
+			"illyrian-kingdom",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q387020",
+		"name": "Social War of 357-355 BCE",
+		"wiki": "Social_War_(357–355_BC)",
+		"importance": 21,
+		"kind": "war",
+		"from": "-356",
+		"to": "-354",
+		"parts": [
+			"athens",
+			"byzantium",
+			"chios",
+			"rhodes"
+		]
+	},
+	{
+		"wd": "Q1249270",
+		"name": "Third Sacred War",
+		"wiki": "Third_Sacred_War",
+		"importance": 19,
+		"kind": "war",
+		"from": "-355",
+		"to": "-345",
+		"parts": [
+			"classical-athens",
+			"macedonia-ancient-kingdom",
+			"pherae",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q233667",
+		"name": "Second Olynthian War",
+		"importance": 7,
+		"kind": "war",
+		"from": "-348",
+		"to": "-347",
+		"parts": [
+			"chalcidian-league",
+			"classical-athens",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q3782240",
+		"name": "First War of the Samnites",
+		"importance": 5,
+		"kind": "war",
+		"from": "-342",
+		"to": "-340",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q109251"
+		]
+	},
+	{
+		"wd": "Q109251",
+		"name": "Samnite Wars",
+		"wiki": "Samnite_Wars",
+		"importance": 45,
+		"kind": "war",
+		"from": "-342",
+		"to": "-289",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q853635",
+		"name": "Battle of Suessula",
+		"wiki": "Battle_of_Suessula",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-342",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3782240"
+		]
+	},
+	{
+		"wd": "Q511578",
+		"name": "Battle of Mount Gaurus",
+		"wiki": "Battle_of_Mount_Gaurus",
+		"importance": 14,
+		"kind": "battle",
+		"from": "-341",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3782240"
+		]
+	},
+	{
+		"wd": "Q737907",
+		"name": "Second Latin War",
+		"wiki": "Latin_War",
+		"importance": 29,
+		"kind": "war",
+		"from": "-340",
+		"to": "-337",
+		"parts": [
+			"ancient-rome",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q134719361"
+		]
+	},
+	{
+		"wd": "Q1543543",
+		"name": "Battle of the Crimissus",
+		"wiki": "Battle_of_the_Crimissus",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-340",
+		"parts": [
+			"ancient-carthage",
+			"ancient-syracuse"
+		]
+	},
+	{
+		"wd": "Q853668",
+		"name": "Battle of Trifanum",
+		"wiki": "Battle_of_Trifanum",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-339",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q737907"
+		]
+	},
+	{
+		"wd": "Q571269",
+		"name": "Battle of Vesuvius",
+		"wiki": "Battle_of_Vesuvius",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-339",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q737907"
+		]
+	},
+	{
+		"wd": "Q1669192",
+		"name": "Fourth Sacred War",
+		"wiki": "Fourth_Sacred_War",
+		"importance": 8,
+		"kind": "war",
+		"from": "-338",
+		"to": "-337",
+		"parts": [
+			"ancient-corinth",
+			"classical-athens",
+			"epidaurus",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q200716",
+		"name": "Battle of Chaeronea",
+		"wiki": "Battle_of_Chaeronea_(338_BC)",
+		"importance": 51,
+		"kind": "battle",
+		"from": "-337-08",
+		"parts": [
+			"ancient-corinth",
+			"classical-athens",
+			"epidaurus",
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q1669192"
+		]
+	},
+	{
+		"wd": "Q551888",
+		"name": "Wars of Alexander the Great",
+		"wiki": "Wars_of_Alexander_the_Great",
+		"importance": 32,
+		"kind": "war",
+		"from": "-335",
+		"to": "-322",
+		"parts": [
+			"achaemenid-empire",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q260684",
+		"name": "Alexander's Balkan campaign",
+		"wiki": "Balkan_campaign_of_Alexander_the_Great",
+		"importance": 15,
+		"kind": "war",
+		"from": "-334",
+		"to": "-334",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q2237798",
+		"name": "Battle of Thebes",
+		"wiki": "Battle_of_Thebes",
+		"importance": 17,
+		"kind": "battle",
+		"from": "-334",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q260684"
+		]
+	},
+	{
+		"wd": "Q192938",
+		"name": "Battle of the Granicus",
+		"wiki": "Battle_of_the_Granicus",
+		"importance": 48,
+		"kind": "battle",
+		"from": "-333-05",
+		"parts": [
+			"achaemenid-empire"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q815233",
+		"name": "Siege of Tyre",
+		"wiki": "Siege_of_Tyre_(332_BC)",
+		"importance": 34,
+		"kind": "battle",
+		"from": "-331-01",
+		"to": "-331-07",
+		"parts": [
+			"achaemenid-empire",
+			"ancient-carthage"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q179670",
+		"name": "Battle of Gaugamela",
+		"wiki": "Battle_of_Gaugamela",
+		"importance": 64,
+		"kind": "battle",
+		"from": "-330-09-26",
+		"parts": [
+			"achaemenid-empire",
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q112016",
+		"name": "Battle of the Persian Gate on the Mountain",
+		"wiki": "Battle_of_the_Persian_Gate",
+		"importance": 29,
+		"kind": "battle",
+		"from": "-329-01-15",
+		"parts": [
+			"achaemenid-empire"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q3953988",
+		"name": "Second Samnite War",
+		"wiki": "Second_Samnite_War",
+		"importance": 8,
+		"kind": "war",
+		"from": "-325",
+		"to": "-303",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q109251"
+		]
+	},
+	{
+		"wd": "Q6744162",
+		"name": "Mallian Campaign",
+		"wiki": "Mallian_campaign",
+		"importance": 11,
+		"kind": "war",
+		"from": "-325-11",
+		"to": "-324-02",
+		"parts": [
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q28365",
+		"name": "Lamian War",
+		"wiki": "Lamian_War",
+		"importance": 35,
+		"kind": "war",
+		"from": "-322",
+		"to": "-321",
+		"parts": [
+			"classical-athens",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q2265548",
+		"name": "Battle of Amorgos",
+		"wiki": "Battle_of_Amorgos",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-321",
+		"parts": [
+			"classical-athens",
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q28365"
+		]
+	},
+	{
+		"wd": "Q1429804",
+		"name": "Battle of Crannon",
+		"wiki": "Battle_of_Crannon",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-321-08",
+		"parts": [
+			"classical-athens",
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q28365"
+		]
+	},
+	{
+		"wd": "Q1357977",
+		"name": "Battle of the Caudine Forks",
+		"wiki": "Battle_of_the_Caudine_Forks",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-320",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3953988"
+		]
+	},
+	{
+		"wd": "Q684113",
+		"name": "Battle of Lautulae",
+		"wiki": "Battle_of_Lautulae",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-314",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3953988"
+		]
+	},
+	{
+		"wd": "Q797952",
+		"name": "Babylonian War",
+		"wiki": "Babylonian_War",
+		"importance": 15,
+		"kind": "war",
+		"from": "-310",
+		"to": "-308",
+		"parts": [
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q94414",
+		"name": "Battle of Lake Vadimo",
+		"wiki": "Battle_of_Lake_Vadimo_(310_BC)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-309",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3953988"
+		]
+	},
+	{
+		"wd": "Q7447941",
+		"name": "Seleucid–Mauryan War",
+		"wiki": "Seleucid–Mauryan_War",
+		"importance": 11,
+		"kind": "war",
+		"from": "-304",
+		"to": "-302",
+		"parts": [
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q1887733",
+		"name": "Battle of Bovianum",
+		"wiki": "Battle_of_Bovianum",
+		"importance": 13,
+		"kind": "battle",
+		"from": "-304",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q3953988"
+		]
+	}
+]

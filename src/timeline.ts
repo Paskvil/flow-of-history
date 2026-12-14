@@ -1,6 +1,6 @@
 // the canvas: viewport (time <-> px), drawing, hit testing and pointer/wheel/keyboard input
 
-import { endOf, formatDate, formatYear, NOW, type Polity, type Ruler } from "./data";
+import { endOf, eventDates, formatDate, formatYear, NOW, type HistEvent, type Polity, type Ruler } from "./data";
 import { BAR_H, groupHeight, HEADER, LANE, laneY, NAME_H, type Group, type Layout } from "./layout";
 
 export const AXIS = 28; // height of the top and bottom axis strips
@@ -9,6 +9,7 @@ export const MAX_PPY = 100; // max zoom: px per year
 export interface Hit {
 	polity: Polity;
 	ruler?: Ruler;
+	event?: HistEvent;
 }
 
 export interface Hooks {
@@ -29,6 +30,9 @@ export class Timeline {
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
 	matches = new Set<Polity | Ruler>(); // search matches, outlined
+	focusEvent: HistEvent | null = null; // the event in the panel: its participants stay linked
+	partName: (id: string) => string = (id) => id;
+	private evBy = new Map<string, HistEvent[]>(); // polity id -> its events that are shown
 	private bandScroll = 0;
 
 	private ctx: CanvasRenderingContext2D;
@@ -139,6 +143,15 @@ export class Timeline {
 		this.hooks.onView();
 	}
 
+	/** the events to draw (the selected polity's, those among pinned ones), as markers on every participant's bar */
+	setEvents(events: HistEvent[]) {
+		this.evBy.clear();
+		for (const e of events) for (const id of e.parts) (this.evBy.get(id) ?? this.evBy.set(id, []).get(id)!).push(e);
+		// wars first, so their battles draw on top
+		for (const list of this.evBy.values()) list.sort((a, b) => (a.kind === "war" ? 0 : 1) - (b.kind === "war" ? 0 : 1));
+		this.redraw();
+	}
+
 	setLayout(l: Layout) {
 		this.layout = l;
 		this.clampView();
@@ -192,6 +205,7 @@ export class Timeline {
 			ctx.clip();
 			// connectors first, so bars cover their ends
 			for (const g of groups) for (const lane of g.lanes) for (const p of lane.polities) if (p.after) this.drawConnectors(p);
+			const shown: [Polity, number][] = [];
 			for (const g of groups) {
 				const top = this.areaTop(g);
 				const gy = g.y + top;
@@ -206,9 +220,14 @@ export class Timeline {
 				g.lanes.forEach((lane, i) => {
 					const ly = laneY(g, i) + top;
 					if (ly > y1 || ly + LANE < y0) return;
-					for (const p of lane.polities) if (inView(p)) this.drawPolity(p, ly);
+					for (const p of lane.polities)
+						if (inView(p)) {
+							this.drawPolity(p, ly);
+							if (this.evBy.has(p.id)) shown.push([p, ly]);
+						}
 				});
 			}
+			for (const [p, ly] of shown) this.drawEvents(p, ly);
 			ctx.restore();
 		};
 		const band = this.layout.band;
@@ -227,6 +246,7 @@ export class Timeline {
 		ctx.beginPath();
 		ctx.rect(0, AXIS, w, h - 2 * AXIS);
 		ctx.clip();
+		this.drawEventLinks();
 		this.drawCursor();
 		ctx.restore();
 
@@ -291,6 +311,68 @@ export class Timeline {
 			ctx.fillStyle = hot ? c.strong : `hsl(${hue} 40% 72%)`;
 			ctx.fillText(p.name, nx, ly + NAME_H / 2 + 1);
 			ctx.restore();
+		}
+	}
+
+	/** a polity's events on the top edge of its bar: wars as a bracket over their years, the rest as diamonds */
+	private drawEvents(p: Polity, ly: number) {
+		const { ctx, c } = this;
+		const y = ly + NAME_H;
+		for (const e of this.evBy.get(p.id)!) {
+			const hot = this.hover?.event === e || this.focusEvent === e;
+			const x = this.X(e.f);
+			if (e.kind === "war") {
+				const x1 = Math.max(this.X(e.t ?? e.f), x + 2);
+				if (x1 < 0 || x > this.w) continue;
+				ctx.fillStyle = hot ? c.gold : c.strong;
+				ctx.globalAlpha = hot ? 1 : 0.55;
+				ctx.fillRect(x, y - 2, x1 - x, 2);
+				ctx.fillRect(x, y - 5, 1, 5);
+				ctx.fillRect(x1 - 1, y - 5, 1, 5);
+				ctx.globalAlpha = 1;
+				continue;
+			}
+			if (x < -6 || x > this.w + 6) continue;
+			const r = hot ? 5 : 3.5;
+			ctx.beginPath();
+			ctx.moveTo(x, y - r);
+			ctx.lineTo(x + r, y);
+			ctx.lineTo(x, y + r);
+			ctx.lineTo(x - r, y);
+			ctx.closePath();
+			ctx.fillStyle = hot ? c.gold : c.strong;
+			ctx.fill();
+			ctx.strokeStyle = c.deep;
+			ctx.lineWidth = 1;
+			ctx.stroke();
+		}
+	}
+
+	/** the hovered (or focused) event: a line through all its participants' markers */
+	private drawEventLinks() {
+		const { ctx, c } = this;
+		for (const e of new Set([this.focusEvent, this.hover?.event])) {
+			if (!e) continue;
+			const ys: number[] = [];
+			for (const id of e.parts) {
+				const at = this.layout.laneOf.get(id);
+				if (!at) continue;
+				const top = at.group.pinned ? AXIS : this.plotTop;
+				const bottom = at.group.pinned ? this.plotTop : this.h - AXIS;
+				ys.push(clamp(laneY(at.group, at.lane) + this.areaTop(at.group) + NAME_H, top, bottom));
+			}
+			if (ys.length < 2) continue;
+			const x = Math.round(this.X(e.f)) + 0.5;
+			ctx.strokeStyle = c.gold;
+			ctx.globalAlpha = 0.8;
+			ctx.lineWidth = 1;
+			ctx.setLineDash([3, 3]);
+			ctx.beginPath();
+			ctx.moveTo(x, Math.min(...ys));
+			ctx.lineTo(x, Math.max(...ys));
+			ctx.stroke();
+			ctx.setLineDash([]);
+			ctx.globalAlpha = 1;
 		}
 	}
 
@@ -459,6 +541,18 @@ export class Timeline {
 			const within = cy - laneY(g, lane);
 			const tol = 3 / this.ppy; // a few px of slack for thin bars
 			const polities = g.lanes[lane].polities;
+			// event markers on the bar's top edge first: diamonds, then the shortest war bracket
+			if (within >= NAME_H - 7 && within <= NAME_H + 5) {
+				let best: Hit | null = null;
+				let bestW = Infinity;
+				for (const q of polities)
+					for (const e of this.evBy.get(q.id) ?? []) {
+						const ex = this.X(e.f);
+						const w = e.kind === "war" ? Math.max(this.X(e.t ?? e.f) - ex, 2) : 0;
+						if (x >= ex - 5 && x <= ex + w + 5 && w < bestW) [best, bestW] = [{ polity: q, event: e }, w];
+					}
+				if (best) return best;
+			}
 			// a ruler term first, topmost (drawn last) first: terms can stick out over a neighbour's bar
 			if (within >= NAME_H && within <= NAME_H + BAR_H)
 				for (let i = polities.length - 1; i >= 0; i--) {
@@ -560,13 +654,17 @@ export class Timeline {
 			this.tip.hidden = true;
 			return;
 		}
-		const s = hit.ruler ?? hit.polity;
+		const s = hit.event ?? hit.ruler ?? hit.polity;
 		this.tip.hidden = false;
 		this.tip.innerHTML = "";
 		const strong = document.createElement("strong");
 		strong.textContent = s.name;
 		const span = document.createElement("span");
-		span.textContent = hit.ruler ? `${hit.polity.name} · ${dateRange(hit.ruler)}` : dateRange(hit.polity);
+		span.textContent = hit.event
+			? `${hit.event.kind} · ${eventDates(hit.event)} · ${hit.event.parts.map(this.partName).join(", ")}`
+			: hit.ruler
+				? `${hit.polity.name} · ${dateRange(hit.ruler)}`
+				: dateRange(hit.polity);
 		this.tip.append(strong, span);
 		const r = this.canvas.getBoundingClientRect();
 		const tx = Math.min(e.offsetX + 14, r.width - this.tip.offsetWidth - 8);

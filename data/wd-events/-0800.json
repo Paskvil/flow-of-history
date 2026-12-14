@@ -1,0 +1,34 @@
+[
+	{
+		"wd": "Q5555632",
+		"name": "First Messenian War",
+		"wiki": "First_Messenian_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "-742",
+		"to": "-723",
+		"parts": [
+			"messenia-ancient-region",
+			"sparta"
+		],
+		"partOf": [
+			"Q11924845"
+		]
+	},
+	{
+		"wd": "Q11924845",
+		"name": "Messenian Wars",
+		"wiki": "Messenian_Wars",
+		"importance": 30,
+		"kind": "war",
+		"from": "-742",
+		"to": "-453",
+		"parts": [
+			"ancient-corinth",
+			"lepreum",
+			"messenia-ancient-region",
+			"sicyon",
+			"sparta"
+		]
+	}
+]

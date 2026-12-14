@@ -1,0 +1,740 @@
+[
+	{
+		"wd": "Q492126",
+		"name": "Frisian–Frankish wars",
+		"wiki": "Frisian–Frankish_wars",
+		"importance": 13,
+		"kind": "war",
+		"from": "700~c",
+		"to": "800~c",
+		"parts": [
+			"francia",
+			"frisian-kingdom"
+		]
+	},
+	{
+		"wd": "Q1283007",
+		"name": "Baqt",
+		"wiki": "Baqt",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "700~c",
+		"parts": [
+			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q4087416",
+		"name": "Battle of Vardanakert",
+		"wiki": "Battle_of_Vardanakert",
+		"importance": 11,
+		"kind": "battle",
+		"from": "702-12",
+		"parts": [
+			"arminiya",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q97523166",
+		"name": "Battle of Tabarka",
+		"wiki": "Battle_of_El_Jem",
+		"importance": 5,
+		"kind": "battle",
+		"from": "700~d",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q925960"
+		]
+	},
+	{
+		"wd": "Q815221",
+		"name": "Siege of Tyana",
+		"wiki": "Siege_of_Tyana",
+		"importance": 16,
+		"kind": "siege",
+		"from": "707",
+		"to": "708",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q602880",
+		"name": "Battle of Anchialus",
+		"wiki": "Battle_of_Anchialus_(708)",
+		"importance": 23,
+		"kind": "battle",
+		"from": "708",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q1455917",
+		"name": "Umayyad conquest of Hispania",
+		"wiki": "Muslim_conquest_of_the_Iberian_Peninsula",
+		"importance": 47,
+		"kind": "war",
+		"from": "711",
+		"to": "726",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q504172",
+		"name": "Battle of Guadalete",
+		"wiki": "Battle_of_Guadalete",
+		"importance": 44,
+		"kind": "battle",
+		"from": "711-07-19",
+		"parts": [
+			"umayyad-caliphate",
+			"visigothic-kingdom"
+		],
+		"partOf": [
+			"Q1455917"
+		]
+	},
+	{
+		"wd": "Q122382759",
+		"name": "Battle of Aror",
+		"wiki": "Battle_of_Aror",
+		"importance": 6,
+		"kind": "battle",
+		"from": "712-06-24",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q120496147",
+		"name": "Siege of Debal",
+		"wiki": "Siege_of_Debal",
+		"importance": 5,
+		"kind": "siege",
+		"from": "712",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q11949542",
+		"name": "Conquest of Mérida",
+		"wiki": "Conquest_of_Mérida_(712–713)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "712-11",
+		"to": "713-07-04",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q1455917"
+		]
+	},
+	{
+		"wd": "Q27900",
+		"name": "Siege of Constantinople",
+		"wiki": "Siege_of_Constantinople_(717–718)",
+		"importance": 47,
+		"kind": "battle",
+		"from": "717-07-15",
+		"to": "718-08-15",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q957186",
+		"name": "Battle of Covadonga",
+		"wiki": "Battle_of_Covadonga",
+		"importance": 44,
+		"kind": "battle",
+		"from": "718",
+		"parts": [
+			"kingdom-of-asturias",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q129124",
+		"name": "Umayyad invasion of Gaul",
+		"wiki": "Umayyad_invasion_of_Gaul",
+		"importance": 21,
+		"kind": "war",
+		"from": "719",
+		"to": "759",
+		"parts": [
+			"francia",
+			"kingdom-of-the-lombards",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q652320",
+		"name": "Battle of Toulouse",
+		"wiki": "Battle_of_Toulouse_(721)",
+		"importance": 31,
+		"kind": "battle",
+		"from": "721-06-13",
+		"parts": [
+			"duchy-of-aquitaine"
+		],
+		"partOf": [
+			"Q129124"
+		]
+	},
+	{
+		"wd": "Q79791",
+		"name": "Reconquista",
+		"wiki": "Reconquista",
+		"importance": 91,
+		"kind": "war",
+		"from": "722",
+		"to": "1492-01-11",
+		"parts": [
+			"caliphate-of-cordoba",
+			"crown-of-aragon",
+			"emirate-of-granada",
+			"kingdom-of-aragon",
+			"kingdom-of-asturias",
+			"kingdom-of-castile",
+			"kingdom-of-galicia",
+			"kingdom-of-leon",
+			"kingdom-of-navarre",
+			"kingdom-of-portugal",
+			"kingdom-of-valencia",
+			"umayyad-caliphate",
+			"umayyad-state-of-cordoba"
+		]
+	},
+	{
+		"wd": "Q4870395",
+		"name": "Battle of Balanjar",
+		"wiki": "Battle_of_Balanjar_(722)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "723",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q3621718"
+		]
+	},
+	{
+		"wd": "Q5242954",
+		"name": "Day of Thirst",
+		"wiki": "Day_of_Thirst",
+		"importance": 15,
+		"kind": "battle",
+		"from": "724",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q4870429",
+		"name": "Battle of Baykand",
+		"wiki": "Battle_of_Baykand",
+		"importance": 10,
+		"kind": "battle",
+		"from": "729",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q4087410",
+		"name": "Battle of Marj Ardabil",
+		"wiki": "Battle_of_Marj_Ardabil",
+		"importance": 15,
+		"kind": "battle",
+		"from": "730-12-13",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q3621718"
+		]
+	},
+	{
+		"wd": "Q2524627",
+		"name": "Battle of the River Garonne",
+		"wiki": "Battle_of_the_River_Garonne",
+		"importance": 14,
+		"kind": "battle",
+		"from": "732",
+		"parts": [
+			"duchy-of-aquitaine",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q129124"
+		]
+	},
+	{
+		"wd": "Q173077",
+		"name": "Battle of Tours",
+		"wiki": "Battle_of_Tours",
+		"importance": 69,
+		"kind": "battle",
+		"from": "732-10-14",
+		"parts": [
+			"francia",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q129124"
+		]
+	},
+	{
+		"wd": "Q2038283",
+		"name": "Battle of the Boarn",
+		"wiki": "Battle_of_the_Boarn",
+		"importance": 15,
+		"kind": "battle",
+		"from": "734",
+		"parts": [
+			"francia",
+			"frisian-kingdom"
+		],
+		"partOf": [
+			"Q492126"
+		]
+	},
+	{
+		"wd": "Q6778561",
+		"name": "Umayyad invasion of Georgia",
+		"wiki": "Umayyad_invasion_of_Georgia",
+		"importance": 6,
+		"kind": "war",
+		"from": "735",
+		"to": "737",
+		"parts": [
+			"principality-of-iberia",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q1747219",
+		"name": "Battle of Avignon",
+		"wiki": "Siege_of_Avignon_(737)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "737",
+		"parts": [
+			"francia",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q18613312",
+		"name": "Battle of Kharistan",
+		"wiki": "Battle_of_Kharistan",
+		"importance": 10,
+		"kind": "battle",
+		"from": "737-12",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q759998",
+		"name": "Berber (Amazigh) Revolt",
+		"wiki": "Berber_Revolt",
+		"importance": 23,
+		"kind": "war",
+		"from": "739",
+		"to": "743",
+		"parts": [
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q128996",
+		"name": "Battle of Akroinon",
+		"wiki": "Battle_of_Akroinon",
+		"importance": 25,
+		"kind": "battle",
+		"from": "740",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q4872968",
+		"name": "Battle of the Nobles",
+		"wiki": "Battle_of_the_Nobles",
+		"importance": 7,
+		"kind": "battle",
+		"from": "740-12",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q759998"
+		]
+	},
+	{
+		"wd": "Q4870380",
+		"name": "Battle of Bagdoura",
+		"wiki": "Battle_of_Bagdoura",
+		"importance": 7,
+		"kind": "battle",
+		"from": "741-10",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q759998"
+		]
+	},
+	{
+		"wd": "Q22690029",
+		"name": "Battle of al-Asnam",
+		"wiki": "Battle_of_al-Asnam",
+		"importance": 5,
+		"kind": "battle",
+		"from": "742-05",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q759998"
+		]
+	},
+	{
+		"wd": "Q22690035",
+		"name": "Battle of al-Qarn",
+		"wiki": "Battle_of_al-Qarn",
+		"importance": 5,
+		"kind": "battle",
+		"from": "742-05",
+		"parts": [
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q759998"
+		]
+	},
+	{
+		"wd": "Q28162776",
+		"name": "Battle of Keramaia",
+		"wiki": "Battle_of_Keramaia",
+		"importance": 11,
+		"kind": "battle",
+		"from": "746",
+		"parts": [
+			"byzantine-empire",
+			"umayyad-caliphate"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q16931475",
+		"name": "Siege of Wasit",
+		"wiki": "Siege_of_Wasit",
+		"importance": 6,
+		"kind": "siege",
+		"from": "749-09",
+		"to": "750-07",
+		"parts": [
+			"abbasid-caliphate",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q289492",
+		"name": "Battle of the Zab",
+		"wiki": "Battle_of_the_Zab",
+		"importance": 29,
+		"kind": "battle",
+		"from": "750-01-29",
+		"parts": [
+			"abbasid-caliphate",
+			"umayyad-caliphate"
+		]
+	},
+	{
+		"wd": "Q492415",
+		"name": "Battle of Talas",
+		"wiki": "Battle_of_Talas",
+		"importance": 47,
+		"kind": "battle",
+		"from": "751-05",
+		"to": "751-09",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q16169269",
+		"name": "Siege of Narbonne",
+		"wiki": "Siege_of_Narbonne_(752–759)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "752",
+		"to": "759",
+		"parts": [
+			"francia",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q129124"
+		]
+	},
+	{
+		"wd": "Q3636337",
+		"name": "Alid revolt of 762–763",
+		"wiki": "Alid_revolt_of_762–763",
+		"importance": 14,
+		"kind": "battle",
+		"from": "762-09",
+		"to": "763-02",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q966312",
+		"name": "Battle of Anchialus",
+		"wiki": "Battle_of_Anchialus_(763)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "763-07-04",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q3485906",
+		"name": "Siege of Kamacha",
+		"wiki": "Siege_of_Kamacha",
+		"importance": 8,
+		"kind": "siege",
+		"from": "766-10",
+		"to": "766-12",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q114717",
+		"name": "Siege of Pavia",
+		"wiki": "Siege_of_Pavia_(773–774)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "773-09",
+		"to": "774-06-09",
+		"parts": [
+			"francia",
+			"kingdom-of-the-lombards"
+		]
+	},
+	{
+		"wd": "Q1483608",
+		"name": "Battle of Berzitia",
+		"wiki": "Battle_of_Litosoria",
+		"importance": 9,
+		"kind": "battle",
+		"from": "774-10",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q1233475",
+		"name": "Battle of Roncevaux Pass",
+		"wiki": "Battle_of_Roncevaux_Pass",
+		"importance": 36,
+		"kind": "battle",
+		"from": "778-08-19",
+		"parts": [
+			"francia"
+		]
+	},
+	{
+		"wd": "Q3153817",
+		"name": "Abbasid invasion of Asia Minor",
+		"wiki": "Abbasid_invasion_of_Asia_Minor_(782)",
+		"importance": 15,
+		"kind": "war",
+		"from": "782",
+		"to": "782",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2923372",
+		"name": "Battle of Süntel",
+		"wiki": "Battle_of_Süntel",
+		"importance": 6,
+		"kind": "battle",
+		"from": "782",
+		"parts": [
+			"francia"
+		]
+	},
+	{
+		"wd": "Q5954316",
+		"name": "Tabaristan uprising",
+		"wiki": "Tabaristan_uprising",
+		"importance": 5,
+		"kind": "war",
+		"from": "784",
+		"to": "804",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q124255676",
+		"name": "Byzantine expedition to Calabria",
+		"wiki": "Byzantine_expedition_to_Calabria_(788/789)",
+		"importance": 5,
+		"kind": "war",
+		"from": "780~d",
+		"parts": [
+			"byzantine-empire",
+			"duchy-of-benevento",
+			"duchy-of-spoleto",
+			"francia"
+		]
+	},
+	{
+		"wd": "Q6403042",
+		"name": "Battle of Fakhkh",
+		"wiki": "Battle_of_Fakhkh",
+		"importance": 12,
+		"kind": "battle",
+		"from": "786-06-11",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q3119173",
+		"name": "Avar Wars",
+		"wiki": "Avar_Wars",
+		"importance": 8,
+		"kind": "war",
+		"from": "788",
+		"to": "803",
+		"parts": [
+			"francia"
+		]
+	},
+	{
+		"wd": "Q2237567",
+		"name": "Battle of Kopidnadon",
+		"wiki": "Battle_of_Kopidnadon",
+		"importance": 14,
+		"kind": "battle",
+		"from": "788-09",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2888222",
+		"name": "Battle of the Burbia River",
+		"wiki": "Battle_of_the_Burbia_River",
+		"importance": 15,
+		"kind": "battle",
+		"from": "791",
+		"parts": [
+			"kingdom-of-asturias",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q9172538",
+		"name": "Battle of Orbiel River",
+		"wiki": "Battle_of_Orbiel_River",
+		"importance": 8,
+		"kind": "battle",
+		"from": "793",
+		"parts": [
+			"francia",
+			"kingdom-of-aquitaine",
+			"umayyad-state-of-cordoba"
+		]
+	},
+	{
+		"wd": "Q2237594",
+		"name": "Battle of Lutos",
+		"wiki": "Battle_of_Lutos",
+		"importance": 17,
+		"kind": "battle",
+		"from": "794",
+		"parts": [
+			"kingdom-of-asturias",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q328344",
+		"name": "Battle of Bornhöved",
+		"wiki": "Battle_of_Bornhöved_(798)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "798",
+		"parts": [
+			"francia"
+		]
+	}
+]

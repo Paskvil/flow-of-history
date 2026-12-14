@@ -1,0 +1,4371 @@
+[
+	{
+		"wd": "Q656190",
+		"name": "Battle of Hemmingstedt",
+		"wiki": "Battle_of_Hemmingstedt",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1500-02-26",
+		"parts": [
+			"kalmar-union"
+		]
+	},
+	{
+		"wd": "Q2495491",
+		"name": "Muscovite-Lithuanian War of 1500-1503",
+		"wiki": "Lithuanian–Muscovite_War_(1500–1503)",
+		"importance": 14,
+		"kind": "war",
+		"from": "1500",
+		"to": "1503",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q2597432",
+		"name": "Battle of Modon",
+		"wiki": "Battle_of_Modon_(1500)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1500-08-03",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1153331"
+		]
+	},
+	{
+		"wd": "Q3820587",
+		"name": "Siege of the Castle of Saint George",
+		"wiki": "Siege_of_the_Castle_of_Saint_George",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1500-11-18",
+		"to": "1501-01-03",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1153331"
+		]
+	},
+	{
+		"wd": "Q10684373",
+		"name": "Svante Nilsson Sture's War against Denmark",
+		"wiki": "Dano-Swedish_War_(1501–1512)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1501",
+		"to": "1512",
+		"parts": [
+			"denmark",
+			"free-city-of-lubeck",
+			"kalmar-union",
+			"norway",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q17081667",
+		"name": "Siege of Tabriz",
+		"wiki": "Siege_of_Tabriz_(1501)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1501",
+		"parts": [
+			"aq-qoyunlu"
+		]
+	},
+	{
+		"wd": "Q12849799",
+		"name": "Battle of Sharur",
+		"wiki": "Battle_of_Sharur",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1501-07-27",
+		"parts": [
+			"aq-qoyunlu",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q3736944",
+		"name": "Battle of the Siritsa River",
+		"wiki": "Battle_of_the_Siritsa_River",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1501-08-27",
+		"parts": [
+			"grand-principality-of-moscow"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q1989936",
+		"name": "Battle of Mstislavl",
+		"wiki": "Battle_of_Mstislavl",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1501-11-04",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q16262987",
+		"name": "Siege of Smolensk",
+		"wiki": "Siege_of_Smolensk_(1502)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1502-06",
+		"to": "1502-09-16",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"grand-principality-of-moscow"
+		],
+		"partOf": [
+			"Q1567698",
+			"Q2495491"
+		]
+	},
+	{
+		"wd": "Q572291",
+		"name": "Guelders Wars",
+		"wiki": "Guelders_Wars",
+		"importance": 12,
+		"kind": "war",
+		"from": "1502",
+		"to": "1543",
+		"parts": [
+			"duchy-of-guelders",
+			"habsburg-monarchy"
+		]
+	},
+	{
+		"wd": "Q2072513",
+		"name": "Battle of Ruvo",
+		"wiki": "Battle_of_Ruvo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1503-02-23",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2264459",
+		"name": "Battle of Cerignola",
+		"wiki": "Battle_of_Cerignola",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1503-05-08",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q130279251",
+		"name": "Battle of Hamadan",
+		"wiki": "Battle_of_Hamadan_(1503)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1503-07-01",
+		"parts": [
+			"aq-qoyunlu",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1443091",
+		"name": "Battle of Garigliano",
+		"wiki": "Battle_of_Garigliano_(1503)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1504-01-08",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4373383",
+		"name": "Mamluk–Portuguese conflicts",
+		"wiki": "Mamluk–Portuguese_conflicts",
+		"importance": 12,
+		"kind": "war",
+		"from": "1505-03-26",
+		"to": "1517-02-05",
+		"parts": [
+			"kingdom-of-portugal",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2599844",
+		"name": "Battle of Kletsk",
+		"wiki": "Battle_of_Kletsk",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1506-08-15",
+		"parts": [
+			"crimean-khanate",
+			"grand-duchy-of-lithuania",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q9078107",
+		"name": "Tenth Siege of Gibraltar",
+		"wiki": "Tenth_siege_of_Gibraltar",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1506-10",
+		"to": "1506-11",
+		"parts": [
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q923852",
+		"name": "Crimean-Russian Wars",
+		"wiki": "Russo-Crimean_Wars",
+		"importance": 23,
+		"kind": "war",
+		"from": "1507",
+		"to": "1572",
+		"parts": [
+			"crimean-khanate",
+			"grand-principality-of-moscow",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2996877",
+		"name": "Muscovite-Lithuanian War of 1507-1508",
+		"wiki": "Lithuanian–Muscovite_War_(1507–1508)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1507",
+		"to": "1508",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q104902074",
+		"name": "Battle of Mers-el-Kébir",
+		"wiki": "Battle_of_Mers-el-Kébir_(1507)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1507",
+		"parts": [
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q1107697",
+		"name": "Portuguese–Safavid wars",
+		"wiki": "Portuguese–Safavid_wars",
+		"importance": 11,
+		"kind": "war",
+		"from": "1507-09",
+		"to": "1728",
+		"parts": [
+			"portuguese-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q636365",
+		"name": "War of the League of Cambrai",
+		"wiki": "War_of_the_League_of_Cambrai",
+		"importance": 30,
+		"kind": "war",
+		"from": "1508-02",
+		"to": "1516-12",
+		"parts": [
+			"duchy-of-ferrara",
+			"duchy-of-milan",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-navarre",
+			"kingdom-of-scotland",
+			"old-swiss-confederacy",
+			"papal-states",
+			"republic-of-florence",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q20009066",
+		"name": "Battle of Cadore",
+		"wiki": "Battle_of_Cadore",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1508-03-12",
+		"parts": [
+			"holy-roman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q4087480",
+		"name": "Battle of Chaul",
+		"wiki": "Battle_of_Chaul",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1508-03",
+		"parts": [
+			"kingdom-of-portugal",
+			"mamluk-sultanate"
+		],
+		"partOf": [
+			"Q4373383"
+		]
+	},
+	{
+		"wd": "Q106313831",
+		"name": "Conquest of the Peñón de Vélez de la Gomera (1508)",
+		"wiki": "Conquest_of_the_Peñón_de_Vélez_de_la_Gomera_(1508)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1508-08-02",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q1628477",
+		"name": "Battle of Diu",
+		"wiki": "Battle_of_Diu",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1509-02-03",
+		"parts": [
+			"mamluk-sultanate",
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q1754732",
+		"name": "Battle of Agnadello",
+		"wiki": "Battle_of_Agnadello",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1509-05-24",
+		"parts": [
+			"kingdom-of-france",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q16932099",
+		"name": "Malay-Portuguese War",
+		"wiki": "Malay–Portuguese_conflicts",
+		"importance": 7,
+		"kind": "war",
+		"from": "1509",
+		"to": "1641",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q2284174",
+		"name": "Siege of Padua",
+		"wiki": "Siege_of_Padua",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1509-09-25",
+		"to": "1509-10-10",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q3636579",
+		"name": "Battle of Polesella",
+		"wiki": "Battle_of_Polesella",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1510-01-01",
+		"parts": [
+			"duchy-of-ferrara",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q28496874",
+		"name": "Capture of Béjaïa",
+		"wiki": "Capture_of_Béjaïa_(1510)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1510-01-15",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q102045794",
+		"name": "Battle of Salt River",
+		"wiki": "Battle_of_Salt_River",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1510-03-11",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q5951685",
+		"name": "Hvar rebellion",
+		"wiki": "Hvar_rebellion",
+		"importance": 7,
+		"kind": "war",
+		"from": "1510",
+		"to": "1514",
+		"parts": [
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q16543736",
+		"name": "Spanish conquest of Tripoli",
+		"wiki": "Spanish_conquest_of_Tripoli",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1510-08-01",
+		"to": "1510-08-04",
+		"parts": [
+			"hafsid-dynasty",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q5936375",
+		"name": "Spanish assault on Djerba",
+		"wiki": "Spanish_assault_on_Djerba_(1510)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1510-08-08",
+		"to": "1510-09-13",
+		"parts": [
+			"hafsid-dynasty"
+		]
+	},
+	{
+		"wd": "Q4132831",
+		"name": "Battle of Merv",
+		"wiki": "Battle_of_Merv",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1510-12-12",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q3625432",
+		"name": "Siege of Mirandola",
+		"wiki": "Siege_of_Mirandola_(1511)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1510-12-29",
+		"to": "1511-01-30",
+		"parts": [
+			"duchy-of-ferrara",
+			"duchy-of-mirandola",
+			"duchy-of-urbino",
+			"kingdom-of-france",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q6569289",
+		"name": "Şahkulu Revolt",
+		"wiki": "Şahkulu_rebellion",
+		"importance": 11,
+		"kind": "war",
+		"from": "1511-04-19",
+		"to": "1511-07-12",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q4110453",
+		"name": "Capture of Malacca",
+		"wiki": "Capture_of_Malacca_(1511)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1511-08-04",
+		"to": "1511-08-25",
+		"parts": [
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q16932099"
+		]
+	},
+	{
+		"wd": "Q1137980",
+		"name": "Battle of Ravenna",
+		"wiki": "Battle_of_Ravenna_(1512)",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1512-04-21",
+		"parts": [
+			"duchy-of-ferrara",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"papal-states"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q2634927",
+		"name": "Muscovite-Lithuanian War of 1512-1522",
+		"wiki": "Lithuanian–Muscovite_War_(1512–1522)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1512",
+		"to": "1522",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q575924",
+		"name": "Battle of Saint-Mathieu",
+		"wiki": "Battle_of_Saint-Mathieu",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1512-08-20",
+		"parts": [
+			"duchy-of-brittany",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q4138186",
+		"name": "Battle of Ghazdewan",
+		"wiki": "Battle_of_Ghazdewan",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1512-11-22",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q661940",
+		"name": "Battle of Novara",
+		"wiki": "Battle_of_Novara_(1513)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1513-06-16",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-france",
+			"old-swiss-confederacy"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q699475",
+		"name": "Battle of Guinegate",
+		"wiki": "Battle_of_the_Spurs",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1513-08-26",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q3485875",
+		"name": "Siege of Dijon",
+		"wiki": "Siege_of_Dijon",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1513-09-18",
+		"to": "1513-09-23",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"old-swiss-confederacy"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q1300742",
+		"name": "Battle of Flodden",
+		"wiki": "Battle_of_Flodden",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1513-09-19",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q1464620",
+		"name": "Battle of La Motta",
+		"wiki": "Battle_of_La_Motta_(1513)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1513-10-17",
+		"parts": [
+			"holy-roman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q4203073",
+		"name": "Ottoman–Persian Wars",
+		"wiki": "Ottoman–Persian_Wars",
+		"importance": 28,
+		"kind": "war",
+		"from": "1514",
+		"to": "1823",
+		"parts": [
+			"ottoman-empire",
+			"persian-empire"
+		]
+	},
+	{
+		"wd": "Q85969802",
+		"name": "battles for Diyarbakır",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1514",
+		"to": "1515-09-20",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q118928943",
+		"name": "Capture of Tabriz",
+		"wiki": "Capture_of_Tabriz_(1514)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1514",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q85972050",
+		"name": "Siege of Kemah",
+		"wiki": "Siege_of_Kemah_(1515)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1514",
+		"to": "1515-05-29",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q4337446",
+		"name": "Siege of Smolensk",
+		"wiki": "Siege_of_Smolensk_(1514)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1514-07",
+		"to": "1514-08-11",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"grand-principality-of-moscow"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q745110",
+		"name": "Battle of Chaldiran",
+		"wiki": "Battle_of_Chaldiran",
+		"importance": 44,
+		"kind": "battle",
+		"from": "1514-09-02",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q85968680",
+		"name": "Siege of Bayburt",
+		"wiki": "Siege_of_Bayburt_(1514)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1514-10-27",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q85973820",
+		"name": "Battle of Ovacık",
+		"wiki": "Battle_of_Ovacık_(1515)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1515",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q330",
+		"name": "Battle of Marignano",
+		"wiki": "Battle_of_Marignano",
+		"importance": 37,
+		"kind": "battle",
+		"from": "1515-09-23",
+		"to": "1515-09-24",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-france",
+			"old-swiss-confederacy",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q636365"
+		]
+	},
+	{
+		"wd": "Q85972229",
+		"name": "Battle of Koçhisar",
+		"wiki": "Battle_of_Koçhisar",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1516-05",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q71630263",
+		"name": "Algiers Expedition",
+		"wiki": "Algiers_expedition_(1516)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1516",
+		"to": "1516-10-10",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q4338038",
+		"name": "Ottoman–Mamluk War of 1516–17",
+		"wiki": "Ottoman–Mamluk_War_(1516–1517)",
+		"importance": 28,
+		"kind": "war",
+		"from": "1516",
+		"to": "1517-02-01",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q971248",
+		"name": "Battle of Marj Dabiq",
+		"wiki": "Battle_of_Marj_Dabiq",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1516-08-24",
+		"parts": [
+			"beylik-of-dulkadir",
+			"crimean-khanate",
+			"mamluk-sultanate",
+			"ottoman-empire",
+			"ramadanid-emirate"
+		],
+		"partOf": [
+			"Q4338038"
+		]
+	},
+	{
+		"wd": "Q4188858",
+		"name": "Capture of Algiers",
+		"wiki": "Capture_of_Algiers_(1516)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1516-09",
+		"to": "1516-10",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q4872776",
+		"name": "Battle of Yaunis Khan",
+		"wiki": "Battle_of_Yaunis_Khan",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1516-10-28",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4338038"
+		]
+	},
+	{
+		"wd": "Q537923",
+		"name": "Battle of Ridaniya",
+		"wiki": "Battle_of_Ridaniya",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1517-02-01",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4338038"
+		]
+	},
+	{
+		"wd": "Q5036992",
+		"name": "Capture of Cairo",
+		"wiki": "Capture_of_Cairo_(1517)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1517-02-06",
+		"to": "1517-02-09",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4338038"
+		]
+	},
+	{
+		"wd": "Q19610920",
+		"name": "Siege of Jeddah",
+		"wiki": "Siege_of_Jeddah",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1517-04-22",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q1187249",
+			"Q4373383"
+		]
+	},
+	{
+		"wd": "Q4090268",
+		"name": "Fall of Tlemcen",
+		"wiki": "Fall_of_Tlemcen_(1518)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1518-01",
+		"to": "1518-05",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q3098752",
+		"name": "Revolt of the Brotherhoods",
+		"wiki": "Revolt_of_the_Brotherhoods",
+		"importance": 8,
+		"kind": "war",
+		"from": "1519",
+		"to": "1523",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q108542187",
+		"name": "Algiers Expedition (1519)",
+		"wiki": "Algiers_expedition_(1519)",
+		"importance": 9,
+		"kind": "war",
+		"from": "1519-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q1606958",
+		"name": "Battle of Bogesund",
+		"wiki": "Battle_of_Bogesund",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1520-01-19",
+		"parts": [
+			"denmark",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q3174545",
+		"name": "Battle of Pamplona",
+		"wiki": "Battle_of_Pampeluna",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1521-05-30",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q698281"
+		]
+	},
+	{
+		"wd": "Q698281",
+		"name": "Italian War of 1521–1526",
+		"wiki": "Italian_War_of_1521–1526",
+		"importance": 30,
+		"kind": "war",
+		"from": "1521",
+		"to": "1526",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"papal-states",
+			"republic-of-venice",
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q5452540",
+		"name": "First Battle of Tamao",
+		"wiki": "Battle_of_Tunmen",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1521",
+		"parts": [
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q535542",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1521)",
+		"importance": 28,
+		"kind": "battle",
+		"from": "1521-07-05",
+		"to": "1521-09-08",
+		"parts": [
+			"kingdom-of-hungary-1301-1526",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q7879248",
+		"name": "Siege of Mézières",
+		"wiki": "Siege_of_Mézières",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1521-08",
+		"to": "1521-09",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q698281"
+		]
+	},
+	{
+		"wd": "Q683341",
+		"name": "Battle of Bicocca",
+		"wiki": "Battle_of_Bicocca",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1522-04-27",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-france",
+			"papal-states",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q698281"
+		]
+	},
+	{
+		"wd": "Q9291683",
+		"name": "Siege of Genoa",
+		"wiki": "Siege_of_Genoa_(1522)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1522-05-30",
+		"to": "1522-06-09",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q698281"
+		]
+	},
+	{
+		"wd": "Q767935",
+		"name": "Siege of Rhodes",
+		"wiki": "Siege_of_Rhodes_(1522)",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1522-07-06",
+		"to": "1523-01-01",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q569485",
+		"name": "Knights' War",
+		"wiki": "Knights'_War",
+		"importance": 19,
+		"kind": "war",
+		"from": "1522-09-06",
+		"to": "1523-05-16",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q642320",
+		"name": "Battle of the Sesia",
+		"wiki": "Battle_of_the_Sesia_(1524)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1524-05-10",
+		"parts": [
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q698281"
+		]
+	},
+	{
+		"wd": "Q63468",
+		"name": "Battle of Pavia",
+		"wiki": "Battle_of_Pavia",
+		"importance": 39,
+		"kind": "battle",
+		"from": "1525-03-06",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1155294",
+		"name": "Palatine Peasants' War",
+		"wiki": "Palatine_Peasants'_War",
+		"importance": 8,
+		"kind": "war",
+		"from": "1525-04",
+		"to": "1525-06",
+		"parts": [
+			"electoral-palatinate"
+		]
+	},
+	{
+		"wd": "Q703363",
+		"name": "Battle of Frankenhausen",
+		"wiki": "Battle_of_Frankenhausen",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1525-05-24",
+		"to": "1525-05-25",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4532764",
+		"name": "1526 Espadán rebellion",
+		"importance": 6,
+		"kind": "war",
+		"from": "1526-03",
+		"to": "1526-09",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q3902588",
+		"name": "Habsburg–Ottoman wars in Hungary",
+		"wiki": "Habsburg–Ottoman_wars_in_Hungary_(1526–1568)",
+		"importance": 15,
+		"kind": "war",
+		"from": "1526",
+		"to": "1568",
+		"parts": [
+			"eastern-hungarian-kingdom",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-croatia-habsburg",
+			"kingdom-of-france",
+			"kingdom-of-hungary-1526-1867",
+			"moldavia",
+			"ottoman-empire",
+			"papal-states",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q786171",
+		"name": "Ottoman–Habsburg Wars",
+		"wiki": "Ottoman–Habsburg_wars",
+		"importance": 31,
+		"kind": "war",
+		"from": "1526",
+		"to": "1791",
+		"parts": [
+			"duchy-of-mantua",
+			"holy-roman-empire",
+			"moldavia",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth",
+			"principality-of-transylvania-1570-1711",
+			"republic-of-venice",
+			"spanish-empire",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q1429256",
+		"name": "War of the League of Cognac",
+		"wiki": "War_of_the_League_of_Cognac",
+		"importance": 28,
+		"kind": "war",
+		"from": "1526",
+		"to": "1530",
+		"parts": [
+			"duchy-of-ferrara",
+			"duchy-of-mantua",
+			"duchy-of-milan",
+			"habsburg-spain",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-navarre",
+			"papal-states",
+			"republic-of-florence",
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q178510",
+		"name": "Battle of Mohács",
+		"wiki": "Battle_of_Mohács",
+		"importance": 67,
+		"kind": "battle",
+		"from": "1526-08-29",
+		"parts": [
+			"kingdom-of-hungary-1301-1526",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q465627",
+		"name": "Sack of Rome, 1527",
+		"wiki": "Sack_of_Rome_(1527)",
+		"importance": 37,
+		"kind": "siege",
+		"from": "1527-05-16",
+		"parts": [
+			"duchy-of-ferrara",
+			"holy-roman-empire",
+			"papal-states"
+		],
+		"partOf": [
+			"Q1429256"
+		]
+	},
+	{
+		"wd": "Q16529030",
+		"name": "Siege of Naples",
+		"wiki": "Siege_of_Naples_(1528)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1528-04",
+		"to": "1528-08",
+		"parts": [
+			"kingdom-of-france",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1429256"
+		]
+	},
+	{
+		"wd": "Q2889965",
+		"name": "Battle of Shimbra Kure",
+		"wiki": "Battle_of_Shimbra_Kure",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1529-03-19",
+		"parts": [
+			"ethiopian-empire"
+		],
+		"partOf": [
+			"Q2915203"
+		]
+	},
+	{
+		"wd": "Q1147471",
+		"name": "Treaty of Zaragoza",
+		"wiki": "Treaty_of_Zaragoza",
+		"importance": 39,
+		"kind": "treaty",
+		"from": "1529-05-02",
+		"parts": [
+			"portuguese-empire",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q3403025",
+		"name": "Capture of Algiers",
+		"wiki": "Capture_of_Peñón_of_Algiers_(1529)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1529-06-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2746040",
+		"name": "Battle of Landriano",
+		"wiki": "Battle_of_Landriano",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1529-06-21",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q1429256",
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q4207617",
+		"name": "Balkan campaign of 1529",
+		"wiki": "Suleiman_I's_campaign_of_1529",
+		"importance": 11,
+		"kind": "war",
+		"from": "1529",
+		"parts": [
+			"archduchy-of-austria",
+			"eastern-hungarian-kingdom",
+			"holy-roman-empire",
+			"kingdom-of-bohemia",
+			"kingdom-of-croatia-habsburg",
+			"kingdom-of-hungary-1526-1867",
+			"moldavia",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q2915203",
+		"name": "Ethiopian–Adal War",
+		"wiki": "Ethiopian–Adal_War",
+		"importance": 17,
+		"kind": "war",
+		"from": "1529",
+		"to": "1543",
+		"parts": [
+			"ethiopian-empire",
+			"ottoman-empire",
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q21655457",
+		"name": "Ottoman-Habsburg War",
+		"wiki": "Habsburg–Ottoman_war_of_1529–1533",
+		"importance": 8,
+		"kind": "war",
+		"from": "1529",
+		"to": "1533",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3902588"
+		]
+	},
+	{
+		"wd": "Q14043328",
+		"name": "treaty of Cambrai",
+		"wiki": "Treaty_of_Cambrai",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1529-08-15",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q207576",
+		"name": "First Turkish Siege of Vienna",
+		"wiki": "Siege_of_Vienna_(1529)",
+		"importance": 48,
+		"kind": "siege",
+		"from": "1529-10-07",
+		"to": "1529-10-25",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q21655457"
+		]
+	},
+	{
+		"wd": "Q981042",
+		"name": "Siege of Florence",
+		"wiki": "Siege_of_Florence_(1529–1530)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1529-11-03",
+		"to": "1530-08-20",
+		"parts": [
+			"kingdom-of-france",
+			"republic-of-florence"
+		],
+		"partOf": [
+			"Q1429256"
+		]
+	},
+	{
+		"wd": "Q4871030",
+		"name": "Battle of Formentera",
+		"wiki": "Battle_of_Formentera",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1529-11-04",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q633362",
+		"name": "Battle of Gavinana",
+		"wiki": "Battle_of_Gavinana",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1530-08-03",
+		"parts": [
+			"holy-roman-empire",
+			"republic-of-florence"
+		],
+		"partOf": [
+			"Q1429256",
+			"Q981042"
+		]
+	},
+	{
+		"wd": "Q3636591",
+		"name": "Battle of Puná",
+		"wiki": "Battle_of_Puná",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1531-04",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q109256825",
+		"name": "Campaign of Cherchell",
+		"wiki": "Raid_on_Cherchell_(1531)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1531-07",
+		"parts": [
+			"kingdom-of-france",
+			"regency-of-algiers",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q700841",
+		"name": "Ottoman-Safavid War",
+		"wiki": "Ottoman–Safavid_War_(1532–1555)",
+		"importance": 29,
+		"kind": "war",
+		"from": "1532",
+		"to": "1555",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q673641",
+		"name": "Siege of Güns",
+		"wiki": "Siege_of_Kőszeg",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1532-08-15",
+		"to": "1532-09-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3902588"
+		]
+	},
+	{
+		"wd": "Q368207",
+		"name": "Battle of Leobersdorf",
+		"wiki": "Battle_of_Leobersdorf",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1532-09-29",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3902588"
+		]
+	},
+	{
+		"wd": "Q1425362",
+		"name": "Battle of Cajamarca",
+		"wiki": "Battle_of_Cajamarca",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1532-11-16",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q8049168",
+		"name": "Yaqui Wars",
+		"wiki": "Yaqui_Wars",
+		"importance": 7,
+		"kind": "war",
+		"from": "1533",
+		"to": "1929",
+		"parts": [
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q849680"
+		]
+	},
+	{
+		"wd": "Q3636661",
+		"name": "Battle of Vilcaconga",
+		"wiki": "Battle_of_Vilcaconga",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1533-11-18",
+		"to": "1533-11-19",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q1612814",
+		"name": "Battle of Cusco",
+		"wiki": "Battle_of_Cusco",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1533-11-24",
+		"to": "1533-11-25",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q3403090",
+		"name": "Siege of Coron (1533–1534)",
+		"wiki": "Siege_of_Coron_(1533–1534)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1534-03",
+		"to": "1534-04-11",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q2634908",
+		"name": "Muscovite-Lithuanian War of 1534-1537",
+		"wiki": "Lithuanian–Muscovite_War_(1534–1537)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1534",
+		"to": "1537",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q5245689",
+		"name": "Conquest of Tunis",
+		"wiki": "Conquest_of_Tunis_(1534)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1534-08-26",
+		"parts": [
+			"hafsid-dynasty",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q5036982",
+		"name": "Capture of Baghdad",
+		"wiki": "Capture_of_Baghdad_(1534)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1534-12",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q700841"
+		]
+	},
+	{
+		"wd": "Q111915776",
+		"name": "Spanish expedition to Tlemcen",
+		"wiki": "Spanish_expedition_to_Tlemcen_(1535)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1535-06",
+		"to": "1535-07",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q700893",
+		"name": "Conquest of Tunis",
+		"wiki": "Conquest_of_Tunis_(1535)",
+		"importance": 24,
+		"kind": "siege",
+		"from": "1535-06-26",
+		"to": "1535-07-31",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-portugal",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q16372846",
+		"name": "Battle of Murjakheti",
+		"wiki": "Battle_of_Murjakheti",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1535-08-22",
+		"parts": [
+			"kingdom-of-imereti",
+			"principality-of-guria",
+			"samtskhe-saatabago"
+		]
+	},
+	{
+		"wd": "Q7396810",
+		"name": "Sack of Mahón",
+		"wiki": "Sack_of_Mahón",
+		"importance": 11,
+		"kind": "war",
+		"from": "1535-09-11",
+		"parts": [
+			"crown-of-aragon",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2452024",
+		"name": "Italian War of 1536–1538",
+		"wiki": "Italian_War_of_1536–1538",
+		"importance": 16,
+		"kind": "war",
+		"from": "1536",
+		"to": "1538-06-28",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q2338569",
+		"name": "Battle of Ollantaytambo",
+		"wiki": "Battle_of_Ollantaytambo",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1537-01",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q134994090",
+		"name": "Battle of Antipaxos",
+		"wiki": "Battle_of_Antipaxos",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1537-08-01",
+		"to": "1537-08-02",
+		"parts": [
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q3119136",
+		"name": "Third Ottoman–Venetian War",
+		"wiki": "Ottoman–Venetian_War_(1537–1540)",
+		"importance": 19,
+		"kind": "war",
+		"from": "1537-08-02",
+		"to": "1540-10-12",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2889368",
+		"name": "Battle of Montemurlo",
+		"wiki": "Battle_of_Montemurlo",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1537-08-12",
+		"parts": [
+			"duchy-of-florence",
+			"republic-of-florence"
+		],
+		"partOf": [
+			"Q2452024"
+		]
+	},
+	{
+		"wd": "Q12810411",
+		"name": "Siege of Corfu",
+		"wiki": "Siege_of_Corfu_(1537)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1537-08",
+		"to": "1537-09",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q3119136"
+		]
+	},
+	{
+		"wd": "Q904938",
+		"name": "Battle of Đakovo",
+		"wiki": "Battle_of_Gorjani",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1537-10-09",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3902588"
+		]
+	},
+	{
+		"wd": "Q762191",
+		"name": "Ottoman–Portuguese conflicts of 1538–1560",
+		"wiki": "Ottoman–Portuguese_conflicts_(1538–1560)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1538",
+		"to": "1557",
+		"parts": [
+			"ethiopian-empire",
+			"kingdom-of-hormuz",
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q1187249"
+		]
+	},
+	{
+		"wd": "Q1187249",
+		"name": "Ottoman–Portuguese confrontations",
+		"wiki": "Ottoman–Portuguese_confrontations",
+		"importance": 19,
+		"kind": "war",
+		"from": "1538",
+		"to": "1718",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q3394749",
+		"name": "Siege of Diu",
+		"wiki": "Siege_of_Diu_(1538)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1538-08",
+		"to": "1538-11",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q1054975",
+		"name": "Battle of Preveza",
+		"wiki": "Battle_of_Preveza",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1538-10-08",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3119136"
+		]
+	},
+	{
+		"wd": "Q2621537",
+		"name": "Siege of Castelnuovo",
+		"wiki": "Siege_of_Castelnuovo",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1539-07-28",
+		"to": "1539-08-16",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q19873108",
+		"name": "Battle of Girolata",
+		"wiki": "Battle_of_Girolata",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1540-06-25",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q528758",
+		"name": "Mixtón War",
+		"wiki": "Mixtón_War",
+		"importance": 11,
+		"kind": "war",
+		"from": "1540",
+		"to": "1542",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q2293284",
+		"name": "Battle of Alborán",
+		"wiki": "Battle_of_Alborán",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1540-10-11",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q726829",
+		"name": "Battle of Sahart",
+		"wiki": "Battle_of_Sahart",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1541-05-04",
+		"parts": [
+			"ethiopian-empire"
+		],
+		"partOf": [
+			"Q2915203"
+		]
+	},
+	{
+		"wd": "Q604587",
+		"name": "Siege of Buda",
+		"wiki": "Siege_of_Buda_(1541)",
+		"importance": 17,
+		"kind": "siege",
+		"from": "1541-05-04",
+		"to": "1541-08-21",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q16369829",
+		"name": "Tahmasp I's campaigns in Kartili and Kakheti",
+		"wiki": "Tahmasp_I's_Kakhetian_and_Kartlian_campaigns",
+		"importance": 6,
+		"kind": "war",
+		"from": "1541",
+		"to": "1566",
+		"parts": [
+			"kingdom-of-kakheti",
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q2502863",
+		"name": "Algiers expedition",
+		"wiki": "Battle_of_Algiers_(1541)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1541-10-30",
+		"to": "1541-11-11",
+		"parts": [
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q279250",
+		"name": "Battle of Baçente",
+		"wiki": "Battle_of_Baçente",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1542-02-12",
+		"parts": [
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q2915203"
+		]
+	},
+	{
+		"wd": "Q834881",
+		"name": "Battle of Jarte",
+		"wiki": "Battle_of_Jarte",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1542-04-14",
+		"to": "1542-04-26",
+		"parts": [
+			"ethiopian-empire",
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q2915203",
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q15542964",
+		"name": "Italian War of 1542–46 Un penesote",
+		"wiki": "Italian_War_of_1542–1546",
+		"importance": 21,
+		"kind": "war",
+		"from": "1542",
+		"to": "1546",
+		"parts": [
+			"habsburg-spain",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"ottoman-empire",
+			"united-duchies-of-julich-cleves-berg"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q835180",
+		"name": "Battle of Wofla",
+		"wiki": "Battle_of_Wofla",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1542-09-07",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q2915203",
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q7510304",
+		"name": "Siege of Perpignan",
+		"wiki": "Siege_of_Perpignan_(1542)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1542-09-07",
+		"parts": [
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q15542964"
+		]
+	},
+	{
+		"wd": "Q957263",
+		"name": "Battle of Wayna Daga",
+		"wiki": "Battle_of_Wayna_Daga",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1543-03-03",
+		"parts": [
+			"ethiopian-empire",
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q2915203",
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q2569675",
+		"name": "Treaty of Greenwich",
+		"wiki": "Treaty_of_Greenwich",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1543-07-11",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q2744068",
+		"name": "Battle of Muros Bay",
+		"wiki": "Battle_of_Muros_Bay",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1543-07-25",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q15542964"
+		]
+	},
+	{
+		"wd": "Q2237484",
+		"name": "Battle of Ceresole",
+		"wiki": "Battle_of_Ceresole",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1544-04-11",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q15542964"
+		]
+	},
+	{
+		"wd": "Q3822861",
+		"name": "Battle of Serravalle",
+		"wiki": "Battle_of_Serravalle_(1544)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1544-06-14",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q15542964"
+		]
+	},
+	{
+		"wd": "Q374723",
+		"name": "Treaty of Crépy",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1544-09-28",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q4872408",
+		"name": "Battle of Sokhoista",
+		"wiki": "Battle_of_Sokhoista",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1545",
+		"parts": [
+			"kingdom-of-imereti",
+			"kingdom-of-kartli",
+			"ottoman-empire",
+			"principality-of-guria"
+		]
+	},
+	{
+		"wd": "Q2297059",
+		"name": "Battle of the Solent",
+		"wiki": "Battle_of_the_Solent",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1545-07-28",
+		"to": "1545-07-29",
+		"parts": [
+			"france",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q15542964"
+		]
+	},
+	{
+		"wd": "Q431806",
+		"name": "Arauco War",
+		"wiki": "Arauco_War",
+		"importance": 26,
+		"kind": "war",
+		"from": "1546",
+		"to": "1609",
+		"parts": [
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q168556",
+		"name": "Schmalkaldic War",
+		"wiki": "Schmalkaldic_War",
+		"importance": 40,
+		"kind": "war",
+		"from": "1546-07-20",
+		"to": "1547-06-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q661327",
+		"name": "Battle of Mühlberg",
+		"wiki": "Battle_of_Mühlberg",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1547-04-25",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q168556"
+		]
+	},
+	{
+		"wd": "Q477592",
+		"name": "Battle of Drakenburg",
+		"wiki": "Battle_of_Drakenburg",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1547-06-02",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q168556"
+		]
+	},
+	{
+		"wd": "Q3049873",
+		"name": "Capture of Aden",
+		"wiki": "Aden_Revolt",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1548-03-07",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q7510502",
+		"name": "Siege of Van",
+		"wiki": "Siege_of_Van_(1548)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1548-09-04",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q700841"
+		]
+	},
+	{
+		"wd": "Q11947736",
+		"name": "Sack of Cullera",
+		"wiki": "Sack_of_Cullera",
+		"importance": 5,
+		"kind": "war",
+		"from": "1550-06-04",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q5037032",
+		"name": "Capture of Mahdia",
+		"wiki": "Capture_of_Mahdia_(1550)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1550-07-08",
+		"to": "1550-09-18",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q6059644",
+		"name": "Invasion of Gozo",
+		"wiki": "Invasion_of_Gozo_(1551)",
+		"importance": 14,
+		"kind": "war",
+		"from": "1551-07-28",
+		"to": "1551-08-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q2860095",
+		"name": "Siege of Tripoli",
+		"wiki": "Siege_of_Tripoli_(1551)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1551-08-19",
+		"to": "1551-08-25",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q1483039",
+		"name": "Princes' Revolt",
+		"wiki": "Second_Schmalkaldic_War",
+		"importance": 6,
+		"kind": "war",
+		"from": "1552-03",
+		"to": "1552-08",
+		"parts": [
+			"duchy-of-prussia",
+			"electorate-of-saxony",
+			"holy-roman-empire",
+			"landgraviate-of-hesse",
+			"principality-of-bayreuth"
+		]
+	},
+	{
+		"wd": "Q114314710",
+		"name": "Campaign of Tahmasp I",
+		"wiki": "Battle_of_Erzurum_(1552)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1552",
+		"to": "1553",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q700841"
+		]
+	},
+	{
+		"wd": "Q2935422",
+		"name": "Ottoman campaign against Hormuz",
+		"wiki": "Ottoman_campaign_against_Hormuz",
+		"importance": 9,
+		"kind": "war",
+		"from": "1552",
+		"to": "1554",
+		"parts": [
+			"kingdom-of-hormuz",
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q233649",
+		"name": "Second Margrave War",
+		"wiki": "Second_Margrave_War",
+		"importance": 9,
+		"kind": "war",
+		"from": "1552",
+		"to": "1555",
+		"parts": [
+			"duchy-of-brunswick-luneburg",
+			"electorate-of-mainz",
+			"electorate-of-saxony",
+			"free-imperial-city-of-nuremberg",
+			"kingdom-of-bohemia",
+			"margravate-of-meissen",
+			"prince-bishopric-of-bamberg",
+			"prince-bishopric-of-speyer",
+			"prince-bishopric-of-wurzburg",
+			"principality-of-bayreuth"
+		]
+	},
+	{
+		"wd": "Q581542",
+		"name": "Battle of Ponza",
+		"wiki": "Battle_of_Ponza_(1552)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1552-08-05",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q5037040",
+		"name": "Capture of Muscat",
+		"wiki": "Capture_of_Muscat_(1552)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1552-08",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q2935422"
+		]
+	},
+	{
+		"wd": "Q1228713",
+		"name": "Battle of Palast",
+		"wiki": "Battle_of_Palást",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1552-08-20",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2670327",
+		"name": "Siege of Kazan",
+		"wiki": "Siege_of_Kazan",
+		"importance": 19,
+		"kind": "siege",
+		"from": "1552-09-02",
+		"to": "1552-10-13",
+		"parts": [
+			"khanate-of-kazan",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1949299"
+		]
+	},
+	{
+		"wd": "Q3485960",
+		"name": "Siege of Metz",
+		"wiki": "Siege_of_Metz_(1552)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1552-10-19",
+		"to": "1553-01-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3394704",
+		"name": "Invasion of Corsica",
+		"wiki": "Invasion_of_Corsica_(1553)",
+		"importance": 14,
+		"kind": "war",
+		"from": "1553",
+		"to": "1559",
+		"parts": [
+			"kingdom-of-france",
+			"ottoman-empire",
+			"republic-of-genoa"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q55605053",
+		"name": "Battle of the Strait of Hormuz",
+		"wiki": "Battle_of_the_Strait_of_Hormuz_(1553)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1553-08",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q20995527",
+		"name": "Ottoman expeditions to Morocco",
+		"wiki": "Ottoman_expeditions_to_Morocco",
+		"importance": 6,
+		"kind": "war",
+		"from": "1554-01",
+		"to": "1576-03",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q28169752",
+		"name": "Safavid campaign",
+		"wiki": "Safavid_campaign_(1554–1555)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1554-06",
+		"to": "1555-06-08",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q700841"
+		]
+	},
+	{
+		"wd": "Q370963",
+		"name": "Russo-Swedish War of 1554–1557",
+		"wiki": "Russo-Swedish_War_(1554–1557)",
+		"importance": 23,
+		"kind": "war",
+		"from": "1554",
+		"to": "1557",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2628768",
+		"name": "Battle of Marciano",
+		"wiki": "Battle_of_Marciano",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1554-08-12",
+		"parts": [
+			"duchy-of-florence",
+			"kingdom-of-france",
+			"republic-of-siena"
+		]
+	},
+	{
+		"wd": "Q2889763",
+		"name": "Battle of Renty",
+		"wiki": "Battle_of_Renty",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1554-08-12",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q4872923",
+		"name": "Battle of the Gulf of Oman",
+		"wiki": "Battle_of_the_Gulf_of_Oman",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1554-08-20",
+		"to": "1554-09-04",
+		"parts": [
+			"ottoman-empire",
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q762191"
+		]
+	},
+	{
+		"wd": "Q3636630",
+		"name": "Battle of Tadla",
+		"wiki": "Battle_of_Tadla",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1554-09",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q2119319",
+		"name": "Peace of Amasya",
+		"wiki": "Peace_of_Amasya",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "1555-06-08",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q5036991",
+		"name": "Capture of Béjaïa",
+		"wiki": "Capture_of_Béjaïa_(1555)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1555-09-26",
+		"to": "1555-10-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q4871082",
+		"name": "Battle of Garisi",
+		"wiki": "Battle_of_Garisi",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1556",
+		"parts": [
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1616748",
+		"name": "Battle of Peteroa",
+		"wiki": "Battle_of_Peteroa",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1556",
+		"parts": [
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q431806"
+		]
+	},
+	{
+		"wd": "Q7510284",
+		"name": "Siege of Oran",
+		"wiki": "Siege_of_Oran_(1556)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1556-07",
+		"to": "1556-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q1617667",
+		"name": "Battle of Mataquito",
+		"wiki": "Battle_of_Mataquito",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1557-04-30",
+		"parts": [
+			"spanish-empire"
+		],
+		"partOf": [
+			"Q431806"
+		]
+	},
+	{
+		"wd": "Q2066129",
+		"name": "Battle of St. Quentin",
+		"wiki": "Battle_of_St._Quentin_(1557)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1557-08-12",
+		"to": "1557-09-06",
+		"parts": [
+			"duchy-of-savoy",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q273348"
+		]
+	},
+	{
+		"wd": "Q2701253",
+		"name": "Siege of Calais",
+		"wiki": "Siege_of_Calais_(1558)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1558-01-11",
+		"to": "1558-01-18",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q246863",
+		"name": "Livonian War",
+		"wiki": "Livonian_War",
+		"importance": 58,
+		"kind": "war",
+		"from": "1558-01-17",
+		"to": "1583-05-26",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q4117011",
+		"name": "Battle of Wadi al-Laban",
+		"wiki": "Battle_of_Wadi_al-Laban",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1558-04-12",
+		"to": "1558-04-16",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q3720898",
+		"name": "Raid of the Balearic islands",
+		"wiki": "Raid_of_the_Balearic_Islands_(1558)",
+		"importance": 12,
+		"kind": "war",
+		"from": "1558-07-10",
+		"to": "1558-07-22",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2236963",
+		"name": "Battle of Gravelines",
+		"wiki": "Battle_of_Gravelines_(1558)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1558-07-23",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q5420962",
+		"name": "Expedition of Mostaganem",
+		"wiki": "Expedition_to_Mostaganem_(1558)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1558-09-02",
+		"to": "1558-09-05",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q613478",
+		"name": "Battle of Djerba",
+		"wiki": "Battle_of_Djerba",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1560-05-19",
+		"to": "1560-05-24",
+		"parts": [
+			"duchy-of-savoy",
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q497806",
+		"name": "Battle of Ergeme",
+		"wiki": "Battle_of_Ērģeme",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1560-08-02",
+		"parts": [
+			"terra-mariana",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q15710003",
+		"name": "Siege of Fellini",
+		"wiki": "Siege_of_Fellin_(1560)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1560-08",
+		"parts": [
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q7510593",
+		"name": "Sieges of Oran and Mers El Kébir",
+		"wiki": "Sieges_of_Oran_and_Mers_El_Kébir",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1563-04-13",
+		"to": "1563-06-16",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q3368187",
+		"name": "Action of 30 May 1563",
+		"wiki": "Battle_of_Bornholm_(1563)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1563-05-30",
+		"parts": [
+			"denmark-norway",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2623793",
+		"name": "Battle of Ula",
+		"wiki": "Battle_of_the_Ula",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1564-02-05",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q58732",
+		"name": "Siege of Malta",
+		"wiki": "Great_Siege_of_Malta",
+		"importance": 55,
+		"kind": "battle",
+		"from": "1565-05-28",
+		"to": "1565-09-18",
+		"parts": [
+			"duchy-of-florence",
+			"duchy-of-savoy",
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"papal-states",
+			"regency-of-algiers",
+			"republic-of-genoa"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q21741364",
+		"name": "Battle of Fukuda Bay",
+		"wiki": "Battle_of_Fukuda_Bay",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1565-10-28",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q606621",
+		"name": "Siege of Szigetvár",
+		"wiki": "Siege_of_Szigetvár",
+		"importance": 34,
+		"kind": "battle",
+		"from": "1566-08-16",
+		"to": "1566-09-18",
+		"parts": [
+			"kingdom-of-hungary",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985",
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q2888412",
+		"name": "Battle of Digomi",
+		"wiki": "Battle_of_Digomi",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1567",
+		"parts": [
+			"kingdom-of-kartli",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q2035345",
+		"name": "Surprise of Meaux",
+		"wiki": "Surprise_of_Meaux",
+		"importance": 11,
+		"kind": "war",
+		"from": "1567-10-08",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q909880",
+		"name": "Treaty of Adrianople",
+		"wiki": "Treaty_of_Adrianople_(1568)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1568-02-27",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q6762017",
+		"name": "Marian civil war",
+		"wiki": "Marian_civil_war",
+		"importance": 6,
+		"kind": "war",
+		"from": "1568-05",
+		"to": "1573-06-07",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q4087439",
+		"name": "Battle of Langside",
+		"wiki": "Battle_of_Langside",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1568-05-23",
+		"parts": [
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q6762017"
+		]
+	},
+	{
+		"wd": "Q164432",
+		"name": "Eighty Years' War",
+		"wiki": "Eighty_Years'_War",
+		"importance": 76,
+		"kind": "war",
+		"from": "1568-06-02",
+		"to": "1648-01-30",
+		"parts": [
+			"county-of-nassau",
+			"dutch-republic",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-scotland",
+			"seventeen-provinces",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q186336",
+		"name": "Dutch Revolt",
+		"wiki": "Dutch_Revolt",
+		"importance": 29,
+		"kind": "war",
+		"from": "1568",
+		"to": "1648",
+		"parts": [
+			"dutch-republic",
+			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q631799",
+		"name": "First Russo-Turkish War",
+		"wiki": "Russo-Turkish_War_(1568–1570)",
+		"importance": 42,
+		"kind": "war",
+		"from": "1568",
+		"to": "1570",
+		"parts": [
+			"ottoman-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2889912",
+		"name": "Battle of San Juan de Ulúa",
+		"wiki": "Battle_of_San_Juan_de_Ulúa_(1568)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1568-10-03",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q685757",
+		"name": "Rebellion of the Alpujarras",
+		"wiki": "Rebellion_of_the_Alpujarras_(1568–1571)",
+		"importance": 20,
+		"kind": "war",
+		"from": "1569-01-03",
+		"to": "1571-03",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q107240919",
+		"name": "Capture of Tunis",
+		"wiki": "Capture_of_Tunis_(1569)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1569",
+		"parts": [
+			"hafsid-dynasty",
+			"hispanic-monarchy-political-entity",
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q963303",
+		"name": "Union of Lublin",
+		"wiki": "Union_of_Lublin",
+		"importance": 51,
+		"kind": "treaty",
+		"from": "1569-07-11",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q2888022",
+		"name": "Battle of Orthez",
+		"wiki": "Battle_of_Orthez_(1569)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1569-09-03",
+		"parts": [
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q961430",
+		"name": "Ottoman–Venetian War of 1570–1573",
+		"wiki": "Ottoman–Venetian_War_(1570–1573)",
+		"importance": 33,
+		"kind": "war",
+		"from": "1570",
+		"to": "1573",
+		"parts": [
+			"duchy-of-savoy",
+			"duchy-of-urbino",
+			"grand-duchy-of-tuscany",
+			"habsburg-spain",
+			"kingdom-of-naples",
+			"kingdom-of-sicily",
+			"ottoman-empire",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q1086625",
+		"name": "Siege of Famagusta",
+		"wiki": "Siege_of_Famagusta",
+		"importance": 21,
+		"kind": "siege",
+		"from": "1570-09-27",
+		"to": "1571-08-15",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q961430"
+		]
+	},
+	{
+		"wd": "Q703763",
+		"name": "Treaty of Stettin",
+		"wiki": "Treaty_of_Stettin_(1570)",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1570-12-23",
+		"parts": [
+			"denmark-norway",
+			"swedish-empire"
+		]
+	},
+	{
+		"wd": "Q165425",
+		"name": "Battle of Lepanto",
+		"wiki": "Battle_of_Lepanto",
+		"importance": 72,
+		"kind": "battle",
+		"from": "1571-10-17",
+		"parts": [
+			"duchy-of-parma-and-piacenza",
+			"duchy-of-savoy",
+			"grand-duchy-of-tuscany",
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"papal-states",
+			"regency-of-algiers",
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q961430"
+		]
+	},
+	{
+		"wd": "Q1760784",
+		"name": "Battle of Molodi",
+		"wiki": "Battle_of_Molodi",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1572-08-09",
+		"to": "1572-08-13",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q923852"
+		]
+	},
+	{
+		"wd": "Q116006964",
+		"name": "Siege of Navarino",
+		"wiki": "Siege_of_Navarino_(1572)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1572-10-01",
+		"to": "1572-10-17",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q961430"
+		]
+	},
+	{
+		"wd": "Q652271",
+		"name": "Siege of Haarlem",
+		"wiki": "Siege_of_Haarlem",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1572-12-21",
+		"to": "1573-07-23",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q679831",
+		"name": "Battle of Flushing",
+		"wiki": "Battle_of_Flushing",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1573-04-17",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q1814248",
+		"name": "Battle of Haarlemmermeer",
+		"wiki": "Battle_of_Haarlemmermeer",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1573-06-05",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q652271"
+		]
+	},
+	{
+		"wd": "Q2386251",
+		"name": "Battle on the Zuiderzee",
+		"wiki": "Battle_on_the_Zuiderzee",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1573-10-21",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q744588",
+		"name": "Battle of Reimerswaal",
+		"wiki": "Battle_of_the_Scheldt_(1574)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1574-01-29",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2890949",
+		"name": "Battle of Lillo",
+		"wiki": "Battle_of_Lillo",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1574-06-09",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q2664371",
+		"name": "Conquest of Tunis",
+		"wiki": "Conquest_of_Tunis_(1574)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1574-07-22",
+		"to": "1574-09-23",
+		"parts": [
+			"hafsid-dynasty",
+			"hispanic-monarchy-political-entity",
+			"ottoman-empire",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q15197330",
+		"name": "Battle of Manila",
+		"wiki": "Battle_of_Manila_(1574)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1574-12-09",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q30745598",
+		"name": "Capture of Fez",
+		"wiki": "Capture_of_Fez_(1576)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1576-03",
+		"parts": [
+			"regency-of-algiers"
+		]
+	},
+	{
+		"wd": "Q582613",
+		"name": "Livonian campaign of Stephen Báthory",
+		"wiki": "Livonian_campaign_of_Stephen_Báthory",
+		"importance": 13,
+		"kind": "war",
+		"from": "1577",
+		"to": "1582",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q764819",
+		"name": "Battle of Gembloux",
+		"wiki": "Battle_of_Gembloux_(1578)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1578-02-10",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q31880",
+		"name": "Castille War",
+		"wiki": "Castilian_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "1578-04-26",
+		"to": "1578-07-06",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q8140679",
+		"name": "Lala Mustafa Pasha's Caucasian campaign",
+		"wiki": "Lala_Mustafa_Pasha's_Caucasian_campaign",
+		"importance": 7,
+		"kind": "war",
+		"from": "1578",
+		"parts": [
+			"kingdom-of-kakheti",
+			"kingdom-of-kartli",
+			"ottoman-empire",
+			"samtskhe-saatabago"
+		],
+		"partOf": [
+			"Q701644"
+		]
+	},
+	{
+		"wd": "Q701644",
+		"name": "Ottoman–Safavid War",
+		"wiki": "Ottoman–Safavid_War_(1578–1590)",
+		"importance": 20,
+		"kind": "war",
+		"from": "1578",
+		"to": "1590",
+		"parts": [
+			"crimean-khanate",
+			"kingdom-of-imereti",
+			"kingdom-of-kakheti",
+			"kingdom-of-kartli",
+			"ottoman-empire",
+			"principality-of-guria",
+			"principality-of-mingrelia",
+			"safavid-iran",
+			"samtskhe-saatabago"
+		],
+		"partOf": [
+			"Q4203073"
+		]
+	},
+	{
+		"wd": "Q2936853",
+		"name": "Battle of Rijmenam",
+		"wiki": "Battle_of_Rijmenam",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1578-07-31",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q1121532",
+		"name": "Battle of Alcácer Quibir",
+		"wiki": "Battle_of_Alcácer_Quibir",
+		"importance": 33,
+		"kind": "battle",
+		"from": "1578-08-14",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q3652215",
+		"name": "Battle of Çıldır",
+		"wiki": "Battle_of_Çıldır",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1578-08-19",
+		"parts": [
+			"crimean-khanate",
+			"kingdom-of-kartli",
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q8140679"
+		]
+	},
+	{
+		"wd": "Q65557886",
+		"name": "Battle of Koyun Gecidi",
+		"wiki": "Battle_of_Koyun_Gecidi",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1578-09-19",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q701644"
+		]
+	},
+	{
+		"wd": "Q2364604",
+		"name": "Battles of Wenden",
+		"wiki": "Battles_of_Wenden_(1577–1578)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1578-10-31",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q14855684",
+		"name": "Battle of Borgerhout",
+		"wiki": "Battle_of_Borgerhout",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1579-03-12",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q4337433",
+		"name": "Siege of Polotsk",
+		"wiki": "Siege_of_Polotsk_(1579)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1579-08-11",
+		"to": "1579-08-30",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q582613"
+		]
+	},
+	{
+		"wd": "Q1431771",
+		"name": "Battle of Glenmalure",
+		"wiki": "Battle_of_Glenmalure",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1580-08-25",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q11794919",
+		"name": "Siege of Velikiye Luki",
+		"wiki": "Siege_of_Velikiye_Luki",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1580-09-01",
+		"to": "1580-09-05",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q741788",
+		"name": "Battle of Alcântara",
+		"wiki": "Battle_of_Alcântara_(1580)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1580-09-04",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q2929388",
+		"name": "Treaty of Plessis-les-Tours",
+		"wiki": "Treaty_of_Plessis-les-Tours",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1580-09",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q631709",
+		"name": "Capture of Breda",
+		"wiki": "Capture_of_Breda_(1581)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1581-07-26",
+		"to": "1581-08-06",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q815196",
+		"name": "Siege of Pskov",
+		"wiki": "Siege_of_Pskov",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1581-08-28",
+		"to": "1582-02-14",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q15701718",
+		"name": "Siege of Narva",
+		"wiki": "Siege_of_Narva_(1581)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1581-09-14",
+		"to": "1581-09-16",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q246863"
+		]
+	},
+	{
+		"wd": "Q2444941",
+		"name": "Battle of Noordhorn",
+		"wiki": "Battle_of_Noordhorn",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1581-09-30",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q1478267",
+		"name": "Truce of Yam-Zapolsky",
+		"wiki": "Truce_of_Yam-Zapolsky",
+		"importance": 22,
+		"kind": "treaty",
+		"from": "1582-01-16",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q8348305",
+		"name": "1582 Cagayan battles",
+		"wiki": "1582_Cagayan_battles",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1582",
+		"parts": [
+			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q3099190",
+		"name": "Battle of Ponta Delgada",
+		"wiki": "Battle_of_Vila_Franca_do_Campo",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1582-08-05",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q2723462",
+		"name": "Battle of Chuvash Cape",
+		"wiki": "Battle_of_Chuvash_Cape",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1582-11-05",
+		"parts": [
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q4872575",
+		"name": "Battle of Torches",
+		"wiki": "Battle_of_Torches",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1583-05-09",
+		"to": "1583-05-11",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		],
+		"partOf": [
+			"Q701644"
+		]
+	},
+	{
+		"wd": "Q3075969",
+		"name": "Battle of Steenbergen",
+		"wiki": "Battle_of_Steenbergen_(1583)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1583-06-17",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q524189",
+		"name": "Cologne War",
+		"wiki": "Cologne_War",
+		"importance": 23,
+		"kind": "war",
+		"from": "1583",
+		"to": "1588",
+		"parts": [
+			"palatine-zweibrucken"
+		]
+	},
+	{
+		"wd": "Q7510052",
+		"name": "Siege of Godesberg",
+		"wiki": "Siege_of_Godesberg",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1583-11-18",
+		"to": "1583-12-17",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q524189"
+		]
+	},
+	{
+		"wd": "Q2602266",
+		"name": "Treaty of Nonsuch",
+		"wiki": "Treaty_of_Nonsuch",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1585-08-10",
+		"parts": [
+			"dutch-republic"
+		]
+	},
+	{
+		"wd": "Q15145340",
+		"name": "Battle of Santo Domingo",
+		"wiki": "Battle_of_Santo_Domingo_(1586)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1586-01-01",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q15145506",
+		"name": "Raid on St. Augustine",
+		"wiki": "Raid_on_St._Augustine",
+		"importance": 5,
+		"kind": "war",
+		"from": "1586-05-27",
+		"to": "1586-05-29",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q957491",
+		"name": "Singeing the King of Spain's Beard",
+		"wiki": "Singeing_the_King_of_Spain's_Beard",
+		"importance": 9,
+		"kind": "war",
+		"from": "1587-04-12",
+		"to": "1587-07-06",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3778623",
+		"name": "War of the Three Henrys",
+		"wiki": "War_of_the_Three_Henrys",
+		"importance": 16,
+		"kind": "war",
+		"from": "1587",
+		"to": "1589",
+		"parts": [
+			"duchy-of-savoy",
+			"habsburg-spain",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q55633157",
+		"name": "Siege of Johor",
+		"wiki": "Siege_of_Johor_(1587)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1587-07",
+		"to": "1587-08",
+		"parts": [
+			"portuguese-empire"
+		],
+		"partOf": [
+			"Q16932099"
+		]
+	},
+	{
+		"wd": "Q1236849",
+		"name": "Battle of Byczyna",
+		"wiki": "Battle_of_Byczyna",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1588-01-24",
+		"parts": [
+			"habsburg-monarchy",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q2400227",
+		"name": "Battle of Gravelines",
+		"wiki": "Battle_of_Gravelines_(1588)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1588-08-08",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q145934",
+		"name": "English Armada",
+		"wiki": "English_Armada",
+		"importance": 18,
+		"kind": "war",
+		"from": "1589-04",
+		"to": "1589-07",
+		"parts": [
+			"dutch-republic",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q23018820",
+		"name": "Azores Voyage of 1589",
+		"wiki": "Azores_Voyage_of_1589",
+		"importance": 5,
+		"kind": "war",
+		"from": "1589-08",
+		"to": "1589-09",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2408921",
+		"name": "Battle of Arques",
+		"wiki": "Battle_of_Arques",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1589-09-15",
+		"to": "1589-09-29",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q3778623"
+		]
+	},
+	{
+		"wd": "Q2220712",
+		"name": "Capture of Breda",
+		"wiki": "Capture_of_Breda_(1590)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1590-03-04",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q675516",
+		"name": "Battle of Ivry",
+		"wiki": "Battle_of_Ivry",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1590-03-14",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3485984",
+		"name": "Siege of Paris",
+		"wiki": "Siege_of_Paris_(1590)",
+		"importance": 11,
+		"kind": "siege",
+		"from": "1590-05-07",
+		"to": "1590-08-30",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1634776",
+		"name": "Russo-Swedish War of 1590–1595",
+		"wiki": "Russo-Swedish_War_(1590–1595)",
+		"importance": 16,
+		"kind": "war",
+		"from": "1590",
+		"to": "1595",
+		"parts": [
+			"sweden",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2470144",
+		"name": "Treaty of Constantinople",
+		"wiki": "Treaty_of_Constantinople_(1590)",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1590",
+		"parts": [
+			"ottoman-empire",
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q28123383",
+		"name": "1591 portuguese invasion of the Jaffna kingdom",
+		"wiki": "Portuguese_invasion_of_the_Jaffna_kingdom_(1591)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1591",
+		"parts": [
+			"portuguese-empire"
+		]
+	},
+	{
+		"wd": "Q4871029",
+		"name": "Battle of Flores",
+		"wiki": "Battle_of_Flores_(1591)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1591-08-30",
+		"to": "1591-09-01",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q7510351",
+		"name": "Siege of Rouen",
+		"wiki": "Siege_of_Rouen_(1591–1592)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1591-11-11",
+		"to": "1592-04-20",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q15197201",
+		"name": "Battle of Flores",
+		"wiki": "Battle_of_Flores_(1592)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1592-05-20",
+		"to": "1592-08-13",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2888359",
+		"name": "Battle of Craon",
+		"wiki": "Battle_of_Craon",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1592-05-21",
+		"to": "1592-05-24",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q17515442",
+		"name": "Battle of Brest",
+		"wiki": "Battle_of_Brest_(1592)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1592-07-19",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q2888157",
+		"name": "Battle of Blaye",
+		"wiki": "Battle_of_Blaye",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1593-04-18",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q1361354",
+		"name": "Nine Years' War",
+		"wiki": "Nine_Years'_War_(Ireland)",
+		"importance": 18,
+		"kind": "war",
+		"from": "1593-05",
+		"to": "1603-03-30",
+		"parts": [
+			"gaelic-ireland",
+			"habsburg-spain",
+			"kingdom-of-england",
+			"kingdom-of-ireland"
+		]
+	},
+	{
+		"wd": "Q701335",
+		"name": "Battle of Sisak",
+		"wiki": "Battle_of_Sisak",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1593-06-22",
+		"parts": [
+			"holy-roman-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q3502774",
+			"Q690361",
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q690361",
+		"name": "Long War",
+		"wiki": "Long_Turkish_War",
+		"importance": 36,
+		"kind": "war",
+		"from": "1593-07-29",
+		"to": "1606-11-11",
+		"parts": [
+			"crimean-khanate",
+			"duchy-of-ferrara",
+			"duchy-of-mantua",
+			"duchy-of-savoy",
+			"grand-duchy-of-tuscany",
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-croatia-habsburg",
+			"kingdom-of-hungary-1526-1867",
+			"moldavia",
+			"nogai-horde",
+			"ottoman-empire",
+			"papal-states",
+			"polish-lithuanian-commonwealth",
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia",
+			"republic-of-ragusa"
+		],
+		"partOf": [
+			"Q786171"
+		]
+	},
+	{
+		"wd": "Q14632126",
+		"name": "Siege of Huy",
+		"wiki": "Siege_of_Huy_(1595)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1595-03-07",
+		"to": "1595-03-20",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q690861",
+		"name": "Treaty of Teusina",
+		"wiki": "Treaty_of_Teusina",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1595-05-28",
+		"parts": [
+			"swedish-empire",
+			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2888508",
+		"name": "Battle of Fontaine-Française",
+		"wiki": "Battle_of_Fontaine-Française",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1595-06-05",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q7509977",
+		"name": "Siege of Doullens",
+		"wiki": "Siege_of_Doullens",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1595-07-14",
+		"to": "1595-07-31",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2890664",
+		"name": "Battle of Cornwall",
+		"wiki": "Raid_on_Mount's_Bay",
+		"importance": 8,
+		"kind": "war",
+		"from": "1595-08-02",
+		"to": "1595-08-04",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2540658",
+		"name": "Battle of Călugăreni",
+		"wiki": "Battle_of_Călugăreni",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1595-08-23",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q720801",
+		"name": "Battle of Cecora",
+		"wiki": "Battle_of_Cecora_(1595)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1595-10-19",
+		"to": "1595-10-20",
+		"parts": [
+			"crimean-khanate",
+			"ottoman-empire",
+			"polish-lithuanian-commonwealth"
+		]
+	},
+	{
+		"wd": "Q12723161",
+		"name": "Battle of Giurgiu (1595)",
+		"wiki": "Battle_of_Giurgiu_(1595)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1595-10-27",
+		"to": "1595-10-30",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q4872281",
+		"name": "Battle of San Juan",
+		"wiki": "Battle_of_San_Juan_(1595)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1595-11-22",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2143007",
+		"name": "Siege of Hulst",
+		"wiki": "Siege_of_Hulst_(1596)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1596-07",
+		"to": "1596-08-18",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q1582631",
+		"name": "1596 Siege of Eger",
+		"wiki": "Siege_of_Eger_(1596)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1596-09-20",
+		"to": "1596-10-12",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q20977854",
+		"name": "Second Spanish Armada",
+		"wiki": "Second_Spanish_Armada",
+		"importance": 7,
+		"kind": "war",
+		"from": "1596-10-24",
+		"to": "1596-11-01",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q690495",
+		"name": "Battle of Keresztes",
+		"wiki": "Battle_of_Keresztes",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1596-10-24",
+		"to": "1596-10-26",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q690361"
+		]
+	},
+	{
+		"wd": "Q646525",
+		"name": "Battle of Turnhout",
+		"wiki": "Battle_of_Turnhout_(1597)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1597-01-24",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q3485809",
+		"name": "Siege of Amiens",
+		"wiki": "Siege_of_Amiens_(1597)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1597-05-13",
+		"to": "1597-09-25",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q16848812",
+		"name": "Islands Voyage",
+		"wiki": "Islands_Voyage",
+		"importance": 5,
+		"kind": "war",
+		"from": "1597-06",
+		"to": "1597-08",
+		"parts": [
+			"dutch-republic",
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
+		"wd": "Q5919490",
+		"name": "Third Spanish Armada",
+		"wiki": "Third_Spanish_Armada",
+		"importance": 7,
+		"kind": "war",
+		"from": "1597-10-18",
+		"to": "1597-11-15",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q4872278",
+		"name": "Battle of San Juan",
+		"wiki": "Battle_of_San_Juan_(1598)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1598-06-15",
+		"to": "1598-06-30",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q924600",
+		"name": "War against Sigismund",
+		"wiki": "War_against_Sigismund",
+		"importance": 12,
+		"kind": "war",
+		"from": "1598",
+		"to": "1599",
+		"parts": [
+			"poland",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q16537278",
+		"name": "Battle of Herat",
+		"wiki": "Battle_of_Herat_(1598)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1598-08-09",
+		"parts": [
+			"safavid-iran"
+		]
+	},
+	{
+		"wd": "Q1973800",
+		"name": "Battle of the Yellow Ford",
+		"wiki": "Battle_of_the_Yellow_Ford",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1598-08-14",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q1361354"
+		]
+	},
+	{
+		"wd": "Q546505",
+		"name": "Battle of Stegeborg",
+		"wiki": "Battle_of_Stegeborg",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1598-09-18",
+		"parts": [
+			"polish-lithuanian-commonwealth",
+			"sweden"
+		],
+		"partOf": [
+			"Q924600"
+		]
+	},
+	{
+		"wd": "Q592069",
+		"name": "Battle of Sellenberk",
+		"wiki": "Battle_of_Șelimbăr",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1599-10-28",
+		"parts": [
+			"principality-of-transylvania-1570-1711",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q690361",
+			"Q698985"
+		]
+	}
+]

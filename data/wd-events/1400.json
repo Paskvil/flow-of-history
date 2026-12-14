@@ -1,0 +1,2434 @@
+[
+	{
+		"wd": "Q4126360",
+		"name": "Glyndŵr Rebellion",
+		"wiki": "Glyndŵr_rebellion",
+		"importance": 12,
+		"kind": "war",
+		"from": "1400",
+		"to": "1415",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"principality-of-wales"
+		]
+	},
+	{
+		"wd": "Q9389452",
+		"name": "Siege of Damascus",
+		"wiki": "Siege_of_Damascus_(1400)",
+		"importance": 12,
+		"kind": "siege",
+		"from": "1400-12",
+		"to": "1401-03",
+		"parts": [
+			"mamluk-sultanate",
+			"timurid-empire"
+		]
+	},
+	{
+		"wd": "Q666674",
+		"name": "Pact of Vilnius and Radom",
+		"wiki": "Pact_of_Vilnius_and_Radom",
+		"importance": 17,
+		"kind": "treaty",
+		"from": "1401-01-27",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		]
+	},
+	{
+		"wd": "Q4871831",
+		"name": "Battle of Mynydd Hyddgen",
+		"wiki": "Battle_of_Mynydd_Hyddgen",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1401-06",
+		"parts": [
+			"kingdom-of-england",
+			"principality-of-wales"
+		],
+		"partOf": [
+			"Q4126360"
+		]
+	},
+	{
+		"wd": "Q2139756",
+		"name": "Battle of Bryn Glas",
+		"wiki": "Battle_of_Bryn_Glas",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1402-07-01",
+		"parts": [
+			"kingdom-of-england",
+			"principality-of-wales"
+		],
+		"partOf": [
+			"Q4126360"
+		]
+	},
+	{
+		"wd": "Q2248041",
+		"name": "Battle of Casalecchio",
+		"wiki": "Battle_of_Casalecchio",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1402-07-05",
+		"parts": [
+			"duchy-of-milan",
+			"republic-of-florence"
+		]
+	},
+	{
+		"wd": "Q209387",
+		"name": "Battle of Ankara",
+		"wiki": "Battle_of_Ankara",
+		"importance": 55,
+		"kind": "battle",
+		"from": "1402-07-29",
+		"parts": [
+			"aq-qoyunlu",
+			"district-of-brankovic",
+			"germiyanids",
+			"moravian-serbia",
+			"ottoman-empire",
+			"principality-of-kastrioti",
+			"timurid-empire"
+		]
+	},
+	{
+		"wd": "Q3395349",
+		"name": "Battle of Tripolje",
+		"wiki": "Battle_of_Tripolje",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1402-11-30",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q6130091",
+		"name": "Siege of Smyrna",
+		"wiki": "Siege_of_Smyrna",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1402-12",
+		"parts": [
+			"timurid-empire"
+		]
+	},
+	{
+		"wd": "Q12628185",
+		"name": "Bosnian–Ragusan War",
+		"wiki": "Bosnian–Ragusan_war_of_1403–1404",
+		"importance": 6,
+		"kind": "war",
+		"from": "1403",
+		"to": "1404",
+		"parts": [
+			"kingdom-of-bosnia",
+			"republic-of-ragusa"
+		]
+	},
+	{
+		"wd": "Q3997898",
+		"name": "Treaty of Gallipoli",
+		"wiki": "Treaty_of_Gallipoli",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1403",
+		"parts": [
+			"byzantine-empire",
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q166961",
+		"name": "Battle of Shrewsbury",
+		"wiki": "Battle_of_Shrewsbury",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1403-07-30",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland",
+			"principality-of-wales"
+		],
+		"partOf": [
+			"Q4126360"
+		]
+	},
+	{
+		"wd": "Q30601771",
+		"name": "Battle of Modon",
+		"wiki": "Battle_of_Modon_(1403)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1403-10-16",
+		"parts": [
+			"republic-of-genoa",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2471587"
+		]
+	},
+	{
+		"wd": "Q3493399",
+		"name": "Peace of Raciąż",
+		"wiki": "Peace_of_Raciążek",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1404-05-31",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q3406467",
+		"name": "Battle of Pwll Melyn",
+		"wiki": "Battle_of_Pwll_Melyn",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1405-05-14",
+		"parts": [
+			"kingdom-of-england",
+			"principality-of-wales"
+		],
+		"partOf": [
+			"Q4126360"
+		]
+	},
+	{
+		"wd": "Q4871847",
+		"name": "Battle of Nakhchivan",
+		"wiki": "Battle_of_Nakhchivan_(1406)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1406-10-14",
+		"parts": [
+			"qara-qoyunlu",
+			"timurid-empire"
+		]
+	},
+	{
+		"wd": "Q937255",
+		"name": "Polish-Lithuanian-Teutonic War",
+		"wiki": "Polish–Lithuanian–Teutonic_War",
+		"importance": 37,
+		"kind": "war",
+		"from": "1409-08-14",
+		"to": "1411-02-01",
+		"parts": [
+			"denmark",
+			"duchy-of-oels",
+			"duchy-of-pomerania",
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569",
+			"state-of-the-teutonic-order",
+			"terra-mariana"
+		],
+		"partOf": [
+			"Q16362506"
+		]
+	},
+	{
+		"wd": "Q4871484",
+		"name": "Battle of Kosmidion",
+		"wiki": "Battle_of_Kosmidion",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1410-06-24",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q33570",
+		"name": "Battle of Grunwald",
+		"wiki": "Battle_of_Grunwald",
+		"importance": 72,
+		"kind": "battle",
+		"from": "1410-07-24",
+		"parts": [
+			"duchies-of-silesia",
+			"duchy-of-belz",
+			"duchy-of-oels",
+			"golden-horde",
+			"grand-duchy-of-lithuania",
+			"kingdom-of-bohemia",
+			"kingdom-of-poland-1385-1569",
+			"margraviate-of-moravia",
+			"moldavia",
+			"prince-bishopric-of-warmia",
+			"principality-of-smolensk",
+			"principality-of-wallachia",
+			"state-of-the-teutonic-order"
+		],
+		"partOf": [
+			"Q937255"
+		]
+	},
+	{
+		"wd": "Q653582",
+		"name": "Siege of Marienburg",
+		"wiki": "Siege_of_Marienburg_(1410)",
+		"importance": 16,
+		"kind": "siege",
+		"from": "1410-08-04",
+		"to": "1410-09-28",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569",
+			"moldavia",
+			"state-of-the-teutonic-order"
+		],
+		"partOf": [
+			"Q937255"
+		]
+	},
+	{
+		"wd": "Q16589374",
+		"name": "Treaty of Lubowla",
+		"wiki": "Treaty_of_Lubowla",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1412-03-24",
+		"parts": [
+			"kingdom-of-hungary",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q2920626",
+		"name": "Battle of Chalagan",
+		"wiki": "Battle_of_Chalagan",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1412-12",
+		"parts": [
+			"avar-khanate",
+			"kingdom-of-georgia",
+			"qara-qoyunlu",
+			"shirvanshahs"
+		]
+	},
+	{
+		"wd": "Q4817327",
+		"name": "Battle of Çamurlu",
+		"wiki": "Battle_of_Çamurlu",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1413-07-14",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1055227",
+		"name": "Union of Horodło",
+		"wiki": "Union_of_Horodło",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1413-10-11",
+		"parts": [
+			"crown-of-the-kingdom-of-poland",
+			"grand-duchy-of-lithuania"
+		]
+	},
+	{
+		"wd": "Q834498",
+		"name": "Hunger War",
+		"wiki": "Hunger_War",
+		"importance": 17,
+		"kind": "war",
+		"from": "1414-07",
+		"to": "1414-10-16",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q3778618",
+		"name": "Lancastrian War",
+		"wiki": "Hundred_Years'_War,_1415–1453",
+		"importance": 10,
+		"kind": "war",
+		"from": "1415",
+		"to": "1453",
+		"parts": [
+			"duchy-of-burgundy",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q815148",
+		"name": "Siege of Harfleur",
+		"wiki": "Siege_of_Harfleur",
+		"importance": 12,
+		"kind": "siege",
+		"from": "1415-08-27",
+		"to": "1415-10-01",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q2888296",
+		"name": "Conquest of Ceuta",
+		"wiki": "Portuguese_conquest_of_Ceuta",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1415-08-30",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q188495",
+		"name": "Battle of Agincourt",
+		"wiki": "Battle_of_Agincourt",
+		"importance": 62,
+		"kind": "battle",
+		"from": "1415-11-03",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q30600045",
+		"name": "Battle of Gallipoli",
+		"wiki": "Battle_of_Gallipoli_(1416)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1416-06-07",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q7509914",
+		"name": "First Siege of Ceuta",
+		"wiki": "Siege_of_Ceuta_(1419)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1419-08-22",
+		"to": "1419-08-26",
+		"parts": [
+			"emirate-of-granada",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q1468732",
+		"name": "Battle of Vyšehrad",
+		"wiki": "Battle_of_Vyšehrad",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1419-08-25",
+		"to": "1420-11-10",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q11156922",
+		"name": "Battle of Živohošť",
+		"wiki": "Battle_of_Živohoště",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1419-11-04",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1343168",
+		"name": "Battle of Nekmíř",
+		"wiki": "Battle_of_Nekmíř",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1419-12",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q4871519",
+		"name": "Battle of La Rochelle",
+		"wiki": "Battle_of_La_Rochelle_(1419)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1420-01-08",
+		"parts": [
+			"crown-of-castile",
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q1618294",
+		"name": "Battle of Sudoměř",
+		"wiki": "Battle_of_Sudoměř",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1420-04-03",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1134125",
+		"name": "Treaty of Troyes",
+		"wiki": "Treaty_of_Troyes",
+		"importance": 27,
+		"kind": "treaty",
+		"from": "1420-05-30",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q181480",
+		"name": "Battle of Vítkov Hill",
+		"wiki": "Battle_of_Vítkov_Hill",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1420-06-21",
+		"to": "1420-07-23",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q809750",
+		"name": "Bavarian War",
+		"wiki": "Bavarian_War_(1420–1422)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1420",
+		"to": "1422",
+		"parts": [
+			"bavaria-ingolstadt",
+			"bavaria-landshut",
+			"bavaria-munich"
+		]
+	},
+	{
+		"wd": "Q1785755",
+		"name": "Battle of Baugé",
+		"wiki": "Battle_of_Baugé",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1421-03-30",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q264911",
+		"name": "Battle of Brüx",
+		"wiki": "Battle_of_Brüx",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1421-08-05",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3493159",
+		"name": "Battle of Kutná Hora",
+		"wiki": "Battle_of_Kutná_Hora",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1421-12-30",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q38977",
+		"name": "Battle of Deutschbrod",
+		"wiki": "Battle_of_Německý_Brod",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1422-01-10",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q44062",
+		"name": "Battle of Nebovidy",
+		"wiki": "Battle_of_Nebovidy",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1422-01-15",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q700886",
+		"name": "Siege of Constantinople",
+		"wiki": "Siege_of_Constantinople_(1422)",
+		"importance": 27,
+		"kind": "siege",
+		"from": "1422-06",
+		"to": "1422-08",
+		"parts": [
+			"byzantine-empire",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2426040",
+		"name": "Siege of Thessalonica",
+		"wiki": "Siege_of_Thessalonica_(1422–1430)",
+		"importance": 26,
+		"kind": "siege",
+		"from": "1422-06",
+		"to": "1430-04-07",
+		"parts": [
+			"byzantine-empire",
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q673411",
+		"name": "Battle of Arbedo",
+		"wiki": "Battle_of_Arbedo",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1422-07-09",
+		"parts": [
+			"duchy-of-milan",
+			"old-swiss-confederacy"
+		]
+	},
+	{
+		"wd": "Q693964",
+		"name": "Treaty of Melno",
+		"wiki": "Treaty_of_Melno",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1422-10-06",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q2506432",
+		"name": "Wars in Lombardy",
+		"wiki": "Wars_in_Lombardy",
+		"importance": 12,
+		"kind": "war",
+		"from": "1423",
+		"to": "1454",
+		"parts": [
+			"duchy-of-milan",
+			"republic-of-florence",
+			"republic-of-genoa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q911131",
+		"name": "Battle of La Brossinière",
+		"wiki": "Battle_of_La_Brossinière",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1423-09-26",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q22689021",
+		"name": "Mamluk campaigns against Cyprus",
+		"wiki": "Mamluk_campaigns_against_Cyprus_(1424–1426)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1424",
+		"to": "1426",
+		"parts": [
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q425617",
+		"name": "Battle of Verneuil",
+		"wiki": "Battle_of_Verneuil",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1424-08-17",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q1787589",
+		"name": "Battle of Aussig",
+		"wiki": "Battle_of_Aussig",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1426-06-16",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q18916050",
+		"name": "Dano-Hanseatic War of 1426–1435",
+		"wiki": "Dano-Hanseatic_War_(1426–1435)",
+		"importance": 8,
+		"kind": "war",
+		"from": "1426",
+		"to": "1435",
+		"parts": [
+			"kalmar-union"
+		]
+	},
+	{
+		"wd": "Q9172347",
+		"name": "Battle of Copenhagen (1427)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1427-07-20",
+		"to": "1427-08-03",
+		"parts": [
+			"kalmar-union"
+		],
+		"partOf": [
+			"Q18916050"
+		]
+	},
+	{
+		"wd": "Q1462345",
+		"name": "Battle of Tachov",
+		"wiki": "Battle_of_Tachov",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1427-08-12",
+		"to": "1427-08-13",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q671340",
+		"name": "Battle of Maclodio",
+		"wiki": "Battle_of_Maclodio",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1427-10-20",
+		"parts": [
+			"duchy-of-mantua",
+			"duchy-of-milan",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2506432"
+		]
+	},
+	{
+		"wd": "Q18812295",
+		"name": "Bombardment of Copenhagen",
+		"wiki": "Bombardment_of_Copenhagen_(1428)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1428-04-15",
+		"to": "1428-06-24",
+		"parts": [
+			"kalmar-union"
+		],
+		"partOf": [
+			"Q18916050"
+		]
+	},
+	{
+		"wd": "Q1007513",
+		"name": "Siege of Golubac",
+		"wiki": "Siege_of_Golubac",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1428-05",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-hungary-1301-1526",
+			"ottoman-empire",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q392213",
+		"name": "Siege of Orléans",
+		"wiki": "Siege_of_Orléans_(1428–1429)",
+		"importance": 39,
+		"kind": "battle",
+		"from": "1428-10-30",
+		"to": "1429-05-26",
+		"parts": [
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q648535",
+		"name": "Battle of Patay",
+		"wiki": "Battle_of_Patay",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1429-06-18",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q600016",
+		"name": "Battle of Jargeau",
+		"wiki": "Battle_of_Jargeau",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1429-06-29",
+		"to": "1429-06-30",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		],
+		"partOf": [
+			"Q12551"
+		]
+	},
+	{
+		"wd": "Q20706642",
+		"name": "Siege of Malta",
+		"wiki": "Siege_of_Malta_(1429)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1429-09",
+		"parts": [
+			"hafsid-dynasty",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q720936",
+		"name": "Polish–Teutonic War of 1431–35",
+		"wiki": "Polish–Teutonic_War_(1431–1435)",
+		"importance": 9,
+		"kind": "war",
+		"from": "1431",
+		"to": "1435",
+		"parts": [
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q1968819",
+		"name": "Battle of Domažlice",
+		"wiki": "Battle_of_Domažlice",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1431-08-23",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1028238",
+		"name": "Union of Grodno",
+		"wiki": "Union_of_Grodno_(1432)",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1432-10-24",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		]
+	},
+	{
+		"wd": "Q2250674",
+		"name": "Battle of Delebio",
+		"wiki": "Battle_of_Delebio",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1432-11-27",
+		"to": "1432-11-28",
+		"parts": [
+			"duchy-of-milan",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q2506432"
+		]
+	},
+	{
+		"wd": "Q879327",
+		"name": "Battle of Hiltersried",
+		"wiki": "Battle_of_Hiltersried",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1433-09-21",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2092225",
+		"name": "Congress of Arras",
+		"wiki": "Congress_of_Arras",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1435-09-29",
+		"parts": [
+			"duchy-of-burgundy",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1456425",
+		"name": "Peace of Brześć Kujawski",
+		"wiki": "Peace_of_Brześć_Kujawski",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1436-01-09",
+		"parts": [
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q4872500",
+		"name": "Battle of Tangier",
+		"wiki": "Battle_of_Tangier_(1437)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1437-09-22",
+		"to": "1437-10-28",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q823916",
+		"name": "Dutch–Hanseatic War",
+		"wiki": "Dutch–Hanseatic_War",
+		"importance": 8,
+		"kind": "war",
+		"from": "1438",
+		"to": "1441",
+		"parts": [
+			"burgundian-state",
+			"county-of-holland",
+			"denmark",
+			"duchy-of-pomerania",
+			"margraviate-of-brandenburg",
+			"norway",
+			"principality-of-luneburg"
+		]
+	},
+	{
+		"wd": "Q1949299",
+		"name": "Russo-Kazan Wars",
+		"wiki": "Russo-Kazan_Wars",
+		"importance": 14,
+		"kind": "war",
+		"from": "1438",
+		"to": "1552",
+		"parts": [
+			"grand-principality-of-moscow",
+			"khanate-of-kazan"
+		]
+	},
+	{
+		"wd": "Q2237100",
+		"name": "Battle of Sellnitz",
+		"wiki": "Battle_of_Sellnitz",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1438-10-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q12756567",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1440)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1440-04",
+		"to": "1440-10",
+		"parts": [
+			"kingdom-of-hungary-1301-1526",
+			"ottoman-empire",
+			"serbian-despotate"
+		]
+	},
+	{
+		"wd": "Q438252",
+		"name": "Old Zürich War",
+		"wiki": "Old_Zurich_War",
+		"importance": 15,
+		"kind": "war",
+		"from": "1440-11-11",
+		"to": "1446-06-21",
+		"parts": [
+			"further-austria",
+			"switzerland"
+		]
+	},
+	{
+		"wd": "Q1711538",
+		"name": "Battle of Hermannstadt",
+		"wiki": "Battle_of_the_Iron_Gate",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1442-03-18",
+		"to": "1442-03-25",
+		"parts": [
+			"kingdom-of-hungary",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q6060342",
+		"name": "Battle of the Jałomica River",
+		"wiki": "Battle_of_the_Ialomița",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1442-09-11",
+		"parts": [
+			"kingdom-of-hungary",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q61116375",
+		"name": "Skanderbeg's rebellion",
+		"wiki": "Skanderbeg's_rebellion",
+		"importance": 13,
+		"kind": "war",
+		"from": "1443-11",
+		"to": "1468-01-26",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-naples",
+			"league-of-lezhe",
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q3339470",
+		"name": "Battle of Niš",
+		"wiki": "Battle_of_Nish_(1443)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1443-11",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q18639123",
+		"name": "Battle of Zlatica",
+		"wiki": "Battle_of_Zlatitsa",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1443-12-21",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1934137",
+		"name": "Battle of Torvioll",
+		"wiki": "Battle_of_Torvioll",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1444-07-08",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q32832",
+		"name": "Battle of Varna",
+		"wiki": "Battle_of_Varna",
+		"importance": 48,
+		"kind": "battle",
+		"from": "1444-11-10",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q2473814",
+		"name": "First Battle of Olmedo",
+		"wiki": "First_Battle_of_Olmedo",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1445-05-28",
+		"parts": [
+			"crown-of-aragon",
+			"crown-of-castile",
+			"kingdom-of-navarre"
+		]
+	},
+	{
+		"wd": "Q3300868",
+		"name": "Battle of Mokra",
+		"wiki": "Battle_of_Mokra_(1445)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1445-10-19",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q3302743",
+		"name": "Battle of Otonetë",
+		"wiki": "Battle_of_Otonetë",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1446-10-06",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q60489",
+		"name": "Albanian–Venetian War",
+		"wiki": "Albanian–Venetian_War",
+		"importance": 16,
+		"kind": "war",
+		"from": "1447-12",
+		"to": "1448-10-04",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2568988",
+		"name": "Concordat of Vienna",
+		"wiki": "Concordat_of_Vienna",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "1448-02-26",
+		"parts": [
+			"holy-roman-empire",
+			"papal-states"
+		]
+	},
+	{
+		"wd": "Q3302682",
+		"name": "Siege of Svetigrad",
+		"wiki": "Siege_of_Svetigrad",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1448-05-23",
+		"to": "1448-08-09",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q3301210",
+		"name": "Battle of Oranik",
+		"wiki": "Battle_of_Oranik_(1448)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1448-08-23",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q60489",
+			"Q61116375"
+		]
+	},
+	{
+		"wd": "Q698706",
+		"name": "Battle of Kosovo",
+		"wiki": "Battle_of_Kosovo_(1448)",
+		"importance": 35,
+		"kind": "battle",
+		"from": "1448-10-26",
+		"to": "1448-10-29",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q1080711",
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q85740526",
+		"name": "Albanian–Ottoman Wars",
+		"wiki": "Albanian–Ottoman_Wars_(1432–1479)",
+		"importance": 8,
+		"kind": "war",
+		"from": "1449-05-23",
+		"to": "1479-05-04",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q2887822",
+		"name": "Battle of Alfarrobeira",
+		"wiki": "Battle_of_Alfarrobeira",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1449-05-29",
+		"parts": [
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q4126349",
+		"name": "Jack Cade's Rebellion",
+		"wiki": "Jack_Cade's_Rebellion",
+		"importance": 11,
+		"kind": "war",
+		"from": "1450-05",
+		"to": "1450-07",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q73670",
+		"name": "Siege of Krujë",
+		"wiki": "Siege_of_Krujë_(1450)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1450-05-23",
+		"to": "1450-12-02",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q61116375"
+		]
+	},
+	{
+		"wd": "Q3304086",
+		"name": "Mehmed II's Albanian campaign",
+		"wiki": "Ottoman_invasion_of_Albania_in_1452",
+		"importance": 6,
+		"kind": "war",
+		"from": "1452",
+		"to": "1452-07-30",
+		"parts": [
+			"league-of-lezhe",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q85740526"
+		]
+	},
+	{
+		"wd": "Q160077",
+		"name": "Fall of Constantinople",
+		"wiki": "Fall_of_Constantinople",
+		"importance": 81,
+		"kind": "battle",
+		"from": "1453-04-15",
+		"to": "1453-05-29",
+		"parts": [
+			"byzantine-empire",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q3304647",
+		"name": "Battle of Pollog",
+		"wiki": "Battle_of_Polog",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1453-04-22",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q795109",
+		"name": "Morea revolt of 1453–1454",
+		"wiki": "Morea_revolt_of_1453–1454",
+		"importance": 7,
+		"kind": "war",
+		"from": "1453",
+		"to": "1454",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q1456635",
+		"name": "Treaty of Lodi",
+		"wiki": "Treaty_of_Lodi",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "1454-04-18",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-naples",
+			"republic-of-florence",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q3401311",
+		"name": "Battle of Leskovac",
+		"wiki": "Battle_of_Leskovac",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1454-09-24",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q3395325",
+		"name": "Battle of Kruševac",
+		"wiki": "Battle_of_Kruševac",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1454-10-02",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q4536370",
+		"name": "Treaty of Yazhelbitsy",
+		"wiki": "Treaty_of_Yazhelbitsy",
+		"importance": 8,
+		"kind": "treaty",
+		"from": "1456-03-05",
+		"parts": [
+			"grand-principality-of-moscow",
+			"novgorod-republic"
+		]
+	},
+	{
+		"wd": "Q3298782",
+		"name": "Battle of Oranik",
+		"wiki": "Battle_of_Oranik_(1456)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1456-05-27",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q61116375",
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q244980",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1456)",
+		"importance": 44,
+		"kind": "battle",
+		"from": "1456-07-13",
+		"to": "1456-07-31",
+		"parts": [
+			"kingdom-of-hungary-1301-1526",
+			"ottoman-empire",
+			"serbian-despotate"
+		]
+	},
+	{
+		"wd": "Q74072",
+		"name": "Battle of Albulena",
+		"wiki": "Battle_of_Albulena",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1457-09-11",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q9366875",
+		"name": "Siege of Trebizond in 1461",
+		"wiki": "Siege_of_Trebizond_(1461)",
+		"importance": 20,
+		"kind": "siege",
+		"from": "1460-09-23",
+		"to": "1461-08-24",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1559103",
+		"name": "Mainz Diocesan Feud",
+		"wiki": "Mainz_Diocesan_Feud",
+		"importance": 8,
+		"kind": "war",
+		"from": "1461",
+		"to": "1462",
+		"parts": [
+			"electorate-of-mainz"
+		]
+	},
+	{
+		"wd": "Q2022139",
+		"name": "Night attack at Târgoviște",
+		"wiki": "Night_attack_at_Târgoviște",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1462-06-26",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q872741",
+		"name": "Battle of Seckenheim",
+		"wiki": "Battle_of_Seckenheim",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1462-07-09",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q5349120",
+		"name": "Eighth siege of Gibraltar",
+		"wiki": "Eighth_siege_of_Gibraltar",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1462-08",
+		"to": "1462-08-25",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q716479",
+		"name": "Battle of Świecino",
+		"wiki": "Battle_of_Świecino",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1462-09-17",
+		"parts": [
+			"poland"
+		]
+	},
+	{
+		"wd": "Q1154983",
+		"name": "First Ottoman–Venetian War",
+		"wiki": "Ottoman–Venetian_War_(1463–1479)",
+		"importance": 23,
+		"kind": "war",
+		"from": "1463",
+		"to": "1479",
+		"parts": [
+			"ottoman-empire",
+			"papal-states",
+			"principality-of-zeta",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q121283166",
+		"name": "Battle of Kljuc",
+		"wiki": "Battle_of_Ključ_(1463)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1463",
+		"parts": [
+			"croatia-in-personal-union-with-hungary",
+			"kingdom-of-bosnia",
+			"kingdom-of-hungary",
+			"ottoman-empire",
+			"republic-of-ragusa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2403565",
+		"name": "Battle of Chikhori",
+		"wiki": "Battle_of_Chikhori",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1463-08",
+		"parts": [
+			"kingdom-of-georgia",
+			"kingdom-of-imereti"
+		]
+	},
+	{
+		"wd": "Q835077",
+		"name": "Battle of Vistula Lagoon",
+		"wiki": "Battle_of_Vistula_Lagoon",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1463-09-15",
+		"parts": [
+			"crown-of-the-kingdom-of-poland",
+			"state-of-the-teutonic-order"
+		]
+	},
+	{
+		"wd": "Q3338499",
+		"name": "Battle of Ohrid",
+		"wiki": "Battle_of_Ohrid",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1464-09-23",
+		"to": "1464-09-24",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q4872638",
+		"name": "Battle of Vaikal",
+		"wiki": "Battle_of_Vajkal",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1465-04-10",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q2330558",
+		"name": "Liège Wars",
+		"wiki": "Wars_of_Liège",
+		"importance": 6,
+		"kind": "war",
+		"from": "1465",
+		"to": "1468",
+		"parts": [
+			"duchy-of-burgundy",
+			"prince-bishopric-of-liege"
+		]
+	},
+	{
+		"wd": "Q112299922",
+		"name": "Battle of Harput",
+		"wiki": "Battle_of_Harput_(1465)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1465",
+		"parts": [
+			"aq-qoyunlu",
+			"beylik-of-dulkadir"
+		]
+	},
+	{
+		"wd": "Q4871725",
+		"name": "Battle of Meçad",
+		"wiki": "Battle_of_Meçad_(1465)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1465",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q2589772",
+		"name": "Battle of Montenaken",
+		"wiki": "Battle_of_Montenaken",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1465-10-29",
+		"parts": [
+			"duchy-of-burgundy",
+			"prince-bishopric-of-liege"
+		],
+		"partOf": [
+			"Q2330558"
+		]
+	},
+	{
+		"wd": "Q233532",
+		"name": "Second Peace of Thorn (1466)",
+		"wiki": "Second_Peace_of_Thorn_(1466)",
+		"importance": 24,
+		"kind": "treaty",
+		"from": "1466-10-28",
+		"parts": [
+			"crown-of-the-kingdom-of-poland"
+		]
+	},
+	{
+		"wd": "Q4870710",
+		"name": "Battle of Chapakchur",
+		"wiki": "Battle_of_Chapakchur",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1467",
+		"parts": [
+			"aq-qoyunlu",
+			"qara-qoyunlu"
+		]
+	},
+	{
+		"wd": "Q532899",
+		"name": "Battle of Molinella",
+		"wiki": "Battle_of_Molinella",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1467-08-03",
+		"parts": [
+			"republic-of-florence",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2295317",
+		"name": "Second Battle of Olmedo",
+		"wiki": "Second_Battle_of_Olmedo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1467-08-29",
+		"parts": [
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q2238843",
+		"name": "Battle of Brustem",
+		"wiki": "Battle_of_Brustem",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1467-10-28",
+		"parts": [
+			"duchy-of-burgundy",
+			"prince-bishopric-of-liege"
+		],
+		"partOf": [
+			"Q2330558"
+		]
+	},
+	{
+		"wd": "Q2510875",
+		"name": "Battle of Baia",
+		"wiki": "Battle_of_Baia",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1467-12-15",
+		"parts": [
+			"kingdom-of-hungary",
+			"moldavia"
+		]
+	},
+	{
+		"wd": "Q55707116",
+		"name": "Battle of Qarabagh",
+		"wiki": "Battle_of_Qarabagh",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1469-02-13",
+		"parts": [
+			"aq-qoyunlu",
+			"timurid-empire"
+		]
+	},
+	{
+		"wd": "Q442268",
+		"name": "Anglo-Hanseatic War",
+		"wiki": "Anglo-Hanseatic_War",
+		"importance": 8,
+		"kind": "war",
+		"from": "1469",
+		"to": "1474",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3622772",
+		"name": "Siege of Negroponte",
+		"wiki": "Siege_of_Negroponte_(1470)",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1470-07-19",
+		"to": "1470-08-14",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1154983"
+		]
+	},
+	{
+		"wd": "Q838813",
+		"name": "Battle of Lipnic",
+		"wiki": "Battle_of_Lipnic",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1470-08-29",
+		"parts": [
+			"golden-horde",
+			"moldavia"
+		]
+	},
+	{
+		"wd": "Q2007212",
+		"name": "Battle of Otlukbeli",
+		"wiki": "Battle_of_Otlukbeli",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1473-08-20",
+		"parts": [
+			"aq-qoyunlu",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q7510401",
+		"name": "Siege of Shkodra",
+		"wiki": "Siege_of_Shkodra_(1474)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1474-04",
+		"to": "1474-08-17",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-zeta",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1154983"
+		]
+	},
+	{
+		"wd": "Q1073358",
+		"name": "Battle of Vaslui",
+		"wiki": "Battle_of_Vaslui",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1475-01-10",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q1080711"
+		]
+	},
+	{
+		"wd": "Q282135",
+		"name": "War of the Castilian Succession",
+		"wiki": "War_of_the_Castilian_Succession",
+		"importance": 23,
+		"kind": "war",
+		"from": "1475",
+		"to": "1479-09-13",
+		"parts": [
+			"crown-of-aragon",
+			"crown-of-castile",
+			"kingdom-of-france",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q2165331",
+		"name": "Treaty of Picquigny",
+		"wiki": "Treaty_of_Picquigny",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1475-09-16",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2533670",
+		"name": "Battle of Valea Albă",
+		"wiki": "Battle_of_Valea_Albă",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1476-07-26",
+		"parts": [
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q316877",
+		"name": "Battle of Nancy",
+		"wiki": "Battle_of_Nancy",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1476-10-31",
+		"to": "1477-01-14",
+		"parts": [
+			"duchy-of-burgundy",
+			"duchy-of-lorraine",
+			"old-swiss-confederacy"
+		]
+	},
+	{
+		"wd": "Q4825457",
+		"name": "Austrian–Hungarian War",
+		"wiki": "Austrian–Hungarian_War_(1477–1488)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1477",
+		"to": "1488",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-hungary-1301-1526"
+		]
+	},
+	{
+		"wd": "Q7510403",
+		"name": "Siege of Shkodra",
+		"wiki": "Siege_of_Shkodra",
+		"importance": 9,
+		"kind": "siege",
+		"from": "1478-05",
+		"to": "1479-05-04",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-zeta",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1154983"
+		]
+	},
+	{
+		"wd": "Q3772937",
+		"name": "Battle of Guinea",
+		"wiki": "Battle_of_Guinea",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1478",
+		"parts": [
+			"crown-of-castile",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q282135"
+		]
+	},
+	{
+		"wd": "Q1980621",
+		"name": "Treaty of Constantinople",
+		"wiki": "Treaty_of_Constantinople_(1479)",
+		"importance": 19,
+		"kind": "treaty",
+		"from": "1479",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q593355",
+		"name": "Treaty of Alcáçovas",
+		"wiki": "Treaty_of_Alcáçovas",
+		"importance": 24,
+		"kind": "treaty",
+		"from": "1479-09-04",
+		"parts": [
+			"crown-of-castile",
+			"portugal"
+		]
+	},
+	{
+		"wd": "Q690291",
+		"name": "Battle of Breadfield",
+		"wiki": "Battle_of_Breadfield",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1479-10-22",
+		"parts": [
+			"ottoman-empire",
+			"principality-of-wallachia"
+		],
+		"partOf": [
+			"Q1080711"
+		]
+	},
+	{
+		"wd": "Q701067",
+		"name": "Siege of Rhodes",
+		"wiki": "Siege_of_Rhodes_(1480)",
+		"importance": 21,
+		"kind": "siege",
+		"from": "1480",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q695198",
+		"name": "Ottoman invasion of Otranto",
+		"wiki": "Ottoman_conquest_of_Otranto",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1480-07",
+		"to": "1481",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q1080711",
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q55702594",
+		"name": "Battle of Urfa",
+		"wiki": "Battle_of_Urfa_(1480)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1480-08",
+		"parts": [
+			"aq-qoyunlu",
+			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2445409",
+		"name": "War of Ferrara",
+		"wiki": "War_of_Ferrara_(1482–1484)",
+		"importance": 13,
+		"kind": "war",
+		"from": "1482",
+		"to": "1484",
+		"parts": [
+			"duchy-of-ferrara",
+			"kingdom-of-naples",
+			"marquisate-of-mantua",
+			"papal-states",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q20768628",
+		"name": "Battle of Lucena",
+		"wiki": "Battle_of_Lucena",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1483-05-02",
+		"parts": [
+			"crown-of-castile",
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q7510505",
+		"name": "Siege of Vienna",
+		"wiki": "Siege_of_Vienna_(1485)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1485-02-07",
+		"to": "1485-06-10",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-hungary-1301-1526"
+		],
+		"partOf": [
+			"Q4825457"
+		]
+	},
+	{
+		"wd": "Q777345",
+		"name": "Mad War",
+		"wiki": "Mad_War",
+		"importance": 16,
+		"kind": "war",
+		"from": "1485",
+		"to": "1488",
+		"parts": [
+			"duchy-of-brittany",
+			"duchy-of-lorraine",
+			"kingdom-of-france",
+			"principality-of-orange"
+		]
+	},
+	{
+		"wd": "Q4338036",
+		"name": "Ottoman–Mamluk War",
+		"wiki": "Ottoman–Mamluk_War_(1485–1491)",
+		"importance": 14,
+		"kind": "war",
+		"from": "1485",
+		"to": "1491",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q9377322",
+		"name": "Polish-Ottoman War of 1485–1503",
+		"wiki": "Polish–Ottoman_War_(1485–1503)",
+		"importance": 12,
+		"kind": "war",
+		"from": "1485",
+		"to": "1503",
+		"parts": [
+			"crimean-khanate",
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569",
+			"moldavia",
+			"ottoman-empire",
+			"state-of-the-teutonic-order"
+		],
+		"partOf": [
+			"Q112801307"
+		]
+	},
+	{
+		"wd": "Q222013",
+		"name": "Battle of Bosworth Field",
+		"wiki": "Battle_of_Bosworth_Field",
+		"importance": 46,
+		"kind": "battle",
+		"from": "1485-08-22",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q2435832",
+		"name": "Battle of Cătlăbuga",
+		"wiki": "Battle_of_Cătlăbuga",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1485-11-25",
+		"parts": [
+			"moldavia",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q670094",
+		"name": "Battle of Crevola",
+		"wiki": "Battle_of_Crevola",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1487-05-07",
+		"parts": [
+			"duchy-of-milan",
+			"old-swiss-confederacy"
+		]
+	},
+	{
+		"wd": "Q5103591",
+		"name": "Siege of Málaga",
+		"wiki": "Siege_of_Málaga_(1487)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1487-05-16",
+		"to": "1487-08-27",
+		"parts": [
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q3118990",
+		"name": "French–Breton War",
+		"wiki": "French–Breton_War",
+		"importance": 6,
+		"kind": "war",
+		"from": "1487",
+		"to": "1491",
+		"parts": [
+			"duchy-of-brittany",
+			"holy-roman-empire",
+			"kingdom-of-castile",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2493468",
+		"name": "Muscovite-Lithuanian War of 1487-1494",
+		"wiki": "Lithuanian–Muscovite_War_(1487–1494)",
+		"importance": 10,
+		"kind": "war",
+		"from": "1487",
+		"to": "1494",
+		"parts": [
+			"crimean-khanate",
+			"grand-duchy-of-lithuania"
+		],
+		"partOf": [
+			"Q1567698"
+		]
+	},
+	{
+		"wd": "Q1567698",
+		"name": "Muscovite-Lithuanian Wars",
+		"wiki": "Muscovite–Lithuanian_Wars",
+		"importance": 30,
+		"kind": "war",
+		"from": "1487",
+		"to": "1583",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"grand-principality-of-moscow",
+			"kingdom-of-poland-1385-1569"
+		]
+	},
+	{
+		"wd": "Q4400941",
+		"name": "Russo-Kazan War of 1487",
+		"wiki": "Siege_of_Kazan_(1487)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1487",
+		"to": "1487",
+		"parts": [
+			"khanate-of-kazan",
+			"tsardom-of-russia"
+		],
+		"partOf": [
+			"Q1949299"
+		]
+	},
+	{
+		"wd": "Q129578",
+		"name": "Battle of Aga-Cayiri",
+		"wiki": "Battle_of_Aga-Cayiri",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1488-08-25",
+		"parts": [
+			"mamluk-sultanate",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q4338036"
+		]
+	},
+	{
+		"wd": "Q14150415",
+		"name": "Capture of Granada",
+		"importance": 13,
+		"kind": "siege",
+		"from": "1491-04",
+		"to": "1492-01-11",
+		"parts": [
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q2467248",
+		"name": "Treaty of Granada",
+		"wiki": "Treaty_of_Granada_(1491)",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1491-12-04",
+		"parts": [
+			"emirate-of-granada"
+		]
+	},
+	{
+		"wd": "Q693070",
+		"name": "Treaty of Senlis",
+		"wiki": "Treaty_of_Senlis",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1493-06-01",
+		"parts": [
+			"archduchy-of-austria",
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q3502774",
+		"name": "Hundred Years' Croatian–Ottoman War",
+		"wiki": "Hundred_Years'_Croatian–Ottoman_War",
+		"importance": 14,
+		"kind": "war",
+		"from": "1493",
+		"to": "1593",
+		"parts": [
+			"kingdom-of-croatia-925-1102",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q694379",
+		"name": "Battle of Krbava Field",
+		"wiki": "Battle_of_Krbava_Field",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1493-09-09",
+		"parts": [
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q698985"
+		]
+	},
+	{
+		"wd": "Q273348",
+		"name": "Italian Wars",
+		"wiki": "Italian_Wars",
+		"importance": 51,
+		"kind": "war",
+		"from": "1494",
+		"to": "1559",
+		"parts": [
+			"hispanic-monarchy-political-entity",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"ottoman-empire"
+		]
+	},
+	{
+		"wd": "Q1355145",
+		"name": "Italian War of 1494–1495",
+		"wiki": "Italian_War_of_1494–1495",
+		"importance": 23,
+		"kind": "war",
+		"from": "1494-09",
+		"to": "1495-07",
+		"parts": [
+			"duchy-of-milan",
+			"kingdom-of-france",
+			"kingdom-of-naples"
+		]
+	},
+	{
+		"wd": "Q5723209",
+		"name": "Battle of Vega Real",
+		"wiki": "Battle_of_Vega_Real",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1495-04-05",
+		"parts": [
+			"crown-of-castile"
+		]
+	},
+	{
+		"wd": "Q1509437",
+		"name": "Russo-Swedish War of 1495–1497",
+		"wiki": "Russo-Swedish_War_(1495–1497)",
+		"importance": 17,
+		"kind": "war",
+		"from": "1495",
+		"to": "1497",
+		"parts": [
+			"grand-principality-of-moscow",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2670926",
+		"name": "Battle of Seminara",
+		"wiki": "Battle_of_Seminara",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1495-07-07",
+		"parts": [
+			"kingdom-of-france",
+			"kingdom-of-naples"
+		],
+		"partOf": [
+			"Q1355145"
+		]
+	},
+	{
+		"wd": "Q3778712",
+		"name": "Polish-Moldavian War",
+		"wiki": "Moldavian_campaign_(1497–1499)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1497",
+		"to": "1499",
+		"parts": [
+			"grand-duchy-of-lithuania",
+			"kingdom-of-poland-1385-1569",
+			"moldavia",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q9377322"
+		]
+	},
+	{
+		"wd": "Q946056",
+		"name": "Battle of the Cosmin Forest",
+		"wiki": "Battle_of_the_Cosmin_Forest",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1497-11-04",
+		"parts": [
+			"kingdom-of-poland-1385-1569",
+			"moldavia"
+		],
+		"partOf": [
+			"Q9377322"
+		]
+	},
+	{
+		"wd": "Q653379",
+		"name": "Union of Kraków and Vilna",
+		"wiki": "Union_of_Kraków_and_Vilna",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1499-05-15",
+		"parts": [
+			"grand-duchy-of-lithuania"
+		]
+	},
+	{
+		"wd": "Q1153331",
+		"name": "Second Ottoman–Venetian War",
+		"wiki": "Ottoman–Venetian_War_(1499–1503)",
+		"importance": 25,
+		"kind": "war",
+		"from": "1499",
+		"to": "1503",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q251597",
+		"name": "Battle of Dornach",
+		"wiki": "Battle_of_Dornach",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1499-07-31",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2351714",
+		"name": "Battle of Zonchio",
+		"wiki": "Battle_of_Zonchio",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1499-09-03",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		],
+		"partOf": [
+			"Q1153331"
+		]
+	},
+	{
+		"wd": "Q685164",
+		"name": "Treaty of Basel",
+		"wiki": "Treaty_of_Basel_(1499)",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1499-10-01",
+		"parts": [
+			"holy-roman-empire",
+			"switzerland"
+		]
+	}
+]

@@ -1,0 +1,57 @@
+[
+	{
+		"wd": "Q6647487",
+		"name": "Battle of Diyala River",
+		"wiki": "Battle_of_Diyala_River",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-692",
+		"parts": [
+			"babylonia",
+			"elam",
+			"neo-assyrian-empire"
+		]
+	},
+	{
+		"wd": "Q2075775",
+		"name": "Second Messenian War",
+		"wiki": "Second_Messenian_War",
+		"importance": 20,
+		"kind": "war",
+		"from": "-684",
+		"to": "-667",
+		"parts": [
+			"ancient-corinth",
+			"lepreum",
+			"messenia-ancient-region",
+			"sicyon",
+			"sparta"
+		],
+		"partOf": [
+			"Q11924845"
+		]
+	},
+	{
+		"wd": "Q2887969",
+		"name": "Battle of Hysiae",
+		"wiki": "Battle_of_Hysiae_(c._669_BC)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-668",
+		"parts": [
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q2401276",
+		"name": "Battle of Hamath",
+		"wiki": "Battle_of_Hamath",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-604",
+		"parts": [
+			"ancient-egypt",
+			"neo-babylonian-empire"
+		]
+	}
+]

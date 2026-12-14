@@ -8,7 +8,7 @@
 		"dev": "vite",
 		"build": "tsc --noEmit && vite build",
 		"preview": "vite preview",
-		"data:fetch": "node pipeline/fetch.mjs",
+		"data:fetch": "node pipeline/fetch.mjs && node pipeline/fetch-events.mjs",
 		"data:build": "node pipeline/build.mjs"
 	},
 	"devDependencies": {

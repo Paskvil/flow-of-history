@@ -1,0 +1,1486 @@
+[
+	{
+		"wd": "Q2219412",
+		"name": "Battle of Melitene",
+		"wiki": "Battle_of_Melitene",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1100",
+		"parts": [
+			"danishmendids",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q1073446",
+		"name": "Swedish–Novgorodian Wars",
+		"wiki": "Swedish–Novgorodian_Wars",
+		"importance": 20,
+		"kind": "war",
+		"from": "1101~c",
+		"to": "1300~c",
+		"parts": [
+			"novgorod-republic",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q9173248",
+		"name": "Battle of Mersivan",
+		"wiki": "Battle_of_Mersivan",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1101-08",
+		"parts": [
+			"byzantine-empire",
+			"danishmendids",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q131626390",
+		"name": "Siege of Valencia",
+		"wiki": "Siege_of_Valencia_(1101–1102)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1101-08",
+		"to": "1102-05-12",
+		"parts": [
+			"kingdom-of-castile"
+		]
+	},
+	{
+		"wd": "Q122787476",
+		"name": "Battle of Jaffa",
+		"wiki": "Battle_of_Jaffa_(1102)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1102-06-03",
+		"parts": [
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q1723525",
+		"name": "Siege of Tripoli",
+		"wiki": "Siege_of_Tripoli",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1102",
+		"to": "1109-07-19",
+		"parts": [
+			"county-of-cerdanya",
+			"county-of-edessa",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch",
+			"republic-of-genoa",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q815103",
+		"name": "Siege of Acre",
+		"wiki": "Siege_of_Acre_(1104)",
+		"importance": 7,
+		"kind": "siege",
+		"from": "1104-05-13",
+		"to": "1104-06-01",
+		"parts": [
+			"kingdom-of-jerusalem",
+			"republic-of-genoa"
+		]
+	},
+	{
+		"wd": "Q4870985",
+		"name": "Battle of Ertsukhi",
+		"wiki": "Battle_of_Ertsukhi",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1104",
+		"parts": [
+			"kingdom-of-georgia",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q1374114",
+		"name": "Battle of Artah",
+		"wiki": "Battle_of_Artah",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1105-04-27",
+		"parts": [
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q1587893",
+		"name": "Battle of Tinchebray",
+		"wiki": "Battle_of_Tinchebray",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1106-09-28",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q60769268",
+		"name": "Nizari–Seljuk Wars",
+		"wiki": "Nizari–Seljuk_conflicts",
+		"importance": 5,
+		"kind": "war",
+		"from": "1107",
+		"to": "1194",
+		"parts": [
+			"abbasid-caliphate",
+			"nizari-ismaili-state",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q30072963",
+		"name": "Battle of Mosul",
+		"wiki": "Battle_of_Khabur_River_(1107)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1107",
+		"parts": [
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q2459925",
+		"name": "Battle of Uclés",
+		"wiki": "Battle_of_Uclés_(1108)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1108-06-05",
+		"parts": [
+			"kingdom-of-castile",
+			"kingdom-of-leon"
+		]
+	},
+	{
+		"wd": "Q679363",
+		"name": "Battle of Hundsfeld",
+		"wiki": "Battle_of_Hundsfeld",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1109-08-24",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q897466",
+		"name": "Siege of Głogów",
+		"wiki": "Siege_of_Głogów",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1109-08-31",
+		"parts": [
+			"duchy-of-bohemia",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q3431465",
+		"name": "Siege of Sidon",
+		"wiki": "Siege_of_Sidon",
+		"importance": 16,
+		"kind": "siege",
+		"from": "1110-10-26",
+		"to": "1110-12-12",
+		"parts": [
+			"kingdom-of-jerusalem",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q3754937",
+		"name": "Battle of Candespina",
+		"wiki": "Battle_of_Candespina",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1110-11-02",
+		"parts": [
+			"county-of-portugal",
+			"kingdom-of-aragon",
+			"kingdom-of-leon"
+		]
+	},
+	{
+		"wd": "Q4087462",
+		"name": "Battle of the Salnitsa river",
+		"wiki": "Battle_of_the_Salnitsa_river",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1111-04-03",
+		"parts": [
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q121237458",
+		"name": "Capture of Santarém",
+		"wiki": "Capture_of_Santarém_(1111)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1111-05",
+		"parts": [
+			"county-of-portugal"
+		]
+	},
+	{
+		"wd": "Q130343176",
+		"name": "Siege of Tyre",
+		"wiki": "Siege_of_Tyre_(1111–1112)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1111-12-06",
+		"to": "1112-04-17",
+		"parts": [
+			"byzantine-empire",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q15895729",
+		"name": "Battle of Martorell",
+		"wiki": "Battle_of_Martorell_(1114)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1114",
+		"parts": [
+			"county-of-barcelona",
+			"county-of-cerdanya",
+			"county-of-urgell"
+		]
+	},
+	{
+		"wd": "Q316604",
+		"name": "Battle of Welfesholz",
+		"wiki": "Battle_of_Welfesholz",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1115-02-18",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q2394344",
+		"name": "Battle of Sarmin",
+		"wiki": "Battle_of_Sarmin",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1115-09-21",
+		"parts": [
+			"county-of-edessa",
+			"principality-of-antioch",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q2549350",
+		"name": "Battle of Philomelion",
+		"wiki": "Battle_of_Philomelion_(1116)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1116",
+		"parts": [
+			"byzantine-empire",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q121065824",
+		"name": "Siege of Coimbra",
+		"wiki": "Siege_of_Coimbra_(1117)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1117-06-09",
+		"to": "1117-06-29",
+		"parts": [
+			"county-of-portugal"
+		]
+	},
+	{
+		"wd": "Q16207166",
+		"name": "Battle of Ghazni",
+		"wiki": "Battle_of_Ghazni_(1117)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1117",
+		"parts": [
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q28501135",
+		"name": "Conquest of Zaragoza",
+		"wiki": "Conquest_of_Zaragoza_(1118)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1118-05",
+		"to": "1118-12-18",
+		"parts": [
+			"kingdom-of-aragon"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q622184",
+		"name": "Battle of Ager Sanguinis",
+		"wiki": "Battle_of_the_Field_of_Blood",
+		"importance": 27,
+		"kind": "battle",
+		"from": "1119-07-05",
+		"parts": [
+			"artuqids",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q2607475",
+		"name": "Battle of Hab",
+		"wiki": "Battle_of_Hab",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1119-08-21",
+		"parts": [
+			"artuqids",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q1516439",
+		"name": "Battle of Brémule",
+		"wiki": "Battle_of_Brémule",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1119-08-27",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q2630913",
+		"name": "Battle of Cutanda",
+		"wiki": "Battle_of_Cutanda",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1120-06-24",
+		"parts": [
+			"kingdom-of-aragon"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q1192616",
+		"name": "Battle of Didgori",
+		"wiki": "Battle_of_Didgori",
+		"importance": 29,
+		"kind": "battle",
+		"from": "1121-08-19",
+		"parts": [
+			"kingdom-of-georgia",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q153702",
+		"name": "Battle of Beroia",
+		"wiki": "Battle_of_Beroia",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1122",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q3778736",
+		"name": "Venetian–Byzantine War",
+		"wiki": "Venetian–Byzantine_War_(1122–1126)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1122-08-15",
+		"to": "1126",
+		"parts": [
+			"byzantine-empire",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q2498197",
+		"name": "Battle of Yibneh",
+		"wiki": "Battle_of_Yibneh",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1123-06-05",
+		"parts": [
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q4110437",
+		"name": "Siege of Ani",
+		"wiki": "Siege_of_Ani_(1124)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1124-08",
+		"parts": [
+			"bagratid-armenia",
+			"kingdom-of-georgia",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q60791275",
+		"name": "Siege of Aleppo",
+		"wiki": "Siege_of_Aleppo_(1124–1125)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1124-10-13",
+		"to": "1125-02-01",
+		"parts": [
+			"artuqids",
+			"county-of-edessa",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q55504",
+		"name": "Battle of Azaz",
+		"wiki": "Battle_of_Azaz_(1125)",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1125-06-18",
+		"parts": [
+			"artuqids",
+			"county-of-edessa",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch",
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q194951",
+		"name": "Battle of Haram",
+		"wiki": "Battle_of_Haram",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1125",
+		"parts": [
+			"byzantine-empire",
+			"grand-principality-of-serbia",
+			"kingdom-of-hungary-1000-1301"
+		],
+		"partOf": [
+			"Q25894038"
+		]
+	},
+	{
+		"wd": "Q233350",
+		"name": "Second Battle of Chlumec",
+		"wiki": "War_of_Bohemian_Succession_(1125–1126)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1126-02-25",
+		"parts": [
+			"duchy-of-bohemia",
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q25894038",
+		"name": "Byzantine–Hungarian War",
+		"wiki": "Byzantine–Hungarian_War_(1127–1129)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1127",
+		"to": "1129-10",
+		"parts": [
+			"byzantine-empire",
+			"grand-principality-of-serbia",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q1369629",
+		"name": "Battle of Fraga",
+		"wiki": "Battle_of_Fraga",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1134-07-24",
+		"parts": [
+			"kingdom-of-aragon"
+		]
+	},
+	{
+		"wd": "Q743768",
+		"name": "The Anarchy",
+		"wiki": "The_Anarchy",
+		"importance": 32,
+		"kind": "war",
+		"from": "1135",
+		"to": "1154",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q3511112",
+		"name": "Battle of Ba'rin",
+		"wiki": "Battle_of_Ba'rin",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1137-06",
+		"to": "1137-06",
+		"parts": [
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q2750913",
+		"name": "Treaty of Tui",
+		"wiki": "Treaty_of_Tuy",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1137",
+		"parts": [
+			"county-of-portugal",
+			"kingdom-of-leon"
+		]
+	},
+	{
+		"wd": "Q7510395",
+		"name": "Siege of Shaizar",
+		"wiki": "Siege_of_Shaizar_(1138)",
+		"importance": 14,
+		"kind": "siege",
+		"from": "1138-05-05",
+		"to": "1138-05-28",
+		"parts": [
+			"byzantine-empire",
+			"county-of-edessa",
+			"principality-of-antioch",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q7509947",
+		"name": "Siege of Coria",
+		"wiki": "Siege_of_Coria_(1138)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1138-07",
+		"parts": [
+			"kingdom-of-leon"
+		]
+	},
+	{
+		"wd": "Q1852373",
+		"name": "Battle of the Standard",
+		"wiki": "Battle_of_the_Standard",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1138-08-29",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		],
+		"partOf": [
+			"Q743768"
+		]
+	},
+	{
+		"wd": "Q3536787",
+		"name": "Treaty of Durham",
+		"wiki": "Treaty_of_Durham_(1139)",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1139-04-16",
+		"parts": [
+			"kingdom-of-england",
+			"kingdom-of-scotland"
+		]
+	},
+	{
+		"wd": "Q4872642",
+		"name": "Arcos de Valdevez Tournament",
+		"wiki": "Arcos_de_Valdevez_tournament",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1140",
+		"parts": [
+			"kingdom-of-leon",
+			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q288345",
+		"name": "Battle of Lincoln",
+		"wiki": "Battle_of_Lincoln_(1141)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1141-02-02",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q743768"
+		]
+	},
+	{
+		"wd": "Q3950956",
+		"name": "Battle of Qatwan",
+		"wiki": "Battle_of_Qatwan",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1141-09-16",
+		"parts": [
+			"seljuk-empire"
+		]
+	},
+	{
+		"wd": "Q1473857",
+		"name": "Rout of Winchester",
+		"wiki": "Rout_of_Winchester",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1141-09-21",
+		"parts": [
+			"kingdom-of-england"
+		],
+		"partOf": [
+			"Q743768"
+		]
+	},
+	{
+		"wd": "Q2083368",
+		"name": "Siege of Edessa",
+		"wiki": "Siege_of_Edessa_(1144)",
+		"importance": 25,
+		"kind": "siege",
+		"from": "1144-12-05",
+		"to": "1144-12-31",
+		"parts": [
+			"county-of-edessa",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q97402659",
+		"name": "Siege of Edessa",
+		"wiki": "Siege_of_Edessa_(1146)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1146-10",
+		"to": "1146-11",
+		"parts": [
+			"county-of-edessa",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q5162445",
+		"name": "Conquest of Santarém",
+		"wiki": "Conquest_of_Santarém",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1147-03-21",
+		"to": "1147-03-22",
+		"parts": [
+			"kingdom-of-portugal",
+			"taifa-of-badajoz"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q51654",
+		"name": "Second Crusade",
+		"wiki": "Second_Crusade",
+		"importance": 75,
+		"kind": "war",
+		"from": "1147",
+		"to": "1149",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire",
+			"county-of-flanders",
+			"county-of-savoy",
+			"denmark",
+			"duchy-of-bar",
+			"duchy-of-bohemia",
+			"duchy-of-burgundy",
+			"duchy-of-normandy",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-jerusalem",
+			"kingdom-of-leon",
+			"kingdom-of-portugal",
+			"kingdom-of-sicily",
+			"margraviate-of-brandenburg",
+			"nizari-ismaili-state",
+			"papal-states",
+			"principality-of-antioch",
+			"republic-of-genoa",
+			"republic-of-pisa",
+			"sultanate-of-rum",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q815177",
+		"name": "Siege of Lisbon",
+		"wiki": "Siege_of_Lisbon",
+		"importance": 31,
+		"kind": "siege",
+		"from": "1147-07-01",
+		"to": "1147-10-25",
+		"parts": [
+			"kingdom-of-portugal",
+			"taifa-of-badajoz"
+		],
+		"partOf": [
+			"Q51654"
+		]
+	},
+	{
+		"wd": "Q17986643",
+		"name": "Battle of Constantinople",
+		"wiki": "Battle_of_Constantinople_(1147)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1147-09",
+		"parts": [
+			"byzantine-empire",
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q51654"
+		]
+	},
+	{
+		"wd": "Q1678637",
+		"name": "Battle of Dorylaeum",
+		"wiki": "Battle_of_Dorylaeum_(1147)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1147-10-25",
+		"parts": [
+			"holy-roman-empire",
+			"sultanate-of-rum"
+		],
+		"partOf": [
+			"Q51654"
+		]
+	},
+	{
+		"wd": "Q4872949",
+		"name": "Battle of the Meander",
+		"wiki": "Battle_of_the_Meander",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1147-12",
+		"parts": [
+			"sultanate-of-rum"
+		],
+		"partOf": [
+			"Q51654"
+		]
+	},
+	{
+		"wd": "Q382967",
+		"name": "Siege of Damascus",
+		"wiki": "Siege_of_Damascus_(1148)",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1148-07-31",
+		"to": "1148-08-04",
+		"parts": [
+			"byzantine-empire",
+			"county-of-flanders",
+			"holy-roman-empire",
+			"kingdom-of-france",
+			"kingdom-of-jerusalem",
+			"zengid-dynasty"
+		],
+		"partOf": [
+			"Q51654"
+		]
+	},
+	{
+		"wd": "Q21658439",
+		"name": "Byzantine–Hungarian War",
+		"wiki": "Byzantine–Hungarian_War_(1149–1155)",
+		"importance": 7,
+		"kind": "war",
+		"from": "1149",
+		"to": "1155",
+		"parts": [
+			"banate-of-bosnia",
+			"byzantine-empire",
+			"grand-principality-of-serbia",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q1328380",
+		"name": "Battle of Inab",
+		"wiki": "Battle_of_Inab",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1149-07-06",
+		"parts": [
+			"nizari-ismaili-state",
+			"principality-of-antioch",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q7509844",
+		"name": "Siege of Baghdad (1157)",
+		"wiki": "Siege_of_Baghdad_(1157)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1157-01-19",
+		"to": "1157-07-10",
+		"parts": [
+			"abbasid-caliphate",
+			"seljuk-empire",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q2890906",
+		"name": "Battle of Lake Huleh",
+		"wiki": "Battle_of_Lake_Huleh_(1157)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1157-06-26",
+		"parts": [
+			"kingdom-of-jerusalem",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q4763630",
+		"name": "Capetian-Plantagenet rivalry",
+		"wiki": "First_Hundred_Years'_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "1159",
+		"to": "1214",
+		"parts": [
+			"county-of-flanders",
+			"holy-roman-empire",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q3625469",
+		"name": "Siege of Crema",
+		"wiki": "Siege_of_Crema",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1159-07-09",
+		"to": "1160-02-01",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q248565",
+		"name": "Crusader invasions of Egypt",
+		"wiki": "Crusader_invasions_of_Egypt",
+		"importance": 16,
+		"kind": "war",
+		"from": "1163",
+		"to": "1169",
+		"parts": [
+			"byzantine-empire",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q4872819",
+		"name": "Battle of al-Buqaia",
+		"wiki": "Battle_of_al-Buqaia",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1163",
+		"parts": [
+			"byzantine-empire",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch",
+			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q1649708",
+		"name": "Battle of Verchen",
+		"wiki": "Battle_of_Verchen",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1164-07-13",
+		"parts": [
+			"duchy-of-pomerania"
+		]
+	},
+	{
+		"wd": "Q4872816",
+		"name": "Battle of al-Babein",
+		"wiki": "Battle_of_al-Babein",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1167-03-25",
+		"parts": [
+			"kingdom-of-jerusalem",
+			"zengid-dynasty"
+		],
+		"partOf": [
+			"Q248565"
+		]
+	},
+	{
+		"wd": "Q1138687",
+		"name": "Battle of Monte Porzio",
+		"wiki": "Battle_of_Monte_Porzio",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1167-06-05",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q130581258",
+		"name": "Siege of Alexandria",
+		"wiki": "Siege_of_Alexandria_(1167)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1167",
+		"parts": [
+			"kingdom-of-jerusalem",
+			"zengid-dynasty"
+		],
+		"partOf": [
+			"Q248565"
+		]
+	},
+	{
+		"wd": "Q172368",
+		"name": "Battle of Sirmium",
+		"wiki": "Battle_of_Sirmium",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1167-07-15",
+		"parts": [
+			"byzantine-empire",
+			"grand-principality-of-serbia",
+			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q901714",
+		"name": "Norman invasion of Ireland",
+		"wiki": "Anglo-Norman_invasion_of_Ireland",
+		"importance": 23,
+		"kind": "war",
+		"from": "1169",
+		"to": "1175",
+		"parts": [
+			"gaelic-ireland",
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q126959950",
+		"name": "Siege of Ayla",
+		"wiki": "Siege_of_Ayla",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1171-01-07",
+		"parts": [
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q2993572",
+		"name": "Almohad wars in the Iberian Peninsula",
+		"wiki": "Almohad_wars_in_the_Iberian_Peninsula",
+		"importance": 6,
+		"kind": "war",
+		"from": "1172",
+		"to": "1212",
+		"parts": [
+			"crown-of-aragon",
+			"kingdom-of-castile",
+			"kingdom-of-leon",
+			"kingdom-of-navarre",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q12208293",
+		"name": "Siege of Alexandria",
+		"wiki": "Siege_of_Alexandria_(1174)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1174-08-04",
+		"to": "1174-08-09",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-sicily"
+		]
+	},
+	{
+		"wd": "Q3625431",
+		"name": "Siege of Alessandria",
+		"wiki": "Siege_of_Alessandria_(1175)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1174-11-05",
+		"to": "1175-04-19",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q22935722",
+		"name": "Battle of the Horns of Hama",
+		"wiki": "Battle_of_the_Horns_of_Hama",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1175-04-20",
+		"parts": [
+			"ayyubid-sultanate"
+		]
+	},
+	{
+		"wd": "Q283364",
+		"name": "Battle of Legnano",
+		"wiki": "Battle_of_Legnano",
+		"importance": 32,
+		"kind": "battle",
+		"from": "1176-06-05",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1391966",
+		"name": "Battle of Hyelion and Leimocheir",
+		"wiki": "Battle_of_Hyelion_and_Leimocheir",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1177",
+		"parts": [
+			"byzantine-empire",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q4872253",
+		"name": "Battle of Salvore",
+		"wiki": "Battle_of_Salvore",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1177",
+		"parts": [
+			"holy-roman-empire",
+			"republic-of-genoa",
+			"republic-of-pisa",
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q124570895",
+		"name": "Battle of Banias",
+		"wiki": "Battle_of_Banias",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1179-04-17",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q636520",
+		"name": "Battle of Marj Ayyun",
+		"wiki": "Battle_of_Marj_Ayyun",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1179-06-10",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q2236782",
+		"name": "Battle of Jacob's Ford",
+		"wiki": "Siege_of_Jacob's_Ford",
+		"importance": 17,
+		"kind": "siege",
+		"from": "1179-08-30",
+		"to": "1179-09-06",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q21658608",
+		"name": "Byzantine–Hungarian War",
+		"wiki": "Byzantine–Hungarian_War_(1180–1185)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1180",
+		"to": "1185",
+		"parts": [
+			"banate-of-bosnia",
+			"byzantine-empire",
+			"grand-principality-of-serbia",
+			"kingdom-of-hungary"
+		]
+	},
+	{
+		"wd": "Q1836863",
+		"name": "Battle of Belvoir Castle",
+		"wiki": "Battle_of_Belvoir_Castle",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1182-07-22",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q2246708",
+		"name": "Battle of Al-Fule",
+		"wiki": "Battle_of_al-Fule",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1183-10-07",
+		"to": "1183-10-13",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q815156",
+		"name": "Siege of Kerak",
+		"wiki": "Siege_of_Kerak_(1183)",
+		"importance": 15,
+		"kind": "siege",
+		"from": "1183-11",
+		"to": "1183-12-11",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q7510376",
+		"name": "Siege of Santarém",
+		"wiki": "Siege_of_Santarém_(1184)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1184-07-04",
+		"to": "1184-08-05",
+		"parts": [
+			"kingdom-of-leon",
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q196176",
+		"name": "Uprising of Asen and Peter",
+		"wiki": "Uprising_of_Asen_and_Peter",
+		"importance": 16,
+		"kind": "war",
+		"from": "1185-11-02",
+		"to": "1187",
+		"parts": [
+			"byzantine-empire",
+			"second-bulgarian-empire"
+		]
+	},
+	{
+		"wd": "Q577190",
+		"name": "Battle of Cresson",
+		"wiki": "Battle_of_Cresson",
+		"importance": 22,
+		"kind": "battle",
+		"from": "1187-05-08",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q127502302",
+		"name": "Siege of Kerak",
+		"wiki": "Siege_of_Kerak_(1187–1188)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1187-05",
+		"to": "1188-11",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q233568",
+		"name": "Battle of Hattin",
+		"wiki": "Battle_of_Hattin",
+		"importance": 62,
+		"kind": "battle",
+		"from": "1187-07-10",
+		"to": "1187-07-11",
+		"parts": [
+			"ayyubid-sultanate",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem",
+			"principality-of-antioch"
+		]
+	},
+	{
+		"wd": "Q815161",
+		"name": "Conquest of Jerusalem",
+		"wiki": "Siege_of_Jerusalem_(1187)",
+		"importance": 44,
+		"kind": "battle",
+		"from": "1187-09-27",
+		"to": "1187-10-09",
+		"parts": [
+			"ayyubid-sultanate",
+			"county-of-tripoli",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q2176345",
+		"name": "Siege of Tyre",
+		"wiki": "Siege_of_Tyre_(1187)",
+		"importance": 20,
+		"kind": "siege",
+		"from": "1187-11-19",
+		"to": "1188-01-08",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q65166689",
+		"name": "Siege of Silves",
+		"wiki": "Siege_of_Silves_(1189)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1189-07-28",
+		"to": "1189-09-10",
+		"parts": [
+			"kingdom-of-portugal"
+		],
+		"partOf": [
+			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q815116",
+		"name": "Siege of Acre",
+		"wiki": "Siege_of_Acre_(1189–1191)",
+		"importance": 34,
+		"kind": "siege",
+		"from": "1189-09-04",
+		"to": "1191-07-19",
+		"parts": [
+			"ayyubid-sultanate",
+			"holy-roman-empire",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-jerusalem",
+			"kingdom-of-sicily",
+			"papal-states",
+			"republic-of-genoa",
+			"republic-of-pisa"
+		]
+	},
+	{
+		"wd": "Q60524433",
+		"name": "Battle of Philomelion",
+		"wiki": "Battle_of_Philomelion_(1190)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1190-05-14",
+		"parts": [
+			"holy-roman-empire",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q657913",
+		"name": "Battle of Iconium",
+		"wiki": "Battle_of_Iconium_(1190)",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1190-05-25",
+		"parts": [
+			"holy-roman-empire",
+			"kingdom-of-hungary-1000-1301",
+			"sultanate-of-rum"
+		]
+	},
+	{
+		"wd": "Q940026",
+		"name": "Battle of Arsuf",
+		"wiki": "Battle_of_Arsuf",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1191-09-14",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-england",
+			"kingdom-of-france",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q2008448",
+		"name": "Battle of Jaffa",
+		"wiki": "Battle_of_Jaffa_(1192)",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1192-08-15",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-england",
+			"republic-of-genoa",
+			"republic-of-pisa"
+		]
+	},
+	{
+		"wd": "Q3491983",
+		"name": "Battle of Arcadiopolis",
+		"wiki": "Battle_of_Arcadiopolis_(1194)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1194",
+		"parts": [
+			"byzantine-empire",
+			"second-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q30742731",
+		"name": "Battle of Fréteval",
+		"wiki": "Battle_of_Fréteval",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1194-07-10",
+		"parts": [
+			"duchy-of-normandy",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	},
+	{
+		"wd": "Q1048657",
+		"name": "Battle of Shamkor",
+		"wiki": "Battle_of_Shamkor",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1195-06-08",
+		"parts": [
+			"zakarid-armenia"
+		]
+	},
+	{
+		"wd": "Q1481920",
+		"name": "Battle of Alarcos",
+		"wiki": "Battle_of_Alarcos",
+		"importance": 26,
+		"kind": "battle",
+		"from": "1195-07-26",
+		"parts": [
+			"kingdom-of-castile"
+		],
+		"partOf": [
+			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q125480916",
+		"name": "Battle of Jaffa",
+		"wiki": "Battle_of_Jaffa_(1197)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1197-09-17",
+		"parts": [
+			"ayyubid-sultanate",
+			"kingdom-of-jerusalem"
+		]
+	},
+	{
+		"wd": "Q196409",
+		"name": "Livonian Crusade",
+		"wiki": "Livonian_Crusade",
+		"importance": 35,
+		"kind": "war",
+		"from": "1198-07-31",
+		"parts": [
+			"denmark",
+			"sweden"
+		]
+	},
+	{
+		"wd": "Q2236918",
+		"name": "Battle of Gisors",
+		"wiki": "Battle_of_Gisors",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1198-10-04",
+		"parts": [
+			"duchy-of-normandy",
+			"kingdom-of-england",
+			"kingdom-of-france"
+		]
+	}
+]

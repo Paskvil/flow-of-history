@@ -1,0 +1,828 @@
+[
+	{
+		"wd": "Q2705892",
+		"name": "Paphlagonian expedition of the Rus'",
+		"wiki": "Paphlagonian_expedition_of_the_Rus'",
+		"importance": 11,
+		"kind": "war",
+		"from": "900~c",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q22949292",
+		"name": "Battle of Hama",
+		"wiki": "Battle_of_Hama_(903)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "903-12-04",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q11946471",
+		"name": "Raid of 904 in Pallars and Ribagorza",
+		"wiki": "Raid_of_904_in_Pallars_and_Ribagorza",
+		"importance": 5,
+		"kind": "war",
+		"from": "904",
+		"parts": [
+			"county-of-pallars",
+			"county-of-ribagorza",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q1109261",
+		"name": "Sack of Thessalonica",
+		"wiki": "Sack_of_Thessalonica_(904)",
+		"importance": 19,
+		"kind": "siege",
+		"from": "904",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2707090",
+		"name": "Rus'–Byzantine War of 907",
+		"wiki": "Rus'–Byzantine_War_(907)",
+		"importance": 16,
+		"kind": "war",
+		"from": "907",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q3068453",
+		"name": "Rus'–Byzantine Treaty of 907",
+		"wiki": "Rus'–Byzantine_Treaty_(907)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "907",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q697722",
+		"name": "Battle of Pressburg",
+		"wiki": "Battle_of_Pressburg",
+		"importance": 25,
+		"kind": "battle",
+		"from": "907-07-09",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q5722426",
+		"name": "Battle of Eisenach",
+		"wiki": "Battle_of_Eisenach",
+		"importance": 5,
+		"kind": "battle",
+		"from": "908-08-03",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q17515491",
+		"name": "Battle of Lechfeld",
+		"wiki": "Battle_of_Lechfeld_(910)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "910-06-17",
+		"parts": [
+			"east-francia",
+			"principality-of-hungary"
+		]
+	},
+	{
+		"wd": "Q25487595",
+		"name": "Battle of Dzknavachar",
+		"wiki": "Battle_of_Dzknavachar",
+		"importance": 5,
+		"kind": "battle",
+		"from": "910",
+		"parts": [
+			"bagratid-armenia",
+			"kingdom-of-vaspurakan"
+		]
+	},
+	{
+		"wd": "Q2253682",
+		"name": "Battle of Tettenhall",
+		"wiki": "Battle_of_Tettenhall",
+		"importance": 11,
+		"kind": "battle",
+		"from": "910-08-10",
+		"parts": [
+			"mercia",
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q7509925",
+		"name": "Siege of Chartres",
+		"wiki": "Siege_of_Chartres_(911)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "911-07-25",
+		"parts": [
+			"west-francia"
+		]
+	},
+	{
+		"wd": "Q4400909",
+		"name": "Rus'–Byzantine Treaty",
+		"wiki": "Rus'–Byzantine_Treaty_(911)",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "911-09-07",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q20747555",
+		"name": "Byzantine–Bulgarian War of 913–927",
+		"wiki": "Byzantine–Bulgarian_war_of_913–927",
+		"importance": 11,
+		"kind": "war",
+		"from": "913",
+		"to": "927",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire",
+			"principality-of-serbia-early-medieval"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q60789136",
+		"name": "First Fatimid invasion of Egypt",
+		"wiki": "Fatimid_invasion_of_Egypt_(914–915)",
+		"importance": 6,
+		"kind": "war",
+		"from": "914-01-29",
+		"to": "915-05",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q3656916",
+		"name": "Battle of Katasyrtai",
+		"wiki": "Battle_of_Katasyrtai",
+		"importance": 11,
+		"kind": "battle",
+		"from": "917",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q20747555"
+		]
+	},
+	{
+		"wd": "Q658731",
+		"name": "Battle of Achelous",
+		"wiki": "Battle_of_Achelous_(917)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "917-08-20",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q20747555"
+		]
+	},
+	{
+		"wd": "Q4872270",
+		"name": "Battle of San Esteban de Gormaz",
+		"wiki": "Battle_of_San_Esteban_de_Gormaz_(917)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "917-09-09",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-leon"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q60789138",
+		"name": "Second Fatimid invasion of Egypt",
+		"wiki": "Fatimid_invasion_of_Egypt_(919–921)",
+		"importance": 7,
+		"kind": "war",
+		"from": "919-04-10",
+		"to": "921-07-06",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q1511005",
+		"name": "Battle of Valdejunquera",
+		"wiki": "Battle_of_Valdejunquera",
+		"importance": 10,
+		"kind": "battle",
+		"from": "920-07-31",
+		"parts": [
+			"kingdom-of-leon",
+			"kingdom-of-pamplona",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2070062",
+		"name": "Battle of Sevan",
+		"wiki": "Battle_of_Sevan",
+		"importance": 6,
+		"kind": "battle",
+		"from": "921",
+		"parts": [
+			"bagratid-armenia"
+		]
+	},
+	{
+		"wd": "Q25247871",
+		"name": "Battle of Constantinople",
+		"wiki": "Battle_of_Constantinople_(922)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "922",
+		"parts": [
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q20747555",
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q111844584",
+		"name": "924 Hajj caravan raid",
+		"wiki": "924_Hajj_caravan_raid",
+		"importance": 6,
+		"kind": "war",
+		"from": "924-03",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q1787252",
+		"name": "Battle of Lenzen",
+		"wiki": "Battle_of_Lenzen",
+		"importance": 9,
+		"kind": "battle",
+		"from": "929-09-09",
+		"parts": [
+			"east-francia"
+		]
+	},
+	{
+		"wd": "Q164697",
+		"name": "Battle of Riade",
+		"wiki": "Battle_of_Riade",
+		"importance": 16,
+		"kind": "battle",
+		"from": "933-03-20",
+		"parts": [
+			"east-francia",
+			"principality-of-hungary"
+		]
+	},
+	{
+		"wd": "Q2246615",
+		"name": "Battle of Brunanburh",
+		"wiki": "Battle_of_Brunanburh",
+		"importance": 25,
+		"kind": "battle",
+		"from": "937",
+		"parts": [
+			"kingdom-of-alba",
+			"kingdom-of-dublin",
+			"kingdom-of-england",
+			"kingdom-of-strathclyde"
+		]
+	},
+	{
+		"wd": "Q4870264",
+		"name": "Battle of Alhandic",
+		"wiki": "Battle_of_Alhandic",
+		"importance": 7,
+		"kind": "battle",
+		"from": "939-08-10",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-leon"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q619049",
+		"name": "Battle of Andernach",
+		"wiki": "Battle_of_Andernach_(939)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "939-10-02",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q1837308",
+		"name": "Rus'–Byzantine War of 941–944",
+		"wiki": "Rus'–Byzantine_War_(941–944)",
+		"importance": 21,
+		"kind": "war",
+		"from": "941",
+		"to": "944",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q2883179",
+		"name": "Rus'–Byzantine Treaty",
+		"wiki": "Rus'–Byzantine_Treaty_(945)",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "944",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q2889228",
+		"name": "Battle of Marash",
+		"wiki": "Battle_of_Marash_(953)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "953",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q273069",
+		"name": "Battle of Lechfeld",
+		"wiki": "Battle_of_Lechfeld",
+		"importance": 41,
+		"kind": "battle",
+		"from": "955-08-10",
+		"parts": [
+			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q453870",
+		"name": "Battle on the Raxa",
+		"wiki": "Battle_on_the_Raxa",
+		"importance": 7,
+		"kind": "battle",
+		"from": "955-10-21",
+		"parts": [
+			"kingdom-of-germany"
+		]
+	},
+	{
+		"wd": "Q2889727",
+		"name": "Battle of Raban",
+		"wiki": "Battle_of_Raban",
+		"importance": 10,
+		"kind": "battle",
+		"from": "958",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q43085092",
+		"name": "Siege of Chandax",
+		"wiki": "Siege_of_Chandax",
+		"importance": 10,
+		"kind": "siege",
+		"from": "960",
+		"to": "961-03-06",
+		"parts": [
+			"byzantine-empire",
+			"emirate-of-crete"
+		]
+	},
+	{
+		"wd": "Q2237307",
+		"name": "Battle of Andrassos",
+		"wiki": "Battle_of_Andrassos",
+		"importance": 15,
+		"kind": "battle",
+		"from": "960-11-13",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q28162763",
+		"name": "Siege of Taormina",
+		"wiki": "Siege_of_Taormina_(962)",
+		"importance": 9,
+		"kind": "siege",
+		"from": "962",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q28717575",
+		"name": "Sack of Aleppo",
+		"wiki": "Sack_of_Aleppo_(962)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "962-12-27",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q41374161",
+		"name": "Siege of Rometta",
+		"wiki": "Siege_of_Rometta",
+		"importance": 10,
+		"kind": "siege",
+		"from": "963",
+		"to": "965-05",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q87402517",
+		"name": "Battle of the Straits",
+		"wiki": "Battle_of_the_Straits",
+		"importance": 10,
+		"kind": "battle",
+		"from": "965",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2991800",
+		"name": "Sviatoslav's invasion of Bulgaria",
+		"wiki": "Sviatoslav's_invasion_of_Bulgaria",
+		"importance": 17,
+		"kind": "war",
+		"from": "967",
+		"to": "971",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q3328613",
+		"name": "Battle of Fornelos",
+		"wiki": "Sack_of_Santiago_de_Compostela",
+		"importance": 5,
+		"kind": "battle",
+		"from": "968-04-03",
+		"parts": [
+			"kingdom-of-galicia"
+		]
+	},
+	{
+		"wd": "Q42533899",
+		"name": "Siege of Antioch",
+		"wiki": "Siege_of_Antioch_(968–969)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "968-11",
+		"to": "969-11-02",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q85760625",
+		"name": "Fatimid conquest of Egypt",
+		"wiki": "Fatimid_conquest_of_Egypt",
+		"importance": 10,
+		"kind": "war",
+		"from": "969-02-11",
+		"to": "969-07-14",
+		"parts": [
+			"abbasid-caliphate",
+			"ikhshidid-dynasty"
+		]
+	},
+	{
+		"wd": "Q42534103",
+		"name": "Treaty of Safar",
+		"wiki": "Treaty_of_Safar",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "969-12-01",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		]
+	},
+	{
+		"wd": "Q777332",
+		"name": "Battle of Arcadiopolis",
+		"wiki": "Battle_of_Arcadiopolis_(970)",
+		"importance": 20,
+		"kind": "battle",
+		"from": "970-03",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		],
+		"partOf": [
+			"Q2991800"
+		]
+	},
+	{
+		"wd": "Q737655",
+		"name": "Siege of Dorostolon",
+		"wiki": "Siege_of_Dorostolon",
+		"importance": 19,
+		"kind": "battle",
+		"from": "971-04-30",
+		"to": "971-07-29",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		],
+		"partOf": [
+			"Q2991800"
+		]
+	},
+	{
+		"wd": "Q20638753",
+		"name": "Battle of Alexandretta",
+		"wiki": "Battle_of_Alexandretta",
+		"importance": 12,
+		"kind": "battle",
+		"from": "971",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q4562817",
+		"name": "Battle of Tara",
+		"wiki": "Battle_of_Tara_(Ireland)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "980",
+		"parts": [
+			"kingdom-of-meath"
+		]
+	},
+	{
+		"wd": "Q4872212",
+		"name": "Battle of Rueda",
+		"wiki": "Battle_of_Rueda",
+		"importance": 6,
+		"kind": "battle",
+		"from": "981",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-leon",
+			"kingdom-of-pamplona"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q4872578",
+		"name": "Battle of Torrevicente",
+		"wiki": "Battle_of_Torrevicente",
+		"importance": 5,
+		"kind": "battle",
+		"from": "981-07-14",
+		"parts": [
+			"caliphate-of-cordoba",
+			"kingdom-of-viguera"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q703523",
+		"name": "Battle of Stilo",
+		"wiki": "Battle_of_Stilo",
+		"importance": 20,
+		"kind": "battle",
+		"from": "982-07-19",
+		"parts": [
+			"duchy-of-benevento",
+			"holy-roman-empire",
+			"muslim-sicily",
+			"principality-of-salerno"
+		]
+	},
+	{
+		"wd": "Q1267571",
+		"name": "Battle of Hjörungavágr",
+		"wiki": "Battle_of_Hjörungavágr",
+		"importance": 16,
+		"kind": "battle",
+		"from": "984",
+		"parts": [
+			"denmark",
+			"norway"
+		]
+	},
+	{
+		"wd": "Q8244418",
+		"name": "Battle of Rovirans",
+		"wiki": "Battle_of_Rovirans",
+		"importance": 5,
+		"kind": "battle",
+		"from": "985",
+		"parts": [
+			"caliphate-of-cordoba",
+			"county-of-barcelona"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q4110440",
+		"name": "Sack of Barcelona",
+		"wiki": "Sack_of_Barcelona_(985)",
+		"importance": 10,
+		"kind": "siege",
+		"from": "985-07-06",
+		"to": "985-07-11",
+		"parts": [
+			"caliphate-of-cordoba",
+			"county-of-barcelona"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q3778666",
+		"name": "Rus'–Byzantine War",
+		"importance": 6,
+		"kind": "war",
+		"from": "988",
+		"to": "989",
+		"parts": [
+			"byzantine-empire",
+			"kievan-rus"
+		]
+	},
+	{
+		"wd": "Q1442050",
+		"name": "Battle of Maldon",
+		"wiki": "Battle_of_Maldon",
+		"importance": 22,
+		"kind": "battle",
+		"from": "991-08-15",
+		"parts": [
+			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q60791295",
+		"name": "Siege of Aleppo",
+		"wiki": "Siege_of_Aleppo_(994–995)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "994",
+		"to": "995-04",
+		"parts": [
+			"byzantine-empire",
+			"hamdanid-dynasty"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q17028780",
+		"name": "Revolt of Tyre",
+		"wiki": "Revolt_of_Tyre_(996–998)",
+		"importance": 6,
+		"kind": "war",
+		"from": "996",
+		"to": "998-05",
+		"parts": [
+			"byzantine-empire",
+			"tyre-lebanon"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2712928",
+		"name": "Battle of Spercheios",
+		"wiki": "Battle_of_Spercheios",
+		"importance": 14,
+		"kind": "battle",
+		"from": "997-07-21",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q20054768",
+		"name": "Battle of Apamea",
+		"wiki": "Battle_of_Apamea",
+		"importance": 11,
+		"kind": "battle",
+		"from": "998-07-24",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q1163186",
+		"name": "Battle of Svolder",
+		"wiki": "Battle_of_Svolder",
+		"importance": 31,
+		"kind": "battle",
+		"from": "999",
+		"parts": [
+			"denmark",
+			"norway",
+			"sweden"
+		]
+	}
+]

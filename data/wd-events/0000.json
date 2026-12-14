@@ -1,0 +1,219 @@
+[
+	{
+		"wd": "Q87779",
+		"name": "Battle of the Teutoburg Forest",
+		"wiki": "Battle_of_the_Teutoburg_Forest",
+		"importance": 65,
+		"kind": "battle",
+		"from": "9-09",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1707087",
+		"name": "Battle of the Bridges",
+		"wiki": "Battle_at_Pontes_Longi",
+		"importance": 9,
+		"kind": "battle",
+		"from": "15",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q630644",
+		"name": "Battle of Idistaviso",
+		"wiki": "Battle_of_Idistaviso",
+		"importance": 25,
+		"kind": "battle",
+		"from": "16",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q15844347",
+		"name": "Battle of the Angrivarian Wall",
+		"wiki": "Battle_of_the_Angrivarian_Wall",
+		"importance": 8,
+		"kind": "battle",
+		"from": "16",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q2520025",
+		"name": "Battle of Baduhenna Wood",
+		"wiki": "Frisian_revolt_of_28_AD",
+		"importance": 8,
+		"kind": "battle",
+		"from": "28",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q617650",
+		"name": "Battle of the Medway",
+		"wiki": "Battle_of_the_Medway",
+		"importance": 18,
+		"kind": "battle",
+		"from": "43",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q7968589",
+		"name": "Iberian–Armenian War",
+		"wiki": "Iberian–Armenian_War",
+		"importance": 9,
+		"kind": "war",
+		"from": "50",
+		"to": "53",
+		"parts": [
+			"greater-armenia-kingdom",
+			"kingdom-of-iberia",
+			"parthian-empire",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q2521439",
+		"name": "Battle of Caer Caradoc",
+		"wiki": "Caratacus'_last_battle",
+		"importance": 10,
+		"kind": "battle",
+		"from": "50",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q1533828",
+		"name": "Roman–Parthian War of 58–63",
+		"wiki": "Roman–Parthian_War_of_58–63",
+		"importance": 20,
+		"kind": "war",
+		"from": "58",
+		"to": "63",
+		"parts": [
+			"ancient-rome",
+			"greater-armenia-kingdom",
+			"parthian-empire"
+		],
+		"partOf": [
+			"Q1192043"
+		]
+	},
+	{
+		"wd": "Q894999",
+		"name": "Battle of Watling Street",
+		"wiki": "Defeat_of_Boudica",
+		"importance": 24,
+		"kind": "battle",
+		"from": "60",
+		"parts": [
+			"ancient-rome",
+			"iceni"
+		]
+	},
+	{
+		"wd": "Q202578",
+		"name": "First Jewish-Roman War",
+		"wiki": "First_Jewish–Roman_War",
+		"importance": 63,
+		"kind": "war",
+		"from": "66",
+		"to": "74",
+		"parts": [
+			"roman-empire"
+		],
+		"partOf": [
+			"Q4205368"
+		]
+	},
+	{
+		"wd": "Q4205368",
+		"name": "Jewish–Roman Wars",
+		"wiki": "Jewish–Roman_wars",
+		"importance": 35,
+		"kind": "war",
+		"from": "66",
+		"to": "135",
+		"parts": [
+			"roman-empire"
+		]
+	},
+	{
+		"wd": "Q63146684",
+		"name": "Battles of Bedriacum",
+		"wiki": "Battle_of_Bedriacum",
+		"importance": 14,
+		"kind": "battle",
+		"from": "69-04-12",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q386578",
+		"name": "First Battle of Bedriacum",
+		"wiki": "First_Battle_of_Bedriacum",
+		"importance": 10,
+		"kind": "battle",
+		"from": "69-04-12",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q63146684"
+		]
+	},
+	{
+		"wd": "Q1127337",
+		"name": "Battle of Mons Graupius",
+		"wiki": "Battle_of_Mons_Graupius",
+		"importance": 31,
+		"kind": "battle",
+		"from": "83",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q13403337",
+		"name": "Domitian's Dacian War",
+		"wiki": "Domitian's_Dacian_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "86",
+		"to": "88",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q723608"
+		]
+	},
+	{
+		"wd": "Q1476280",
+		"name": "Battle of Tapae",
+		"importance": 8,
+		"kind": "battle",
+		"from": "87",
+		"parts": [
+			"dacia",
+			"roman-empire"
+		],
+		"partOf": [
+			"Q13403337"
+		]
+	}
+]

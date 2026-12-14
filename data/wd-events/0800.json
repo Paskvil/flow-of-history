@@ -1,0 +1,542 @@
+[
+	{
+		"wd": "Q2470109",
+		"name": "Pax Nicephori",
+		"wiki": "Pax_Nicephori",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "803",
+		"parts": [
+			"byzantine-empire",
+			"francia"
+		]
+	},
+	{
+		"wd": "Q2888966",
+		"name": "Battle of Krasos",
+		"wiki": "Battle_of_Krasos",
+		"importance": 13,
+		"kind": "battle",
+		"from": "804",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q3153818",
+		"name": "Abbasid invasion of Asia Minor",
+		"wiki": "Abbasid_invasion_of_Asia_Minor_(806)",
+		"importance": 13,
+		"kind": "war",
+		"from": "806",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2713449",
+		"name": "Siege of Adrianople (813)",
+		"wiki": "Siege_of_Adrianople_(813)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "813-06-26",
+		"to": "813-10",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q9173252",
+		"name": "Battle of Mesembria",
+		"wiki": "Battle_of_Mesembria",
+		"importance": 6,
+		"kind": "battle",
+		"from": "814",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q4872202",
+		"name": "Battle of Roncevaux Pass",
+		"wiki": "Battle_of_Roncevaux_Pass_(824)",
+		"importance": 11,
+		"kind": "battle",
+		"from": "824",
+		"parts": [
+			"carolingian-empire"
+		]
+	},
+	{
+		"wd": "Q1939977",
+		"name": "Battle of Ellandun",
+		"wiki": "Battle_of_Ellendun",
+		"importance": 15,
+		"kind": "battle",
+		"from": "825",
+		"parts": [
+			"mercia",
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q1639273",
+		"name": "Battle of Anzen",
+		"wiki": "Battle_of_Anzen",
+		"importance": 18,
+		"kind": "battle",
+		"from": "838-07-22",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q1669285",
+		"name": "Sack of Amorium",
+		"wiki": "Sack_of_Amorium",
+		"importance": 23,
+		"kind": "battle",
+		"from": "838-08-05",
+		"to": "838-08-19",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q2888154",
+		"name": "Battle of Blain",
+		"wiki": "Battle_of_Blain",
+		"importance": 6,
+		"kind": "battle",
+		"from": "843-05-28",
+		"parts": [
+			"duchy-of-brittany"
+		]
+	},
+	{
+		"wd": "Q20102592",
+		"name": "Viking raid on Galicia and Asturias",
+		"wiki": "Viking_raid_on_Galicia_and_Asturias",
+		"importance": 8,
+		"kind": "war",
+		"from": "844",
+		"parts": [
+			"kingdom-of-galicia",
+			"umayyad-state-of-cordoba"
+		]
+	},
+	{
+		"wd": "Q30603516",
+		"name": "Viking raid on Seville",
+		"wiki": "Viking_raid_on_Seville",
+		"importance": 8,
+		"kind": "war",
+		"from": "844-09-29",
+		"to": "844-11-15",
+		"parts": [
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q20102592"
+		]
+	},
+	{
+		"wd": "Q3485986",
+		"name": "Siege of Paris",
+		"wiki": "Siege_of_Paris_(845)",
+		"importance": 20,
+		"kind": "siege",
+		"from": "845-04-01",
+		"parts": [
+			"west-francia"
+		]
+	},
+	{
+		"wd": "Q2888101",
+		"name": "Battle of Ballon",
+		"wiki": "Battle_of_Ballon",
+		"importance": 10,
+		"kind": "battle",
+		"from": "845-11-22",
+		"parts": [
+			"duchy-of-brittany"
+		]
+	},
+	{
+		"wd": "Q367988",
+		"name": "Battle of Aclea",
+		"wiki": "Battle_of_Aclea",
+		"importance": 7,
+		"kind": "battle",
+		"from": "851",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q2888864",
+		"name": "Battle of Jengland",
+		"wiki": "Battle_of_Jengland",
+		"importance": 8,
+		"kind": "battle",
+		"from": "851-08-22",
+		"parts": [
+			"duchy-of-brittany"
+		]
+	},
+	{
+		"wd": "Q2099969",
+		"name": "Sack of Damietta",
+		"wiki": "Sack_of_Damietta_(853)",
+		"importance": 16,
+		"kind": "war",
+		"from": "853-05-26",
+		"to": "853-05-27",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q815167",
+		"name": "Siege of Constantinople",
+		"wiki": "Siege_of_Constantinople_(860)",
+		"importance": 26,
+		"kind": "siege",
+		"from": "860-06-22",
+		"to": "860-08-08",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q5037009",
+		"name": "Capture of Farurriyah",
+		"wiki": "Capture_of_Faruriyyah",
+		"importance": 5,
+		"kind": "siege",
+		"from": "862",
+		"parts": [
+			"abbasid-caliphate",
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q4438413",
+		"name": "Battle of Karasounk",
+		"importance": 5,
+		"kind": "battle",
+		"from": "863",
+		"parts": [
+			"abbasid-caliphate",
+			"arminiya"
+		]
+	},
+	{
+		"wd": "Q16852130",
+		"name": "Kharijite Rebellion of 866-896",
+		"wiki": "Kharijite_Rebellions_(866–896)",
+		"importance": 6,
+		"kind": "war",
+		"from": "866",
+		"to": "896",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q98785100",
+		"name": "Battle of York",
+		"wiki": "Battle_of_York_(867)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "867",
+		"parts": [
+			"northumbria"
+		]
+	},
+	{
+		"wd": "Q759988",
+		"name": "Zanj Rebellion",
+		"wiki": "Zanj_Rebellion",
+		"importance": 30,
+		"kind": "war",
+		"from": "869",
+		"to": "883",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q160205",
+		"name": "Treaty of Meerssen",
+		"wiki": "Treaty_of_Meerssen",
+		"importance": 36,
+		"kind": "treaty",
+		"from": "870-08-12",
+		"parts": [
+			"east-francia",
+			"west-francia"
+		]
+	},
+	{
+		"wd": "Q940959",
+		"name": "Battle of Englefield",
+		"wiki": "Battle_of_Englefield",
+		"importance": 12,
+		"kind": "battle",
+		"from": "871-01-04",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q2237365",
+		"name": "Battle of Ashdown",
+		"wiki": "Battle_of_Ashdown",
+		"importance": 15,
+		"kind": "battle",
+		"from": "871-01-12",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q2065046",
+		"name": "Battle of Reading",
+		"wiki": "Battle_of_Reading_(871)",
+		"importance": 16,
+		"kind": "battle",
+		"from": "871-01-12",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q1992574",
+		"name": "Battle of Basing",
+		"wiki": "Battle_of_Basing",
+		"importance": 10,
+		"kind": "battle",
+		"from": "871-01-26",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q23011140",
+		"name": "Battle of the Gulf of Corinth",
+		"wiki": "Battle_of_the_Gulf_of_Corinth",
+		"importance": 7,
+		"kind": "battle",
+		"from": "873",
+		"parts": [
+			"byzantine-empire",
+			"emirate-of-crete"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q1094996",
+		"name": "Battle of Dayr al-Aqul",
+		"wiki": "Battle_of_Dayr_al-Aqul",
+		"importance": 9,
+		"kind": "battle",
+		"from": "876-04-12",
+		"parts": [
+			"abbasid-caliphate"
+		]
+	},
+	{
+		"wd": "Q908101",
+		"name": "Battle of Andernach",
+		"wiki": "Battle_of_Andernach_(876)",
+		"importance": 9,
+		"kind": "battle",
+		"from": "876-10-12",
+		"parts": [
+			"east-francia",
+			"west-francia"
+		]
+	},
+	{
+		"wd": "Q2305651",
+		"name": "Battle of Edington",
+		"wiki": "Battle_of_Edington",
+		"importance": 26,
+		"kind": "battle",
+		"from": "878-05",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q573774",
+		"name": "Battle of Cynwit",
+		"wiki": "Battle_of_Cynwit",
+		"importance": 11,
+		"kind": "battle",
+		"from": "878",
+		"parts": [
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q21862826",
+		"name": "Battle of Cephalonia",
+		"wiki": "Battle_of_Cephalonia",
+		"importance": 8,
+		"kind": "battle",
+		"from": "880",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q21862905",
+		"name": "Battle of Stelai",
+		"wiki": "Battle_of_Stelai",
+		"importance": 8,
+		"kind": "battle",
+		"from": "880",
+		"parts": [
+			"byzantine-empire"
+		],
+		"partOf": [
+			"Q29100"
+		]
+	},
+	{
+		"wd": "Q4870691",
+		"name": "Battle of Cellorigo",
+		"wiki": "Battle_of_Cellorigo",
+		"importance": 5,
+		"kind": "battle",
+		"from": "882",
+		"parts": [
+			"kingdom-of-asturias",
+			"umayyad-state-of-cordoba"
+		],
+		"partOf": [
+			"Q79791"
+		]
+	},
+	{
+		"wd": "Q3625448",
+		"name": "Siege of Asselt",
+		"wiki": "Siege_of_Asselt",
+		"importance": 6,
+		"kind": "siege",
+		"from": "882",
+		"parts": [
+			"francia"
+		]
+	},
+	{
+		"wd": "Q815192",
+		"name": "Siege of Paris",
+		"wiki": "Siege_of_Paris_(885–886)",
+		"importance": 28,
+		"kind": "siege",
+		"from": "885-11-29",
+		"to": "886-10",
+		"parts": [
+			"west-francia"
+		]
+	},
+	{
+		"wd": "Q12627973",
+		"name": "Battle of Makarska",
+		"wiki": "Battle_of_Makarska",
+		"importance": 7,
+		"kind": "battle",
+		"from": "887-09-22",
+		"parts": [
+			"republic-of-venice"
+		]
+	},
+	{
+		"wd": "Q3636526",
+		"name": "Battle of Milazzo",
+		"wiki": "Battle_of_Milazzo_(888)",
+		"importance": 12,
+		"kind": "battle",
+		"from": "888-10",
+		"parts": [
+			"byzantine-empire"
+		]
+	},
+	{
+		"wd": "Q16822586",
+		"name": "Battle of Buttington",
+		"wiki": "Battle_of_Buttington",
+		"importance": 6,
+		"kind": "battle",
+		"from": "893",
+		"parts": [
+			"mercia",
+			"wessex"
+		]
+	},
+	{
+		"wd": "Q1811747",
+		"name": "Battle of Boulgarophygon",
+		"wiki": "Battle_of_Boulgarophygon",
+		"importance": 19,
+		"kind": "battle",
+		"from": "896",
+		"parts": [
+			"byzantine-empire",
+			"first-bulgarian-empire"
+		],
+		"partOf": [
+			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q849323",
+		"name": "Battle of Brenta",
+		"wiki": "Battle_of_Brenta",
+		"importance": 8,
+		"kind": "battle",
+		"from": "899-09-28",
+		"parts": [
+			"kingdom-of-italy-holy-roman-empire",
+			"principality-of-hungary"
+		]
+	}
+]

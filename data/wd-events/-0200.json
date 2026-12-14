@@ -1,0 +1,651 @@
+[
+	{
+		"wd": "Q75665",
+		"name": "Second Macedonian War",
+		"wiki": "Second_Macedonian_War",
+		"importance": 37,
+		"kind": "war",
+		"from": "-199",
+		"to": "-196",
+		"parts": [
+			"ancient-rome",
+			"classical-athens",
+			"macedonia-ancient-kingdom",
+			"rhodes"
+		],
+		"partOf": [
+			"Q75813"
+		]
+	},
+	{
+		"wd": "Q2073517",
+		"name": "War against Nabis",
+		"wiki": "War_against_Nabis",
+		"importance": 21,
+		"kind": "war",
+		"from": "-194",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom",
+			"pergamon",
+			"rhodes",
+			"sparta"
+		]
+	},
+	{
+		"wd": "Q3774767",
+		"name": "Battle of Gythium",
+		"wiki": "Siege_of_Gythium",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-194",
+		"parts": [
+			"kingdom-of-pergamon",
+			"macedonia-ancient-kingdom",
+			"roman-republic",
+			"sparta"
+		],
+		"partOf": [
+			"Q2073517"
+		]
+	},
+	{
+		"wd": "Q486831",
+		"name": "Roman–Seleucid War",
+		"wiki": "Roman–Seleucid_war",
+		"importance": 36,
+		"kind": "war",
+		"from": "-191",
+		"to": "-187",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom",
+			"pergamon",
+			"rhodes",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q75813"
+		]
+	},
+	{
+		"wd": "Q2619223",
+		"name": "Aetolian War",
+		"wiki": "Aetolian_War",
+		"importance": 14,
+		"kind": "war",
+		"from": "-190",
+		"to": "-188",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom"
+		]
+	},
+	{
+		"wd": "Q783058",
+		"name": "Battle of Thermopylae",
+		"wiki": "Battle_of_Thermopylae_(191_BC)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-190",
+		"parts": [
+			"ancient-rome",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q486831"
+		]
+	},
+	{
+		"wd": "Q3636407",
+		"name": "Battle of Corycus",
+		"wiki": "Battle_of_Corycus",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-190-09",
+		"parts": [
+			"ancient-carthage",
+			"kingdom-of-pergamon",
+			"roman-republic",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q486831"
+		]
+	},
+	{
+		"wd": "Q917811",
+		"name": "Battle of Magnesia",
+		"wiki": "Battle_of_Magnesia",
+		"importance": 36,
+		"kind": "battle",
+		"from": "-189",
+		"parts": [
+			"ancient-rome",
+			"kingdom-of-pergamon"
+		],
+		"partOf": [
+			"Q486831"
+		]
+	},
+	{
+		"wd": "Q1288632",
+		"name": "Battle of Myonessus",
+		"wiki": "Battle_of_Myonessus",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-189",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q486831"
+		]
+	},
+	{
+		"wd": "Q2556352",
+		"name": "Galatian War",
+		"wiki": "Galatian_War",
+		"importance": 11,
+		"kind": "war",
+		"from": "-188",
+		"parts": [
+			"ancient-rome",
+			"kingdom-of-pergamon"
+		]
+	},
+	{
+		"wd": "Q4871806",
+		"name": "Battle of Mount Olympus",
+		"wiki": "Battle_of_Mount_Olympus",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-188",
+		"parts": [
+			"kingdom-of-pergamon",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q2556352"
+		]
+	},
+	{
+		"wd": "Q1230787",
+		"name": "First Celtiberian War",
+		"wiki": "First_Celtiberian_War",
+		"importance": 14,
+		"kind": "war",
+		"from": "-180",
+		"to": "-178",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q76118",
+		"name": "Third Macedonian War",
+		"wiki": "Third_Macedonian_War",
+		"importance": 32,
+		"kind": "war",
+		"from": "-170",
+		"to": "-167",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom",
+			"odrysian-kingdom"
+		],
+		"partOf": [
+			"Q75813"
+		]
+	},
+	{
+		"wd": "Q372338",
+		"name": "Sixth Syrian War",
+		"importance": 10,
+		"kind": "war",
+		"from": "-169",
+		"to": "-167",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q1330607"
+		]
+	},
+	{
+		"wd": "Q7930888",
+		"name": "Maccabean Revolt",
+		"wiki": "Maccabean_Revolt",
+		"importance": 43,
+		"kind": "war",
+		"from": "-166",
+		"to": "-159",
+		"parts": [
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q2920325",
+		"name": "Battle of the Ascent of Lebonah",
+		"wiki": "Battle_of_the_Ascent_of_Lebonah",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-166",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1268339",
+		"name": "Battle of Beth Horon",
+		"wiki": "Battle_of_Beth_Horon_(166_BC)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-165",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1268317",
+		"name": "Battle of Emmaus",
+		"wiki": "Battle_of_Emmaus",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-164-09",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1290572",
+		"name": "Battle of Beth Zur",
+		"wiki": "Battle_of_Beth_Zur",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-163-10",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1268349",
+		"name": "Battle of Beth Zechariah",
+		"wiki": "Battle_of_Beth_Zechariah",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-161-05",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1268331",
+		"name": "Battle of Adasa",
+		"wiki": "Battle_of_Adasa",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-160-03",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q6908053",
+		"name": "Roman–Jewish Treaty",
+		"wiki": "Roman–Jewish_Treaty",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "-160",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q1281077",
+		"name": "Battle of Elasa",
+		"wiki": "Battle_of_Elasa",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-159-04",
+		"parts": [
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q7930888"
+		]
+	},
+	{
+		"wd": "Q1202928",
+		"name": "Lusitanian War",
+		"wiki": "Lusitanian_Wars",
+		"importance": 22,
+		"kind": "war",
+		"from": "-154",
+		"to": "-138",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q30671673",
+		"name": "Second Celtiberian War",
+		"wiki": "Second_Celtiberian_War",
+		"importance": 6,
+		"kind": "war",
+		"from": "-153",
+		"to": "-150",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q9377248",
+		"name": "Battle of Oroscopa",
+		"wiki": "Battle_of_Oroscopa",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-150",
+		"parts": [
+			"ancient-carthage"
+		]
+	},
+	{
+		"wd": "Q552373",
+		"name": "Fourth Macedonian War",
+		"wiki": "Fourth_Macedonian_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "-149",
+		"to": "-147",
+		"parts": [
+			"ancient-rome",
+			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q75813"
+		]
+	},
+	{
+		"wd": "Q6334",
+		"name": "Third Punic War",
+		"wiki": "Third_Punic_War",
+		"importance": 62,
+		"kind": "war",
+		"from": "-148",
+		"to": "-145",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q124988"
+		]
+	},
+	{
+		"wd": "Q815160",
+		"name": "Siege of Carthage",
+		"wiki": "Siege_of_Carthage_(Third_Punic_War)",
+		"importance": 27,
+		"kind": "battle",
+		"from": "-148",
+		"to": "-145",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6334"
+		]
+	},
+	{
+		"wd": "Q27863955",
+		"name": "Battle of Lake Tunis",
+		"wiki": "Battle_of_Lake_Tunis",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-148-07-24",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6334"
+		]
+	},
+	{
+		"wd": "Q2617894",
+		"name": "Battle of Pydna",
+		"wiki": "Battle_of_Pydna_(148_BC)",
+		"importance": 15,
+		"kind": "battle",
+		"from": "-147",
+		"parts": [
+			"macedonia-ancient-kingdom",
+			"roman-republic"
+		],
+		"partOf": [
+			"Q552373"
+		]
+	},
+	{
+		"wd": "Q4872996",
+		"name": "Battle of the Port of Carthage",
+		"wiki": "Battle_of_the_Port_of_Carthage",
+		"importance": 7,
+		"kind": "battle",
+		"from": "-146",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6334"
+		]
+	},
+	{
+		"wd": "Q7443103",
+		"name": "Second Battle of Nepheris",
+		"wiki": "Battle_of_Nepheris_(147_BC)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "-146",
+		"parts": [
+			"ancient-carthage",
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q6334"
+		]
+	},
+	{
+		"wd": "Q6861027",
+		"name": "Achaean War",
+		"wiki": "Achaean_War",
+		"importance": 16,
+		"kind": "war",
+		"from": "-145",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q587983",
+		"name": "Battle of Corinth",
+		"wiki": "Battle_of_Corinth_(146_BC)",
+		"importance": 24,
+		"kind": "battle",
+		"from": "-145",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q6861027"
+		]
+	},
+	{
+		"wd": "Q2542852",
+		"name": "Battle of the Oenoparus",
+		"wiki": "Battle_of_the_Oenoparus",
+		"importance": 11,
+		"kind": "battle",
+		"from": "-144",
+		"parts": [
+			"ptolemaic-kingdom",
+			"seleucid-empire"
+		]
+	},
+	{
+		"wd": "Q1503611",
+		"name": "Numantine War",
+		"wiki": "Numantine_War",
+		"importance": 22,
+		"kind": "war",
+		"from": "-142",
+		"to": "-132",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q11475544",
+		"name": "Servile Wars",
+		"wiki": "Servile_Wars",
+		"importance": 34,
+		"kind": "war",
+		"from": "-134",
+		"to": "-70",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q815183",
+		"name": "Siege of Numantia",
+		"wiki": "Siege_of_Numantia",
+		"importance": 11,
+		"kind": "siege",
+		"from": "-133",
+		"to": "-132",
+		"parts": [
+			"roman-republic"
+		],
+		"partOf": [
+			"Q1503611"
+		]
+	},
+	{
+		"wd": "Q3555607",
+		"name": "Battle of Ecbatana",
+		"wiki": "Parthian_campaign_of_Antiochus_VII",
+		"importance": 9,
+		"kind": "battle",
+		"from": "-128",
+		"parts": [
+			"parthian-empire",
+			"seleucid-empire"
+		],
+		"partOf": [
+			"Q4207759"
+		]
+	},
+	{
+		"wd": "Q903199",
+		"name": "Cimbrian War",
+		"wiki": "Cimbrian_War",
+		"importance": 30,
+		"kind": "war",
+		"from": "-112",
+		"to": "-100",
+		"parts": [
+			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q657620",
+		"name": "Battle of Noreia",
+		"wiki": "Battle_of_Noreia",
+		"importance": 16,
+		"kind": "battle",
+		"from": "-111",
+		"parts": [
+			"ancient-rome",
+			"noricum"
+		],
+		"partOf": [
+			"Q903199"
+		]
+	},
+	{
+		"wd": "Q3822875",
+		"name": "Siege of Thala",
+		"wiki": "Siege_of_Thala",
+		"importance": 7,
+		"kind": "siege",
+		"from": "-107",
+		"parts": [
+			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q1464392",
+		"name": "Battle of Burdigala",
+		"wiki": "Battle_of_Burdigala",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-106",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q903199"
+		]
+	},
+	{
+		"wd": "Q776215",
+		"name": "Battle of Arausio",
+		"wiki": "Battle_of_Arausio",
+		"importance": 29,
+		"kind": "battle",
+		"from": "-104-10-02",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q903199"
+		]
+	},
+	{
+		"wd": "Q774487",
+		"name": "Battle of Aquae Sextiae",
+		"wiki": "Battle_of_Aquae_Sextiae",
+		"importance": 25,
+		"kind": "battle",
+		"from": "-101",
+		"parts": [
+			"ancient-rome"
+		],
+		"partOf": [
+			"Q903199"
+		]
+	}
+]

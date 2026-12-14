@@ -2,7 +2,7 @@ import "paskvil-design/fonts.css";
 import "paskvil-design/tokens.css";
 import "./style.css";
 
-import { endOf, formatDate, formatYear, loadData, loadRulers, type Polity, type Ruler } from "./data";
+import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type HistEvent, type Polity, type Ruler } from "./data";
 import { layout, topRegion } from "./layout";
 import { lineage } from "./lineage";
 import { buildIndex, search, type Entry } from "./search";
@@ -53,6 +53,7 @@ const timeline = new Timeline($("#timeline"), $("#tip"), {
 	onClick,
 	onView: () => saveHash(),
 });
+timeline.partName = (id) => byId.get(id)?.name ?? id;
 
 let saveTimer = 0;
 let selected: string | null = null;
@@ -68,6 +69,7 @@ function saveHash() {
 		if (withRulers) h.set("wr", "1");
 		if (!fullRange()) h.set("tr", range.join(","));
 		if (selected) h.set("p", selected);
+		if (focused) h.set("ev", focused.id);
 		if (timeline.pinnedYear !== null) h.set("y", timeline.pinnedYear.toFixed(2));
 		history.replaceState(null, "", "#" + h.toString().replaceAll("%2C", ","));
 	}, 250);
@@ -86,7 +88,37 @@ function relayout() {
 	for (const id of pinned()) if (byId.get(id)!.rc) chunks.add(byId.get(id)!.rc!);
 	for (const c of chunks) if (manifest.rulers[c]) loadRulers(manifest, c, byId).then(() => timeline.redraw());
 	syncCounts();
+	syncEvents();
 	saveHash();
+}
+
+// --- events: the selected polity's, and those between pinned polities -----------------
+// detail major / more / all -> events with 30 / 20 / 10 Wikipedia languages
+const EVENT_DETAIL: Record<number, number> = { [DETAIL.major]: 30, [DETAIL.more]: 20, [DETAIL.all]: 10 };
+let events: HistEvent[] | null = null;
+const evById = new Map<string, HistEvent>();
+let focused: HistEvent | null = null; // the event in the panel
+const eventsOf = (p: Polity) => (events ?? []).filter((e) => e.parts.includes(p.id) && e.imp >= EVENT_DETAIL[detail]);
+
+function syncEvents() {
+	if (!events) {
+		if (selected || pins.length)
+			loadEvents(manifest).then((list) => {
+				if (events) return;
+				events = list;
+				for (const e of list) evById.set(e.id, e);
+				syncEvents();
+				if (selected && !focused && !panel.hidden) showPolity(byId.get(selected)!, undefined, true); // adds the events list
+			});
+		return;
+	}
+	const min = EVENT_DETAIL[detail];
+	const pin = pinned();
+	const shown = events.filter(
+		(e) => e === focused || (e.imp >= min && ((selected && e.parts.includes(selected)) || e.parts.filter((id) => pin.has(id)).length >= 2)),
+	);
+	timeline.focusEvent = focused;
+	timeline.setEvents(shown);
 }
 
 let syncFilters = () => {};
@@ -152,6 +184,8 @@ $("#panel-close").addEventListener("click", closePanel);
 function closePanel() {
 	panel.hidden = true;
 	selected = null;
+	focused = null;
+	syncEvents();
 	timeline.highlight = null;
 	timeline.pinnedYear = null;
 	timeline.redraw();
@@ -181,11 +215,13 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 		return;
 	}
 	if (hit && (e.ctrlKey || e.metaKey || e.button === 1)) {
-		const title = hit.ruler?.wiki ?? hit.polity.wiki;
+		const title = hit.event ? hit.event.wiki : (hit.ruler?.wiki ?? hit.polity.wiki);
 		if (title) window.open(wikiUrl(title), "_blank", "noopener");
+		else if (hit.event) window.open(`https://www.wikidata.org/wiki/${hit.event.id}`, "_blank", "noopener");
 		return;
 	}
-	if (hit && e.shiftKey) togglePin(hit.polity);
+	if (hit?.event) showEvent(hit.event);
+	else if (hit && e.shiftKey) togglePin(hit.polity);
 	else if (hit?.ruler) ensureIndex().then(() => showPolity(hit.polity, hit.ruler)); // a ruler's reigns can be in any chunk
 	else if (hit) showPolity(hit.polity);
 	else showYear(year);
@@ -193,6 +229,8 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 
 function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	selected = p.id;
+	focused = null;
+	syncEvents();
 	timeline.highlight = p.id;
 	if (!keepYear) timeline.pinnedYear = null;
 	const succ = polities.filter((q) => q.after?.includes(p.id));
@@ -216,6 +254,47 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		parts.push(el("h4", { textContent: `rulers (${p.rulers.length})` }), list);
 		requestAnimationFrame(() => list.querySelector(".current")?.scrollIntoView({ block: "center" }));
 	}
+	const evs = eventsOf(p).sort((a, b) => a.f - b.f);
+	if (evs.length) parts.push(el("h4", { textContent: `events (${evs.length})` }), eventList(evs));
+	openPanel(parts);
+}
+
+function eventList(evs: HistEvent[]) {
+	const list = el("ol", { className: "events" });
+	for (const e of evs) list.append(el("li", { className: e === focused ? "current" : "" }, eventLink(e), el("small", { textContent: `${e.kind} · ${eventDates(e)}` })));
+	return list;
+}
+
+/** zooms to the event (with some context) and opens it */
+const eventLink = (e: HistEvent) =>
+	action(e.name, () => {
+		const span = Math.max((e.t ?? e.f) - e.f, 1);
+		const [a, b] = timeline.range;
+		if (e.f < a || (e.t ?? e.f) > b || b - a > span * 40) timeline.show(e.f - Math.max(span, 10), (e.t ?? e.f) + Math.max(span, 10));
+		showEvent(e);
+	});
+
+/** an event: kind, dates, participants, the war it's part of (or the battles of a war) */
+function showEvent(e: HistEvent) {
+	focused = e;
+	syncEvents();
+	const of = e.of ? evById.get(e.of) : undefined;
+	const sub = (events ?? []).filter((x) => x.of === e.id && x.imp >= EVENT_DETAIL[detail]).sort((a, b) => a.f - b.f);
+	const back = selected ? byId.get(selected)! : null;
+	const parts: (Node | string)[] = [
+		el("h2", { textContent: e.name }),
+		el("p", { className: "dates", textContent: `${e.kind} · ${eventDates(e)}` }),
+		el(
+			"p",
+			{ className: "links" },
+			e.wiki ? wikiLink(e.wiki) : el("a", { href: `https://www.wikidata.org/wiki/${e.id}`, target: "_blank", rel: "noopener", textContent: "wikidata ↗" }),
+			back ? action(`← ${back.name}`, () => showPolity(back, undefined, true)) : "",
+		),
+		el("p", { className: "rel" }, "participants: ", ...join(e.parts.map((id) => polityLink(byId.get(id)!)))),
+		el("p", { className: "note", textContent: "Wikidata lists participants without sides" }),
+	];
+	if (of) parts.push(el("p", { className: "rel" }, "part of: ", eventLink(of)));
+	if (sub.length) parts.push(el("h4", { textContent: `battles, sieges, treaties (${sub.length})` }), eventList(sub));
 	openPanel(parts);
 }
 
@@ -454,3 +533,12 @@ if (hash.has("p") && byId.has(hash.get("p")!)) {
 	showPolity(p, undefined, hash.has("y"));
 	if (hash.has("y")) timeline.pinnedYear = Number(hash.get("y"));
 } else if (hash.has("y")) showYear(Number(hash.get("y")));
+if (hash.has("ev")) {
+	const list = await loadEvents(manifest);
+	const e = list.find((x) => x.id === hash.get("ev"));
+	if (e) {
+		events = list;
+		for (const x of list) evById.set(x.id, x);
+		showEvent(e);
+	}
+}
