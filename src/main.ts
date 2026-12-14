@@ -384,7 +384,7 @@ $("#page-up").addEventListener("click", () => timeline.page(-1));
 $("#page-down").addEventListener("click", () => timeline.page(1));
 
 // --- detail, "with rulers", time range -------------------------------------------------
-const detailButtons = [...document.querySelectorAll<HTMLButtonElement>("#detail button")];
+const detailButtons = [...document.querySelectorAll<HTMLButtonElement>("#detail .seg button")];
 for (const b of detailButtons)
 	b.addEventListener("click", () => {
 		detail = Number(b.dataset.min);
@@ -441,6 +441,7 @@ function syncControls() {
 }
 syncControls();
 
+timeline.minYear = FIRST_YEAR;
 buildFilters();
 relayout();
 const from = Number(hash.get("from"));

@@ -5,8 +5,6 @@ import { BAR_H, groupHeight, HEADER, LANE, laneY, NAME_H, type Group, type Layou
 
 export const AXIS = 28; // height of the top and bottom axis strips
 export const MAX_PPY = 100; // max zoom: px per year
-export const MIN_YEAR = -3500;
-export const MAX_YEAR = Math.ceil(NOW) + 10;
 
 export interface Hit {
 	polity: Polity;
@@ -26,6 +24,8 @@ export class Timeline {
 	ppy = 1; // px per year
 	scrollY = 0;
 	layout: Layout = { groups: [], band: null, laneOf: new Map(), height: 0 };
+	minYear = -3500; // zoom-out and pan bounds - main sets them from the data
+	maxYear = Math.ceil(NOW) + 10;
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
 	matches = new Set<Polity | Ruler>(); // search matches, outlined
@@ -76,7 +76,7 @@ export class Timeline {
 	get range(): [number, number] {
 		return [this.x0, this.year(this.w)];
 	}
-	minPpy = () => this.w / (MAX_YEAR - MIN_YEAR);
+	minPpy = () => this.w / (this.maxYear - this.minYear);
 
 	/** height of the pinned band: all of it, up to a third of the plot */
 	get bandH() {
@@ -132,7 +132,7 @@ export class Timeline {
 
 	private clampView() {
 		const span = this.w / this.ppy;
-		this.x0 = clamp(this.x0, MIN_YEAR - span * 0.5, MAX_YEAR - span * 0.5);
+		this.x0 = clamp(this.x0, this.minYear - span * 0.5, this.maxYear - span * 0.5);
 		this.scrollY = clamp(this.scrollY, 0, Math.max(0, this.layout.height - (this.h - AXIS - this.plotTop) + 40));
 		this.bandScroll = clamp(this.bandScroll, 0, this.layout.band ? groupHeight(this.layout.band) - this.bandH : 0);
 		this.redraw();
