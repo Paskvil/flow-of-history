@@ -22,6 +22,18 @@ const leaves = regions.flatMap((r) => r.children ?? []);
 const checked = new Set(leaves.map((l) => l.id));
 let pins: string[] = []; // polities whose lineage is pinned
 
+// detail: minimum number of Wikipedia languages; "with rulers" hides polities without any (concepts like "Yugoslavia")
+const DETAIL = { major: 50, more: 30, all: 10 } as const;
+let detail: number = DETAIL.major;
+let withRulers = false;
+// time range: only polities overlapping it are laid out (the chart is right-heavy - "what was there in the 12th century?")
+const NOW_YEAR = new Date().getFullYear();
+/** rounds a year in historical numbering, so BC years come out as "500 BC", not "501 BC" (astronomical -500) */
+const roundYear = (y: number, step: number, how = Math.round) => (y > 0 ? how(y / step) * step : 1 - how((1 - y) / step) * step);
+const FIRST_YEAR = roundYear(Math.min(...polities.map((p) => p.f - p.ff / 2)), 100, Math.ceil);
+let range: [number, number] = [FIRST_YEAR, NOW_YEAR];
+const fullRange = () => range[0] <= FIRST_YEAR && range[1] >= NOW_YEAR;
+
 // --- URL state: #from=..&to=..&r=leaf,leaf&pin=id,id&p=polity&y=year ---------------
 const hash = new URLSearchParams(location.hash.slice(1));
 if (hash.has("r")) {
@@ -29,6 +41,12 @@ if (hash.has("r")) {
 	for (const id of hash.get("r")!.split(",")) if (leaves.some((l) => l.id === id)) checked.add(id);
 }
 if (hash.has("pin")) pins = hash.get("pin")!.split(",").filter((id) => byId.has(id));
+if (hash.has("d")) detail = Number(hash.get("d")) || DETAIL.major;
+withRulers = hash.get("wr") === "1";
+if (hash.has("tr")) {
+	const [a, b] = hash.get("tr")!.split(",").map(Number);
+	if (a < b) range = [Math.max(a, FIRST_YEAR), Math.min(b, NOW_YEAR)];
+}
 
 const timeline = new Timeline($("#timeline"), $("#tip"), {
 	hue: (p) => hues.get(topRegion(p)) ?? 0,
@@ -46,6 +64,9 @@ function saveHash() {
 		const h = new URLSearchParams({ from: a.toFixed(digits), to: b.toFixed(digits) });
 		if (checked.size !== leaves.length) h.set("r", [...checked].join(","));
 		if (pins.length) h.set("pin", pins.join(","));
+		if (detail !== DETAIL.major) h.set("d", String(detail));
+		if (withRulers) h.set("wr", "1");
+		if (!fullRange()) h.set("tr", range.join(","));
 		if (selected) h.set("p", selected);
 		if (timeline.pinnedYear !== null) h.set("y", timeline.pinnedYear.toFixed(2));
 		history.replaceState(null, "", "#" + h.toString().replaceAll("%2C", ","));
@@ -53,8 +74,10 @@ function saveHash() {
 }
 
 // --- filters -------------------------------------------------------------------
-const visible = (p: Polity) => p.regions.some((r) => checked.has(r));
-const count = (leaf: string) => polities.filter((p) => p.regions.includes(leaf)).length;
+/** passes detail, "with rulers" and the time range (regions aside) */
+const passes = (p: Polity) => p.imp >= detail && (!withRulers || !!p.rc) && endOf(p) + (p.tf ?? 0) / 2 >= range[0] && p.f - p.ff / 2 <= range[1];
+const visible = (p: Polity) => passes(p) && p.regions.some((r) => checked.has(r));
+const count = (leaf: string) => polities.filter((p) => p.regions.includes(leaf) && passes(p)).length;
 
 function relayout() {
 	timeline.setLayout(layout(polities, regions, visible, pins.map((id) => lineageOf(byId.get(id)!))));
@@ -62,10 +85,13 @@ function relayout() {
 	const chunks = new Set(regions.filter((r) => r.children?.some((c) => checked.has(c.id))).map((r) => r.id));
 	for (const id of pinned()) if (byId.get(id)!.rc) chunks.add(byId.get(id)!.rc!);
 	for (const c of chunks) if (manifest.rulers[c]) loadRulers(manifest, c, byId).then(() => timeline.redraw());
+	syncCounts();
 	saveHash();
 }
 
 let syncFilters = () => {};
+const counters: (() => void)[] = [];
+const syncCounts = () => counters.forEach((f) => f());
 function buildFilters() {
 	const box = $("#filters");
 	box.innerHTML = "";
@@ -93,7 +119,9 @@ function buildFilters() {
 				relayout();
 			});
 			sync.push(() => (cb.checked = checked.has(k.id)));
-			list.append(el("li", {}, el("label", {}, cb, el("span", { textContent: k.name }), el("small", { textContent: String(count(k.id)) }))));
+			const n = el("small");
+			counters.push(() => (n.textContent = String(count(k.id))));
+			list.append(el("li", {}, el("label", {}, cb, el("span", { textContent: k.name }), n)));
 		}
 		const swatch = el("i", { className: "swatch" });
 		swatch.style.background = `hsl(${r.hue} 34% 35%)`;
@@ -313,8 +341,13 @@ function renderResults() {
 function pick(e: Entry) {
 	const p = e.polity;
 	if (!visible(p) && !isPinned(p)) {
-		checked.add(p.regions[0]);
+		// loosen whatever hides it
+		if (!p.regions.some((r) => checked.has(r))) checked.add(p.regions[0]);
+		if (p.imp < detail) detail = p.imp >= DETAIL.more ? DETAIL.more : DETAIL.all;
+		if (withRulers && !p.rc) withRulers = false;
+		if (!passes(p)) range = [FIRST_YEAR, NOW_YEAR];
 		syncFilters();
+		syncControls();
 		relayout();
 	}
 	const s = e.ruler ?? p;
@@ -346,7 +379,67 @@ window.addEventListener("keydown", (e) => {
 // --- zoom buttons, start --------------------------------------------------------------
 $("#zoom-in").addEventListener("click", () => timeline.zoom(1.5));
 $("#zoom-out").addEventListener("click", () => timeline.zoom(1 / 1.5));
-$("#zoom-all").addEventListener("click", () => timeline.show(-3000, new Date().getFullYear() + 10));
+$("#zoom-all").addEventListener("click", () => timeline.show(range[0], range[1] + (fullRange() ? 10 : 0)));
+$("#page-up").addEventListener("click", () => timeline.page(-1));
+$("#page-down").addEventListener("click", () => timeline.page(1));
+
+// --- detail, "with rulers", time range -------------------------------------------------
+const detailButtons = [...document.querySelectorAll<HTMLButtonElement>("#detail button")];
+for (const b of detailButtons)
+	b.addEventListener("click", () => {
+		detail = Number(b.dataset.min);
+		syncControls();
+		relayout();
+	});
+const rulersBox = $<HTMLInputElement>("#with-rulers");
+rulersBox.addEventListener("change", () => {
+	withRulers = rulersBox.checked;
+	relayout();
+});
+
+// the slider is quadratic, so recent centuries get more of it than the BC millennia
+const lo = $<HTMLInputElement>("#range-lo");
+const hi = $<HTMLInputElement>("#range-hi");
+const STEPS = 1000;
+const toYear = (t: number) => {
+	if (t <= 0) return FIRST_YEAR;
+	if (t >= STEPS) return NOW_YEAR;
+	const y = NOW_YEAR - (NOW_YEAR - FIRST_YEAR) * (1 - t / STEPS) ** 2;
+	const snap = y < 0 ? 100 : y < 1500 ? 50 : 10;
+	return roundYear(y, snap);
+};
+const toStep = (y: number) => Math.round(STEPS * (1 - Math.sqrt(Math.max(0, NOW_YEAR - y) / (NOW_YEAR - FIRST_YEAR))));
+const rangeLabel = $("#range-label");
+let rangeTimer = 0;
+function onRange(e: Event) {
+	let [a, b] = [Number(lo.value), Number(hi.value)];
+	if (a > b - 10) e.target === lo ? (a = b - 10) : (b = a + 10); // keep the thumbs apart
+	lo.value = String(a);
+	hi.value = String(b);
+	range = [toYear(a), toYear(b)];
+	showRangeLabel();
+	clearTimeout(rangeTimer);
+	rangeTimer = window.setTimeout(relayout, 60);
+}
+lo.addEventListener("input", onRange);
+hi.addEventListener("input", onRange);
+$("#range-reset").addEventListener("click", () => {
+	range = [FIRST_YEAR, NOW_YEAR];
+	syncControls();
+	relayout();
+});
+function showRangeLabel() {
+	rangeLabel.textContent = `${formatYear(range[0])} – ${range[1] >= NOW_YEAR ? "today" : formatYear(range[1])}`;
+	$("#range-reset").hidden = fullRange();
+}
+function syncControls() {
+	for (const b of detailButtons) b.classList.toggle("on", Number(b.dataset.min) === detail);
+	rulersBox.checked = withRulers;
+	lo.value = String(toStep(range[0]));
+	hi.value = String(toStep(range[1]));
+	showRangeLabel();
+}
+syncControls();
 
 buildFilters();
 relayout();

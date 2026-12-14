@@ -106,6 +106,11 @@ export class Timeline {
 		this.clampView();
 	}
 
+	/** scrolls the lanes one screen up (-1) or down (1), keeping a lane of overlap */
+	page(dir: number) {
+		this.pan(0, dir * Math.max(LANE, this.h - AXIS - this.plotTop - LANE));
+	}
+
 	pan(dx: number, dy: number) {
 		this.x0 -= dx / this.ppy;
 		this.scrollY += dy;
@@ -541,6 +546,8 @@ export class Timeline {
 			else if (e.key === "ArrowRight") this.pan(-this.w / 8, 0);
 			else if (e.key === "ArrowUp") this.pan(0, -LANE * 3);
 			else if (e.key === "ArrowDown") this.pan(0, LANE * 3);
+			else if (e.key === "PageUp") this.page(-1);
+			else if (e.key === "PageDown") this.page(1);
 			else return;
 			e.preventDefault();
 		});

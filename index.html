@@ -17,6 +17,20 @@
 			</div>
 			<h2>regions</h2>
 			<div id="filters"></div>
+			<section id="detail">
+				<h2>detail</h2>
+				<div class="seg">
+					<button data-min="50" title="polities with articles in 50+ Wikipedia languages">major</button>
+					<button data-min="30" title="30+ languages">more</button>
+					<button data-min="10" title="10+ languages">all</button>
+				</div>
+				<label><input type="checkbox" id="with-rulers" /> <span>with rulers only</span></label>
+				<h2>time <span id="range-label"></span> <button id="range-reset" title="whole time" hidden>×</button></h2>
+				<div class="range">
+					<input type="range" id="range-lo" min="0" max="1000" step="1" aria-label="from" />
+					<input type="range" id="range-hi" min="0" max="1000" step="1" aria-label="to" />
+				</div>
+			</section>
 			<footer>
 				<p><kbd>ctrl</kbd>+scroll, <kbd>+</kbd> <kbd>-</kbd> zoom · drag, <kbd>shift</kbd>+scroll pan · click a bar for details, empty space for the year · <kbd>shift</kbd>+click pins a lineage</p>
 				<p>data from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">wikidata</a> (cc0)</p>
@@ -29,9 +43,11 @@
 				<div id="panel-body"></div>
 			</aside>
 			<div id="zoom">
-				<button id="zoom-all" title="whole timeline">⇔</button>
+				<button id="page-up" title="page up (PgUp)">⇈</button>
+				<button id="page-down" title="page down (PgDn)">⇊</button>
 				<button id="zoom-out" title="zoom out (-)">−</button>
 				<button id="zoom-in" title="zoom in (+)">+</button>
+				<button id="zoom-all" title="whole time range">⇔</button>
 			</div>
 		</main>
 		<div id="tip" hidden></div>

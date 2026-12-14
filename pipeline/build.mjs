@@ -8,7 +8,7 @@ const arg = (name, dflt) => {
 	const i = process.argv.indexOf(`--${name}`);
 	return i > 0 ? process.argv[i + 1] : dflt;
 };
-const MIN_IMPORTANCE = Number(arg("min-importance", 50));
+const MIN_IMPORTANCE = Number(arg("min-importance", 10)); // the app filters further ("detail": 50 / 30 / 10)
 const RULER_SLACK = 25; // years a ruler's term may stick out of its polity's span (fuzzy dates)
 
 const root = new URL("../", import.meta.url);

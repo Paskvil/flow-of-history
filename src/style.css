@@ -160,8 +160,29 @@ button:focus-visible {
 	position: absolute;
 	right: 1rem;
 	bottom: calc(28px + 1rem);
-	display: flex;
+	display: grid;
+	grid-template-columns: repeat(3, 2rem);
 	gap: 0.25rem;
+}
+
+#page-up {
+	grid-area: 1 / 3;
+}
+
+#page-down {
+	grid-area: 2 / 3;
+}
+
+#zoom-out {
+	grid-area: 3 / 1;
+}
+
+#zoom-in {
+	grid-area: 3 / 2;
+}
+
+#zoom-all {
+	grid-area: 3 / 3;
 }
 
 #panel:not([hidden]) + #zoom {
@@ -398,4 +419,109 @@ button:focus-visible {
 #panel .reigns li.current a {
 	color: var(--text-strong);
 	text-decoration: none;
+}
+
+/* detail, with rulers, time range */
+
+#detail {
+	padding: 0 0 0.75rem;
+}
+
+#detail h2 {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+}
+
+#range-label {
+	color: var(--text-strong);
+}
+
+#range-reset {
+	margin-left: auto;
+	background: none;
+	border: none;
+	padding: 0 0.25rem;
+}
+
+.seg {
+	display: flex;
+	margin: 0 1rem 0.5rem;
+}
+
+.seg button {
+	flex: 1;
+	padding: 0.25rem 0;
+	font: 0.75rem var(--sans);
+}
+
+.seg button + button {
+	border-left: none;
+}
+
+.seg button.on {
+	color: var(--prussian-deep);
+	background: var(--gold);
+	border-color: var(--gold);
+}
+
+#detail > label {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	margin: 0 1rem 0.75rem;
+	font-size: 0.8125rem;
+	cursor: pointer;
+}
+
+#detail input[type="checkbox"] {
+	accent-color: var(--gold);
+	margin: 0;
+}
+
+/* two range inputs on one track: only the thumbs take the pointer */
+.range {
+	position: relative;
+	height: 1.25rem;
+	margin: 0.25rem 1rem 0;
+}
+
+.range::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	right: 0;
+	top: 50%;
+	height: 1px;
+	background: var(--rule);
+}
+
+.range input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	margin: 0;
+	background: none;
+	pointer-events: none;
+	appearance: none;
+}
+
+.range input::-webkit-slider-thumb {
+	appearance: none;
+	width: 0.75rem;
+	height: 0.75rem;
+	background: var(--gold);
+	border: none;
+	pointer-events: auto;
+	cursor: ew-resize;
+}
+
+.range input::-moz-range-thumb {
+	width: 0.75rem;
+	height: 0.75rem;
+	background: var(--gold);
+	border: none;
+	border-radius: 0;
+	pointer-events: auto;
+	cursor: ew-resize;
 }
