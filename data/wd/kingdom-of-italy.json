@@ -82,6 +82,7 @@
 			"wd": "Q332626",
 			"name": "Francesco Crispi",
 			"wiki": "Francesco_Crispi",
+			"importance": 47,
 			"office": "Q14554538",
 			"from": "1876-11-26",
 			"to": "1877-12-26"
@@ -90,6 +91,7 @@
 			"wd": "Q3560902",
 			"name": "Nicolò Gallo",
 			"wiki": "Nicolò_Gallo",
+			"importance": 6,
 			"office": "Q14554538",
 			"from": "1900-06-16",
 			"to": "1900-06-24"
@@ -98,6 +100,7 @@
 			"wd": "Q1245",
 			"name": "Enrico de Nicola",
 			"wiki": "Enrico_De_Nicola",
+			"importance": 61,
 			"office": "Q14554538",
 			"from": "1920-06-26",
 			"to": "1924-01-25"
@@ -106,112 +109,131 @@
 			"wd": "Q3605743",
 			"name": "Adriano Mari",
 			"wiki": "Adriano_Mari",
+			"importance": 5,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q2719599",
 			"name": "Alfredo Rocco",
 			"wiki": "Alfredo_Rocco",
+			"importance": 13,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q654664",
 			"name": "Antonio Casertano",
 			"wiki": "Antonio_Casertano",
+			"importance": 6,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q284294",
 			"name": "Benedetto Cairoli",
 			"wiki": "Benedetto_Cairoli",
+			"importance": 31,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q615685",
 			"name": "Costanzo Ciano",
 			"wiki": "Costanzo_Ciano",
+			"importance": 12,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3713023",
 			"name": "Domenico Farini",
 			"wiki": "Domenico_Farini",
+			"importance": 7,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3766620",
 			"name": "Giovanni Battista Cassinis",
 			"wiki": "Giovanni_Battista_Cassinis",
+			"importance": 6,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q329190",
 			"name": "Giovanni Giuriati",
 			"wiki": "Giovanni_Giuriati",
+			"importance": 10,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q674128",
 			"name": "Giovanni Lanza",
 			"wiki": "Giovanni_Lanza",
+			"importance": 32,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3770120",
 			"name": "Giuseppe Biancheri",
 			"wiki": "Giuseppe_Biancheri",
+			"importance": 7,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3770337",
 			"name": "Giuseppe Colombo",
 			"wiki": "Giuseppe_Colombo_(engineer)",
+			"importance": 9,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3770902",
 			"name": "Giuseppe Marcora",
+			"importance": 4,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q552220",
 			"name": "Giuseppe Zanardelli",
 			"wiki": "Giuseppe_Zanardelli",
+			"importance": 38,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q3839487",
 			"name": "Luigi Chinaglia",
+			"importance": 3,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q2246942",
 			"name": "Michele Coppino",
 			"wiki": "Michele_Coppino",
+			"importance": 8,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q1054296",
 			"name": "Sebastiano Tecchio",
 			"wiki": "Sebastiano_Tecchio",
+			"importance": 7,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q563023",
 			"name": "Tommaso Villa",
 			"wiki": "Tommaso_Villa",
+			"importance": 9,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q449387",
 			"name": "Urbano Rattazzi",
 			"wiki": "Urbano_Rattazzi",
+			"importance": 40,
 			"office": "Q14554538"
 		},
 		{
 			"wd": "Q297793",
 			"name": "Vittorio Emanuele Orlando",
 			"wiki": "Vittorio_Emanuele_Orlando",
+			"importance": 58,
 			"office": "Q14554538"
 		}
 	]

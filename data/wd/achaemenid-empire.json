@@ -72,6 +72,7 @@
 			"wd": "Q8423",
 			"name": "Cyrus the Great",
 			"wiki": "Cyrus_the_Great",
+			"importance": 154,
 			"office": "Q938153",
 			"from": "-558",
 			"to": "-529"
@@ -80,6 +81,7 @@
 			"wd": "Q182483",
 			"name": "Cambyses II",
 			"wiki": "Cambyses_II",
+			"importance": 69,
 			"office": "Q938153",
 			"from": "-529",
 			"to": "-521"
@@ -88,6 +90,7 @@
 			"wd": "Q242267",
 			"name": "Bardiya",
 			"wiki": "Bardiya",
+			"importance": 45,
 			"office": "Q938153",
 			"from": "-521",
 			"to": "-521-09-23"
@@ -96,6 +99,7 @@
 			"wd": "Q44387",
 			"name": "Darius I",
 			"wiki": "Darius_the_Great",
+			"importance": 113,
 			"office": "Q938153",
 			"from": "-521-09-23",
 			"to": "-485-09-26"
@@ -104,6 +108,7 @@
 			"wd": "Q129165",
 			"name": "Xerxes I",
 			"wiki": "Xerxes_I",
+			"importance": 94,
 			"office": "Q938153",
 			"from": "-485-10",
 			"to": "-464-08"
@@ -112,6 +117,7 @@
 			"wd": "Q298631",
 			"name": "Sogdianus",
 			"wiki": "Sogdianus",
+			"importance": 45,
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-422"
@@ -120,6 +126,7 @@
 			"wd": "Q272043",
 			"name": "Xerxes II",
 			"wiki": "Xerxes_II",
+			"importance": 49,
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-423"
@@ -128,6 +135,7 @@
 			"wd": "Q202236",
 			"name": "Darius II",
 			"wiki": "Darius_II",
+			"importance": 58,
 			"office": "Q938153",
 			"from": "-422"
 		},
@@ -135,6 +143,7 @@
 			"wd": "Q260783",
 			"name": "Arses",
 			"wiki": "Arses_of_Persia",
+			"importance": 51,
 			"office": "Q938153",
 			"from": "-337",
 			"to": "-335"
@@ -143,6 +152,7 @@
 			"wd": "Q102865",
 			"name": "Darius III",
 			"wiki": "Darius_III",
+			"importance": 79,
 			"office": "Q938153",
 			"from": "-335",
 			"to": "-329"
@@ -151,6 +161,7 @@
 			"wd": "Q467466",
 			"name": "Musa of Parthia",
 			"wiki": "Musa_of_Parthia",
+			"importance": 38,
 			"office": "Q938153",
 			"from": "-1",
 			"to": "4"
@@ -159,6 +170,7 @@
 			"wd": "Q1397542",
 			"name": "Gondophares",
 			"wiki": "Gondophares",
+			"importance": 26,
 			"office": "Q938153",
 			"from": "19",
 			"to": "49"
@@ -167,6 +179,7 @@
 			"wd": "Q244071",
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
+			"importance": 44,
 			"office": "Q938153",
 			"from": "488",
 			"to": "496"
@@ -175,6 +188,7 @@
 			"wd": "Q244071",
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
+			"importance": 44,
 			"office": "Q938153",
 			"from": "498",
 			"to": "531"
@@ -183,18 +197,21 @@
 			"wd": "Q189689",
 			"name": "Artaxerxes I",
 			"wiki": "Artaxerxes_I",
+			"importance": 72,
 			"office": "Q938153"
 		},
 		{
 			"wd": "Q188472",
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
+			"importance": 59,
 			"office": "Q938153"
 		},
 		{
 			"wd": "Q192867",
 			"name": "Artaxerxes III",
 			"wiki": "Artaxerxes_III",
+			"importance": 61,
 			"office": "Q938153",
 			"to": "-337"
 		},
@@ -202,12 +219,14 @@
 			"wd": "Q311283",
 			"name": "Bahram Chobin",
 			"wiki": "Bahram_Chobin",
+			"importance": 43,
 			"office": "Q938153"
 		},
 		{
 			"wd": "Q557609",
 			"name": "Gaumata",
 			"wiki": "Gaumata",
+			"importance": 25,
 			"office": "Q938153"
 		}
 	]

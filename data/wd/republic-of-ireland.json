@@ -32,6 +32,7 @@
 			"wd": "Q237951",
 			"name": "Douglas Hyde",
 			"wiki": "Douglas_Hyde",
+			"importance": 54,
 			"office": "Q213702",
 			"from": "1938-06-25",
 			"to": "1945-06-24"
@@ -40,6 +41,7 @@
 			"wd": "Q327203",
 			"name": "Seán T. O'Kelly",
 			"wiki": "Seán_T._O'Kelly",
+			"importance": 35,
 			"office": "Q213702",
 			"from": "1945-06-25",
 			"to": "1959-06-24"
@@ -48,6 +50,7 @@
 			"wd": "Q173347",
 			"name": "Éamon de Valera",
 			"wiki": "Éamon_de_Valera",
+			"importance": 76,
 			"office": "Q213702",
 			"from": "1959-06-25",
 			"to": "1973-06-24"
@@ -56,6 +59,7 @@
 			"wd": "Q356450",
 			"name": "Erskine Hamilton Childers",
 			"wiki": "Erskine_Hamilton_Childers",
+			"importance": 38,
 			"office": "Q213702",
 			"from": "1973-06-25",
 			"to": "1974-11-17"
@@ -64,6 +68,7 @@
 			"wd": "Q380894",
 			"name": "Cearbhall Ó Dálaigh",
 			"wiki": "Cearbhall_Ó_Dálaigh",
+			"importance": 35,
 			"office": "Q213702",
 			"from": "1974-12-19",
 			"to": "1976-10-22"
@@ -72,6 +77,7 @@
 			"wd": "Q310994",
 			"name": "Patrick Hillery",
 			"wiki": "Patrick_Hillery",
+			"importance": 38,
 			"office": "Q213702",
 			"from": "1976-12-03",
 			"to": "1990-12-02"
@@ -80,6 +86,7 @@
 			"wd": "Q188214",
 			"name": "Mary Robinson",
 			"wiki": "Mary_Robinson",
+			"importance": 81,
 			"office": "Q213702",
 			"from": "1990-12-03",
 			"to": "1997-09-12"
@@ -88,6 +95,7 @@
 			"wd": "Q174662",
 			"name": "Mary McAleese",
 			"wiki": "Mary_McAleese",
+			"importance": 70,
 			"office": "Q213702",
 			"from": "1997-11-11",
 			"to": "2011-11-10"
@@ -96,6 +104,7 @@
 			"wd": "Q57276",
 			"name": "Michael D. Higgins",
 			"wiki": "Michael_D._Higgins",
+			"importance": 85,
 			"office": "Q213702",
 			"from": "2011-11-11",
 			"to": "2025-11-10"
@@ -104,6 +113,7 @@
 			"wd": "Q5052598",
 			"name": "Catherine Connolly",
 			"wiki": "Catherine_Connolly",
+			"importance": 50,
 			"office": "Q213702",
 			"from": "2025-11-11"
 		}

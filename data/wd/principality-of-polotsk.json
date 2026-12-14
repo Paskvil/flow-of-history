@@ -22,6 +22,7 @@
 			"wd": "Q2357762",
 			"name": "Izyaslav of Polotsk",
 			"wiki": "Iziaslav_of_Polotsk",
+			"importance": 18,
 			"office": "Q2498120",
 			"from": "988",
 			"to": "1001"
@@ -29,6 +30,7 @@
 		{
 			"wd": "Q2625711",
 			"name": "Vseslav Izyaslavich",
+			"importance": 8,
 			"office": "Q2498120",
 			"from": "1001",
 			"to": "1003"
@@ -37,6 +39,7 @@
 			"wd": "Q2498455",
 			"name": "Bryachislav of Polotsk",
 			"wiki": "Bryachislav_of_Polotsk",
+			"importance": 17,
 			"office": "Q2498120",
 			"from": "1003",
 			"to": "1044"
@@ -45,6 +48,7 @@
 			"wd": "Q2594607",
 			"name": "Rogvolod Vseslavich",
 			"wiki": "Rogvolod_Vseslavich",
+			"importance": 12,
 			"office": "Q2498120",
 			"from": "1101",
 			"to": "1128"
@@ -52,6 +56,7 @@
 		{
 			"wd": "Q2502306",
 			"name": "Vasilko Sviatoslavich",
+			"importance": 8,
 			"office": "Q2498120",
 			"from": "1132",
 			"to": "1144"
@@ -59,6 +64,7 @@
 		{
 			"wd": "Q2502278",
 			"name": "Ragnvald III Borisovich",
+			"importance": 10,
 			"office": "Q2498120",
 			"from": "1144",
 			"to": "1151"
@@ -67,6 +73,7 @@
 			"wd": "Q2472196",
 			"name": "Rostislav Glebovich",
 			"wiki": "Rostislav_Glebovich",
+			"importance": 11,
 			"office": "Q2498120",
 			"from": "1151",
 			"to": "1159"
@@ -74,6 +81,7 @@
 		{
 			"wd": "Q2502278",
 			"name": "Ragnvald III Borisovich",
+			"importance": 10,
 			"office": "Q2498120",
 			"from": "1158",
 			"to": "1162"
@@ -82,6 +90,7 @@
 			"wd": "Q2577157",
 			"name": "Tautvilas",
 			"wiki": "Tautvilas",
+			"importance": 13,
 			"office": "Q2498120",
 			"from": "1262",
 			"to": "1263"
@@ -89,6 +98,7 @@
 		{
 			"wd": "Q11138464",
 			"name": "Q11138464",
+			"importance": 2,
 			"office": "Q2498120",
 			"from": "1265"
 		},
@@ -96,73 +106,86 @@
 			"wd": "Q2494481",
 			"name": "Andrei of Polotsk",
 			"wiki": "Andrei_of_Polotsk",
+			"importance": 14,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2512380",
 			"name": "Barys Davydavich",
+			"importance": 6,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2625725",
 			"name": "David Vseslavich of Polotsk",
+			"importance": 10,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q269085",
 			"name": "Iziaslav II of Kiev",
 			"wiki": "Iziaslav_II_of_Kiev",
+			"importance": 29,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q1050358",
 			"name": "Lengvenis",
 			"wiki": "Lengvenis",
+			"importance": 16,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2394287",
 			"name": "Q2394287",
+			"importance": 10,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2498541",
 			"name": "Rogvolod",
 			"wiki": "Rogvolod",
+			"importance": 22,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q992978",
 			"name": "Skirgaila",
 			"wiki": "Skirgaila",
+			"importance": 25,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q143099",
 			"name": "Sviatopolk II of Kiev",
 			"wiki": "Sviatopolk_II_of_Kiev",
+			"importance": 35,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q15615597",
 			"name": "Svyatopolk Mstislavich",
+			"importance": 6,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2632610",
 			"name": "Volodar Glebovich",
 			"wiki": "Volodar_Glebovich,_Prince_of_Minsk",
+			"importance": 14,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q497915",
 			"name": "Vseslav of Polotsk",
 			"wiki": "Vseslav_of_Polotsk",
+			"importance": 28,
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2512396",
 			"name": "Vseslav Vasilkovich",
+			"importance": 8,
 			"office": "Q2498120"
 		}
 	]

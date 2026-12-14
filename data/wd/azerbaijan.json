@@ -32,6 +32,7 @@
 			"wd": "Q355850",
 			"name": "Ayaz Mutallibov",
 			"wiki": "Ayaz_Mutallibov",
+			"importance": 49,
 			"office": "Q205602",
 			"from": "1991-02-05",
 			"to": "1992-03-06"
@@ -40,6 +41,7 @@
 			"wd": "Q1189565",
 			"name": "Yaqub Mammadov",
 			"wiki": "Yagub_Mammadov_(politician)",
+			"importance": 18,
 			"office": "Q205602",
 			"from": "1992-03-06",
 			"to": "1992-05-14"
@@ -48,6 +50,7 @@
 			"wd": "Q355850",
 			"name": "Ayaz Mutallibov",
 			"wiki": "Ayaz_Mutallibov",
+			"importance": 49,
 			"office": "Q205602",
 			"from": "1992-05-14",
 			"to": "1992-05-18"
@@ -56,6 +59,7 @@
 			"wd": "Q344034",
 			"name": "Isa Gambar",
 			"wiki": "Isa_Gambar",
+			"importance": 24,
 			"office": "Q205602",
 			"from": "1992-05-18",
 			"to": "1992-06-17"
@@ -64,6 +68,7 @@
 			"wd": "Q319912",
 			"name": "Abulfaz Elchibey",
 			"wiki": "Abulfaz_Elchibey",
+			"importance": 49,
 			"office": "Q205602",
 			"from": "1992-06-16",
 			"to": "1993-09-01"
@@ -72,6 +77,7 @@
 			"wd": "Q157451",
 			"name": "Heydar Aliyev",
 			"wiki": "Heydar_Aliyev",
+			"importance": 92,
 			"office": "Q205602",
 			"from": "1993-06-24",
 			"to": "1993-10-03"
@@ -80,6 +86,7 @@
 			"wd": "Q157451",
 			"name": "Heydar Aliyev",
 			"wiki": "Heydar_Aliyev",
+			"importance": 92,
 			"office": "Q205602",
 			"from": "1993-10-03",
 			"to": "2003-12-12"
@@ -88,6 +95,7 @@
 			"wd": "Q57371",
 			"name": "Ilham Aliyev",
 			"wiki": "Ilham_Aliyev",
+			"importance": 130,
 			"office": "Q205602",
 			"from": "2003-10-31"
 		}

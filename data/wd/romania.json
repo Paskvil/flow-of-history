@@ -32,6 +32,7 @@
 			"wd": "Q80504",
 			"name": "Nicolae Ceaușescu",
 			"wiki": "Nicolae_Ceaușescu",
+			"importance": 119,
 			"office": "Q839139",
 			"from": "1974-03-28",
 			"to": "1989-12-22"
@@ -40,6 +41,7 @@
 			"wd": "Q189575",
 			"name": "Ion Iliescu",
 			"wiki": "Ion_Iliescu",
+			"importance": 71,
 			"office": "Q839139",
 			"from": "1989-12-26",
 			"to": "1990-06-20"
@@ -48,6 +50,7 @@
 			"wd": "Q189575",
 			"name": "Ion Iliescu",
 			"wiki": "Ion_Iliescu",
+			"importance": 71,
 			"office": "Q839139",
 			"from": "1990-06-20",
 			"to": "1996-11-29"
@@ -56,6 +59,7 @@
 			"wd": "Q299152",
 			"name": "Emil Constantinescu",
 			"wiki": "Emil_Constantinescu",
+			"importance": 45,
 			"office": "Q839139",
 			"from": "1996-11-29",
 			"to": "2000-12-20"
@@ -64,6 +68,7 @@
 			"wd": "Q189575",
 			"name": "Ion Iliescu",
 			"wiki": "Ion_Iliescu",
+			"importance": 71,
 			"office": "Q839139",
 			"from": "2000-12-20",
 			"to": "2004-12-20"
@@ -72,6 +77,7 @@
 			"wd": "Q57279",
 			"name": "Traian Băsescu",
 			"wiki": "Traian_Băsescu",
+			"importance": 81,
 			"office": "Q839139",
 			"from": "2004-12-21",
 			"to": "2014-12-21"
@@ -80,6 +86,7 @@
 			"wd": "Q440970",
 			"name": "Crin Antonescu",
 			"wiki": "Crin_Antonescu",
+			"importance": 32,
 			"office": "Q839139",
 			"from": "2012-07-10",
 			"to": "2012-08-27"
@@ -88,6 +95,7 @@
 			"wd": "Q701484",
 			"name": "Klaus Iohannis",
 			"wiki": "Klaus_Iohannis",
+			"importance": 89,
 			"office": "Q839139",
 			"from": "2014-12-21",
 			"to": "2019-12-21"
@@ -96,6 +104,7 @@
 			"wd": "Q701484",
 			"name": "Klaus Iohannis",
 			"wiki": "Klaus_Iohannis",
+			"importance": 89,
 			"office": "Q839139",
 			"from": "2019-12-21",
 			"to": "2025-02-12"
@@ -104,6 +113,7 @@
 			"wd": "Q18538164",
 			"name": "Ilie Bolojan",
 			"wiki": "Ilie_Bolojan",
+			"importance": 41,
 			"office": "Q839139",
 			"from": "2025-02-12",
 			"to": "2025-05-26"
@@ -112,6 +122,7 @@
 			"wd": "Q11163124",
 			"name": "Nicușor Dan",
 			"wiki": "Nicușor_Dan",
+			"importance": 58,
 			"office": "Q839139",
 			"from": "2025-05-26"
 		},
@@ -119,6 +130,7 @@
 			"wd": "Q126671",
 			"name": "Nicolae Văcăroiu",
 			"wiki": "Nicolae_Văcăroiu",
+			"importance": 40,
 			"office": "Q839139"
 		}
 	]

@@ -32,6 +32,7 @@
 			"wd": "Q53436",
 			"name": "Bolesław I the Brave",
 			"wiki": "Bolesław_I_the_Brave",
+			"importance": 68,
 			"office": "Q3273712",
 			"from": "1025-04-18",
 			"to": "1025-06-17"
@@ -40,6 +41,7 @@
 			"wd": "Q28468",
 			"name": "Mieszko II",
 			"wiki": "Mieszko_II_Lambert",
+			"importance": 45,
 			"office": "Q3273712",
 			"from": "1025-12-25",
 			"to": "1031"
@@ -48,6 +50,7 @@
 			"wd": "Q53440",
 			"name": "Bolesław II the Generous",
 			"wiki": "Bolesław_II_the_Bold",
+			"importance": 39,
 			"office": "Q3273712",
 			"from": "1076-12-25",
 			"to": "1079"
@@ -56,6 +59,7 @@
 			"wd": "Q53445",
 			"name": "Henry I the Bearded",
 			"wiki": "Henry_the_Bearded",
+			"importance": 32,
 			"office": "Q3273712",
 			"from": "1201",
 			"to": "1238"
@@ -64,6 +68,7 @@
 			"wd": "Q54017",
 			"name": "Przemysł II",
 			"wiki": "Przemysł_II",
+			"importance": 42,
 			"office": "Q3273712",
 			"from": "1295-06-26",
 			"to": "1296-02-08"
@@ -72,6 +77,7 @@
 			"wd": "Q155581",
 			"name": "Wenceslaus II of Bohemia",
 			"wiki": "Wenceslaus_II_of_Bohemia",
+			"importance": 48,
 			"office": "Q3273712",
 			"from": "1300-08",
 			"to": "1305-06-21"
@@ -80,6 +86,7 @@
 			"wd": "Q54040",
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
+			"importance": 45,
 			"office": "Q3273712",
 			"from": "1305",
 			"to": "1306-08-04"
@@ -88,6 +95,7 @@
 			"wd": "Q275408",
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
+			"importance": 34,
 			"office": "Q3273712",
 			"from": "1306",
 			"to": "1306"
@@ -96,6 +104,7 @@
 			"wd": "Q168254",
 			"name": "Rudolf I of Bohemia",
 			"wiki": "Rudolf_I_of_Bohemia",
+			"importance": 37,
 			"office": "Q3273712",
 			"from": "1306",
 			"to": "1307-07-03"
@@ -104,6 +113,7 @@
 			"wd": "Q275408",
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
+			"importance": 34,
 			"office": "Q3273712",
 			"from": "1307-07-11",
 			"to": "1310-09-08"
@@ -112,6 +122,7 @@
 			"wd": "Q155167",
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
+			"importance": 52,
 			"office": "Q3273712",
 			"from": "1310",
 			"to": "1333"
@@ -120,6 +131,7 @@
 			"wd": "Q54048",
 			"name": "Władysław I the Elbow-high",
 			"wiki": "Władysław_I_Łokietek",
+			"importance": 50,
 			"office": "Q3273712",
 			"from": "1320-01-20",
 			"to": "1333-03-02"
@@ -128,6 +140,7 @@
 			"wd": "Q53457",
 			"name": "Casimir III the Great",
 			"wiki": "Casimir_III_the_Great",
+			"importance": 60,
 			"office": "Q3273712",
 			"from": "1333-04-25",
 			"to": "1370-11-05"
@@ -136,6 +149,7 @@
 			"wd": "Q53998",
 			"name": "Louis I of Hungary",
 			"wiki": "Louis_I_of_Hungary",
+			"importance": 58,
 			"office": "Q3273712",
 			"from": "1370-11-17",
 			"to": "1382-09-10"
@@ -144,6 +158,7 @@
 			"wd": "Q53449",
 			"name": "Jadwiga I of Poland",
 			"wiki": "Jadwiga_of_Poland",
+			"importance": 60,
 			"office": "Q3273712",
 			"from": "1384-10-16",
 			"to": "1399-07-17"
@@ -152,6 +167,7 @@
 			"wd": "Q54049",
 			"name": "Władysław II Jagiełło",
 			"wiki": "Władysław_II_Jagiełło",
+			"importance": 76,
 			"office": "Q3273712",
 			"from": "1386-03-04",
 			"to": "1434-06-01"
@@ -160,6 +176,7 @@
 			"wd": "Q54053",
 			"name": "Władysław III of Poland",
 			"wiki": "Władysław_III_of_Poland",
+			"importance": 52,
 			"office": "Q3273712",
 			"from": "1434-07-25",
 			"to": "1444-11-10"
@@ -168,6 +185,7 @@
 			"wd": "Q53459",
 			"name": "Casimir IV Jagiellon",
 			"wiki": "Casimir_IV_Jagiellon",
+			"importance": 51,
 			"office": "Q3273712",
 			"from": "1447-06-25",
 			"to": "1492-06-07"
@@ -176,6 +194,7 @@
 			"wd": "Q53451",
 			"name": "John I Albert",
 			"wiki": "John_I_Albert",
+			"importance": 42,
 			"office": "Q3273712",
 			"from": "1492-09-23",
 			"to": "1501-06-17"
@@ -184,6 +203,7 @@
 			"wd": "Q53450",
 			"name": "Alexander Jagiellon",
 			"wiki": "Alexander_Jagiellon",
+			"importance": 46,
 			"office": "Q3273712",
 			"from": "1501-12-12",
 			"to": "1506-08-19"
@@ -192,6 +212,7 @@
 			"wd": "Q54056",
 			"name": "Sigismund I the Old",
 			"wiki": "Sigismund_I_the_Old",
+			"importance": 52,
 			"office": "Q3273712",
 			"from": "1507-01-24",
 			"to": "1548-04-01"
@@ -200,6 +221,7 @@
 			"wd": "Q54058",
 			"name": "Sigismund II Augustus",
 			"wiki": "Sigismund_II_Augustus",
+			"importance": 55,
 			"office": "Q3273712",
 			"from": "1530-02-20",
 			"to": "1572-07-07"
@@ -208,6 +230,7 @@
 			"wd": "Q53448",
 			"name": "Henry III of France",
 			"wiki": "Henry_III_of_France",
+			"importance": 77,
 			"office": "Q3273712",
 			"from": "1573-05-11",
 			"to": "1574-06-18"
@@ -216,6 +239,7 @@
 			"wd": "Q233989",
 			"name": "Anna Jagiellon",
 			"wiki": "Anna_Jagiellon",
+			"importance": 45,
 			"office": "Q3273712",
 			"from": "1575-12-13",
 			"to": "1596-09-09"
@@ -224,6 +248,7 @@
 			"wd": "Q54030",
 			"name": "Stephen Báthory",
 			"wiki": "Stephen_Báthory",
+			"importance": 60,
 			"office": "Q3273712",
 			"from": "1576-05-01",
 			"to": "1586-12-12"
@@ -232,6 +257,7 @@
 			"wd": "Q52940",
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
+			"importance": 71,
 			"office": "Q3273712",
 			"from": "1587-08-19",
 			"to": "1632-04-19"
@@ -240,6 +266,7 @@
 			"wd": "Q54054",
 			"name": "Władysław IV Vasa",
 			"wiki": "Władysław_IV_Vasa",
+			"importance": 55,
 			"office": "Q3273712",
 			"from": "1632-11-08",
 			"to": "1648-05-20"
@@ -248,6 +275,7 @@
 			"wd": "Q53452",
 			"name": "John II Casimir Vasa",
 			"wiki": "John_II_Casimir_Vasa",
+			"importance": 53,
 			"office": "Q3273712",
 			"from": "1648-11-20",
 			"to": "1668-09-16"
@@ -256,6 +284,7 @@
 			"wd": "Q54041",
 			"name": "Michał Korybut Wiśniowiecki",
 			"wiki": "Michał_Korybut_Wiśniowiecki",
+			"importance": 45,
 			"office": "Q3273712",
 			"from": "1669-06-19",
 			"to": "1673-11-10"
@@ -264,6 +293,7 @@
 			"wd": "Q53454",
 			"name": "John III Sobieski",
 			"wiki": "John_III_Sobieski",
+			"importance": 85,
 			"office": "Q3273712",
 			"from": "1674-05-21",
 			"to": "1696-06-17"
@@ -272,6 +302,7 @@
 			"wd": "Q53437",
 			"name": "Augustus II the Strong",
 			"wiki": "Augustus_II_the_Strong",
+			"importance": 62,
 			"office": "Q3273712",
 			"from": "1697-09-15",
 			"to": "1706-09"
@@ -280,6 +311,7 @@
 			"wd": "Q54022",
 			"name": "Stanisław Leszczyński",
 			"wiki": "Stanisław_Leszczyński",
+			"importance": 58,
 			"office": "Q3273712",
 			"from": "1704-07-12",
 			"to": "1709-07-08"
@@ -288,6 +320,7 @@
 			"wd": "Q53437",
 			"name": "Augustus II the Strong",
 			"wiki": "Augustus_II_the_Strong",
+			"importance": 62,
 			"office": "Q3273712",
 			"from": "1709-10-20",
 			"to": "1733-02-01"
@@ -296,6 +329,7 @@
 			"wd": "Q54022",
 			"name": "Stanisław Leszczyński",
 			"wiki": "Stanisław_Leszczyński",
+			"importance": 58,
 			"office": "Q3273712",
 			"from": "1733-09-12",
 			"to": "1736-01-26"
@@ -304,6 +338,7 @@
 			"wd": "Q53438",
 			"name": "Augustus III of Poland",
 			"wiki": "Augustus_III_of_Poland",
+			"importance": 55,
 			"office": "Q3273712",
 			"from": "1733-10-05",
 			"to": "1763-10-05"
@@ -312,6 +347,7 @@
 			"wd": "Q54019",
 			"name": "Stanisław August Poniatowski",
 			"wiki": "Stanisław_August_Poniatowski",
+			"importance": 63,
 			"office": "Q3273712",
 			"from": "1764-09-07",
 			"to": "1795-11-25"
@@ -320,6 +356,7 @@
 			"wd": "Q40787",
 			"name": "Nicholas II of Russia",
 			"wiki": "Nicholas_II",
+			"importance": 137,
 			"office": "Q3273712",
 			"from": "1894-11-01",
 			"to": "1916-11-05"
@@ -328,90 +365,105 @@
 			"wd": "Q120180",
 			"name": "Alexander III of Russia",
 			"wiki": "Alexander_III_of_Russia",
+			"importance": 99,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q53442",
 			"name": "Bolesław IV the Curly",
 			"wiki": "Bolesław_IV_the_Curly",
+			"importance": 31,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q53443",
 			"name": "Bolesław V the Chaste",
 			"wiki": "Bolesław_V_the_Chaste",
+			"importance": 26,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q53456",
 			"name": "Casimir II the Just",
 			"wiki": "Casimir_II_the_Just",
+			"importance": 34,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q464674",
 			"name": "François Louis, Prince of Conti",
 			"wiki": "François_Louis,_Prince_of_Conti",
+			"importance": 24,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q2128810",
 			"name": "Helen of Znojmo",
 			"wiki": "Helena_of_Znojmo",
+			"importance": 16,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q53460",
 			"name": "Konrad I of Masovia",
 			"wiki": "Konrad_I_of_Masovia",
+			"importance": 34,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q53994",
 			"name": "Leszek II the Black",
 			"wiki": "Leszek_II_the_Black",
+			"importance": 28,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q263296",
 			"name": "Maria Dobroniega of Kiev",
 			"wiki": "Maria_Dobroniega_of_Kiev",
+			"importance": 22,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q547527",
 			"name": "Maria Karolina Sobieska",
 			"wiki": "Maria_Karolina_Sobieska",
+			"importance": 13,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q161831",
 			"name": "Siemomysl",
 			"wiki": "Siemomysł",
+			"importance": 30,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q367578",
 			"name": "Vladislaus II of Bohemia",
 			"wiki": "Vladislaus_II,_Duke_and_King_of_Bohemia",
+			"importance": 32,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q54046",
 			"name": "Władysław I Herman",
 			"wiki": "Władysław_I_Herman",
+			"importance": 37,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q54052",
 			"name": "Władysław III Spindleshanks",
 			"wiki": "Władysław_III_Spindleshanks",
+			"importance": 25,
 			"office": "Q3273712"
 		},
 		{
 			"wd": "Q167992",
 			"name": "Zbigniew of Poland",
 			"wiki": "Zbigniew_(duke_of_Poland)",
+			"importance": 27,
 			"office": "Q3273712"
 		}
 	]

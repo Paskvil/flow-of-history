@@ -28,6 +28,7 @@
 			"wd": "Q60699",
 			"name": "Zog I of Albania",
 			"wiki": "Zog_I",
+			"importance": 63,
 			"office": "Q1625960",
 			"from": "1925-02-01",
 			"to": "1928-09-01"
@@ -36,6 +37,7 @@
 			"wd": "Q560630",
 			"name": "Omer Nishani",
 			"wiki": "Omer_Nishani",
+			"importance": 25,
 			"office": "Q1625960",
 			"from": "1946-03-16",
 			"to": "1953-08-01"
@@ -44,6 +46,7 @@
 			"wd": "Q212666",
 			"name": "Haxhi Lleshi",
 			"wiki": "Haxhi_Lleshi",
+			"importance": 31,
 			"office": "Q1625960",
 			"from": "1953-08-01",
 			"to": "1982-11-22"
@@ -52,6 +55,7 @@
 			"wd": "Q156833",
 			"name": "Ramiz Alia",
 			"wiki": "Ramiz_Alia",
+			"importance": 55,
 			"office": "Q1625960",
 			"from": "1991-04-30",
 			"to": "1992-04-03"
@@ -60,6 +64,7 @@
 			"wd": "Q1722312",
 			"name": "Kastriot Islami",
 			"wiki": "Kastriot_Islami",
+			"importance": 17,
 			"office": "Q1625960",
 			"from": "1992-04-03",
 			"to": "1992-04-06"
@@ -68,6 +73,7 @@
 			"wd": "Q733779",
 			"name": "Pjetër Arbnori",
 			"wiki": "Pjetër_Arbnori",
+			"importance": 18,
 			"office": "Q1625960",
 			"from": "1992-04-06",
 			"to": "1992-04-09"
@@ -76,6 +82,7 @@
 			"wd": "Q57625",
 			"name": "Sali Berisha",
 			"wiki": "Sali_Berisha",
+			"importance": 73,
 			"office": "Q1625960",
 			"from": "1992-04-09",
 			"to": "1997-07-24"
@@ -84,6 +91,7 @@
 			"wd": "Q294250",
 			"name": "Rexhep Meidani",
 			"wiki": "Rexhep_Meidani",
+			"importance": 47,
 			"office": "Q1625960",
 			"from": "1997-07-24",
 			"to": "2002-07-24"
@@ -92,6 +100,7 @@
 			"wd": "Q3108905",
 			"name": "Skënder Gjinushi",
 			"wiki": "Skënder_Gjinushi",
+			"importance": 16,
 			"office": "Q1625960",
 			"from": "1997-07-24",
 			"to": "1997-07-24"
@@ -100,6 +109,7 @@
 			"wd": "Q190889",
 			"name": "Alfred Moisiu",
 			"wiki": "Alfred_Moisiu",
+			"importance": 53,
 			"office": "Q1625960",
 			"from": "2002-07-24",
 			"to": "2007-07-24"
@@ -108,6 +118,7 @@
 			"wd": "Q57300",
 			"name": "Bamir Topi",
 			"wiki": "Bamir_Topi",
+			"importance": 62,
 			"office": "Q1625960",
 			"from": "2007-07-24",
 			"to": "2012-07-24"
@@ -116,6 +127,7 @@
 			"wd": "Q57526",
 			"name": "Bujar Nishani",
 			"wiki": "Bujar_Nishani",
+			"importance": 67,
 			"office": "Q1625960",
 			"from": "2012-07-24",
 			"to": "2017-07-24"
@@ -124,6 +136,7 @@
 			"wd": "Q727132",
 			"name": "Ilir Meta",
 			"wiki": "Ilir_Meta",
+			"importance": 62,
 			"office": "Q1625960",
 			"from": "2017-07-24",
 			"to": "2022-07-24"
@@ -132,6 +145,7 @@
 			"wd": "Q107422711",
 			"name": "Bajram Begaj",
 			"wiki": "Bajram_Begaj",
+			"importance": 54,
 			"office": "Q1625960",
 			"from": "2022-07-24"
 		}

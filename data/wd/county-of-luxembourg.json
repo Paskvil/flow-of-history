@@ -37,6 +37,7 @@
 			"wd": "Q469856",
 			"name": "Siegfried of Luxembourg",
 			"wiki": "Siegfried,_Count_of_the_Ardennes",
+			"importance": 28,
 			"office": "Q95975116",
 			"from": "963",
 			"to": "998"
@@ -45,6 +46,7 @@
 			"wd": "Q328391",
 			"name": "Henry V, Duke of Bavaria",
 			"wiki": "Henry_V_of_Bavaria",
+			"importance": 30,
 			"office": "Q95975116",
 			"from": "998",
 			"to": "1026"
@@ -53,6 +55,7 @@
 			"wd": "Q543351",
 			"name": "Henry VII, Duke of Bavaria",
 			"wiki": "Henry_VII_of_Bavaria",
+			"importance": 26,
 			"office": "Q95975116",
 			"from": "1026",
 			"to": "1047"
@@ -61,6 +64,7 @@
 			"wd": "Q1351773",
 			"name": "Giselbert of Luxembourg",
 			"wiki": "Giselbert_of_Luxembourg",
+			"importance": 22,
 			"office": "Q95975116",
 			"from": "1047",
 			"to": "1057"
@@ -69,6 +73,7 @@
 			"wd": "Q749731",
 			"name": "Conrad I, Count of Luxembourg",
 			"wiki": "Conrad_I_of_Luxembourg",
+			"importance": 22,
 			"office": "Q95975116",
 			"from": "1057",
 			"to": "1086"
@@ -77,6 +82,7 @@
 			"wd": "Q1351934",
 			"name": "Henry III, Count of Luxembourg",
 			"wiki": "Henry_III_of_Luxembourg",
+			"importance": 16,
 			"office": "Q95975116",
 			"from": "1086",
 			"to": "1096"
@@ -85,6 +91,7 @@
 			"wd": "Q1247272",
 			"name": "William, Count of Luxembourg",
 			"wiki": "William,_Count_of_Luxembourg",
+			"importance": 18,
 			"office": "Q95975116",
 			"from": "1096",
 			"to": "1128"
@@ -93,6 +100,7 @@
 			"wd": "Q734068",
 			"name": "Conrad II, Count of Luxembourg",
 			"wiki": "Conrad_II_of_Luxembourg",
+			"importance": 19,
 			"office": "Q95975116",
 			"from": "1128",
 			"to": "1136"
@@ -101,6 +109,7 @@
 			"wd": "Q76907",
 			"name": "Henry IV, Count of Luxembourg",
 			"wiki": "Henry_the_Blind",
+			"importance": 23,
 			"office": "Q95975116",
 			"from": "1136",
 			"to": "1196"
@@ -109,6 +118,7 @@
 			"wd": "Q266160",
 			"name": "Countess Ermesinde II, Countess of Luxembourg",
 			"wiki": "Ermesinde,_Countess_of_Luxembourg",
+			"importance": 22,
 			"office": "Q95975116",
 			"from": "1197",
 			"to": "1247"
@@ -117,6 +127,7 @@
 			"wd": "Q72364",
 			"name": "Henry V, Count of Luxembourg",
 			"wiki": "Henry_V_of_Luxembourg",
+			"importance": 27,
 			"office": "Q95975116",
 			"from": "1247",
 			"to": "1281"
@@ -125,6 +136,7 @@
 			"wd": "Q83678",
 			"name": "Henry VI, Count of Luxembourg",
 			"wiki": "Henry_VI_of_Luxembourg",
+			"importance": 27,
 			"office": "Q95975116",
 			"from": "1281",
 			"to": "1288"
@@ -133,6 +145,7 @@
 			"wd": "Q152717",
 			"name": "Henry VII, Holy Roman Emperor",
 			"wiki": "Henry_VII,_Holy_Roman_Emperor",
+			"importance": 52,
 			"office": "Q95975116",
 			"from": "1288",
 			"to": "1313"
@@ -141,6 +154,7 @@
 			"wd": "Q155167",
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
+			"importance": 52,
 			"office": "Q95975116",
 			"from": "1313",
 			"to": "1346"
@@ -149,6 +163,7 @@
 			"wd": "Q155669",
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
+			"importance": 83,
 			"office": "Q95975116",
 			"from": "1346",
 			"to": "1353"
@@ -157,6 +172,7 @@
 			"wd": "Q154287",
 			"name": "William II of the Netherlands",
 			"wiki": "William_II_of_the_Netherlands",
+			"importance": 58,
 			"office": "Q113956811",
 			"from": "1840-10-07",
 			"to": "1849-03-17"
@@ -165,6 +181,7 @@
 			"wd": "Q57302",
 			"name": "Adolphe, Grand Duke of Luxembourg",
 			"wiki": "Adolphe,_Grand_Duke_of_Luxembourg",
+			"importance": 42,
 			"office": "Q113956811",
 			"from": "1890-11-23",
 			"to": "1905-11-17"
@@ -173,6 +190,7 @@
 			"wd": "Q158235",
 			"name": "William IV, Grand Duke of Luxembourg",
 			"wiki": "William_IV_of_Luxembourg",
+			"importance": 40,
 			"office": "Q113956811",
 			"from": "1905-11-17",
 			"to": "1912-02-25"
@@ -181,6 +199,7 @@
 			"wd": "Q159075",
 			"name": "Marie-Adélaïde, Grand Duchess of Luxembourg",
 			"wiki": "Marie-Adélaïde,_Grand_Duchess_of_Luxembourg",
+			"importance": 44,
 			"office": "Q113956811",
 			"from": "1912-02-25",
 			"to": "1919-01-14"
@@ -189,6 +208,7 @@
 			"wd": "Q155608",
 			"name": "Charlotte, Grand Duchess of Luxembourg",
 			"wiki": "Charlotte,_Grand_Duchess_of_Luxembourg",
+			"importance": 46,
 			"office": "Q113956811",
 			"from": "1919-01-14",
 			"to": "1964-11-12"
@@ -197,6 +217,7 @@
 			"wd": "Q15988",
 			"name": "Jean, Grand Duke of Luxembourg",
 			"wiki": "Jean,_Grand_Duke_of_Luxembourg",
+			"importance": 47,
 			"office": "Q113956811",
 			"from": "1964-11-12",
 			"to": "2000-10-07"
@@ -205,6 +226,7 @@
 			"wd": "Q16004",
 			"name": "Henri I, Grand Duke of Luxembourg",
 			"wiki": "Henri,_Grand_Duke_of_Luxembourg",
+			"importance": 76,
 			"office": "Q113956811",
 			"from": "2000-10-07",
 			"to": "2025-10-03"
@@ -213,6 +235,7 @@
 			"wd": "Q161319",
 			"name": "Guillaume V, Grand Duke of Luxembourg",
 			"wiki": "Guillaume_V_of_Luxembourg",
+			"importance": 56,
 			"office": "Q113956811",
 			"from": "2025-10-03"
 		},
@@ -220,6 +243,7 @@
 			"wd": "Q270234",
 			"name": "Duchess Anna I, Duchess of Luxembourg",
 			"wiki": "Anne_of_Austria,_Landgravine_of_Thuringia",
+			"importance": 24,
 			"office": "Q113956811"
 		}
 	]

@@ -36,6 +36,7 @@
 			"wd": "Q128906",
 			"name": "Hussein bin Ali",
 			"wiki": "Hussein,_King_of_Hejaz",
+			"importance": 48,
 			"office": "Q28548469",
 			"from": "1916-10",
 			"to": "1924-10-03"
@@ -44,6 +45,7 @@
 			"wd": "Q2304055",
 			"name": "Ali of Hejaz",
 			"wiki": "Ali_bin_Hussein,_King_of_Hejaz",
+			"importance": 29,
 			"office": "Q28548469",
 			"from": "1924-10-03",
 			"to": "1925-12-19"

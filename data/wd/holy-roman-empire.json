@@ -124,6 +124,7 @@
 			"wd": "Q3044",
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
+			"importance": 191,
 			"office": "Q181765",
 			"from": "800-12-29",
 			"to": "814-02-01"
@@ -132,6 +133,7 @@
 			"wd": "Q71231",
 			"name": "Charles the Bald",
 			"wiki": "Charles_the_Bald",
+			"importance": 86,
 			"office": "Q181765",
 			"from": "875",
 			"to": "877"
@@ -140,6 +142,7 @@
 			"wd": "Q309930",
 			"name": "Guy III of Spoleto",
 			"wiki": "Guy_III_of_Spoleto",
+			"importance": 46,
 			"office": "Q181765",
 			"from": "889-02-20",
 			"to": "894-11"
@@ -148,6 +151,7 @@
 			"wd": "Q354823",
 			"name": "Lambert II of Spoleto",
 			"wiki": "Lambert_of_Italy",
+			"importance": 47,
 			"office": "Q181765",
 			"from": "894-11",
 			"to": "898-10-19"
@@ -156,6 +160,7 @@
 			"wd": "Q310435",
 			"name": "Louis the Blind",
 			"wiki": "Louis_the_Blind",
+			"importance": 42,
 			"office": "Q181765",
 			"from": "901-02-27",
 			"to": "905-07-26"
@@ -164,6 +169,7 @@
 			"wd": "Q274606",
 			"name": "Berengar I of Italy",
 			"wiki": "Berengar_I_of_Italy",
+			"importance": 48,
 			"office": "Q181765",
 			"from": "915-12",
 			"to": "924-04-12"
@@ -172,6 +178,7 @@
 			"wd": "Q43915",
 			"name": "Otto I the Great",
 			"wiki": "Otto_the_Great",
+			"importance": 91,
 			"office": "Q181765",
 			"from": "962-02-07",
 			"to": "973-05-12"
@@ -180,6 +187,7 @@
 			"wd": "Q150512",
 			"name": "Otto II",
 			"wiki": "Otto_II,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q181765",
 			"from": "973-05-12",
 			"to": "983-12-12"
@@ -188,6 +196,7 @@
 			"wd": "Q151090",
 			"name": "Otto III",
 			"wiki": "Otto_III,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q181765",
 			"from": "996-05-26",
 			"to": "1002-01-29"
@@ -196,6 +205,7 @@
 			"wd": "Q103556",
 			"name": "Henry II, Holy Roman Emperor",
 			"wiki": "Henry_II,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q181765",
 			"from": "1014-02-20",
 			"to": "1024-07-19"
@@ -204,6 +214,7 @@
 			"wd": "Q152256",
 			"name": "Conrad II",
 			"wiki": "Conrad_II,_Holy_Roman_Emperor",
+			"importance": 54,
 			"office": "Q181765",
 			"from": "1027-04-01",
 			"to": "1039-06-10"
@@ -212,6 +223,7 @@
 			"wd": "Q153023",
 			"name": "Henry III",
 			"wiki": "Henry_III,_Holy_Roman_Emperor",
+			"importance": 59,
 			"office": "Q181765",
 			"from": "1046-12-31",
 			"to": "1056-10-11"
@@ -220,6 +232,7 @@
 			"wd": "Q60094",
 			"name": "Henry IV",
 			"wiki": "Henry_IV,_Holy_Roman_Emperor",
+			"importance": 72,
 			"office": "Q181765",
 			"from": "1084",
 			"to": "1106-01-07"
@@ -228,6 +241,7 @@
 			"wd": "Q151707",
 			"name": "Henry V",
 			"wiki": "Henry_V,_Holy_Roman_Emperor",
+			"importance": 55,
 			"office": "Q181765",
 			"from": "1111-04-20",
 			"to": "1125-05-30"
@@ -236,6 +250,7 @@
 			"wd": "Q77189",
 			"name": "Lothair III",
 			"wiki": "Lothair_III,_Holy_Roman_Emperor",
+			"importance": 49,
 			"office": "Q181765",
 			"from": "1133",
 			"to": "1137"
@@ -244,6 +259,7 @@
 			"wd": "Q79789",
 			"name": "Frederick Barbarossa",
 			"wiki": "Frederick_Barbarossa",
+			"importance": 101,
 			"office": "Q181765",
 			"from": "1155",
 			"to": "1190-06-10"
@@ -252,6 +268,7 @@
 			"wd": "Q150953",
 			"name": "Henry VI",
 			"wiki": "Henry_VI,_Holy_Roman_Emperor",
+			"importance": 58,
 			"office": "Q181765",
 			"from": "1191",
 			"to": "1197-10-05"
@@ -260,6 +277,7 @@
 			"wd": "Q151457",
 			"name": "Otto IV, Holy Roman Emperor",
 			"wiki": "Otto_IV,_Holy_Roman_Emperor",
+			"importance": 58,
 			"office": "Q181765",
 			"from": "1209",
 			"to": "1218"
@@ -268,6 +286,7 @@
 			"wd": "Q130221",
 			"name": "Frederick II, Holy Roman Emperor",
 			"wiki": "Frederick_II,_Holy_Roman_Emperor",
+			"importance": 93,
 			"office": "Q181765",
 			"from": "1220-11-29",
 			"to": "1250-12-20"
@@ -276,6 +295,7 @@
 			"wd": "Q152717",
 			"name": "Henry VII, Holy Roman Emperor",
 			"wiki": "Henry_VII,_Holy_Roman_Emperor",
+			"importance": 52,
 			"office": "Q181765",
 			"from": "1312-07-07",
 			"to": "1313-09-01"
@@ -284,6 +304,7 @@
 			"wd": "Q57161",
 			"name": "Louis IV of Bavaria",
 			"wiki": "Louis_IV,_Holy_Roman_Emperor",
+			"importance": 58,
 			"office": "Q181765",
 			"from": "1328",
 			"to": "1347"
@@ -292,6 +313,7 @@
 			"wd": "Q155669",
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
+			"importance": 83,
 			"office": "Q181765",
 			"from": "1355-01-14",
 			"to": "1378-12-07"
@@ -300,6 +322,7 @@
 			"wd": "Q57124",
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"importance": 73,
 			"office": "Q181765",
 			"from": "1433",
 			"to": "1437"
@@ -308,6 +331,7 @@
 			"wd": "Q150966",
 			"name": "Frederick III, Holy Roman Emperor",
 			"wiki": "Frederick_III,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q181765",
 			"from": "1452-03-28",
 			"to": "1493-08-28"
@@ -316,6 +340,7 @@
 			"wd": "Q150726",
 			"name": "Maximilian I",
 			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
+			"importance": 81,
 			"office": "Q181765",
 			"from": "1508-02-14",
 			"to": "1519-01-22"
@@ -324,6 +349,7 @@
 			"wd": "Q32500",
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"importance": 128,
 			"office": "Q181765",
 			"from": "1519",
 			"to": "1556-02-05"
@@ -332,6 +358,7 @@
 			"wd": "Q150611",
 			"name": "Ferdinand I, Holy Roman Emperor",
 			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
+			"importance": 78,
 			"office": "Q181765",
 			"from": "1556-08-27",
 			"to": "1564-07-25"
@@ -340,6 +367,7 @@
 			"wd": "Q150862",
 			"name": "Maximilian II, Holy Roman Emperor",
 			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q181765",
 			"from": "1564-07-25",
 			"to": "1576-10-12"
@@ -348,6 +376,7 @@
 			"wd": "Q150586",
 			"name": "Emperor Rudolf II",
 			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q181765",
 			"from": "1576-10-12",
 			"to": "1612-01-20"
@@ -356,6 +385,7 @@
 			"wd": "Q152157",
 			"name": "Matthias, Holy Roman Emperor",
 			"wiki": "Matthias,_Holy_Roman_Emperor",
+			"importance": 60,
 			"office": "Q181765",
 			"from": "1612-06-13",
 			"to": "1619-03-20"
@@ -364,6 +394,7 @@
 			"wd": "Q150599",
 			"name": "Ferdinand II, Holy Roman Emperor",
 			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q181765",
 			"from": "1619-08-28",
 			"to": "1637-02-15"
@@ -372,6 +403,7 @@
 			"wd": "Q150575",
 			"name": "Ferdinand III, Holy Roman Emperor",
 			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q181765",
 			"from": "1637-11-18",
 			"to": "1657-04-02"
@@ -380,6 +412,7 @@
 			"wd": "Q150494",
 			"name": "Leopold I, Holy Roman Emperor",
 			"wiki": "Leopold_I,_Holy_Roman_Emperor",
+			"importance": 73,
 			"office": "Q181765",
 			"from": "1658-07-18",
 			"to": "1705-05-05"
@@ -388,6 +421,7 @@
 			"wd": "Q152480",
 			"name": "Joseph I, Holy Roman Emperor",
 			"wiki": "Joseph_I,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q181765",
 			"from": "1705-05-05",
 			"to": "1711-04-17"
@@ -396,6 +430,7 @@
 			"wd": "Q150665",
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"importance": 80,
 			"office": "Q181765",
 			"from": "1711",
 			"to": "1740"
@@ -404,6 +439,7 @@
 			"wd": "Q76736",
 			"name": "Charles VII, Holy Roman Emperor",
 			"wiki": "Charles_VII,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q181765",
 			"from": "1742-01-24",
 			"to": "1745-01-20"
@@ -412,6 +448,7 @@
 			"wd": "Q151075",
 			"name": "Francis I, Holy Roman Emperor",
 			"wiki": "Francis_I,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q181765",
 			"from": "1745-10-04",
 			"to": "1765-08-18"
@@ -420,6 +457,7 @@
 			"wd": "Q76555",
 			"name": "Joseph II, Holy Roman Emperor",
 			"wiki": "Joseph_II",
+			"importance": 83,
 			"office": "Q181765",
 			"from": "1765",
 			"to": "1790"
@@ -428,6 +466,7 @@
 			"wd": "Q151321",
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q181765",
 			"from": "1790-10-06",
 			"to": "1792-03-01"
@@ -436,6 +475,7 @@
 			"wd": "Q130834",
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"importance": 90,
 			"office": "Q181765",
 			"from": "1792-07-05",
 			"to": "1806-08-06"

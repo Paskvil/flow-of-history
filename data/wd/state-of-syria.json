@@ -32,6 +32,7 @@
 			"wd": "Q3545202",
 			"name": "Subhi Bey Barakat",
 			"wiki": "Subhi_Bey_Barakat",
+			"importance": 22,
 			"office": "Q64841617",
 			"from": "1925-01-01",
 			"to": "1925-12-21"
@@ -40,6 +41,7 @@
 			"wd": "Q3085560",
 			"name": "François Pierre-Alype",
 			"wiki": "François_Pierre-Alype",
+			"importance": 11,
 			"office": "Q64841617",
 			"from": "1926-02-09",
 			"to": "1926-04-28"
@@ -48,6 +50,7 @@
 			"wd": "Q4312771",
 			"name": "Ahmad Nami",
 			"wiki": "Ahmad_Nami",
+			"importance": 17,
 			"office": "Q64841617",
 			"from": "1926-04-28",
 			"to": "1928-02-25"
@@ -56,6 +59,7 @@
 			"wd": "Q423124",
 			"name": "Taj al-Din al-Hasani",
 			"wiki": "Taj_al-Din_al-Hasani",
+			"importance": 14,
 			"office": "Q64841617",
 			"from": "1928",
 			"to": "1931"

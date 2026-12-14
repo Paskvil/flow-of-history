@@ -36,6 +36,7 @@
 			"wd": "Q318091",
 			"name": "Carlo Emanuele I, Duke of Savoy",
 			"wiki": "Charles_Emmanuel_I",
+			"importance": 43,
 			"office": "Q3715903",
 			"from": "1580-09-09",
 			"to": "1630-07-26"
@@ -44,6 +45,7 @@
 			"wd": "Q356145",
 			"name": "Victor Amadeus I of Savoy",
 			"wiki": "Victor_Amadeus_I",
+			"importance": 39,
 			"office": "Q3715903",
 			"from": "1630-07-26",
 			"to": "1637-10-07"
@@ -52,6 +54,7 @@
 			"wd": "Q355755",
 			"name": "Charles Emmanuel II of Savoy",
 			"wiki": "Charles_Emmanuel_II",
+			"importance": 38,
 			"office": "Q3715903",
 			"from": "1638-10-04",
 			"to": "1675-06-12"
@@ -60,6 +63,7 @@
 			"wd": "Q209579",
 			"name": "Victor Amadeus II of Savoy",
 			"wiki": "Victor_Amadeus_II",
+			"importance": 51,
 			"office": "Q3715903",
 			"from": "1675-06-12",
 			"to": "1730-09-03"
@@ -68,36 +72,42 @@
 			"wd": "Q373236",
 			"name": "Amadeus IX, Duke of Savoy",
 			"wiki": "Amadeus_IX_of_Savoy",
+			"importance": 33,
 			"office": "Q3715903"
 		},
 		{
 			"wd": "Q444189",
 			"name": "Carlo II, Duke of Savoy",
 			"wiki": "Charles_III_of_Savoy",
+			"importance": 34,
 			"office": "Q3715903"
 		},
 		{
 			"wd": "Q520508",
 			"name": "Charles II, Duke of Savoy",
 			"wiki": "Charles_II_of_Savoy",
+			"importance": 27,
 			"office": "Q3715903"
 		},
 		{
 			"wd": "Q472186",
 			"name": "Francis Hyacinth of Savoy",
 			"wiki": "Francis_Hyacinth,_Duke_of_Savoy",
+			"importance": 28,
 			"office": "Q3715903"
 		},
 		{
 			"wd": "Q2551159",
 			"name": "Françoise Madeleine d'Orléans",
 			"wiki": "Françoise_Madeleine_d'Orléans",
+			"importance": 20,
 			"office": "Q3715903"
 		},
 		{
 			"wd": "Q221263",
 			"name": "Philibert II, Duke of Savoy",
 			"wiki": "Philibert_II_of_Savoy",
+			"importance": 29,
 			"office": "Q3715903"
 		}
 	]

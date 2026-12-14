@@ -28,6 +28,7 @@
 			"wd": "Q332578",
 			"name": "Deioces",
 			"wiki": "Deioces",
+			"importance": 47,
 			"office": "Q21011242",
 			"from": "-699",
 			"to": "-677"
@@ -36,6 +37,7 @@
 			"wd": "Q1851846",
 			"name": "Medus",
 			"wiki": "Medus",
+			"importance": 18,
 			"office": "Q21011242"
 		}
 	]

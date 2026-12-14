@@ -36,6 +36,7 @@
 			"wd": "Q763220",
 			"name": "Berengar the Wise",
 			"wiki": "Berengar_the_Wise",
+			"importance": 16,
 			"office": "Q58002672",
 			"from": "816",
 			"to": "833"
@@ -44,6 +45,7 @@
 			"wd": "Q2040593",
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
+			"importance": 19,
 			"office": "Q58002672",
 			"from": "834",
 			"to": "844"
@@ -52,6 +54,7 @@
 			"wd": "Q1452693",
 			"name": "Fredelo, Count of Toulouse",
 			"wiki": "Fredelo",
+			"importance": 11,
 			"office": "Q58002672",
 			"from": "844",
 			"to": "852"
@@ -60,6 +63,7 @@
 			"wd": "Q2663389",
 			"name": "Raymond I, Count of Pallars and Ribagorza",
 			"wiki": "Raymond_I_of_Ribagorza",
+			"importance": 13,
 			"office": "Q58002672",
 			"from": "872",
 			"to": "920"
@@ -67,6 +71,7 @@
 		{
 			"wd": "Q2069285",
 			"name": "Bernardo I de Ribagorza",
+			"importance": 6,
 			"office": "Q58002672",
 			"from": "920",
 			"to": "955"
@@ -74,6 +79,7 @@
 		{
 			"wd": "Q4389784",
 			"name": "Ramon II of Ribagorza",
+			"importance": 7,
 			"office": "Q58002672",
 			"from": "955",
 			"to": "970"
@@ -81,6 +87,7 @@
 		{
 			"wd": "Q4475939",
 			"name": "Unifred, Count of Ribagorza",
+			"importance": 5,
 			"office": "Q58002672",
 			"from": "970",
 			"to": "979"
@@ -88,6 +95,7 @@
 		{
 			"wd": "Q8264047",
 			"name": "Arnold, Count of Ribagorza",
+			"importance": 3,
 			"office": "Q58002672",
 			"from": "979",
 			"to": "990"
@@ -95,6 +103,7 @@
 		{
 			"wd": "Q4203738",
 			"name": "Isarn, Count of Ribagorza",
+			"importance": 4,
 			"office": "Q58002672",
 			"from": "990",
 			"to": "1003"
@@ -103,6 +112,7 @@
 			"wd": "Q4459324",
 			"name": "Tota, Countess of Ribagorza",
 			"wiki": "Tota_of_Ribagorza",
+			"importance": 7,
 			"office": "Q58002672",
 			"from": "1003",
 			"to": "1011"
@@ -111,6 +121,7 @@
 			"wd": "Q2069278",
 			"name": "William Isarn",
 			"wiki": "William_Isarn",
+			"importance": 6,
 			"office": "Q58002672",
 			"from": "1011",
 			"to": "1017"
@@ -119,6 +130,7 @@
 			"wd": "Q296652",
 			"name": "Sancho III of Navarre",
 			"wiki": "Sancho_III_of_Pamplona",
+			"importance": 40,
 			"office": "Q58002672",
 			"from": "1018",
 			"to": "1035"
@@ -127,6 +139,7 @@
 			"wd": "Q2112429",
 			"name": "Gonzalo of Sobrarbe and Ribagorza",
 			"wiki": "Gonzalo_of_Sobrarbe_and_Ribagorza",
+			"importance": 11,
 			"office": "Q58002672",
 			"from": "1035",
 			"to": "1043"
@@ -135,6 +148,7 @@
 			"wd": "Q379792",
 			"name": "Ramiro I of Aragon",
 			"wiki": "Ramiro_I_of_Aragon",
+			"importance": 37,
 			"office": "Q58002672",
 			"from": "1043",
 			"to": "1063"
@@ -143,6 +157,7 @@
 			"wd": "Q344802",
 			"name": "Sancho Ramírez",
 			"wiki": "Sancho_Ramírez",
+			"importance": 40,
 			"office": "Q58002672",
 			"from": "1063",
 			"to": "1085"
@@ -151,6 +166,7 @@
 			"wd": "Q379748",
 			"name": "Peter I of Aragon and Pamplona",
 			"wiki": "Peter_I_of_Aragon_and_Pamplona",
+			"importance": 38,
 			"office": "Q58002672",
 			"from": "1085",
 			"to": "1104"
@@ -159,6 +175,7 @@
 			"wd": "Q81833",
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
+			"importance": 44,
 			"office": "Q58002672",
 			"from": "1104",
 			"to": "1134"
@@ -167,6 +184,7 @@
 			"wd": "Q316194",
 			"name": "Ramiro II of Aragon",
 			"wiki": "Ramiro_II_of_Aragon",
+			"importance": 39,
 			"office": "Q58002672",
 			"from": "1134-10-06",
 			"to": "1157"
@@ -175,6 +193,7 @@
 			"wd": "Q3903970",
 			"name": "Peter IV of Ribagorza",
 			"wiki": "Peter,_Count_of_Ribagorza",
+			"importance": 9,
 			"office": "Q58002672",
 			"from": "1322",
 			"to": "1381"
@@ -183,6 +202,7 @@
 			"wd": "Q436624",
 			"name": "Alfonso of Aragon the Elder",
 			"wiki": "Alfonso_I,_Duke_of_Gandia",
+			"importance": 12,
 			"office": "Q58002672",
 			"from": "1381",
 			"to": "1412"
@@ -191,6 +211,7 @@
 			"wd": "Q622584",
 			"name": "Alfonso of Aragon the Younger",
 			"wiki": "Alfonso_II,_Duke_of_Gandia",
+			"importance": 11,
 			"office": "Q58002672",
 			"from": "1412",
 			"to": "1425"
@@ -199,6 +220,7 @@
 			"wd": "Q312328",
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
+			"importance": 46,
 			"office": "Q58002672",
 			"from": "1425",
 			"to": "1458"
@@ -207,6 +229,7 @@
 			"wd": "Q12860",
 			"name": "Ferdinand II of Aragon",
 			"wiki": "Ferdinand_II_of_Aragon",
+			"importance": 90,
 			"office": "Q58002672",
 			"from": "1458",
 			"to": "1469"
@@ -215,6 +238,7 @@
 			"wd": "Q615618",
 			"name": "Alfonso de Aragón y Escobar",
 			"wiki": "Alfonso_de_Aragón_y_Escobar",
+			"importance": 11,
 			"office": "Q58002672",
 			"from": "1469",
 			"to": "1485"
@@ -222,6 +246,7 @@
 		{
 			"wd": "Q5953209",
 			"name": "Juan de Gurrea y Aragón",
+			"importance": 2,
 			"office": "Q58002672",
 			"from": "1565",
 			"to": "1573"
@@ -230,6 +255,7 @@
 			"wd": "Q645210",
 			"name": "Juan de Aragón y de Jonqueras, 2nd count of Ribagorza",
 			"wiki": "Juan_II_de_Ribagorza",
+			"importance": 11,
 			"office": "Q58002672"
 		}
 	]

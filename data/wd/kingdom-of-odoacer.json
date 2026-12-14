@@ -32,6 +32,7 @@
 			"wd": "Q103333",
 			"name": "Odoacer",
 			"wiki": "Odoacer",
+			"importance": 76,
 			"office": "Q271148",
 			"from": "476-09-05",
 			"to": "493-03-16"
@@ -40,6 +41,7 @@
 			"wd": "Q105105",
 			"name": "Theodoric the Great",
 			"wiki": "Theodoric_the_Great",
+			"importance": 86,
 			"office": "Q271148",
 			"from": "493-03-16",
 			"to": "526-09-01"
@@ -48,6 +50,7 @@
 			"wd": "Q110895",
 			"name": "Athalaric",
 			"wiki": "Athalaric",
+			"importance": 45,
 			"office": "Q271148",
 			"from": "526-09-01",
 			"to": "534-10-04"
@@ -56,6 +59,7 @@
 			"wd": "Q371670",
 			"name": "Amalasuntha",
 			"wiki": "Amalasuintha",
+			"importance": 53,
 			"office": "Q271148",
 			"from": "534",
 			"to": "535"
@@ -64,6 +68,7 @@
 			"wd": "Q312601",
 			"name": "Theodahad",
 			"wiki": "Theodahad",
+			"importance": 39,
 			"office": "Q271148",
 			"from": "534-10-04",
 			"to": "536"
@@ -72,6 +77,7 @@
 			"wd": "Q312607",
 			"name": "Vitiges",
 			"wiki": "Vitiges",
+			"importance": 39,
 			"office": "Q271148",
 			"from": "536",
 			"to": "540-05"
@@ -80,6 +86,7 @@
 			"wd": "Q312602",
 			"name": "Ildibad",
 			"wiki": "Ildibad",
+			"importance": 31,
 			"office": "Q271148",
 			"from": "540",
 			"to": "541-05"
@@ -88,6 +95,7 @@
 			"wd": "Q334806",
 			"name": "Eraric",
 			"wiki": "Eraric",
+			"importance": 31,
 			"office": "Q271148",
 			"from": "541-06",
 			"to": "541-11"
@@ -96,6 +104,7 @@
 			"wd": "Q310031",
 			"name": "Teia",
 			"wiki": "Teia",
+			"importance": 34,
 			"office": "Q271148",
 			"from": "552-07",
 			"to": "552-11-01"
@@ -104,6 +113,7 @@
 			"wd": "Q152877",
 			"name": "Alboin",
 			"wiki": "Alboin",
+			"importance": 40,
 			"office": "Q271148",
 			"from": "568",
 			"to": "572-06-30"
@@ -112,6 +122,7 @@
 			"wd": "Q274606",
 			"name": "Berengar I of Italy",
 			"wiki": "Berengar_I_of_Italy",
+			"importance": 48,
 			"office": "Q271148",
 			"from": "888-01",
 			"to": "924-04-12"
@@ -120,6 +131,7 @@
 			"wd": "Q154936",
 			"name": "Arnulf of Carinthia",
 			"wiki": "Arnulf_of_Carinthia",
+			"importance": 61,
 			"office": "Q271148",
 			"from": "897",
 			"to": "899"
@@ -128,6 +140,7 @@
 			"wd": "Q76802",
 			"name": "Adelaide of Italy",
 			"wiki": "Adelaide_of_Italy",
+			"importance": 44,
 			"office": "Q271148",
 			"from": "947"
 		},
@@ -135,6 +148,7 @@
 			"wd": "Q347480",
 			"name": "Adalbert of Italy",
 			"wiki": "Adalbert_of_Italy",
+			"importance": 25,
 			"office": "Q271148",
 			"from": "950",
 			"to": "961"
@@ -143,6 +157,7 @@
 			"wd": "Q43915",
 			"name": "Otto I the Great",
 			"wiki": "Otto_the_Great",
+			"importance": 91,
 			"office": "Q271148",
 			"from": "951"
 		},
@@ -150,6 +165,7 @@
 			"wd": "Q151090",
 			"name": "Otto III",
 			"wiki": "Otto_III,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q271148",
 			"from": "996-05-26",
 			"to": "1002-01-29"
@@ -158,6 +174,7 @@
 			"wd": "Q640130",
 			"name": "Arduin of Ivrea",
 			"wiki": "Arduin_of_Ivrea",
+			"importance": 23,
 			"office": "Q271148",
 			"from": "1002-02-21",
 			"to": "1014"
@@ -166,6 +183,7 @@
 			"wd": "Q103556",
 			"name": "Henry II, Holy Roman Emperor",
 			"wiki": "Henry_II,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q271148",
 			"from": "1004-05-21",
 			"to": "1024-07-19"
@@ -174,6 +192,7 @@
 			"wd": "Q151707",
 			"name": "Henry V",
 			"wiki": "Henry_V,_Holy_Roman_Emperor",
+			"importance": 55,
 			"office": "Q271148",
 			"from": "1098",
 			"to": "1125"
@@ -182,6 +201,7 @@
 			"wd": "Q150953",
 			"name": "Henry VI",
 			"wiki": "Henry_VI,_Holy_Roman_Emperor",
+			"importance": 58,
 			"office": "Q271148",
 			"from": "1186-01-28",
 			"to": "1197-10-05"
@@ -190,6 +210,7 @@
 			"wd": "Q150966",
 			"name": "Frederick III, Holy Roman Emperor",
 			"wiki": "Frederick_III,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q271148",
 			"from": "1452-03-25",
 			"to": "1493-08-28"
@@ -198,6 +219,7 @@
 			"wd": "Q517",
 			"name": "Napoleon",
 			"wiki": "Napoleon",
+			"importance": 289,
 			"office": "Q271148",
 			"from": "1805-03-17",
 			"to": "1814-04-11"
@@ -206,6 +228,7 @@
 			"wd": "Q168691",
 			"name": "Victor Emmanuel II of Italy",
 			"wiki": "Victor_Emmanuel_II",
+			"importance": 81,
 			"office": "Q271148",
 			"from": "1861-03-17",
 			"to": "1878-01-09"
@@ -214,6 +237,7 @@
 			"wd": "Q153688",
 			"name": "Umberto I of Italy",
 			"wiki": "Umberto_I_of_Italy",
+			"importance": 76,
 			"office": "Q271148",
 			"from": "1878-01-09",
 			"to": "1900-07-29"
@@ -222,6 +246,7 @@
 			"wd": "Q150642",
 			"name": "Victor Emmanuel III of Italy",
 			"wiki": "Victor_Emmanuel_III",
+			"importance": 77,
 			"office": "Q271148",
 			"from": "1900-07-29",
 			"to": "1946-05-09"
@@ -230,6 +255,7 @@
 			"wd": "Q187149",
 			"name": "Umberto II of Italy",
 			"wiki": "Umberto_II_of_Italy",
+			"importance": 72,
 			"office": "Q271148",
 			"from": "1946-05-09",
 			"to": "1946-06-18"
@@ -238,186 +264,217 @@
 			"wd": "Q333319",
 			"name": "Bernard of Italy",
 			"wiki": "Bernard_of_Italy",
+			"importance": 36,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q896536",
 			"name": "Braccio da Montone",
 			"wiki": "Braccio_da_Montone",
+			"importance": 15,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q704799",
 			"name": "Cangrande II della Scala",
 			"wiki": "Cangrande_II_della_Scala",
+			"importance": 12,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q2552618",
 			"name": "Carlo I Malatesta",
 			"wiki": "Carlo_I_Malatesta",
+			"importance": 11,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q80992",
 			"name": "Caterina Sforza",
 			"wiki": "Caterina_Sforza",
+			"importance": 41,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q321118",
 			"name": "Cesare II Gonzaga, Duke of Guastalla",
 			"wiki": "Cesare_II_Gonzaga",
+			"importance": 14,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q355755",
 			"name": "Charles Emmanuel II of Savoy",
 			"wiki": "Charles_Emmanuel_II",
+			"importance": 38,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q352200",
 			"name": "Charles II, Duke of Parma",
 			"wiki": "Charles_II_of_Parma",
+			"importance": 32,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q518907",
 			"name": "Costanzo I Sforza",
 			"wiki": "Costanzo_I_Sforza",
+			"importance": 9,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q328233",
 			"name": "Ferdinand Karl, Archduke of Austria-Este",
 			"wiki": "Ferdinand_Karl,_Archduke_of_Austria-Este",
+			"importance": 30,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q502919",
 			"name": "Francis IV of Modena",
 			"wiki": "Francis_IV_of_Modena",
+			"importance": 29,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q434061",
 			"name": "Francis V, Duke of Modena",
 			"wiki": "Francis_V_of_Modena",
+			"importance": 30,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1191538",
 			"name": "Galeazzo Malatesta",
 			"wiki": "Galeazzo_Malatesta",
+			"importance": 7,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q971546",
 			"name": "Galeotto Manfredi",
 			"wiki": "Galeotto_Manfredi",
+			"importance": 10,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q194996",
 			"name": "Giovanni II Bentivoglio",
 			"wiki": "Giovanni_II_Bentivoglio",
+			"importance": 17,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1379775",
 			"name": "Giovanni Sforza",
 			"wiki": "Giovanni_Sforza",
+			"importance": 22,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q60127",
 			"name": "Girolamo Riario",
 			"wiki": "Girolamo_Riario",
+			"importance": 23,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1528024",
 			"name": "Giulio Cesare Varano",
 			"wiki": "Giulio_Cesare_da_Varano",
+			"importance": 5,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1395927",
 			"name": "Guido II da Polenta",
 			"wiki": "Guido_II_da_Polenta",
+			"importance": 10,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q444290",
 			"name": "Louis of Parma, king of Etruria",
 			"wiki": "Louis_I_of_Etruria",
+			"importance": 31,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1738448",
 			"name": "Malatesta da Verucchio",
 			"wiki": "Malatesta_da_Verucchio",
+			"importance": 14,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1169529",
 			"name": "Malatesta Novello",
 			"wiki": "Malatesta_Novello",
+			"importance": 11,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q773450",
 			"name": "Mastino II della Scala",
 			"wiki": "Mastino_II_della_Scala",
+			"importance": 18,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q299645",
 			"name": "Pepin of Italy",
 			"wiki": "Pepin_of_Italy",
+			"importance": 43,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q3374010",
 			"name": "Pier Luigi de Borgia",
 			"wiki": "Pier_Luigi_de_Borgia,_1st_Duke_of_Gandía",
+			"importance": 15,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q1764987",
 			"name": "Ratold of Italy",
 			"wiki": "Ratold_of_Italy",
+			"importance": 13,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q3436829",
 			"name": "Roberto Alidosi",
 			"wiki": "Roberto_Alidosi",
+			"importance": 6,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q442257",
 			"name": "Rudolph II of Burgundy",
 			"wiki": "Rudolph_II_of_Burgundy",
+			"importance": 32,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q506640",
 			"name": "Sigismondo Pandolfo Malatesta",
 			"wiki": "Sigismondo_Pandolfo_Malatesta",
+			"importance": 26,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q3980051",
 			"name": "Taddeo Manfredi",
 			"wiki": "Taddeo_Manfredi",
+			"importance": 5,
 			"office": "Q271148"
 		},
 		{
 			"wd": "Q299378",
 			"name": "Vespasiano I Gonzaga",
 			"wiki": "Vespasiano_I_Gonzaga",
+			"importance": 19,
 			"office": "Q271148"
 		}
 	]

@@ -28,6 +28,7 @@
 			"wd": "Q456898",
 			"name": "Ivan Stambolić",
 			"wiki": "Ivan_Stambolić",
+			"importance": 28,
 			"office": "Q889830",
 			"from": "1986-05-05",
 			"to": "1987-12-14"
@@ -36,6 +37,7 @@
 			"wd": "Q47139",
 			"name": "Slobodan Milošević",
 			"wiki": "Slobodan_Milošević",
+			"importance": 105,
 			"office": "Q889830",
 			"from": "1989-05-08",
 			"to": "1997-07-23"
@@ -44,6 +46,7 @@
 			"wd": "Q506587",
 			"name": "Dragan Tomić",
 			"wiki": "Dragan_Tomić_(Serbian_politician,_born_1935)",
+			"importance": 19,
 			"office": "Q889830",
 			"from": "1997-07-23",
 			"to": "1997-12-29"
@@ -52,6 +55,7 @@
 			"wd": "Q331773",
 			"name": "Milan Milutinović",
 			"wiki": "Milan_Milutinović",
+			"importance": 39,
 			"office": "Q889830",
 			"from": "1997-12-29",
 			"to": "2002-12-29"
@@ -60,6 +64,7 @@
 			"wd": "Q2714911",
 			"name": "Nataša Mićić",
 			"wiki": "Nataša_Mićić",
+			"importance": 17,
 			"office": "Q889830",
 			"from": "2002-12-29",
 			"to": "2004-02-04"
@@ -68,6 +73,7 @@
 			"wd": "Q2620796",
 			"name": "Dragan Maršićanin",
 			"wiki": "Dragan_Maršićanin",
+			"importance": 12,
 			"office": "Q889830",
 			"from": "2004-02-04",
 			"to": "2004-03-03"
@@ -76,6 +82,7 @@
 			"wd": "Q526389",
 			"name": "Vojislav Mihailović",
 			"wiki": "Vojislav_Mihailović",
+			"importance": 12,
 			"office": "Q889830",
 			"from": "2004-03-03",
 			"to": "2004-03-04"
@@ -84,6 +91,7 @@
 			"wd": "Q581943",
 			"name": "Predrag Marković",
 			"wiki": "Predrag_Marković",
+			"importance": 16,
 			"office": "Q889830",
 			"from": "2004-03-04",
 			"to": "2004-07-11"
@@ -92,6 +100,7 @@
 			"wd": "Q483290",
 			"name": "Boris Tadić",
 			"wiki": "Boris_Tadić",
+			"importance": 76,
 			"office": "Q889830",
 			"from": "2004-07-11",
 			"to": "2012-04-05"
@@ -100,6 +109,7 @@
 			"wd": "Q1192059",
 			"name": "Slavica Đukić Dejanović",
 			"wiki": "Slavica_Đukić_Dejanović",
+			"importance": 31,
 			"office": "Q889830",
 			"from": "2012-04-05",
 			"to": "2012-05-31"
@@ -108,6 +118,7 @@
 			"wd": "Q57431",
 			"name": "Tomislav Nikolić",
 			"wiki": "Tomislav_Nikolić",
+			"importance": 76,
 			"office": "Q889830",
 			"from": "2012-05-31",
 			"to": "2017-05-31"
@@ -116,6 +127,7 @@
 			"wd": "Q222031",
 			"name": "Aleksandar Vučić",
 			"wiki": "Aleksandar_Vučić",
+			"importance": 90,
 			"office": "Q889830",
 			"from": "2017-05-31",
 			"to": "2026-09-27"
@@ -124,6 +136,7 @@
 			"wd": "Q26258815",
 			"name": "Ana Brnabić",
 			"wiki": "Ana_Brnabić",
+			"importance": 74,
 			"office": "Q889830",
 			"from": "2026-09-28",
 			"to": "2026-11-17"
@@ -132,6 +145,7 @@
 			"wd": "Q142195374",
 			"name": "Aleksandar Čupić",
 			"wiki": "Aleksandar_Čupić",
+			"importance": 24,
 			"office": "Q889830",
 			"from": "2026-11-19"
 		},
@@ -139,36 +153,42 @@
 			"wd": "Q12751369",
 			"name": "Dušan Čkrebić",
 			"wiki": "Dušan_Čkrebić",
+			"importance": 12,
 			"office": "Q889830"
 		},
 		{
 			"wd": "Q1567407",
 			"name": "Jovan Veselinov",
 			"wiki": "Jovan_Veselinov",
+			"importance": 8,
 			"office": "Q889830"
 		},
 		{
 			"wd": "Q1288802",
 			"name": "Miloš Minić",
 			"wiki": "Miloš_Minić",
+			"importance": 11,
 			"office": "Q889830"
 		},
 		{
 			"wd": "Q3443424",
 			"name": "Petar Gračanin",
 			"wiki": "Petar_Gračanin",
+			"importance": 9,
 			"office": "Q889830"
 		},
 		{
 			"wd": "Q115471",
 			"name": "Petar Stambolić",
 			"wiki": "Petar_Stambolić",
+			"importance": 25,
 			"office": "Q889830"
 		},
 		{
 			"wd": "Q10858587",
 			"name": "Siniša Stanković",
 			"wiki": "Siniša_Stanković",
+			"importance": 10,
 			"office": "Q889830"
 		}
 	]

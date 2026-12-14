@@ -22,36 +22,42 @@
 			"wd": "Q462768",
 			"name": "Antiochus I Theos of Commagene",
 			"wiki": "Antiochus_I_of_Commagene",
+			"importance": 29,
 			"office": "Q132853115"
 		},
 		{
 			"wd": "Q579949",
 			"name": "Antiochus III of Commagene",
 			"wiki": "Antiochus_III_of_Commagene",
+			"importance": 21,
 			"office": "Q132853115"
 		},
 		{
 			"wd": "Q580014",
 			"name": "Antiochus IV of Commagene",
 			"wiki": "Antiochus_IV_of_Commagene",
+			"importance": 23,
 			"office": "Q132853115"
 		},
 		{
 			"wd": "Q200922",
 			"name": "Mithridates III of Commagene",
 			"wiki": "Mithridates_III_of_Commagene",
+			"importance": 20,
 			"office": "Q132853115"
 		},
 		{
 			"wd": "Q557215",
 			"name": "Ptolemaeus of Commagene",
 			"wiki": "Ptolemaeus_of_Commagene",
+			"importance": 22,
 			"office": "Q132853115"
 		},
 		{
 			"wd": "Q887967",
 			"name": "Sames II Theosebes Dikaios",
 			"wiki": "Sames_II_Theosebes_Dikaios",
+			"importance": 21,
 			"office": "Q132853115"
 		}
 	]

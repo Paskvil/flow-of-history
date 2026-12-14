@@ -36,6 +36,7 @@
 			"wd": "Q1248130",
 			"name": "Aureolus of Aragon",
 			"wiki": "Aureolus_of_Aragon",
+			"importance": 21,
 			"office": "Q58001724",
 			"from": "802",
 			"to": "809"
@@ -44,6 +45,7 @@
 			"wd": "Q768306",
 			"name": "Aznar Galíndez I",
 			"wiki": "Aznar_Galíndez_I",
+			"importance": 23,
 			"office": "Q58001724",
 			"from": "809",
 			"to": "820"
@@ -52,6 +54,7 @@
 			"wd": "Q1058250",
 			"name": "García Galíndez",
 			"wiki": "García_Galíndez",
+			"importance": 18,
 			"office": "Q58001724",
 			"from": "820",
 			"to": "833"
@@ -60,6 +63,7 @@
 			"wd": "Q949320",
 			"name": "Galindo Garcés",
 			"wiki": "Galindo_Garcés",
+			"importance": 18,
 			"office": "Q58001724",
 			"from": "833",
 			"to": "844"
@@ -68,6 +72,7 @@
 			"wd": "Q2040593",
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
+			"importance": 19,
 			"office": "Q58001724",
 			"from": "844",
 			"to": "867"
@@ -76,6 +81,7 @@
 			"wd": "Q1991754",
 			"name": "Aznar Galíndez II",
 			"wiki": "Aznar_Galíndez_II",
+			"importance": 19,
 			"office": "Q58001724",
 			"from": "867",
 			"to": "893"
@@ -84,6 +90,7 @@
 			"wd": "Q2298546",
 			"name": "Galindo Aznárez II",
 			"wiki": "Galindo_Aznárez_II",
+			"importance": 23,
 			"office": "Q58001724",
 			"from": "893",
 			"to": "922"
@@ -92,6 +99,7 @@
 			"wd": "Q1119208",
 			"name": "Andregoto Galíndez",
 			"wiki": "Andregoto_Galíndez",
+			"importance": 22,
 			"office": "Q58001724",
 			"from": "922",
 			"to": "942"
@@ -100,6 +108,7 @@
 			"wd": "Q381250",
 			"name": "Sancho II of Pamplona",
 			"wiki": "Sancho_II_of_Pamplona",
+			"importance": 31,
 			"office": "Q58001724",
 			"from": "970",
 			"to": "994"
@@ -108,6 +117,7 @@
 			"wd": "Q358396",
 			"name": "García Sánchez II of Pamplona",
 			"wiki": "García_Sánchez_II_of_Pamplona",
+			"importance": 31,
 			"office": "Q58001724",
 			"from": "994",
 			"to": "1000"
@@ -116,6 +126,7 @@
 			"wd": "Q296652",
 			"name": "Sancho III of Navarre",
 			"wiki": "Sancho_III_of_Pamplona",
+			"importance": 40,
 			"office": "Q58001724",
 			"from": "1000",
 			"to": "1035"

@@ -60,6 +60,7 @@
 			"wd": "Q44343",
 			"name": "Marcello Tegalliano",
 			"wiki": "Marcello_Tegalliano",
+			"importance": 30,
 			"office": "Q858316",
 			"from": "717",
 			"to": "726"
@@ -68,6 +69,7 @@
 			"wd": "Q374599",
 			"name": "Orso Ipato",
 			"wiki": "Orso_Ipato",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "726",
 			"to": "737"
@@ -76,6 +78,7 @@
 			"wd": "Q44249",
 			"name": "Teodato Ipato",
 			"wiki": "Teodato_Ipato",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "742",
 			"to": "755"
@@ -84,6 +87,7 @@
 			"wd": "Q443332",
 			"name": "Galla Gaulo",
 			"wiki": "Galla_Gaulo",
+			"importance": 25,
 			"office": "Q858316",
 			"from": "755",
 			"to": "756"
@@ -92,6 +96,7 @@
 			"wd": "Q521657",
 			"name": "Domenico Monegario",
 			"wiki": "Domenico_Monegario",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "756",
 			"to": "764"
@@ -100,6 +105,7 @@
 			"wd": "Q374049",
 			"name": "Maurizio Galbaio",
 			"wiki": "Maurizio_Galbaio",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "764",
 			"to": "797"
@@ -108,6 +114,7 @@
 			"wd": "Q521712",
 			"name": "Giovanni Galbaio",
 			"wiki": "Giovanni_Galbaio",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "797",
 			"to": "803"
@@ -116,6 +123,7 @@
 			"wd": "Q432075",
 			"name": "Obelerio degli Antenori",
 			"wiki": "Obelerio_degli_Antenori",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "804",
 			"to": "810"
@@ -124,6 +132,7 @@
 			"wd": "Q126424",
 			"name": "Agnello Participazio",
 			"wiki": "Agnello_Participazio",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "810",
 			"to": "827"
@@ -132,6 +141,7 @@
 			"wd": "Q367311",
 			"name": "Giustiniano Participazio",
 			"wiki": "Giustiniano_Participazio",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "827",
 			"to": "829"
@@ -140,6 +150,7 @@
 			"wd": "Q559095",
 			"name": "Giovanni I Participazio",
 			"wiki": "Giovanni_I_Participazio",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "829",
 			"to": "836"
@@ -148,6 +159,7 @@
 			"wd": "Q458419",
 			"name": "Pietro Tradonico",
 			"wiki": "Pietro_Tradonico",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "836",
 			"to": "864"
@@ -156,6 +168,7 @@
 			"wd": "Q561906",
 			"name": "Orso I Participazio",
 			"wiki": "Orso_I_Participazio",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "864",
 			"to": "881"
@@ -164,6 +177,7 @@
 			"wd": "Q720052",
 			"name": "Giovanni II Participazio",
 			"wiki": "Giovanni_II_Participazio",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "881",
 			"to": "887"
@@ -172,6 +186,7 @@
 			"wd": "Q547856",
 			"name": "Pietro I Candiano",
 			"wiki": "Pietro_I_Candiano",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "887",
 			"to": "888"
@@ -180,6 +195,7 @@
 			"wd": "Q719416",
 			"name": "Pietro Tribuno",
 			"wiki": "Pietro_Tribuno",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "887",
 			"to": "911"
@@ -188,6 +204,7 @@
 			"wd": "Q718138",
 			"name": "Orso II Participazio",
 			"wiki": "Orso_II_Participazio",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "912",
 			"to": "932"
@@ -196,6 +213,7 @@
 			"wd": "Q168357",
 			"name": "Pietro II Candiano",
 			"wiki": "Pietro_II_Candiano",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "932",
 			"to": "939"
@@ -204,6 +222,7 @@
 			"wd": "Q183137",
 			"name": "Pietro Participazio",
 			"wiki": "Pietro_Participazio",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "939",
 			"to": "942"
@@ -212,6 +231,7 @@
 			"wd": "Q598782",
 			"name": "Pietro III Candiano",
 			"wiki": "Pietro_III_Candiano",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "942",
 			"to": "959"
@@ -220,6 +240,7 @@
 			"wd": "Q378398",
 			"name": "Pietro IV Candiano",
 			"wiki": "Pietro_IV_Candiano",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "959",
 			"to": "976"
@@ -228,6 +249,7 @@
 			"wd": "Q707192",
 			"name": "Pietro I Orseolo",
 			"wiki": "Pietro_I_Orseolo",
+			"importance": 25,
 			"office": "Q858316",
 			"from": "976",
 			"to": "978"
@@ -236,6 +258,7 @@
 			"wd": "Q62347",
 			"name": "Vitale Candiano",
 			"wiki": "Vitale_Candiano",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "978-09-06",
 			"to": "979-10"
@@ -244,6 +267,7 @@
 			"wd": "Q603567",
 			"name": "Tribuno Memmo",
 			"wiki": "Tribuno_Memmo",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "979",
 			"to": "991"
@@ -252,6 +276,7 @@
 			"wd": "Q507725",
 			"name": "Pietro II Orseolo",
 			"wiki": "Pietro_II_Orseolo",
+			"importance": 32,
 			"office": "Q858316",
 			"from": "991",
 			"to": "1009"
@@ -260,6 +285,7 @@
 			"wd": "Q935635",
 			"name": "Otto Orseolo",
 			"wiki": "Otto_Orseolo",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1009",
 			"to": "1026"
@@ -268,6 +294,7 @@
 			"wd": "Q938439",
 			"name": "Pietro Barbolano",
 			"wiki": "Pietro_Barbolano",
+			"importance": 17,
 			"office": "Q858316",
 			"from": "1026",
 			"to": "1032"
@@ -276,6 +303,7 @@
 			"wd": "Q741273",
 			"name": "Domenico Flabanico",
 			"wiki": "Domenico_Flabanico",
+			"importance": 18,
 			"office": "Q858316",
 			"from": "1032",
 			"to": "1041"
@@ -284,6 +312,7 @@
 			"wd": "Q522675",
 			"name": "Domenico I Contarini",
 			"wiki": "Domenico_I_Contarini",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1043",
 			"to": "1071"
@@ -292,6 +321,7 @@
 			"wd": "Q908278",
 			"name": "Domenico Selvo",
 			"wiki": "Domenico_Selvo",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1071",
 			"to": "1084"
@@ -300,6 +330,7 @@
 			"wd": "Q653624",
 			"name": "Vitale Faliero",
 			"wiki": "Vitale_Faliero",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "1084",
 			"to": "1095"
@@ -308,6 +339,7 @@
 			"wd": "Q982082",
 			"name": "Vitale I Michiel",
 			"wiki": "Vitale_I_Michiel",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1096",
 			"to": "1102"
@@ -316,6 +348,7 @@
 			"wd": "Q954541",
 			"name": "Ordelafo Faliero",
 			"wiki": "Ordelafo_Faliero",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1102",
 			"to": "1117"
@@ -324,6 +357,7 @@
 			"wd": "Q281879",
 			"name": "Domenico Michiel",
 			"wiki": "Domenico_Michiel",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1117",
 			"to": "1129"
@@ -332,6 +366,7 @@
 			"wd": "Q1073651",
 			"name": "Pietro Polani",
 			"wiki": "Pietro_Polani",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1130",
 			"to": "1147"
@@ -340,6 +375,7 @@
 			"wd": "Q908262",
 			"name": "Domenico Morosini",
 			"wiki": "Domenico_Morosini",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1148",
 			"to": "1156"
@@ -348,6 +384,7 @@
 			"wd": "Q724616",
 			"name": "Vitale II Michiel",
 			"wiki": "Vitale_II_Michiel",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1155",
 			"to": "1172"
@@ -356,6 +393,7 @@
 			"wd": "Q537167",
 			"name": "Sebastiano Ziani",
 			"wiki": "Sebastiano_Ziani",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "1172-10-06",
 			"to": "1178-06-04"
@@ -364,6 +402,7 @@
 			"wd": "Q1073866",
 			"name": "Orio Mastropiero",
 			"wiki": "Orio_Mastropiero",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1178-04-24",
 			"to": "1192"
@@ -372,6 +411,7 @@
 			"wd": "Q205688",
 			"name": "Enrico Dandolo",
 			"wiki": "Enrico_Dandolo",
+			"importance": 46,
 			"office": "Q858316",
 			"from": "1192-06-28",
 			"to": "1205-06-08"
@@ -380,6 +420,7 @@
 			"wd": "Q666431",
 			"name": "Pietro Ziani",
 			"wiki": "Pietro_Ziani",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1205-08-22",
 			"to": "1229-02"
@@ -388,6 +429,7 @@
 			"wd": "Q558090",
 			"name": "Jacopo Tiepolo",
 			"wiki": "Jacopo_Tiepolo",
+			"importance": 25,
 			"office": "Q858316",
 			"from": "1229-03-13",
 			"to": "1249-05-09"
@@ -396,6 +438,7 @@
 			"wd": "Q1072685",
 			"name": "Marino Morosini",
 			"wiki": "Marino_Morosini",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1249-06-20",
 			"to": "1253-01-08"
@@ -404,6 +447,7 @@
 			"wd": "Q1072987",
 			"name": "Reniero Zeno",
 			"wiki": "Reniero_Zeno",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1253-01-15",
 			"to": "1268-07-14"
@@ -412,6 +456,7 @@
 			"wd": "Q725465",
 			"name": "Lorenzo Tiepolo",
 			"wiki": "Lorenzo_Tiepolo",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1268-07-30",
 			"to": "1275-08-22"
@@ -420,6 +465,7 @@
 			"wd": "Q645927",
 			"name": "Jacopo Contarini",
 			"wiki": "Jacopo_Contarini",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1275-09-13",
 			"to": "1280-03-13"
@@ -428,6 +474,7 @@
 			"wd": "Q532733",
 			"name": "Giovanni Dandolo",
 			"wiki": "Giovanni_Dandolo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1280-04-07",
 			"to": "1289-11-09"
@@ -436,6 +483,7 @@
 			"wd": "Q723300",
 			"name": "Pietro Gradenigo",
 			"wiki": "Pietro_Gradenigo",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1289-12-02",
 			"to": "1311-08-21"
@@ -444,6 +492,7 @@
 			"wd": "Q1065976",
 			"name": "Marino Zorzi",
 			"wiki": "Marino_Zorzi",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1311-08-31",
 			"to": "1312-07-11"
@@ -452,6 +501,7 @@
 			"wd": "Q1010686",
 			"name": "Giovanni Soranzo",
 			"wiki": "Giovanni_Soranzo",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1312-07-21",
 			"to": "1329-01-08"
@@ -460,6 +510,7 @@
 			"wd": "Q768846",
 			"name": "Francesco Dandolo",
 			"wiki": "Francesco_Dandolo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1329-01-12",
 			"to": "1339-11-08"
@@ -468,6 +519,7 @@
 			"wd": "Q279896",
 			"name": "Bartolomeo Gradenigo",
 			"wiki": "Bartolomeo_Gradenigo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1339-11-15",
 			"to": "1343-01-05"
@@ -476,6 +528,7 @@
 			"wd": "Q353193",
 			"name": "Andrea Dandolo",
 			"wiki": "Andrea_Dandolo",
+			"importance": 30,
 			"office": "Q858316",
 			"from": "1343-01-12",
 			"to": "1354-09-15"
@@ -484,6 +537,7 @@
 			"wd": "Q434940",
 			"name": "Marino Faliero",
 			"wiki": "Marino_Faliero",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "1354-09-19",
 			"to": "1355-04-23"
@@ -492,6 +546,7 @@
 			"wd": "Q1010654",
 			"name": "Giovanni Gradenigo",
 			"wiki": "Giovanni_Gradenigo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1355-04-29",
 			"to": "1356-08-16"
@@ -500,6 +555,7 @@
 			"wd": "Q1243594",
 			"name": "Giovanni Dolfin",
 			"wiki": "Giovanni_Dolfin",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1356-08-21",
 			"to": "1361-07-20"
@@ -508,6 +564,7 @@
 			"wd": "Q939184",
 			"name": "Lorenzo Celsi",
 			"wiki": "Lorenzo_Celsi",
+			"importance": 18,
 			"office": "Q858316",
 			"from": "1361-07-24",
 			"to": "1365-07-26"
@@ -516,6 +573,7 @@
 			"wd": "Q1893721",
 			"name": "Marco Cornaro",
 			"wiki": "Marco_Cornaro",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1365-07-29",
 			"to": "1368-01-21"
@@ -524,6 +582,7 @@
 			"wd": "Q493681",
 			"name": "Andrea Contarini",
 			"wiki": "Andrea_Contarini",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1368-01-28",
 			"to": "1382-06-13"
@@ -532,6 +591,7 @@
 			"wd": "Q1931114",
 			"name": "Michele Morosini",
 			"wiki": "Michele_Morosini",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1382-06-18",
 			"to": "1382-10-24"
@@ -540,6 +600,7 @@
 			"wd": "Q605625",
 			"name": "Antonio Venier",
 			"wiki": "Antonio_Venier",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1382-10-29",
 			"to": "1400-12-02"
@@ -548,6 +609,7 @@
 			"wd": "Q541090",
 			"name": "Michele Steno",
 			"wiki": "Michele_Steno",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1400-12-10",
 			"to": "1414-01-04"
@@ -556,6 +618,7 @@
 			"wd": "Q654063",
 			"name": "Tommaso Mocenigo",
 			"wiki": "Tommaso_Mocenigo",
+			"importance": 26,
 			"office": "Q858316",
 			"from": "1414-01-16",
 			"to": "1423-04-13"
@@ -564,6 +627,7 @@
 			"wd": "Q503874",
 			"name": "Francesco Foscari",
 			"wiki": "Francesco_Foscari",
+			"importance": 32,
 			"office": "Q858316",
 			"from": "1423-04-24",
 			"to": "1457-10-31"
@@ -572,6 +636,7 @@
 			"wd": "Q775174",
 			"name": "Pasquale Malipiero",
 			"wiki": "Pasquale_Malipiero",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1457-11-08",
 			"to": "1462-05-16"
@@ -580,6 +645,7 @@
 			"wd": "Q1140460",
 			"name": "Cristoforo Moro",
 			"wiki": "Cristoforo_Moro",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1462-05-21",
 			"to": "1471-11-18"
@@ -588,6 +654,7 @@
 			"wd": "Q1243626",
 			"name": "Nicolò Tron",
 			"wiki": "Nicolò_Tron",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1471-12-04",
 			"to": "1473-08-06"
@@ -596,6 +663,7 @@
 			"wd": "Q734230",
 			"name": "Nicolò Marcello",
 			"wiki": "Nicolò_Marcello",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1473-08-22",
 			"to": "1474-12-10"
@@ -604,6 +672,7 @@
 			"wd": "Q957672",
 			"name": "Pietro Mocenigo",
 			"wiki": "Pietro_Mocenigo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1474-12-23",
 			"to": "1476-03-03"
@@ -612,6 +681,7 @@
 			"wd": "Q495242",
 			"name": "Andrea Vendramin",
 			"wiki": "Andrea_Vendramin",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1476-03-14",
 			"to": "1478-05-14"
@@ -620,6 +690,7 @@
 			"wd": "Q538920",
 			"name": "Giovanni Mocenigo",
 			"wiki": "Giovanni_Mocenigo",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "1478-05-27",
 			"to": "1485-09-23"
@@ -628,6 +699,7 @@
 			"wd": "Q1349235",
 			"name": "Marco Barbarigo",
 			"wiki": "Marco_Barbarigo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1485-11-28",
 			"to": "1486-08-23"
@@ -636,6 +708,7 @@
 			"wd": "Q395582",
 			"name": "Agostino Barbarigo",
 			"wiki": "Agostino_Barbarigo",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1486-09-08",
 			"to": "1501-09-30"
@@ -644,6 +717,7 @@
 			"wd": "Q250210",
 			"name": "Leonardo Loredan",
 			"wiki": "Leonardo_Loredan",
+			"importance": 30,
 			"office": "Q858316",
 			"from": "1501-10-12",
 			"to": "1521-07-01"
@@ -652,6 +726,7 @@
 			"wd": "Q602332",
 			"name": "Antonio Grimani",
 			"wiki": "Antonio_Grimani",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1521-07-16",
 			"to": "1523-05-17"
@@ -660,6 +735,7 @@
 			"wd": "Q345506",
 			"name": "Andrea Gritti",
 			"wiki": "Andrea_Gritti",
+			"importance": 32,
 			"office": "Q858316",
 			"from": "1523-05-30",
 			"to": "1538-05-17"
@@ -668,6 +744,7 @@
 			"wd": "Q1348814",
 			"name": "Pietro Lando",
 			"wiki": "Pietro_Lando",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1538-01-29",
 			"to": "1545-11-19"
@@ -676,6 +753,7 @@
 			"wd": "Q593430",
 			"name": "Francesco Donato",
 			"wiki": "Francesco_Donato",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1545-12-04",
 			"to": "1553-06-02"
@@ -684,6 +762,7 @@
 			"wd": "Q732524",
 			"name": "Marcantonio Trivisan",
 			"wiki": "Marcantonio_Trivisan",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1553-07-14",
 			"to": "1554-06-10"
@@ -692,6 +771,7 @@
 			"wd": "Q774070",
 			"name": "Francesco Venier",
 			"wiki": "Francesco_Venier",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1554-06-21",
 			"to": "1556-06-12"
@@ -700,6 +780,7 @@
 			"wd": "Q1232902",
 			"name": "Lorenzo Priuli",
 			"wiki": "Lorenzo_Priuli",
+			"importance": 18,
 			"office": "Q858316",
 			"from": "1556-06-24",
 			"to": "1559-08-27"
@@ -708,6 +789,7 @@
 			"wd": "Q551627",
 			"name": "Girolamo Priuli (1486–1567)",
 			"wiki": "Girolamo_Priuli_(1486–1567)",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "1559-09-11",
 			"to": "1567-11-14"
@@ -716,6 +798,7 @@
 			"wd": "Q1368089",
 			"name": "Pietro Loredan",
 			"wiki": "Pietro_Loredan_(doge)",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1567-12-06",
 			"to": "1570-05-13"
@@ -724,6 +807,7 @@
 			"wd": "Q449435",
 			"name": "Alvise I Mocenigo",
 			"wiki": "Alvise_I_Mocenigo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1570-05",
 			"to": "1577-06-14"
@@ -732,6 +816,7 @@
 			"wd": "Q729088",
 			"name": "Sebastiano Venier",
 			"wiki": "Sebastiano_Venier",
+			"importance": 31,
 			"office": "Q858316",
 			"from": "1577-06-21",
 			"to": "1578-03-13"
@@ -740,6 +825,7 @@
 			"wd": "Q660445",
 			"name": "Nicolò da Ponte",
 			"wiki": "Nicolò_da_Ponte",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1578-03-21",
 			"to": "1585-07-30"
@@ -748,6 +834,7 @@
 			"wd": "Q951996",
 			"name": "Pasquale Cicogna",
 			"wiki": "Pasquale_Cicogna",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1585-08-18",
 			"to": "1595-04-02"
@@ -756,6 +843,7 @@
 			"wd": "Q746707",
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(doge)",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1595-04-26",
 			"to": "1605-12-25"
@@ -764,6 +852,7 @@
 			"wd": "Q3863175",
 			"name": "Morosina Morosini-Grimani",
 			"wiki": "Morosina_Morosini",
+			"importance": 7,
 			"office": "Q858316",
 			"from": "1595",
 			"to": "1605"
@@ -772,6 +861,7 @@
 			"wd": "Q250338",
 			"name": "Leonardo Donato",
 			"wiki": "Leonardo_Donato",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1606-01-10",
 			"to": "1612-07-16"
@@ -780,6 +870,7 @@
 			"wd": "Q647706",
 			"name": "Marcantonio Memmo",
 			"wiki": "Marcantonio_Memmo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1612-07-24",
 			"to": "1615-10-31"
@@ -788,6 +879,7 @@
 			"wd": "Q652145",
 			"name": "Giovanni Bembo",
 			"wiki": "Giovanni_Bembo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1615-12-02",
 			"to": "1618-03-16"
@@ -796,6 +888,7 @@
 			"wd": "Q633501",
 			"name": "Nicolò Donato",
 			"wiki": "Nicolò_Donato",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1618-04-04",
 			"to": "1618-05-09"
@@ -804,6 +897,7 @@
 			"wd": "Q604434",
 			"name": "Antonio Priuli",
 			"wiki": "Antonio_Priuli_(doge)",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1618-05-17",
 			"to": "1623-08-12"
@@ -812,6 +906,7 @@
 			"wd": "Q185348",
 			"name": "Francesco Contarini",
 			"wiki": "Francesco_Contarini",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1623-09-08",
 			"to": "1624-12-06"
@@ -820,6 +915,7 @@
 			"wd": "Q1243584",
 			"name": "Giovanni I Cornaro",
 			"wiki": "Giovanni_I_Cornaro",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1625-01-04",
 			"to": "1629-12-23"
@@ -828,6 +924,7 @@
 			"wd": "Q1367728",
 			"name": "Nicolò Contarini",
 			"wiki": "Nicolò_Contarini",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1630-01-18",
 			"to": "1631-04-02"
@@ -836,6 +933,7 @@
 			"wd": "Q933477",
 			"name": "Francesco Erizzo",
 			"wiki": "Francesco_Erizzo",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1631-04-10",
 			"to": "1646-01-03"
@@ -844,6 +942,7 @@
 			"wd": "Q648728",
 			"name": "Francesco Molin",
 			"wiki": "Francesco_Molin",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1646-01-20",
 			"to": "1655-02-27"
@@ -852,6 +951,7 @@
 			"wd": "Q536373",
 			"name": "Carlo Contarini",
 			"wiki": "Carlo_Contarini",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1655-03-27",
 			"to": "1656-05-01"
@@ -860,6 +960,7 @@
 			"wd": "Q1150113",
 			"name": "Francesco Cornaro",
 			"wiki": "Francesco_Cornaro_(doge)",
+			"importance": 17,
 			"office": "Q858316",
 			"from": "1656-05-17",
 			"to": "1656-06-05"
@@ -868,6 +969,7 @@
 			"wd": "Q647104",
 			"name": "Bertuccio Valiero",
 			"wiki": "Bertuccio_Valier",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1656-06-15",
 			"to": "1658-03-29"
@@ -876,6 +978,7 @@
 			"wd": "Q645781",
 			"name": "Giovanni Pesaro",
 			"wiki": "Giovanni_Pesaro",
+			"importance": 18,
 			"office": "Q858316",
 			"from": "1658-04-08",
 			"to": "1659-09-30"
@@ -884,6 +987,7 @@
 			"wd": "Q1234171",
 			"name": "Domenico II Contarini",
 			"wiki": "Domenico_II_Contarini",
+			"importance": 19,
 			"office": "Q858316",
 			"from": "1659-10-16",
 			"to": "1675-01-26"
@@ -892,6 +996,7 @@
 			"wd": "Q1243577",
 			"name": "Nicolò Sagredo",
 			"wiki": "Nicolò_Sagredo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1675-02-06",
 			"to": "1676-08-14"
@@ -899,6 +1004,7 @@
 		{
 			"wd": "Q3107337",
 			"name": "Giovanni Sagredo",
+			"importance": 6,
 			"office": "Q858316",
 			"from": "1676-08-14",
 			"to": "1676-08-26"
@@ -907,6 +1013,7 @@
 			"wd": "Q449428",
 			"name": "Alvise Contarini",
 			"wiki": "Alvise_Contarini",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1676-08-26",
 			"to": "1684-01-15"
@@ -915,6 +1022,7 @@
 			"wd": "Q638146",
 			"name": "Marcantonio Giustinian",
 			"wiki": "Marcantonio_Giustinian",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1684-01-26",
 			"to": "1688-03-23"
@@ -923,6 +1031,7 @@
 			"wd": "Q34481",
 			"name": "Francesco Morosini",
 			"wiki": "Francesco_Morosini",
+			"importance": 35,
 			"office": "Q858316",
 			"from": "1688-04-03",
 			"to": "1694-01-06"
@@ -931,6 +1040,7 @@
 			"wd": "Q642806",
 			"name": "Silvestro Valiero",
 			"wiki": "Silvestro_Valier",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1694-02-25",
 			"to": "1700-07-07"
@@ -939,6 +1049,7 @@
 			"wd": "Q132292",
 			"name": "Alvise II Mocenigo",
 			"wiki": "Alvise_II_Mocenigo",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1700-07-17",
 			"to": "1709-05-06"
@@ -947,6 +1058,7 @@
 			"wd": "Q1226634",
 			"name": "Giovanni II Cornaro",
 			"wiki": "Giovanni_II_Cornaro",
+			"importance": 18,
 			"office": "Q858316",
 			"from": "1709-05-22",
 			"to": "1722-08-12"
@@ -955,6 +1067,7 @@
 			"wd": "Q449448",
 			"name": "Sebastiano Mocenigo",
 			"wiki": "Alvise_III_Mocenigo",
+			"importance": 20,
 			"office": "Q858316",
 			"from": "1722-08-24",
 			"to": "1732-05-21"
@@ -963,6 +1076,7 @@
 			"wd": "Q733355",
 			"name": "Carlo Ruzzini",
 			"wiki": "Carlo_Ruzzini",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "1732-06-02",
 			"to": "1735-01-05"
@@ -971,6 +1085,7 @@
 			"wd": "Q449469",
 			"name": "Alvise Pisani",
 			"wiki": "Alvise_Pisani",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1735-01-17",
 			"to": "1741-06-17"
@@ -979,6 +1094,7 @@
 			"wd": "Q786457",
 			"name": "Pietro Grimani",
 			"wiki": "Pietro_Grimani",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1741-06-30",
 			"to": "1752-03-07"
@@ -987,6 +1103,7 @@
 			"wd": "Q982085",
 			"name": "Francesco Loredan",
 			"wiki": "Francesco_Loredan",
+			"importance": 22,
 			"office": "Q858316",
 			"from": "1752-03-18",
 			"to": "1762-05-19"
@@ -995,6 +1112,7 @@
 			"wd": "Q1242215",
 			"name": "Marco Foscarini",
 			"wiki": "Marco_Foscarini",
+			"importance": 23,
 			"office": "Q858316",
 			"from": "1762-05-31",
 			"to": "1763-03-31"
@@ -1003,6 +1121,7 @@
 			"wd": "Q449468",
 			"name": "Alvise Giovanni Mocenigo",
 			"wiki": "Alvise_Giovanni_Mocenigo",
+			"importance": 24,
 			"office": "Q858316",
 			"from": "1763-04-19",
 			"to": "1778-12-31"
@@ -1011,6 +1130,7 @@
 			"wd": "Q663054",
 			"name": "Paolo Renier",
 			"wiki": "Paolo_Renier",
+			"importance": 21,
 			"office": "Q858316",
 			"from": "1779-01-14",
 			"to": "1789-02-13"
@@ -1019,6 +1139,7 @@
 			"wd": "Q458677",
 			"name": "Ludovico Manin",
 			"wiki": "Ludovico_Manin",
+			"importance": 32,
 			"office": "Q858316",
 			"from": "1789-05-09",
 			"to": "1797-05-12"
@@ -1037,12 +1158,14 @@
 			"wd": "Q336023",
 			"name": "Paolo Lucio Anafesto",
 			"wiki": "Paolo_Lucio_Anafesto",
+			"importance": 33,
 			"office": "Q858316",
 			"to": "717"
 		},
 		{
 			"wd": "Q76504046",
 			"name": "Valentinus",
+			"importance": 1,
 			"office": "Q858316"
 		}
 	]

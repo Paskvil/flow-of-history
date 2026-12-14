@@ -32,6 +32,7 @@
 			"wd": "Q9682",
 			"name": "Elizabeth II",
 			"wiki": "Elizabeth_II",
+			"importance": 256,
 			"office": "Q34519859",
 			"from": "1964",
 			"to": "1974"

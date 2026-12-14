@@ -22,6 +22,7 @@
 			"wd": "Q313907",
 			"name": "Amyntas III of Macedon",
 			"wiki": "Amyntas_III_of_Macedon",
+			"importance": 33,
 			"office": "Q622602",
 			"from": "-392",
 			"to": "-369"
@@ -30,6 +31,7 @@
 			"wd": "Q313883",
 			"name": "Alexandros II of Macedon",
 			"wiki": "Alexander_II_of_Macedon",
+			"importance": 31,
 			"office": "Q622602",
 			"from": "-369",
 			"to": "-367"
@@ -38,6 +40,7 @@
 			"wd": "Q318466",
 			"name": "Perdiccas III of Macedon",
 			"wiki": "Perdiccas_III_of_Macedon",
+			"importance": 36,
 			"office": "Q622602",
 			"from": "-364",
 			"to": "-359"
@@ -46,6 +49,7 @@
 			"wd": "Q175811",
 			"name": "Amyntas IV of Macedon",
 			"wiki": "Amyntas_IV",
+			"importance": 35,
 			"office": "Q622602",
 			"from": "-358",
 			"to": "-358"
@@ -54,6 +58,7 @@
 			"wd": "Q130650",
 			"name": "Philip II of Macedon",
 			"wiki": "Philip_II_of_Macedon",
+			"importance": 93,
 			"office": "Q622602",
 			"from": "-358",
 			"to": "-335"
@@ -62,6 +67,7 @@
 			"wd": "Q8409",
 			"name": "Alexander the Great",
 			"wiki": "Alexander_the_Great",
+			"importance": 267,
 			"office": "Q622602",
 			"from": "-335",
 			"to": "-322"
@@ -70,6 +76,7 @@
 			"wd": "Q295530",
 			"name": "Philip III of Macedon",
 			"wiki": "Philip_III_of_Macedon",
+			"importance": 48,
 			"office": "Q622602",
 			"from": "-322",
 			"to": "-316"
@@ -78,6 +85,7 @@
 			"wd": "Q207847",
 			"name": "Alexander IV of Macedon",
 			"wiki": "Alexander_IV_of_Macedon",
+			"importance": 54,
 			"office": "Q622602",
 			"from": "-321",
 			"to": "-308"
@@ -86,6 +94,7 @@
 			"wd": "Q207183",
 			"name": "Cassander",
 			"wiki": "Cassander",
+			"importance": 46,
 			"office": "Q622602",
 			"from": "-304",
 			"to": "-296"
@@ -94,6 +103,7 @@
 			"wd": "Q347170",
 			"name": "Alexander V of Macedon",
 			"wiki": "Alexander_V_of_Macedon",
+			"importance": 32,
 			"office": "Q622602",
 			"from": "-296",
 			"to": "-293"
@@ -102,6 +112,7 @@
 			"wd": "Q8636269",
 			"name": "Antipater I of Macedon",
 			"wiki": "Antipater_I_of_Macedon",
+			"importance": 30,
 			"office": "Q622602",
 			"from": "-296",
 			"to": "-293"
@@ -110,6 +121,7 @@
 			"wd": "Q347144",
 			"name": "Philip IV of Macedon",
 			"wiki": "Philip_IV_of_Macedon",
+			"importance": 33,
 			"office": "Q622602",
 			"from": "-296",
 			"to": "-296"
@@ -118,6 +130,7 @@
 			"wd": "Q59734",
 			"name": "Demetrius I of Macedon",
 			"wiki": "Demetrius_I_Poliorcetes",
+			"importance": 45,
 			"office": "Q622602",
 			"from": "-293",
 			"to": "-287"
@@ -126,6 +139,7 @@
 			"wd": "Q32133",
 			"name": "Lysimachus",
 			"wiki": "Lysimachus",
+			"importance": 51,
 			"office": "Q622602",
 			"from": "-287",
 			"to": "-280"
@@ -134,6 +148,7 @@
 			"wd": "Q172353",
 			"name": "Pyrrhus",
 			"wiki": "Pyrrhus_of_Epirus",
+			"importance": 83,
 			"office": "Q622602",
 			"from": "-287",
 			"to": "-284"
@@ -142,6 +157,7 @@
 			"wd": "Q299387",
 			"name": "Ptolemy Ceraunus",
 			"wiki": "Ptolemy_Ceraunus",
+			"importance": 35,
 			"office": "Q622602",
 			"from": "-280",
 			"to": "-278"
@@ -150,6 +166,7 @@
 			"wd": "Q386723",
 			"name": "Antipater II Etesias",
 			"wiki": "Antipater_Etesias",
+			"importance": 24,
 			"office": "Q622602",
 			"from": "-278",
 			"to": "-278"
@@ -158,6 +175,7 @@
 			"wd": "Q347176",
 			"name": "Meleager",
 			"wiki": "Meleager_(king)",
+			"importance": 30,
 			"office": "Q622602",
 			"from": "-278",
 			"to": "-278"
@@ -166,6 +184,7 @@
 			"wd": "Q362936",
 			"name": "Sosthenes of Macedon",
 			"wiki": "Sosthenes_of_Macedon",
+			"importance": 24,
 			"office": "Q622602",
 			"from": "-278",
 			"to": "-276"
@@ -174,6 +193,7 @@
 			"wd": "Q241386",
 			"name": "Antigonus II Gonatas",
 			"wiki": "Antigonus_II_Gonatas",
+			"importance": 37,
 			"office": "Q622602",
 			"from": "-276",
 			"to": "-238"
@@ -182,6 +202,7 @@
 			"wd": "Q172353",
 			"name": "Pyrrhus",
 			"wiki": "Pyrrhus_of_Epirus",
+			"importance": 83,
 			"office": "Q622602",
 			"from": "-273",
 			"to": "-271"
@@ -190,6 +211,7 @@
 			"wd": "Q313847",
 			"name": "Demetrius II Aetolicus",
 			"wiki": "Demetrius_II_Aetolicus",
+			"importance": 30,
 			"office": "Q622602",
 			"from": "-238",
 			"to": "-228"
@@ -198,6 +220,7 @@
 			"wd": "Q108816",
 			"name": "Antigonus III Doson",
 			"wiki": "Antigonus_III_Doson",
+			"importance": 36,
 			"office": "Q622602",
 			"from": "-228",
 			"to": "-220"
@@ -206,6 +229,7 @@
 			"wd": "Q237248",
 			"name": "Philip V of Macedon",
 			"wiki": "Philip_V_of_Macedon",
+			"importance": 45,
 			"office": "Q622602",
 			"from": "-220",
 			"to": "-178"
@@ -214,6 +238,7 @@
 			"wd": "Q207363",
 			"name": "Perseus of Macedon",
 			"wiki": "Perseus_of_Macedon",
+			"importance": 45,
 			"office": "Q622602",
 			"from": "-178",
 			"to": "-167"
@@ -222,78 +247,91 @@
 			"wd": "Q313901",
 			"name": "Alcetas I of Macedon",
 			"wiki": "Alcetas_of_Macedon",
+			"importance": 29,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q297086",
 			"name": "Alexandros I of Macedon",
 			"wiki": "Alexander_I_of_Macedon",
+			"importance": 38,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q313912",
 			"name": "Amyntas I of Macedon",
 			"wiki": "Amyntas_I_of_Macedon",
+			"importance": 35,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q26846",
 			"name": "Archelaus I of Macedon",
 			"wiki": "Archelaus_of_Macedon",
+			"importance": 35,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q252091",
 			"name": "Argaeus I of Macedon",
 			"wiki": "Argaeus_I_of_Macedon",
+			"importance": 27,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q351844",
 			"name": "Argaeus II of Macedon",
 			"wiki": "Argaeus_II_of_Macedon",
+			"importance": 27,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q383036",
 			"name": "Coenus",
 			"wiki": "Coenus_of_Macedon",
+			"importance": 28,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q469771",
 			"name": "Crateuas of Macedon",
 			"wiki": "Crateuas_of_Macedon",
+			"importance": 25,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q359583",
 			"name": "Orestes of Macedon",
 			"wiki": "Orestes_of_Macedon",
+			"importance": 26,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q313889",
 			"name": "Perdiccas I of Macedon",
 			"wiki": "Perdiccas_I_of_Macedon",
+			"importance": 32,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q318426",
 			"name": "Perdiccas II of Macedon",
 			"wiki": "Perdiccas_II_of_Macedon",
+			"importance": 32,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q318417",
 			"name": "Philip I of Macedon",
 			"wiki": "Philip_I_of_Macedon",
+			"importance": 31,
 			"office": "Q622602"
 		},
 		{
 			"wd": "Q726358",
 			"name": "Tyrimmas of Macedon",
 			"wiki": "Tyrimmas_of_Macedon",
+			"importance": 24,
 			"office": "Q622602"
 		}
 	]

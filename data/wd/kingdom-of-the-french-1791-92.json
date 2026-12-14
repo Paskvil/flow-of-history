@@ -44,6 +44,7 @@
 			"wd": "Q7732",
 			"name": "Louis XVI of France",
 			"wiki": "Louis_XVI",
+			"importance": 126,
 			"office": "Q3439814",
 			"from": "1791-09-04",
 			"to": "1792-08-10"
@@ -52,6 +53,7 @@
 			"wd": "Q7750",
 			"name": "Louis XVIII of France",
 			"wiki": "Louis_XVIII",
+			"importance": 90,
 			"office": "Q3439814",
 			"from": "1814-04-06",
 			"to": "1815-03-20"
@@ -60,6 +62,7 @@
 			"wd": "Q7750",
 			"name": "Louis XVIII of France",
 			"wiki": "Louis_XVIII",
+			"importance": 90,
 			"office": "Q3439814",
 			"from": "1815-07-08",
 			"to": "1824-09-16"
@@ -68,6 +71,7 @@
 			"wd": "Q7771",
 			"name": "Louis-Philippe I",
 			"wiki": "Louis_Philippe_I",
+			"importance": 84,
 			"office": "Q3439814",
 			"from": "1830-08-09",
 			"to": "1848-02-24"

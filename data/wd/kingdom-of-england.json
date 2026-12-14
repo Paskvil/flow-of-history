@@ -56,6 +56,7 @@
 			"wd": "Q83476",
 			"name": "Alfred the Great",
 			"wiki": "Alfred_the_Great",
+			"importance": 102,
 			"office": "Q18810062",
 			"from": "871-04-27",
 			"to": "899-10-30"
@@ -64,6 +65,7 @@
 			"wd": "Q187114",
 			"name": "Edward the Elder",
 			"wiki": "Edward_the_Elder",
+			"importance": 60,
 			"office": "Q18810062",
 			"from": "899-10-30",
 			"to": "924-07-22"
@@ -72,6 +74,7 @@
 			"wd": "Q170017",
 			"name": "Æthelstan",
 			"wiki": "Æthelstan",
+			"importance": 74,
 			"office": "Q18810062",
 			"from": "927",
 			"to": "939-11-01"
@@ -80,6 +83,7 @@
 			"wd": "Q190166",
 			"name": "Edmund I",
 			"wiki": "Edmund_I",
+			"importance": 61,
 			"office": "Q18810062",
 			"from": "939-11-06",
 			"to": "946-05-31"
@@ -88,6 +92,7 @@
 			"wd": "Q191767",
 			"name": "Edred of England",
 			"wiki": "Eadred",
+			"importance": 58,
 			"office": "Q18810062",
 			"from": "946",
 			"to": "955-11-28"
@@ -96,6 +101,7 @@
 			"wd": "Q191203",
 			"name": "Eadwig",
 			"wiki": "Eadwig",
+			"importance": 58,
 			"office": "Q18810062",
 			"from": "955",
 			"to": "959-10-06"
@@ -104,6 +110,7 @@
 			"wd": "Q192925",
 			"name": "Edgar of England",
 			"wiki": "Edgar,_King_of_England",
+			"importance": 59,
 			"office": "Q18810062",
 			"from": "959-10-06",
 			"to": "975-07-13"
@@ -112,6 +119,7 @@
 			"wd": "Q192920",
 			"name": "Edward the Martyr",
 			"wiki": "Edward_the_Martyr",
+			"importance": 54,
 			"office": "Q18810062",
 			"from": "975-07-13",
 			"to": "978-03-23"
@@ -120,6 +128,7 @@
 			"wd": "Q183499",
 			"name": "Æthelred the Unready",
 			"wiki": "Æthelred_the_Unready",
+			"importance": 60,
 			"office": "Q18810062",
 			"from": "978",
 			"to": "1013"
@@ -128,6 +137,7 @@
 			"wd": "Q181896",
 			"name": "Swein Forkbeard",
 			"wiki": "Swein_Forkbeard",
+			"importance": 60,
 			"office": "Q18810062",
 			"from": "1013",
 			"to": "1014-02-09"
@@ -136,6 +146,7 @@
 			"wd": "Q183499",
 			"name": "Æthelred the Unready",
 			"wiki": "Æthelred_the_Unready",
+			"importance": 60,
 			"office": "Q18810062",
 			"from": "1014",
 			"to": "1016-04-29"
@@ -144,6 +155,7 @@
 			"wd": "Q134128",
 			"name": "Cnut the Great",
 			"wiki": "Cnut",
+			"importance": 78,
 			"office": "Q18810062",
 			"from": "1016",
 			"to": "1035-11-18"
@@ -152,6 +164,7 @@
 			"wd": "Q188684",
 			"name": "Edmund II of England",
 			"wiki": "Edmund_Ironside",
+			"importance": 59,
 			"office": "Q18810062",
 			"from": "1016",
 			"to": "1016-12-06"
@@ -160,6 +173,7 @@
 			"wd": "Q188627",
 			"name": "Harold Harefoot",
 			"wiki": "Harold_Harefoot",
+			"importance": 57,
 			"office": "Q18810062",
 			"from": "1037",
 			"to": "1040-03-23"
@@ -168,6 +182,7 @@
 			"wd": "Q190091",
 			"name": "Harthacanute",
 			"wiki": "Harthacnut",
+			"importance": 55,
 			"office": "Q18810062",
 			"from": "1040-03-29",
 			"to": "1042-06-14"
@@ -176,6 +191,7 @@
 			"wd": "Q130005",
 			"name": "Edward the Confessor",
 			"wiki": "Edward_the_Confessor",
+			"importance": 70,
 			"office": "Q18810062",
 			"from": "1042",
 			"to": "1066-01-11"
@@ -184,6 +200,7 @@
 			"wd": "Q159597",
 			"name": "Harold Godwinson",
 			"wiki": "Harold_Godwinson",
+			"importance": 76,
 			"office": "Q18810062",
 			"from": "1066-01-11",
 			"to": "1066-10-20"
@@ -192,6 +209,7 @@
 			"wd": "Q37594",
 			"name": "William the Conqueror",
 			"wiki": "William_the_Conqueror",
+			"importance": 113,
 			"office": "Q18810062",
 			"from": "1066-12-31",
 			"to": "1087-09-15"
@@ -200,6 +218,7 @@
 			"wd": "Q102005",
 			"name": "William II of England",
 			"wiki": "William_II_of_England",
+			"importance": 73,
 			"office": "Q18810062",
 			"from": "1087-10-02",
 			"to": "1100-08-09"
@@ -208,6 +227,7 @@
 			"wd": "Q101384",
 			"name": "Henry I of England",
 			"wiki": "Henry_I_of_England",
+			"importance": 81,
 			"office": "Q18810062",
 			"from": "1100-08-09",
 			"to": "1135-12-08"
@@ -216,6 +236,7 @@
 			"wd": "Q60849",
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
+			"importance": 68,
 			"office": "Q18810062",
 			"from": "1135-12-29",
 			"to": "1141-04"
@@ -224,6 +245,7 @@
 			"wd": "Q60849",
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
+			"importance": 68,
 			"office": "Q18810062",
 			"from": "1141-11",
 			"to": "1154-11-01"
@@ -232,6 +254,7 @@
 			"wd": "Q102140",
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
+			"importance": 85,
 			"office": "Q18810062",
 			"from": "1154-12-26",
 			"to": "1189-07-13"
@@ -240,6 +263,7 @@
 			"wd": "Q42305",
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
+			"importance": 113,
 			"office": "Q18810062",
 			"from": "1189-09-10",
 			"to": "1199-04-13"
@@ -248,6 +272,7 @@
 			"wd": "Q129308",
 			"name": "John, King of England",
 			"wiki": "John,_King_of_England",
+			"importance": 93,
 			"office": "Q18810062",
 			"from": "1199-04-13",
 			"to": "1216-10-26"
@@ -256,6 +281,7 @@
 			"wd": "Q160311",
 			"name": "Henry III of England",
 			"wiki": "Henry_III_of_England",
+			"importance": 76,
 			"office": "Q18810062",
 			"from": "1216-11-04",
 			"to": "1272-11-23"
@@ -264,6 +290,7 @@
 			"wd": "Q57798",
 			"name": "Edward I of England",
 			"wiki": "Edward_I",
+			"importance": 88,
 			"office": "Q18810062",
 			"from": "1272-11-23",
 			"to": "1307-07-15"
@@ -272,6 +299,7 @@
 			"wd": "Q5236",
 			"name": "Edward II of England",
 			"wiki": "Edward_II",
+			"importance": 77,
 			"office": "Q18810062",
 			"from": "1307-07-15",
 			"to": "1327-02-02"
@@ -280,6 +308,7 @@
 			"wd": "Q129247",
 			"name": "Edward III of England",
 			"wiki": "Edward_III",
+			"importance": 84,
 			"office": "Q18810062",
 			"from": "1327-02-02",
 			"to": "1377-06-29"
@@ -288,6 +317,7 @@
 			"wd": "Q81000",
 			"name": "Richard II of England",
 			"wiki": "Richard_II_of_England",
+			"importance": 75,
 			"office": "Q18810062",
 			"from": "1377-06-29",
 			"to": "1399-10-08"
@@ -296,6 +326,7 @@
 			"wd": "Q161866",
 			"name": "Henry IV of England",
 			"wiki": "Henry_IV_of_England",
+			"importance": 75,
 			"office": "Q18810062",
 			"from": "1399-10-08",
 			"to": "1413-03-29"
@@ -304,6 +335,7 @@
 			"wd": "Q131581",
 			"name": "Henry V of England",
 			"wiki": "Henry_V_of_England",
+			"importance": 87,
 			"office": "Q18810062",
 			"from": "1413-03-29",
 			"to": "1422-09-09"
@@ -312,6 +344,7 @@
 			"wd": "Q160337",
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
+			"importance": 76,
 			"office": "Q18810062",
 			"from": "1422-09-09",
 			"to": "1461-03-13"
@@ -320,6 +353,7 @@
 			"wd": "Q160341",
 			"name": "Edward IV of England",
 			"wiki": "Edward_IV",
+			"importance": 77,
 			"office": "Q18810062",
 			"from": "1461-03-13",
 			"to": "1470-10-12"
@@ -328,6 +362,7 @@
 			"wd": "Q160337",
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
+			"importance": 76,
 			"office": "Q18810062",
 			"from": "1470-10-12",
 			"to": "1471-04-13"
@@ -336,6 +371,7 @@
 			"wd": "Q160341",
 			"name": "Edward IV of England",
 			"wiki": "Edward_IV",
+			"importance": 77,
 			"office": "Q18810062",
 			"from": "1471-04-20",
 			"to": "1483-04-18"
@@ -344,6 +380,7 @@
 			"wd": "Q170470",
 			"name": "Edward V of England",
 			"wiki": "Edward_V",
+			"importance": 69,
 			"office": "Q18810062",
 			"from": "1483-04-18",
 			"to": "1483-07-05"
@@ -352,6 +389,7 @@
 			"wd": "Q133028",
 			"name": "Richard III of England",
 			"wiki": "Richard_III_of_England",
+			"importance": 88,
 			"office": "Q18810062",
 			"from": "1483-07-05",
 			"to": "1485-08-31"
@@ -360,6 +398,7 @@
 			"wd": "Q675493",
 			"name": "Henry VII of England",
 			"wiki": "Henry_VII_of_England",
+			"importance": 85,
 			"office": "Q18810062",
 			"from": "1485-08-31",
 			"to": "1509-05-01"
@@ -368,6 +407,7 @@
 			"wd": "Q38370",
 			"name": "Henry VIII of England",
 			"wiki": "Henry_VIII",
+			"importance": 120,
 			"office": "Q18810062",
 			"from": "1509-05-01",
 			"to": "1547-02-07"
@@ -376,6 +416,7 @@
 			"wd": "Q83229",
 			"name": "Edward VI of England",
 			"wiki": "Edward_VI",
+			"importance": 95,
 			"office": "Q18810062",
 			"from": "1547-02-07",
 			"to": "1553-07-16"
@@ -384,6 +425,7 @@
 			"wd": "Q162356",
 			"name": "Lady Jane Grey",
 			"wiki": "Lady_Jane_Grey",
+			"importance": 81,
 			"office": "Q18810062",
 			"from": "1553-07-20",
 			"to": "1553-07-29"
@@ -392,6 +434,7 @@
 			"wd": "Q82674",
 			"name": "Mary I",
 			"wiki": "Mary_I",
+			"importance": 103,
 			"office": "Q18810062",
 			"from": "1553-08-08",
 			"to": "1558-11-27"
@@ -400,6 +443,7 @@
 			"wd": "Q7207",
 			"name": "Elizabeth I of England",
 			"wiki": "Elizabeth_I",
+			"importance": 194,
 			"office": "Q18810062",
 			"from": "1558-11-27",
 			"to": "1603-03-24"
@@ -408,6 +452,7 @@
 			"wd": "Q79972",
 			"name": "James VI and I",
 			"wiki": "James_VI_and_I",
+			"importance": 97,
 			"office": "Q18810062",
 			"from": "1603-04-03",
 			"to": "1625-03-27"
@@ -416,6 +461,7 @@
 			"wd": "Q81506",
 			"name": "Charles I of England",
 			"wiki": "Charles_I_of_England",
+			"importance": 112,
 			"office": "Q18810062",
 			"from": "1625-03-27",
 			"to": "1649-01-30"
@@ -424,6 +470,7 @@
 			"wd": "Q122553",
 			"name": "Charles II of England",
 			"wiki": "Charles_II_of_England",
+			"importance": 98,
 			"office": "Q18810062",
 			"from": "1660-06-08",
 			"to": "1685-02-16"
@@ -432,6 +479,7 @@
 			"wd": "Q126188",
 			"name": "James II of England",
 			"wiki": "James_II_of_England",
+			"importance": 89,
 			"office": "Q18810062",
 			"from": "1685-02-06",
 			"to": "1688-12-11"
@@ -440,6 +488,7 @@
 			"wd": "Q130812",
 			"name": "Mary II of England",
 			"wiki": "Mary_II",
+			"importance": 79,
 			"office": "Q18810062",
 			"from": "1689-02-13",
 			"to": "1694-12-28"
@@ -448,6 +497,7 @@
 			"wd": "Q129987",
 			"name": "William III of England",
 			"wiki": "William_III_of_England",
+			"importance": 90,
 			"office": "Q18810062",
 			"from": "1694-12-28",
 			"to": "1702-03-19"
@@ -456,6 +506,7 @@
 			"wd": "Q119702",
 			"name": "Anne of Great Britain",
 			"wiki": "Anne,_Queen_of_Great_Britain",
+			"importance": 94,
 			"office": "Q18810062",
 			"from": "1702-03-19",
 			"to": "1707-05-12"

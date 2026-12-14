@@ -22,6 +22,7 @@
 			"wd": "Q179846",
 			"name": "Dzhokhar Dudayev",
 			"wiki": "Dzhokhar_Dudayev",
+			"importance": 80,
 			"office": "Q7241280",
 			"from": "1991-11-09",
 			"to": "1996-04-21"
@@ -30,6 +31,7 @@
 			"wd": "Q313449",
 			"name": "Zelimkhan Yandarbiyev",
 			"wiki": "Zelimkhan_Yandarbiyev",
+			"importance": 38,
 			"office": "Q7241280",
 			"from": "1996-04-21",
 			"to": "1997-02-12"
@@ -38,6 +40,7 @@
 			"wd": "Q193354",
 			"name": "Aslan Maskhadov",
 			"wiki": "Aslan_Maskhadov",
+			"importance": 69,
 			"office": "Q7241280",
 			"from": "1997-02-12",
 			"to": "2005-03-08"
@@ -46,6 +49,7 @@
 			"wd": "Q247083",
 			"name": "Abdul-Halim Sadulayev",
 			"wiki": "Abdul-Halim_Sadulayev",
+			"importance": 29,
 			"office": "Q7241280",
 			"from": "2005-03-08",
 			"to": "2006-06-17"
@@ -54,6 +58,7 @@
 			"wd": "Q58813",
 			"name": "Omar Dokka",
 			"wiki": "Dokka_Umarov",
+			"importance": 43,
 			"office": "Q7241280",
 			"from": "2006-06-17",
 			"to": "2007-10-31"

@@ -72,6 +72,7 @@
 			"wd": "Q83100",
 			"name": "Osman I",
 			"wiki": "Osman_I",
+			"importance": 103,
 			"office": "Q15315411",
 			"from": "1299-10-04",
 			"to": "1324-08-29"
@@ -80,6 +81,7 @@
 			"wd": "Q133168",
 			"name": "Orhan",
 			"wiki": "Orhan",
+			"importance": 85,
 			"office": "Q15315411",
 			"from": "1326",
 			"to": "1362"
@@ -88,6 +90,7 @@
 			"wd": "Q96261",
 			"name": "Murad I",
 			"wiki": "Murad_I",
+			"importance": 77,
 			"office": "Q15315411",
 			"from": "1362",
 			"to": "1389"
@@ -96,6 +99,7 @@
 			"wd": "Q128358",
 			"name": "Bayezid I",
 			"wiki": "Bayezid_I",
+			"importance": 86,
 			"office": "Q15315411",
 			"from": "1389",
 			"to": "1402"
@@ -104,6 +108,7 @@
 			"wd": "Q168769",
 			"name": "Mehmed I",
 			"wiki": "Mehmed_I",
+			"importance": 74,
 			"office": "Q15315411",
 			"from": "1413-07-14",
 			"to": "1421-06-13"
@@ -112,6 +117,7 @@
 			"wd": "Q131394",
 			"name": "Murad II",
 			"wiki": "Murad_II",
+			"importance": 82,
 			"office": "Q15315411",
 			"from": "1421-06-13",
 			"to": "1444-08-10"
@@ -120,6 +126,7 @@
 			"wd": "Q34503",
 			"name": "Mehmed II",
 			"wiki": "Mehmed_II",
+			"importance": 123,
 			"office": "Q15315411",
 			"from": "1444",
 			"to": "1446"
@@ -128,6 +135,7 @@
 			"wd": "Q131394",
 			"name": "Murad II",
 			"wiki": "Murad_II",
+			"importance": 82,
 			"office": "Q15315411",
 			"from": "1446-09-10",
 			"to": "1451-02-21"
@@ -136,6 +144,7 @@
 			"wd": "Q34503",
 			"name": "Mehmed II",
 			"wiki": "Mehmed_II",
+			"importance": 123,
 			"office": "Q15315411",
 			"from": "1451-02-21",
 			"to": "1481-05-21"
@@ -144,6 +153,7 @@
 			"wd": "Q165983",
 			"name": "Bayezid II",
 			"wiki": "Bayezid_II",
+			"importance": 80,
 			"office": "Q15315411",
 			"from": "1481",
 			"to": "1512"
@@ -152,6 +162,7 @@
 			"wd": "Q494660",
 			"name": "Selim I",
 			"wiki": "Selim_I",
+			"importance": 91,
 			"office": "Q15315411",
 			"from": "1512-05-15",
 			"to": "1520-10-02"
@@ -160,6 +171,7 @@
 			"wd": "Q8474",
 			"name": "Suleiman the Magnificent",
 			"wiki": "Suleiman_the_Magnificent",
+			"importance": 154,
 			"office": "Q15315411",
 			"from": "1520-10-20",
 			"to": "1566-09-27"
@@ -168,6 +180,7 @@
 			"wd": "Q161872",
 			"name": "Selim II",
 			"wiki": "Selim_II",
+			"importance": 78,
 			"office": "Q15315411",
 			"from": "1566",
 			"to": "1574"
@@ -176,6 +189,7 @@
 			"wd": "Q159934",
 			"name": "Murad III",
 			"wiki": "Murad_III",
+			"importance": 80,
 			"office": "Q15315411",
 			"from": "1574",
 			"to": "1595"
@@ -184,6 +198,7 @@
 			"wd": "Q171465",
 			"name": "Mehmed III",
 			"wiki": "Mehmed_III",
+			"importance": 75,
 			"office": "Q15315411",
 			"from": "1595-01-15",
 			"to": "1603-12-22"
@@ -192,6 +207,7 @@
 			"wd": "Q114749",
 			"name": "Ahmed I",
 			"wiki": "Ahmed_I",
+			"importance": 74,
 			"office": "Q15315411",
 			"from": "1603",
 			"to": "1617"
@@ -200,6 +216,7 @@
 			"wd": "Q174798",
 			"name": "Mustafa I",
 			"wiki": "Mustafa_I",
+			"importance": 72,
 			"office": "Q15315411",
 			"from": "1617-11-22",
 			"to": "1618-02-26"
@@ -208,6 +225,7 @@
 			"wd": "Q172056",
 			"name": "Osman II",
 			"wiki": "Osman_II",
+			"importance": 75,
 			"office": "Q15315411",
 			"from": "1618-02-26",
 			"to": "1622-03-20"
@@ -216,6 +234,7 @@
 			"wd": "Q174798",
 			"name": "Mustafa I",
 			"wiki": "Mustafa_I",
+			"importance": 72,
 			"office": "Q15315411",
 			"from": "1622-05-20",
 			"to": "1623-09-10"
@@ -224,6 +243,7 @@
 			"wd": "Q174762",
 			"name": "Murad IV",
 			"wiki": "Murad_IV",
+			"importance": 75,
 			"office": "Q15315411",
 			"from": "1623-09-10",
 			"to": "1640-02-09"
@@ -232,6 +252,7 @@
 			"wd": "Q168776",
 			"name": "Ibrahim I",
 			"wiki": "Ibrahim_of_the_Ottoman_Empire",
+			"importance": 74,
 			"office": "Q15315411",
 			"from": "1640-02-09",
 			"to": "1648-08-12"
@@ -240,6 +261,7 @@
 			"wd": "Q170514",
 			"name": "Mehmed IV",
 			"wiki": "Mehmed_IV",
+			"importance": 73,
 			"office": "Q15315411",
 			"from": "1648-08-12",
 			"to": "1687-11-08"
@@ -248,6 +270,7 @@
 			"wd": "Q172061",
 			"name": "Suleiman II",
 			"wiki": "Suleiman_II_(Ottoman_sultan)",
+			"importance": 72,
 			"office": "Q15315411",
 			"from": "1687-11-08",
 			"to": "1691-06-22"
@@ -256,6 +279,7 @@
 			"wd": "Q199660",
 			"name": "Ahmed II",
 			"wiki": "Ahmed_II",
+			"importance": 67,
 			"office": "Q15315411",
 			"from": "1691-06-22",
 			"to": "1695-02-06"
@@ -264,6 +288,7 @@
 			"wd": "Q199659",
 			"name": "Mustafa II",
 			"wiki": "Mustafa_II",
+			"importance": 68,
 			"office": "Q15315411",
 			"from": "1695-02-06",
 			"to": "1703-12-28"
@@ -272,6 +297,7 @@
 			"wd": "Q199482",
 			"name": "Ahmed III",
 			"wiki": "Ahmed_III",
+			"importance": 72,
 			"office": "Q15315411",
 			"from": "1703-12-28",
 			"to": "1730-09-20"
@@ -280,6 +306,7 @@
 			"wd": "Q199481",
 			"name": "Mahmud I",
 			"wiki": "Mahmud_I",
+			"importance": 69,
 			"office": "Q15315411",
 			"from": "1730-09-20",
 			"to": "1754-12-13"
@@ -288,6 +315,7 @@
 			"wd": "Q199825",
 			"name": "Osman III",
 			"wiki": "Osman_III",
+			"importance": 67,
 			"office": "Q15315411",
 			"from": "1754-12-13",
 			"to": "1757-10-30"
@@ -296,6 +324,7 @@
 			"wd": "Q199484",
 			"name": "Mustafa III",
 			"wiki": "Mustafa_III",
+			"importance": 70,
 			"office": "Q15315411",
 			"from": "1757-10-30",
 			"to": "1774-01-21"
@@ -304,6 +333,7 @@
 			"wd": "Q170707",
 			"name": "Abdul Hamid I",
 			"wiki": "Abdul_Hamid_I",
+			"importance": 72,
 			"office": "Q15315411",
 			"from": "1774-01-21",
 			"to": "1789-04-07"
@@ -312,6 +342,7 @@
 			"wd": "Q199633",
 			"name": "Selim III",
 			"wiki": "Selim_III",
+			"importance": 76,
 			"office": "Q15315411",
 			"from": "1789-04-07",
 			"to": "1807-05-29"
@@ -320,6 +351,7 @@
 			"wd": "Q199830",
 			"name": "Mustafa IV",
 			"wiki": "Mustafa_IV",
+			"importance": 66,
 			"office": "Q15315411",
 			"from": "1807-05-29",
 			"to": "1808-11-15"
@@ -328,6 +360,7 @@
 			"wd": "Q174791",
 			"name": "Mahmud II",
 			"wiki": "Mahmud_II",
+			"importance": 79,
 			"office": "Q15315411",
 			"from": "1808-11-15",
 			"to": "1839-07-01"
@@ -336,6 +369,7 @@
 			"wd": "Q174772",
 			"name": "Abdülmecid I",
 			"wiki": "Abdülmecid_I",
+			"importance": 74,
 			"office": "Q15315411",
 			"from": "1839-07-02",
 			"to": "1861-06-25"
@@ -344,6 +378,7 @@
 			"wd": "Q151500",
 			"name": "Abdülaziz",
 			"wiki": "Abdulaziz",
+			"importance": 75,
 			"office": "Q15315411",
 			"from": "1861-06-25",
 			"to": "1876-05-30"
@@ -352,6 +387,7 @@
 			"wd": "Q199827",
 			"name": "Murad V",
 			"wiki": "Murad_V",
+			"importance": 67,
 			"office": "Q15315411",
 			"from": "1876-05-30",
 			"to": "1876-08-31"
@@ -360,6 +396,7 @@
 			"wd": "Q134817",
 			"name": "Abdul Hamid II",
 			"wiki": "Abdul_Hamid_II",
+			"importance": 104,
 			"office": "Q15315411",
 			"from": "1876-08-31",
 			"to": "1909-04-27"
@@ -368,6 +405,7 @@
 			"wd": "Q151494",
 			"name": "Mehmed V",
 			"wiki": "Mehmed_V",
+			"importance": 73,
 			"office": "Q15315411",
 			"from": "1909-04-27",
 			"to": "1918-07-03"
@@ -376,6 +414,7 @@
 			"wd": "Q162543",
 			"name": "Mehmed VI",
 			"wiki": "Mehmed_VI",
+			"importance": 81,
 			"office": "Q15315411",
 			"from": "1918-07-03",
 			"to": "1922-11-19"
@@ -384,6 +423,7 @@
 			"wd": "Q2561556",
 			"name": "Mehmed Abdülaziz Efendi",
 			"wiki": "Şehzade_Mehmed_Abdulaziz",
+			"importance": 15,
 			"office": "Q15315411",
 			"from": "1973-05-19",
 			"to": "1977-01-19"
@@ -392,6 +432,7 @@
 			"wd": "Q2667099",
 			"name": "Şehzade Ali Vâsib",
 			"wiki": "Şehzade_Ali_Vasib",
+			"importance": 17,
 			"office": "Q15315411",
 			"from": "1977-01-19",
 			"to": "1983-12-09"
@@ -400,42 +441,49 @@
 			"wd": "Q2666876",
 			"name": "Ahmed Nihad Efendi",
 			"wiki": "Şehzade_Ahmed_Nihad",
+			"importance": 25,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q441311",
 			"name": "Cem Sultan",
 			"wiki": "Cem_Sultan",
+			"importance": 37,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q1085744",
 			"name": "İsa Çelebi",
 			"wiki": "İsa_Çelebi",
+			"importance": 25,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q922847",
 			"name": "Mehmed Orhan Osmanoğlu",
 			"wiki": "Şehzade_Mehmed_Orhan",
+			"importance": 23,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q1095287",
 			"name": "Musa Çelebi",
 			"wiki": "Musa_Çelebi",
+			"importance": 31,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q2667123",
 			"name": "Osman Fuad Efendi",
 			"wiki": "Şehzade_Osman_Fuad",
+			"importance": 18,
 			"office": "Q15315411"
 		},
 		{
 			"wd": "Q4819583",
 			"name": "Şehzade Mehmed Ertuğrul",
 			"wiki": "Şehzade_Mehmed_Ertuğrul",
+			"importance": 8,
 			"office": "Q15315411"
 		}
 	]

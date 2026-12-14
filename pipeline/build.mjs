@@ -137,7 +137,7 @@ function buildRulers(s, sp) {
 			report.rulersMerged++;
 			continue;
 		}
-		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...rs });
+		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...rs });
 	}
 	return out.map(({ wd, ...r }) => r);
 }

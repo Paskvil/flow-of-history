@@ -22,6 +22,7 @@
 			"wd": "Q150726",
 			"name": "Maximilian I",
 			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
+			"importance": 81,
 			"office": "Q16145107",
 			"from": "1477",
 			"to": "1519-01-22"
@@ -30,6 +31,7 @@
 			"wd": "Q298892",
 			"name": "Philip the Bold",
 			"wiki": "Philip_the_Bold",
+			"importance": 48,
 			"office": "Q16145107"
 		}
 	]

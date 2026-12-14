@@ -44,6 +44,7 @@
 			"wd": "Q644755",
 			"name": "Otto von Kerpen",
 			"wiki": "Otto_von_Kerpen",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1208",
 			"to": "1209"
@@ -52,6 +53,7 @@
 			"wd": "Q722011",
 			"name": "Heinrich von Tunna",
 			"wiki": "Heinrich_von_Tunna",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1209",
 			"to": "1239"
@@ -60,6 +62,7 @@
 			"wd": "Q57994",
 			"name": "Hermann von Salza",
 			"wiki": "Hermann_von_Salza",
+			"importance": 31,
 			"office": "Q9373006",
 			"from": "1239",
 			"to": "1240"
@@ -68,6 +71,7 @@
 			"wd": "Q65456",
 			"name": "Gerhard von Malberg",
 			"wiki": "Gerhard_von_Malberg",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1240",
 			"to": "1244"
@@ -76,6 +80,7 @@
 			"wd": "Q61952",
 			"name": "Konrad von Thüringen",
 			"wiki": "Conrad_of_Thuringia",
+			"importance": 20,
 			"office": "Q9373006",
 			"from": "1240",
 			"to": "1244"
@@ -84,6 +89,7 @@
 			"wd": "Q65412",
 			"name": "Heinrich von Hohenlohe",
 			"wiki": "Heinrich_von_Hohenlohe",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1249",
 			"to": "1252"
@@ -92,6 +98,7 @@
 			"wd": "Q65431",
 			"name": "Gunther von Wüllersleben",
 			"wiki": "Günther_von_Wüllersleben",
+			"importance": 12,
 			"office": "Q9373006",
 			"from": "1252",
 			"to": "1256"
@@ -100,6 +107,7 @@
 			"wd": "Q65440",
 			"name": "Poppo von Osterna",
 			"wiki": "Poppo_von_Osterna",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1256",
 			"to": "1273"
@@ -108,6 +116,7 @@
 			"wd": "Q64252",
 			"name": "Anno von Sangershausen",
 			"wiki": "Anno_von_Sangershausen",
+			"importance": 15,
 			"office": "Q9373006",
 			"from": "1273",
 			"to": "1282"
@@ -116,6 +125,7 @@
 			"wd": "Q704511",
 			"name": "Burchard von Schwanden",
 			"wiki": "Burchard_von_Schwanden",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1283",
 			"to": "1290"
@@ -124,6 +134,7 @@
 			"wd": "Q615579",
 			"name": "Hartmann von Heldrungen",
 			"wiki": "Hartmann_von_Heldrungen",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1283",
 			"to": "1290"
@@ -132,6 +143,7 @@
 			"wd": "Q64283",
 			"name": "Konrad von Feuchtwangen",
 			"wiki": "Konrad_von_Feuchtwangen",
+			"importance": 19,
 			"office": "Q9373006",
 			"from": "1297",
 			"to": "1303"
@@ -140,6 +152,7 @@
 			"wd": "Q693907",
 			"name": "Gottfried von Hohenlohe",
 			"wiki": "Gottfried_von_Hohenlohe",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1303",
 			"to": "1311"
@@ -148,6 +161,7 @@
 			"wd": "Q278914",
 			"name": "Siegfried von Feuchtwangen",
 			"wiki": "Siegfried_von_Feuchtwangen",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1311",
 			"to": "1324"
@@ -156,6 +170,7 @@
 			"wd": "Q698963",
 			"name": "Karl von Trier",
 			"wiki": "Karl_von_Trier",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1324",
 			"to": "1330"
@@ -164,6 +179,7 @@
 			"wd": "Q240032",
 			"name": "Werner von Orseln",
 			"wiki": "Werner_von_Orseln",
+			"importance": 15,
 			"office": "Q9373006",
 			"from": "1331",
 			"to": "1335"
@@ -172,6 +188,7 @@
 			"wd": "Q677345",
 			"name": "Luther von Braunschweig",
 			"wiki": "Luther_von_Braunschweig",
+			"importance": 15,
 			"office": "Q9373006",
 			"from": "1335",
 			"to": "1341"
@@ -180,6 +197,7 @@
 			"wd": "Q590388",
 			"name": "Dietrich von Altenburg",
 			"wiki": "Dietrich_von_Altenburg",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1342",
 			"to": "1345"
@@ -188,6 +206,7 @@
 			"wd": "Q672408",
 			"name": "Ludolf König",
 			"wiki": "Ludolf_König_von_Wattzau",
+			"importance": 11,
 			"office": "Q9373006",
 			"from": "1345",
 			"to": "1351"
@@ -196,6 +215,7 @@
 			"wd": "Q684184",
 			"name": "Heinrich Dusemer",
 			"wiki": "Heinrich_Dusemer",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1351",
 			"to": "1382"
@@ -204,6 +224,7 @@
 			"wd": "Q683621",
 			"name": "Winrich von Kniprode",
 			"wiki": "Winrich_von_Kniprode",
+			"importance": 18,
 			"office": "Q9373006",
 			"from": "1351",
 			"to": "1382"
@@ -212,6 +233,7 @@
 			"wd": "Q819564",
 			"name": "Conrad Zöllner von Rothenstein",
 			"wiki": "Konrad_Zöllner_von_Rotenstein",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1382",
 			"to": "1390"
@@ -220,6 +242,7 @@
 			"wd": "Q65442",
 			"name": "Konrad von Wallenrode",
 			"wiki": "Konrad_von_Wallenrode",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1393",
 			"to": "1407"
@@ -228,6 +251,7 @@
 			"wd": "Q508965",
 			"name": "Konrad von Jungingen",
 			"wiki": "Konrad_von_Jungingen",
+			"importance": 24,
 			"office": "Q9373006",
 			"from": "1407",
 			"to": "1410"
@@ -236,6 +260,7 @@
 			"wd": "Q330895",
 			"name": "Ulrich von Jungingen",
 			"wiki": "Ulrich_von_Jungingen",
+			"importance": 28,
 			"office": "Q9373006",
 			"from": "1407",
 			"to": "1410"
@@ -244,6 +269,7 @@
 			"wd": "Q221559",
 			"name": "Heinrich von Plauen",
 			"wiki": "Heinrich_von_Plauen",
+			"importance": 19,
 			"office": "Q9373006",
 			"from": "1414",
 			"to": "1422"
@@ -252,6 +278,7 @@
 			"wd": "Q684456",
 			"name": "Michael Küchmeister von Sternberg",
 			"wiki": "Michael_Küchmeister_von_Sternberg",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1422",
 			"to": "1441"
@@ -267,6 +294,7 @@
 			"wd": "Q77415",
 			"name": "Paul von Rusdorf",
 			"wiki": "Paul_von_Rusdorf",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1441",
 			"to": "1449"
@@ -275,6 +303,7 @@
 			"wd": "Q65425",
 			"name": "Konrad von Erlichshausen",
 			"wiki": "Konrad_von_Erlichshausen",
+			"importance": 16,
 			"office": "Q9373006",
 			"from": "1450",
 			"to": "1467"
@@ -283,6 +312,7 @@
 			"wd": "Q684194",
 			"name": "Ludwig von Erlichshausen",
 			"wiki": "Ludwig_von_Erlichshausen",
+			"importance": 15,
 			"office": "Q9373006",
 			"from": "1467",
 			"to": "1470"
@@ -291,6 +321,7 @@
 			"wd": "Q65458",
 			"name": "Heinrich Reuß von Plauen",
 			"wiki": "Heinrich_Reuß_von_Plauen",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1470",
 			"to": "1477"
@@ -299,6 +330,7 @@
 			"wd": "Q695484",
 			"name": "Heinrich Reffle von Richtenberg",
 			"wiki": "Heinrich_Reffle_von_Richtenberg",
+			"importance": 14,
 			"office": "Q9373006",
 			"from": "1477",
 			"to": "1489"
@@ -307,6 +339,7 @@
 			"wd": "Q700189",
 			"name": "Martin Truchseß von Wetzhausen",
 			"wiki": "Martin_Truchseß_von_Wetzhausen",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1489",
 			"to": "1497"
@@ -315,6 +348,7 @@
 			"wd": "Q702822",
 			"name": "Johann von Tiefen",
 			"wiki": "Johann_von_Tiefen",
+			"importance": 17,
 			"office": "Q9373006",
 			"from": "1498",
 			"to": "1510"
@@ -323,6 +357,7 @@
 			"wd": "Q40433",
 			"name": "Albert, Duke in Prussia",
 			"wiki": "Albert,_Duke_of_Prussia",
+			"importance": 43,
 			"office": "Q9373006",
 			"from": "1511",
 			"to": "1525"
@@ -331,6 +366,7 @@
 			"wd": "Q262986",
 			"name": "Frederick of Saxony",
 			"wiki": "Frederick_of_Saxony_(Teutonic_Knight)",
+			"importance": 20,
 			"office": "Q9373006",
 			"from": "1511",
 			"to": "1525"
@@ -339,6 +375,7 @@
 			"wd": "Q698426",
 			"name": "Walter von Cronberg",
 			"wiki": "Walter_von_Cronberg",
+			"importance": 15,
 			"office": "Q9373006",
 			"from": "1527",
 			"to": "1543"
@@ -347,6 +384,7 @@
 			"wd": "Q662386",
 			"name": "Wolfgang Schutzbar",
 			"wiki": "Wolfgang_Schutzbar",
+			"importance": 11,
 			"office": "Q9373006",
 			"from": "1543",
 			"to": "1566"
@@ -355,6 +393,7 @@
 			"wd": "Q571507",
 			"name": "Georg Hund von Wenkheim",
 			"wiki": "Georg_Hund_von_Wenkheim",
+			"importance": 10,
 			"office": "Q9373006",
 			"from": "1572",
 			"to": "1590"
@@ -363,6 +402,7 @@
 			"wd": "Q560804",
 			"name": "Heinrich von Bobenhausen",
 			"wiki": "Heinrich_von_Bobenhausen",
+			"importance": 10,
 			"office": "Q9373006",
 			"from": "1590",
 			"to": "1618"
@@ -371,6 +411,7 @@
 			"wd": "Q283909",
 			"name": "Maximilian III, Archduke of Austria",
 			"wiki": "Maximilian_III_of_Austria",
+			"importance": 34,
 			"office": "Q9373006",
 			"from": "1590",
 			"to": "1618"
@@ -379,6 +420,7 @@
 			"wd": "Q112083",
 			"name": "Charles of Austria, Bishop of Wroclaw",
 			"wiki": "Charles_of_Austria,_Bishop_of_Breslau",
+			"importance": 21,
 			"office": "Q9373006",
 			"from": "1625",
 			"to": "1627"
@@ -387,6 +429,7 @@
 			"wd": "Q560764",
 			"name": "Johann Kaspar von Stadion",
 			"wiki": "Johann_Kaspar_von_Stadion",
+			"importance": 11,
 			"office": "Q9373006",
 			"from": "1627",
 			"to": "1641"
@@ -395,6 +438,7 @@
 			"wd": "Q476327",
 			"name": "John Eustach of Westernach",
 			"wiki": "Johann_Eustach_von_Westernach",
+			"importance": 10,
 			"office": "Q9373006",
 			"from": "1627",
 			"to": "1641"
@@ -403,6 +447,7 @@
 			"wd": "Q437295",
 			"name": "Archduke Leopold Wilhelm of Austria",
 			"wiki": "Archduke_Leopold_Wilhelm_of_Austria",
+			"importance": 27,
 			"office": "Q9373006",
 			"from": "1641",
 			"to": "1662"
@@ -411,6 +456,7 @@
 			"wd": "Q647419",
 			"name": "Archduke Charles Joseph of Austria",
 			"wiki": "Archduke_Charles_Joseph_of_Austria",
+			"importance": 21,
 			"office": "Q9373006",
 			"from": "1662",
 			"to": "1664"
@@ -419,6 +465,7 @@
 			"wd": "Q70832",
 			"name": "John Caspar of Ampringen",
 			"wiki": "Johann_Caspar_von_Ampringen",
+			"importance": 11,
 			"office": "Q9373006",
 			"from": "1684",
 			"to": "1694"
@@ -427,6 +474,7 @@
 			"wd": "Q67431",
 			"name": "Louis Anton of Pfalz-Neuburg",
 			"wiki": "Ludwig_Anton_von_Pfalz-Neuburg",
+			"importance": 12,
 			"office": "Q9373006",
 			"from": "1685",
 			"to": "1694"
@@ -435,6 +483,7 @@
 			"wd": "Q53109",
 			"name": "Count Palatine Francis Louis of Neuburg",
 			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
+			"importance": 17,
 			"office": "Q9373006",
 			"from": "1694",
 			"to": "1732"
@@ -443,6 +492,7 @@
 			"wd": "Q215086",
 			"name": "Clemens August of Bavaria",
 			"wiki": "Clemens_August_of_Bavaria",
+			"importance": 22,
 			"office": "Q9373006",
 			"from": "1761",
 			"to": "1780"
@@ -451,6 +501,7 @@
 			"wd": "Q158232",
 			"name": "Prince Charles Alexander of Lorraine",
 			"wiki": "Prince_Charles_Alexander_of_Lorraine",
+			"importance": 35,
 			"office": "Q9373006",
 			"from": "1761",
 			"to": "1780"
@@ -459,6 +510,7 @@
 			"wd": "Q93362",
 			"name": "Archduke Maximilian Francis of Austria",
 			"wiki": "Archduke_Maximilian_Francis_of_Austria",
+			"importance": 33,
 			"office": "Q9373006",
 			"from": "1801",
 			"to": "1804"
@@ -467,6 +519,7 @@
 			"wd": "Q84201",
 			"name": "Archduke Charles, Duke of Teschen",
 			"wiki": "Archduke_Charles,_Duke_of_Teschen",
+			"importance": 49,
 			"office": "Q9373006",
 			"from": "1804",
 			"to": "1835"
@@ -475,6 +528,7 @@
 			"wd": "Q595088",
 			"name": "Archduke Anton Victor of Austria",
 			"wiki": "Archduke_Anton_Victor_of_Austria",
+			"importance": 17,
 			"office": "Q9373006",
 			"from": "1835",
 			"to": "1863"
@@ -483,6 +537,7 @@
 			"wd": "Q78549",
 			"name": "Archduke Maximilian of Austria-Este",
 			"wiki": "Archduke_Maximilian_of_Austria-Este",
+			"importance": 18,
 			"office": "Q9373006",
 			"from": "1863",
 			"to": "1894"
@@ -491,6 +546,7 @@
 			"wd": "Q702090",
 			"name": "Archduke Wilhelm Franz of Austria",
 			"wiki": "Archduke_Wilhelm_Franz_of_Austria",
+			"importance": 18,
 			"office": "Q9373006",
 			"from": "1863",
 			"to": "1894"
@@ -499,6 +555,7 @@
 			"wd": "Q78578",
 			"name": "Archduke Eugen of Austria",
 			"wiki": "Archduke_Eugen_of_Austria",
+			"importance": 26,
 			"office": "Q9373006",
 			"from": "1923",
 			"to": "1933"
@@ -507,6 +564,7 @@
 			"wd": "Q668073",
 			"name": "Norbert Klein",
 			"wiki": "Norbert_Klein_(bishop)",
+			"importance": 13,
 			"office": "Q9373006",
 			"from": "1923",
 			"to": "1933"
@@ -515,54 +573,63 @@
 			"wd": "Q657831",
 			"name": "Arnold Othmar Wieland",
 			"wiki": "Arnold_Othmar_Wieland",
+			"importance": 13,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q523172",
 			"name": "Bruno Platter",
 			"wiki": "Bruno_Platter",
+			"importance": 19,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q571817",
 			"name": "Heinrich Walpot von Bassenheim",
 			"wiki": "Heinrich_Walpot_von_Bassenheim",
+			"importance": 19,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q667941",
 			"name": "Ildefons Pauler",
 			"wiki": "Ildefons_Pauler",
+			"importance": 11,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q571621",
 			"name": "Marian Tumler",
 			"wiki": "Marian_Tumler",
+			"importance": 11,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q382251",
 			"name": "Master Sibrand",
 			"wiki": "Master_Sibrand",
+			"importance": 12,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q477327",
 			"name": "Paul Heider",
 			"wiki": "Paul_Heider",
+			"importance": 10,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q112946",
 			"name": "Robert Schälzky",
 			"wiki": "Robert_Schälzky",
+			"importance": 13,
 			"office": "Q9373006"
 		},
 		{
 			"wd": "Q9374552",
 			"name": "Wilhelm von Urenbach",
 			"wiki": "Wilhelm_von_Urenbach",
+			"importance": 3,
 			"office": "Q9373006"
 		}
 	]

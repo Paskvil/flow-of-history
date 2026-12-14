@@ -28,6 +28,7 @@
 			"wd": "Q152877",
 			"name": "Alboin",
 			"wiki": "Alboin",
+			"importance": 40,
 			"office": "Q22997793",
 			"from": "560~d",
 			"to": "572"
@@ -36,6 +37,7 @@
 			"wd": "Q312406",
 			"name": "Cleph",
 			"wiki": "Cleph",
+			"importance": 34,
 			"office": "Q22997793",
 			"from": "572",
 			"to": "574"
@@ -44,6 +46,7 @@
 			"wd": "Q313395",
 			"name": "Authari",
 			"wiki": "Authari",
+			"importance": 34,
 			"office": "Q22997793",
 			"from": "584",
 			"to": "590-09-07"
@@ -52,6 +55,7 @@
 			"wd": "Q315276",
 			"name": "Agilulf",
 			"wiki": "Agilulf",
+			"importance": 32,
 			"office": "Q22997793",
 			"from": "591-05-03",
 			"to": "616-05-04"
@@ -60,6 +64,7 @@
 			"wd": "Q318237",
 			"name": "Ansprand",
 			"wiki": "Ansprand",
+			"importance": 30,
 			"office": "Q22997793",
 			"from": "712-03",
 			"to": "712-07"
@@ -68,6 +73,7 @@
 			"wd": "Q251836",
 			"name": "Liutprand, King of the Lombards",
 			"wiki": "Liutprand,_King_of_the_Lombards",
+			"importance": 40,
 			"office": "Q22997793",
 			"from": "712",
 			"to": "744"
@@ -76,12 +82,14 @@
 			"wd": "Q3044",
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
+			"importance": 191,
 			"office": "Q22997793",
 			"to": "814-02-01"
 		},
 		{
 			"wd": "Q3981402",
 			"name": "Tassia",
+			"importance": 2,
 			"office": "Q22997793"
 		}
 	]

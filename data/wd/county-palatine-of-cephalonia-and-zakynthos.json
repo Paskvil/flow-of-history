@@ -32,6 +32,7 @@
 			"wd": "Q1400153",
 			"name": "Riccardo Orsini",
 			"wiki": "Richard_Orsini",
+			"importance": 14,
 			"office": "Q27068005",
 			"from": "1250~d",
 			"to": "1304"
@@ -40,6 +41,7 @@
 			"wd": "Q3556477",
 			"name": "John I Orsini",
 			"wiki": "John_I_Orsini",
+			"importance": 13,
 			"office": "Q27068005",
 			"from": "1303",
 			"to": "1317"
@@ -48,6 +50,7 @@
 			"wd": "Q576971",
 			"name": "Nicholas Orsini",
 			"wiki": "Nicholas_Orsini",
+			"importance": 18,
 			"office": "Q27068005",
 			"from": "1317",
 			"to": "1323"
@@ -56,6 +59,7 @@
 			"wd": "Q552601",
 			"name": "John II Orsini",
 			"wiki": "John_II_Orsini",
+			"importance": 21,
 			"office": "Q27068005",
 			"from": "1323",
 			"to": "1325"
@@ -63,53 +67,62 @@
 		{
 			"wd": "Q59584783",
 			"name": "Antonio Tocco",
+			"importance": 3,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q878387",
 			"name": "Carlo I Tocco",
 			"wiki": "Carlo_I_Tocco",
+			"importance": 18,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q888476",
 			"name": "Carlo II Tocco",
 			"wiki": "Carlo_II_Tocco",
+			"importance": 16,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q576665",
 			"name": "John of Gravina",
 			"wiki": "John_of_Gravina",
+			"importance": 20,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q1371785",
 			"name": "Leonardo I Tocco",
 			"wiki": "Leonardo_I_Tocco",
+			"importance": 12,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q253704",
 			"name": "Leonardo III Tocco",
 			"wiki": "Leonardo_III_Tocco",
+			"importance": 19,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q1392836",
 			"name": "Maio I Orsini",
 			"wiki": "Matthew_Orsini",
+			"importance": 13,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q444109",
 			"name": "Matteo II Orsini",
+			"importance": 6,
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q878347",
 			"name": "Robert, Prince of Taranto",
 			"wiki": "Robert_of_Taranto",
+			"importance": 21,
 			"office": "Q27068005"
 		}
 	]

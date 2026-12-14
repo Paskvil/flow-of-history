@@ -36,6 +36,7 @@
 			"wd": "Q313219",
 			"name": "Jeroboam I",
 			"wiki": "Jeroboam",
+			"importance": 46,
 			"office": "Q26835654",
 			"from": "-929",
 			"to": "-908"
@@ -44,6 +45,7 @@
 			"wd": "Q313223",
 			"name": "Nadab",
 			"wiki": "Nadab_of_Israel",
+			"importance": 42,
 			"office": "Q26835654",
 			"from": "-908",
 			"to": "-907"
@@ -52,6 +54,7 @@
 			"wd": "Q313224",
 			"name": "Baasha",
 			"wiki": "Baasha_of_Israel",
+			"importance": 44,
 			"office": "Q26835654",
 			"from": "-907",
 			"to": "-885"
@@ -60,6 +63,7 @@
 			"wd": "Q319020",
 			"name": "Elah",
 			"wiki": "Elah_(king)",
+			"importance": 42,
 			"office": "Q26835654",
 			"from": "-885",
 			"to": "-884"
@@ -68,6 +72,7 @@
 			"wd": "Q313221",
 			"name": "Omri",
 			"wiki": "Omri",
+			"importance": 42,
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-873"
@@ -76,6 +81,7 @@
 			"wd": "Q887994",
 			"name": "Tibni",
 			"wiki": "Tibni",
+			"importance": 20,
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-879"
@@ -84,6 +90,7 @@
 			"wd": "Q313230",
 			"name": "Zimri",
 			"wiki": "Zimri_(king)",
+			"importance": 41,
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-884"
@@ -92,6 +99,7 @@
 			"wd": "Q235901",
 			"name": "Ahab",
 			"wiki": "Ahab",
+			"importance": 53,
 			"office": "Q26835654",
 			"from": "-873",
 			"to": "-852"
@@ -100,6 +108,7 @@
 			"wd": "Q313213",
 			"name": "Ahaziah",
 			"wiki": "Ahaziah_of_Israel",
+			"importance": 40,
 			"office": "Q26835654",
 			"from": "-852",
 			"to": "-851"
@@ -108,6 +117,7 @@
 			"wd": "Q334739",
 			"name": "Jehoram",
 			"wiki": "Jehoram_of_Israel",
+			"importance": 39,
 			"office": "Q26835654",
 			"from": "-851",
 			"to": "-840"
@@ -116,6 +126,7 @@
 			"wd": "Q313225",
 			"name": "Jehu",
 			"wiki": "Jehu",
+			"importance": 43,
 			"office": "Q26835654",
 			"from": "-840",
 			"to": "-813"
@@ -124,6 +135,7 @@
 			"wd": "Q334729",
 			"name": "Jehoahaz",
 			"wiki": "Jehoahaz_of_Israel",
+			"importance": 36,
 			"office": "Q26835654",
 			"from": "-813",
 			"to": "-797"
@@ -132,6 +144,7 @@
 			"wd": "Q334736",
 			"name": "Jehoash",
 			"wiki": "Jehoash_of_Israel",
+			"importance": 36,
 			"office": "Q26835654",
 			"from": "-797",
 			"to": "-781"
@@ -140,6 +153,7 @@
 			"wd": "Q313232",
 			"name": "Jeroboam II",
 			"wiki": "Jeroboam_II",
+			"importance": 38,
 			"office": "Q26835654",
 			"from": "-792",
 			"to": "-752"
@@ -148,6 +162,7 @@
 			"wd": "Q334726",
 			"name": "Zechariah",
 			"wiki": "Zechariah_of_Israel",
+			"importance": 36,
 			"office": "Q26835654",
 			"from": "-752",
 			"to": "-752"
@@ -156,6 +171,7 @@
 			"wd": "Q313212",
 			"name": "Menahem",
 			"wiki": "Menahem",
+			"importance": 36,
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-741"
@@ -164,6 +180,7 @@
 			"wd": "Q334744",
 			"name": "Pekah",
 			"wiki": "Pekah",
+			"importance": 39,
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-731"
@@ -172,6 +189,7 @@
 			"wd": "Q334748",
 			"name": "Shallum",
 			"wiki": "Shallum_of_Israel",
+			"importance": 36,
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-751"
@@ -180,6 +198,7 @@
 			"wd": "Q334756",
 			"name": "Pekahiah",
 			"wiki": "Pekahiah",
+			"importance": 38,
 			"office": "Q26835654",
 			"from": "-741",
 			"to": "-739"
@@ -188,6 +207,7 @@
 			"wd": "Q319038",
 			"name": "Hoshea",
 			"wiki": "Hoshea",
+			"importance": 41,
 			"office": "Q26835654",
 			"from": "-731",
 			"to": "-721"
@@ -196,6 +216,7 @@
 			"wd": "Q480279",
 			"name": "Abimelech",
 			"wiki": "Abimelech_(Judges)",
+			"importance": 39,
 			"office": "Q26835654"
 		}
 	]

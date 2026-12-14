@@ -44,6 +44,7 @@
 			"wd": "Q242688",
 			"name": "John Hunyadi",
 			"wiki": "John_Hunyadi",
+			"importance": 47,
 			"office": "Q16931742",
 			"from": "1446",
 			"to": "1453"
@@ -52,6 +53,7 @@
 			"wd": "Q78535",
 			"name": "Archduke Joseph August of Austria",
 			"wiki": "Archduke_Joseph_August_of_Austria",
+			"importance": 29,
 			"office": "Q16931742",
 			"from": "1919-08-06",
 			"to": "1919-08-23"
@@ -60,6 +62,7 @@
 			"wd": "Q117144",
 			"name": "Miklós Horthy",
 			"wiki": "Miklós_Horthy",
+			"importance": 68,
 			"office": "Q16931742",
 			"from": "1920-03-01",
 			"to": "1944-10-15"
@@ -68,6 +71,7 @@
 			"wd": "Q157040",
 			"name": "Lajos Kossuth",
 			"wiki": "Lajos_Kossuth",
+			"importance": 65,
 			"office": "Q16931742"
 		}
 	]

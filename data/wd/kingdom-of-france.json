@@ -73,6 +73,7 @@
 			"wd": "Q34428",
 			"name": "Philip II of France",
 			"wiki": "Philip_II_of_France",
+			"importance": 79,
 			"office": "Q18384454",
 			"from": "1180-09-25",
 			"to": "1223-07-21"
@@ -81,6 +82,7 @@
 			"wd": "Q165284",
 			"name": "Louis VIII of France",
 			"wiki": "Louis_VIII_of_France",
+			"importance": 72,
 			"office": "Q18384454",
 			"from": "1223-07-21",
 			"to": "1226-11-15"
@@ -89,6 +91,7 @@
 			"wd": "Q346",
 			"name": "Louis IX of France",
 			"wiki": "Louis_IX_of_France",
+			"importance": 94,
 			"office": "Q18384454",
 			"from": "1226-11-15",
 			"to": "1270-09-01"
@@ -97,6 +100,7 @@
 			"wd": "Q172203",
 			"name": "Philip III of France",
 			"wiki": "Philip_III_of_France",
+			"importance": 69,
 			"office": "Q18384454",
 			"from": "1270-09-01",
 			"to": "1285-10-12"
@@ -105,6 +109,7 @@
 			"wd": "Q130969",
 			"name": "Philip IV of France",
 			"wiki": "Philip_IV_of_France",
+			"importance": 85,
 			"office": "Q18384454",
 			"from": "1285-10-12",
 			"to": "1314-12-07"
@@ -113,6 +118,7 @@
 			"wd": "Q8384",
 			"name": "Louis X of France",
 			"wiki": "Louis_X_of_France",
+			"importance": 67,
 			"office": "Q18384454",
 			"from": "1314-12-07",
 			"to": "1316-06-13"
@@ -121,6 +127,7 @@
 			"wd": "Q8404",
 			"name": "John I of France",
 			"wiki": "John_I_of_France",
+			"importance": 59,
 			"office": "Q18384454",
 			"from": "1316-11-22",
 			"to": "1316-11-27"
@@ -129,6 +136,7 @@
 			"wd": "Q8433",
 			"name": "Philip V of France",
 			"wiki": "Philip_V_of_France",
+			"importance": 60,
 			"office": "Q18384454",
 			"from": "1316-11-27",
 			"to": "1322-01-11"
@@ -137,6 +145,7 @@
 			"wd": "Q174964",
 			"name": "Charles IV of France",
 			"wiki": "Charles_IV_of_France",
+			"importance": 66,
 			"office": "Q18384454",
 			"from": "1322-01-11",
 			"to": "1328-02-09"
@@ -145,6 +154,7 @@
 			"wd": "Q170586",
 			"name": "Philip VI of France",
 			"wiki": "Philip_VI_of_France",
+			"importance": 69,
 			"office": "Q18384454",
 			"from": "1328-04-09",
 			"to": "1350-08-30"
@@ -153,6 +163,7 @@
 			"wd": "Q169992",
 			"name": "John II of France",
 			"wiki": "John_II_of_France",
+			"importance": 67,
 			"office": "Q18384454",
 			"from": "1350-08-30",
 			"to": "1364-04-16"
@@ -161,6 +172,7 @@
 			"wd": "Q167782",
 			"name": "Charles V of France",
 			"wiki": "Charles_V_of_France",
+			"importance": 75,
 			"office": "Q18384454",
 			"from": "1364-04-16",
 			"to": "1380-09-24"
@@ -169,6 +181,7 @@
 			"wd": "Q160349",
 			"name": "Charles VI of France",
 			"wiki": "Charles_VI_of_France",
+			"importance": 80,
 			"office": "Q18384454",
 			"from": "1380-09-24",
 			"to": "1422-10-30"
@@ -177,6 +190,7 @@
 			"wd": "Q133372",
 			"name": "Charles VII of France",
 			"wiki": "Charles_VII_of_France",
+			"importance": 78,
 			"office": "Q18384454",
 			"from": "1422-11-08",
 			"to": "1461-08-09"
@@ -185,6 +199,7 @@
 			"wd": "Q8058",
 			"name": "Louis XI of France",
 			"wiki": "Louis_XI",
+			"importance": 85,
 			"office": "Q18384454",
 			"from": "1461-08-09",
 			"to": "1483-09-17"
@@ -193,6 +208,7 @@
 			"wd": "Q134452",
 			"name": "Charles VIII of France",
 			"wiki": "Charles_VIII_of_France",
+			"importance": 77,
 			"office": "Q18384454",
 			"from": "1483-09-17",
 			"to": "1498-04-25"
@@ -201,6 +217,7 @@
 			"wd": "Q58514",
 			"name": "Louis XII of France",
 			"wiki": "Louis_XII",
+			"importance": 81,
 			"office": "Q18384454",
 			"from": "1498-04-25",
 			"to": "1515-01-11"
@@ -209,6 +226,7 @@
 			"wd": "Q129857",
 			"name": "Francis I of France",
 			"wiki": "Francis_I_of_France",
+			"importance": 93,
 			"office": "Q18384454",
 			"from": "1515-01-11",
 			"to": "1547-04-10"
@@ -217,6 +235,7 @@
 			"wd": "Q132545",
 			"name": "Henry II of France",
 			"wiki": "Henry_II_of_France",
+			"importance": 73,
 			"office": "Q18384454",
 			"from": "1547-04-10",
 			"to": "1559-07-20"
@@ -225,6 +244,7 @@
 			"wd": "Q132548",
 			"name": "Francis II of France",
 			"wiki": "Francis_II_of_France",
+			"importance": 70,
 			"office": "Q18384454",
 			"from": "1559-07-30",
 			"to": "1560-12-25"
@@ -233,6 +253,7 @@
 			"wd": "Q134309",
 			"name": "Charles IX of France",
 			"wiki": "Charles_IX_of_France",
+			"importance": 76,
 			"office": "Q18384454",
 			"from": "1560-12-25",
 			"to": "1574-06-19"
@@ -241,6 +262,7 @@
 			"wd": "Q53448",
 			"name": "Henry III of France",
 			"wiki": "Henry_III_of_France",
+			"importance": 77,
 			"office": "Q18384454",
 			"from": "1574-06-19",
 			"to": "1589-08-02"
@@ -249,6 +271,7 @@
 			"wd": "Q936976",
 			"name": "Henry IV of France",
 			"wiki": "Henry_IV_of_France",
+			"importance": 105,
 			"office": "Q18384454",
 			"from": "1589-08-02",
 			"to": "1610-05-14"
@@ -257,6 +280,7 @@
 			"wd": "Q737533",
 			"name": "Louis XIII of France",
 			"wiki": "Louis_XIII",
+			"importance": 96,
 			"office": "Q18384454",
 			"from": "1610",
 			"to": "1617"
@@ -265,6 +289,7 @@
 			"wd": "Q737533",
 			"name": "Louis XIII of France",
 			"wiki": "Louis_XIII",
+			"importance": 96,
 			"office": "Q3439798",
 			"from": "1617-05-14",
 			"to": "1643-05-14"
@@ -273,6 +298,7 @@
 			"wd": "Q7742",
 			"name": "Louis XIV of France",
 			"wiki": "Louis_XIV",
+			"importance": 185,
 			"office": "Q3439798",
 			"from": "1643-05-14",
 			"to": "1715-09-01"
@@ -281,6 +307,7 @@
 			"wd": "Q7738",
 			"name": "Louis XV of France",
 			"wiki": "Louis_XV",
+			"importance": 106,
 			"office": "Q3439798",
 			"from": "1715-09-01",
 			"to": "1774-05-10"
@@ -289,6 +316,7 @@
 			"wd": "Q7732",
 			"name": "Louis XVI of France",
 			"wiki": "Louis_XVI",
+			"importance": 126,
 			"office": "Q3439798",
 			"from": "1774-05-10",
 			"to": "1791-09-04"
@@ -297,6 +325,7 @@
 			"wd": "Q49765",
 			"name": "Louis XVII of France",
 			"wiki": "Louis_XVII",
+			"importance": 61,
 			"office": "Q3439798",
 			"from": "1793",
 			"to": "1795-06-08"
@@ -305,6 +334,7 @@
 			"wd": "Q7758",
 			"name": "Charles X of France",
 			"wiki": "Charles_X_of_France",
+			"importance": 86,
 			"office": "Q3439798",
 			"from": "1824-09-16",
 			"to": "1830-08-02"

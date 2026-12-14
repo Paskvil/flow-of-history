@@ -49,6 +49,7 @@
 			"wd": "Q127318",
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
+			"importance": 108,
 			"office": "Q111722535",
 			"from": "1801-01-01",
 			"to": "1820-01-29"
@@ -57,6 +58,7 @@
 			"wd": "Q130586",
 			"name": "George IV of the United Kingdom",
 			"wiki": "George_IV",
+			"importance": 94,
 			"office": "Q111722535",
 			"from": "1820-01-29",
 			"to": "1830-06-26"
@@ -65,6 +67,7 @@
 			"wd": "Q130822",
 			"name": "William IV",
 			"wiki": "William_IV",
+			"importance": 97,
 			"office": "Q111722535",
 			"from": "1830-06-26",
 			"to": "1837-06-20"
@@ -73,6 +76,7 @@
 			"wd": "Q9439",
 			"name": "Victoria",
 			"wiki": "Queen_Victoria",
+			"importance": 178,
 			"office": "Q111722535",
 			"from": "1837-06-20",
 			"to": "1901-01-22"
@@ -81,6 +85,7 @@
 			"wd": "Q20875",
 			"name": "Edward VII",
 			"wiki": "Edward_VII",
+			"importance": 108,
 			"office": "Q111722535",
 			"from": "1901-01-22",
 			"to": "1910-05-06"
@@ -89,6 +94,7 @@
 			"wd": "Q269412",
 			"name": "George V",
 			"wiki": "George_V",
+			"importance": 109,
 			"office": "Q111722535",
 			"from": "1910-05-06",
 			"to": "1927-04-12"
@@ -97,6 +103,7 @@
 			"wd": "Q465770",
 			"name": "W. T. Cosgrave",
 			"wiki": "W._T._Cosgrave",
+			"importance": 31,
 			"office": "Q4376681",
 			"from": "1922-12-06",
 			"to": "1932-03-09"
@@ -105,6 +112,7 @@
 			"wd": "Q173347",
 			"name": "Éamon de Valera",
 			"wiki": "Éamon_de_Valera",
+			"importance": 76,
 			"office": "Q4376681",
 			"from": "1932-03-09",
 			"to": "1937-12-29"

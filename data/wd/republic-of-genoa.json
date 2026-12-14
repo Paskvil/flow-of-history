@@ -32,6 +32,7 @@
 			"wd": "Q1974438",
 			"name": "Simone Boccanegra",
 			"wiki": "Simone_Boccanegra",
+			"importance": 20,
 			"office": "Q3712541",
 			"from": "1339-10-01",
 			"to": "1344-12-31"
@@ -40,6 +41,7 @@
 			"wd": "Q3768425",
 			"name": "Giovanni I di Murta",
 			"wiki": "Giovanni_I_di_Murta",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1345-01-02",
 			"to": "1350-01-14"
@@ -48,6 +50,7 @@
 			"wd": "Q3768314",
 			"name": "Giovanni II Valente",
 			"wiki": "Giovanni_II_Valente",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1350-01-17",
 			"to": "1353-10-16"
@@ -56,6 +59,7 @@
 			"wd": "Q1974438",
 			"name": "Simone Boccanegra",
 			"wiki": "Simone_Boccanegra",
+			"importance": 20,
 			"office": "Q3712541",
 			"from": "1356-11-23",
 			"to": "1363-03-11"
@@ -64,6 +68,7 @@
 			"wd": "Q3756527",
 			"name": "Gabriele Adorno",
 			"wiki": "Gabriele_Adorno",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1363-03-22",
 			"to": "1370-08-21"
@@ -72,6 +77,7 @@
 			"wd": "Q3713297",
 			"name": "Domenico di Campofregoso",
 			"wiki": "Domenico_di_Campofregoso",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1370-08-21",
 			"to": "1378-06-25"
@@ -80,6 +86,7 @@
 			"wd": "Q1117895",
 			"name": "Antoniotto Adorno",
 			"wiki": "Antoniotto_I_Adorno",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1378-06-25",
 			"to": "1378-06-25"
@@ -88,6 +95,7 @@
 			"wd": "Q3876566",
 			"name": "Nicolò Guarco",
 			"wiki": "Nicolò_Guarco",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1378-06-25",
 			"to": "1383-04-15"
@@ -96,6 +104,7 @@
 			"wd": "Q3741846",
 			"name": "Federico di Pagana",
 			"wiki": "Federico_di_Pagana",
+			"importance": 4,
 			"office": "Q3712541",
 			"from": "1383-04-15",
 			"to": "1383-04-15"
@@ -104,6 +113,7 @@
 			"wd": "Q3830408",
 			"name": "Leonardo Montaldo",
 			"wiki": "Leonardo_Montaldo",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1383-04-15",
 			"to": "1384-06-22"
@@ -112,6 +122,7 @@
 			"wd": "Q1117895",
 			"name": "Antoniotto Adorno",
 			"wiki": "Antoniotto_I_Adorno",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1384-06-23",
 			"to": "1390-08-11"
@@ -120,6 +131,7 @@
 			"wd": "Q2813694",
 			"name": "Giacomo Fregoso",
 			"wiki": "Giacomo_Fregoso",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1390-08-11",
 			"to": "1391-04-14"
@@ -128,6 +140,7 @@
 			"wd": "Q1117895",
 			"name": "Antoniotto Adorno",
 			"wiki": "Antoniotto_I_Adorno",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1391-04-14",
 			"to": "1392-06-24"
@@ -136,6 +149,7 @@
 			"wd": "Q3620406",
 			"name": "Antoniotto di Montaldo",
 			"wiki": "Antoniotto_di_Montaldo",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1392-06-24",
 			"to": "1393-07-23"
@@ -144,6 +158,7 @@
 			"wd": "Q3680478",
 			"name": "Clemente Promontorio",
 			"wiki": "Clemente_Promontorio",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1393-07-23",
 			"to": "1393-07-24"
@@ -152,6 +167,7 @@
 			"wd": "Q3903742",
 			"name": "Pietro Fregoso",
 			"wiki": "Pietro_Fregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1393-07-23",
 			"to": "1393-07-23"
@@ -160,6 +176,7 @@
 			"wd": "Q3750067",
 			"name": "Francesco Guistiniano di Garibaldo",
 			"wiki": "Francesco_Giustiniano_di_Garibaldo",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1393-07-24",
 			"to": "1393-09-07"
@@ -168,6 +185,7 @@
 			"wd": "Q3620406",
 			"name": "Antoniotto di Montaldo",
 			"wiki": "Antoniotto_di_Montaldo",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1393-09-07",
 			"to": "1394-06-01"
@@ -176,6 +194,7 @@
 			"wd": "Q3876596",
 			"name": "Niccolo Zoagli",
 			"wiki": "Niccolo_Zoagli",
+			"importance": 4,
 			"office": "Q3712541",
 			"from": "1394-06-01",
 			"to": "1394-08-25"
@@ -184,6 +203,7 @@
 			"wd": "Q3619693",
 			"name": "Antonio Guarco",
 			"wiki": "Antonio_Guarco",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1394-08-25",
 			"to": "1394-09-11"
@@ -192,6 +212,7 @@
 			"wd": "Q1117895",
 			"name": "Antoniotto Adorno",
 			"wiki": "Antoniotto_I_Adorno",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1394-09-11",
 			"to": "1396-12-05"
@@ -200,6 +221,7 @@
 			"wd": "Q3765242",
 			"name": "Giorgio Adorno",
 			"wiki": "Giorgio_Adorno",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1413-04-05",
 			"to": "1415-04-01"
@@ -208,6 +230,7 @@
 			"wd": "Q3635052",
 			"name": "Barnaba Guano",
 			"wiki": "Barnaba_Guano",
+			"importance": 5,
 			"office": "Q3712541",
 			"from": "1415-04-07",
 			"to": "1415-07-12"
@@ -216,6 +239,7 @@
 			"wd": "Q305097",
 			"name": "Tomaso Fregoso",
 			"wiki": "Tomaso_di_Campofregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1415-07-13",
 			"to": "1421-12-02"
@@ -224,6 +248,7 @@
 			"wd": "Q3802609",
 			"name": "Isnardo Guarco",
 			"wiki": "Isnardo_Guarco",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1436-04-06",
 			"to": "1436-04-12"
@@ -232,6 +257,7 @@
 			"wd": "Q305097",
 			"name": "Tomaso Fregoso",
 			"wiki": "Tomaso_di_Campofregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1436-04-12",
 			"to": "1437-04-02"
@@ -240,6 +266,7 @@
 			"wd": "Q3636784",
 			"name": "Battista Fregoso",
 			"wiki": "Battista_Fregoso_(1380–1442)",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1437-04-02",
 			"to": "1437-04-02"
@@ -248,6 +275,7 @@
 			"wd": "Q305097",
 			"name": "Tomaso Fregoso",
 			"wiki": "Tomaso_di_Campofregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1437-04-02",
 			"to": "1442-12-27"
@@ -256,6 +284,7 @@
 			"wd": "Q3928996",
 			"name": "Raffaele Adorno",
 			"wiki": "Raffaele_Adorno",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1443-02-06",
 			"to": "1447-01-13"
@@ -264,6 +293,7 @@
 			"wd": "Q3635049",
 			"name": "Barnaba Adorno",
 			"wiki": "Barnaba_Adorno",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1447-01-13",
 			"to": "1447-02-08"
@@ -272,6 +302,7 @@
 			"wd": "Q3763713",
 			"name": "Giano Fregoso",
 			"wiki": "Giano_I_di_Campofregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1447-02-08",
 			"to": "1448-12-25"
@@ -280,6 +311,7 @@
 			"wd": "Q3836398",
 			"name": "Lodovico di Campofregoso",
 			"wiki": "Lodovico_di_Campofregoso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1448-12-25",
 			"to": "1450-09-13"
@@ -288,6 +320,7 @@
 			"wd": "Q3904373",
 			"name": "Pietro Fregoso",
 			"wiki": "Pietro_di_Campofregoso",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1450-09-17",
 			"to": "1458-01"
@@ -296,6 +329,7 @@
 			"wd": "Q3924122",
 			"name": "Prospero Adorno",
 			"wiki": "Prospero_Adorno",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1461-03-21",
 			"to": "1461-07-26"
@@ -304,6 +338,7 @@
 			"wd": "Q3966767",
 			"name": "Spinetta di Campofregoso",
 			"wiki": "Spinetta_Fregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1461-07-27",
 			"to": "1461-08-02"
@@ -312,6 +347,7 @@
 			"wd": "Q3836398",
 			"name": "Lodovico di Campofregoso",
 			"wiki": "Lodovico_di_Campofregoso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1461-08-03",
 			"to": "1462-05-23"
@@ -320,6 +356,7 @@
 			"wd": "Q2325125",
 			"name": "Paolo Fregoso",
 			"wiki": "Paolo_di_Campofregoso",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1462-05-23",
 			"to": "1462-06-09"
@@ -328,6 +365,7 @@
 			"wd": "Q3836398",
 			"name": "Lodovico di Campofregoso",
 			"wiki": "Lodovico_di_Campofregoso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1462-06-17",
 			"to": "1463-01"
@@ -336,6 +374,7 @@
 			"wd": "Q2325125",
 			"name": "Paolo Fregoso",
 			"wiki": "Paolo_di_Campofregoso",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1463-01-17",
 			"to": "1464-04-25"
@@ -344,6 +383,7 @@
 			"wd": "Q3636782",
 			"name": "Battista Fregoso",
 			"wiki": "Battista_Fregoso_(1452–1504)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1478-12-05",
 			"to": "1483-12-04"
@@ -352,6 +392,7 @@
 			"wd": "Q2325125",
 			"name": "Paolo Fregoso",
 			"wiki": "Paolo_di_Campofregoso",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1483-12-04",
 			"to": "1488-01-15"
@@ -360,6 +401,7 @@
 			"wd": "Q3894614",
 			"name": "Paolo da Novi",
 			"wiki": "Paolo_da_Novi",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1507-04-20",
 			"to": "1507-05-07"
@@ -368,6 +410,7 @@
 			"wd": "Q3763710",
 			"name": "Giano II di Campofregoso",
 			"wiki": "Giano_II_di_Campofregoso",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1512-07-09",
 			"to": "1513-06-04"
@@ -376,6 +419,7 @@
 			"wd": "Q3887170",
 			"name": "Ottaviano Fregoso",
 			"wiki": "Ottaviano_Fregoso",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1513-06-30",
 			"to": "1515-09-17"
@@ -384,6 +428,7 @@
 			"wd": "Q3620409",
 			"name": "Antoniotto II Adorno",
 			"wiki": "Antoniotto_II_Adorno",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1522-06-10",
 			"to": "1527-08"
@@ -392,6 +437,7 @@
 			"wd": "Q3880541",
 			"name": "Oberto Cattaneo Lazzari",
 			"wiki": "Oberto_Cattaneo_Lazzari",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1528-10-12",
 			"to": "1531-01-04"
@@ -400,6 +446,7 @@
 			"wd": "Q3636795",
 			"name": "Battista Spinola",
 			"wiki": "Battista_Spinola",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1531-01-04",
 			"to": "1533-01-04"
@@ -408,6 +455,7 @@
 			"wd": "Q3636785",
 			"name": "Battista Lomellini",
 			"wiki": "Battista_Lomellini",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1533-01-04",
 			"to": "1535-01-04"
@@ -416,6 +464,7 @@
 			"wd": "Q3697698",
 			"name": "Cristoforo Grimaldi Rosso",
 			"wiki": "Cristoforo_Grimaldi_Rosso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1535-01-04",
 			"to": "1537-01-04"
@@ -424,6 +473,7 @@
 			"wd": "Q3766645",
 			"name": "Giovanni Battista Doria",
 			"wiki": "Giovanni_Battista_Doria",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1537-01-04",
 			"to": "1539-01-04"
@@ -432,6 +482,7 @@
 			"wd": "Q3763408",
 			"name": "Giannandrea Giustiniani Longo",
 			"wiki": "Giannandrea_Giustiniani_Longo",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1539-01-04",
 			"to": "1541-01-04"
@@ -440,6 +491,7 @@
 			"wd": "Q3830346",
 			"name": "Leonardo Cattaneo della Volta",
 			"wiki": "Leonardo_Cattaneo_della_Volta",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1541-01-04",
 			"to": "1543-01-04"
@@ -448,6 +500,7 @@
 			"wd": "Q3615594",
 			"name": "Andrea Centurione Pietrasanta",
 			"wiki": "Andrea_Centurione_Pietrasanta",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1543-01-04",
 			"to": "1545-01-04"
@@ -456,6 +509,7 @@
 			"wd": "Q3766636",
 			"name": "Giovanni Battista De Fornari",
 			"wiki": "Giovanni_Battista_De_Fornari",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1545-01-04",
 			"to": "1547-01-04"
@@ -464,6 +518,7 @@
 			"wd": "Q3638081",
 			"name": "Benedetto Gentile Pevere",
 			"wiki": "Benedetto_Gentile_Pevere",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1547-01-04",
 			"to": "1549-01-04"
@@ -472,6 +527,7 @@
 			"wd": "Q3758656",
 			"name": "Gaspare Grimaldi Bracelli",
 			"wiki": "Gaspare_Grimaldi_Bracelli",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1549-01-04",
 			"to": "1551-01-04"
@@ -480,6 +536,7 @@
 			"wd": "Q3838285",
 			"name": "Luca Spinola",
 			"wiki": "Luca_Spinola_(1489–1579)",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1551-01-04",
 			"to": "1553-01-04"
@@ -488,6 +545,7 @@
 			"wd": "Q3762240",
 			"name": "Giacomo Promontorio",
 			"wiki": "Giacomo_Promontorio",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1553-01-04",
 			"to": "1555-01-04"
@@ -496,6 +554,7 @@
 			"wd": "Q3606807",
 			"name": "Agostino Pinelli Ardimenti",
 			"wiki": "Agostino_Pinelli_Ardimenti",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1555-01-04",
 			"to": "1557-01-04"
@@ -504,6 +563,7 @@
 			"wd": "Q3903935",
 			"name": "Pietro Giovanni Chiavica Cibo",
 			"wiki": "Pietro_Giovanni_Chiavica_Cibo",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1557-01-14",
 			"to": "1559-01-14"
@@ -512,6 +572,7 @@
 			"wd": "Q3769008",
 			"name": "Girolamo Vivaldi",
 			"wiki": "Girolamo_Vivaldi",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1559-01-04",
 			"to": "1561-01-04"
@@ -520,6 +581,7 @@
 			"wd": "Q3893755",
 			"name": "Paolo Battista Giudice Calvi",
 			"wiki": "Paolo_Battista_Giudice_Calvi",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1561-01-04",
 			"to": "1561-09-27"
@@ -528,6 +590,7 @@
 			"wd": "Q3766627",
 			"name": "Giovanni Battista Cicala Zoagli",
 			"wiki": "Giovanni_Battista_Cicala_Zoagli",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1561-10-04",
 			"to": "1563-10-04"
@@ -536,6 +599,7 @@
 			"wd": "Q3766684",
 			"name": "Giovanni Battista Lercari",
 			"wiki": "Giovanni_Battista_Lercari_(1507–1592)",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1563-10-07",
 			"to": "1565-10-07"
@@ -544,6 +608,7 @@
 			"wd": "Q3887221",
 			"name": "Ottavio Gentile Oderico",
 			"wiki": "Ottavio_Gentile_Oderico",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1565-10-11",
 			"to": "1567-10-11"
@@ -552,6 +617,7 @@
 			"wd": "Q3961274",
 			"name": "Simone Spinola",
 			"wiki": "Simone_Spinola",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1567-10-15",
 			"to": "1569-10-03"
@@ -560,6 +626,7 @@
 			"wd": "Q3894126",
 			"name": "Paolo Giustiniani Moneglia",
 			"wiki": "Paolo_Giustiniani_Moneglia",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1569-10-06",
 			"to": "1571-10-06"
@@ -568,6 +635,7 @@
 			"wd": "Q3763703",
 			"name": "Giannotto Lomellini",
 			"wiki": "Giannotto_Lomellini",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1571-10-10",
 			"to": "1573-10-10"
@@ -576,6 +644,7 @@
 			"wd": "Q3762132",
 			"name": "Giacomo Grimaldi Durazzo",
 			"wiki": "Giacomo_Grimaldi_Durazzo",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1573-10-16",
 			"to": "1575-10-17"
@@ -584,6 +653,7 @@
 			"wd": "Q3924127",
 			"name": "Prospero Centurione Fattinanti",
 			"wiki": "Prospero_Centurione_Fattinanti",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1575-10-17",
 			"to": "1577-10-17"
@@ -592,6 +662,7 @@
 			"wd": "Q3766668",
 			"name": "Giovanni Battista Gentile Pignolo",
 			"wiki": "Giovanni_Battista_Gentile_Pignolo",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1577-10-19",
 			"to": "1579-10-19"
@@ -600,6 +671,7 @@
 			"wd": "Q3876556",
 			"name": "Nicolò Doria",
 			"wiki": "Nicolò_Doria",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1579-10-20",
 			"to": "1581-10-20"
@@ -608,6 +680,7 @@
 			"wd": "Q3761197",
 			"name": "Gerolamo De Franchi Toso",
 			"wiki": "Gerolamo_De_Franchi_Toso_(1522–1586)",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1581-10-21",
 			"to": "1583-10-21"
@@ -616,6 +689,7 @@
 			"wd": "Q3761196",
 			"name": "Gerolamo Chiavari",
 			"wiki": "Gerolamo_Chiavari",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1583-11-04",
 			"to": "1585-11-04"
@@ -624,6 +698,7 @@
 			"wd": "Q3613826",
 			"name": "Ambrogio Di Negro",
 			"wiki": "Ambrogio_Di_Negro",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1585-11-08",
 			"to": "1587-11-13"
@@ -632,6 +707,7 @@
 			"wd": "Q3703637",
 			"name": "Davide Vacca",
 			"wiki": "Davide_Vacca",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1587-11-14",
 			"to": "1589-11-14"
@@ -640,6 +716,7 @@
 			"wd": "Q3636786",
 			"name": "Battista Negrone",
 			"wiki": "Battista_Negrone",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1589-11-20",
 			"to": "1591-11-15"
@@ -648,6 +725,7 @@
 			"wd": "Q3766355",
 			"name": "Giovanni Agostino Giustiniani Campi",
 			"wiki": "Giovanni_Agostino_Giustiniani_Campi",
+			"importance": 7,
 			"office": "Q3712541",
 			"from": "1591-11-27",
 			"to": "1593-11-26"
@@ -656,6 +734,7 @@
 			"wd": "Q3619686",
 			"name": "Antonio Grimaldi Cebà",
 			"wiki": "Antonio_Grimaldi_Cebà",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1593-11-27",
 			"to": "1595-11-26"
@@ -664,6 +743,7 @@
 			"wd": "Q3852215",
 			"name": "Matteo Senarega",
 			"wiki": "Matteo_Senarega",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1595-12-05",
 			"to": "1597-12-04"
@@ -672,6 +752,7 @@
 			"wd": "Q3828249",
 			"name": "Lazzaro Grimaldi Cebà",
 			"wiki": "Lazzaro_Grimaldi_Cebà",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1597-12-07",
 			"to": "1599-02-15"
@@ -680,6 +761,7 @@
 			"wd": "Q3837071",
 			"name": "Lorenzo Sauli",
 			"wiki": "Lorenzo_Sauli",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1599-02-22",
 			"to": "1601-02-21"
@@ -688,6 +770,7 @@
 			"wd": "Q3606743",
 			"name": "Agostino Doria",
 			"wiki": "Agostino_Doria",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1601-02-24",
 			"to": "1603-02-25"
@@ -696,6 +779,7 @@
 			"wd": "Q3903819",
 			"name": "Pietro De Franchi Sacco",
 			"wiki": "Pietro_De_Franchi_Sacco",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1603-02-26",
 			"to": "1605-02-27"
@@ -704,6 +788,7 @@
 			"wd": "Q16573845",
 			"name": "Luca Grimaldi De Castro",
 			"wiki": "Luca_Grimaldi_De_Castro",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1605-03-01",
 			"to": "1607-03-02"
@@ -712,6 +797,7 @@
 			"wd": "Q15623353",
 			"name": "Silvestro Invrea",
 			"wiki": "Silvestro_Invrea",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1607-03-03",
 			"to": "1607-03-17"
@@ -720,6 +806,7 @@
 			"wd": "Q15917022",
 			"name": "Gerolamo Assereto",
 			"wiki": "Gerolamo_Assereto",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1607-03-22",
 			"to": "1609-03-23"
@@ -728,6 +815,7 @@
 			"wd": "Q14539981",
 			"name": "Agostino Pinelli Luciani",
 			"wiki": "Agostino_Pinelli_Luciani",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1609-04-01",
 			"to": "1611-04-02"
@@ -736,6 +824,7 @@
 			"wd": "Q16525126",
 			"name": "Alessandro Giustiniani Longo",
 			"wiki": "Alessandro_Giustiniani_Longo",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1611-04-06",
 			"to": "1613-04-06"
@@ -744,6 +833,7 @@
 			"wd": "Q16616140",
 			"name": "Tomaso Spinola",
 			"wiki": "Tomaso_Spinola",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1613-04-21",
 			"to": "1615-04-21"
@@ -752,6 +842,7 @@
 			"wd": "Q16532125",
 			"name": "Bernardo Clavarezza",
 			"wiki": "Bernardo_Clavarezza",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1615-04-25",
 			"to": "1617-04-25"
@@ -760,6 +851,7 @@
 			"wd": "Q16559995",
 			"name": "Giovanni Giacomo Imperiale Tartaro",
 			"wiki": "Giovanni_Giacomo_Imperiale_Tartaro",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1617-04-25",
 			"to": "1619-04-29"
@@ -768,6 +860,7 @@
 			"wd": "Q16590419",
 			"name": "Pietro Durazzo",
 			"wiki": "Pietro_Durazzo_(1560–1631)",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1619-05-02",
 			"to": "1621-05-02"
@@ -776,6 +869,7 @@
 			"wd": "Q16525814",
 			"name": "Ambrogio Doria",
 			"wiki": "Ambrogio_Doria",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1621-05-04",
 			"to": "1621-06-12"
@@ -784,6 +878,7 @@
 			"wd": "Q3765359",
 			"name": "Giorgio Centurione",
 			"wiki": "Giorgio_Centurione",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1621-06-22",
 			"to": "1623-06-22"
@@ -792,6 +887,7 @@
 			"wd": "Q15936373",
 			"name": "Federico De Franchi Toso",
 			"wiki": "Federico_De_Franchi_Toso_(1560–1630)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1623-06-25",
 			"to": "1625-06-16"
@@ -800,6 +896,7 @@
 			"wd": "Q15896926",
 			"name": "Giacomo Lomellini",
 			"wiki": "Giacomo_Lomellini",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1625-06-16",
 			"to": "1627-06-25"
@@ -808,6 +905,7 @@
 			"wd": "Q15921827",
 			"name": "Giovanni Luca Chiavari",
 			"wiki": "Giovanni_Luca_Chiavari",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1627-06-28",
 			"to": "1629-06-28"
@@ -816,6 +914,7 @@
 			"wd": "Q16526406",
 			"name": "Andrea Spinola",
 			"wiki": "Andrea_Spinola",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1629-06-26",
 			"to": "1631-06-26"
@@ -824,6 +923,7 @@
 			"wd": "Q16571984",
 			"name": "Leonardo Della Torre",
 			"wiki": "Leonardo_Della_Torre",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1631-06-30",
 			"to": "1633-06-30"
@@ -832,6 +932,7 @@
 			"wd": "Q16560197",
 			"name": "Giovanni Stefano Doria",
 			"wiki": "Giovanni_Stefano_Doria",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1633-07-05",
 			"to": "1635-07-05"
@@ -840,6 +941,7 @@
 			"wd": "Q15921859",
 			"name": "Giovanni Francesco I Brignole Sale",
 			"wiki": "Giovanni_Francesco_I_Brignole_Sale",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1635-07-11",
 			"to": "1637-07-11"
@@ -848,6 +950,7 @@
 			"wd": "Q3606800",
 			"name": "Agostino Pallavicini",
 			"wiki": "Agostino_Pallavicini",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1637-07-13",
 			"to": "1639-07-13"
@@ -856,6 +959,7 @@
 			"wd": "Q15921965",
 			"name": "Giovanni Battista Durazzo",
 			"wiki": "Giovanni_Battista_Durazzo",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1639-07-28",
 			"to": "1641-07-28"
@@ -864,6 +968,7 @@
 			"wd": "Q3766354",
 			"name": "Giovanni Agostino De Marini",
 			"wiki": "Giovanni_Agostino_De_Marini",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1641-08-14",
 			"to": "1642-06-19"
@@ -872,6 +977,7 @@
 			"wd": "Q16658025",
 			"name": "Giovanni Battista Lercari",
 			"wiki": "Giovanni_Battista_Lercari_(1576–1657)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1642-07-04",
 			"to": "1644-07-04"
@@ -880,6 +986,7 @@
 			"wd": "Q16573840",
 			"name": "Luca Giustiniani",
 			"wiki": "Luca_Giustiniani",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1644-07-21",
 			"to": "1646-07-21"
@@ -888,6 +995,7 @@
 			"wd": "Q16559812",
 			"name": "Giovanni Battista Lomellini",
 			"wiki": "Giovanni_Battista_Lomellini",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1646-07-24",
 			"to": "1648-07-24"
@@ -896,6 +1004,7 @@
 			"wd": "Q15896899",
 			"name": "Giacomo De Franchi Toso",
 			"wiki": "Giacomo_De_Franchi_Toso",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1648-08-01",
 			"to": "1650-08-01"
@@ -904,6 +1013,7 @@
 			"wd": "Q16524703",
 			"name": "Agostino Centurione",
 			"wiki": "Agostino_Centurione",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1650-08-23",
 			"to": "1652-08-23"
@@ -912,6 +1022,7 @@
 			"wd": "Q15917035",
 			"name": "Gerolamo De Franchi Toso",
 			"wiki": "Gerolamo_De_Franchi_Toso_(1585–1668)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1652-09-08",
 			"to": "1654-09-08"
@@ -920,6 +1031,7 @@
 			"wd": "Q16525213",
 			"name": "Alessandro Spinola",
 			"wiki": "Alessandro_Spinola",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1654-10-09",
 			"to": "1656-10-09"
@@ -928,6 +1040,7 @@
 			"wd": "Q16560555",
 			"name": "Giulio Sauli",
 			"wiki": "Giulio_Sauli",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1656-10-12",
 			"to": "1658-10-12"
@@ -936,6 +1049,7 @@
 			"wd": "Q16559785",
 			"name": "Giovanni Battista Centurione",
 			"wiki": "Giovanni_Battista_Centurione",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1658-10-15",
 			"to": "1660-10-15"
@@ -944,6 +1058,7 @@
 			"wd": "Q15896970",
 			"name": "Gian Bernardo Frugoni",
 			"wiki": "Gian_Bernardo_Frugoni",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1660-10-28",
 			"to": "1661-03-22"
@@ -952,6 +1067,7 @@
 			"wd": "Q16527814",
 			"name": "Antoniotto Invrea",
 			"wiki": "Antoniotto_Invrea",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1661-03-28",
 			"to": "1663-03-29"
@@ -960,6 +1076,7 @@
 			"wd": "Q16610284",
 			"name": "Stefano De Mari",
 			"wiki": "Stefano_De_Mari",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1663-04-13",
 			"to": "1665-04-12"
@@ -968,6 +1085,7 @@
 			"wd": "Q16539068",
 			"name": "Cesare Durazzo",
 			"wiki": "Cesare_Durazzo",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1665-04-18",
 			"to": "1667-04-18"
@@ -976,6 +1094,7 @@
 			"wd": "Q16539089",
 			"name": "Cesare Gentile",
 			"wiki": "Cesare_Gentile",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1667-05-10",
 			"to": "1669-05-10"
@@ -984,6 +1103,7 @@
 			"wd": "Q16557238",
 			"name": "Francesco Garbarino",
 			"wiki": "Francesco_Garbarino",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1669-06-18",
 			"to": "1671-06-18"
@@ -992,6 +1112,7 @@
 			"wd": "Q16525141",
 			"name": "Alessandro Grimaldi",
 			"wiki": "Alessandro_Grimaldi",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1671-06-27",
 			"to": "1673-06-27"
@@ -1000,6 +1121,7 @@
 			"wd": "Q20671223",
 			"name": "Agostino Saluzzo",
 			"wiki": "Agostino_Saluzzo",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1673-07-05",
 			"to": "1675-07-04"
@@ -1008,6 +1130,7 @@
 			"wd": "Q16657909",
 			"name": "Antonio Da Passano",
 			"wiki": "Antonio_Da_Passano",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1675-07-11",
 			"to": "1677-07-11"
@@ -1016,6 +1139,7 @@
 			"wd": "Q16559179",
 			"name": "Giannettino Odone",
 			"wiki": "Giannettino_Odone",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1677-07-16",
 			"to": "1679-07-16"
@@ -1024,6 +1148,7 @@
 			"wd": "Q16293088",
 			"name": "Agostino Spinola",
 			"wiki": "Agostino_Spinola_(Doge_of_Genoa)",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1679-07-29",
 			"to": "1681-07-29"
@@ -1032,6 +1157,7 @@
 			"wd": "Q16573858",
 			"name": "Luca Maria Invrea",
 			"wiki": "Luca_Maria_Invrea",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1681-08-13",
 			"to": "1683-08-13"
@@ -1040,6 +1166,7 @@
 			"wd": "Q3080998",
 			"name": "Francesco Maria Imperiale Lercari",
 			"wiki": "Francesco_Maria_Imperiale_Lercari",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1683-08-18",
 			"to": "1685-08-18"
@@ -1048,6 +1175,7 @@
 			"wd": "Q15992499",
 			"name": "Pietro Durazzo",
 			"wiki": "Pietro_Durazzo_(1632–1699)",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1685-08-23",
 			"to": "1687-08-23"
@@ -1056,6 +1184,7 @@
 			"wd": "Q16573898",
 			"name": "Luca Spinola",
 			"wiki": "Luca_Spinola_(1628–1715)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1687-08-27",
 			"to": "1689-08-27"
@@ -1064,6 +1193,7 @@
 			"wd": "Q16583462",
 			"name": "Oberto Della Torre",
 			"wiki": "Oberto_Della_Torre",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1689-08-31",
 			"to": "1691-09-01"
@@ -1072,6 +1202,7 @@
 			"wd": "Q16559781",
 			"name": "Giovanni Battista Cattaneo Della Volta",
 			"wiki": "Giovanni_Battista_Cattaneo_Della_Volta",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1691-09-04",
 			"to": "1693-09-05"
@@ -1080,6 +1211,7 @@
 			"wd": "Q16557284",
 			"name": "Francesco Invrea",
 			"wiki": "Francesco_Invrea",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1693-09-09",
 			"to": "1695-09-09"
@@ -1088,6 +1220,7 @@
 			"wd": "Q16531871",
 			"name": "Bendinelli Negrone",
 			"wiki": "Bendinelli_Negrone",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1695-09-16",
 			"to": "1697-09-16"
@@ -1096,6 +1229,7 @@
 			"wd": "Q16557342",
 			"name": "Francesco Maria Sauli",
 			"wiki": "Francesco_Maria_Sauli",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1697-09-19",
 			"to": "1699-05-26"
@@ -1104,6 +1238,7 @@
 			"wd": "Q9268356",
 			"name": "Girolamo De Mari",
 			"wiki": "Girolamo_De_Mari",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1699-06-03",
 			"to": "1701-06-03"
@@ -1112,6 +1247,7 @@
 			"wd": "Q11697754",
 			"name": "Federico De Franchi Toso",
 			"wiki": "Federico_De_Franchi_Toso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1701-06-07",
 			"to": "1703-06-07"
@@ -1120,6 +1256,7 @@
 			"wd": "Q16527558",
 			"name": "Antonio Grimaldi",
 			"wiki": "Antonio_Grimaldi",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1703-08-01",
 			"to": "1705-08-01"
@@ -1128,6 +1265,7 @@
 			"wd": "Q9345562",
 			"name": "Stefano Onorato Ferretti",
 			"wiki": "Stefano_Onorato_Ferretti",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1705-08-22",
 			"to": "1707-08-22"
@@ -1136,6 +1274,7 @@
 			"wd": "Q9209680",
 			"name": "Domenico Maria De Mari",
 			"wiki": "Domenico_Maria_De_Mari",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1707-09-09",
 			"to": "1709-09-09"
@@ -1144,6 +1283,7 @@
 			"wd": "Q9368824",
 			"name": "Vincenzo Durazzo",
 			"wiki": "Vincenzo_Durazzo",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1709-09-14",
 			"to": "1711-09-14"
@@ -1152,6 +1292,7 @@
 			"wd": "Q9262097",
 			"name": "Francesco Maria Imperiale",
 			"wiki": "Francesco_Maria_Imperiale",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1711-09-22",
 			"to": "1713-09-22"
@@ -1160,6 +1301,7 @@
 			"wd": "Q9268276",
 			"name": "Giovanni Antonio Giustiniani",
 			"wiki": "Giovanni_Antonio_Giustiniani",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1713-09-22",
 			"to": "1715-09-22"
@@ -1168,6 +1310,7 @@
 			"wd": "Q11762599",
 			"name": "Lorenzo Centurione",
 			"wiki": "Lorenzo_Centurione",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1715-09-26",
 			"to": "1717-09-26"
@@ -1176,6 +1319,7 @@
 			"wd": "Q9168694",
 			"name": "Benedetto Viale",
 			"wiki": "Benedetto_Viale",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1717-09-30",
 			"to": "1719-09-30"
@@ -1184,6 +1328,7 @@
 			"wd": "Q11685611",
 			"name": "Ambrogio Imperiale",
 			"wiki": "Ambrogio_Imperiale",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1719-10-04",
 			"to": "1721-10-04"
@@ -1192,6 +1337,7 @@
 			"wd": "Q9188263",
 			"name": "Cesare De Franchi Toso",
 			"wiki": "Cesare_De_Franchi_Toso",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1721-10-08",
 			"to": "1723-10-08"
@@ -1200,6 +1346,7 @@
 			"wd": "Q9209687",
 			"name": "Domenico Negrone",
 			"wiki": "Domenico_Negrone",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1723-10-13",
 			"to": "1725-10-13"
@@ -1208,6 +1355,7 @@
 			"wd": "Q3104281",
 			"name": "Gerolamo Veneroso",
 			"wiki": "Gerolamo_Veneroso",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1726-01-18",
 			"to": "1728-01-18"
@@ -1216,6 +1364,7 @@
 			"wd": "Q11763225",
 			"name": "Luca Grimaldi",
 			"wiki": "Luca_Grimaldi_(Doge_of_Genoa)",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1728-01-22",
 			"to": "1730-01-22"
@@ -1224,6 +1373,7 @@
 			"wd": "Q9262096",
 			"name": "Francesco Maria Balbi",
 			"wiki": "Francesco_Maria_Balbi",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1730-01-20",
 			"to": "1732-01-20"
@@ -1232,6 +1382,7 @@
 			"wd": "Q9209685",
 			"name": "Domenico Maria Spinola",
 			"wiki": "Domenico_Maria_Spinola",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1732-01-29",
 			"to": "1734-01-29"
@@ -1240,6 +1391,7 @@
 			"wd": "Q9345557",
 			"name": "Stefano Durazzo",
 			"wiki": "Stefano_Durazzo_(Doge_of_Genoa)",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1734-02-03",
 			"to": "1736-02-03"
@@ -1248,6 +1400,7 @@
 			"wd": "Q11791129",
 			"name": "Nicolò Cattaneo Della Volta",
 			"wiki": "Nicolò_Cattaneo_Della_Volta",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1736-02-07",
 			"to": "1738-02-07"
@@ -1256,6 +1409,7 @@
 			"wd": "Q9196404",
 			"name": "Costantino Balbi",
 			"wiki": "Costantino_Balbi",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1738-02-07",
 			"to": "1740-02-07"
@@ -1264,6 +1418,7 @@
 			"wd": "Q11791130",
 			"name": "Nicolò Spinola",
 			"wiki": "Nicolò_Spinola",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1740-02-16",
 			"to": "1742-02-16"
@@ -1272,6 +1427,7 @@
 			"wd": "Q11694759",
 			"name": "Domenico Canevaro",
 			"wiki": "Domenico_Canevaro",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1742-02-20",
 			"to": "1744-02-20"
@@ -1280,6 +1436,7 @@
 			"wd": "Q11762600",
 			"name": "Lorenzo De Mari",
 			"wiki": "Lorenzo_De_Mari",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1744-02-01",
 			"to": "1746-02-01"
@@ -1288,6 +1445,7 @@
 			"wd": "Q3105153",
 			"name": "Giovanni Francesco II Brignole Sale",
 			"wiki": "Giovanni_Francesco_II_Brignole_Sale",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1746-03-03",
 			"to": "1748-03-03"
@@ -1296,6 +1454,7 @@
 			"wd": "Q9188261",
 			"name": "Cesare Cattaneo Della Volta",
 			"wiki": "Cesare_Cattaneo_Della_Volta",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1748-03-06",
 			"to": "1750-03-06"
@@ -1304,6 +1463,7 @@
 			"wd": "Q9142557",
 			"name": "Agostino Viale",
 			"wiki": "Agostino_Viale",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1750-03-10",
 			"to": "1752-03-10"
@@ -1312,6 +1472,7 @@
 			"wd": "Q9345559",
 			"name": "Stefano Lomellini",
 			"wiki": "Stefano_Lomellini",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1752-03-28",
 			"to": "1752-06-07"
@@ -1320,6 +1481,7 @@
 			"wd": "Q9268285",
 			"name": "Giovanni Battista Grimaldi",
 			"wiki": "Giovanni_Battista_Grimaldi",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1752-06-07",
 			"to": "1754-06-07"
@@ -1328,6 +1490,7 @@
 			"wd": "Q9267810",
 			"name": "Gian Giacomo Veneroso",
 			"wiki": "Gian_Giacomo_Veneroso",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1754-06-23",
 			"to": "1756-06-23"
@@ -1336,6 +1499,7 @@
 			"wd": "Q9268308",
 			"name": "Giovanni Giacomo Grimaldi",
 			"wiki": "Giovanni_Giacomo_Grimaldi",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1756-06-22",
 			"to": "1758-06-22"
@@ -1344,6 +1508,7 @@
 			"wd": "Q11771617",
 			"name": "Matteo Franzoni",
 			"wiki": "Matteo_Franzoni",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1758-08-22",
 			"to": "1760-08-22"
@@ -1352,6 +1517,7 @@
 			"wd": "Q9142554",
 			"name": "Agostino Lomellini",
 			"wiki": "Agostino_Lomellini",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1760-09-22",
 			"to": "1762-09-10"
@@ -1360,6 +1526,7 @@
 			"wd": "Q3431757",
 			"name": "Rodolfo Emilio Brignole Sale",
 			"wiki": "Rodolfo_Emilio_Brignole_Sale",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1762-11-25",
 			"to": "1764-11-25"
@@ -1368,6 +1535,7 @@
 			"wd": "Q3750220",
 			"name": "Francesco Maria Della Rovere",
 			"wiki": "Francesco_Maria_Della_Rovere",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1765-01-29",
 			"to": "1767-01-29"
@@ -1376,6 +1544,7 @@
 			"wd": "Q3845579",
 			"name": "Marcello Durazzo",
 			"wiki": "Marcello_Durazzo_(Doge_of_Genoa)",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1767-02-03",
 			"to": "1769-02-03"
@@ -1384,6 +1553,7 @@
 			"wd": "Q11699860",
 			"name": "Giovanni Battista Negrone",
 			"wiki": "Giovanni_Battista_Negrone",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1769-02-16",
 			"to": "1771-01-26"
@@ -1392,6 +1562,7 @@
 			"wd": "Q3766605",
 			"name": "Giovanni Battista Cambiaso",
 			"wiki": "Giovanni_Battista_Cambiaso",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1771-04-16",
 			"to": "1772-12-23"
@@ -1400,6 +1571,7 @@
 			"wd": "Q9258985",
 			"name": "Ferdinando Spinola",
 			"wiki": "Ferdinando_Spinola",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1773-01-07",
 			"to": "1773-01-19"
@@ -1408,6 +1580,7 @@
 			"wd": "Q3902874",
 			"name": "Pier Francesco Grimaldi",
 			"wiki": "Pier_Francesco_Grimaldi",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1773-01-26",
 			"to": "1775-01-26"
@@ -1416,6 +1589,7 @@
 			"wd": "Q9179444",
 			"name": "Brizio Giustiniani",
 			"wiki": "Brizio_Giustiniani",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1775-01-31",
 			"to": "1777-01-31"
@@ -1424,6 +1598,7 @@
 			"wd": "Q11699884",
 			"name": "Giuseppe Lomellini",
 			"wiki": "Giuseppe_Lomellini",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1777-02-04",
 			"to": "1779-02-04"
@@ -1432,6 +1607,7 @@
 			"wd": "Q1061644",
 			"name": "Giacomo Maria Brignole",
 			"wiki": "Giacomo_Maria_Brignole",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1779-03-04",
 			"to": "1781-03-04"
@@ -1440,6 +1616,7 @@
 			"wd": "Q3845884",
 			"name": "Marco Antonio Gentile",
 			"wiki": "Marco_Antonio_Gentile",
+			"importance": 11,
 			"office": "Q3712541",
 			"from": "1781-03-08",
 			"to": "1783-03-08"
@@ -1448,6 +1625,7 @@
 			"wd": "Q3766564",
 			"name": "Giovanni Battista Ayroli",
 			"wiki": "Giovanni_Battista_Ayroli",
+			"importance": 9,
 			"office": "Q3712541",
 			"from": "1783-05-06",
 			"to": "1785-05-06"
@@ -1456,6 +1634,7 @@
 			"wd": "Q3762603",
 			"name": "Gian Carlo Pallavicino",
 			"wiki": "Gian_Carlo_Pallavicino",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1785-06-06",
 			"to": "1787-06-06"
@@ -1464,6 +1643,7 @@
 			"wd": "Q3928997",
 			"name": "Raffaele Agostino De Ferrari",
 			"wiki": "Raffaele_Agostino_De_Ferrari",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1787-07-04",
 			"to": "1789-07-04"
@@ -1472,6 +1652,7 @@
 			"wd": "Q3609640",
 			"name": "Alerame Maria Pallavicini",
 			"wiki": "Alerame_Maria_Pallavicini",
+			"importance": 6,
 			"office": "Q3712541",
 			"from": "1789-07-30",
 			"to": "1791-07-30"
@@ -1480,6 +1661,7 @@
 			"wd": "Q3308758",
 			"name": "Michelangelo Cambiaso",
 			"wiki": "Michelangelo_Cambiaso",
+			"importance": 10,
 			"office": "Q3712541",
 			"from": "1791-09-03",
 			"to": "1793-09-03"
@@ -1488,6 +1670,7 @@
 			"wd": "Q9268415",
 			"name": "Giuseppe Maria Doria",
 			"wiki": "Giuseppe_Maria_Doria",
+			"importance": 8,
 			"office": "Q3712541",
 			"from": "1793-09-16",
 			"to": "1795-09-16"
@@ -1496,6 +1679,7 @@
 			"wd": "Q1061644",
 			"name": "Giacomo Maria Brignole",
 			"wiki": "Giacomo_Maria_Brignole",
+			"importance": 12,
 			"office": "Q3712541",
 			"from": "1795-11-17",
 			"to": "1797-06-17"

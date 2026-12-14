@@ -36,6 +36,7 @@
 			"wd": "Q102371",
 			"name": "Alaric I",
 			"wiki": "Alaric_I",
+			"importance": 81,
 			"office": "Q22953238",
 			"from": "395",
 			"to": "410-12"
@@ -44,6 +45,7 @@
 			"wd": "Q159716",
 			"name": "Ataulf",
 			"wiki": "Athaulf",
+			"importance": 49,
 			"office": "Q22953238",
 			"from": "410",
 			"to": "415-09-09"
@@ -52,6 +54,7 @@
 			"wd": "Q313552",
 			"name": "Sigeric",
 			"wiki": "Sigeric",
+			"importance": 41,
 			"office": "Q22953238",
 			"from": "415-08",
 			"to": "415-09"
@@ -60,6 +63,7 @@
 			"wd": "Q1463732",
 			"name": "Wallia",
 			"wiki": "Wallia",
+			"importance": 49,
 			"office": "Q22953238",
 			"from": "415-09",
 			"to": "418"
@@ -68,6 +72,7 @@
 			"wd": "Q110892",
 			"name": "Theodoric I",
 			"wiki": "Theodoric_I",
+			"importance": 57,
 			"office": "Q22953238",
 			"from": "419",
 			"to": "451"
@@ -76,6 +81,7 @@
 			"wd": "Q313079",
 			"name": "Thorismund",
 			"wiki": "Thorismund",
+			"importance": 43,
 			"office": "Q22953238",
 			"from": "451",
 			"to": "453"
@@ -84,6 +90,7 @@
 			"wd": "Q195443",
 			"name": "Theodoric II",
 			"wiki": "Theodoric_II",
+			"importance": 45,
 			"office": "Q22953238",
 			"from": "453",
 			"to": "466"
@@ -92,6 +99,7 @@
 			"wd": "Q217620",
 			"name": "Euric",
 			"wiki": "Euric",
+			"importance": 44,
 			"office": "Q22953238",
 			"from": "466",
 			"to": "484"
@@ -100,6 +108,7 @@
 			"wd": "Q110884",
 			"name": "Alaric II",
 			"wiki": "Alaric_II",
+			"importance": 50,
 			"office": "Q22953238",
 			"from": "484",
 			"to": "507-08"
@@ -108,6 +117,7 @@
 			"wd": "Q452673",
 			"name": "Amalaric",
 			"wiki": "Amalaric",
+			"importance": 40,
 			"office": "Q22953238",
 			"from": "510",
 			"to": "531"
@@ -116,6 +126,7 @@
 			"wd": "Q81171",
 			"name": "Theudis",
 			"wiki": "Theudis",
+			"importance": 37,
 			"office": "Q22953238",
 			"from": "531",
 			"to": "548"
@@ -124,6 +135,7 @@
 			"wd": "Q315444",
 			"name": "Theudigisel",
 			"wiki": "Theudigisel",
+			"importance": 34,
 			"office": "Q22953238",
 			"from": "548",
 			"to": "549"
@@ -132,6 +144,7 @@
 			"wd": "Q334791",
 			"name": "Agila I",
 			"wiki": "Agila_I",
+			"importance": 36,
 			"office": "Q22953238",
 			"from": "549",
 			"to": "555"
@@ -140,6 +153,7 @@
 			"wd": "Q313197",
 			"name": "Athanagild",
 			"wiki": "Athanagild",
+			"importance": 36,
 			"office": "Q22953238",
 			"from": "555",
 			"to": "567"
@@ -148,6 +162,7 @@
 			"wd": "Q334801",
 			"name": "Liuva I",
 			"wiki": "Liuva_I",
+			"importance": 33,
 			"office": "Q22953238",
 			"from": "567",
 			"to": "572"
@@ -156,6 +171,7 @@
 			"wd": "Q313065",
 			"name": "Liuvigild",
 			"wiki": "Liuvigild",
+			"importance": 39,
 			"office": "Q22953238",
 			"from": "568",
 			"to": "586"
@@ -164,6 +180,7 @@
 			"wd": "Q313057",
 			"name": "Reccared I",
 			"wiki": "Reccared_I",
+			"importance": 40,
 			"office": "Q22953238",
 			"from": "586",
 			"to": "601"
@@ -172,6 +189,7 @@
 			"wd": "Q378355",
 			"name": "Liuva II",
 			"wiki": "Liuva_II",
+			"importance": 30,
 			"office": "Q22953238",
 			"from": "601",
 			"to": "603"
@@ -180,6 +198,7 @@
 			"wd": "Q366966",
 			"name": "Witteric",
 			"wiki": "Witteric",
+			"importance": 31,
 			"office": "Q22953238",
 			"from": "603",
 			"to": "610"
@@ -188,6 +207,7 @@
 			"wd": "Q334783",
 			"name": "Gundemar",
 			"wiki": "Gundemar",
+			"importance": 32,
 			"office": "Q22953238",
 			"from": "610",
 			"to": "612"
@@ -196,6 +216,7 @@
 			"wd": "Q350656",
 			"name": "Sisebut",
 			"wiki": "Sisebut",
+			"importance": 34,
 			"office": "Q22953238",
 			"from": "612",
 			"to": "621"
@@ -204,6 +225,7 @@
 			"wd": "Q334770",
 			"name": "Reccared II",
 			"wiki": "Reccared_II",
+			"importance": 32,
 			"office": "Q22953238",
 			"from": "621",
 			"to": "621"
@@ -212,6 +234,7 @@
 			"wd": "Q312913",
 			"name": "Suintila",
 			"wiki": "Suintila",
+			"importance": 32,
 			"office": "Q22953238",
 			"from": "621",
 			"to": "631"
@@ -220,6 +243,7 @@
 			"wd": "Q11945561",
 			"name": "Recimir",
 			"wiki": "Reccimer",
+			"importance": 3,
 			"office": "Q22953238",
 			"from": "625",
 			"to": "631"
@@ -228,6 +252,7 @@
 			"wd": "Q334811",
 			"name": "Sisenand",
 			"wiki": "Sisenand",
+			"importance": 30,
 			"office": "Q22953238",
 			"from": "631",
 			"to": "636"
@@ -236,6 +261,7 @@
 			"wd": "Q334766",
 			"name": "Chintila",
 			"wiki": "Chintila",
+			"importance": 30,
 			"office": "Q22953238",
 			"from": "636",
 			"to": "639"
@@ -244,6 +270,7 @@
 			"wd": "Q378364",
 			"name": "Tulga",
 			"wiki": "Tulga",
+			"importance": 29,
 			"office": "Q22953238",
 			"from": "639",
 			"to": "642"
@@ -252,6 +279,7 @@
 			"wd": "Q334796",
 			"name": "Chindasuinth",
 			"wiki": "Chindasuinth",
+			"importance": 33,
 			"office": "Q22953238",
 			"from": "642",
 			"to": "653"
@@ -260,6 +288,7 @@
 			"wd": "Q315447",
 			"name": "Recceswinth",
 			"wiki": "Recceswinth",
+			"importance": 37,
 			"office": "Q22953238",
 			"from": "653",
 			"to": "672"
@@ -268,6 +297,7 @@
 			"wd": "Q312600",
 			"name": "Wamba",
 			"wiki": "Wamba_(king)",
+			"importance": 35,
 			"office": "Q22953238",
 			"from": "672",
 			"to": "680"
@@ -276,6 +306,7 @@
 			"wd": "Q318645",
 			"name": "Erwig",
 			"wiki": "Erwig",
+			"importance": 30,
 			"office": "Q22953238",
 			"from": "680",
 			"to": "687"
@@ -284,6 +315,7 @@
 			"wd": "Q318276",
 			"name": "Egica",
 			"wiki": "Egica",
+			"importance": 32,
 			"office": "Q22953238",
 			"from": "687",
 			"to": "702"
@@ -292,6 +324,7 @@
 			"wd": "Q350672",
 			"name": "Wittiza",
 			"wiki": "Wittiza",
+			"importance": 32,
 			"office": "Q22953238",
 			"from": "700",
 			"to": "710"
@@ -300,6 +333,7 @@
 			"wd": "Q393730",
 			"name": "Achila II",
 			"wiki": "Achila_II",
+			"importance": 29,
 			"office": "Q22953238",
 			"from": "710",
 			"to": "713"
@@ -308,6 +342,7 @@
 			"wd": "Q243573",
 			"name": "Roderic",
 			"wiki": "Roderic",
+			"importance": 48,
 			"office": "Q22953238",
 			"from": "710",
 			"to": "711"
@@ -316,6 +351,7 @@
 			"wd": "Q639737",
 			"name": "Ardo",
 			"wiki": "Ardo",
+			"importance": 27,
 			"office": "Q22953238",
 			"from": "713",
 			"to": "720"

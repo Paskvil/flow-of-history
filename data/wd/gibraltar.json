@@ -27,6 +27,7 @@
 			"wd": "Q269412",
 			"name": "George V",
 			"wiki": "George_V",
+			"importance": 109,
 			"office": "Q9134365",
 			"from": "1927-04-12",
 			"to": "1936-01-20"
@@ -35,6 +36,7 @@
 			"wd": "Q590227",
 			"name": "Edward VIII",
 			"wiki": "Edward_VIII",
+			"importance": 109,
 			"office": "Q9134365",
 			"from": "1936-01-20",
 			"to": "1936-12-11"
@@ -43,6 +45,7 @@
 			"wd": "Q280856",
 			"name": "George VI",
 			"wiki": "George_VI",
+			"importance": 121,
 			"office": "Q9134365",
 			"from": "1936-12-11",
 			"to": "1952-02-06"
@@ -51,6 +54,7 @@
 			"wd": "Q9682",
 			"name": "Elizabeth II",
 			"wiki": "Elizabeth_II",
+			"importance": 256,
 			"office": "Q9134365",
 			"from": "1952-02-06",
 			"to": "2022-09-08"
@@ -59,6 +63,7 @@
 			"wd": "Q43274",
 			"name": "Charles III",
 			"wiki": "Charles_III",
+			"importance": 177,
 			"office": "Q9134365",
 			"from": "2022-09-08"
 		}

@@ -70,6 +70,7 @@
 			"wd": "Q9161",
 			"name": "Josip Broz Tito",
 			"wiki": "Josip_Broz_Tito",
+			"importance": 130,
 			"office": "Q24944203",
 			"from": "1953-01-14",
 			"to": "1980-05-04"
@@ -78,6 +79,7 @@
 			"wd": "Q470687",
 			"name": "Lazar Koliševski",
 			"wiki": "Lazar_Koliševski",
+			"importance": 24,
 			"office": "Q16761225",
 			"from": "1980-05-04",
 			"to": "1980-05-15"
@@ -86,6 +88,7 @@
 			"wd": "Q641686",
 			"name": "Cvijetin Mijatović",
 			"wiki": "Cvijetin_Mijatović",
+			"importance": 17,
 			"office": "Q16761225",
 			"from": "1980-05-15",
 			"to": "1981-05-15"
@@ -94,6 +97,7 @@
 			"wd": "Q984291",
 			"name": "Sergej Kraigher",
 			"wiki": "Sergej_Kraigher",
+			"importance": 18,
 			"office": "Q16761225",
 			"from": "1981-05-15",
 			"to": "1982-05-15"
@@ -102,6 +106,7 @@
 			"wd": "Q115471",
 			"name": "Petar Stambolić",
 			"wiki": "Petar_Stambolić",
+			"importance": 25,
 			"office": "Q16761225",
 			"from": "1982-05-15",
 			"to": "1983-05-15"
@@ -110,6 +115,7 @@
 			"wd": "Q718148",
 			"name": "Mika Špiljak",
 			"wiki": "Mika_Špiljak",
+			"importance": 21,
 			"office": "Q16761225",
 			"from": "1983-05-15",
 			"to": "1984-05-15"
@@ -118,6 +124,7 @@
 			"wd": "Q641395",
 			"name": "Veselin Đuranović",
 			"wiki": "Veselin_Đuranović",
+			"importance": 15,
 			"office": "Q16761225",
 			"from": "1984-05-15",
 			"to": "1985-05-15"
@@ -126,6 +133,7 @@
 			"wd": "Q641506",
 			"name": "Radovan Vlajković",
 			"wiki": "Radovan_Vlajković",
+			"importance": 12,
 			"office": "Q16761225",
 			"from": "1985-05-15",
 			"to": "1986-05-15"
@@ -134,6 +142,7 @@
 			"wd": "Q641575",
 			"name": "Sinan Hasani",
 			"wiki": "Sinan_Hasani",
+			"importance": 19,
 			"office": "Q16761225",
 			"from": "1986-05-15",
 			"to": "1987-05-15"
@@ -142,6 +151,7 @@
 			"wd": "Q641582",
 			"name": "Lazar Mojsov",
 			"wiki": "Lazar_Mojsov",
+			"importance": 28,
 			"office": "Q16761225",
 			"from": "1987-05-15",
 			"to": "1988-05-15"
@@ -150,6 +160,7 @@
 			"wd": "Q1282352",
 			"name": "Raif Dizdarević",
 			"wiki": "Raif_Dizdarević",
+			"importance": 31,
 			"office": "Q16761225",
 			"from": "1988-05-15",
 			"to": "1989-05-15"
@@ -158,6 +169,7 @@
 			"wd": "Q171228",
 			"name": "Janez Drnovšek",
 			"wiki": "Janez_Drnovšek",
+			"importance": 64,
 			"office": "Q16761225",
 			"from": "1989-05-15",
 			"to": "1990-05-15"
@@ -166,6 +178,7 @@
 			"wd": "Q893817",
 			"name": "Borisav Jović",
 			"wiki": "Borisav_Jović",
+			"importance": 31,
 			"office": "Q61039224",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
@@ -174,6 +187,7 @@
 			"wd": "Q893817",
 			"name": "Borisav Jović",
 			"wiki": "Borisav_Jović",
+			"importance": 31,
 			"office": "Q16761225",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
@@ -182,6 +196,7 @@
 			"wd": "Q7447073",
 			"name": "Sejdo Bajramović",
 			"wiki": "Sejdo_Bajramović",
+			"importance": 10,
 			"office": "Q16761225",
 			"from": "1991-05-16",
 			"to": "1991-06-30"
@@ -190,6 +205,7 @@
 			"wd": "Q146496",
 			"name": "Stjepan Mesić",
 			"wiki": "Stjepan_Mesić",
+			"importance": 72,
 			"office": "Q16761225",
 			"from": "1991-06-30",
 			"to": "1991-12-05"
@@ -198,6 +214,7 @@
 			"wd": "Q898687",
 			"name": "Branko Kostić",
 			"wiki": "Branko_Kostić",
+			"importance": 17,
 			"office": "Q16761225",
 			"from": "1991-12-05",
 			"to": "1992-06-15"
@@ -206,6 +223,7 @@
 			"wd": "Q369612",
 			"name": "Dobrica Ćosić",
 			"wiki": "Dobrica_Ćosić",
+			"importance": 43,
 			"office": "Q24944203",
 			"from": "1992-06-15",
 			"to": "1993-06-01"
@@ -214,6 +232,7 @@
 			"wd": "Q220533",
 			"name": "Zoran Lilić",
 			"wiki": "Zoran_Lilić",
+			"importance": 19,
 			"office": "Q61039224",
 			"from": "1993-06-25",
 			"to": "1997-06-25"
@@ -222,6 +241,7 @@
 			"wd": "Q47139",
 			"name": "Slobodan Milošević",
 			"wiki": "Slobodan_Milošević",
+			"importance": 105,
 			"office": "Q24944203",
 			"from": "1997-07-23",
 			"to": "2000-10-07"
@@ -230,6 +250,7 @@
 			"wd": "Q33031",
 			"name": "Vojislav Koštunica",
 			"wiki": "Vojislav_Koštunica",
+			"importance": 57,
 			"office": "Q61039224",
 			"from": "2000-10-07",
 			"to": "2003-03-07"

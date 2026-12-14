@@ -22,6 +22,7 @@
 			"wd": "Q51719",
 			"name": "Joscelin I, Count of Edessa",
 			"wiki": "Joscelin_I_of_Edessa",
+			"importance": 36,
 			"office": "Q51804323",
 			"from": "1112",
 			"to": "1119"
@@ -30,24 +31,28 @@
 			"wd": "Q1367093",
 			"name": "Eschiva of Saint-Omer",
 			"wiki": "Eschiva_of_Saint-Omer",
+			"importance": 9,
 			"office": "Q51804323"
 		},
 		{
 			"wd": "Q51722",
 			"name": "Hugh of Saint Omer",
 			"wiki": "Hugh_of_Fauquembergues",
+			"importance": 18,
 			"office": "Q51804323"
 		},
 		{
 			"wd": "Q434484",
 			"name": "Ralph of Tiberias",
 			"wiki": "Ralph_of_Saint-Omer",
+			"importance": 7,
 			"office": "Q51804323"
 		},
 		{
 			"wd": "Q2544921",
 			"name": "Walter of Saint Omer",
 			"wiki": "Walter_of_Saint-Omer",
+			"importance": 9,
 			"office": "Q51804323"
 		}
 	]

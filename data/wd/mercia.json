@@ -32,6 +32,7 @@
 			"wd": "Q738812",
 			"name": "Icel",
 			"wiki": "Icel_of_Mercia",
+			"importance": 22,
 			"office": "Q21013651",
 			"from": "515",
 			"to": "535"
@@ -40,6 +41,7 @@
 			"wd": "Q2430124",
 			"name": "Cnebba",
 			"wiki": "Cnebba",
+			"importance": 15,
 			"office": "Q21013651",
 			"from": "535",
 			"to": "545"
@@ -48,6 +50,7 @@
 			"wd": "Q2642796",
 			"name": "Cynewald",
 			"wiki": "Cynewald",
+			"importance": 13,
 			"office": "Q21013651",
 			"from": "545",
 			"to": "580"
@@ -56,6 +59,7 @@
 			"wd": "Q743095",
 			"name": "Creoda of Mercia",
 			"wiki": "Creoda_of_Mercia",
+			"importance": 26,
 			"office": "Q21013651",
 			"from": "584",
 			"to": "593"
@@ -64,6 +68,7 @@
 			"wd": "Q499807",
 			"name": "Pybba of Mercia",
 			"wiki": "Pybba_of_Mercia",
+			"importance": 26,
 			"office": "Q21013651",
 			"from": "593",
 			"to": "606"
@@ -72,6 +77,7 @@
 			"wd": "Q499807",
 			"name": "Pybba of Mercia",
 			"wiki": "Pybba_of_Mercia",
+			"importance": 26,
 			"office": "Q21013651",
 			"from": "593",
 			"to": "615"
@@ -80,6 +86,7 @@
 			"wd": "Q332123",
 			"name": "Penda of Mercia",
 			"wiki": "Penda_of_Mercia",
+			"importance": 46,
 			"office": "Q21013651",
 			"from": "632",
 			"to": "655-11-18"
@@ -88,6 +95,7 @@
 			"wd": "Q729723",
 			"name": "Peada of Mercia",
 			"wiki": "Peada_of_Mercia",
+			"importance": 25,
 			"office": "Q21013651",
 			"from": "655",
 			"to": "656"
@@ -96,6 +104,7 @@
 			"wd": "Q468847",
 			"name": "Oswiu",
 			"wiki": "Oswiu",
+			"importance": 28,
 			"office": "Q21013651",
 			"from": "656",
 			"to": "658"
@@ -104,6 +113,7 @@
 			"wd": "Q164499",
 			"name": "Wulfhere of Mercia",
 			"wiki": "Wulfhere_of_Mercia",
+			"importance": 29,
 			"office": "Q21013651",
 			"from": "658",
 			"to": "675"
@@ -112,6 +122,7 @@
 			"wd": "Q272212",
 			"name": "Æthelred of Mercia",
 			"wiki": "Æthelred_of_Mercia",
+			"importance": 27,
 			"office": "Q21013651",
 			"from": "675",
 			"to": "704"
@@ -120,6 +131,7 @@
 			"wd": "Q715856",
 			"name": "Coenred of Mercia",
 			"wiki": "Coenred_of_Mercia",
+			"importance": 22,
 			"office": "Q21013651",
 			"from": "704",
 			"to": "709"
@@ -128,6 +140,7 @@
 			"wd": "Q742237",
 			"name": "Ceolred of Mercia",
 			"wiki": "Ceolred_of_Mercia",
+			"importance": 21,
 			"office": "Q21013651",
 			"from": "709",
 			"to": "716"
@@ -136,6 +149,7 @@
 			"wd": "Q272148",
 			"name": "Æthelbald of Mercia",
 			"wiki": "Æthelbald_of_Mercia",
+			"importance": 30,
 			"office": "Q21013651",
 			"from": "716",
 			"to": "757"
@@ -144,6 +158,7 @@
 			"wd": "Q272148",
 			"name": "Æthelbald of Mercia",
 			"wiki": "Æthelbald_of_Mercia",
+			"importance": 30,
 			"office": "Q21013651",
 			"from": "716",
 			"to": "757"
@@ -152,6 +167,7 @@
 			"wd": "Q879788",
 			"name": "Ceolwald of Mercia",
 			"wiki": "Ceolwald_of_Mercia",
+			"importance": 14,
 			"office": "Q21013651",
 			"from": "716",
 			"to": "716"
@@ -160,6 +176,7 @@
 			"wd": "Q793179",
 			"name": "Beornred of Mercia",
 			"wiki": "Beornred_of_Mercia",
+			"importance": 20,
 			"office": "Q21013651",
 			"from": "757",
 			"to": "757"
@@ -168,6 +185,7 @@
 			"wd": "Q233573",
 			"name": "Offa of Mercia",
 			"wiki": "Offa_of_Mercia",
+			"importance": 50,
 			"office": "Q21013651",
 			"from": "757",
 			"to": "796-08-02"
@@ -176,6 +194,7 @@
 			"wd": "Q727889",
 			"name": "Ecgfrith of Mercia",
 			"wiki": "Ecgfrith_of_Mercia",
+			"importance": 26,
 			"office": "Q21013651",
 			"from": "796-08-02",
 			"to": "796-12-21"
@@ -184,6 +203,7 @@
 			"wd": "Q762675",
 			"name": "Coenwulf",
 			"wiki": "Coenwulf_of_Mercia",
+			"importance": 27,
 			"office": "Q21013651",
 			"from": "796-12",
 			"to": "821"
@@ -192,6 +212,7 @@
 			"wd": "Q888634",
 			"name": "Ceolwulf I of Mercia",
 			"wiki": "Ceolwulf_I_of_Mercia",
+			"importance": 20,
 			"office": "Q21013651",
 			"from": "821",
 			"to": "823"
@@ -200,6 +221,7 @@
 			"wd": "Q818595",
 			"name": "Beornwulf of Mercia",
 			"wiki": "Beornwulf_of_Mercia",
+			"importance": 24,
 			"office": "Q21013651",
 			"from": "823",
 			"to": "825"
@@ -208,6 +230,7 @@
 			"wd": "Q818595",
 			"name": "Beornwulf of Mercia",
 			"wiki": "Beornwulf_of_Mercia",
+			"importance": 24,
 			"office": "Q21013651",
 			"from": "823",
 			"to": "826"
@@ -216,6 +239,7 @@
 			"wd": "Q721826",
 			"name": "Ludeca of Mercia",
 			"wiki": "Ludeca_of_Mercia",
+			"importance": 20,
 			"office": "Q21013651",
 			"from": "825",
 			"to": "827"
@@ -224,6 +248,7 @@
 			"wd": "Q721826",
 			"name": "Ludeca of Mercia",
 			"wiki": "Ludeca_of_Mercia",
+			"importance": 20,
 			"office": "Q21013651",
 			"from": "826",
 			"to": "827"
@@ -232,6 +257,7 @@
 			"wd": "Q518935",
 			"name": "Wiglaf of Mercia",
 			"wiki": "Wiglaf_of_Mercia",
+			"importance": 22,
 			"office": "Q21013651",
 			"from": "827",
 			"to": "829"
@@ -240,6 +266,7 @@
 			"wd": "Q154934",
 			"name": "Ecgberht",
 			"wiki": "Ecgberht,_King_of_Wessex",
+			"importance": 57,
 			"office": "Q21013651",
 			"from": "829",
 			"to": "830"
@@ -248,6 +275,7 @@
 			"wd": "Q518935",
 			"name": "Wiglaf of Mercia",
 			"wiki": "Wiglaf_of_Mercia",
+			"importance": 22,
 			"office": "Q21013651",
 			"from": "830",
 			"to": "839"
@@ -256,6 +284,7 @@
 			"wd": "Q4019731",
 			"name": "Wigmund of Mercia",
 			"wiki": "Wigmund_of_Mercia",
+			"importance": 16,
 			"office": "Q21013651",
 			"from": "839",
 			"to": "840"
@@ -264,6 +293,7 @@
 			"wd": "Q818588",
 			"name": "Beorhtwulf of Mercia",
 			"wiki": "Beorhtwulf_of_Mercia",
+			"importance": 20,
 			"office": "Q21013651",
 			"from": "840",
 			"to": "852"
@@ -272,6 +302,7 @@
 			"wd": "Q852077",
 			"name": "Burgred of Mercia",
 			"wiki": "Burgred_of_Mercia",
+			"importance": 24,
 			"office": "Q21013651",
 			"from": "852",
 			"to": "874"
@@ -280,6 +311,7 @@
 			"wd": "Q192925",
 			"name": "Edgar of England",
 			"wiki": "Edgar,_King_of_England",
+			"importance": 59,
 			"office": "Q21013651",
 			"from": "957",
 			"to": "959"
@@ -288,6 +320,7 @@
 			"wd": "Q558197",
 			"name": "Cearl of Mercia",
 			"wiki": "Cearl_of_Mercia",
+			"importance": 23,
 			"office": "Q21013651",
 			"to": "626"
 		},
@@ -295,6 +328,7 @@
 			"wd": "Q888499",
 			"name": "Eowa of Mercia",
 			"wiki": "Eowa_of_Mercia",
+			"importance": 18,
 			"office": "Q21013651"
 		}
 	]

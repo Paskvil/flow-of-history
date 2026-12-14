@@ -41,6 +41,7 @@
 			"wd": "Q14655",
 			"name": "Pelagius",
 			"wiki": "Pelagius_of_Asturias",
+			"importance": 55,
 			"office": "Q58802148",
 			"from": "718",
 			"to": "737"
@@ -49,6 +50,7 @@
 			"wd": "Q351715",
 			"name": "Fruela I of Asturias",
 			"wiki": "Fruela_I_of_Asturias",
+			"importance": 35,
 			"office": "Q58802148",
 			"from": "757",
 			"to": "768"
@@ -57,6 +59,7 @@
 			"wd": "Q12389054",
 			"name": "Froila Vermúdez",
 			"wiki": "Fruela_(usurper)",
+			"importance": 3,
 			"office": "Q58802148",
 			"from": "866",
 			"to": "866"
@@ -65,6 +68,7 @@
 			"wd": "Q840414",
 			"name": "Elvira Menendez",
 			"wiki": "Elvira_Menéndez_(died_921)",
+			"importance": 12,
 			"office": "Q58802148",
 			"from": "910",
 			"to": "924"
@@ -73,6 +77,7 @@
 			"wd": "Q333676",
 			"name": "Ordoño II of León",
 			"wiki": "Ordoño_II_of_León",
+			"importance": 37,
 			"office": "Q58802148",
 			"from": "910",
 			"to": "924"
@@ -81,6 +86,7 @@
 			"wd": "Q452053",
 			"name": "Alfonso Fróilaz",
 			"wiki": "Alfonso_Fróilaz",
+			"importance": 22,
 			"office": "Q58802148",
 			"from": "925",
 			"to": "926"
@@ -89,6 +95,7 @@
 			"wd": "Q2467013",
 			"name": "Sancho Ordóñez",
 			"wiki": "Sancho_Ordóñez",
+			"importance": 16,
 			"office": "Q58802148",
 			"from": "926",
 			"to": "929"
@@ -97,6 +104,7 @@
 			"wd": "Q345392",
 			"name": "Bermudo III of León",
 			"wiki": "Bermudo_III_of_León",
+			"importance": 32,
 			"office": "Q58802148",
 			"from": "1028",
 			"to": "1037"
@@ -105,6 +113,7 @@
 			"wd": "Q878239",
 			"name": "García II of Galicia",
 			"wiki": "García_II_of_Galicia",
+			"importance": 30,
 			"office": "Q58802148",
 			"from": "1065",
 			"to": "1071"
@@ -113,6 +122,7 @@
 			"wd": "Q235080",
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
+			"importance": 50,
 			"office": "Q58802148",
 			"from": "1071",
 			"to": "1072"
@@ -121,6 +131,7 @@
 			"wd": "Q878239",
 			"name": "García II of Galicia",
 			"wiki": "García_II_of_Galicia",
+			"importance": 30,
 			"office": "Q58802148",
 			"from": "1072",
 			"to": "1073"
@@ -129,6 +140,7 @@
 			"wd": "Q317905",
 			"name": "Sancho II of León and Castile",
 			"wiki": "Sancho_II_of_Castile_and_León",
+			"importance": 43,
 			"office": "Q58802148",
 			"from": "1072",
 			"to": "1072-10-13"
@@ -137,6 +149,7 @@
 			"wd": "Q235080",
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
+			"importance": 50,
 			"office": "Q58802148",
 			"from": "1073",
 			"to": "1109-07-08"
@@ -145,6 +158,7 @@
 			"wd": "Q81833",
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
+			"importance": 44,
 			"office": "Q58008017",
 			"from": "1109",
 			"to": "1115"
@@ -153,6 +167,7 @@
 			"wd": "Q128701",
 			"name": "Urraca of León",
 			"wiki": "Urraca_of_León_and_Castile",
+			"importance": 43,
 			"office": "Q58802148",
 			"from": "1109",
 			"to": "1126-03-15"
@@ -161,6 +176,7 @@
 			"wd": "Q312767",
 			"name": "Alfonso VII of Castile",
 			"wiki": "Alfonso_VII_of_León_and_Castile",
+			"importance": 45,
 			"office": "Q58802148",
 			"from": "1111",
 			"to": "1157"
@@ -169,6 +185,7 @@
 			"wd": "Q316768",
 			"name": "Ferdinand II of León",
 			"wiki": "Ferdinand_II_of_León",
+			"importance": 37,
 			"office": "Q58802148",
 			"from": "1157",
 			"to": "1188"
@@ -177,6 +194,7 @@
 			"wd": "Q316115",
 			"name": "Alfonso IX of León",
 			"wiki": "Alfonso_IX_of_León",
+			"importance": 47,
 			"office": "Q58802148",
 			"from": "1188",
 			"to": "1230"
@@ -185,18 +203,21 @@
 			"wd": "Q360388",
 			"name": "Alfonso II of Asturias",
 			"wiki": "Alfonso_II_of_Asturias",
+			"importance": 39,
 			"office": "Q58802148"
 		},
 		{
 			"wd": "Q342520",
 			"name": "Bermudo II of León",
 			"wiki": "Bermudo_II_of_León",
+			"importance": 31,
 			"office": "Q58802148"
 		},
 		{
 			"wd": "Q302861",
 			"name": "Ordoño IV of León",
 			"wiki": "Ordoño_IV_of_León",
+			"importance": 30,
 			"office": "Q58802148"
 		}
 	]

@@ -32,6 +32,7 @@
 			"wd": "Q980949",
 			"name": "Sybille of Bâgé",
 			"wiki": "Sybille_of_Bâgé",
+			"importance": 10,
 			"office": "Q21329101",
 			"from": "1285",
 			"to": "1294"
@@ -40,6 +41,7 @@
 			"wd": "Q4013809",
 			"name": "Yolande Palaeologina of Montferrat",
 			"wiki": "Yolande_Palaeologina_of_Montferrat",
+			"importance": 15,
 			"office": "Q21329101",
 			"from": "1330-05-09",
 			"to": "1343-01-01"
@@ -48,24 +50,28 @@
 			"wd": "Q275998",
 			"name": "Adelaide of Susa",
 			"wiki": "Adelaide_of_Susa",
+			"importance": 26,
 			"office": "Q21329101"
 		},
 		{
 			"wd": "Q2827037",
 			"name": "Agnes of Aquitaine, Countess of Savoy",
 			"wiki": "Agnes_of_Aquitaine,_Countess_of_Savoy",
+			"importance": 8,
 			"office": "Q21329101"
 		},
 		{
 			"wd": "Q451998",
 			"name": "Amadeus VII, Count of Savoy",
 			"wiki": "Amadeus_VII_of_Savoy",
+			"importance": 30,
 			"office": "Q21329101"
 		},
 		{
 			"wd": "Q739378",
 			"name": "Edward, Count of Savoy",
 			"wiki": "Edward_of_Savoy",
+			"importance": 26,
 			"office": "Q21329101"
 		}
 	]

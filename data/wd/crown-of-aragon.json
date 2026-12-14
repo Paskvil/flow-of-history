@@ -52,6 +52,7 @@
 			"wd": "Q299156",
 			"name": "Alfonso II of Aragon",
 			"wiki": "Alfonso_II_of_Aragon",
+			"importance": 46,
 			"office": "Q58631963",
 			"from": "1164-11-18",
 			"to": "1196-05-02"
@@ -60,6 +61,7 @@
 			"wd": "Q315058",
 			"name": "Peter II of Aragon",
 			"wiki": "Peter_II_of_Aragon",
+			"importance": 41,
 			"office": "Q58631963",
 			"from": "1196",
 			"to": "1213"
@@ -68,6 +70,7 @@
 			"wd": "Q212052",
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
+			"importance": 56,
 			"office": "Q58631963",
 			"from": "1213",
 			"to": "1276-08-03"
@@ -76,6 +79,7 @@
 			"wd": "Q336855",
 			"name": "Alfonso III of Aragon",
 			"wiki": "Alfonso_III_of_Aragon",
+			"importance": 40,
 			"office": "Q58631963",
 			"from": "1285",
 			"to": "1291"
@@ -84,6 +88,7 @@
 			"wd": "Q312735",
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
+			"importance": 46,
 			"office": "Q58631963",
 			"from": "1291",
 			"to": "1327-11-10"
@@ -92,6 +97,7 @@
 			"wd": "Q380088",
 			"name": "Alfonso IV of Aragon",
 			"wiki": "Alfonso_IV_of_Aragon",
+			"importance": 36,
 			"office": "Q58631963",
 			"from": "1327-11-18",
 			"to": "1336-02-01"
@@ -100,6 +106,7 @@
 			"wd": "Q336823",
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
+			"importance": 40,
 			"office": "Q58631963",
 			"from": "1336-02-09",
 			"to": "1387-01-13"
@@ -108,6 +115,7 @@
 			"wd": "Q358374",
 			"name": "John I of Aragon",
 			"wiki": "John_I_of_Aragon",
+			"importance": 37,
 			"office": "Q58631963",
 			"from": "1387-01-13",
 			"to": "1396-05-27"
@@ -116,6 +124,7 @@
 			"wd": "Q332681",
 			"name": "Martin of Aragon",
 			"wiki": "Martin_of_Aragon",
+			"importance": 41,
 			"office": "Q58631963",
 			"from": "1396-05-27",
 			"to": "1410-06-09"
@@ -124,6 +133,7 @@
 			"wd": "Q47412",
 			"name": "Ferdinand I of Aragon",
 			"wiki": "Ferdinand_I_of_Aragon",
+			"importance": 44,
 			"office": "Q58631963",
 			"from": "1412-07-07",
 			"to": "1416-04-11"
@@ -132,6 +142,7 @@
 			"wd": "Q312304",
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
+			"importance": 54,
 			"office": "Q58631963",
 			"from": "1416-04-11",
 			"to": "1458-07-06"
@@ -140,6 +151,7 @@
 			"wd": "Q312328",
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
+			"importance": 46,
 			"office": "Q58631963",
 			"from": "1458-07-06",
 			"to": "1479-01-29"
@@ -148,6 +160,7 @@
 			"wd": "Q12860",
 			"name": "Ferdinand II of Aragon",
 			"wiki": "Ferdinand_II_of_Aragon",
+			"importance": 90,
 			"office": "Q58631963",
 			"from": "1479-01-29",
 			"to": "1516-02-02"
@@ -156,6 +169,7 @@
 			"wd": "Q32500",
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"importance": 128,
 			"office": "Q58631963",
 			"from": "1516-02-12",
 			"to": "1556-01-26"
@@ -164,6 +178,7 @@
 			"wd": "Q34417",
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
+			"importance": 111,
 			"office": "Q58631963",
 			"from": "1556-01-26",
 			"to": "1598-09-13"
@@ -172,6 +187,7 @@
 			"wd": "Q34464",
 			"name": "Philip III of Spain",
 			"wiki": "Philip_III_of_Spain",
+			"importance": 80,
 			"office": "Q58631963",
 			"from": "1598-09-13",
 			"to": "1621-03-31"
@@ -180,6 +196,7 @@
 			"wd": "Q691402",
 			"name": "Philip IV of Spain",
 			"wiki": "Philip_IV_of_Spain",
+			"importance": 83,
 			"office": "Q58631963",
 			"from": "1621-03-31",
 			"to": "1665-09-17"
@@ -188,6 +205,7 @@
 			"wd": "Q36174",
 			"name": "Charles II of Spain",
 			"wiki": "Charles_II_of_Spain",
+			"importance": 83,
 			"office": "Q58631963",
 			"from": "1665-09-17",
 			"to": "1700-11-01"
@@ -196,6 +214,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
+			"importance": 79,
 			"office": "Q58631963",
 			"from": "1700-11-16",
 			"to": "1706-06-29"
@@ -204,6 +223,7 @@
 			"wd": "Q150665",
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"importance": 80,
 			"office": "Q58631963",
 			"from": "1706-06-29",
 			"to": "1714-09-07"

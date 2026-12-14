@@ -44,6 +44,7 @@
 			"wd": "Q2646",
 			"name": "Friedrich Ebert",
 			"wiki": "Friedrich_Ebert",
+			"importance": 79,
 			"office": "Q157740",
 			"from": "1919-02-11",
 			"to": "1925-02-28"
@@ -52,6 +53,7 @@
 			"wd": "Q2667",
 			"name": "Paul von Hindenburg",
 			"wiki": "Paul_von_Hindenburg",
+			"importance": 109,
 			"office": "Q157740",
 			"from": "1925-05-12",
 			"to": "1934-08-02"
@@ -60,6 +62,7 @@
 			"wd": "Q352",
 			"name": "Adolf Hitler",
 			"wiki": "Adolf_Hitler",
+			"importance": 329,
 			"office": "Q157740",
 			"from": "1934-08-02",
 			"to": "1945-04-30"
@@ -68,6 +71,7 @@
 			"wd": "Q76437",
 			"name": "Karl Dönitz",
 			"wiki": "Karl_Dönitz",
+			"importance": 88,
 			"office": "Q157740",
 			"from": "1945-04-30",
 			"to": "1945-05-23"

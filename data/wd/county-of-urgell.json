@@ -32,6 +32,7 @@
 			"wd": "Q2358732",
 			"name": "Borrell, Count of Ausona",
 			"wiki": "Borrell,_Count_of_Osona",
+			"importance": 12,
 			"office": "Q60732050",
 			"from": "798",
 			"to": "820"
@@ -40,6 +41,7 @@
 			"wd": "Q816018",
 			"name": "Bello of Carcassonne",
 			"wiki": "Bello_of_Carcassonne",
+			"importance": 12,
 			"office": "Q60732050",
 			"from": "800",
 			"to": "812"
@@ -48,6 +50,7 @@
 			"wd": "Q768306",
 			"name": "Aznar Galíndez I",
 			"wiki": "Aznar_Galíndez_I",
+			"importance": 23,
 			"office": "Q60732050",
 			"from": "820",
 			"to": "824"
@@ -56,6 +59,7 @@
 			"wd": "Q2040593",
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
+			"importance": 19,
 			"office": "Q60732050",
 			"from": "824",
 			"to": "838"
@@ -64,6 +68,7 @@
 			"wd": "Q1342360",
 			"name": "Sunifred, Count of Barcelona",
 			"wiki": "Sunifred_of_Barcelona",
+			"importance": 17,
 			"office": "Q60732050",
 			"from": "838",
 			"to": "848"
@@ -72,6 +77,7 @@
 			"wd": "Q2043165",
 			"name": "Solomon, Count of Cerdanya and Urgell",
 			"wiki": "Solomon_of_Urgell",
+			"importance": 9,
 			"office": "Q60732050",
 			"from": "848",
 			"to": "869"
@@ -80,6 +86,7 @@
 			"wd": "Q504283",
 			"name": "Guifré el Pilós",
 			"wiki": "Wilfred_the_Hairy",
+			"importance": 31,
 			"office": "Q60732050",
 			"from": "870",
 			"to": "897-08-15"
@@ -88,6 +95,7 @@
 			"wd": "Q617992",
 			"name": "Sunifred II, Count of Urgell",
 			"wiki": "Sunifred_II_of_Urgell",
+			"importance": 12,
 			"office": "Q60732050",
 			"from": "897-08-15",
 			"to": "948"
@@ -96,6 +104,7 @@
 			"wd": "Q509228",
 			"name": "Borrell II, Count of Barcelona",
 			"wiki": "Borrell_II",
+			"importance": 23,
 			"office": "Q60732050",
 			"from": "948",
 			"to": "992-10-05"
@@ -104,6 +113,7 @@
 			"wd": "Q2483714",
 			"name": "Ermengol I",
 			"wiki": "Ermengol_I",
+			"importance": 16,
 			"office": "Q60732050",
 			"from": "992-10-05",
 			"to": "1010-09-07"
@@ -112,6 +122,7 @@
 			"wd": "Q2568144",
 			"name": "Ermengol II, Count of Urgell",
 			"wiki": "Ermengol_II",
+			"importance": 12,
 			"office": "Q60732050",
 			"from": "1011",
 			"to": "1038"
@@ -120,6 +131,7 @@
 			"wd": "Q2567609",
 			"name": "Ermengol III, Count of Urgell",
 			"wiki": "Ermengol_III",
+			"importance": 13,
 			"office": "Q60732050",
 			"from": "1038",
 			"to": "1066"
@@ -128,6 +140,7 @@
 			"wd": "Q2607672",
 			"name": "Ermengol IV",
 			"wiki": "Ermengol_IV",
+			"importance": 13,
 			"office": "Q60732050",
 			"from": "1066",
 			"to": "1092"
@@ -136,6 +149,7 @@
 			"wd": "Q2862206",
 			"name": "Ermengol V, Count of Urgell",
 			"wiki": "Ermengol_V",
+			"importance": 11,
 			"office": "Q60732050",
 			"from": "1092",
 			"to": "1102"
@@ -144,6 +158,7 @@
 			"wd": "Q2862207",
 			"name": "Ermengol VI, Count of Urgell",
 			"wiki": "Ermengol_VI",
+			"importance": 13,
 			"office": "Q60732050",
 			"from": "1102",
 			"to": "1154"
@@ -152,6 +167,7 @@
 			"wd": "Q949224",
 			"name": "Ermengol VII, Count of Urgell",
 			"wiki": "Ermengol_VII",
+			"importance": 11,
 			"office": "Q60732050",
 			"from": "1154",
 			"to": "1184"
@@ -160,6 +176,7 @@
 			"wd": "Q433599",
 			"name": "Ermengol VIII, Count of Urgell",
 			"wiki": "Ermengol_VIII",
+			"importance": 8,
 			"office": "Q60732050",
 			"from": "1184",
 			"to": "1209"
@@ -168,6 +185,7 @@
 			"wd": "Q4822291",
 			"name": "Aurembiaix",
 			"wiki": "Aurembiaix",
+			"importance": 9,
 			"office": "Q60732050",
 			"from": "1209",
 			"to": "1231"
@@ -176,6 +194,7 @@
 			"wd": "Q4894186",
 			"name": "Guerau IV de Cabrera",
 			"wiki": "Guerau_IV_de_Cabrera",
+			"importance": 6,
 			"office": "Q60732050",
 			"from": "1209",
 			"to": "1228"
@@ -184,6 +203,7 @@
 			"wd": "Q212052",
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
+			"importance": 56,
 			"office": "Q60732050",
 			"from": "1234",
 			"to": "1236"
@@ -192,6 +212,7 @@
 			"wd": "Q9061652",
 			"name": "Ponce I of Urgell",
 			"wiki": "Ponce_I_of_Urgell",
+			"importance": 7,
 			"office": "Q60732050",
 			"from": "1236",
 			"to": "1243"
@@ -200,6 +221,7 @@
 			"wd": "Q6745899",
 			"name": "Álvaro, Count of Urgell",
 			"wiki": "Álvaro,_Count_of_Urgell",
+			"importance": 8,
 			"office": "Q60732050",
 			"from": "1243",
 			"to": "1268"
@@ -208,6 +230,7 @@
 			"wd": "Q4894906",
 			"name": "Ermengol IX, Count of Urgell",
 			"wiki": "Ermengol_IX",
+			"importance": 6,
 			"office": "Q60732050",
 			"from": "1243",
 			"to": "1243"
@@ -216,6 +239,7 @@
 			"wd": "Q4895452",
 			"name": "Ermengol X, Count of Urgell",
 			"wiki": "Ermengol_X",
+			"importance": 10,
 			"office": "Q60732050",
 			"from": "1268",
 			"to": "1314"
@@ -224,6 +248,7 @@
 			"wd": "Q380088",
 			"name": "Alfonso IV of Aragon",
 			"wiki": "Alfonso_IV_of_Aragon",
+			"importance": 36,
 			"office": "Q60732050",
 			"from": "1314",
 			"to": "1328"
@@ -232,6 +257,7 @@
 			"wd": "Q2148686",
 			"name": "Teresa d'Entença",
 			"wiki": "Teresa_d'Entença",
+			"importance": 16,
 			"office": "Q60732050",
 			"from": "1314",
 			"to": "1327"
@@ -240,6 +266,7 @@
 			"wd": "Q2512868",
 			"name": "James I, Count of Urgell",
 			"wiki": "James_I_of_Urgell",
+			"importance": 14,
 			"office": "Q60732050",
 			"from": "1328",
 			"to": "1347"
@@ -248,6 +275,7 @@
 			"wd": "Q2439723",
 			"name": "Peter II, Count of Urgell",
 			"wiki": "Peter_II_of_Urgell",
+			"importance": 13,
 			"office": "Q60732050",
 			"from": "1348",
 			"to": "1408"
@@ -256,6 +284,7 @@
 			"wd": "Q925944",
 			"name": "James II, Count of Urgell",
 			"wiki": "James_II_of_Urgell",
+			"importance": 19,
 			"office": "Q60732050",
 			"from": "1408",
 			"to": "1413"

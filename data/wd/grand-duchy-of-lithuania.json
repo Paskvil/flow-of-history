@@ -28,6 +28,7 @@
 			"wd": "Q242436",
 			"name": "Mindaugas",
 			"wiki": "Mindaugas",
+			"importance": 51,
 			"office": "Q2639920",
 			"from": "1236",
 			"to": "1253"
@@ -36,6 +37,7 @@
 			"wd": "Q324506",
 			"name": "Treniota",
 			"wiki": "Treniota",
+			"importance": 30,
 			"office": "Q2639920",
 			"from": "1263",
 			"to": "1264"
@@ -44,6 +46,7 @@
 			"wd": "Q324500",
 			"name": "Wojsiełk",
 			"wiki": "Vaišvilkas",
+			"importance": 28,
 			"office": "Q2639920",
 			"from": "1264",
 			"to": "1267"
@@ -52,6 +55,7 @@
 			"wd": "Q324493",
 			"name": "Shvarn",
 			"wiki": "Shvarn",
+			"importance": 29,
 			"office": "Q2639920",
 			"from": "1267",
 			"to": "1269"
@@ -60,6 +64,7 @@
 			"wd": "Q638655",
 			"name": "Traidenis",
 			"wiki": "Traidenis",
+			"importance": 24,
 			"office": "Q2639920",
 			"from": "1269",
 			"to": "1282"
@@ -68,6 +73,7 @@
 			"wd": "Q638650",
 			"name": "Butigeidis",
 			"wiki": "Butigeidis",
+			"importance": 19,
 			"office": "Q2639920",
 			"from": "1282",
 			"to": "1292"
@@ -76,6 +82,7 @@
 			"wd": "Q638646",
 			"name": "Butvydas",
 			"wiki": "Butvydas",
+			"importance": 20,
 			"office": "Q2639920",
 			"from": "1292",
 			"to": "1296"
@@ -84,6 +91,7 @@
 			"wd": "Q557859",
 			"name": "Vytenis",
 			"wiki": "Vytenis",
+			"importance": 25,
 			"office": "Q2639920",
 			"from": "1295",
 			"to": "1316"
@@ -92,6 +100,7 @@
 			"wd": "Q557916",
 			"name": "Jaunutis",
 			"wiki": "Jaunutis",
+			"importance": 26,
 			"office": "Q2639920",
 			"from": "1341",
 			"to": "1345"
@@ -100,6 +109,7 @@
 			"wd": "Q336754",
 			"name": "Algirdas",
 			"wiki": "Algirdas",
+			"importance": 42,
 			"office": "Q2639920",
 			"from": "1345",
 			"to": "1377"
@@ -108,6 +118,7 @@
 			"wd": "Q355869",
 			"name": "Kęstutis",
 			"wiki": "Kęstutis",
+			"importance": 34,
 			"office": "Q2639920",
 			"from": "1381",
 			"to": "1382"
@@ -116,6 +127,7 @@
 			"wd": "Q218186",
 			"name": "Vytautas",
 			"wiki": "Vytautas_the_Great",
+			"importance": 57,
 			"office": "Q2639920",
 			"from": "1392-08-12",
 			"to": "1430-11-05"
@@ -124,6 +136,7 @@
 			"wd": "Q392792",
 			"name": "Švitrigaila / Svidrigiello",
 			"wiki": "Švitrigaila",
+			"importance": 26,
 			"office": "Q2639920",
 			"from": "1430",
 			"to": "1432"
@@ -132,6 +145,7 @@
 			"wd": "Q1091376",
 			"name": "Sigismund Kęstutaitis",
 			"wiki": "Sigismund_Kęstutaitis",
+			"importance": 25,
 			"office": "Q2639920",
 			"from": "1432",
 			"to": "1440"
@@ -140,6 +154,7 @@
 			"wd": "Q53459",
 			"name": "Casimir IV Jagiellon",
 			"wiki": "Casimir_IV_Jagiellon",
+			"importance": 51,
 			"office": "Q2639920",
 			"from": "1440",
 			"to": "1492-06-16"
@@ -148,6 +163,7 @@
 			"wd": "Q53438",
 			"name": "Augustus III of Poland",
 			"wiki": "Augustus_III_of_Poland",
+			"importance": 55,
 			"office": "Q2639920",
 			"from": "1734-06-30",
 			"to": "1763-10-05"
@@ -156,6 +172,7 @@
 			"wd": "Q52940",
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
+			"importance": 71,
 			"office": "Q2639920"
 		}
 	]

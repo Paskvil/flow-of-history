@@ -40,6 +40,7 @@
 			"wd": "Q127318",
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
+			"importance": 108,
 			"office": "Q16852400",
 			"from": "1814-10-12",
 			"to": "1820-01-29"
@@ -48,6 +49,7 @@
 			"wd": "Q130586",
 			"name": "George IV of the United Kingdom",
 			"wiki": "George_IV",
+			"importance": 94,
 			"office": "Q16852400",
 			"from": "1820-01-29",
 			"to": "1830-06-26"
@@ -56,6 +58,7 @@
 			"wd": "Q130822",
 			"name": "William IV",
 			"wiki": "William_IV",
+			"importance": 97,
 			"office": "Q16852400",
 			"from": "1830-06-26",
 			"to": "1837-06-20"
@@ -64,6 +67,7 @@
 			"wd": "Q162302",
 			"name": "Ernest Augustus, King of Hanover",
 			"wiki": "Ernest_Augustus,_King_of_Hanover",
+			"importance": 48,
 			"office": "Q16852400",
 			"from": "1837-06-20"
 		}

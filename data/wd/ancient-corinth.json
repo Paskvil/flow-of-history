@@ -31,124 +31,147 @@
 		{
 			"wd": "Q392395",
 			"name": "Agelas",
+			"importance": 4,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q392397",
 			"name": "Agelas",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q392414",
 			"name": "Agemon",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q603937",
 			"name": "Aletes",
 			"wiki": "Aletes_(Heraclid)",
+			"importance": 18,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1605643",
 			"name": "Alexander",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1471633",
 			"name": "Aloeus",
+			"importance": 12,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q666947",
 			"name": "Aristomedes",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q787455",
 			"name": "Automenes",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q804274",
 			"name": "Bacchis",
+			"importance": 6,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q31256",
 			"name": "Corinthos",
 			"wiki": "Corinthus",
+			"importance": 11,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q786573",
 			"name": "Creon",
 			"wiki": "Creon_(king_of_Corinth)",
+			"importance": 20,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1158737",
 			"name": "Damophon",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1245012",
 			"name": "Doridas",
+			"importance": 2,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1347568",
 			"name": "Epopeus",
 			"wiki": "Epopeus_of_Sicyon",
+			"importance": 17,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1372230",
 			"name": "Eudaemus",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1232714",
 			"name": "Glaucus",
 			"wiki": "Glaucus_(son_of_Sisyphus)",
+			"importance": 21,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q1676086",
 			"name": "Ixion",
+			"importance": 4,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q2031315",
 			"name": "Ornytion",
 			"wiki": "Ornytion",
+			"importance": 10,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q2113027",
 			"name": "Propodas",
+			"importance": 2,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q2114493",
 			"name": "Prymnis",
+			"importance": 3,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q102561",
 			"name": "Sisyphus",
 			"wiki": "Sisyphus",
+			"importance": 82,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q603537",
 			"name": "Telestes",
+			"importance": 8,
 			"office": "Q27925170"
 		},
 		{
 			"wd": "Q2421647",
 			"name": "Thoas",
 			"wiki": "Thoas_(king_of_Corinth)",
+			"importance": 9,
 			"office": "Q27925170"
 		}
 	]

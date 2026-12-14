@@ -28,6 +28,7 @@
 			"wd": "Q1509230",
 			"name": "Georgi Petrosjan",
 			"wiki": "Georgi_Petrosian",
+			"importance": 8,
 			"office": "Q2407022",
 			"from": "1992-04-15",
 			"to": "1993-06-14"
@@ -35,6 +36,7 @@
 		{
 			"wd": "Q4074547",
 			"name": "Karen Baburyan",
+			"importance": 4,
 			"office": "Q2407022",
 			"from": "1993-06-14",
 			"to": "1994-12-29"
@@ -43,6 +45,7 @@
 			"wd": "Q613051",
 			"name": "Robert Kocharyan",
 			"wiki": "Robert_Kocharyan",
+			"importance": 73,
 			"office": "Q2407022",
 			"from": "1994-12-29",
 			"to": "1997-03-20"
@@ -51,6 +54,7 @@
 			"wd": "Q511888",
 			"name": "Leonard Petrosyan",
 			"wiki": "Leonard_Petrosyan",
+			"importance": 14,
 			"office": "Q2407022",
 			"from": "1997-03-20",
 			"to": "1997-09-08"
@@ -59,6 +63,7 @@
 			"wd": "Q541507",
 			"name": "Arkadi Ghukasyan",
 			"wiki": "Arkadi_Ghukasyan",
+			"importance": 21,
 			"office": "Q2407022",
 			"from": "1997-09-08",
 			"to": "2007-09-07"
@@ -67,6 +72,7 @@
 			"wd": "Q360462",
 			"name": "Bako Sahakyan",
 			"wiki": "Bako_Sahakyan",
+			"importance": 35,
 			"office": "Q2407022",
 			"from": "2007-09-07",
 			"to": "2020-05-20"
@@ -75,6 +81,7 @@
 			"wd": "Q440824",
 			"name": "Arayik Harutyunyan",
 			"wiki": "Arayik_Harutyunyan",
+			"importance": 39,
 			"office": "Q2407022",
 			"from": "2020-05-21",
 			"to": "2023-09-01"
@@ -83,6 +90,7 @@
 			"wd": "Q97925295",
 			"name": "Samvel Shahramanyan",
 			"wiki": "Samvel_Shahramanyan",
+			"importance": 21,
 			"office": "Q2407022",
 			"from": "2023-09-09",
 			"to": "2024-01-01"

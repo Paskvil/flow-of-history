@@ -36,6 +36,7 @@
 			"wd": "Q1968767",
 			"name": "Josip Vidmar",
 			"wiki": "Josip_Vidmar",
+			"importance": 20,
 			"office": "Q495877",
 			"from": "1943-10-03",
 			"to": "1953-01-30"
@@ -44,6 +45,7 @@
 			"wd": "Q3503904",
 			"name": "Miha Marinko",
 			"wiki": "Miha_Marinko",
+			"importance": 9,
 			"office": "Q495877",
 			"from": "1946-06",
 			"to": "1953"
@@ -51,6 +53,7 @@
 		{
 			"wd": "Q12059383",
 			"name": "Tone Kropušek",
+			"importance": 4,
 			"office": "Q495877",
 			"from": "1973",
 			"to": "1974"
@@ -59,6 +62,7 @@
 			"wd": "Q984291",
 			"name": "Sergej Kraigher",
 			"wiki": "Sergej_Kraigher",
+			"importance": 18,
 			"office": "Q495877",
 			"from": "1974-05",
 			"to": "1979-05"
@@ -66,6 +70,7 @@
 		{
 			"wd": "Q30579",
 			"name": "Marijan Brecelj",
+			"importance": 4,
 			"office": "Q495877",
 			"from": "1974",
 			"to": "1974"
@@ -74,6 +79,7 @@
 			"wd": "Q2380540",
 			"name": "Viktor Avbelj",
 			"wiki": "Viktor_Avbelj",
+			"importance": 14,
 			"office": "Q495877",
 			"from": "1979",
 			"to": "1984"
@@ -81,6 +87,7 @@
 		{
 			"wd": "Q3504027",
 			"name": "France Popit",
+			"importance": 7,
 			"office": "Q495877",
 			"from": "1984",
 			"to": "1988"
@@ -89,6 +96,7 @@
 			"wd": "Q3489389",
 			"name": "Janez Stanovnik",
 			"wiki": "Janez_Stanovnik",
+			"importance": 12,
 			"office": "Q495877",
 			"from": "1988",
 			"to": "1990"
@@ -97,6 +105,7 @@
 			"wd": "Q194443",
 			"name": "Milan Kučan",
 			"wiki": "Milan_Kučan",
+			"importance": 50,
 			"office": "Q495877",
 			"from": "1991-10-08",
 			"to": "2002-12-22"
@@ -105,6 +114,7 @@
 			"wd": "Q171228",
 			"name": "Janez Drnovšek",
 			"wiki": "Janez_Drnovšek",
+			"importance": 64,
 			"office": "Q495877",
 			"from": "2002-12-22",
 			"to": "2007-12-23"
@@ -113,6 +123,7 @@
 			"wd": "Q57329",
 			"name": "Danilo Türk",
 			"wiki": "Danilo_Türk",
+			"importance": 59,
 			"office": "Q495877",
 			"from": "2007-12-23",
 			"to": "2012-12-22"
@@ -121,6 +132,7 @@
 			"wd": "Q206471",
 			"name": "Borut Pahor",
 			"wiki": "Borut_Pahor",
+			"importance": 80,
 			"office": "Q495877",
 			"from": "2012-12-23",
 			"to": "2022-12-22"
@@ -129,6 +141,7 @@
 			"wd": "Q12797332",
 			"name": "Nataša Pirc Musar",
 			"wiki": "Nataša_Pirc_Musar",
+			"importance": 55,
 			"office": "Q495877",
 			"from": "2022-12-22"
 		}

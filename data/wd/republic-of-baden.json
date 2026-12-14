@@ -41,6 +41,7 @@
 			"wd": "Q352",
 			"name": "Adolf Hitler",
 			"wiki": "Adolf_Hitler",
+			"importance": 329,
 			"office": "Q646040",
 			"from": "1933-01-30",
 			"to": "1945-04-30"
@@ -49,6 +50,7 @@
 			"wd": "Q47906",
 			"name": "Hermann Göring",
 			"wiki": "Hermann_Göring",
+			"importance": 111,
 			"office": "Q646040",
 			"from": "1933-04-25",
 			"to": "1945-04-23"
@@ -57,6 +59,7 @@
 			"wd": "Q71604",
 			"name": "Robert Heinrich Wagner",
 			"wiki": "Robert_Heinrich_Wagner",
+			"importance": 19,
 			"office": "Q646040",
 			"from": "1933-05-05",
 			"to": "1945-05-08"
@@ -65,6 +68,7 @@
 			"wd": "Q60446",
 			"name": "Franz Ritter von Epp",
 			"wiki": "Franz_Ritter_von_Epp",
+			"importance": 28,
 			"office": "Q646040",
 			"from": "1933",
 			"to": "1945"
@@ -73,6 +77,7 @@
 			"wd": "Q76876",
 			"name": "Baldur von Schirach",
 			"wiki": "Baldur_von_Schirach",
+			"importance": 54,
 			"office": "Q646040"
 		}
 	]

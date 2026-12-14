@@ -32,6 +32,7 @@
 			"wd": "Q212052",
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
+			"importance": 56,
 			"office": "Q58006132",
 			"from": "1238",
 			"to": "1276-08-03"
@@ -40,6 +41,7 @@
 			"wd": "Q312311",
 			"name": "Peter III of Aragon",
 			"wiki": "Peter_III_of_Aragon",
+			"importance": 52,
 			"office": "Q58006132",
 			"from": "1276",
 			"to": "1285"

@@ -32,6 +32,7 @@
 			"wd": "Q163945",
 			"name": "Yahya Muhammad Hamid ed-Din",
 			"wiki": "Yahya_Muhammad_Hamid_ed-Din",
+			"importance": 30,
 			"office": "Q26037668",
 			"from": "1918",
 			"to": "1948-02-17"
@@ -40,6 +41,7 @@
 			"wd": "Q400961",
 			"name": "Ahmad bin Yahya",
 			"wiki": "Ahmad_bin_Yahya",
+			"importance": 23,
 			"office": "Q26037668",
 			"from": "1948-02-17",
 			"to": "1962-09-19"
@@ -48,6 +50,7 @@
 			"wd": "Q711230",
 			"name": "Muhammad al-Badr",
 			"wiki": "Muhammad_al-Badr",
+			"importance": 25,
 			"office": "Q26037668",
 			"from": "1962-09-19",
 			"to": "1962-09-26"

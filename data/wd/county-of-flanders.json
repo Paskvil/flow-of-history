@@ -28,6 +28,7 @@
 			"wd": "Q469598",
 			"name": "Baldwin V, Count of Hainaut",
 			"wiki": "Baldwin_V_of_Hainaut",
+			"importance": 29,
 			"office": "Q1824016",
 			"from": "1191",
 			"to": "1194"
@@ -36,6 +37,7 @@
 			"wd": "Q298896",
 			"name": "Baldwin I of Constantinople",
 			"wiki": "Baldwin_I,_Latin_Emperor",
+			"importance": 44,
 			"office": "Q1824016",
 			"from": "1194",
 			"to": "1205"
@@ -44,6 +46,7 @@
 			"wd": "Q466311",
 			"name": "Joan, Countess of Flanders",
 			"wiki": "Joan,_Countess_of_Flanders",
+			"importance": 26,
 			"office": "Q1824016",
 			"from": "1205",
 			"to": "1244"

@@ -22,6 +22,7 @@
 			"wd": "Q2530994",
 			"name": "Felix of Aquitaine",
 			"wiki": "Felix_of_Aquitaine",
+			"importance": 17,
 			"office": "Q21096233",
 			"from": "660",
 			"to": "670"
@@ -30,6 +31,7 @@
 			"wd": "Q983527",
 			"name": "Lupus I of Aquitaine",
 			"wiki": "Lupus_I_of_Aquitaine",
+			"importance": 17,
 			"office": "Q21096233",
 			"from": "670",
 			"to": "688"
@@ -38,6 +40,7 @@
 			"wd": "Q269536",
 			"name": "Odo the Great",
 			"wiki": "Odo_the_Great",
+			"importance": 30,
 			"office": "Q21096233",
 			"from": "688",
 			"to": "735"
@@ -46,6 +49,7 @@
 			"wd": "Q965437",
 			"name": "Hunald of Aquitaine",
 			"wiki": "Hunald_I",
+			"importance": 22,
 			"office": "Q21096233",
 			"from": "735",
 			"to": "744"
@@ -54,6 +58,7 @@
 			"wd": "Q728283",
 			"name": "Waifer of Aquitaine",
 			"wiki": "Waiofar",
+			"importance": 19,
 			"office": "Q21096233",
 			"from": "745",
 			"to": "768"
@@ -62,6 +67,7 @@
 			"wd": "Q3143287",
 			"name": "Hunold II of Aquitaine",
 			"wiki": "Hunald_II",
+			"importance": 13,
 			"office": "Q21096233",
 			"from": "768",
 			"to": "769"
@@ -70,6 +76,7 @@
 			"wd": "Q264821",
 			"name": "Odo of Gascony",
 			"wiki": "Odo_of_Gascony",
+			"importance": 15,
 			"office": "Q21096233",
 			"from": "1038",
 			"to": "1039"
@@ -78,6 +85,7 @@
 			"wd": "Q178525",
 			"name": "Eleanor of Aquitaine",
 			"wiki": "Eleanor_of_Aquitaine",
+			"importance": 69,
 			"office": "Q21096233",
 			"from": "1137-04-16",
 			"to": "1204"
@@ -86,24 +94,28 @@
 			"wd": "Q102140",
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
+			"importance": 85,
 			"office": "Q21096233"
 		},
 		{
 			"wd": "Q160337",
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
+			"importance": 76,
 			"office": "Q21096233"
 		},
 		{
 			"wd": "Q134259",
 			"name": "Louis VII of France",
 			"wiki": "Louis_VII_of_France",
+			"importance": 76,
 			"office": "Q21096233"
 		},
 		{
 			"wd": "Q42305",
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
+			"importance": 113,
 			"office": "Q21096233"
 		}
 	]

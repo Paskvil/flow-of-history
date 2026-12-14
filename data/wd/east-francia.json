@@ -40,6 +40,7 @@
 			"wd": "Q152463",
 			"name": "Louis the German",
 			"wiki": "Louis_the_German",
+			"importance": 61,
 			"office": "Q125664067",
 			"from": "843",
 			"to": "876"
@@ -48,6 +49,7 @@
 			"wd": "Q160190",
 			"name": "Louis III the Younger",
 			"wiki": "Louis_the_Younger",
+			"importance": 39,
 			"office": "Q125664067",
 			"from": "876",
 			"to": "882"
@@ -56,6 +58,7 @@
 			"wd": "Q150712",
 			"name": "Charles the Fat",
 			"wiki": "Charles_the_Fat",
+			"importance": 73,
 			"office": "Q125664067",
 			"from": "882",
 			"to": "887"
@@ -64,6 +67,7 @@
 			"wd": "Q154936",
 			"name": "Arnulf of Carinthia",
 			"wiki": "Arnulf_of_Carinthia",
+			"importance": 61,
 			"office": "Q125664067",
 			"from": "887",
 			"to": "899"
@@ -72,6 +76,7 @@
 			"wd": "Q157099",
 			"name": "Louis the Child",
 			"wiki": "Louis_the_Child",
+			"importance": 48,
 			"office": "Q125664067",
 			"from": "900",
 			"to": "911"
@@ -80,6 +85,7 @@
 			"wd": "Q157121",
 			"name": "Conrad I of Germany",
 			"wiki": "Conrad_I_of_Germany",
+			"importance": 49,
 			"office": "Q125664067",
 			"from": "911",
 			"to": "918"
@@ -88,6 +94,7 @@
 			"wd": "Q150620",
 			"name": "Henry I the Fowler",
 			"wiki": "Henry_the_Fowler",
+			"importance": 68,
 			"office": "Q125664067",
 			"from": "919",
 			"to": "936"
@@ -96,6 +103,7 @@
 			"wd": "Q43915",
 			"name": "Otto I the Great",
 			"wiki": "Otto_the_Great",
+			"importance": 91,
 			"office": "Q125664067",
 			"from": "936",
 			"to": "973"

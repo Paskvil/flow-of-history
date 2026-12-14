@@ -32,6 +32,7 @@
 			"wd": "Q1060357",
 			"name": "William II of Athens",
 			"wiki": "William_II_of_Athens",
+			"importance": 18,
 			"office": "Q61793446",
 			"from": "1319",
 			"to": "1338"
@@ -40,6 +41,7 @@
 			"wd": "Q557092",
 			"name": "John, marquess of Randazzo",
 			"wiki": "John_of_Randazzo",
+			"importance": 17,
 			"office": "Q61793446",
 			"from": "1338",
 			"to": "1348"
@@ -48,6 +50,7 @@
 			"wd": "Q683029",
 			"name": "Frederick I, Duke of Athens and Neopatria",
 			"wiki": "Frederick_of_Randazzo",
+			"importance": 13,
 			"office": "Q61793446",
 			"from": "1348",
 			"to": "1355"
@@ -56,6 +59,7 @@
 			"wd": "Q468672",
 			"name": "Frederick III the Simple",
 			"wiki": "Frederick_the_Simple",
+			"importance": 25,
 			"office": "Q61793446",
 			"from": "1355",
 			"to": "1377"
@@ -64,6 +68,7 @@
 			"wd": "Q286612",
 			"name": "Maria, Queen of Sicily",
 			"wiki": "Maria,_Queen_of_Sicily",
+			"importance": 27,
 			"office": "Q61793446",
 			"from": "1377",
 			"to": "1381"
@@ -72,6 +77,7 @@
 			"wd": "Q336823",
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
+			"importance": 40,
 			"office": "Q61793446",
 			"from": "1381",
 			"to": "1387-01-13"

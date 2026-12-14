@@ -28,24 +28,28 @@
 			"wd": "Q470647",
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
+			"importance": 32,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q741354",
 			"name": "Petar Snačić",
 			"wiki": "Petar_Snačić",
+			"importance": 19,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q281316",
 			"name": "Peter Krešimir IV of Croatia",
 			"wiki": "Peter_Krešimir_IV",
+			"importance": 29,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q1060057",
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
+			"importance": 19,
 			"office": "Q130407442"
 		}
 	]

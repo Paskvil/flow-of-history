@@ -28,6 +28,7 @@
 			"wd": "Q5152",
 			"name": "Mustafa Kemal Atatürk",
 			"wiki": "Mustafa_Kemal_Atatürk",
+			"importance": 253,
 			"office": "Q1922067",
 			"from": "1923-10-29",
 			"to": "1938-11-10"
@@ -36,6 +37,7 @@
 			"wd": "Q183297",
 			"name": "İsmet İnönü",
 			"wiki": "İsmet_İnönü",
+			"importance": 86,
 			"office": "Q1922067",
 			"from": "1938-11-11",
 			"to": "1950-05-22"
@@ -44,6 +46,7 @@
 			"wd": "Q151735",
 			"name": "Celâl Bayar",
 			"wiki": "Celâl_Bayar",
+			"importance": 77,
 			"office": "Q1922067",
 			"from": "1950-05-27",
 			"to": "1960-05-27"
@@ -52,6 +55,7 @@
 			"wd": "Q159161",
 			"name": "Cemal Gürsel",
 			"wiki": "Cemal_Gürsel",
+			"importance": 75,
 			"office": "Q1922067",
 			"from": "1961-11-10",
 			"to": "1966-02-02"
@@ -60,6 +64,7 @@
 			"wd": "Q158500",
 			"name": "Cevdet Sunay",
 			"wiki": "Cevdet_Sunay",
+			"importance": 63,
 			"office": "Q1922067",
 			"from": "1966-02-02",
 			"to": "1973-03-28"
@@ -68,6 +73,7 @@
 			"wd": "Q12812897",
 			"name": "İbrahim Şevki Atasagun",
 			"wiki": "İbrahim_Şevki_Atasagun",
+			"importance": 10,
 			"office": "Q1922067",
 			"from": "1966-02-02",
 			"to": "1966-03-28"
@@ -76,6 +82,7 @@
 			"wd": "Q4544707",
 			"name": "Tekin Arıburun",
 			"wiki": "Tekin_Arıburun",
+			"importance": 9,
 			"office": "Q1922067",
 			"from": "1973-03-28",
 			"to": "1973-04-06"
@@ -84,6 +91,7 @@
 			"wd": "Q313357",
 			"name": "Fahri Korutürk",
 			"wiki": "Fahri_Korutürk",
+			"importance": 66,
 			"office": "Q1922067",
 			"from": "1973-04-06",
 			"to": "1980-04-06"
@@ -92,6 +100,7 @@
 			"wd": "Q343514",
 			"name": "İhsan Sabri Çağlayangil",
 			"wiki": "İhsan_Sabri_Çağlayangil",
+			"importance": 15,
 			"office": "Q1922067",
 			"from": "1980-04-06",
 			"to": "1980-09-12"
@@ -100,6 +109,7 @@
 			"wd": "Q216983",
 			"name": "Kenan Evren",
 			"wiki": "Kenan_Evren",
+			"importance": 73,
 			"office": "Q1922067",
 			"from": "1980-09-12",
 			"to": "1989-11-09"
@@ -108,6 +118,7 @@
 			"wd": "Q180280",
 			"name": "Turgut Özal",
 			"wiki": "Turgut_Özal",
+			"importance": 83,
 			"office": "Q1922067",
 			"from": "1989-11-09",
 			"to": "1993-04-17"
@@ -116,6 +127,7 @@
 			"wd": "Q151729",
 			"name": "Süleyman Demirel",
 			"wiki": "Süleyman_Demirel",
+			"importance": 89,
 			"office": "Q1922067",
 			"from": "1993-05-16",
 			"to": "2000-05-16"
@@ -124,6 +136,7 @@
 			"wd": "Q165487",
 			"name": "Ahmet Necdet Sezer",
 			"wiki": "Ahmet_Necdet_Sezer",
+			"importance": 74,
 			"office": "Q1922067",
 			"from": "2000-05-16",
 			"to": "2007-08-28"
@@ -132,6 +145,7 @@
 			"wd": "Q42852",
 			"name": "Abdullah Gül",
 			"wiki": "Abdullah_Gül",
+			"importance": 115,
 			"office": "Q1922067",
 			"from": "2007-08-28",
 			"to": "2014-08-28"
@@ -140,6 +154,7 @@
 			"wd": "Q39259",
 			"name": "Recep Tayyip Erdoğan",
 			"wiki": "Recep_Tayyip_Erdoğan",
+			"importance": 186,
 			"office": "Q1922067",
 			"from": "2014-08-28"
 		}

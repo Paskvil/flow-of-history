@@ -22,6 +22,7 @@
 			"wd": "Q320582",
 			"name": "Wenceslaus II, Duke of Legnica",
 			"wiki": "Wenceslaus_II_of_Legnica",
+			"importance": 10,
 			"office": "Q106878163",
 			"from": "1342-02-05",
 			"to": "1376-04-13"
@@ -30,17 +31,20 @@
 			"wd": "Q320760",
 			"name": "Conrad IV, duke of Oels",
 			"wiki": "Konrad_IV_the_Elder",
+			"importance": 11,
 			"office": "Q106878163"
 		},
 		{
 			"wd": "Q1679470",
 			"name": "Jacob von Salza",
+			"importance": 4,
 			"office": "Q106878163"
 		},
 		{
 			"wd": "Q71578",
 			"name": "Johannes Noviforensis",
 			"wiki": "John_of_Neumarkt",
+			"importance": 10,
 			"office": "Q106878163"
 		}
 	]

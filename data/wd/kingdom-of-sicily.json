@@ -22,6 +22,7 @@
 			"wd": "Q130221",
 			"name": "Frederick II, Holy Roman Emperor",
 			"wiki": "Frederick_II,_Holy_Roman_Emperor",
+			"importance": 93,
 			"office": "Q3930923",
 			"from": "1198-05-24"
 		},
@@ -29,6 +30,7 @@
 			"wd": "Q312311",
 			"name": "Peter III of Aragon",
 			"wiki": "Peter_III_of_Aragon",
+			"importance": 52,
 			"office": "Q3930923",
 			"from": "1282",
 			"to": "1285"
@@ -37,6 +39,7 @@
 			"wd": "Q367226",
 			"name": "Frederick III of Sicily",
 			"wiki": "Frederick_III_of_Sicily",
+			"importance": 36,
 			"office": "Q3930923",
 			"from": "1295",
 			"to": "1337"
@@ -45,6 +48,7 @@
 			"wd": "Q468616",
 			"name": "Martin I of Sicily",
 			"wiki": "Martin_I_of_Sicily",
+			"importance": 31,
 			"office": "Q3930923",
 			"from": "1401-06-03",
 			"to": "1409-08-03"
@@ -53,6 +57,7 @@
 			"wd": "Q332681",
 			"name": "Martin of Aragon",
 			"wiki": "Martin_of_Aragon",
+			"importance": 41,
 			"office": "Q3930923",
 			"from": "1409",
 			"to": "1410-06-09"
@@ -61,6 +66,7 @@
 			"wd": "Q312328",
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
+			"importance": 46,
 			"office": "Q3930923",
 			"from": "1458-07-06",
 			"to": "1468"
@@ -69,6 +75,7 @@
 			"wd": "Q209579",
 			"name": "Victor Amadeus II of Savoy",
 			"wiki": "Victor_Amadeus_II",
+			"importance": 51,
 			"office": "Q3930923",
 			"from": "1713",
 			"to": "1720"
@@ -77,6 +84,7 @@
 			"wd": "Q36234",
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
+			"importance": 75,
 			"office": "Q3930923",
 			"from": "1734-09-02",
 			"to": "1759-10-06"
@@ -85,30 +93,35 @@
 			"wd": "Q468672",
 			"name": "Frederick III the Simple",
 			"wiki": "Frederick_the_Simple",
+			"importance": 25,
 			"office": "Q3930923"
 		},
 		{
 			"wd": "Q312735",
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
+			"importance": 46,
 			"office": "Q3930923"
 		},
 		{
 			"wd": "Q164889",
 			"name": "Manfred, King of Sicily",
 			"wiki": "Manfred,_King_of_Sicily",
+			"importance": 44,
 			"office": "Q3930923"
 		},
 		{
 			"wd": "Q34417",
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
+			"importance": 111,
 			"office": "Q3930923"
 		},
 		{
 			"wd": "Q468653",
 			"name": "Tancred, King of Sicily",
 			"wiki": "Tancred_of_Sicily",
+			"importance": 38,
 			"office": "Q3930923"
 		}
 	]

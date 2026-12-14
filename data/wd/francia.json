@@ -60,6 +60,7 @@
 			"wd": "Q380065",
 			"name": "Arbogast",
 			"wiki": "Arbogast_(magister_militum)",
+			"importance": 31,
 			"office": "Q22923081",
 			"from": "350",
 			"to": "394"
@@ -68,6 +69,7 @@
 			"wd": "Q982667",
 			"name": "Mallobaudes",
 			"wiki": "Mallobaudes",
+			"importance": 18,
 			"office": "Q22923081",
 			"from": "378~d",
 			"to": "378~d"
@@ -76,6 +78,7 @@
 			"wd": "Q371744",
 			"name": "Marcomer",
 			"wiki": "Marcomer",
+			"importance": 21,
 			"office": "Q22923081",
 			"from": "380~d",
 			"to": "400~d"
@@ -84,6 +87,7 @@
 			"wd": "Q58165",
 			"name": "Merovech",
 			"wiki": "Merovech",
+			"importance": 53,
 			"office": "Q22923081",
 			"from": "450",
 			"to": "458"
@@ -92,6 +96,7 @@
 			"wd": "Q193869",
 			"name": "Childeric I",
 			"wiki": "Childeric_I",
+			"importance": 55,
 			"office": "Q22923081",
 			"from": "458",
 			"to": "481"
@@ -100,6 +105,7 @@
 			"wd": "Q82339",
 			"name": "Clovis I",
 			"wiki": "Clovis_I",
+			"importance": 91,
 			"office": "Q22923081",
 			"from": "481",
 			"to": "511-11-29"
@@ -108,6 +114,7 @@
 			"wd": "Q316881",
 			"name": "Charibert II",
 			"wiki": "Charibert_II",
+			"importance": 38,
 			"office": "Q22923081",
 			"from": "629",
 			"to": "632"
@@ -116,6 +123,7 @@
 			"wd": "Q1259648",
 			"name": "Chilperic of Aquitaine",
 			"wiki": "Chilperic_of_Aquitaine",
+			"importance": 30,
 			"office": "Q22923081",
 			"from": "632",
 			"to": "633"
@@ -124,6 +132,7 @@
 			"wd": "Q309909",
 			"name": "Childeric II",
 			"wiki": "Childeric_II",
+			"importance": 45,
 			"office": "Q22923081",
 			"from": "662",
 			"to": "673"
@@ -132,6 +141,7 @@
 			"wd": "Q309909",
 			"name": "Childeric II",
 			"wiki": "Childeric_II",
+			"importance": 45,
 			"office": "Q22923081",
 			"from": "673",
 			"to": "675"
@@ -140,6 +150,7 @@
 			"wd": "Q295175",
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
+			"importance": 46,
 			"office": "Q22923081",
 			"from": "673",
 			"to": "673"
@@ -148,6 +159,7 @@
 			"wd": "Q295175",
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
+			"importance": 46,
 			"office": "Q22923081",
 			"from": "675",
 			"to": "679"
@@ -156,6 +168,7 @@
 			"wd": "Q316874",
 			"name": "Dagobert II",
 			"wiki": "Dagobert_II",
+			"importance": 43,
 			"office": "Q22923081",
 			"from": "676",
 			"to": "679-12-26"
@@ -164,6 +177,7 @@
 			"wd": "Q295175",
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
+			"importance": 46,
 			"office": "Q22923081",
 			"from": "679",
 			"to": "691"
@@ -172,6 +186,7 @@
 			"wd": "Q309934",
 			"name": "Clovis IV",
 			"wiki": "Clovis_IV",
+			"importance": 45,
 			"office": "Q22923081",
 			"from": "691",
 			"to": "695"
@@ -180,6 +195,7 @@
 			"wd": "Q109223",
 			"name": "Childebert III",
 			"wiki": "Childebert_III",
+			"importance": 47,
 			"office": "Q22923081",
 			"from": "695",
 			"to": "711"
@@ -188,6 +204,7 @@
 			"wd": "Q109248",
 			"name": "Dagobert III",
 			"wiki": "Dagobert_III",
+			"importance": 48,
 			"office": "Q22923081",
 			"from": "711",
 			"to": "715"
@@ -196,6 +213,7 @@
 			"wd": "Q109240",
 			"name": "Chilperic II",
 			"wiki": "Chilperic_II",
+			"importance": 45,
 			"office": "Q22923081",
 			"from": "715",
 			"to": "719"
@@ -204,6 +222,7 @@
 			"wd": "Q316908",
 			"name": "Chlothar IV",
 			"wiki": "Chlothar_IV",
+			"importance": 40,
 			"office": "Q22923081",
 			"from": "717",
 			"to": "719"
@@ -212,6 +231,7 @@
 			"wd": "Q109240",
 			"name": "Chilperic II",
 			"wiki": "Chilperic_II",
+			"importance": 45,
 			"office": "Q22923081",
 			"from": "719",
 			"to": "721"
@@ -220,6 +240,7 @@
 			"wd": "Q108331",
 			"name": "Theuderic IV",
 			"wiki": "Theuderic_IV",
+			"importance": 47,
 			"office": "Q22923081",
 			"from": "721",
 			"to": "737"
@@ -228,6 +249,7 @@
 			"wd": "Q295157",
 			"name": "Childeric III",
 			"wiki": "Childeric_III",
+			"importance": 50,
 			"office": "Q22923081",
 			"from": "743",
 			"to": "751"
@@ -236,6 +258,7 @@
 			"wd": "Q81212",
 			"name": "Pepin the Short",
 			"wiki": "Pepin_the_Short",
+			"importance": 83,
 			"office": "Q22923081",
 			"from": "751-11",
 			"to": "768-09-28"
@@ -244,6 +267,7 @@
 			"wd": "Q191003",
 			"name": "Carloman I",
 			"wiki": "Carloman_I",
+			"importance": 54,
 			"office": "Q22923081",
 			"from": "768-10-13",
 			"to": "771-12-08"
@@ -252,6 +276,7 @@
 			"wd": "Q3044",
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
+			"importance": 191,
 			"office": "Q22923081",
 			"from": "768-10-13",
 			"to": "814-02-01"
@@ -260,6 +285,7 @@
 			"wd": "Q43974",
 			"name": "Louis the Pious",
 			"wiki": "Louis_the_Pious",
+			"importance": 86,
 			"office": "Q22923081",
 			"from": "814-02-01",
 			"to": "840-06-24"
@@ -268,6 +294,7 @@
 			"wd": "Q298945",
 			"name": "Lothair II of Lotharingia",
 			"wiki": "Lothair_II",
+			"importance": 43,
 			"office": "Q22923081",
 			"from": "855",
 			"to": "869"
@@ -276,6 +303,7 @@
 			"wd": "Q159575",
 			"name": "Hugh Capet of France",
 			"wiki": "Hugh_Capet",
+			"importance": 80,
 			"office": "Q22923081",
 			"from": "987-06-08",
 			"to": "996-10-29"
@@ -284,6 +312,7 @@
 			"wd": "Q178918",
 			"name": "Robert II of France",
 			"wiki": "Robert_II_of_France",
+			"importance": 63,
 			"office": "Q22923081",
 			"from": "996-10-29",
 			"to": "1031-07-26"
@@ -292,6 +321,7 @@
 			"wd": "Q178908",
 			"name": "Henry I of France",
 			"wiki": "Henry_I_of_France",
+			"importance": 65,
 			"office": "Q22923081",
 			"from": "1031-07-16",
 			"to": "1060-08-10"
@@ -300,6 +330,7 @@
 			"wd": "Q58907",
 			"name": "Philip I of France",
 			"wiki": "Philip_I_of_France",
+			"importance": 64,
 			"office": "Q22923081",
 			"from": "1060-08-10",
 			"to": "1108-08-05"
@@ -308,6 +339,7 @@
 			"wd": "Q165883",
 			"name": "Louis VI of France",
 			"wiki": "Louis_VI_of_France",
+			"importance": 65,
 			"office": "Q22923081",
 			"from": "1108-08-06",
 			"to": "1137-08-08"
@@ -316,6 +348,7 @@
 			"wd": "Q470636",
 			"name": "Philip of France",
 			"wiki": "Philip_of_France_(1116–1131)",
+			"importance": 20,
 			"office": "Q22923081",
 			"from": "1129-04-21",
 			"to": "1131-10-20"
@@ -324,6 +357,7 @@
 			"wd": "Q134259",
 			"name": "Louis VII of France",
 			"wiki": "Louis_VII_of_France",
+			"importance": 76,
 			"office": "Q22923081",
 			"from": "1137-08-08",
 			"to": "1180-09-25"
@@ -332,286 +366,334 @@
 			"wd": "Q2866363",
 			"name": "Ascaric",
 			"wiki": "Ascaricus_and_Merogaisus",
+			"importance": 9,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q237750",
 			"name": "Balthild",
 			"wiki": "Balthild_of_Chelles",
+			"importance": 22,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q1063034",
 			"name": "Chararic",
 			"wiki": "Chararic_(Frankish_king)",
+			"importance": 11,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q243453",
 			"name": "Charibert I",
 			"wiki": "Charibert_I",
+			"importance": 50,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q333802",
 			"name": "Charles of Provence",
 			"wiki": "Charles_of_Provence",
+			"importance": 31,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q546611",
 			"name": "Charles the Child",
 			"wiki": "Charles_the_Child",
+			"importance": 28,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q283107",
 			"name": "Charles the Younger",
 			"wiki": "Charles_the_Younger",
+			"importance": 30,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q212852",
 			"name": "Childebert I",
 			"wiki": "Childebert_I",
+			"importance": 53,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q312606",
 			"name": "Childebert II",
 			"wiki": "Childebert_II",
+			"importance": 46,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q304688",
 			"name": "Childebert the Adopted",
 			"wiki": "Childebert_the_Adopted",
+			"importance": 37,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q243118",
 			"name": "Chilperic I",
 			"wiki": "Chilperic_I",
+			"importance": 51,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q235392",
 			"name": "Chlodio",
 			"wiki": "Chlodio",
+			"importance": 44,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q887578",
 			"name": "Chlodoric the Parricide",
 			"wiki": "Chlodoric_the_Parricide",
+			"importance": 15,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q209118",
 			"name": "Chlothar II",
 			"wiki": "Chlothar_II",
+			"importance": 56,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q309922",
 			"name": "Chlothar III",
 			"wiki": "Chlothar_III",
+			"importance": 46,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q61188387",
 			"name": "Clodebaud",
+			"importance": 1,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q28984",
 			"name": "Clothar I",
 			"wiki": "Chlothar_I",
+			"importance": 65,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q232365",
 			"name": "Clotilde",
 			"wiki": "Clotilde",
+			"importance": 42,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q309919",
 			"name": "Clovis II",
 			"wiki": "Clovis_II",
+			"importance": 46,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q595053",
 			"name": "Clovis III",
 			"wiki": "Clovis_III",
+			"importance": 37,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q109860",
 			"name": "Dagobert I",
 			"wiki": "Dagobert_I",
+			"importance": 52,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q230898",
 			"name": "Fredegund",
 			"wiki": "Fredegund",
+			"importance": 35,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q929284",
 			"name": "Genobaud",
 			"wiki": "Genobaud_(4th_century)",
+			"importance": 12,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q736218",
 			"name": "Gundoald",
 			"wiki": "Gundoald",
+			"importance": 14,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q295086",
 			"name": "Guntram",
 			"wiki": "Guntram",
+			"importance": 46,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q234410",
 			"name": "Hildegard of Vinzgouw",
 			"wiki": "Hildegard_(queen)",
+			"importance": 32,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q715972",
 			"name": "Hugh Magnus",
 			"wiki": "Hugh_of_France_(son_of_Robert_II)",
+			"importance": 23,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q364485",
 			"name": "Lothair II of Italy",
 			"wiki": "Lothair_II_of_Italy",
+			"importance": 30,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q215204",
 			"name": "Louis II of Italy",
 			"wiki": "Louis_II_of_Italy",
+			"importance": 58,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q713506",
 			"name": "Merogais",
 			"wiki": "Merogais",
+			"importance": 9,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q3337613",
 			"name": "Nebigast",
+			"importance": 5,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q333356",
 			"name": "Pepin I of Aquitaine",
 			"wiki": "Pepin_I_of_Aquitaine",
+			"importance": 36,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q378702",
 			"name": "Pepin II of Aquitaine",
 			"wiki": "Pepin_II_of_Aquitaine",
+			"importance": 29,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q302212",
 			"name": "Pepin the Hunchback",
 			"wiki": "Pepin_the_Hunchback",
+			"importance": 33,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q309924",
 			"name": "Pharamond",
 			"wiki": "Pharamond",
+			"importance": 34,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q888057",
 			"name": "Ragnachar",
 			"wiki": "Ragnachar",
+			"importance": 15,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q309946",
 			"name": "Sigebert I",
 			"wiki": "Sigebert_I",
+			"importance": 43,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q316888",
 			"name": "Sigebert II",
 			"wiki": "Sigebert_II",
+			"importance": 41,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q316892",
 			"name": "Sigebert III",
 			"wiki": "Sigebert_III",
+			"importance": 42,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q848186",
 			"name": "Sigebert IV de Franks",
 			"wiki": "Sigebert_IV",
+			"importance": 6,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q1396545",
 			"name": "Sunno",
 			"wiki": "Sunno",
+			"importance": 13,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q309915",
 			"name": "Theudebald",
 			"wiki": "Theudebald",
+			"importance": 39,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q274597",
 			"name": "Theudebert I",
 			"wiki": "Theudebert_I",
+			"importance": 44,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q312605",
 			"name": "Theudebert II",
 			"wiki": "Theudebert_II",
+			"importance": 42,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q2664316",
 			"name": "Theudemeres",
 			"wiki": "Theodemer_(Frankish_king)",
+			"importance": 16,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q233461",
 			"name": "Theuderic I",
 			"wiki": "Theuderic_I",
+			"importance": 47,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q263164",
 			"name": "Waldrada",
 			"wiki": "Waldrada_(Lombard)",
+			"importance": 18,
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q243872",
 			"name": "Zwentibold",
 			"wiki": "Zwentibold",
+			"importance": 29,
 			"office": "Q22923081"
 		}
 	]

@@ -22,6 +22,7 @@
 			"wd": "Q34211",
 			"name": "Yasser Arafat",
 			"wiki": "Yasser_Arafat",
+			"importance": 155,
 			"office": "Q3911022",
 			"from": "1989-04-02",
 			"to": "2004-11-11"
@@ -30,6 +31,7 @@
 			"wd": "Q127998",
 			"name": "Mahmoud Abbas",
 			"wiki": "Mahmoud_Abbas",
+			"importance": 100,
 			"office": "Q3911022",
 			"from": "2008-10-14"
 		}

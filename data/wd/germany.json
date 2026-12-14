@@ -40,6 +40,7 @@
 			"wd": "Q2594",
 			"name": "Theodor Heuss",
 			"wiki": "Theodor_Heuss",
+			"importance": 70,
 			"office": "Q25223",
 			"from": "1949-09-12",
 			"to": "1959-09-12"
@@ -48,6 +49,7 @@
 			"wd": "Q2582",
 			"name": "Heinrich Lübke",
 			"wiki": "Heinrich_Lübke",
+			"importance": 62,
 			"office": "Q25223",
 			"from": "1959-09-13",
 			"to": "1969-06-30"
@@ -56,6 +58,7 @@
 			"wd": "Q2573",
 			"name": "Gustav Heinemann",
 			"wiki": "Gustav_Heinemann",
+			"importance": 67,
 			"office": "Q25223",
 			"from": "1969-07-01",
 			"to": "1974-06-30"
@@ -64,6 +67,7 @@
 			"wd": "Q2571",
 			"name": "Walter Scheel",
 			"wiki": "Walter_Scheel",
+			"importance": 70,
 			"office": "Q25223",
 			"from": "1974-07-01",
 			"to": "1979-06-30"
@@ -72,6 +76,7 @@
 			"wd": "Q2569",
 			"name": "Karl Carstens",
 			"wiki": "Karl_Carstens",
+			"importance": 64,
 			"office": "Q25223",
 			"from": "1979-07-01",
 			"to": "1984-06-30"
@@ -80,6 +85,7 @@
 			"wd": "Q2567",
 			"name": "Richard von Weizsäcker",
 			"wiki": "Richard_von_Weizsäcker",
+			"importance": 86,
 			"office": "Q25223",
 			"from": "1984-07-01",
 			"to": "1994-06-30"
@@ -88,6 +94,7 @@
 			"wd": "Q2563",
 			"name": "Roman Herzog",
 			"wiki": "Roman_Herzog",
+			"importance": 73,
 			"office": "Q25223",
 			"from": "1994-07-01",
 			"to": "1999-06-30"
@@ -96,6 +103,7 @@
 			"wd": "Q2551",
 			"name": "Johannes Rau",
 			"wiki": "Johannes_Rau",
+			"importance": 78,
 			"office": "Q25223",
 			"from": "1999-07-01",
 			"to": "2004-06-30"
@@ -104,6 +112,7 @@
 			"wd": "Q2542",
 			"name": "Horst Köhler",
 			"wiki": "Horst_Köhler",
+			"importance": 96,
 			"office": "Q25223",
 			"from": "2004-07-01",
 			"to": "2010-05-31"
@@ -112,6 +121,7 @@
 			"wd": "Q2540",
 			"name": "Christian Wulff",
 			"wiki": "Christian_Wulff",
+			"importance": 92,
 			"office": "Q25223",
 			"from": "2010-06-30",
 			"to": "2012-02-17"
@@ -120,6 +130,7 @@
 			"wd": "Q2538",
 			"name": "Joachim Gauck",
 			"wiki": "Joachim_Gauck",
+			"importance": 98,
 			"office": "Q25223",
 			"from": "2012-03-18",
 			"to": "2017-03-18"
@@ -128,6 +139,7 @@
 			"wd": "Q76658",
 			"name": "Frank-Walter Steinmeier",
 			"wiki": "Frank-Walter_Steinmeier",
+			"importance": 115,
 			"office": "Q25223",
 			"from": "2017-03-19"
 		}

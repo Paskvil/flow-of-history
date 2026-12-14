@@ -9,24 +9,29 @@
 	<body>
 		<aside id="side">
 			<h1 class="wordmark">flow<span>of history</span></h1>
+			<div id="search">
+				<input id="q" type="search" placeholder="search" autocomplete="off" spellcheck="false" aria-label="search polities and rulers" />
+				<kbd>/</kbd>
+				<ol id="results" hidden></ol>
+			</div>
 			<h2>regions</h2>
 			<div id="filters"></div>
 			<footer>
-				<p><kbd>ctrl</kbd>+scroll, <kbd>+</kbd> <kbd>-</kbd> zoom · drag, <kbd>shift</kbd>+scroll pan · click a bar for details, empty space for the year</p>
+				<p><kbd>ctrl</kbd>+scroll, <kbd>+</kbd> <kbd>-</kbd> zoom · drag, <kbd>shift</kbd>+scroll pan · click a bar for details, empty space for the year · <kbd>shift</kbd>+click pins a lineage</p>
 				<p>data from <a href="https://www.wikidata.org/" target="_blank" rel="noopener">wikidata</a> (cc0)</p>
 			</footer>
 		</aside>
 		<main id="stage">
 			<canvas id="timeline"></canvas>
+			<aside id="panel" hidden>
+				<button id="panel-close" title="close (esc)">×</button>
+				<div id="panel-body"></div>
+			</aside>
 			<div id="zoom">
 				<button id="zoom-all" title="whole timeline">⇔</button>
 				<button id="zoom-out" title="zoom out (-)">−</button>
 				<button id="zoom-in" title="zoom in (+)">+</button>
 			</div>
-			<aside id="panel" hidden>
-				<button id="panel-close" title="close (esc)">×</button>
-				<div id="panel-body"></div>
-			</aside>
 		</main>
 		<div id="tip" hidden></div>
 		<script type="module" src="/src/main.ts"></script>

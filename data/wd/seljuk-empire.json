@@ -40,6 +40,7 @@
 			"wd": "Q144565",
 			"name": "Tughril I",
 			"wiki": "Tughril_I",
+			"importance": 54,
 			"office": "Q28477721",
 			"from": "1037",
 			"to": "1063-09-10"
@@ -48,6 +49,7 @@
 			"wd": "Q200193",
 			"name": "Alp Arslan",
 			"wiki": "Alp_Arslan",
+			"importance": 67,
 			"office": "Q28477721",
 			"from": "1063-09-10",
 			"to": "1072-12-21"
@@ -56,6 +58,7 @@
 			"wd": "Q311482",
 			"name": "Malik-Shah I",
 			"wiki": "Malik-Shah_I",
+			"importance": 57,
 			"office": "Q28477721",
 			"from": "1072-12-21",
 			"to": "1092-11-25"
@@ -64,6 +67,7 @@
 			"wd": "Q1252100",
 			"name": "Mahmud I of Great Seljuk",
 			"wiki": "Mahmud_I_(Seljuk_sultan)",
+			"importance": 29,
 			"office": "Q28477721",
 			"from": "1092-11-25",
 			"to": "1094"
@@ -72,6 +76,7 @@
 			"wd": "Q387011",
 			"name": "Barkiyaruq",
 			"wiki": "Berkyaruq",
+			"importance": 37,
 			"office": "Q28477721",
 			"from": "1092-11-26",
 			"to": "1104-12-09"
@@ -80,6 +85,7 @@
 			"wd": "Q1378402",
 			"name": "Malik-Shah II",
 			"wiki": "Malik-Shah_II",
+			"importance": 23,
 			"office": "Q28477721",
 			"from": "1105",
 			"to": "1105"
@@ -88,6 +94,7 @@
 			"wd": "Q1296751",
 			"name": "Muhammad I Tapar",
 			"wiki": "Muhammad_I_Tapar",
+			"importance": 30,
 			"office": "Q28477721",
 			"from": "1105",
 			"to": "1118"
@@ -96,6 +103,7 @@
 			"wd": "Q337506",
 			"name": "Ahmad Sanjar",
 			"wiki": "Ahmad_Sanjar",
+			"importance": 47,
 			"office": "Q28477721",
 			"from": "1118",
 			"to": "1157"
@@ -104,6 +112,7 @@
 			"wd": "Q1658770",
 			"name": "Mahmud II of Great Seljuq",
 			"wiki": "Mahmud_II_(Seljuk_sultan)",
+			"importance": 25,
 			"office": "Q28477721",
 			"from": "1118",
 			"to": "1131"
@@ -112,6 +121,7 @@
 			"wd": "Q3104911",
 			"name": "Daud I ibn Mahmud",
 			"wiki": "Dawud_(Seljuk_sultan)",
+			"importance": 13,
 			"office": "Q28477721",
 			"from": "1131",
 			"to": "1132"
@@ -120,6 +130,7 @@
 			"wd": "Q981706",
 			"name": "Ghiyath ad-Din Mas'ud",
 			"wiki": "Ghiyath_ad-Din_Mas'ud",
+			"importance": 15,
 			"office": "Q28477721",
 			"from": "1131",
 			"to": "1132"
@@ -128,6 +139,7 @@
 			"wd": "Q3530371",
 			"name": "Toghrul II",
 			"wiki": "Tughril_II",
+			"importance": 16,
 			"office": "Q28477721",
 			"from": "1132",
 			"to": "1134"
@@ -136,6 +148,7 @@
 			"wd": "Q981706",
 			"name": "Ghiyath ad-Din Mas'ud",
 			"wiki": "Ghiyath_ad-Din_Mas'ud",
+			"importance": 15,
 			"office": "Q28477721",
 			"from": "1133",
 			"to": "1152"
@@ -144,6 +157,7 @@
 			"wd": "Q16201172",
 			"name": "Malik-Shah III",
 			"wiki": "Malik-Shah_III",
+			"importance": 12,
 			"office": "Q28477721",
 			"from": "1152",
 			"to": "1153"
@@ -152,6 +166,7 @@
 			"wd": "Q11937804",
 			"name": "Muhammad II of Great Seljuq",
 			"wiki": "Muhammad_II_ibn_Mahmud",
+			"importance": 13,
 			"office": "Q28477721",
 			"from": "1153",
 			"to": "1159"
@@ -160,6 +175,7 @@
 			"wd": "Q1799152",
 			"name": "Suleyman Shah",
 			"wiki": "Suleyman_Shah",
+			"importance": 34,
 			"office": "Q28477721",
 			"from": "1159",
 			"to": "1161"
@@ -168,6 +184,7 @@
 			"wd": "Q28478392",
 			"name": "Arslan-Shah",
 			"wiki": "Arslan-Shah_(Seljuk_sultan)",
+			"importance": 14,
 			"office": "Q28477721",
 			"from": "1161",
 			"to": "1177"
@@ -176,6 +193,7 @@
 			"wd": "Q280697",
 			"name": "Toghrul III",
 			"wiki": "Tughril_III",
+			"importance": 19,
 			"office": "Q28477721",
 			"from": "1175",
 			"to": "1176"
@@ -184,6 +202,7 @@
 			"wd": "Q3412494",
 			"name": "Qizil Arslan",
 			"wiki": "Qizil_Arslan",
+			"importance": 13,
 			"office": "Q28477721"
 		}
 	]

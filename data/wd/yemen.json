@@ -32,6 +32,7 @@
 			"wd": "Q483672",
 			"name": "Ali Abdullah Saleh",
 			"wiki": "Ali_Abdullah_Saleh",
+			"importance": 86,
 			"office": "Q878256",
 			"from": "1990-05-22",
 			"to": "2012-02-27"
@@ -40,6 +41,7 @@
 			"wd": "Q57480",
 			"name": "Abdrabbuh Mansour Hadi",
 			"wiki": "Abdrabbuh_Mansour_Hadi",
+			"importance": 66,
 			"office": "Q878256",
 			"from": "2012-02-27",
 			"to": "2022-04-07"
@@ -48,6 +50,7 @@
 			"wd": "Q12213376",
 			"name": "Rashad al-Alimi",
 			"wiki": "Rashad_al-Alimi",
+			"importance": 32,
 			"office": "Q878256",
 			"from": "2022-04-07"
 		}

@@ -28,6 +28,7 @@
 			"wd": "Q12971",
 			"name": "Leopold I of Belgium",
 			"wiki": "Leopold_I_of_Belgium",
+			"importance": 80,
 			"office": "Q13592862",
 			"from": "1831-07-21",
 			"to": "1865-12-10"
@@ -36,6 +37,7 @@
 			"wd": "Q12967",
 			"name": "Leopold II of Belgium",
 			"wiki": "Leopold_II_of_Belgium",
+			"importance": 96,
 			"office": "Q13592862",
 			"from": "1865-12-17",
 			"to": "1909-12-17"
@@ -44,6 +46,7 @@
 			"wd": "Q55008046",
 			"name": "Albert I of Belgium",
 			"wiki": "Albert_I_of_Belgium",
+			"importance": 71,
 			"office": "Q13592862",
 			"from": "1909-12-23",
 			"to": "1934-02-17"
@@ -52,6 +55,7 @@
 			"wd": "Q12973",
 			"name": "Leopold III of Belgium",
 			"wiki": "Leopold_III_of_Belgium",
+			"importance": 71,
 			"office": "Q13592862",
 			"from": "1934-02-23",
 			"to": "1951-07-16"
@@ -60,6 +64,7 @@
 			"wd": "Q12976",
 			"name": "Baudouin I of Belgium",
 			"wiki": "Baudouin_of_Belgium",
+			"importance": 69,
 			"office": "Q13592862",
 			"from": "1951-07-17",
 			"to": "1993-07-31"
@@ -68,6 +73,7 @@
 			"wd": "Q3911",
 			"name": "Albert II of Belgium",
 			"wiki": "Albert_II_of_Belgium",
+			"importance": 84,
 			"office": "Q13592862",
 			"from": "1993-08-09",
 			"to": "2013-07-21"
@@ -76,6 +82,7 @@
 			"wd": "Q155004",
 			"name": "Philippe of Belgium",
 			"wiki": "Philippe_of_Belgium",
+			"importance": 95,
 			"office": "Q13592862",
 			"from": "2013-07-21"
 		}

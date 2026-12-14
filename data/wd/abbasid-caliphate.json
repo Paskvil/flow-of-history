@@ -52,6 +52,7 @@
 			"wd": "Q252087",
 			"name": "As-Saffah",
 			"wiki": "Al-Saffah",
+			"importance": 52,
 			"office": "Q28541943",
 			"from": "750-01-29",
 			"to": "754-06-14"
@@ -60,6 +61,7 @@
 			"wd": "Q31066",
 			"name": "Al-Mansur",
 			"wiki": "Al-Mansur",
+			"importance": 54,
 			"office": "Q28541943",
 			"from": "754-06-14",
 			"to": "775-10-10"
@@ -68,6 +70,7 @@
 			"wd": "Q293482",
 			"name": "Al-Mahdi",
 			"wiki": "Al-Mahdi",
+			"importance": 48,
 			"office": "Q28541943",
 			"from": "775-10-10",
 			"to": "785-07-28"
@@ -76,6 +79,7 @@
 			"wd": "Q293490",
 			"name": "Al-Hadi",
 			"wiki": "Al-Hadi",
+			"importance": 43,
 			"office": "Q28541943",
 			"from": "785-08-08",
 			"to": "786-09-18"
@@ -84,6 +88,7 @@
 			"wd": "Q131002",
 			"name": "Harun al-Rashid",
 			"wiki": "Harun_al-Rashid",
+			"importance": 98,
 			"office": "Q28541943",
 			"from": "786-09-18",
 			"to": "809-03-28"
@@ -92,6 +97,7 @@
 			"wd": "Q293495",
 			"name": "Al-Amin",
 			"wiki": "Al-Amin",
+			"importance": 43,
 			"office": "Q28541943",
 			"from": "809-03-28",
 			"to": "813-09-29"
@@ -100,6 +106,7 @@
 			"wd": "Q61056",
 			"name": "al-Maʾmun",
 			"wiki": "Al-Ma'mun",
+			"importance": 60,
 			"office": "Q28541943",
 			"from": "813-10-01",
 			"to": "833-08-11"
@@ -108,6 +115,7 @@
 			"wd": "Q284550",
 			"name": "Al-Mu'tasim",
 			"wiki": "Al-Mu'tasim",
+			"importance": 49,
 			"office": "Q28541943",
 			"from": "833-08-13",
 			"to": "842-01-09"
@@ -116,6 +124,7 @@
 			"wd": "Q284585",
 			"name": "Al-Wathiq",
 			"wiki": "Al-Wathiq",
+			"importance": 42,
 			"office": "Q28541943",
 			"from": "842-01-09",
 			"to": "847-08-14"
@@ -124,6 +133,7 @@
 			"wd": "Q220789",
 			"name": "Al-Mutawakkil",
 			"wiki": "Al-Mutawakkil",
+			"importance": 46,
 			"office": "Q28541943",
 			"from": "847-08-14",
 			"to": "861-12-14"
@@ -132,6 +142,7 @@
 			"wd": "Q284012",
 			"name": "Al-Muntasir",
 			"wiki": "Al-Muntasir",
+			"importance": 38,
 			"office": "Q28541943",
 			"from": "861-12-16",
 			"to": "862-06-11"
@@ -140,6 +151,7 @@
 			"wd": "Q284157",
 			"name": "Al-Musta'in",
 			"wiki": "Al-Musta'in",
+			"importance": 35,
 			"office": "Q28541943",
 			"from": "862-06-12",
 			"to": "865-02-09"
@@ -148,6 +160,7 @@
 			"wd": "Q281989",
 			"name": "Al-Mu'tazz",
 			"wiki": "Al-Mu'tazz",
+			"importance": 36,
 			"office": "Q28541943",
 			"from": "866-10-21",
 			"to": "869-07-13"
@@ -156,6 +169,7 @@
 			"wd": "Q293458",
 			"name": "Al-Muhtadi",
 			"wiki": "Al-Muhtadi",
+			"importance": 38,
 			"office": "Q28541943",
 			"from": "869-07-15",
 			"to": "870-06-23"
@@ -164,6 +178,7 @@
 			"wd": "Q284721",
 			"name": "Al-Mu'tamid",
 			"wiki": "Al-Mu'tamid",
+			"importance": 41,
 			"office": "Q28541943",
 			"from": "870-06-20",
 			"to": "892-10-18"
@@ -172,6 +187,7 @@
 			"wd": "Q284567",
 			"name": "Al-Mu'tadid",
 			"wiki": "Al-Mu'tadid",
+			"importance": 41,
 			"office": "Q28541943",
 			"from": "892-10-19",
 			"to": "902-04-10"
@@ -180,6 +196,7 @@
 			"wd": "Q284701",
 			"name": "Al-Muktafi",
 			"wiki": "Al-Muktafi",
+			"importance": 33,
 			"office": "Q28541943",
 			"from": "902-04-10",
 			"to": "908-08-18"
@@ -188,6 +205,7 @@
 			"wd": "Q201465",
 			"name": "Al-Muqtadir",
 			"wiki": "Al-Muqtadir",
+			"importance": 42,
 			"office": "Q28541943",
 			"from": "908-08-18",
 			"to": "932-11-06"
@@ -196,6 +214,7 @@
 			"wd": "Q284711",
 			"name": "Al-Qahir",
 			"wiki": "Al-Qahir",
+			"importance": 37,
 			"office": "Q28541943",
 			"from": "932-11-05",
 			"to": "934-04-24"
@@ -204,6 +223,7 @@
 			"wd": "Q293442",
 			"name": "Ar-Radi",
 			"wiki": "Al-Radi",
+			"importance": 36,
 			"office": "Q28541943",
 			"from": "934-04-28",
 			"to": "940-12-28"
@@ -212,6 +232,7 @@
 			"wd": "Q284759",
 			"name": "Al-Muttaqi",
 			"wiki": "Al-Muttaqi",
+			"importance": 35,
 			"office": "Q28541943",
 			"from": "940-12-20",
 			"to": "944-08-31"
@@ -220,6 +241,7 @@
 			"wd": "Q293640",
 			"name": "Al-Mustakfi",
 			"wiki": "Al-Mustakfi",
+			"importance": 34,
 			"office": "Q28541943",
 			"from": "944-08-31",
 			"to": "946-02-02"
@@ -228,6 +250,7 @@
 			"wd": "Q284730",
 			"name": "Al-Muti",
 			"wiki": "Al-Muti'",
+			"importance": 33,
 			"office": "Q28541943",
 			"from": "946-02-02",
 			"to": "974-08-10"
@@ -236,6 +259,7 @@
 			"wd": "Q284779",
 			"name": "At-Ta'i",
 			"wiki": "Al-Ta'i'",
+			"importance": 31,
 			"office": "Q28541943",
 			"from": "974-08-09",
 			"to": "991-11-04"
@@ -244,6 +268,7 @@
 			"wd": "Q284427",
 			"name": "Al-Qadir",
 			"wiki": "Al-Qadir",
+			"importance": 30,
 			"office": "Q28541943",
 			"from": "991-11-06",
 			"to": "1031-12-05"
@@ -252,6 +277,7 @@
 			"wd": "Q293626",
 			"name": "Al-Qa'im",
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Baghdad)",
+			"importance": 33,
 			"office": "Q28541943",
 			"from": "1031-12-06",
 			"to": "1075-04-08"
@@ -260,6 +286,7 @@
 			"wd": "Q293683",
 			"name": "Al-Muqtadi",
 			"wiki": "Al-Muqtadi",
+			"importance": 30,
 			"office": "Q28541943",
 			"from": "1075-04-08",
 			"to": "1094-02-09"
@@ -268,6 +295,7 @@
 			"wd": "Q293632",
 			"name": "Al-Mustazhir",
 			"wiki": "Al-Mustazhir",
+			"importance": 28,
 			"office": "Q28541943",
 			"from": "1094-02-09",
 			"to": "1118-08-13"
@@ -276,6 +304,7 @@
 			"wd": "Q293621",
 			"name": "Al-Mustarshid",
 			"wiki": "Al-Mustarshid",
+			"importance": 33,
 			"office": "Q28541943",
 			"from": "1118-08-13",
 			"to": "1135-09-05"
@@ -284,6 +313,7 @@
 			"wd": "Q293509",
 			"name": "Al-Rashid",
 			"wiki": "Al-Rashid_Billah",
+			"importance": 32,
 			"office": "Q28541943",
 			"from": "1135-09-05",
 			"to": "1136-08-24"
@@ -292,6 +322,7 @@
 			"wd": "Q293617",
 			"name": "Al-Muqtafi",
 			"wiki": "Al-Muqtafi",
+			"importance": 28,
 			"office": "Q28541943",
 			"from": "1136-09-24",
 			"to": "1160-03-19"
@@ -300,6 +331,7 @@
 			"wd": "Q293448",
 			"name": "Al-Mustanjid",
 			"wiki": "Al-Mustanjid",
+			"importance": 29,
 			"office": "Q28541943",
 			"from": "1160-03-19",
 			"to": "1170-12-27"
@@ -308,6 +340,7 @@
 			"wd": "Q293646",
 			"name": "Al-Mustadi",
 			"wiki": "Al-Mustadi",
+			"importance": 27,
 			"office": "Q28541943",
 			"from": "1170-12-25",
 			"to": "1180-04-03"
@@ -316,6 +349,7 @@
 			"wd": "Q284750",
 			"name": "Al-Nasir",
 			"wiki": "Al-Nasir",
+			"importance": 35,
 			"office": "Q28541943",
 			"from": "1180-04-04",
 			"to": "1225-10-12"
@@ -324,6 +358,7 @@
 			"wd": "Q293450",
 			"name": "Az-Zahir",
 			"wiki": "Al-Zahir_bi-Amr_Allah",
+			"importance": 31,
 			"office": "Q28541943",
 			"from": "1225-10-12",
 			"to": "1226-07-17"
@@ -332,6 +367,7 @@
 			"wd": "Q293545",
 			"name": "Al-Mustansir",
 			"wiki": "Al-Mustansir_I",
+			"importance": 34,
 			"office": "Q28541943",
 			"from": "1226-07-17",
 			"to": "1242-12-12"
@@ -340,6 +376,7 @@
 			"wd": "Q293454",
 			"name": "Al-Musta'sim",
 			"wiki": "Al-Musta'sim",
+			"importance": 41,
 			"office": "Q28541943",
 			"from": "1242-12-12",
 			"to": "1258-02-27"
@@ -348,6 +385,7 @@
 			"wd": "Q1417881",
 			"name": "Al-Mustansir II of Cairo",
 			"wiki": "Al-Mustansir_II",
+			"importance": 31,
 			"office": "Q28541943",
 			"from": "1261-06-20",
 			"to": "1261-12-05"
@@ -356,6 +394,7 @@
 			"wd": "Q284627",
 			"name": "al-Hakim I",
 			"wiki": "Al-Hakim_I",
+			"importance": 24,
 			"office": "Q28541943",
 			"from": "1262",
 			"to": "1302"
@@ -364,6 +403,7 @@
 			"wd": "Q285426",
 			"name": "Al-Mustakfi I of Cairo",
 			"wiki": "Al-Mustakfi_I_(Cairo)",
+			"importance": 20,
 			"office": "Q28541943",
 			"from": "1302",
 			"to": "1340"
@@ -372,6 +412,7 @@
 			"wd": "Q2697944",
 			"name": "Al-Wathiq I",
 			"wiki": "Al-Wathiq_I",
+			"importance": 20,
 			"office": "Q28541943",
 			"from": "1336",
 			"to": "1341"
@@ -380,6 +421,7 @@
 			"wd": "Q2402643",
 			"name": "Al-Hakim II",
 			"wiki": "Al-Hakim_II",
+			"importance": 19,
 			"office": "Q28541943",
 			"from": "1341",
 			"to": "1352"
@@ -388,6 +430,7 @@
 			"wd": "Q198002",
 			"name": "Al-Mu'tadid I",
 			"wiki": "Al-Mu'tadid_I",
+			"importance": 17,
 			"office": "Q28541943",
 			"from": "1352",
 			"to": "1362"
@@ -396,6 +439,7 @@
 			"wd": "Q198038",
 			"name": "Al-Mutawakkil I",
 			"wiki": "Al-Mutawakkil_I",
+			"importance": 18,
 			"office": "Q28541943",
 			"from": "1362",
 			"to": "1383"
@@ -404,6 +448,7 @@
 			"wd": "Q210619",
 			"name": "Al-Wathiq II",
 			"wiki": "Al-Wathiq_II",
+			"importance": 17,
 			"office": "Q28541943",
 			"from": "1383",
 			"to": "1386"
@@ -412,6 +457,7 @@
 			"wd": "Q210635",
 			"name": "Al-Musta'sim",
 			"wiki": "Al-Musta'sim_(Cairo)",
+			"importance": 17,
 			"office": "Q28541943",
 			"from": "1386",
 			"to": "1389"
@@ -420,6 +466,7 @@
 			"wd": "Q198038",
 			"name": "Al-Mutawakkil I",
 			"wiki": "Al-Mutawakkil_I",
+			"importance": 18,
 			"office": "Q28541943",
 			"from": "1389",
 			"to": "1406"
@@ -428,6 +475,7 @@
 			"wd": "Q210445",
 			"name": "Al-Musta'in",
 			"wiki": "Al-Musta'in_(Egypt)",
+			"importance": 24,
 			"office": "Q28541943",
 			"from": "1406",
 			"to": "1414"
@@ -436,6 +484,7 @@
 			"wd": "Q210713",
 			"name": "Al-Mu'tadid II",
 			"wiki": "Al-Mu'tadid_II",
+			"importance": 16,
 			"office": "Q28541943",
 			"from": "1414",
 			"to": "1441"
@@ -444,6 +493,7 @@
 			"wd": "Q210497",
 			"name": "Al-Mustakfi II",
 			"wiki": "Al-Mustakfi_II",
+			"importance": 18,
 			"office": "Q28541943",
 			"from": "1441-08-01",
 			"to": "1451-02-14"
@@ -452,6 +502,7 @@
 			"wd": "Q210717",
 			"name": "Al-Qa'im",
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Cairo)",
+			"importance": 16,
 			"office": "Q28541943",
 			"from": "1451",
 			"to": "1455"
@@ -460,6 +511,7 @@
 			"wd": "Q210614",
 			"name": "Al-Mustanjid",
 			"wiki": "Al-Mustanjid_(Cairo)",
+			"importance": 17,
 			"office": "Q28541943",
 			"from": "1455",
 			"to": "1479"
@@ -468,6 +520,7 @@
 			"wd": "Q210630",
 			"name": "Al-Mutawakkil II",
 			"wiki": "Al-Mutawakkil_II",
+			"importance": 18,
 			"office": "Q28541943",
 			"from": "1479",
 			"to": "1497"
@@ -476,41 +529,48 @@
 			"wd": "Q2476971",
 			"name": "Abdullah ibn al-Mu'tazz",
 			"wiki": "Abdallah_ibn_al-Mu'tazz",
+			"importance": 28,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q210489",
 			"name": "Al-Mutawakkil III",
 			"wiki": "Al-Mutawakkil_III",
+			"importance": 24,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q1883451",
 			"name": "Al-Qa'im",
 			"wiki": "Qa'im_Al_Muhammad",
+			"importance": 11,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q1959106",
 			"name": "Ibrahim ibn al-Mahdi",
 			"wiki": "Ibrahim_ibn_al-Mahdi",
+			"importance": 17,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q11937848",
 			"name": "Muhammad ibn Abdallah ibn Tahir",
 			"wiki": "Muhammad_ibn_Abdallah_ibn_Tahir",
+			"importance": 13,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q6932883",
 			"name": "Muhammad ibn Wasil",
 			"wiki": "Muhammad_ibn_Wasil",
+			"importance": 6,
 			"office": "Q28541943"
 		},
 		{
 			"wd": "Q19612052",
 			"name": "Mustekfi",
+			"importance": 1,
 			"office": "Q28541943"
 		}
 	]

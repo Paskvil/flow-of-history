@@ -32,6 +32,7 @@
 			"wd": "Q888626",
 			"name": "Pe-Hor",
 			"wiki": "Elephant_(pharaoh)",
+			"importance": 24,
 			"office": "Q12097",
 			"from": "-3239",
 			"to": "-3219"
@@ -40,6 +41,7 @@
 			"wd": "Q560137",
 			"name": "Dudu of Akkad",
 			"wiki": "Dudu_of_Akkad",
+			"importance": 26,
 			"office": "Q12097",
 			"from": "-2188",
 			"to": "-2167"
@@ -48,6 +50,7 @@
 			"wd": "Q627980",
 			"name": "Shu-turul",
 			"wiki": "Shu-turul",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "-2167",
 			"to": "-2153"
@@ -56,6 +59,7 @@
 			"wd": "Q362942",
 			"name": "Shu-Sin",
 			"wiki": "Shu-Sin",
+			"importance": 32,
 			"office": "Q12097",
 			"from": "-1971",
 			"to": "-1963"
@@ -64,6 +68,7 @@
 			"wd": "Q321436",
 			"name": "Abisare",
 			"wiki": "Abisare",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "-1904",
 			"to": "-1894"
@@ -72,6 +77,7 @@
 			"wd": "Q458359",
 			"name": "Rim-Sin I",
 			"wiki": "Rim-Sîn_I",
+			"importance": 30,
 			"office": "Q12097",
 			"from": "-1821",
 			"to": "-1762"
@@ -80,6 +86,7 @@
 			"wd": "Q366738",
 			"name": "Yarim-Lim I",
 			"wiki": "Yarim-Lim_I",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "-1780",
 			"to": "-1764"
@@ -88,6 +95,7 @@
 			"wd": "Q203969",
 			"name": "Zimri–lim",
 			"wiki": "Zimri-Lim",
+			"importance": 31,
 			"office": "Q12097",
 			"from": "-1774",
 			"to": "-1760"
@@ -96,6 +104,7 @@
 			"wd": "Q288650",
 			"name": "Hammurabi I",
 			"wiki": "Hammurabi_I",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "-1764",
 			"to": "-1749"
@@ -104,6 +113,7 @@
 			"wd": "Q741187",
 			"name": "Shattuara",
 			"wiki": "Shattuara",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "-1319",
 			"to": "-1299"
@@ -112,6 +122,7 @@
 			"wd": "Q6820981",
 			"name": "Meryey",
 			"wiki": "Meryey",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "-1300~c",
 			"to": "-1300~c"
@@ -120,6 +131,7 @@
 			"wd": "Q655566",
 			"name": "Ascanius",
 			"wiki": "Ascanius",
+			"importance": 37,
 			"office": "Q12097",
 			"from": "-1178",
 			"to": "-1140"
@@ -128,6 +140,7 @@
 			"wd": "Q209398",
 			"name": "Silvius",
 			"wiki": "Silvius_(mythology)",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "-1140",
 			"to": "-1111"
@@ -136,6 +149,7 @@
 			"wd": "Q396998",
 			"name": "Agrippa Silvius",
 			"wiki": "Agrippa_(mythology)",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "-915",
 			"to": "-875"
@@ -144,6 +158,7 @@
 			"wd": "Q816397",
 			"name": "Ben-Hadad I",
 			"wiki": "Ben-Hadad_I",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "-884",
 			"to": "-864"
@@ -152,6 +167,7 @@
 			"wd": "Q887068",
 			"name": "Romulus Silvius",
 			"wiki": "Romulus_Silvius",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "-875",
 			"to": "-855"
@@ -160,6 +176,7 @@
 			"wd": "Q717814",
 			"name": "Hadadezer",
 			"wiki": "Hadadezer",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "-864",
 			"to": "-841"
@@ -168,6 +185,7 @@
 			"wd": "Q127170",
 			"name": "Hazael",
 			"wiki": "Hazael",
+			"importance": 29,
 			"office": "Q12097",
 			"from": "-841",
 			"to": "-795"
@@ -175,6 +193,7 @@
 		{
 			"wd": "Q16075458",
 			"name": "Count of Shen",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "-840"
 		},
@@ -182,6 +201,7 @@
 			"wd": "Q816398",
 			"name": "Ben-Hadad III",
 			"wiki": "Ben-Hadad_III",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "-795",
 			"to": "-791"
@@ -190,6 +210,7 @@
 			"wd": "Q878947",
 			"name": "Rezin",
 			"wiki": "Rezin",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "-753",
 			"to": "-731"
@@ -198,6 +219,7 @@
 			"wd": "Q261333",
 			"name": "King Xi of Zhou",
 			"wiki": "King_Xi_of_Zhou",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "-680",
 			"to": "-676"
@@ -206,6 +228,7 @@
 			"wd": "Q455594",
 			"name": "Necho I",
 			"wiki": "Necho_I",
+			"importance": 33,
 			"office": "Q12097",
 			"from": "-671",
 			"to": "-663"
@@ -213,6 +236,7 @@
 		{
 			"wd": "Q48746324",
 			"name": "Abbar",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "-562",
 			"to": "-561"
@@ -221,6 +245,7 @@
 			"wd": "Q317765",
 			"name": "Bimbisara",
 			"wiki": "Bimbisara",
+			"importance": 45,
 			"office": "Q12097",
 			"from": "-543",
 			"to": "-491"
@@ -228,6 +253,7 @@
 		{
 			"wd": "Q3503776",
 			"name": "Assina",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "-521",
 			"to": "-521"
@@ -235,6 +261,7 @@
 		{
 			"wd": "Q4492282",
 			"name": "Frada",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "-521",
 			"to": "-520"
@@ -243,6 +270,7 @@
 			"wd": "Q1185205",
 			"name": "King Dao of Zhou",
 			"wiki": "King_Dao_of_Zhou",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "-519",
 			"to": "-519"
@@ -251,6 +279,7 @@
 			"wd": "Q379242",
 			"name": "Ajatasatru",
 			"wiki": "Ajatashatru",
+			"importance": 43,
 			"office": "Q12097",
 			"from": "-491",
 			"to": "-459"
@@ -259,6 +288,7 @@
 			"wd": "Q6411724",
 			"name": "King Hui of Chu",
 			"wiki": "King_Hui_of_Chu",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "-487",
 			"to": "-431"
@@ -267,6 +297,7 @@
 			"wd": "Q10387142",
 			"name": "Udayabhadra",
 			"wiki": "Udayin",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "-459",
 			"to": "-443"
@@ -274,6 +305,7 @@
 		{
 			"wd": "Q18237729",
 			"name": "Anuruddha",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "-443",
 			"to": "-440~c"
@@ -282,6 +314,7 @@
 			"wd": "Q16887366",
 			"name": "Nagadasaka",
 			"wiki": "Nāgadāsaka",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "-436",
 			"to": "-412"
@@ -290,6 +323,7 @@
 			"wd": "Q3632946",
 			"name": "Shishunaga",
 			"wiki": "Shishunaga",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "-412",
 			"to": "-394"
@@ -297,6 +331,7 @@
 		{
 			"wd": "Q106527506",
 			"name": "Wandalus",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "-401~c"
 		},
@@ -304,6 +339,7 @@
 			"wd": "Q10313627",
 			"name": "Kakavarna Kalashoka",
 			"wiki": "Kalashoka",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "-394",
 			"to": "-366"
@@ -312,6 +348,7 @@
 			"wd": "Q6733116",
 			"name": "Mahanandin",
 			"wiki": "Mahanandin",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "-366",
 			"to": "-344"
@@ -320,6 +357,7 @@
 			"wd": "Q315913",
 			"name": "Arsaces I of Parthia",
 			"wiki": "Arsaces_I_of_Parthia",
+			"importance": 49,
 			"office": "Q12097",
 			"from": "-246",
 			"to": "-210"
@@ -328,6 +366,7 @@
 			"wd": "Q110745",
 			"name": "Attalus I",
 			"wiki": "Attalus_I",
+			"importance": 41,
 			"office": "Q12097",
 			"from": "-240",
 			"to": "-196"
@@ -336,6 +375,7 @@
 			"wd": "Q795864",
 			"name": "King Ai of Chu",
 			"wiki": "King_Ai_of_Chu",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "-227",
 			"to": "-227"
@@ -344,6 +384,7 @@
 			"wd": "Q888526",
 			"name": "Zhao Mo",
 			"wiki": "Zhao_Mo",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "-136",
 			"to": "-124"
@@ -352,6 +393,7 @@
 			"wd": "Q839134",
 			"name": "Zhao Yingqi",
 			"wiki": "Zhao_Yingqi",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "-124",
 			"to": "-112"
@@ -360,6 +402,7 @@
 			"wd": "Q839161",
 			"name": "Zhao Xing",
 			"wiki": "Zhao_Xing",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "-112",
 			"to": "-111"
@@ -368,6 +411,7 @@
 			"wd": "Q839130",
 			"name": "Zhao Jiande",
 			"wiki": "Zhao_Jiande",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "-111",
 			"to": "-110"
@@ -375,6 +419,7 @@
 		{
 			"wd": "Q27786529",
 			"name": "Arsaces XVI",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "-76",
 			"to": "-60"
@@ -383,6 +428,7 @@
 			"wd": "Q497285",
 			"name": "Onjo",
 			"wiki": "Onjo_of_Paekche",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "-17",
 			"to": "28"
@@ -391,6 +437,7 @@
 			"wd": "Q497305",
 			"name": "Daru",
 			"wiki": "Taru_of_Paekche",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "28",
 			"to": "77"
@@ -399,6 +446,7 @@
 			"wd": "Q496836",
 			"name": "Suro of Geumgwan Gaya",
 			"wiki": "Suro_of_Geumgwan_Gaya",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "42",
 			"to": "199"
@@ -407,6 +455,7 @@
 			"wd": "Q497336",
 			"name": "Giru",
 			"wiki": "Kiru_of_Paekche",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "77",
 			"to": "128"
@@ -414,6 +463,7 @@
 		{
 			"wd": "Q106232475",
 			"name": "Yolamira",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "125",
 			"to": "150"
@@ -422,6 +472,7 @@
 			"wd": "Q497364",
 			"name": "Gaeru",
 			"wiki": "Kaeru_of_Paekche",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "128",
 			"to": "166"
@@ -429,6 +480,7 @@
 		{
 			"wd": "Q106232499",
 			"name": "Arjuna",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "150",
 			"to": "160"
@@ -436,6 +488,7 @@
 		{
 			"wd": "Q106232508",
 			"name": "Hvaramira",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "160",
 			"to": "175"
@@ -444,6 +497,7 @@
 			"wd": "Q497399",
 			"name": "Chogo",
 			"wiki": "Chogo_of_Baekje",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "166",
 			"to": "214"
@@ -451,6 +505,7 @@
 		{
 			"wd": "Q106232511",
 			"name": "Mirahvara",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "175",
 			"to": "185"
@@ -458,6 +513,7 @@
 		{
 			"wd": "Q106232528",
 			"name": "Miratakhma",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "185",
 			"to": "200"
@@ -466,6 +522,7 @@
 			"wd": "Q1054481",
 			"name": "Sri Mara",
 			"wiki": "Khu_Liên",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "192",
 			"to": "192"
@@ -474,6 +531,7 @@
 			"wd": "Q496806",
 			"name": "Geodeung of Geumgwan Gaya",
 			"wiki": "Geodeung_of_Geumgwan_Gaya",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "199",
 			"to": "259"
@@ -481,6 +539,7 @@
 		{
 			"wd": "Q106232533",
 			"name": "Kozana",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "200",
 			"to": "220"
@@ -489,6 +548,7 @@
 			"wd": "Q318023",
 			"name": "Vologases VI of Parthia",
 			"wiki": "Vologases_VI",
+			"importance": 35,
 			"office": "Q12097",
 			"from": "208",
 			"to": "228"
@@ -497,6 +557,7 @@
 			"wd": "Q497432",
 			"name": "Gusu",
 			"wiki": "Gusu_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "214",
 			"to": "234"
@@ -504,6 +565,7 @@
 		{
 			"wd": "Q106232546",
 			"name": "Bhimarjuna",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "220",
 			"to": "235"
@@ -512,6 +574,7 @@
 			"wd": "Q497490",
 			"name": "Goi",
 			"wiki": "Goi_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "234",
 			"to": "286"
@@ -519,6 +582,7 @@
 		{
 			"wd": "Q106232556",
 			"name": "Koziya",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "235",
 			"to": "265"
@@ -527,6 +591,7 @@
 			"wd": "Q735405",
 			"name": "Gongsun Yuan",
 			"wiki": "Gongsun_Yuan",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "237",
 			"to": "238"
@@ -535,12 +600,14 @@
 			"wd": "Q3659686",
 			"name": "Ostrogota",
 			"wiki": "Ostrogotha",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "249?"
 		},
 		{
 			"wd": "Q106232566",
 			"name": "Datarvharna",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "265",
 			"to": "280"
@@ -549,6 +616,7 @@
 			"wd": "Q2276688",
 			"name": "Shammar Yahri'sh",
 			"wiki": "Shammar_Yahri'sh",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "275",
 			"to": "312"
@@ -557,6 +625,7 @@
 			"wd": "Q15148314",
 			"name": "Vasudeva II",
 			"wiki": "Vasudeva_II",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "275",
 			"to": "300"
@@ -564,6 +633,7 @@
 		{
 			"wd": "Q106232574",
 			"name": "Datayola II",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "280",
 			"to": "300"
@@ -572,6 +642,7 @@
 			"wd": "Q5433574",
 			"name": "Fan Tat",
 			"wiki": "Phạm_Dật",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "284",
 			"to": "336"
@@ -580,6 +651,7 @@
 			"wd": "Q497509",
 			"name": "Chaekgye",
 			"wiki": "Chaekgye_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "286",
 			"to": "298"
@@ -588,6 +660,7 @@
 			"wd": "Q497533",
 			"name": "Bunseo",
 			"wiki": "Bunseo_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "298",
 			"to": "304"
@@ -596,6 +669,7 @@
 			"wd": "Q497553",
 			"name": "Biryu",
 			"wiki": "Biryu_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "304",
 			"to": "344"
@@ -604,6 +678,7 @@
 			"wd": "Q5433583",
 			"name": "Fan Wen",
 			"wiki": "Phạm_Văn",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "336",
 			"to": "349"
@@ -612,6 +687,7 @@
 			"wd": "Q497579",
 			"name": "Gye",
 			"wiki": "Gye_of_Baekje",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "344",
 			"to": "346"
@@ -620,6 +696,7 @@
 			"wd": "Q497601",
 			"name": "Geunchogo",
 			"wiki": "Geunchogo_of_Baekje",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "346",
 			"to": "375"
@@ -628,6 +705,7 @@
 			"wd": "Q11617133",
 			"name": "Phạm Phật",
 			"wiki": "Phạm_Phật",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "349",
 			"to": "380"
@@ -636,6 +714,7 @@
 			"wd": "Q1965311",
 			"name": "Abu Karib",
 			"wiki": "Abu_Karib",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "375",
 			"to": "440"
@@ -644,6 +723,7 @@
 			"wd": "Q497625",
 			"name": "Geungusu",
 			"wiki": "Geungusu_of_Baekje",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "375",
 			"to": "384"
@@ -652,6 +732,7 @@
 			"wd": "Q5433550",
 			"name": "Bhadravarman I",
 			"wiki": "Bhadravarman_I",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "380",
 			"to": "413"
@@ -660,6 +741,7 @@
 			"wd": "Q497647",
 			"name": "Chimnyu",
 			"wiki": "Chimnyu_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "384",
 			"to": "385"
@@ -668,6 +750,7 @@
 			"wd": "Q497667",
 			"name": "Jinsa",
 			"wiki": "Jinsa_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "385",
 			"to": "392"
@@ -676,6 +759,7 @@
 			"wd": "Q353054",
 			"name": "Uldin",
 			"wiki": "Uldin",
+			"importance": 32,
 			"office": "Q12097",
 			"from": "390",
 			"to": "410"
@@ -684,6 +768,7 @@
 			"wd": "Q497688",
 			"name": "Asin",
 			"wiki": "Asin_of_Paekche",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "392",
 			"to": "405"
@@ -692,6 +777,7 @@
 			"wd": "Q497705",
 			"name": "Jeonji",
 			"wiki": "Jeonji_of_Baekje",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "405",
 			"to": "420"
@@ -700,6 +786,7 @@
 			"wd": "Q52995",
 			"name": "Gunderic",
 			"wiki": "Gunderic",
+			"importance": 33,
 			"office": "Q12097",
 			"from": "407",
 			"to": "428"
@@ -708,6 +795,7 @@
 			"wd": "Q11617135",
 			"name": "Gangaraja",
 			"wiki": "Gangaraja",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "413",
 			"to": "415"
@@ -715,6 +803,7 @@
 		{
 			"wd": "Q12445348",
 			"name": "Manorathavarman",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "415",
 			"to": "416~d"
@@ -723,6 +812,7 @@
 			"wd": "Q11617136",
 			"name": "Manorathavarman",
 			"wiki": "Manorathavarman",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "415~d",
 			"to": "420"
@@ -731,6 +821,7 @@
 			"wd": "Q1062980",
 			"name": "Fan Yang Mai I",
 			"wiki": "Phạm_Dương_Mại_I",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "420",
 			"to": "421"
@@ -739,6 +830,7 @@
 			"wd": "Q497730",
 			"name": "Guisin",
 			"wiki": "Guisin_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "420",
 			"to": "427"
@@ -747,6 +839,7 @@
 			"wd": "Q1062937",
 			"name": "Fan Yang Mai II",
 			"wiki": "Phạm_Dương_Mại_II",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "421",
 			"to": "446"
@@ -755,6 +848,7 @@
 			"wd": "Q497755",
 			"name": "Biyu",
 			"wiki": "Biyu_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "427",
 			"to": "455"
@@ -762,6 +856,7 @@
 		{
 			"wd": "Q8007638",
 			"name": "Devanika",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "446",
 			"to": "480"
@@ -770,6 +865,7 @@
 			"wd": "Q497775",
 			"name": "Gaero",
 			"wiki": "Gaero_of_Baekje",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "455",
 			"to": "475"
@@ -778,6 +874,7 @@
 			"wd": "Q889858",
 			"name": "Godomar",
 			"wiki": "Godomar_I",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "473"
 		},
@@ -785,6 +882,7 @@
 			"wd": "Q497796",
 			"name": "Munju",
 			"wiki": "Munju_of_Baekje",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "475",
 			"to": "477"
@@ -793,6 +891,7 @@
 			"wd": "Q497821",
 			"name": "Samgeun",
 			"wiki": "Samgeun_of_Baekje",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "477",
 			"to": "479"
@@ -801,6 +900,7 @@
 			"wd": "Q16864004",
 			"name": "Dhu Shanatir",
 			"wiki": "Dhu_Shanatir",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "478",
 			"to": "490"
@@ -809,6 +909,7 @@
 			"wd": "Q497846",
 			"name": "Dongseong of Baekje",
 			"wiki": "Dongseong_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "479",
 			"to": "501"
@@ -816,6 +917,7 @@
 		{
 			"wd": "Q8007593",
 			"name": "Pham Dang Thang",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "480",
 			"to": "492"
@@ -823,6 +925,7 @@
 		{
 			"wd": "Q6140021",
 			"name": "Phạm Chư Nông",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "492",
 			"to": "498"
@@ -830,6 +933,7 @@
 		{
 			"wd": "Q6140634",
 			"name": "Phạm Văn Tẩn",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "498",
 			"to": "508"
@@ -838,6 +942,7 @@
 			"wd": "Q2086826",
 			"name": "Miliau",
 			"wiki": "Miliau",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "501",
 			"to": "531"
@@ -846,6 +951,7 @@
 			"wd": "Q497878",
 			"name": "Muryeong of Baekje",
 			"wiki": "Muryeong_of_Baekje",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "501",
 			"to": "523"
@@ -854,6 +960,7 @@
 			"wd": "Q491142",
 			"name": "Jijeung of Silla",
 			"wiki": "Jijeung_of_Silla",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "503",
 			"to": "514"
@@ -862,6 +969,7 @@
 			"wd": "Q8007578",
 			"name": "Devavarman",
 			"wiki": "Devavarman_(Champa)",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "508",
 			"to": "520"
@@ -870,6 +978,7 @@
 			"wd": "Q488390",
 			"name": "Beopheung of Silla",
 			"wiki": "Beopheung_of_Silla",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "514",
 			"to": "540"
@@ -877,6 +986,7 @@
 		{
 			"wd": "Q6140647",
 			"name": "Vijayavarman",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "520",
 			"to": "529"
@@ -885,6 +995,7 @@
 			"wd": "Q497911",
 			"name": "Seong",
 			"wiki": "Seong_of_Baekje",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "523",
 			"to": "554"
@@ -893,6 +1004,7 @@
 			"wd": "Q886997",
 			"name": "Godomar",
 			"wiki": "Godomar_II",
+			"importance": 27,
 			"office": "Q12097",
 			"from": "524",
 			"to": "534"
@@ -900,6 +1012,7 @@
 		{
 			"wd": "Q18244023",
 			"name": "Cormac mac Ailillo",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "527",
 			"to": "535"
@@ -908,6 +1021,7 @@
 			"wd": "Q643275",
 			"name": "Al-Harith ibn Jabalah",
 			"wiki": "Al-Harith_ibn_Jabalah",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "529",
 			"to": "569"
@@ -916,6 +1030,7 @@
 			"wd": "Q6140549",
 			"name": "Rudravarman I",
 			"wiki": "Rudravarman_I",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "529",
 			"to": "565"
@@ -923,6 +1038,7 @@
 		{
 			"wd": "Q18274637",
 			"name": "Coirpre macCormaic",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "535",
 			"to": "546"
@@ -931,6 +1047,7 @@
 			"wd": "Q488385",
 			"name": "Jinheung of Silla",
 			"wiki": "Jinheung_of_Silla",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "540",
 			"to": "576"
@@ -939,6 +1056,7 @@
 			"wd": "Q498134",
 			"name": "Wideok",
 			"wiki": "Wideok_of_Baekje",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "554",
 			"to": "598"
@@ -947,6 +1065,7 @@
 			"wd": "Q10806981",
 			"name": "Sambhuvarman",
 			"wiki": "Sambhuvarman",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "572",
 			"to": "629"
@@ -955,6 +1074,7 @@
 			"wd": "Q488216",
 			"name": "Jinji of Silla",
 			"wiki": "Jinji_of_Silla",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "576",
 			"to": "579"
@@ -963,6 +1083,7 @@
 			"wd": "Q485802",
 			"name": "Jinpyeong of Silla",
 			"wiki": "Jinpyeong_of_Silla",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "579",
 			"to": "632"
@@ -971,6 +1092,7 @@
 			"wd": "Q3405075",
 			"name": "Meurig ap Tewdrig",
 			"wiki": "Meurig_ap_Tewdrig",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "580",
 			"to": "590"
@@ -979,6 +1101,7 @@
 			"wd": "Q3405075",
 			"name": "Meurig ap Tewdrig",
 			"wiki": "Meurig_ap_Tewdrig",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "580",
 			"to": "615"
@@ -987,6 +1110,7 @@
 			"wd": "Q497959",
 			"name": "Hye",
 			"wiki": "Hye_of_Baekje",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "598",
 			"to": "599"
@@ -995,6 +1119,7 @@
 			"wd": "Q497983",
 			"name": "Beop",
 			"wiki": "Pŏp_of_Paekche",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "599",
 			"to": "600"
@@ -1003,6 +1128,7 @@
 			"wd": "Q498007",
 			"name": "Mu",
 			"wiki": "Mu_of_Baekje",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "600",
 			"to": "641"
@@ -1011,6 +1137,7 @@
 			"wd": "Q295168",
 			"name": "Samo",
 			"wiki": "Samo",
+			"importance": 43,
 			"office": "Q12097",
 			"from": "623",
 			"to": "658"
@@ -1019,6 +1146,7 @@
 			"wd": "Q8007606",
 			"name": "Kanharpadharma",
 			"wiki": "Kandarpadharma",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "629",
 			"to": "640"
@@ -1027,6 +1155,7 @@
 			"wd": "Q312621",
 			"name": "Rothari",
 			"wiki": "Rothari",
+			"importance": 33,
 			"office": "Q12097",
 			"from": "636",
 			"to": "652"
@@ -1035,6 +1164,7 @@
 			"wd": "Q8006937",
 			"name": "Prabhasadharma",
 			"wiki": "Prabhasadharma",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "640",
 			"to": "645"
@@ -1043,6 +1173,7 @@
 			"wd": "Q498030",
 			"name": "Uija",
 			"wiki": "Uija_of_Baekje",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "641",
 			"to": "660"
@@ -1050,6 +1181,7 @@
 		{
 			"wd": "Q10743155",
 			"name": "Bhadresvaravarman",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "645",
 			"to": "645"
@@ -1058,6 +1190,7 @@
 			"wd": "Q315269",
 			"name": "Rodoald",
 			"wiki": "Rodoald",
+			"importance": 29,
 			"office": "Q12097",
 			"from": "652",
 			"to": "653-03"
@@ -1066,6 +1199,7 @@
 			"wd": "Q11352012",
 			"name": "Vikrantavarman I",
 			"wiki": "Vikrantavarman_I",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "653",
 			"to": "686"
@@ -1074,6 +1208,7 @@
 			"wd": "Q494525",
 			"name": "Muyeol of Silla",
 			"wiki": "Muyeol_of_Silla",
+			"importance": 21,
 			"office": "Q12097",
 			"from": "654",
 			"to": "661"
@@ -1082,6 +1217,7 @@
 			"wd": "Q136360993",
 			"name": "Pú jiā yuè mó",
 			"wiki": "Pujiayuemo",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "656",
 			"to": "665"
@@ -1090,6 +1226,7 @@
 			"wd": "Q706581",
 			"name": "Buyeo Pung",
 			"wiki": "Buyeo_Pung",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "660",
 			"to": "663"
@@ -1104,6 +1241,7 @@
 			"wd": "Q485818",
 			"name": "Sinmun of Silla",
 			"wiki": "Sinmun_of_Silla",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "681",
 			"to": "691"
@@ -1112,6 +1250,7 @@
 			"wd": "Q486842",
 			"name": "Hyoso of Silla",
 			"wiki": "Hyoso_of_Silla",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "692",
 			"to": "702"
@@ -1127,6 +1266,7 @@
 			"wd": "Q484700",
 			"name": "Seongdeok of Silla",
 			"wiki": "Seongdeok_of_Silla",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "702",
 			"to": "737"
@@ -1135,6 +1275,7 @@
 			"wd": "Q4697064",
 			"name": "Ailill Corrach mac Flainn",
 			"wiki": "Ailill_Corrach_mac_Flainn",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "714",
 			"to": "741"
@@ -1143,6 +1284,7 @@
 			"wd": "Q485847",
 			"name": "Hyoseong of Silla",
 			"wiki": "Hyoseong_of_Silla",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "737",
 			"to": "742"
@@ -1151,6 +1293,7 @@
 			"wd": "Q5457064",
 			"name": "Flaithnia mac Flainn",
 			"wiki": "Flaithnia_mac_Flainn",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "741",
 			"to": "755"
@@ -1159,6 +1302,7 @@
 			"wd": "Q485815",
 			"name": "Gyeongdeok of Silla",
 			"wiki": "Gyeongdeok_of_Silla",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "742",
 			"to": "765"
@@ -1166,6 +1310,7 @@
 		{
 			"wd": "Q12450363",
 			"name": "Rudravarman II",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "749",
 			"to": "749"
@@ -1174,6 +1319,7 @@
 			"wd": "Q5121144",
 			"name": "Cináed mac Flainn",
 			"wiki": "Cináed_mac_Flainn",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "757",
 			"to": "770"
@@ -1189,6 +1335,7 @@
 			"wd": "Q12428142",
 			"name": "Prithindravarman",
 			"wiki": "Prithindravarman",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "757",
 			"to": "774"
@@ -1197,6 +1344,7 @@
 			"wd": "Q496772",
 			"name": "Hyegong of Silla",
 			"wiki": "Hyegong_of_Silla",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "765",
 			"to": "780"
@@ -1205,6 +1353,7 @@
 			"wd": "Q12415690",
 			"name": "Satyavarman",
 			"wiki": "Satyavarman",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "774",
 			"to": "786"
@@ -1213,6 +1362,7 @@
 			"wd": "Q484914",
 			"name": "King Seondeok of Silla",
 			"wiki": "King_Seondeok_of_Silla",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "780",
 			"to": "785"
@@ -1221,6 +1371,7 @@
 			"wd": "Q485591",
 			"name": "Wonseong of Silla",
 			"wiki": "Wonseong_of_Silla",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "785",
 			"to": "798"
@@ -1229,6 +1380,7 @@
 			"wd": "Q10925625",
 			"name": "Indravarman I (Champa)",
 			"wiki": "Indravarman_I_(Champa)",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "786",
 			"to": "801"
@@ -1237,6 +1389,7 @@
 			"wd": "Q488358",
 			"name": "Soseong of Silla",
 			"wiki": "Soseong_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "798",
 			"to": "800"
@@ -1245,6 +1398,7 @@
 			"wd": "Q485632",
 			"name": "Aejang of Silla",
 			"wiki": "Aejang_of_Silla",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "800",
 			"to": "809"
@@ -1259,6 +1413,7 @@
 			"wd": "Q12415691",
 			"name": "Harivarman I",
 			"wiki": "Harivarman_I",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "801",
 			"to": "820"
@@ -1267,6 +1422,7 @@
 			"wd": "Q488141",
 			"name": "Heondeok of Silla",
 			"wiki": "Heondeok_of_Silla",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "809",
 			"to": "826"
@@ -1275,6 +1431,7 @@
 			"wd": "Q11126310",
 			"name": "Vikrantavarman III",
 			"wiki": "Vikrantavarman_III",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "820",
 			"to": "854"
@@ -1283,6 +1440,7 @@
 			"wd": "Q488397",
 			"name": "Heungdeok of Silla",
 			"wiki": "Heungdeok_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "826",
 			"to": "836"
@@ -1291,6 +1449,7 @@
 			"wd": "Q488155",
 			"name": "Huigang of Silla",
 			"wiki": "Huigang_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "836",
 			"to": "838"
@@ -1299,6 +1458,7 @@
 			"wd": "Q488408",
 			"name": "Minae of Silla",
 			"wiki": "Minae_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "838",
 			"to": "839"
@@ -1307,6 +1467,7 @@
 			"wd": "Q488185",
 			"name": "Munseong of Silla",
 			"wiki": "Munseong_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "839",
 			"to": "857"
@@ -1315,6 +1476,7 @@
 			"wd": "Q488209",
 			"name": "Sinmu of Silla",
 			"wiki": "Sinmu_of_Silla",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "839",
 			"to": "839"
@@ -1323,6 +1485,7 @@
 			"wd": "Q488241",
 			"name": "Heonan of Silla",
 			"wiki": "Heonan_of_Silla",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "857",
 			"to": "861"
@@ -1331,6 +1494,7 @@
 			"wd": "Q18357839",
 			"name": "Bhagadatta",
 			"wiki": "Bhagadatta_(of_Chanasa)",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "859",
 			"to": "1000~c"
@@ -1339,6 +1503,7 @@
 			"wd": "Q488179",
 			"name": "Gyeongmun of Silla",
 			"wiki": "Gyeongmun_of_Silla",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "861",
 			"to": "875"
@@ -1347,6 +1512,7 @@
 			"wd": "Q6506279",
 			"name": "Depal Khortsen",
 			"wiki": "Depal_Khortsen",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "870",
 			"to": "900"
@@ -1355,6 +1521,7 @@
 			"wd": "Q484891",
 			"name": "Heongang of Silla",
 			"wiki": "Heongang_of_Silla",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "875",
 			"to": "886"
@@ -1363,6 +1530,7 @@
 			"wd": "Q1976183",
 			"name": "Bagrat I of Abkhazia",
 			"wiki": "Bagrat_I_of_Abkhazia",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "882",
 			"to": "894"
@@ -1371,6 +1539,7 @@
 			"wd": "Q485645",
 			"name": "Jeonggang of Silla",
 			"wiki": "Jeonggang_of_Silla",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "886",
 			"to": "887"
@@ -1378,6 +1547,7 @@
 		{
 			"wd": "Q136380825",
 			"name": "Sai Nam Peung",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "892",
 			"to": "922"
@@ -1386,6 +1556,7 @@
 			"wd": "Q2994980",
 			"name": "Constantine III of Abkhazia",
 			"wiki": "Constantine_III_of_Abkhazia",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "894",
 			"to": "923"
@@ -1394,6 +1565,7 @@
 			"wd": "Q485601",
 			"name": "Hyogong of Silla",
 			"wiki": "Hyogong_of_Silla",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "897",
 			"to": "912"
@@ -1402,6 +1574,7 @@
 			"wd": "Q12428256",
 			"name": "Jaisingha Verman",
 			"wiki": "Jaya_Simhavarman_I",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "898",
 			"to": "908"
@@ -1410,6 +1583,7 @@
 			"wd": "Q187114",
 			"name": "Edward the Elder",
 			"wiki": "Edward_the_Elder",
+			"importance": 60,
 			"office": "Q12097",
 			"from": "899-10-30",
 			"to": "924-07-22"
@@ -1418,6 +1592,7 @@
 			"wd": "Q136361059",
 			"name": "Adītaraj",
 			"wiki": "Adītaraj",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "900~c",
 			"to": "859"
@@ -1426,6 +1601,7 @@
 			"wd": "Q1071598",
 			"name": "Ma Yin",
 			"wiki": "Ma_Yin",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "907",
 			"to": "930"
@@ -1433,6 +1609,7 @@
 		{
 			"wd": "Q12443435",
 			"name": "Bhadravarman III",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "908",
 			"to": "916"
@@ -1440,6 +1617,7 @@
 		{
 			"wd": "Q3965705",
 			"name": "Saktivarman",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "908",
 			"to": "908"
@@ -1448,6 +1626,7 @@
 			"wd": "Q485609",
 			"name": "Sindeok of Silla",
 			"wiki": "Sindeok_of_Silla",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "912",
 			"to": "917"
@@ -1455,6 +1634,7 @@
 		{
 			"wd": "Q18526693",
 			"name": "Cadell ab Arthfael",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "916",
 			"to": "942"
@@ -1462,6 +1642,7 @@
 		{
 			"wd": "Q10925622",
 			"name": "Indravarman III",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "916",
 			"to": "960"
@@ -1470,6 +1651,7 @@
 			"wd": "Q485798",
 			"name": "Gyeongmyeong of Silla",
 			"wiki": "Gyeongmyeong_of_Silla",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "917",
 			"to": "924"
@@ -1485,6 +1667,7 @@
 			"wd": "Q338249",
 			"name": "David II of Iberia",
 			"wiki": "David_II_of_Iberia",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "923",
 			"to": "937"
@@ -1493,6 +1676,7 @@
 			"wd": "Q3102908",
 			"name": "George II of Abkhazia",
 			"wiki": "George_II_of_Abkhazia",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "923",
 			"to": "957"
@@ -1501,6 +1685,7 @@
 			"wd": "Q485832",
 			"name": "Gyeongae of Silla",
 			"wiki": "Gyeongae_of_Silla",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "924",
 			"to": "927"
@@ -1509,6 +1694,7 @@
 			"wd": "Q272322",
 			"name": "Ælfweard of Wessex",
 			"wiki": "Ælfweard_of_Wessex",
+			"importance": 45,
 			"office": "Q12097",
 			"from": "924-07-22",
 			"to": "924-08-07"
@@ -1517,6 +1703,7 @@
 			"wd": "Q485578",
 			"name": "Gyeongsun of Silla",
 			"wiki": "Gyeongsun_of_Silla",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "927",
 			"to": "935"
@@ -1525,6 +1712,7 @@
 			"wd": "Q706776",
 			"name": "Singeom",
 			"wiki": "Kyŏn_Sin'gŏm",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "935",
 			"to": "936"
@@ -1554,6 +1742,7 @@
 			"wd": "Q16908175",
 			"name": "Ma Xiyin",
 			"wiki": "Ma_Xiyin",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "951",
 			"to": "951"
@@ -1562,6 +1751,7 @@
 			"wd": "Q3271064",
 			"name": "Leon III of Abkhazia",
 			"wiki": "Leon_III_of_Abkhazia",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "957",
 			"to": "967"
@@ -1577,6 +1767,7 @@
 			"wd": "Q2879190",
 			"name": "Bagrat II of Iberia",
 			"wiki": "Bagrat_II_of_Iberia",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "958",
 			"to": "994"
@@ -1584,6 +1775,7 @@
 		{
 			"wd": "Q11310098",
 			"name": "Jaya Indravarman I",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "960",
 			"to": "972"
@@ -1592,6 +1784,7 @@
 			"wd": "Q17501186",
 			"name": "Paramesvaravarman I",
 			"wiki": "Paramesvaravarman_I_(Champa)",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "965",
 			"to": "982"
@@ -1600,6 +1793,7 @@
 			"wd": "Q3044493",
 			"name": "Demetrius III of Abkhazia",
 			"wiki": "Demetrius_III_of_Abkhazia",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "967",
 			"to": "975"
@@ -1608,6 +1802,7 @@
 			"wd": "Q2497475",
 			"name": "Lha Lama Yeshe O",
 			"wiki": "Yeshe-Ö",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "967",
 			"to": "975"
@@ -1616,6 +1811,7 @@
 			"wd": "Q2092484",
 			"name": "Theodosius III of Abkhazia",
 			"wiki": "Theodosius_III_of_Abkhazia",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "975",
 			"to": "978"
@@ -1623,6 +1819,7 @@
 		{
 			"wd": "Q3798369",
 			"name": "Indravarman IV",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "982",
 			"to": "983"
@@ -1631,6 +1828,7 @@
 			"wd": "Q10897887",
 			"name": "Lưu Kế Tông",
 			"wiki": "Lưu_Kế_Tông",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "983",
 			"to": "988"
@@ -1646,6 +1844,7 @@
 			"wd": "Q12428138",
 			"name": "Harivarman II",
 			"wiki": "Harivarman_II",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "989",
 			"to": "997"
@@ -1654,6 +1853,7 @@
 			"wd": "Q717904",
 			"name": "Li Jiqian",
 			"wiki": "Li_Jiqian",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "990",
 			"to": "1004"
@@ -1661,6 +1861,7 @@
 		{
 			"wd": "Q12448208",
 			"name": "Vijaya",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "998",
 			"to": "1007"
@@ -1683,6 +1884,7 @@
 			"wd": "Q5620983",
 			"name": "Harivarman III",
 			"wiki": "Harivarman_III",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1010",
 			"to": "1018"
@@ -1690,6 +1892,7 @@
 		{
 			"wd": "Q12452657",
 			"name": "Paramesvaravarman II",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1018",
 			"to": "1030"
@@ -1705,6 +1908,7 @@
 			"wd": "Q12443436",
 			"name": "Vikrantavarman IV",
 			"wiki": "Vikrantavarman_IV",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1030",
 			"to": "1040"
@@ -1713,6 +1917,7 @@
 			"wd": "Q12415693",
 			"name": "Jaya Sinhavarman II",
 			"wiki": "Jaya_Simhavarman_II",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1040",
 			"to": "1044"
@@ -1721,6 +1926,7 @@
 			"wd": "Q11144498",
 			"name": "Jaya Paramesvaravarman I",
 			"wiki": "Jaya_Paramesvaravarman_I",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1044",
 			"to": "1060"
@@ -1728,6 +1934,7 @@
 		{
 			"wd": "Q16119207",
 			"name": "Muḥammad ibn Idrīs",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1046",
 			"to": "1053"
@@ -1735,6 +1942,7 @@
 		{
 			"wd": "Q12422894",
 			"name": "Bhadravarman III",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1060",
 			"to": "1061"
@@ -1743,6 +1951,7 @@
 			"wd": "Q10748725",
 			"name": "Jaya Rudravarman III",
 			"wiki": "Rudravarman_III",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1061",
 			"to": "1074"
@@ -1751,6 +1960,7 @@
 			"wd": "Q136458309",
 			"name": "Surindraraja",
 			"wiki": "Surindraraja",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1062",
 			"to": "1100"
@@ -1758,6 +1968,7 @@
 		{
 			"wd": "Q16119624",
 			"name": "Yahya Al Mansur",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1068",
 			"to": "1072"
@@ -1766,6 +1977,7 @@
 			"wd": "Q12450364",
 			"name": "Harivarman IV",
 			"wiki": "Harivarman_IV",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1074",
 			"to": "1080"
@@ -1774,6 +1986,7 @@
 			"wd": "Q12428134",
 			"name": "Jaya Indravarman II",
 			"wiki": "Jaya_Indravarman_II",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1080",
 			"to": "1081"
@@ -1782,6 +1995,7 @@
 			"wd": "Q12418019",
 			"name": "Paramabhodisatva",
 			"wiki": "Paramabhodhisatva",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1081",
 			"to": "1086"
@@ -1797,6 +2011,7 @@
 			"wd": "Q12428134",
 			"name": "Jaya Indravarman II",
 			"wiki": "Jaya_Indravarman_II",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1086",
 			"to": "1113"
@@ -1812,6 +2027,7 @@
 			"wd": "Q19663251",
 			"name": "Jayasimha Siddharaja",
 			"wiki": "Jayasimha_Siddharaja",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "1092",
 			"to": "1142"
@@ -1833,6 +2049,7 @@
 		{
 			"wd": "Q136380825",
 			"name": "Sai Nam Peung",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1111",
 			"to": "1165"
@@ -1841,6 +2058,7 @@
 			"wd": "Q12452612",
 			"name": "Harivarman V",
 			"wiki": "Harivarman_V",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1113",
 			"to": "1139"
@@ -1856,6 +2074,7 @@
 			"wd": "Q12428136",
 			"name": "Jaya Indravarman III",
 			"wiki": "Jaya_Indravarman_III",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "1139",
 			"to": "1145"
@@ -1863,6 +2082,7 @@
 		{
 			"wd": "Q12452614",
 			"name": "Harideva",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1145",
 			"to": "1149"
@@ -1871,6 +2091,7 @@
 			"wd": "Q12415692",
 			"name": "Jaya Harivarman I",
 			"wiki": "Jaya_Harivarman_I",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1147",
 			"to": "1160"
@@ -1885,6 +2106,7 @@
 		{
 			"wd": "Q111655309",
 			"name": "Donnchad mac Domnaill Ua Máel Sechlainn",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1155",
 			"to": "1160"
@@ -1893,6 +2115,7 @@
 			"wd": "Q315076",
 			"name": "Sancho III of Castile",
 			"wiki": "Sancho_III_of_Castile",
+			"importance": 41,
 			"office": "Q12097",
 			"from": "1157-08-28",
 			"to": "1158-09-07"
@@ -1900,6 +2123,7 @@
 		{
 			"wd": "Q12428137",
 			"name": "Jaya Harivarman II",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1160",
 			"to": "1167"
@@ -1907,6 +2131,7 @@
 		{
 			"wd": "Q17501189",
 			"name": "Q17501189",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1160",
 			"to": "1167"
@@ -1922,6 +2147,7 @@
 			"wd": "Q16481478",
 			"name": "Jaya Indravarman IV",
 			"wiki": "Po_Klong_Garai",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1167",
 			"to": "1190"
@@ -1943,6 +2169,7 @@
 		{
 			"wd": "Q12450362",
 			"name": "Q12450362",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1190",
 			"to": "1191"
@@ -1951,6 +2178,7 @@
 			"wd": "Q12443443",
 			"name": "Vidyanandana",
 			"wiki": "Vidyanandana",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1190",
 			"to": "1203"
@@ -1958,6 +2186,7 @@
 		{
 			"wd": "Q12428135",
 			"name": "Q12428135",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1191",
 			"to": "1192"
@@ -1965,6 +2194,7 @@
 		{
 			"wd": "Q25680193",
 			"name": "Ong Thon Bati Kram",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1203",
 			"to": "1220"
@@ -1980,6 +2210,7 @@
 			"wd": "Q3036847",
 			"name": "Donnchadh Cairbreach Ó Briain",
 			"wiki": "Donnchadh_Cairbreach_Ó_Briain",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1208",
 			"to": "1242"
@@ -1988,6 +2219,7 @@
 			"wd": "Q24445",
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
+			"importance": 31,
 			"office": "Q12097",
 			"from": "1217",
 			"to": "1228"
@@ -1996,6 +2228,7 @@
 			"wd": "Q6167408",
 			"name": "Jaya Paramesvaravarman II",
 			"wiki": "Jaya_Paramesvaravarman_II",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1220",
 			"to": "1254"
@@ -2004,6 +2237,7 @@
 			"wd": "Q1570421",
 			"name": "Chandrabhanu",
 			"wiki": "Chandrabhanu",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1230",
 			"to": "1263"
@@ -2012,6 +2246,7 @@
 			"wd": "Q3129686",
 			"name": "Uzana of Pagan",
 			"wiki": "Uzana_of_Pagan",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1251-05",
 			"to": "1256-05-08"
@@ -2019,6 +2254,7 @@
 		{
 			"wd": "Q11125562",
 			"name": "Duan Xingzhi",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1251",
 			"to": "1253"
@@ -2034,6 +2270,7 @@
 			"wd": "Q12428133",
 			"name": "Jaya Indravarman VI",
 			"wiki": "Jaya_Indravarman_VI",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1254",
 			"to": "1265"
@@ -2041,6 +2278,7 @@
 		{
 			"wd": "Q5494110",
 			"name": "Carómaco",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1256",
 			"to": "1276"
@@ -2049,6 +2287,7 @@
 			"wd": "Q6027030",
 			"name": "Indravarman V",
 			"wiki": "Indravarman_V",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "1257",
 			"to": "1285"
@@ -2057,6 +2296,7 @@
 			"wd": "Q912257",
 			"name": "Eiso",
 			"wiki": "Eiso_(king)",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "1260",
 			"to": "1299"
@@ -2065,6 +2305,7 @@
 			"wd": "Q290786",
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
+			"importance": 32,
 			"office": "Q12097",
 			"from": "1276",
 			"to": "1282"
@@ -2073,6 +2314,7 @@
 			"wd": "Q290786",
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
+			"importance": 32,
 			"office": "Q12097",
 			"from": "1282",
 			"to": "1316"
@@ -2081,6 +2323,7 @@
 			"wd": "Q1058230",
 			"name": "Jaya Simhavarman III",
 			"wiki": "Jaya_Simhavarman_III",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1285",
 			"to": "1307"
@@ -2103,6 +2346,7 @@
 			"wd": "Q5088756",
 			"name": "Jaya Sinhavarman IV",
 			"wiki": "Chế_Chí",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1307",
 			"to": "1312"
@@ -2110,6 +2354,7 @@
 		{
 			"wd": "Q136325398",
 			"name": "Baramaraja",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1310",
 			"to": "1344"
@@ -2118,6 +2363,7 @@
 			"wd": "Q5088771",
 			"name": "Jaya Simhavarman V",
 			"wiki": "Jaya_Sinhavarman_V",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1312",
 			"to": "1318"
@@ -2126,6 +2372,7 @@
 			"wd": "Q1054329",
 			"name": "Tamagusuku",
 			"wiki": "Tamagusuku",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1314",
 			"to": "1336"
@@ -2134,6 +2381,7 @@
 			"wd": "Q5088748",
 			"name": "Jaya Ananda",
 			"wiki": "Jaya_Ananda",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1318",
 			"to": "1342"
@@ -2142,6 +2390,7 @@
 			"wd": "Q1934470",
 			"name": "Seii",
 			"wiki": "Seii_(king)",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1337",
 			"to": "1354"
@@ -2150,6 +2399,7 @@
 			"wd": "Q6137719",
 			"name": "Maha Sawa",
 			"wiki": "Maha_Sawa",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "1342",
 			"to": "1360"
@@ -2158,6 +2408,7 @@
 			"wd": "Q718191",
 			"name": "Uthong",
 			"wiki": "Uthong",
+			"importance": 27,
 			"office": "Q12097",
 			"from": "1344",
 			"to": "1369"
@@ -2166,6 +2417,7 @@
 			"wd": "Q1140124",
 			"name": "Satto",
 			"wiki": "Satto",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1355",
 			"to": "1397"
@@ -2174,6 +2426,7 @@
 			"wd": "Q1923816",
 			"name": "Po Binasuor",
 			"wiki": "Po_Binasuor",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1360",
 			"to": "1390"
@@ -2182,6 +2435,7 @@
 			"wd": "Q613372",
 			"name": "Ramesuan",
 			"wiki": "Ramesuan_(king_of_Ayutthaya)",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1369",
 			"to": "1388"
@@ -2190,6 +2444,7 @@
 			"wd": "Q5414711",
 			"name": "Gongma Drakpa Gyaltsen",
 			"wiki": "Gongma_Drakpa_Gyaltsen",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1385",
 			"to": "1432"
@@ -2198,6 +2453,7 @@
 			"wd": "Q6137489",
 			"name": "Simhavarman VI",
 			"wiki": "Jaya_Simhavarman_VI",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1390",
 			"to": "1400"
@@ -2206,6 +2462,7 @@
 			"wd": "Q1060226",
 			"name": "Bunei",
 			"wiki": "Bunei",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1398",
 			"to": "1406"
@@ -2214,6 +2471,7 @@
 			"wd": "Q6138147",
 			"name": "Indravarman VI",
 			"wiki": "Indravarman_VI",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1400",
 			"to": "1441"
@@ -2222,6 +2480,7 @@
 			"wd": "Q1060294",
 			"name": "Shō Shishō",
 			"wiki": "Shishō",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "1407",
 			"to": "1421"
@@ -2230,6 +2489,7 @@
 			"wd": "Q1372130",
 			"name": "Shō Hashi",
 			"wiki": "Shō_Hashi",
+			"importance": 22,
 			"office": "Q12097",
 			"from": "1422",
 			"to": "1429"
@@ -2238,6 +2498,7 @@
 			"wd": "Q6167707",
 			"name": "Jayayakshya Malla",
 			"wiki": "Jayayakshya_Malla",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1428",
 			"to": "1482"
@@ -2245,6 +2506,7 @@
 		{
 			"wd": "Q11078488",
 			"name": "Maha Kali",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1441",
 			"to": "1442"
@@ -2253,6 +2515,7 @@
 			"wd": "Q11078491",
 			"name": "Maija Vijaya",
 			"wiki": "Maha_Vijaya",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1442",
 			"to": "1446"
@@ -2260,6 +2523,7 @@
 		{
 			"wd": "Q11078488",
 			"name": "Maha Kali",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1446",
 			"to": "1449"
@@ -2267,6 +2531,7 @@
 		{
 			"wd": "Q11078490",
 			"name": "Maha Kaya",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1449",
 			"to": "1458"
@@ -2274,6 +2539,7 @@
 		{
 			"wd": "Q5370407",
 			"name": "Maha Saya",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1458",
 			"to": "1460"
@@ -2282,6 +2548,7 @@
 			"wd": "Q1053873",
 			"name": "Maha Sajan",
 			"wiki": "Maha_Sajan",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "1460",
 			"to": "1471"
@@ -2289,6 +2556,7 @@
 		{
 			"wd": "Q11078486",
 			"name": "Maha Sajai",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1471",
 			"to": "1474"
@@ -2296,6 +2564,7 @@
 		{
 			"wd": "Q12452675",
 			"name": "Jayavarman Mafoungnan",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1474",
 			"to": "1478"
@@ -2304,6 +2573,7 @@
 			"wd": "Q634867",
 			"name": "Alexander I of Kakheti",
 			"wiki": "Alexander_I_of_Kakheti",
+			"importance": 16,
 			"office": "Q12097",
 			"from": "1476",
 			"to": "1511"
@@ -2312,6 +2582,7 @@
 			"wd": "Q2663461",
 			"name": "Constantine II of Georgia",
 			"wiki": "Constantine_II_of_Georgia",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1490",
 			"to": "1505"
@@ -2320,6 +2591,7 @@
 			"wd": "Q2467170",
 			"name": "George II of Kakheti",
 			"wiki": "George_II_of_Kakheti",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "1511",
 			"to": "1513"
@@ -2328,6 +2600,7 @@
 			"wd": "Q925104",
 			"name": "Levan of Kakheti",
 			"wiki": "Levan_of_Kakheti",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "1520",
 			"to": "1574"
@@ -2336,6 +2609,7 @@
 			"wd": "Q2654807",
 			"name": "George IX of Kartli",
 			"wiki": "George_IX",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1526",
 			"to": "1534"
@@ -2344,6 +2618,7 @@
 			"wd": "Q3524796",
 			"name": "Thohanbwa",
 			"wiki": "Thohanbwa",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1527-03-24",
 			"to": "1542-05-11"
@@ -2351,6 +2626,7 @@
 		{
 			"wd": "Q5714622",
 			"name": "Ayapin",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1531",
 			"to": "1539"
@@ -2359,6 +2635,7 @@
 			"wd": "Q2702861",
 			"name": "Luarsab I of Kartli",
 			"wiki": "Luarsab_I",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "1534",
 			"to": "1556"
@@ -2367,6 +2644,7 @@
 			"wd": "Q3138800",
 			"name": "Hkonmaing",
 			"wiki": "Hkonmaing",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1542-06",
 			"to": "1545-09"
@@ -2375,6 +2653,7 @@
 			"wd": "Q635661",
 			"name": "Mobye Narapati",
 			"wiki": "Mobye_Narapati",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1545-09",
 			"to": "1551-11"
@@ -2383,6 +2662,7 @@
 			"wd": "Q3485504",
 			"name": "Sithu Kyawhtin",
 			"wiki": "Sithu_Kyawhtin",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1551-11",
 			"to": "1555-02-01"
@@ -2391,6 +2671,7 @@
 			"wd": "Q2654876",
 			"name": "Simon I of Kartli",
 			"wiki": "Simon_I_of_Kartli",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1556",
 			"to": "1569"
@@ -2399,6 +2680,7 @@
 			"wd": "Q2265546",
 			"name": "David XI of Kartli",
 			"wiki": "David_XI",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1569",
 			"to": "1578"
@@ -2407,6 +2689,7 @@
 			"wd": "Q2382227",
 			"name": "Alexander II of Kakheti",
 			"wiki": "Alexander_II_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1574",
 			"to": "1602"
@@ -2415,6 +2698,7 @@
 			"wd": "Q2912328",
 			"name": "Tsewang Namgyal",
 			"wiki": "Tsewang_Namgyal_I",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1575",
 			"to": "1595"
@@ -2423,6 +2707,7 @@
 			"wd": "Q2654876",
 			"name": "Simon I of Kartli",
 			"wiki": "Simon_I_of_Kartli",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1579",
 			"to": "1599"
@@ -2431,6 +2716,7 @@
 			"wd": "Q5518017",
 			"name": "Karma Thutob Namgyal",
 			"wiki": "Karma_Thutob_Namgyal",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1586",
 			"to": "1610"
@@ -2439,6 +2725,7 @@
 			"wd": "Q3039577",
 			"name": "George X of Kartli",
 			"wiki": "George_X",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "1600",
 			"to": "1605"
@@ -2447,6 +2734,7 @@
 			"wd": "Q2382227",
 			"name": "Alexander II of Kakheti",
 			"wiki": "Alexander_II_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1602",
 			"to": "1605"
@@ -2455,6 +2743,7 @@
 			"wd": "Q2618482",
 			"name": "David I of Kakheti",
 			"wiki": "David_I_of_Kakheti",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1602",
 			"to": "1602"
@@ -2463,6 +2752,7 @@
 			"wd": "Q2618194",
 			"name": "Constantine I of Kakheti",
 			"wiki": "Constantine_I_of_Kakheti",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1605",
 			"to": "1605"
@@ -2471,6 +2761,7 @@
 			"wd": "Q950796",
 			"name": "Luarsab II of Kartli",
 			"wiki": "Luarsab_II",
+			"importance": 17,
 			"office": "Q12097",
 			"from": "1605",
 			"to": "1615"
@@ -2479,6 +2770,7 @@
 			"wd": "Q2660123",
 			"name": "Teimuraz I of Kakheti",
 			"wiki": "Teimuraz_I",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1605",
 			"to": "1614"
@@ -2487,6 +2779,7 @@
 			"wd": "Q3177716",
 			"name": "Jesse of Kakheti",
 			"wiki": "Jesse_of_Kakheti",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1614",
 			"to": "1615"
@@ -2495,6 +2788,7 @@
 			"wd": "Q2879224",
 			"name": "Bagrat VII of Kartli",
 			"wiki": "Bagrat_VII",
+			"importance": 13,
 			"office": "Q12097",
 			"from": "1615",
 			"to": "1619"
@@ -2503,6 +2797,7 @@
 			"wd": "Q2660123",
 			"name": "Teimuraz I of Kakheti",
 			"wiki": "Teimuraz_I",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1615",
 			"to": "1616"
@@ -2511,6 +2806,7 @@
 			"wd": "Q2103397",
 			"name": "Simon II of Kartli",
 			"wiki": "Simon_II_of_Kartli",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1619",
 			"to": "1629"
@@ -2519,6 +2815,7 @@
 			"wd": "Q30919960",
 			"name": "Po Klaong Mah Nai",
 			"wiki": "Po_Klong_M'hnai",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1622",
 			"to": "1627"
@@ -2527,6 +2824,7 @@
 			"wd": "Q2660123",
 			"name": "Teimuraz I of Kakheti",
 			"wiki": "Teimuraz_I",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1623",
 			"to": "1633"
@@ -2535,6 +2833,7 @@
 			"wd": "Q59155457",
 			"name": "Po Rome",
 			"wiki": "Po_Rome",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "1627",
 			"to": "1651"
@@ -2543,6 +2842,7 @@
 			"wd": "Q2660123",
 			"name": "Teimuraz I of Kakheti",
 			"wiki": "Teimuraz_I",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1629",
 			"to": "1633"
@@ -2551,6 +2851,7 @@
 			"wd": "Q2660123",
 			"name": "Teimuraz I of Kakheti",
 			"wiki": "Teimuraz_I",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1636",
 			"to": "1648"
@@ -2559,6 +2860,7 @@
 			"wd": "Q59155494",
 			"name": "Po Nraup",
 			"wiki": "Po_Nraup",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1651",
 			"to": "1653"
@@ -2567,6 +2869,7 @@
 			"wd": "Q127043502",
 			"name": "Po Saktiraydapaghoh",
 			"wiki": "Po_Saktiraydapaghoh",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1654",
 			"to": "1657"
@@ -2575,6 +2878,7 @@
 			"wd": "Q464461",
 			"name": "Dayan Otschir Khan",
 			"wiki": "Dayan_Khan_(Khoshut)",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1655",
 			"to": "1668"
@@ -2583,6 +2887,7 @@
 			"wd": "Q127061117",
 			"name": "Po Jatamah",
 			"wiki": "Po_Jatamah",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1657",
 			"to": "1659"
@@ -2591,6 +2896,7 @@
 			"wd": "Q49079858",
 			"name": "Po Saut",
 			"wiki": "Po_Saut",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1659",
 			"to": "1692"
@@ -2599,6 +2905,7 @@
 			"wd": "Q2568260",
 			"name": "Archil II",
 			"wiki": "Archil_II",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "1664",
 			"to": "1675"
@@ -2607,6 +2914,7 @@
 			"wd": "Q510978",
 			"name": "Gonchig Dalai Khan",
 			"wiki": "Tenzin_Dalai_Khan",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1668",
 			"to": "1697"
@@ -2615,6 +2923,7 @@
 			"wd": "Q567868",
 			"name": "Heraclius I of Kakheti",
 			"wiki": "Heraclius_I_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1675",
 			"to": "1676"
@@ -2623,6 +2932,7 @@
 			"wd": "Q2992314",
 			"name": "George XI of Kartli",
 			"wiki": "George_XI",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1676",
 			"to": "1688"
@@ -2631,6 +2941,7 @@
 			"wd": "Q567868",
 			"name": "Heraclius I of Kakheti",
 			"wiki": "Heraclius_I_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1688",
 			"to": "1692"
@@ -2639,6 +2950,7 @@
 			"wd": "Q567868",
 			"name": "Heraclius I of Kakheti",
 			"wiki": "Heraclius_I_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1688",
 			"to": "1703"
@@ -2647,6 +2959,7 @@
 			"wd": "Q2992314",
 			"name": "George XI of Kartli",
 			"wiki": "George_XI",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1692",
 			"to": "1695"
@@ -2655,6 +2968,7 @@
 			"wd": "Q12453744",
 			"name": "Po Saktiray Daputih",
 			"wiki": "Po_Saktiraydapatih",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1694",
 			"to": "1727"
@@ -2663,6 +2977,7 @@
 			"wd": "Q567868",
 			"name": "Heraclius I of Kakheti",
 			"wiki": "Heraclius_I_of_Kakheti",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1695",
 			"to": "1703"
@@ -2671,6 +2986,7 @@
 			"wd": "Q30049859",
 			"name": "Swarup Singh of Gingee",
 			"wiki": "Swarup_Singh_of_Gingee",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1700",
 			"to": "1713"
@@ -2679,6 +2995,7 @@
 			"wd": "Q2183009",
 			"name": "Tenzin Wangchuk Khan",
 			"wiki": "Tenzin_Wangchuk_Khan",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1701",
 			"to": "1703"
@@ -2687,6 +3004,7 @@
 			"wd": "Q2618229",
 			"name": "David II of Kakheti",
 			"wiki": "David_II_of_Kakheti",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "1703",
 			"to": "1722"
@@ -2695,6 +3013,7 @@
 			"wd": "Q2992314",
 			"name": "George XI of Kartli",
 			"wiki": "George_XI",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1703",
 			"to": "1709"
@@ -2703,6 +3022,7 @@
 			"wd": "Q461226",
 			"name": "Setthathirath II",
 			"wiki": "Setthathirath_II",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "1707",
 			"to": "1730"
@@ -2711,6 +3031,7 @@
 			"wd": "Q2702817",
 			"name": "Kaikhosro of Kartli",
 			"wiki": "Kaikhosro_of_Kartli",
+			"importance": 14,
 			"office": "Q12097",
 			"from": "1709",
 			"to": "1711"
@@ -2719,6 +3040,7 @@
 			"wd": "Q2350147",
 			"name": "Levan of Kartli",
 			"wiki": "Prince_Levan_of_Kartli",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1709",
 			"to": "1709"
@@ -2727,6 +3049,7 @@
 			"wd": "Q878819",
 			"name": "Vakhtang VI of Kartli",
 			"wiki": "Vakhtang_VI",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "1711",
 			"to": "1714"
@@ -2735,6 +3058,7 @@
 			"wd": "Q12984569",
 			"name": "Desingh",
 			"wiki": "Desingh",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1713",
 			"to": "1714"
@@ -2743,6 +3067,7 @@
 			"wd": "Q2297926",
 			"name": "Nokasad",
 			"wiki": "Nokasad",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1713",
 			"to": "1738"
@@ -2751,6 +3076,7 @@
 			"wd": "Q63548",
 			"name": "Jesse of Kartli",
 			"wiki": "Jesse_of_Kartli",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1714",
 			"to": "1716"
@@ -2759,6 +3085,7 @@
 			"wd": "Q878819",
 			"name": "Vakhtang VI of Kartli",
 			"wiki": "Vakhtang_VI",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "1719",
 			"to": "1723"
@@ -2767,6 +3094,7 @@
 			"wd": "Q2503089",
 			"name": "Constantine II of Kakheti",
 			"wiki": "Constantine_II_of_Kakheti",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "1722",
 			"to": "1732"
@@ -2775,6 +3103,7 @@
 			"wd": "Q2503089",
 			"name": "Constantine II of Kakheti",
 			"wiki": "Constantine_II_of_Kakheti",
+			"importance": 12,
 			"office": "Q12097",
 			"from": "1723",
 			"to": "1723"
@@ -2783,6 +3112,7 @@
 			"wd": "Q63548",
 			"name": "Jesse of Kartli",
 			"wiki": "Jesse_of_Kartli",
+			"importance": 15,
 			"office": "Q12097",
 			"from": "1724",
 			"to": "1727"
@@ -2791,6 +3121,7 @@
 			"wd": "Q889059",
 			"name": "Ong Long",
 			"wiki": "Ong_Long",
+			"importance": 10,
 			"office": "Q12097",
 			"from": "1730",
 			"to": "1767"
@@ -2799,6 +3130,7 @@
 			"wd": "Q1993853",
 			"name": "Teimuraz II of Kakheti",
 			"wiki": "Teimuraz_II",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "1732",
 			"to": "1736"
@@ -2807,6 +3139,7 @@
 			"wd": "Q2864812",
 			"name": "Abdullah Beg of Kartli",
 			"wiki": "Abdullah_Beg_of_Kartli",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1736",
 			"to": "1737"
@@ -2815,6 +3148,7 @@
 			"wd": "Q2228481",
 			"name": "Sayakumane",
 			"wiki": "Sayakumane",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1738",
 			"to": "1791"
@@ -2823,6 +3157,7 @@
 			"wd": "Q1993853",
 			"name": "Teimuraz II of Kakheti",
 			"wiki": "Teimuraz_II",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "1738",
 			"to": "1744"
@@ -2831,6 +3166,7 @@
 			"wd": "Q6743912",
 			"name": "Malko",
 			"wiki": "Malko",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1740",
 			"to": "1760"
@@ -2839,6 +3175,7 @@
 			"wd": "Q64825420",
 			"name": "Ana II of Matamba",
 			"wiki": "Ana_II_of_Matamba",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1741",
 			"to": "1756"
@@ -2847,6 +3184,7 @@
 			"wd": "Q1993853",
 			"name": "Teimuraz II of Kakheti",
 			"wiki": "Teimuraz_II",
+			"importance": 25,
 			"office": "Q12097",
 			"from": "1744",
 			"to": "1762"
@@ -2855,6 +3193,7 @@
 			"wd": "Q379624",
 			"name": "Heraclius II of Georgia",
 			"wiki": "Heraclius_II_of_Georgia",
+			"importance": 37,
 			"office": "Q12097",
 			"from": "1762-01-08",
 			"to": "1798-01-11"
@@ -2863,6 +3202,7 @@
 			"wd": "Q177142",
 			"name": "Bunsan",
 			"wiki": "Ong_Boun",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1767",
 			"to": "1781"
@@ -2871,6 +3211,7 @@
 			"wd": "Q889302",
 			"name": "Nanthesan",
 			"wiki": "Nanthasen",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1781",
 			"to": "1795"
@@ -2879,6 +3220,7 @@
 			"wd": "Q38325",
 			"name": "Inthavong",
 			"wiki": "Inthavong",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1795",
 			"to": "1805"
@@ -2887,6 +3229,7 @@
 			"wd": "Q320807",
 			"name": "Ntare IV Rutaganzwa Rugamba",
 			"wiki": "Ntare_II_of_Burundi",
+			"importance": 9,
 			"office": "Q12097",
 			"from": "1795",
 			"to": "1850"
@@ -2895,6 +3238,7 @@
 			"wd": "Q560843",
 			"name": "Anouvong",
 			"wiki": "Anouvong",
+			"importance": 18,
 			"office": "Q12097",
 			"from": "1805",
 			"to": "1828"
@@ -2903,6 +3247,7 @@
 			"wd": "Q1532888",
 			"name": "Manoi",
 			"wiki": "Manoi",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1813",
 			"to": "1820"
@@ -2911,6 +3256,7 @@
 			"wd": "Q346835",
 			"name": "Sahle Selassie",
 			"wiki": "Sahle_Selassie",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1816",
 			"to": "1847"
@@ -2919,6 +3265,7 @@
 			"wd": "Q27695",
 			"name": "Shaka Zulu",
 			"wiki": "Shaka",
+			"importance": 100,
 			"office": "Q12097",
 			"from": "1816",
 			"to": "1828"
@@ -2927,6 +3274,7 @@
 			"wd": "Q380341",
 			"name": "Kamehameha II",
 			"wiki": "Kamehameha_II",
+			"importance": 36,
 			"office": "Q12097",
 			"from": "1819",
 			"to": "1824"
@@ -2935,6 +3283,7 @@
 			"wd": "Q1418284",
 			"name": "Huy of Champasak",
 			"wiki": "Huy_of_Champasak",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1826",
 			"to": "1840"
@@ -2943,6 +3292,7 @@
 			"wd": "Q1249008",
 			"name": "Mzilikazi",
 			"wiki": "Mzilikazi",
+			"importance": 20,
 			"office": "Q12097",
 			"from": "1840"
 		},
@@ -2950,6 +3300,7 @@
 			"wd": "Q16886033",
 			"name": "Tapoa II",
 			"wiki": "Tapoa_II",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1840-09-30",
 			"to": "1860-07"
@@ -2958,6 +3309,7 @@
 			"wd": "Q1965291",
 			"name": "Nark of Champasak",
 			"wiki": "Nark_of_Champasak",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1841",
 			"to": "1851"
@@ -2966,6 +3318,7 @@
 			"wd": "Q49689",
 			"name": "Haile Melekot",
 			"wiki": "Haile_Melekot",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1847-10-12",
 			"to": "1855-11-09"
@@ -2974,6 +3327,7 @@
 			"wd": "Q570158",
 			"name": "Boua",
 			"wiki": "Boua",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1851",
 			"to": "1852"
@@ -2982,6 +3336,7 @@
 			"wd": "Q431156",
 			"name": "Mwezi IV Gisabo of Burundi",
 			"wiki": "Mwezi_IV_of_Burundi",
+			"importance": 8,
 			"office": "Q12097",
 			"from": "1852",
 			"to": "1908-08-28"
@@ -2990,6 +3345,7 @@
 			"wd": "Q473076",
 			"name": "Kham Nai",
 			"wiki": "Kham_Nhai",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1856",
 			"to": "1858"
@@ -2998,6 +3354,7 @@
 			"wd": "Q4663636",
 			"name": "Abba Gomol",
 			"wiki": "Abba_Gomol",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1862",
 			"to": "1878"
@@ -3006,6 +3363,7 @@
 			"wd": "Q1740509",
 			"name": "Kham Souk of Champasak",
 			"wiki": "Kham_Souk_of_Champasak",
+			"importance": 6,
 			"office": "Q12097",
 			"from": "1863",
 			"to": "1899"
@@ -3014,6 +3372,7 @@
 			"wd": "Q1726961",
 			"name": "Alfa Molo",
 			"wiki": "Alfa_Molo",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1869",
 			"to": "1881"
@@ -3022,6 +3381,7 @@
 			"wd": "Q163080",
 			"name": "Kalākaua",
 			"wiki": "Kalākaua",
+			"importance": 43,
 			"office": "Q12097",
 			"from": "1874-02-12",
 			"to": "1891-01-20"
@@ -3030,6 +3390,7 @@
 			"wd": "Q2820220",
 			"name": "Abba Jifar II",
 			"wiki": "Abba_Jifar_II",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1878",
 			"to": "1932"
@@ -3038,6 +3399,7 @@
 			"wd": "Q3326217",
 			"name": "Moussa Molo",
 			"wiki": "Mussa_Moloh",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1881",
 			"to": "1931"
@@ -3046,6 +3408,7 @@
 			"wd": "Q888215",
 			"name": "Dinuzulu kaCetshwayo",
 			"wiki": "Dinuzulu_KaCetshwayo",
+			"importance": 19,
 			"office": "Q12097",
 			"from": "1884-05-20",
 			"to": "1913-10-18"
@@ -3054,6 +3417,7 @@
 			"wd": "Q6987757",
 			"name": "Nehale Mpingana",
 			"wiki": "Nehale_lyaMpingana",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1884-09-26",
 			"to": "1908-04-14"
@@ -3062,6 +3426,7 @@
 			"wd": "Q1491593",
 			"name": "Gaki Sherocho",
 			"wiki": "Gaki_Sherocho",
+			"importance": 4,
 			"office": "Q12097",
 			"from": "1890-04-06",
 			"to": "1897-09-10"
@@ -3070,6 +3435,7 @@
 			"wd": "Q1004893",
 			"name": "Ratsadanay",
 			"wiki": "Ratsadanay",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "1900",
 			"to": "1945"
@@ -3078,6 +3444,7 @@
 			"wd": "Q2750604",
 			"name": "Solomon kaDinuzulu",
 			"wiki": "Solomon_kaDinuzulu",
+			"importance": 11,
 			"office": "Q12097",
 			"from": "1913",
 			"to": "1933"
@@ -3086,6 +3453,7 @@
 			"wd": "Q4663642",
 			"name": "Abba Jofir",
 			"wiki": "Abba_Jofir",
+			"importance": 2,
 			"office": "Q12097",
 			"from": "1930",
 			"to": "1932"
@@ -3094,6 +3462,7 @@
 			"wd": "Q176731",
 			"name": "Boris Skossyreff",
 			"wiki": "Boris_Skossyreff",
+			"importance": 31,
 			"office": "Q12097",
 			"from": "1934-07-07",
 			"to": "1934-07-21"
@@ -3102,6 +3471,7 @@
 			"wd": "Q2641994",
 			"name": "Alexandre Douala Manga Bell",
 			"wiki": "Alexandre_Douala_Manga_Bell",
+			"importance": 5,
 			"office": "Q12097",
 			"from": "1952",
 			"to": "1962"
@@ -3110,6 +3480,7 @@
 			"wd": "Q160318",
 			"name": "Norodom Sihanouk",
 			"wiki": "Norodom_Sihanouk",
+			"importance": 91,
 			"office": "Q12097",
 			"from": "1960-06-20",
 			"to": "1970-03-18"
@@ -3118,6 +3489,7 @@
 			"wd": "Q70138432",
 			"name": "Nana Yaa Nyamaa II",
 			"wiki": "Nana_Yaa_Nyamaa_II",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1972",
 			"to": "2019-09-13"
@@ -3137,6 +3509,7 @@
 		{
 			"wd": "Q24939571",
 			"name": "Q24939571",
+			"importance": 1,
 			"office": "Q12097",
 			"from": "1987-08-05"
 		},
@@ -3144,6 +3517,7 @@
 			"wd": "Q3023410",
 			"name": "Denys Tremblay",
 			"wiki": "Denys_Tremblay",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "1997-06-24",
 			"to": "2000-01-14"
@@ -3152,6 +3526,7 @@
 			"wd": "Q979216",
 			"name": "Visesio Moeliku",
 			"wiki": "Visesio_Moeliku",
+			"importance": 7,
 			"office": "Q12097",
 			"from": "2004-03-10",
 			"to": "2009-08"
@@ -3160,6 +3535,7 @@
 			"wd": "Q7209741",
 			"name": "Polikalepo Kolivai",
 			"wiki": "Polikalepo_Kolivai",
+			"importance": 3,
 			"office": "Q12097",
 			"from": "2010-07-24",
 			"to": "2014-10-05"
@@ -3174,34 +3550,40 @@
 			"wd": "Q1283038",
 			"name": "'Amr III ibn al-Mundhir",
 			"wiki": "Amr_ibn_Hind",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q16144169",
 			"name": "Aama",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q305836",
 			"name": "Abba-El I",
 			"wiki": "Abba-El_I",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q30556",
 			"name": "Abbad II al-Mu'tadid",
 			"wiki": "Abbad_II_al-Mu'tadid",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q13050652",
 			"name": "Abbas I of Lori",
 			"wiki": "Abbas_I_of_Lori",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2353940",
 			"name": "Abdashtart II",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
@@ -3213,119 +3595,140 @@
 			"wd": "Q321433",
 			"name": "Abdi-Riša",
 			"wiki": "Abdi-Riša",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q308231",
 			"name": "Abdissares",
 			"wiki": "Abdissares",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q110097008",
 			"name": "Abdulai Abukari",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q336879",
 			"name": "Aben Humeya",
 			"wiki": "Aben_Humeya",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4667883",
 			"name": "Abiodun",
 			"wiki": "Abiodun_(Oyo_ruler)",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2562036",
 			"name": "Abradatas",
 			"wiki": "Abradatas",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12177617",
 			"name": "Abrahah Dhu'l-Manar",
 			"wiki": "Abrahah_Dhu'l-Manar",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q205372",
 			"name": "Absalom",
 			"wiki": "Absalom",
+			"importance": 55,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q305795",
 			"name": "Abu al-Qasim Muhammad ibn Abbad",
 			"wiki": "Abu_al-Qasim_Muhammad_ibn_Abbad",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q21683985",
 			"name": "Adeyeye Enitan Ogunwusi",
 			"wiki": "Adeyeye_Enitan_Ogunwusi",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q15781890",
 			"name": "Aeatus",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q235250",
 			"name": "Æthelflæd",
 			"wiki": "Æthelflæd",
+			"importance": 41,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q20395544",
 			"name": "Afriqis ibn Dhi al-Manar",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q25422328",
 			"name": "Aguibou",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18692361",
 			"name": "aḥmd ẖān bn ibrāhīm",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q405146",
 			"name": "Ailill mac Máta",
 			"wiki": "Ailill_mac_Máta",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140309691",
 			"name": "Aistomodius",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q379242",
 			"name": "Ajatasatru",
 			"wiki": "Ajatashatru",
+			"importance": 43,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q16008321",
 			"name": "Akenzua II",
 			"wiki": "Akenzua_II",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q11904627",
 			"name": "Al-Hàrith ibn Amr al-Kindí",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q299578",
 			"name": "Al-Mu'tamid ibn Abbad",
 			"wiki": "Al-Mu'tamid_ibn_Abbad",
+			"importance": 29,
 			"office": "Q12097"
 		},
 		{
@@ -3336,75 +3739,88 @@
 		{
 			"wd": "Q2829439",
 			"name": "Ala al-Din Mudjahid Shah",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q575219",
 			"name": "Alaksandu",
 			"wiki": "Alaksandu",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5662144",
 			"name": "Alamanno",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q647999",
 			"name": "Alba Silvius",
 			"wiki": "Alba_Silvius",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q20692",
 			"name": "Aldgisl",
 			"wiki": "Aldgisl",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2832345",
 			"name": "Aldroen",
 			"wiki": "Aldroen",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q60843",
 			"name": "Alexander I of Scotland",
 			"wiki": "Alexander_I_of_Scotland",
+			"importance": 46,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q297547",
 			"name": "Alexander I of Serbia",
 			"wiki": "Alexander_I_of_Serbia",
+			"importance": 50,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2838737",
 			"name": "Allucius",
 			"wiki": "Alucio",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q250731",
 			"name": "Álmos, Duke of Nitra",
 			"wiki": "Prince_Álmos",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q449951",
 			"name": "Alxion",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12847",
 			"name": "Ambiorix",
 			"wiki": "Ambiorix",
+			"importance": 42,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2714162",
 			"name": "Amroth",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
@@ -3416,23 +3832,27 @@
 			"wd": "Q889656",
 			"name": "Amulius",
 			"wiki": "Amulius",
+			"importance": 29,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q11905404",
 			"name": "Amusic",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1172040",
 			"name": "Amyntor",
 			"wiki": "Amyntor_(son_of_Ormenus)",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q325026",
 			"name": "Anacharsis",
 			"wiki": "Anacharsis",
+			"importance": 54,
 			"office": "Q12097"
 		},
 		{
@@ -3444,71 +3864,83 @@
 			"wd": "Q456935",
 			"name": "Andragoras",
 			"wiki": "Andragoras_(Seleucid_satrap)",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2846855",
 			"name": "Andriamanelo",
 			"wiki": "Andriamanelo",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2543149",
 			"name": "Antedios",
 			"wiki": "Antedios",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q427171",
 			"name": "Antiphates",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3557798",
 			"name": "Aplahanda",
 			"wiki": "Aplahanda",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q346463",
 			"name": "Archelaus of Cappadocia",
 			"wiki": "Archelaus_of_Cappadocia",
+			"importance": 27,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1143326",
 			"name": "Ardys I",
 			"wiki": "Ardys_I",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q643164",
 			"name": "Aretas I",
 			"wiki": "Aretas_I",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q547879",
 			"name": "Ariamnes of Cappadocia",
 			"wiki": "Ariaramnes_of_Cappadocia",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q318445",
 			"name": "Ariarathes I of Cappadocia",
 			"wiki": "Ariarathes_I_of_Cappadocia",
+			"importance": 30,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q380371",
 			"name": "Ariobarzanes I of Cappadocia",
 			"wiki": "Ariobarzanes_I_of_Cappadocia",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2861294",
 			"name": "Ariogaisus",
 			"wiki": "Ariogaesus",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
@@ -3520,41 +3952,48 @@
 			"wd": "Q666202",
 			"name": "Aristobulus of Chalcis",
 			"wiki": "Aristobulus_of_Chalcis",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q666991",
 			"name": "Ariston of Paionia",
 			"wiki": "Ariston_of_Paionia",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q961019",
 			"name": "Arkon",
 			"wiki": "Arkon",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q350827",
 			"name": "Arnuwanda I",
 			"wiki": "Arnuwanda_I",
+			"importance": 30,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4796344",
 			"name": "Arsames II",
 			"wiki": "Arsames_II",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q345134",
 			"name": "Artabanus II",
 			"wiki": "Artabanus_II_of_Parthia",
+			"importance": 39,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3624245",
 			"name": "Arthwys ap Mor",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
@@ -3566,12 +4005,14 @@
 			"wd": "Q468298",
 			"name": "Asaf Jah VII of Hyderabad",
 			"wiki": "Mir_Osman_Ali_Khan",
+			"importance": 37,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q271527",
 			"name": "Astyages",
 			"wiki": "Astyages",
+			"importance": 54,
 			"office": "Q12097"
 		},
 		{
@@ -3583,59 +4024,69 @@
 			"wd": "Q754977",
 			"name": "Ateas",
 			"wiki": "Ateas",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q920750",
 			"name": "Attaces",
 			"wiki": "Attaces",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q312431",
 			"name": "Attalus II Philadelphus",
 			"wiki": "Attalus_II_Philadelphus",
+			"importance": 37,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q11907179",
 			"name": "Attarisiya",
 			"wiki": "Attarsiya",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q758300",
 			"name": "Atys",
 			"wiki": "Atys_(King_of_Alba_Longa)",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q10389270",
 			"name": "Avantivardhana",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q782871",
 			"name": "Aventinus of Alba Longa",
 			"wiki": "Aventinus_of_Alba_Longa",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q789621",
 			"name": "Aweida",
 			"wiki": "Aweida",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q16866695",
 			"name": "Aya-ramu",
 			"wiki": "Aya-ramu",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q793613",
 			"name": "Azatiwada",
 			"wiki": "Azatiwada",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
@@ -3647,98 +4098,115 @@
 			"wd": "Q533847",
 			"name": "Badu Bonsu II",
 			"wiki": "Badu_Bonsu_II",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q106232482",
 			"name": "Bagamira",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q107524876",
 			"name": "Baghdeo Singh",
 			"wiki": "Baghdeo_Singh",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1411953",
 			"name": "Balak",
 			"wiki": "Balak",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18646112",
 			"name": "Bárid",
 			"wiki": "Bárid_mac_Ímair",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q809224",
 			"name": "Bartatua",
 			"wiki": "Bartatua",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q268562",
 			"name": "Basina of Thuringia",
 			"wiki": "Basina_of_Thuringia",
+			"importance": 25,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4890957",
 			"name": "Bera",
 			"wiki": "Bera_(king)",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q660277",
 			"name": "Bertachar",
 			"wiki": "Bertachar",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4905762",
 			"name": "Big Giant Head",
 			"wiki": "Big_Giant_Head",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q48890423",
 			"name": "Bigelis",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q106079868",
 			"name": "Birsha",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q532749",
 			"name": "Bisinus",
 			"wiki": "Bisinus",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q635781",
 			"name": "Blastaar",
 			"wiki": "Blastaar",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2719814",
 			"name": "Bran Mak Morn",
 			"wiki": "Bran_Mak_Morn",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12084572",
 			"name": "Brancus",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3386687",
 			"name": "Budic I of Brittany",
 			"wiki": "Budic_I_of_Brittany",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
@@ -3754,177 +4222,208 @@
 		{
 			"wd": "Q18243039",
 			"name": "Cairpre Daim Argat",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1031761",
 			"name": "Camulogene",
 			"wiki": "Camulogene",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q653264",
 			"name": "Capetus",
 			"wiki": "Capetus_Silvius",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1035224",
 			"name": "Capys",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q335073",
 			"name": "Caratacus",
 			"wiki": "Caratacus",
+			"importance": 31,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q635589",
 			"name": "Catamantaloedes",
 			"wiki": "Catamantaloedes",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5053371",
 			"name": "Cathussach mac Ailello",
 			"wiki": "Cathussach_mac_Ailello",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q97159685",
 			"name": "Ceidiaw mab Arthwys",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1150443",
 			"name": "Céphas Bansah",
 			"wiki": "Céphas_Bansah",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2606192",
 			"name": "Ceretic of Elmet",
 			"wiki": "Ceretic_of_Elmet",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q19959176",
 			"name": "Chariomerus",
 			"wiki": "Chariomerus",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1059582",
 			"name": "Charles Mumbere",
 			"wiki": "Charles_Mumbere",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12885987",
 			"name": "Charops",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2961883",
 			"name": "Che Liji",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5097609",
 			"name": "Chilarai",
 			"wiki": "Chilarai",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q15794104",
 			"name": "Chlochilaicus",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888564",
 			"name": "Chnodomarius",
 			"wiki": "Chnodomarius",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888548",
 			"name": "Chrocus",
 			"wiki": "Chrocus",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q494056",
 			"name": "Chungmok",
 			"wiki": "Chungmok_of_Goryeo",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2979585",
 			"name": "Clopin Trouillefou",
 			"wiki": "Clopin_Trouillefou",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18243759",
 			"name": "Colgu mac Loite",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q552125",
 			"name": "Commius",
 			"wiki": "Commius",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q152256",
 			"name": "Conrad II",
 			"wiki": "Conrad_II,_Holy_Roman_Emperor",
+			"importance": 54,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q514591",
 			"name": "Constantine",
 			"wiki": "Constantine_(Briton)",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q11915607",
 			"name": "Corbis",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5184195",
 			"name": "Creoda of Wessex",
 			"wiki": "Creoda_of_Wessex",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q61620",
 			"name": "Cunigunde of Luxembourg",
 			"wiki": "Cunigunde_of_Luxembourg",
+			"importance": 37,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q437417",
 			"name": "Cunobeline",
 			"wiki": "Cunobelinus",
+			"importance": 25,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q297855",
 			"name": "Cyaxares",
 			"wiki": "Cyaxares",
+			"importance": 55,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q101417874",
 			"name": "Cynan ap Brochmael ab Ednyfed",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18238501",
 			"name": "Daimine Daim Argat",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
@@ -3941,74 +4440,87 @@
 			"wd": "Q16828811",
 			"name": "Damasithymus",
 			"wiki": "Damasithymus",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4154416",
 			"name": "Damqi-ilishu",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q603176",
 			"name": "Darius the Mede",
 			"wiki": "Darius_the_Mede",
+			"importance": 24,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1996692",
 			"name": "Dasharatha",
 			"wiki": "Dasharatha",
+			"importance": 32,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q708027",
 			"name": "Daudi Cwa II of Buganda",
 			"wiki": "Daudi_Cwa_II_of_Buganda",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q19819302",
 			"name": "Daunus",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q902517",
 			"name": "Daunus",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2265546",
 			"name": "David XI of Kartli",
 			"wiki": "David_XI",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q25497407",
 			"name": "Debir",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1183348",
 			"name": "Deiotarus",
 			"wiki": "Deiotarus",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q625756",
 			"name": "Demetrius of Montferrat",
 			"wiki": "Demetrius_of_Montferrat",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q738503",
 			"name": "Demetrius of Pharos",
 			"wiki": "Demetrius_of_Pharos",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3022154",
 			"name": "Demmán mac Cairell",
 			"wiki": "Demmán_mac_Cairell",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
@@ -4019,117 +4531,137 @@
 		{
 			"wd": "Q13572295",
 			"name": "Dharmadeva",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12481433",
 			"name": "Dharmayawarman",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q878766",
 			"name": "Dhu Nuwas",
 			"wiki": "Dhu_Nuwas",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4161906",
 			"name": "Dingiswayo",
 			"wiki": "Dingiswayo",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q685015",
 			"name": "Divico",
 			"wiki": "Divico",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3655881",
 			"name": "Donatus",
 			"wiki": "Donatus_(Huns)",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3036784",
 			"name": "Donnchad Ua Cerbaill",
 			"wiki": "Donnchad_Ua_Cerbaill",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3714016",
 			"name": "Donnus",
 			"wiki": "Donnus",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2066394",
 			"name": "Dormammu",
 			"wiki": "Dormammu",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3040470",
 			"name": "Duan Siping",
 			"wiki": "Duan_Siping",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1266164",
 			"name": "Dunmail",
 			"wiki": "Dunmail",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q507705",
 			"name": "Edelig Edeligion",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q582234",
 			"name": "Edmund Pevensie",
 			"wiki": "Edmund_Pevensie",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2076198",
 			"name": "Edwin ap Hywel",
 			"wiki": "Edwin_ap_Hywel",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2295986",
 			"name": "Eiludd Powys",
 			"wiki": "Eiludd_Powys",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q704892",
 			"name": "Enzio of Sardinia",
 			"wiki": "Enzo_of_Sardinia",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3056490",
 			"name": "Erich of Cornouaille",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5388669",
 			"name": "Erik Killmonger",
 			"wiki": "Erik_Killmonger",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q292317",
 			"name": "Eurydice II of Macedon",
 			"wiki": "Eurydice_II_of_Macedon",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q28059509",
 			"name": "Ewuare II",
 			"wiki": "Ewuare_II",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
@@ -4141,52 +4673,61 @@
 			"wd": "Q960701",
 			"name": "Fastida",
 			"wiki": "Fastida",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q437838",
 			"name": "Ferdinand I of Naples",
 			"wiki": "Ferdinand_I_of_Naples",
+			"importance": 43,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q312325",
 			"name": "Ferdinand I of the Two Sicilies",
 			"wiki": "Ferdinand_I_of_the_Two_Sicilies",
+			"importance": 52,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q711649",
 			"name": "Fergus of Galloway",
 			"wiki": "Fergus_of_Galloway",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q21587746",
 			"name": "Fernando Utimbo",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q152765",
 			"name": "Filipe de Brito e Nicote",
 			"wiki": "Filipe_de_Brito_e_Nicote",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1135676",
 			"name": "Finarfin",
 			"wiki": "Finarfin",
+			"importance": 27,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1637341",
 			"name": "Fingon",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1420120",
 			"name": "Fisher King",
 			"wiki": "Fisher_King",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
@@ -4198,6 +4739,7 @@
 			"wd": "Q4492783",
 			"name": "Fredebal",
 			"wiki": "Fredebal",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
@@ -4209,118 +4751,138 @@
 			"wd": "Q1270131",
 			"name": "Galba",
 			"wiki": "Galba_(Suessiones)",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q545044",
 			"name": "Ganon",
 			"wiki": "Ganon",
+			"importance": 22,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q85952121",
 			"name": "Garshasp",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1271157",
 			"name": "Géde Ollgothach",
 			"wiki": "Géde_Ollgothach",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q380555",
 			"name": "Gentius",
 			"wiki": "Gentius",
+			"importance": 29,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q702084",
 			"name": "Geumwa of Buyeo",
 			"wiki": "Geumwa_of_Buyeo",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5561917",
 			"name": "Gilla Ceallaigh Ua Cleirigh",
 			"wiki": "Gilla_Ceallaigh_Ua_Cleirigh",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887267",
 			"name": "Gille Brigte of Galloway",
 			"wiki": "Gille_Brigte_of_Galloway",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3106716",
 			"name": "Gindibu",
 			"wiki": "Gindibu",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q702079",
 			"name": "Go of Balhae",
 			"wiki": "Ko_of_Parhae",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q313064",
 			"name": "Godigisel",
 			"wiki": "Godigisel",
+			"importance": 33,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3115196",
 			"name": "Grandgousier",
 			"wiki": "Grandgousier",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q652071",
 			"name": "Grimlock",
 			"wiki": "Grimlock",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1333775",
 			"name": "Güshi Khan",
 			"wiki": "Güshi_Khan",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q889068",
 			"name": "Gyurme Namgyal",
 			"wiki": "Gyurme_Namgyal",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888537",
 			"name": "Hananchi",
 			"wiki": "Han'anchi",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888533",
 			"name": "Haniji",
 			"wiki": "Hanishi",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q203647",
 			"name": "Harald III of Norway",
 			"wiki": "Harald_Hardrada",
+			"importance": 61,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q25587863",
 			"name": "Haranath Ray Chowdhury",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q57327",
 			"name": "Hassanal Bolkiah I of Brunei",
 			"wiki": "Hassanal_Bolkiah",
+			"importance": 93,
 			"office": "Q12097"
 		},
 		{
@@ -4332,158 +4894,186 @@
 			"wd": "Q1279924",
 			"name": "Helü",
 			"wiki": "Helü_of_Wu",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q353458",
 			"name": "Henri Christophe",
 			"wiki": "Henri_Christophe",
+			"importance": 39,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q102140",
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
+			"importance": 85,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q11709131",
 			"name": "Henselt of Kaedwen",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18214896",
 			"name": "Hercules",
 			"wiki": "Hercules_(Disney_character)",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2732545",
 			"name": "Heremigarius",
 			"wiki": "Heremigar",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1610219",
 			"name": "Hermaeus",
 			"wiki": "Hermaeus",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887287",
 			"name": "Herman I, Count of Salm",
 			"wiki": "Hermann_of_Salm",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q660336",
 			"name": "Hermanafrid",
 			"wiki": "Hermanafrid",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q554603",
 			"name": "Herod of Chalcis",
 			"wiki": "Herod_of_Chalcis",
+			"importance": 22,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5750060",
 			"name": "Hezion",
 			"wiki": "Hezion",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q313675",
 			"name": "Hiero II of Syracuse",
 			"wiki": "Hiero_II_of_Syracuse",
+			"importance": 42,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3140095",
 			"name": "Hong Renfa",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q97841575",
 			"name": "Honoré Djomo Kamga",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q836878",
 			"name": "Horsa",
 			"wiki": "Horsa",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5907962",
 			"name": "Hoshang Shah",
 			"wiki": "Hoshang_Shah",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q434722",
 			"name": "Hupalupa",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3147384",
 			"name": "Ibal-pi-el II",
 			"wiki": "Ibal-pi-el_II",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888572",
 			"name": "Idanthyrsus",
 			"wiki": "Idanthyrsus",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q934754",
 			"name": "Idanthyrsus",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4199260",
 			"name": "Ilum-ma-ili",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3156264",
 			"name": "Ímar",
 			"wiki": "Ímar",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q604308",
 			"name": "Indibilis",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q683671",
 			"name": "Indutiomarus",
 			"wiki": "Indutiomarus",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2449280",
 			"name": "Ingwë",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1673993",
 			"name": "Iskallatu",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q64135309",
 			"name": "Itti-Ili-nibi",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3047056",
 			"name": "Izates bar Monobaz",
 			"wiki": "Izates_II",
+			"importance": 12,
 			"office": "Q12097",
 			"to": "55"
 		},
@@ -4491,80 +5081,94 @@
 			"wd": "Q2260478",
 			"name": "Jamyang Namgyal",
 			"wiki": "Jamyang_Namgyal",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12022785",
 			"name": "Jan Lipa",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1500207",
 			"name": "Janaka",
 			"wiki": "Janaka",
+			"importance": 26,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3172668",
 			"name": "Jean II du Kongo",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q494883",
 			"name": "Jima of Silla",
 			"wiki": "Jima_of_Silla",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q310421",
 			"name": "John I of Castile and Leon",
 			"wiki": "John_I_of_Castile",
+			"importance": 42,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q332704",
 			"name": "John of Brienne",
 			"wiki": "John_of_Brienne",
+			"importance": 40,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4202883",
 			"name": "Joseph",
 			"wiki": "Joseph_(Khazar)",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q889688",
 			"name": "Kabarega of Bunyoro",
 			"wiki": "Kabalega_of_Bunyoro",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q232871",
 			"name": "Kaʻahumanu",
 			"wiki": "Kaʻahumanu",
+			"importance": 41,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q42917250",
 			"name": "Kalu Bagale Thapa Chettri",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q20436242",
 			"name": "Katuunko",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3194384",
 			"name": "Kaya Magan Cissé",
 			"wiki": "Kaya_Magan_Cissé",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6382362",
 			"name": "Keaweikekahialiʻiokamoku",
 			"wiki": "Keaweʻīkekahialiʻiokamoku",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
@@ -4577,41 +5181,48 @@
 			"wd": "Q2072385",
 			"name": "Khalifa bin Hamad Al Thani",
 			"wiki": "Khalifa_bin_Hamad_Al_Thani",
+			"importance": 36,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3437001",
 			"name": "Khinialon",
 			"wiki": "Chinialon",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1740702",
 			"name": "Khun Lo",
 			"wiki": "Khun_Lo",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q23614964",
 			"name": "Khushnavaz",
 			"wiki": "Akhshunwar_(title)",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2846853",
 			"name": "King Andriamasinavalona",
 			"wiki": "Andriamasinavalona",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q45792",
 			"name": "King Arthur",
 			"wiki": "King_Arthur",
+			"importance": 109,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2179167",
 			"name": "King Bob-omb",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
@@ -4623,12 +5234,14 @@
 			"wd": "Q1055128",
 			"name": "King Ji of Zhou",
 			"wiki": "King_Ji_of_Zhou",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q795902",
 			"name": "King Jian of Chu",
 			"wiki": "King_Jian_of_Chu",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
@@ -4655,6 +5268,7 @@
 			"wd": "Q6412246",
 			"name": "King of Hearts",
 			"wiki": "King_of_Hearts_(Alice's_Adventures_in_Wonderland)",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
@@ -4696,36 +5310,42 @@
 			"wd": "Q6412133",
 			"name": "King Vishal",
 			"wiki": "Vishala",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q575375",
 			"name": "King Wuling of Zhao",
 			"wiki": "King_Wuling_of_Zhao",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887650",
 			"name": "King Xian of Zhou",
 			"wiki": "King_Xian_of_Zhou",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2650186",
 			"name": "King Xiang of Wei",
 			"wiki": "King_Xiang_of_Wei",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q198154",
 			"name": "King Zhuang of Chu",
 			"wiki": "King_Zhuang_of_Chu",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q715843",
 			"name": "Kitahimbwa of Bunyoro",
 			"wiki": "Kitahimbwa_of_Bunyoro",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
@@ -4737,35 +5357,41 @@
 			"wd": "Q6436081",
 			"name": "Krang",
 			"wiki": "Krang_(Marvel_Comics)",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q21707280",
 			"name": "Kukkunni",
 			"wiki": "Kukkunni",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1144153",
 			"name": "Kumar Bhaskara Varman",
 			"wiki": "Bhaskaravarman",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3104290",
 			"name": "Kupanta-Kurunta",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q23061806",
 			"name": "Kupantakurunta",
 			"wiki": "Kupanta-Kurunta",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q962290",
 			"name": "Kuzi-Teshub",
 			"wiki": "Kuzi-Teshub",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
@@ -4776,18 +5402,21 @@
 		{
 			"wd": "Q11931161",
 			"name": "Laodice",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q346588",
 			"name": "Lars Porsena",
 			"wiki": "Lars_Porsena",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q385810",
 			"name": "Lars Tolumnius",
 			"wiki": "Lars_Tolumnius",
+			"importance": 11,
 			"office": "Q12097",
 			"to": "-436"
 		},
@@ -4795,241 +5424,282 @@
 			"wd": "Q1542438",
 			"name": "Latinus Silvius",
 			"wiki": "Latinus_Silvius",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6497975",
 			"name": "Laufey",
 			"wiki": "Laufey_(character)",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6521531",
 			"name": "Lemuel",
 			"wiki": "Lemuel_(biblical_king)",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4258711",
 			"name": "Leodamas",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1585666",
 			"name": "Leodegrance",
 			"wiki": "King_Leodegrance",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q16863939",
 			"name": "Lhachen Palgyigon",
 			"wiki": "Lhachen_Palgyigon",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q953714",
 			"name": "Limhi",
 			"wiki": "Limhi",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q712382",
 			"name": "Liu Sheng",
 			"wiki": "Liu_Sheng,_Prince_of_Zhongshan",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1390927",
 			"name": "Lobengula",
 			"wiki": "Lobengula",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q32133",
 			"name": "Lysimachus",
 			"wiki": "Lysimachus",
+			"importance": 51,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3273656",
 			"name": "Maad a Sinig Kumba Ndoffene Famak Joof",
 			"wiki": "Kumba_Ndoffene_Famak_Joof",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1070404",
 			"name": "Madduwatta",
 			"wiki": "Madduwatta",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1150588",
 			"name": "Madius",
 			"wiki": "Madyes",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1752322",
 			"name": "Maedhros",
 			"wiki": "Maedhros",
+			"importance": 24,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q15972348",
 			"name": "Mael Ruanaidh na Paidre Ua hEidhin",
 			"wiki": "Mael_Ruanaidh_na_Paidre_Ua_hEidhin",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887905",
 			"name": "Mahmud Barzanji",
 			"wiki": "Mahmud_Barzanji",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6736596",
 			"name": "Maine mac Cearbhall",
 			"wiki": "Maine_mac_Cearbhall",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1091278",
 			"name": "Makoko de Mbé",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1272250",
 			"name": "Mal mac Rochride",
 			"wiki": "Mal_mac_Rochride",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6740779",
 			"name": "Malabo Löpèlo Mëlaka",
 			"wiki": "Malabo_Lopelo_Melaka",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q715547",
 			"name": "Mandubracius",
 			"wiki": "Mandubracius",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q61054",
 			"name": "Manishtushu",
 			"wiki": "Manishtushu",
+			"importance": 36,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q78507",
 			"name": "Manwë",
+			"importance": 30,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1896180",
 			"name": "Maria Mwengere",
 			"wiki": "Maria_Mwengere",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q165144",
 			"name": "Maroboduus",
 			"wiki": "Maroboduus",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q48773611",
 			"name": "Medrawd",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q219395",
 			"name": "Melchizedek",
 			"wiki": "Melchizedek",
+			"importance": 57,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3822345",
 			"name": "Menander II",
 			"wiki": "Menander_II",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2309585",
 			"name": "Mesh-ki-ang-gasher",
 			"wiki": "Meshkiangasher",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q350258",
 			"name": "Mesha",
 			"wiki": "Mesha",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3405075",
 			"name": "Meurig ap Tewdrig",
 			"wiki": "Meurig_ap_Tewdrig",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6826872",
 			"name": "Mhic Mac Comhaltan Ua Cleirigh",
 			"wiki": "Mhic_Mac_Comhaltan_Ua_Cleirigh",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q971449",
 			"name": "Mihailo I of Duklja",
 			"wiki": "Mihailo_I_of_Duklja",
+			"importance": 22,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2086826",
 			"name": "Miliau",
 			"wiki": "Miliau",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q318021",
 			"name": "Mithridates I of Pontus",
 			"wiki": "Mithridates_I_of_Pontus",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q350769",
 			"name": "Mithridates III of Pontus",
 			"wiki": "Mithridates_III_of_Pontus",
+			"importance": 26,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q317695",
 			"name": "Mithridates IV of Parthia",
 			"wiki": "Mithridates_IV_of_Parthia",
+			"importance": 36,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3327500",
 			"name": "Mohammed Shah I",
 			"wiki": "Mohammed_Shah_I",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2478988",
 			"name": "Mole Man",
 			"wiki": "Mole_Man",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2917262",
 			"name": "Monobaz II",
 			"wiki": "Monobaz_II",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q20101246",
 			"name": "Mòrzies",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
@@ -5042,93 +5712,109 @@
 			"wd": "Q494532",
 			"name": "Munmu of Silla",
 			"wiki": "Munmu_of_Silla",
+			"importance": 29,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q889311",
 			"name": "Muteesa I",
 			"wiki": "Muteesa_I_of_Buganda",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q886839",
 			"name": "Muwatalli I",
 			"wiki": "Muwatalli_I",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2519781",
 			"name": "Mynyddog Mwynfawr",
 			"wiki": "Mynyddog_Mwynfawr",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3319750",
 			"name": "N'Kantu, the Living Mummy",
 			"wiki": "N'Kantu,_the_Living_Mummy",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3334642",
 			"name": "Naaba Bilgo",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q116025879",
 			"name": "Namor",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q613067",
 			"name": "Namor",
 			"wiki": "Namor",
+			"importance": 25,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q297506",
 			"name": "Naram-Sin of Akkad",
 			"wiki": "Naram-Sin_of_Akkad",
+			"importance": 48,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3336164",
 			"name": "Naré Maghann Konaté",
 			"wiki": "Naré_Maghann_Konaté",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1677741",
 			"name": "Nasalsa",
 			"wiki": "Nasalsa",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1977073",
 			"name": "Nembulungo lyNgwedha",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7022661",
 			"name": "Ngubengcuka",
 			"wiki": "Ngubengcuka",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q283255",
 			"name": "Nicholas I of Montenegro",
 			"wiki": "Nicholas_I_of_Montenegro",
+			"importance": 50,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q315480",
 			"name": "Nicomedes IV of Bithynia",
 			"wiki": "Nicomedes_IV_of_Bithynia",
+			"importance": 33,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q461291",
 			"name": "Nofret II",
 			"wiki": "Nofret_II",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
@@ -5140,147 +5826,172 @@
 			"wd": "Q1139234",
 			"name": "Oberon",
 			"wiki": "Oberon",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q348583",
 			"name": "Odaenathus",
 			"wiki": "Odaenathus",
+			"importance": 38,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1319513",
 			"name": "Odin",
 			"wiki": "Odin_(Marvel_Comics)",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1260980",
 			"name": "Óengus mac Colmáin",
 			"wiki": "Óengus_mac_Colmáin",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1417254",
 			"name": "Offa of Angel",
 			"wiki": "Offa_of_Angel",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888304",
 			"name": "Ofusato",
 			"wiki": "Shōsatto",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q878675",
 			"name": "Og",
 			"wiki": "Og",
+			"importance": 26,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q975447",
 			"name": "Oileus",
 			"wiki": "Oileus",
+			"importance": 25,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q886786",
 			"name": "Orélie-Antoine de Tounens",
 			"wiki": "Orélie-Antoine_de_Tounens",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6053272",
 			"name": "Orontes",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1060257",
 			"name": "Ououso",
 			"wiki": "Ōōso",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2253832",
 			"name": "Pabo Post Prydain",
 			"wiki": "Pabo_Post_Prydain",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2045600",
 			"name": "Padi",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q10343753",
 			"name": "Palaka",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1269411",
 			"name": "Parthamaspates of Parthia",
 			"wiki": "Parthamaspates_of_Parthia",
+			"importance": 24,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q56274631",
 			"name": "Peroz III Kushanshah",
 			"wiki": "Peroz_(Kidarite)",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q211827",
 			"name": "Peter I of Serbia",
 			"wiki": "Peter_I_of_Serbia",
+			"importance": 53,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q320029",
 			"name": "Phraates I of Parthia",
 			"wiki": "Phraates_I",
+			"importance": 43,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q310978",
 			"name": "Phraates III of Parthia",
 			"wiki": "Phraates_III",
+			"importance": 39,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q320090",
 			"name": "Phriapatius of Parthia",
 			"wiki": "Priapatius",
+			"importance": 38,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3382546",
 			"name": "Picrochole",
 			"wiki": "Picrochole",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2361444",
 			"name": "Poppo",
 			"wiki": "Bubo,_Duke_of_the_Frisians",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q28935",
 			"name": "Poros",
 			"wiki": "Porus",
+			"importance": 51,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q10352362",
 			"name": "Pradyota",
 			"wiki": "Pradyota",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q378816",
 			"name": "Prasutagus",
 			"wiki": "Prasutagus",
+			"importance": 25,
 			"office": "Q12097",
 			"to": "60"
 		},
@@ -5288,24 +5999,28 @@
 			"wd": "Q321882",
 			"name": "Pribislav",
 			"wiki": "Pribislav-Henry",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q63679",
 			"name": "Prince Frederick Charles of Hesse",
 			"wiki": "Prince_Frederick_Charles_of_Hesse",
+			"importance": 39,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7244258",
 			"name": "Prince Thun",
 			"wiki": "Prince_Thun",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887384",
 			"name": "Procas",
 			"wiki": "Procas",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
@@ -5317,12 +6032,14 @@
 			"wd": "Q2076326",
 			"name": "Purūravas",
 			"wiki": "Pururavas",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4383449",
 			"name": "Puzur-Suen",
 			"wiki": "Puzur-Suen",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
@@ -5333,6 +6050,7 @@
 		{
 			"wd": "Q12100851",
 			"name": "Q12100851",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
@@ -5343,96 +6061,115 @@
 		{
 			"wd": "Q134988459",
 			"name": "Q134988459",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q136804129",
 			"name": "Q136804129",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q136868103",
 			"name": "Q136868103",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137394266",
 			"name": "Q137394266",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137487014",
 			"name": "Q137487014",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137533160",
 			"name": "Q137533160",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137533980",
 			"name": "Q137533980",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137533994",
 			"name": "Q137533994",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q137602421",
 			"name": "Q137602421",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140312616",
 			"name": "Q140312616",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140313134",
 			"name": "Q140313134",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140323491",
 			"name": "Q140323491",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140452097",
 			"name": "Q140452097",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q141568716",
 			"name": "Q141568716",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q141765204",
 			"name": "Q141765204",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q141778671",
 			"name": "Q141778671",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q18243801",
 			"name": "Q18243801",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q19547589",
 			"name": "Q19547589",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q22662299",
 			"name": "Q22662299",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
@@ -5468,53 +6205,62 @@
 		{
 			"wd": "Q8247920",
 			"name": "Q8247920",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2857830",
 			"name": "Rabadash",
 			"wiki": "Rabadash",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q314492",
 			"name": "Ragnar Lodbrok",
 			"wiki": "Ragnar_Lodbrok",
+			"importance": 59,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q13520213",
 			"name": "Ragnar Lothbrok",
 			"wiki": "Ragnar_Lothbrok_(Vikings)",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3420139",
 			"name": "Ratsimilaho",
 			"wiki": "Ratsimilaho",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3930891",
 			"name": "Red King",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q560751",
 			"name": "Redbad",
 			"wiki": "Radbod_of_Frisia",
+			"importance": 26,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2624915",
 			"name": "Redbad II",
 			"wiki": "Redbad_II",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2145877",
 			"name": "Respendial",
 			"wiki": "Respendial",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
@@ -5525,240 +6271,281 @@
 		{
 			"wd": "Q3929892",
 			"name": "Rhamnes",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7321270",
 			"name": "Rholes",
 			"wiki": "Rholes",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q42305",
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
+			"importance": 113,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1937309",
 			"name": "Richard the Pilgrim",
 			"wiki": "Richard_the_Pilgrim",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2989781",
 			"name": "Rilian",
 			"wiki": "Rilian",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q889073",
 			"name": "Rodulf",
 			"wiki": "Rodulf,_Herule_king",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1660081",
 			"name": "Ruaidrí Ua Conchobair",
 			"wiki": "Ruaidrí_Ua_Conchobair",
+			"importance": 21,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q592038",
 			"name": "Saint Judicael",
 			"wiki": "Saint_Judicael",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1236424",
 			"name": "Salvius",
 			"wiki": "Salvius_Tryphon",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q21587771",
 			"name": "Santiago Uganda",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q8082729",
 			"name": "Šatiya",
 			"wiki": "Šatiya",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7427801",
 			"name": "Savakanmaindan",
 			"wiki": "Savakanmaindan",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q120317",
 			"name": "Sceafa",
 			"wiki": "Sceafa",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1280599",
 			"name": "Scerdilaidas",
 			"wiki": "Scerdilaidas",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2665061",
 			"name": "Scopasis",
 			"wiki": "Scopasis",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q14475748",
 			"name": "Sechele I",
 			"wiki": "Sechele_I",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1359090",
 			"name": "Segestes",
 			"wiki": "Segestes",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q17592221",
 			"name": "Sekhukhune I",
 			"wiki": "Sekhukhune",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q681408",
 			"name": "Seru Epenisa Cakobau",
 			"wiki": "Seru_Epenisa_Cakobau",
+			"importance": 35,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1279735",
 			"name": "Sétna Innarraid",
 			"wiki": "Sétna_Innarraid",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2916046",
 			"name": "Shahryar",
 			"wiki": "Shahryār",
+			"importance": 15,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q5371298",
 			"name": "Shen Yang",
 			"wiki": "Shen_Yang_(Eighteen_Kingdoms)",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q83680",
 			"name": "Sher Shah Suri",
 			"wiki": "Sher_Shah_Suri",
+			"importance": 52,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3632946",
 			"name": "Shishunaga",
 			"wiki": "Shishunaga",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4419033",
 			"name": "Siculus",
 			"wiki": "Sicelus",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q73152840",
 			"name": "Sidon",
 			"wiki": "Sidon_(The_Legend_of_Zelda)",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q698310",
 			"name": "Sigobert the Lame",
 			"wiki": "Sigobert_the_Lame",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887987",
 			"name": "Sihon",
 			"wiki": "Sihon",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q61104735",
 			"name": "Sisis",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q109315717",
 			"name": "Sláine mac Roth",
 			"wiki": "Sláine_(character)",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q15695574",
 			"name": "Sodji",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7558636",
 			"name": "Solomon Iguru I",
 			"wiki": "Solomon_Iguru_I",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3964443",
 			"name": "Solovar",
 			"wiki": "Solovar",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q314346",
 			"name": "Stefan Uroš III",
 			"wiki": "Stefan_Dečanski",
+			"importance": 35,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q518086",
 			"name": "Stephen Tomašević of Bosnia",
 			"wiki": "Stephen_Tomašević_of_Bosnia",
+			"importance": 29,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q20100526",
 			"name": "Straton of Tyrus",
+			"importance": 4,
 			"office": "Q12097",
 			"to": "-331"
 		},
 		{
 			"wd": "Q20382750",
 			"name": "Suayya al-Yahudí",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4128812",
 			"name": "Suhita",
 			"wiki": "Suhita",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1148820",
 			"name": "Suibhne mac Colmain",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q114258817",
 			"name": "Sumu-abum",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1300637",
 			"name": "Sumu-epukh",
 			"wiki": "Sumu-Epuh",
+			"importance": 16,
 			"office": "Q12097",
 			"to": "-1780"
 		},
@@ -5766,12 +6553,14 @@
 			"wd": "Q354903",
 			"name": "Suppiluliuma I",
 			"wiki": "Šuppiluliuma_I",
+			"importance": 41,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2758115",
 			"name": "Syrmus",
 			"wiki": "Syrmus",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
@@ -5783,12 +6572,14 @@
 			"wd": "Q24004885",
 			"name": "T'Challa",
 			"wiki": "T'Challa_(Marvel_Cinematic_Universe)",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6202803",
 			"name": "Tabrimmon",
 			"wiki": "Tabrimmon",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
@@ -5800,39 +6591,46 @@
 			"wd": "Q16205855",
 			"name": "Tamar of Imereti",
 			"wiki": "Tamar_of_Imereti_(died_1556)",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q888310",
 			"name": "Taromai",
 			"wiki": "Taromai",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q104797424",
 			"name": "Tashigön",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1163484",
 			"name": "Tasius",
 			"wiki": "Tasius",
+			"importance": 5,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2404208",
 			"name": "Tepti-Huban-Inšušnak",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q10746594",
 			"name": "The Emperor-Over-the-Sea",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1813659",
 			"name": "The Ghost",
 			"wiki": "Ghost_(Hamlet)",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
@@ -5843,58 +6641,68 @@
 		{
 			"wd": "Q3523507",
 			"name": "Thefarie Velianas",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q699444",
 			"name": "Theodore of Corsica",
 			"wiki": "Theodore_of_Corsica",
+			"importance": 23,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q316869",
 			"name": "Theuderic II",
 			"wiki": "Theuderic_II",
+			"importance": 42,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q887022",
 			"name": "Thothori Nyantsen",
 			"wiki": "Thothori_Nyantsen",
+			"importance": 11,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q12902365",
 			"name": "Thrasydaeus",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q878527",
 			"name": "Tiberinus Silvius",
 			"wiki": "Tiberinus_Silvius",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2381819",
 			"name": "Tiberius Julius Mithridates",
 			"wiki": "Tiberius_Julius_Mithridates",
+			"importance": 16,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7812965",
 			"name": "Toffa",
 			"wiki": "Toffa_I",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q30729391",
 			"name": "Togbui-Adja Ayi",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q878882",
 			"name": "Togodumnus",
 			"wiki": "Togodumnus",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
@@ -5906,59 +6714,69 @@
 			"wd": "Q7828518",
 			"name": "Tou",
 			"wiki": "Tou_(biblical_figure)",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2187453",
 			"name": "Tri Tokjé Togtsen",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q314361",
 			"name": "Tudhaliya IV",
 			"wiki": "Tudḫaliya_IV",
+			"importance": 32,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q633549",
 			"name": "Turnus",
 			"wiki": "Turnus",
+			"importance": 27,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2029828",
 			"name": "Tygyn Darkhan",
 			"wiki": "Tygyn_Darkhan",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2074505",
 			"name": "Uļi Kīnkamäg",
 			"wiki": "Uļi_Kīnkamäg",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1327805",
 			"name": "Ur-Zababa",
 			"wiki": "Ur-Zababa",
+			"importance": 20,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q315698",
 			"name": "Urukagina",
 			"wiki": "Urukagina",
+			"importance": 38,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q657200",
 			"name": "Uther Pendragon",
 			"wiki": "Uther_Pendragon",
+			"importance": 38,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q374468",
 			"name": "Uzun Hassan",
 			"wiki": "Uzun_Hasan",
+			"importance": 41,
 			"office": "Q12097"
 		},
 		{
@@ -5970,12 +6788,14 @@
 			"wd": "Q887056",
 			"name": "Vakhtang III of Georgia",
 			"wiki": "Vakhtang_III",
+			"importance": 19,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2469710",
 			"name": "Vakhtang V of Kartli",
 			"wiki": "Vakhtang_V",
+			"importance": 14,
 			"office": "Q12097"
 		},
 		{
@@ -5987,41 +6807,48 @@
 			"wd": "Q1606500",
 			"name": "Vannius",
 			"wiki": "Vannius",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q2252434",
 			"name": "Vellocatus",
 			"wiki": "Vellocatus",
+			"importance": 7,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q947619",
 			"name": "Venutius",
 			"wiki": "Venutius",
+			"importance": 13,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q60732174",
 			"name": "Viduarius",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7929589",
 			"name": "Vikramabahu of Ruhuna",
 			"wiki": "Kassapa_VI",
+			"importance": 3,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q929553",
 			"name": "Viridomarus",
 			"wiki": "Viridomarus",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3267648",
 			"name": "Virūḍhaka",
 			"wiki": "Viḍūḍabha",
+			"importance": 12,
 			"office": "Q12097"
 		},
 		{
@@ -6033,107 +6860,126 @@
 			"wd": "Q47678",
 			"name": "Vishnuvardhana",
 			"wiki": "Wisnuwardhana",
+			"importance": 8,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q140521259",
 			"name": "Vitrodurus",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q9368988",
 			"name": "Vizimir of Redania",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q206428",
 			"name": "Vladimir Vojislavljević",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q15934136",
 			"name": "Volisios",
 			"wiki": "Volisios",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q196217",
 			"name": "Vramshapuh",
 			"wiki": "Vramshapuh",
+			"importance": 18,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q380071",
 			"name": "Vukašin Mrnjavčević",
 			"wiki": "Vukašin_of_Serbia",
+			"importance": 26,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q7963549",
 			"name": "Walmu",
 			"wiki": "Walmu",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q4083088",
 			"name": "White King",
 			"wiki": "White_King_(Through_the_Looking-Glass)",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q579846",
 			"name": "William VII, Marquess of Montferrat",
 			"wiki": "William_VII_of_Montferrat",
+			"importance": 17,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1133620",
 			"name": "Wutugu",
+			"importance": 6,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q28741108",
 			"name": "Xams-al-Mulk",
+			"importance": 2,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3404131",
 			"name": "Ynyr Gwent",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q28380891",
 			"name": "Yuhi VI",
 			"wiki": "Emmanuel_Bushayija",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q148368",
 			"name": "Zaav",
 			"wiki": "Zaav",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q1060366",
 			"name": "Zakkur",
 			"wiki": "Zakkur",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q144903",
 			"name": "Zal",
 			"wiki": "Zāl",
+			"importance": 24,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q3575329",
 			"name": "Zeus",
 			"wiki": "Zeus_(Marvel_Comics)",
+			"importance": 9,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q6171425",
 			"name": "Ziranzirancámaro",
+			"importance": 1,
 			"office": "Q12097",
 			"to": "1256"
 		},
@@ -6141,12 +6987,14 @@
 			"wd": "Q1997841",
 			"name": "Zuko",
 			"wiki": "Zuko",
+			"importance": 28,
 			"office": "Q12097"
 		},
 		{
 			"wd": "Q8075667",
 			"name": "Zwide kaLanga",
 			"wiki": "Zwide_kaLanga",
+			"importance": 8,
 			"office": "Q12097"
 		}
 	]

@@ -28,6 +28,7 @@
 			"wd": "Q192780",
 			"name": "Abdullah I of Jordan",
 			"wiki": "Abdullah_I_of_Jordan",
+			"importance": 71,
 			"office": "Q14625123",
 			"from": "1946-05-25",
 			"to": "1951-07-20"
@@ -36,6 +37,7 @@
 			"wd": "Q294365",
 			"name": "Talal I of Jordan",
 			"wiki": "Talal_of_Jordan",
+			"importance": 52,
 			"office": "Q14625123",
 			"from": "1951-07-20",
 			"to": "1952-08-11"
@@ -44,6 +46,7 @@
 			"wd": "Q146906",
 			"name": "Hussein I of Jordan",
 			"wiki": "Hussein_of_Jordan",
+			"importance": 80,
 			"office": "Q14625123",
 			"from": "1952-08-11",
 			"to": "1999-02-07"
@@ -52,6 +55,7 @@
 			"wd": "Q57464",
 			"name": "Abdullah II of Jordan",
 			"wiki": "Abdullah_II",
+			"importance": 112,
 			"office": "Q14625123",
 			"from": "1999-02-07"
 		}

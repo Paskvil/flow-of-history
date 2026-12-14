@@ -22,6 +22,7 @@
 			"wd": "Q184462",
 			"name": "Croesus",
 			"wiki": "Croesus",
+			"importance": 76,
 			"office": "Q27926942",
 			"from": "-559",
 			"to": "-545"
@@ -29,58 +30,68 @@
 		{
 			"wd": "Q2647366",
 			"name": "Alcaeus",
+			"importance": 4,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q3628093",
 			"name": "Atys",
 			"wiki": "Atys_of_Lydia",
+			"importance": 14,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q2934675",
 			"name": "Cambles",
+			"importance": 3,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q434217",
 			"name": "Candaules",
 			"wiki": "Candaules",
+			"importance": 29,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q6029215",
 			"name": "Cotys",
+			"importance": 3,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q312537",
 			"name": "Gyges of Lydia",
 			"wiki": "Gyges_of_Lydia",
+			"importance": 39,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q486698",
 			"name": "Omphale",
 			"wiki": "Omphale",
+			"importance": 34,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q182101",
 			"name": "Tantalus",
 			"wiki": "Tantalus",
+			"importance": 54,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q25074",
 			"name": "Tantalus",
 			"wiki": "Tantalus_(son_of_Broteas)",
+			"importance": 6,
 			"office": "Q27926942"
 		},
 		{
 			"wd": "Q17996944",
 			"name": "Tmolus",
 			"wiki": "Tmolus_(mythology)",
+			"importance": 18,
 			"office": "Q27926942"
 		}
 	]

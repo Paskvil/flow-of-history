@@ -28,6 +28,7 @@
 			"wd": "Q338985",
 			"name": "Conan IV, Duke of Brittany",
 			"wiki": "Conan_IV_of_Brittany",
+			"importance": 19,
 			"office": "Q54506275",
 			"from": "1156",
 			"to": "1166-08-07"
@@ -36,6 +37,7 @@
 			"wd": "Q234317",
 			"name": "Constance, duchess of Brittany",
 			"wiki": "Constance_of_Brittany",
+			"importance": 25,
 			"office": "Q54506275",
 			"from": "1166-08-07",
 			"to": "1201-09-12"
@@ -44,6 +46,7 @@
 			"wd": "Q314550",
 			"name": "Geoffrey II",
 			"wiki": "Geoffrey_II_of_Brittany",
+			"importance": 34,
 			"office": "Q54506275",
 			"from": "1181",
 			"to": "1186-08-26"
@@ -52,6 +55,7 @@
 			"wd": "Q363800",
 			"name": "Arthur I",
 			"wiki": "Arthur_I_of_Brittany",
+			"importance": 28,
 			"office": "Q54506275",
 			"from": "1196",
 			"to": "1203-04-10"

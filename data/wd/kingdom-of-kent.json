@@ -22,6 +22,7 @@
 			"wd": "Q272173",
 			"name": "Æthelberht",
 			"wiki": "Æthelberht_of_Kent",
+			"importance": 45,
 			"office": "Q22968253",
 			"from": "580~d",
 			"to": "612-02-27"
@@ -30,6 +31,7 @@
 			"wd": "Q880215",
 			"name": "Ecgberht of Kent",
 			"wiki": "Ecgberht_of_Kent",
+			"importance": 19,
 			"office": "Q22968253",
 			"from": "664-07-14",
 			"to": "673-07-04"
@@ -38,6 +40,7 @@
 			"wd": "Q495540",
 			"name": "Hlothhere of Kent",
 			"wiki": "Hlothhere_of_Kent",
+			"importance": 19,
 			"office": "Q22968253",
 			"from": "673-07-04",
 			"to": "685-02-06"
@@ -46,6 +49,7 @@
 			"wd": "Q888048",
 			"name": "Wihtred of Kent",
 			"wiki": "Wihtred_of_Kent",
+			"importance": 18,
 			"office": "Q22968253",
 			"from": "690?",
 			"to": "725-04-27?"
@@ -54,6 +58,7 @@
 			"wd": "Q272171",
 			"name": "Æthelbert II",
 			"wiki": "Æthelbert_II_of_Kent",
+			"importance": 15,
 			"office": "Q22968253",
 			"from": "725",
 			"to": "762"
@@ -62,6 +67,7 @@
 			"wd": "Q887678",
 			"name": "Eadbert I of Kent",
 			"wiki": "Eadbert_I_of_Kent",
+			"importance": 15,
 			"office": "Q22968253",
 			"from": "725",
 			"to": "748"
@@ -70,6 +76,7 @@
 			"wd": "Q708964",
 			"name": "Eardwulf of Kent",
 			"wiki": "Eardwulf_of_Kent",
+			"importance": 13,
 			"office": "Q22968253",
 			"from": "747",
 			"to": "765"
@@ -78,6 +85,7 @@
 			"wd": "Q888551",
 			"name": "Egbert II of Kent",
 			"wiki": "Ecgberht_II_of_Kent",
+			"importance": 17,
 			"office": "Q22968253",
 			"from": "765",
 			"to": "779"
@@ -86,6 +94,7 @@
 			"wd": "Q728177",
 			"name": "Ealhmund of Kent",
 			"wiki": "Ealhmund_of_Kent",
+			"importance": 19,
 			"office": "Q22968253",
 			"from": "778",
 			"to": "779"
@@ -94,6 +103,7 @@
 			"wd": "Q285325",
 			"name": "Eadberht III Præn",
 			"wiki": "Eadberht_III_Præn",
+			"importance": 16,
 			"office": "Q22968253",
 			"from": "796",
 			"to": "798"
@@ -102,6 +112,7 @@
 			"wd": "Q878926",
 			"name": "Cuthred of Kent",
 			"wiki": "Cuthred_of_Kent",
+			"importance": 16,
 			"office": "Q22968253",
 			"from": "798",
 			"to": "807"
@@ -110,6 +121,7 @@
 			"wd": "Q888634",
 			"name": "Ceolwulf I of Mercia",
 			"wiki": "Ceolwulf_I_of_Mercia",
+			"importance": 20,
 			"office": "Q22968253",
 			"from": "821",
 			"to": "823"
@@ -118,6 +130,7 @@
 			"wd": "Q272177",
 			"name": "Æthelberht",
 			"wiki": "Æthelberht,_King_of_Wessex",
+			"importance": 40,
 			"office": "Q22968253",
 			"from": "860",
 			"to": "865"
@@ -126,12 +139,14 @@
 			"wd": "Q3562315",
 			"name": "Æthelstan of Kent",
 			"wiki": "Æthelstan_of_Kent",
+			"importance": 12,
 			"office": "Q22968253"
 		},
 		{
 			"wd": "Q528507",
 			"name": "Baldred of Kent",
 			"wiki": "Baldred_of_Kent",
+			"importance": 13,
 			"office": "Q22968253",
 			"to": "825"
 		},
@@ -139,6 +154,7 @@
 			"wd": "Q886055",
 			"name": "Eanmund of Kent",
 			"wiki": "Eanmund_of_Kent",
+			"importance": 12,
 			"office": "Q22968253",
 			"to": "765"
 		},
@@ -146,6 +162,7 @@
 			"wd": "Q738301",
 			"name": "Heaberht of Kent",
 			"wiki": "Heaberht_of_Kent",
+			"importance": 13,
 			"office": "Q22968253",
 			"to": "765"
 		},
@@ -153,6 +170,7 @@
 			"wd": "Q326688",
 			"name": "Sigered of Kent",
 			"wiki": "Sigered_of_Kent",
+			"importance": 12,
 			"office": "Q22968253",
 			"to": "765"
 		}

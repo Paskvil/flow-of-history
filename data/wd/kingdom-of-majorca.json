@@ -32,6 +32,7 @@
 			"wd": "Q212052",
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
+			"importance": 56,
 			"office": "Q26425683",
 			"from": "1230",
 			"to": "1276-08-03"
@@ -40,6 +41,7 @@
 			"wd": "Q528401",
 			"name": "James II of Majorca",
 			"wiki": "James_II_of_Majorca",
+			"importance": 30,
 			"office": "Q26425683",
 			"from": "1276",
 			"to": "1285"
@@ -48,6 +50,7 @@
 			"wd": "Q336855",
 			"name": "Alfonso III of Aragon",
 			"wiki": "Alfonso_III_of_Aragon",
+			"importance": 40,
 			"office": "Q26425683",
 			"from": "1286",
 			"to": "1291"
@@ -56,6 +59,7 @@
 			"wd": "Q312735",
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
+			"importance": 46,
 			"office": "Q26425683",
 			"from": "1291",
 			"to": "1295"
@@ -64,6 +68,7 @@
 			"wd": "Q528401",
 			"name": "James II of Majorca",
 			"wiki": "James_II_of_Majorca",
+			"importance": 30,
 			"office": "Q26425683",
 			"from": "1295",
 			"to": "1311"
@@ -72,6 +77,7 @@
 			"wd": "Q878340",
 			"name": "Sancho of Majorca",
 			"wiki": "Sancho_of_Majorca",
+			"importance": 23,
 			"office": "Q26425683",
 			"from": "1311-06-06",
 			"to": "1324-09-12"
@@ -80,6 +86,7 @@
 			"wd": "Q727402",
 			"name": "James III of Majorca",
 			"wiki": "James_III_of_Majorca",
+			"importance": 26,
 			"office": "Q26425683",
 			"from": "1324-09-12",
 			"to": "1343"
@@ -88,6 +95,7 @@
 			"wd": "Q336823",
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
+			"importance": 40,
 			"office": "Q26425683",
 			"from": "1343",
 			"to": "1387-01-13"
@@ -96,6 +104,7 @@
 			"wd": "Q358374",
 			"name": "John I of Aragon",
 			"wiki": "John_I_of_Aragon",
+			"importance": 37,
 			"office": "Q26425683",
 			"from": "1387-01-13",
 			"to": "1396-05-27"
@@ -104,17 +113,20 @@
 			"wd": "Q312304",
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
+			"importance": 54,
 			"office": "Q26425683"
 		},
 		{
 			"wd": "Q16177136",
 			"name": "Bernat",
+			"importance": 1,
 			"office": "Q26425683"
 		},
 		{
 			"wd": "Q170353",
 			"name": "René of Anjou",
 			"wiki": "René_of_Anjou",
+			"importance": 41,
 			"office": "Q26425683"
 		}
 	]

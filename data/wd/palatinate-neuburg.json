@@ -22,6 +22,7 @@
 			"wd": "Q62117",
 			"name": "Otto Henry, Elector Palatine",
 			"wiki": "Otto_Henry,_Elector_Palatine",
+			"importance": 23,
 			"office": "Q141900836",
 			"from": "1505",
 			"to": "1557"
@@ -30,6 +31,7 @@
 			"wd": "Q69618",
 			"name": "Philip, Duke of Palatinate-Neuburg",
 			"wiki": "Philip,_Duke_of_Neuburg",
+			"importance": 17,
 			"office": "Q141900836",
 			"from": "1505",
 			"to": "1548"
@@ -38,6 +40,7 @@
 			"wd": "Q63775",
 			"name": "Wolfgang, Count Palatine of Zweibrücken",
 			"wiki": "Wolfgang,_Count_Palatine_of_Zweibrücken",
+			"importance": 23,
 			"office": "Q141900836",
 			"from": "1557",
 			"to": "1569"
@@ -46,6 +49,7 @@
 			"wd": "Q62885",
 			"name": "Philip Louis, Count Palatine of Neuburg",
 			"wiki": "Philipp_Ludwig,_Count_Palatine_of_Neuburg",
+			"importance": 25,
 			"office": "Q141900836",
 			"from": "1569",
 			"to": "1614"
@@ -54,6 +58,7 @@
 			"wd": "Q61214",
 			"name": "Wolfgang William, Count Palatine of Neuburg",
 			"wiki": "Wolfgang_Wilhelm,_Count_Palatine_of_Neuburg",
+			"importance": 27,
 			"office": "Q141900836",
 			"from": "1614",
 			"to": "1653"

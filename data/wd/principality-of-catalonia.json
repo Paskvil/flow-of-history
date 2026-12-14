@@ -56,6 +56,7 @@
 			"wd": "Q7360",
 			"name": "Sima Lun",
 			"wiki": "Sima_Lun",
+			"importance": 18,
 			"office": "Q2747456",
 			"from": "277",
 			"to": "301"
@@ -64,6 +65,7 @@
 			"wd": "Q3275306",
 			"name": "Sima Yu",
 			"wiki": "Sima_Yu",
+			"importance": 8,
 			"office": "Q2747456",
 			"from": "290",
 			"to": "300"
@@ -72,6 +74,7 @@
 			"wd": "Q1069778",
 			"name": "Murong Huang",
 			"wiki": "Murong_Huang",
+			"importance": 14,
 			"office": "Q2747456",
 			"from": "337",
 			"to": "348"
@@ -80,6 +83,7 @@
 			"wd": "Q912248",
 			"name": "Fu Hong",
 			"wiki": "Fu_Hong",
+			"importance": 7,
 			"office": "Q2747456",
 			"from": "350",
 			"to": "350"
@@ -88,6 +92,7 @@
 			"wd": "Q1071647",
 			"name": "Fú Jiàn",
 			"wiki": "Fu_Jian_(317–355)",
+			"importance": 13,
 			"office": "Q2747456",
 			"from": "351",
 			"to": "351"
@@ -96,6 +101,7 @@
 			"wd": "Q1069762",
 			"name": "Lü Guang",
 			"wiki": "Lü_Guang",
+			"importance": 12,
 			"office": "Q2747456",
 			"from": "389",
 			"to": "396"
@@ -104,6 +110,7 @@
 			"wd": "Q1149150",
 			"name": "Yang Xingmi",
 			"wiki": "Yang_Xingmi",
+			"importance": 12,
 			"office": "Q2747456",
 			"from": "904",
 			"to": "905"
@@ -112,6 +119,7 @@
 			"wd": "Q5195385",
 			"name": "Yang Wo",
 			"wiki": "Yang_Wo",
+			"importance": 11,
 			"office": "Q2747456",
 			"from": "905",
 			"to": "908"
@@ -120,6 +128,7 @@
 			"wd": "Q708354",
 			"name": "Wang Shenzhi",
 			"wiki": "Wang_Shenzhi",
+			"importance": 15,
 			"office": "Q2747456",
 			"from": "909",
 			"to": "925"
@@ -128,6 +137,7 @@
 			"wd": "Q366841",
 			"name": "Jovan Vladimir",
 			"wiki": "Jovan_Vladimir",
+			"importance": 31,
 			"office": "Q2747456",
 			"from": "1000",
 			"to": "1016"
@@ -136,6 +146,7 @@
 			"wd": "Q541665",
 			"name": "Li Deming",
 			"wiki": "Li_Deming",
+			"importance": 8,
 			"office": "Q2747456",
 			"from": "1004",
 			"to": "1032"
@@ -143,6 +154,7 @@
 		{
 			"wd": "Q120135265",
 			"name": "Q120135265",
+			"importance": 1,
 			"office": "Q2747456",
 			"from": "1143"
 		},
@@ -150,6 +162,7 @@
 			"wd": "Q9965",
 			"name": "Yongle Emperor",
 			"wiki": "Yongle_Emperor",
+			"importance": 58,
 			"office": "Q2747456",
 			"from": "1370",
 			"to": "1402-07"
@@ -158,6 +171,7 @@
 			"wd": "Q2285048",
 			"name": "Dondup Tseten Dorje",
 			"wiki": "Dondup_Tseten_Dorje",
+			"importance": 6,
 			"office": "Q2747456",
 			"from": "1544"
 		},
@@ -165,6 +179,7 @@
 			"wd": "Q66888",
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
+			"importance": 20,
 			"office": "Q2747456",
 			"from": "1551",
 			"to": "1570"
@@ -173,6 +188,7 @@
 			"wd": "Q66888",
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
+			"importance": 20,
 			"office": "Q2747456",
 			"from": "1553",
 			"to": "1570"
@@ -181,6 +197,7 @@
 			"wd": "Q66888",
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
+			"importance": 20,
 			"office": "Q2747456",
 			"from": "1561",
 			"to": "1570"
@@ -189,6 +206,7 @@
 			"wd": "Q66888",
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
+			"importance": 20,
 			"office": "Q2747456",
 			"from": "1562",
 			"to": "1570"
@@ -225,6 +243,7 @@
 			"wd": "Q6987139",
 			"name": "Negasi Krestos",
 			"wiki": "Nagasi_Krestos",
+			"importance": 4,
 			"office": "Q2747456",
 			"from": "1682",
 			"to": "1703"
@@ -240,6 +259,7 @@
 			"wd": "Q130805",
 			"name": "George I of Great Britain",
 			"wiki": "George_I_of_Great_Britain",
+			"importance": 85,
 			"office": "Q2747456",
 			"from": "1698-02-12",
 			"to": "1705"
@@ -248,6 +268,7 @@
 			"wd": "Q7442759",
 			"name": "Sebestyanos",
 			"wiki": "Sebestyanos",
+			"importance": 3,
 			"office": "Q2747456",
 			"from": "1703",
 			"to": "1718"
@@ -256,6 +277,7 @@
 			"wd": "Q7267361",
 			"name": "Qedami Qal",
 			"wiki": "Kidane_Kale",
+			"importance": 2,
 			"office": "Q2747456",
 			"from": "1718",
 			"to": "1744"
@@ -264,6 +286,7 @@
 			"wd": "Q3614181",
 			"name": "Amha Iyasus",
 			"wiki": "Amha_Iyasus",
+			"importance": 4,
 			"office": "Q2747456",
 			"from": "1744",
 			"to": "1775"
@@ -272,6 +295,7 @@
 			"wd": "Q18015064",
 			"name": "Asfaw Wossen",
 			"wiki": "Asfaw_Wossen_(ruler_of_Shewa)",
+			"importance": 1,
 			"office": "Q2747456",
 			"from": "1770",
 			"to": "1808"
@@ -280,6 +304,7 @@
 			"wd": "Q67049",
 			"name": "Augustus Christian Frederick, Duke of Anhalt-Köthen",
 			"wiki": "Augustus_Christian_Frederick,_Duke_of_Anhalt-Köthen",
+			"importance": 17,
 			"office": "Q2747456",
 			"from": "1789",
 			"to": "1806-04-18"
@@ -288,6 +313,7 @@
 			"wd": "Q8037306",
 			"name": "Wossen Seged",
 			"wiki": "Wossen_Seged",
+			"importance": 1,
 			"office": "Q2747456",
 			"from": "1808",
 			"to": "1813-06"
@@ -296,6 +322,7 @@
 			"wd": "Q741533",
 			"name": "No Muong",
 			"wiki": "No_Muong",
+			"importance": 4,
 			"office": "Q2747456",
 			"from": "1811",
 			"to": "1811"
@@ -304,6 +331,7 @@
 			"wd": "Q346835",
 			"name": "Sahle Selassie",
 			"wiki": "Sahle_Selassie",
+			"importance": 8,
 			"office": "Q2747456",
 			"from": "1813",
 			"to": "1847"
@@ -311,6 +339,7 @@
 		{
 			"wd": "Q2767652",
 			"name": "Shivbhadrasinhji Gohil",
+			"importance": 1,
 			"office": "Q2747456",
 			"from": "1933-12-23",
 			"to": "1947"
@@ -319,6 +348,7 @@
 			"wd": "Q57287",
 			"name": "Harald V of Norway",
 			"wiki": "Harald_V",
+			"importance": 109,
 			"office": "Q2747456",
 			"from": "1937-02-21",
 			"to": "1957-09-21"
@@ -327,6 +357,7 @@
 			"wd": "Q555531",
 			"name": "Paddy Roy Bates",
 			"wiki": "Roy_Bates",
+			"importance": 28,
 			"office": "Q2747456",
 			"from": "1967-09-02",
 			"to": "2012-10-09"
@@ -335,6 +366,7 @@
 			"wd": "Q165241",
 			"name": "Haakon VIII of Norway",
 			"wiki": "Haakon_VIII",
+			"importance": 77,
 			"office": "Q2747456",
 			"from": "1973",
 			"to": "1991"
@@ -343,17 +375,20 @@
 			"wd": "Q47026361",
 			"name": "Michael Bates",
 			"wiki": "Michael_Bates_(Sealand)",
+			"importance": 13,
 			"office": "Q2747456",
 			"from": "2012-10"
 		},
 		{
 			"wd": "Q11903816",
 			"name": "Abd al-Rahman ibn Muhammad ibn Murshid",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q11903966",
 			"name": "Abu Ikal ben Muhammad",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
@@ -375,96 +410,113 @@
 			"wd": "Q2519789",
 			"name": "Anarawd ap Gruffydd",
 			"wiki": "Anarawd_ap_Gruffudd",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q577552",
 			"name": "Antilochus",
 			"wiki": "Antilochus",
+			"importance": 32,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q16331361",
 			"name": "Apama",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q12872331",
 			"name": "Ardys",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q16171075",
 			"name": "Artabazos",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4165328",
 			"name": "Assur-danin-pal",
 			"wiki": "Ashur-danin-pal",
+			"importance": 3,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2398799",
 			"name": "Aurelius Conanus",
 			"wiki": "Aurelius_Conanus",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2714345",
 			"name": "Brochwel Ysgithrog",
 			"wiki": "Brochfael_Ysgithrog",
+			"importance": 9,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q11910188",
 			"name": "Buri Bars",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2280197",
 			"name": "Cadwaladr ap Gruffudd",
 			"wiki": "Cadwaladr_ap_Gruffudd",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2614469",
 			"name": "Cadwgan ap Bleddyn",
 			"wiki": "Cadwgan_ap_Bleddyn",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2782139",
 			"name": "Caradog ap Gruffudd",
 			"wiki": "Caradog_ap_Gruffudd",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1268582",
 			"name": "Chram",
 			"wiki": "Chram",
+			"importance": 18,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3680304",
 			"name": "Clausus",
+			"importance": 3,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3008718",
 			"name": "Cynan ab Iago",
 			"wiki": "Cynan_ab_Iago",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q5199872",
 			"name": "Cynan ab Owain Gwynedd",
 			"wiki": "Cynan_ab_Owain_Gwynedd",
+			"importance": 5,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q20732717",
 			"name": "Cynan ap Hywel",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
@@ -476,35 +528,41 @@
 			"wd": "Q592561",
 			"name": "Dafydd ap Gruffudd",
 			"wiki": "Dafydd_ap_Gruffudd",
+			"importance": 16,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1158913",
 			"name": "Damrong Rajanubhab",
 			"wiki": "Damrong_Rajanubhab",
+			"importance": 23,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q11916837",
 			"name": "Demetrios of Cappadocia",
+			"importance": 2,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q542742",
 			"name": "Djedefhor",
 			"wiki": "Djedefhor",
+			"importance": 23,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q5346938",
 			"name": "Edwin of Tegeingl",
 			"wiki": "Edwin_of_Tegeingl",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1325016",
 			"name": "Elatha",
 			"wiki": "Elatha",
+			"importance": 11,
 			"office": "Q2747456"
 		},
 		{
@@ -516,6 +574,7 @@
 			"wd": "Q1398384",
 			"name": "Gruffudd ap Llywelyn ab Iorwerth",
 			"wiki": "Gruffudd_ap_Llywelyn_ab_Iorwerth",
+			"importance": 12,
 			"office": "Q2747456"
 		},
 		{
@@ -526,47 +585,55 @@
 		{
 			"wd": "Q11925969",
 			"name": "Hittan ibn Kamil",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2630473",
 			"name": "Infante Antonio Pascual of Spain",
 			"wiki": "Infante_Antonio_Pascual_of_Spain",
+			"importance": 19,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4139069",
 			"name": "Jahangir Mirza ibn Timur",
 			"wiki": "Jahangir_Mirza_(Timurid_prince)",
+			"importance": 18,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q456930",
 			"name": "Johanna Elisabeth of Baden-Durlach",
 			"wiki": "Johanna_Elisabeth_of_Baden-Durlach",
+			"importance": 13,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q22115475",
 			"name": "John Bruce",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q74891",
 			"name": "Jonathan",
 			"wiki": "Jonathan_(1_Samuel)",
+			"importance": 33,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4272621",
 			"name": "Lambert Mieszkowic",
 			"wiki": "Lambert_Mieszkowic",
+			"importance": 9,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q110233970",
 			"name": "Lancer",
 			"wiki": "Lancer_(Deltarune)",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
@@ -578,129 +645,151 @@
 			"wd": "Q2253176",
 			"name": "Maredudd ap Gruffydd",
 			"wiki": "Maredudd_ap_Gruffudd",
+			"importance": 7,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q11935381",
 			"name": "Maredudd ap Rhys Gryg",
 			"wiki": "Maredudd_ap_Rhys_Gryg",
+			"importance": 6,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q27832572",
 			"name": "Mehmed Abdülkadir Efendi",
 			"wiki": "Şehzade_Mehmed_Abdülkadir",
+			"importance": 18,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3855396",
 			"name": "Mesthles",
 			"wiki": "Mesthles",
+			"importance": 4,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4292467",
 			"name": "Mieszko Mieszkowic",
 			"wiki": "Mieszko_Mieszkowic",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1049845",
 			"name": "Mirza Abul-Qasim Babur bin Baysonqor",
 			"wiki": "Abul-Qasim_Babur_Mirza",
+			"importance": 20,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q449000",
 			"name": "Nest ferch Rhys",
 			"wiki": "Nest_ferch_Rhys",
+			"importance": 10,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q760604",
 			"name": "Netjeraperef",
 			"wiki": "Netjeraperef",
+			"importance": 10,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2989299",
 			"name": "Owain ap Cadwgan",
 			"wiki": "Owain_ap_Cadwgan",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q15867490",
 			"name": "Owain ap Gruffydd",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q7114240",
 			"name": "Owain Brogyntyn",
 			"wiki": "Owain_Brogyntyn",
+			"importance": 4,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q13130550",
 			"name": "Owain Fychan",
 			"wiki": "Owain_Fychan",
+			"importance": 4,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4153691",
 			"name": "Peter of Murom",
+			"importance": 4,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q355900",
 			"name": "Pribina",
 			"wiki": "Pribina",
+			"importance": 27,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q209449",
 			"name": "Prince Daniel, Duke of Västergötland",
 			"wiki": "Prince_Daniel,_Duke_of_Västergötland",
+			"importance": 44,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4272881",
 			"name": "Prince Dipangkorn Rasmijoti of Thailand",
 			"wiki": "Dipangkorn_Rasmijoti",
+			"importance": 26,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q154920",
 			"name": "Prince Edward, Duke of Edinburgh",
 			"wiki": "Prince_Edward,_Duke_of_Edinburgh",
+			"importance": 61,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q160770",
 			"name": "Prince George, Duke of Kent",
 			"wiki": "Prince_George,_Duke_of_Kent",
+			"importance": 40,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q690708",
 			"name": "Prince Mahidol Adulyadej, Prince of Songkhla",
 			"wiki": "Mahidol_Adulyadej",
+			"importance": 21,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q828957",
 			"name": "Prince Sverre Magnus of Norway",
 			"wiki": "Prince_Sverre_Magnus_of_Norway",
+			"importance": 40,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q711427",
 			"name": "Princess Pingyang",
 			"wiki": "Princess_Pingyang",
+			"importance": 18,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q131469828",
 			"name": "Q131469828",
+			"importance": 2,
 			"office": "Q2747456"
 		},
 		{
@@ -711,106 +800,124 @@
 		{
 			"wd": "Q19712910",
 			"name": "Q19712910",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q24055259",
 			"name": "Q24055259",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q110233973",
 			"name": "Ralsei",
 			"wiki": "Ralsei",
+			"importance": 2,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q760610",
 			"name": "Ranefer",
 			"wiki": "Ranefer",
+			"importance": 11,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1062522",
 			"name": "Rhodri ab Owain Gwynedd",
 			"wiki": "Rhodri_ab_Owain_Gwynedd",
+			"importance": 7,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1088000",
 			"name": "Rhodri ap Gruffudd",
 			"wiki": "Rhodri_ap_Gruffudd",
+			"importance": 4,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1381003",
 			"name": "Rhys ap Tewdwr",
 			"wiki": "Rhys_ap_Tewdwr",
+			"importance": 13,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3399280",
 			"name": "Rhys Gryg",
 			"wiki": "Rhys_Gryg",
+			"importance": 7,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q23722902",
 			"name": "Şehzade Bayezid",
 			"wiki": "Şehzade_Bayezid_(son_of_Ahmed_I)",
+			"importance": 17,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q2390351",
 			"name": "Sergei Nikolaevich Trubetskoy",
 			"wiki": "Sergei_Nikolaevich_Trubetskoy",
+			"importance": 15,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q73152840",
 			"name": "Sidon",
 			"wiki": "Sidon_(The_Legend_of_Zelda)",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q7649086",
 			"name": "Susima",
 			"wiki": "Susima",
+			"importance": 7,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3526512",
 			"name": "Théodore de Bauffremont-Courtenay",
+			"importance": 1,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q20390484",
 			"name": "Tughtakin ibn Ayyub",
 			"wiki": "Tughtakin_ibn_Ayyub",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q17031639",
 			"name": "Vitashoka",
 			"wiki": "Vitashoka",
+			"importance": 8,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q367901",
 			"name": "Vittorio Emanuele, Prince of Naples",
 			"wiki": "Vittorio_Emanuele,_Prince_of_Naples",
+			"importance": 37,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q699306",
 			"name": "Vladislaus II of Opole",
 			"wiki": "Vladislaus_II_of_Opole",
+			"importance": 18,
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q1997841",
 			"name": "Zuko",
 			"wiki": "Zuko",
+			"importance": 28,
 			"office": "Q2747456"
 		}
 	]

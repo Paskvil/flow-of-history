@@ -36,6 +36,7 @@
 			"wd": "Q2358732",
 			"name": "Borrell, Count of Ausona",
 			"wiki": "Borrell,_Count_of_Osona",
+			"importance": 12,
 			"office": "Q47089469",
 			"from": "799",
 			"to": "820"
@@ -44,6 +45,7 @@
 			"wd": "Q816018",
 			"name": "Bello of Carcassonne",
 			"wiki": "Bello_of_Carcassonne",
+			"importance": 12,
 			"office": "Q47089469",
 			"from": "800",
 			"to": "812"
@@ -52,6 +54,7 @@
 			"wd": "Q829350",
 			"name": "Bera",
 			"wiki": "Bera,_Count_of_Barcelona",
+			"importance": 20,
 			"office": "Q47089469",
 			"from": "820",
 			"to": "820"
@@ -60,6 +63,7 @@
 			"wd": "Q1397550",
 			"name": "Rampon, Count of Barcelona",
 			"wiki": "Rampon,_Count_of_Barcelona",
+			"importance": 15,
 			"office": "Q47089469",
 			"from": "820",
 			"to": "825"
@@ -68,6 +72,7 @@
 			"wd": "Q826380",
 			"name": "Bernard of Septimania",
 			"wiki": "Bernard_of_Septimania",
+			"importance": 19,
 			"office": "Q47089469",
 			"from": "826",
 			"to": "832"
@@ -76,6 +81,7 @@
 			"wd": "Q826380",
 			"name": "Bernard of Septimania",
 			"wiki": "Bernard_of_Septimania",
+			"importance": 19,
 			"office": "Q47089469",
 			"from": "835",
 			"to": "844"
@@ -84,6 +90,7 @@
 			"wd": "Q504283",
 			"name": "Guifré el Pilós",
 			"wiki": "Wilfred_the_Hairy",
+			"importance": 31,
 			"office": "Q47089469",
 			"from": "877",
 			"to": "897-08-15"
@@ -92,6 +99,7 @@
 			"wd": "Q200879",
 			"name": "Sunyer, Count of Barcelona",
 			"wiki": "Sunyer_of_Barcelona",
+			"importance": 18,
 			"office": "Q47089469",
 			"from": "911",
 			"to": "939"
@@ -99,6 +107,7 @@
 		{
 			"wd": "Q4532540",
 			"name": "Ermengol I d'Osona",
+			"importance": 5,
 			"office": "Q47089469",
 			"from": "939",
 			"to": "943"
@@ -107,6 +116,7 @@
 			"wd": "Q200879",
 			"name": "Sunyer, Count of Barcelona",
 			"wiki": "Sunyer_of_Barcelona",
+			"importance": 18,
 			"office": "Q47089469",
 			"from": "943",
 			"to": "947"
@@ -115,6 +125,7 @@
 			"wd": "Q819030",
 			"name": "Berenguer Ramon I, Count of Barcelona",
 			"wiki": "Berenguer_Ramon_I",
+			"importance": 20,
 			"office": "Q47089469",
 			"from": "1017",
 			"to": "1035-04-06"
@@ -122,6 +133,7 @@
 		{
 			"wd": "Q9001333",
 			"name": "Guillem I d'Osona",
+			"importance": 4,
 			"office": "Q47089469",
 			"from": "1035-04-06",
 			"to": "1054-12-10"
@@ -129,6 +141,7 @@
 		{
 			"wd": "Q11682276",
 			"name": "Q11682276",
+			"importance": 4,
 			"office": "Q47089469",
 			"from": "1035-04-06",
 			"to": "1037"
@@ -137,6 +150,7 @@
 			"wd": "Q536326",
 			"name": "Ramon Berenguer I, Count of Barcelona",
 			"wiki": "Ramon_Berenguer_I_of_Barcelona",
+			"importance": 24,
 			"office": "Q47089469",
 			"from": "1054-12-10",
 			"to": "1076-06-01"
@@ -145,6 +159,7 @@
 			"wd": "Q367001",
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"importance": 33,
 			"office": "Q47089469",
 			"from": "1097-06-26",
 			"to": "1107-10-08"
@@ -152,6 +167,7 @@
 		{
 			"wd": "Q18417579",
 			"name": "Ximena de Barcelona i de Díaz",
+			"importance": 3,
 			"office": "Q47089469",
 			"from": "1107",
 			"to": "1111"
@@ -160,6 +176,7 @@
 			"wd": "Q367001",
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"importance": 33,
 			"office": "Q47089469",
 			"from": "1111"
 		}

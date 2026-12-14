@@ -36,6 +36,7 @@
 			"wd": "Q878401",
 			"name": "Kutik-Inshushinak",
 			"wiki": "Puzur-Inshushinak",
+			"importance": 17,
 			"office": "Q59155756",
 			"from": "-2239",
 			"to": "-2219"
@@ -43,6 +44,7 @@
 		{
 			"wd": "Q1290550",
 			"name": "Q1290550",
+			"importance": 8,
 			"office": "Q59155756",
 			"from": "-691",
 			"to": "-688"
@@ -50,6 +52,7 @@
 		{
 			"wd": "Q889638",
 			"name": "Humban-Haltash I",
+			"importance": 7,
 			"office": "Q59155756",
 			"from": "-688",
 			"to": "-680"
@@ -57,6 +60,7 @@
 		{
 			"wd": "Q378980",
 			"name": "Humban-Haltash II",
+			"importance": 10,
 			"office": "Q59155756",
 			"from": "-680",
 			"to": "-674"
@@ -65,6 +69,7 @@
 			"wd": "Q888042",
 			"name": "Urtak",
 			"wiki": "Urtak_(king_of_Elam)",
+			"importance": 12,
 			"office": "Q59155756",
 			"from": "-673",
 			"to": "-662"
@@ -73,6 +78,7 @@
 			"wd": "Q889651",
 			"name": "Tempti-Huban-Inšušinak",
 			"wiki": "Teumman",
+			"importance": 12,
 			"office": "Q59155756",
 			"from": "-663",
 			"to": "-652"
@@ -81,6 +87,7 @@
 			"wd": "Q885563",
 			"name": "Humban-haltash III",
 			"wiki": "Humban-haltash_III",
+			"importance": 10,
 			"office": "Q59155756",
 			"from": "-647",
 			"to": "-643"
@@ -89,387 +96,459 @@
 			"wd": "Q6913101",
 			"name": "Açîna",
 			"wiki": "Açina",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q612444",
 			"name": "Anum-muttabil",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4780892",
 			"name": "Appalaya",
 			"wiki": "Appalaya",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q3503771",
 			"name": "Atamaita",
+			"importance": 6,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757913",
 			"name": "Atta-hushu",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4825828",
 			"name": "Autalummash",
 			"wiki": "Autalummash",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2118973",
 			"name": "Chedorlaomer",
 			"wiki": "Chedorlaomer",
+			"importance": 24,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1346694",
 			"name": "Eparti II",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q425400",
 			"name": "Hallutush-Inshushinak II",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4497165",
 			"name": "Helu",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4497992",
 			"name": "Hishep-Ratep",
 			"wiki": "Hishep-ratep",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4497992",
 			"name": "Hishep-Ratep",
 			"wiki": "Hishep-ratep",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4497915",
 			"name": "Hita",
 			"wiki": "Khita",
+			"importance": 9,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q885563",
 			"name": "Humban-haltash III",
 			"wiki": "Humban-haltash_III",
+			"importance": 10,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1556640",
 			"name": "Humban-nikaš II",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q48339090",
 			"name": "Humban-Nikash III",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1636764",
 			"name": "Humban-Numena",
 			"wiki": "Humban-Numena",
+			"importance": 8,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q780767",
 			"name": "Humban-tahrah",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q9295028",
 			"name": "Hurbatila",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q889387",
 			"name": "Hutelutush-Inshushinak",
 			"wiki": "Hutelutush-Inshushinak",
+			"importance": 8,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4502590",
 			"name": "Hutran-Temti",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q15858754",
 			"name": "Hutran-Tepti",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4197840",
 			"name": "Idaddu I",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4197841",
 			"name": "Idaddu II",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q889393",
 			"name": "Igi-Halki",
 			"wiki": "Igi-Halki",
+			"importance": 9,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1661003",
 			"name": "Indabibi",
 			"wiki": "Indabibi",
+			"importance": 8,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4200673",
 			"name": "Indattu-Napir",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4200674",
 			"name": "Indattu-Temti",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1671883",
 			"name": "Inshushinak-shar-ili",
 			"wiki": "Inshushinak-shar-ili",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1533294",
 			"name": "Kidin-Hutran I",
 			"wiki": "Kidin-Hutran",
+			"importance": 9,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q13743235",
 			"name": "Kidin-Hutran III",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1740870",
 			"name": "Kidinu",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4220766",
 			"name": "Kindattu",
 			"wiki": "Kindattu",
+			"importance": 10,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1492457",
 			"name": "Kuduzulush I",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q972284",
 			"name": "Kutir-Nahhunte I",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q323908",
 			"name": "Kutir-Nahhunte III",
+			"importance": 11,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q885591",
 			"name": "Kutir-Nahhunte IV",
+			"importance": 6,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4269914",
 			"name": "Luh-ishan",
 			"wiki": "Luh-ishan",
+			"importance": 8,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4532047",
 			"name": "Lurak-Luhhan",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q3503760",
 			"name": "Martiya",
+			"importance": 6,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1964911",
 			"name": "Napiriša-untaš",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1396257",
 			"name": "Pahir-Ishshan",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q48746572",
 			"name": "Peli",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1571972",
 			"name": "Q1571972",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1740868",
 			"name": "Q1740868",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2496664",
 			"name": "Q2496664",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q391574",
 			"name": "Q391574",
+			"importance": 3,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4072274",
 			"name": "Q4072274",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4475341",
 			"name": "Q4475341",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q58835644",
 			"name": "Q58835644",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q613170",
 			"name": "Q613170",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757818",
 			"name": "Q757818",
+			"importance": 1,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757906",
 			"name": "Q757906",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q885379",
 			"name": "Q885379",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2230417",
 			"name": "Schalla",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q391572",
 			"name": "Shilhaha",
 			"wiki": "Shilhaha",
+			"importance": 7,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q323897",
 			"name": "Shilhak-Inshushinak",
 			"wiki": "Shilhak-Inshushinak",
+			"importance": 12,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q391583",
 			"name": "Shilhina-hamru-Lagamar",
 			"wiki": "Shilhina-hamru-Lagamar",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4419892",
 			"name": "Shimut-Wartash I",
 			"wiki": "Shimut-wartash_I",
+			"importance": 4,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4524293",
 			"name": "Shirukduh",
 			"wiki": "Shirukduh",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2290815",
 			"name": "Siwepalarhuhpak",
 			"wiki": "Siwe-Palar-Khuppak",
+			"importance": 9,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q392714",
 			"name": "Šutruk-Nahhunte III",
+			"importance": 9,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q392723",
 			"name": "Šutur-Nahhunte",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2391697",
 			"name": "Tammaritu",
 			"wiki": "Tammaritu_II",
+			"importance": 10,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q96479857",
 			"name": "Tammaritu (son of Urtak)",
 			"wiki": "Tammaritu_I",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1525323",
 			"name": "Tan-Ruhurater II.",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4451015",
 			"name": "Tan-Ruhuratir I",
+			"importance": 5,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2403108",
 			"name": "Temti-Agun",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1687831",
 			"name": "Tepti-Ahar",
 			"wiki": "Tepti-Ahar",
+			"importance": 8,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1636768",
 			"name": "Ummanigash (son of Urtak)",
 			"wiki": "Ummanigash_(son_of_Urtak)",
+			"importance": 10,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1268414",
 			"name": "Ummanunu",
+			"importance": 2,
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q878671",
 			"name": "Untash-Napirisha",
 			"wiki": "Untash-Napirisha",
+			"importance": 14,
 			"office": "Q59155756"
 		}
 	]

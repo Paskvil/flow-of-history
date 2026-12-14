@@ -22,42 +22,49 @@
 			"wd": "Q312910",
 			"name": "Aureolus",
 			"wiki": "Aureolus",
+			"importance": 32,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q265083",
 			"name": "Domitianus II",
 			"wiki": "Domitian_II",
+			"importance": 28,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q326560",
 			"name": "Laelian",
 			"wiki": "Laelian",
+			"importance": 31,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q310442",
 			"name": "Marcus Aurelius Marius",
 			"wiki": "Marcus_Aurelius_Marius",
+			"importance": 35,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q312603",
 			"name": "Postumus",
 			"wiki": "Postumus",
+			"importance": 41,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q312672",
 			"name": "Tetricus I",
 			"wiki": "Tetricus_I",
+			"importance": 43,
 			"office": "Q100740654"
 		},
 		{
 			"wd": "Q333770",
 			"name": "Victorinus",
 			"wiki": "Victorinus",
+			"importance": 34,
 			"office": "Q100740654"
 		}
 	]

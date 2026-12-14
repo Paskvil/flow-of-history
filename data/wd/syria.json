@@ -28,6 +28,7 @@
 			"wd": "Q780862",
 			"name": "Bahij al-Khatib",
 			"wiki": "Bahij_al-Khatib",
+			"importance": 14,
 			"office": "Q648464",
 			"from": "1939-07-08",
 			"to": "1941-04-05"
@@ -36,6 +37,7 @@
 			"wd": "Q59981",
 			"name": "Shukri al-Quwatli",
 			"wiki": "Shukri_al-Quwatli",
+			"importance": 32,
 			"office": "Q648464",
 			"from": "1946-04-17",
 			"to": "1949-03-29"
@@ -44,6 +46,7 @@
 			"wd": "Q167543",
 			"name": "Husni al-Za'im",
 			"wiki": "Husni_al-Za'im",
+			"importance": 26,
 			"office": "Q648464",
 			"from": "1949-03-30",
 			"to": "1949-08-14"
@@ -52,6 +55,7 @@
 			"wd": "Q423228",
 			"name": "Sami al-Henaaui",
 			"wiki": "Sami_al-Hinnawi",
+			"importance": 20,
 			"office": "Q648464",
 			"from": "1949-08-14",
 			"to": "1949-12-19"
@@ -60,6 +64,7 @@
 			"wd": "Q59930",
 			"name": "Hashim al-Atassi",
 			"wiki": "Hashim_al-Atassi",
+			"importance": 28,
 			"office": "Q648464",
 			"from": "1949-12",
 			"to": "1951-12-24"
@@ -68,6 +73,7 @@
 			"wd": "Q403564",
 			"name": "Fawzi Selu",
 			"wiki": "Fawzi_Selu",
+			"importance": 16,
 			"office": "Q648464",
 			"from": "1951-12-03",
 			"to": "1953-07-11"
@@ -76,6 +82,7 @@
 			"wd": "Q59471",
 			"name": "Adib Shishakli",
 			"wiki": "Adib_Shishakli",
+			"importance": 27,
 			"office": "Q648464",
 			"from": "1953-07",
 			"to": "1954-02"
@@ -84,6 +91,7 @@
 			"wd": "Q59930",
 			"name": "Hashim al-Atassi",
 			"wiki": "Hashim_al-Atassi",
+			"importance": 28,
 			"office": "Q648464",
 			"from": "1954-03-01",
 			"to": "1955-09-06"
@@ -92,6 +100,7 @@
 			"wd": "Q888030",
 			"name": "Maamun al-Kuzbari",
 			"wiki": "Maamun_al-Kuzbari",
+			"importance": 13,
 			"office": "Q648464",
 			"from": "1954",
 			"to": "1954"
@@ -100,6 +109,7 @@
 			"wd": "Q59981",
 			"name": "Shukri al-Quwatli",
 			"wiki": "Shukri_al-Quwatli",
+			"importance": 32,
 			"office": "Q648464",
 			"from": "1955-09-05",
 			"to": "1958-02-22"
@@ -108,6 +118,7 @@
 			"wd": "Q6406318",
 			"name": "Izzat al-Nuss",
 			"wiki": "Izzat_al-Nuss",
+			"importance": 10,
 			"office": "Q648464",
 			"from": "1961",
 			"to": "1961"
@@ -116,6 +127,7 @@
 			"wd": "Q888030",
 			"name": "Maamun al-Kuzbari",
 			"wiki": "Maamun_al-Kuzbari",
+			"importance": 13,
 			"office": "Q648464",
 			"from": "1961",
 			"to": "1961"
@@ -124,6 +136,7 @@
 			"wd": "Q169841",
 			"name": "Nazim al-Kudsi",
 			"wiki": "Nazim_al-Qudsi",
+			"importance": 24,
 			"office": "Q648464",
 			"from": "1961-12-14",
 			"to": "1963-03-08"
@@ -132,6 +145,7 @@
 			"wd": "Q471449",
 			"name": "Amin al-Hafez",
 			"wiki": "Amin_al-Hafiz",
+			"importance": 27,
 			"office": "Q648464",
 			"from": "1963",
 			"to": "1966"
@@ -140,6 +154,7 @@
 			"wd": "Q59434",
 			"name": "Luai al-Atassi",
 			"wiki": "Lu'ay_al-Atassi",
+			"importance": 24,
 			"office": "Q648464",
 			"from": "1963",
 			"to": "1963"
@@ -148,6 +163,7 @@
 			"wd": "Q59691",
 			"name": "Nureddin al-Atassi",
 			"wiki": "Nureddin_al-Atassi",
+			"importance": 29,
 			"office": "Q648464",
 			"from": "1966",
 			"to": "1970"
@@ -156,6 +172,7 @@
 			"wd": "Q169834",
 			"name": "Ahmad al-Khatib",
 			"wiki": "Ahmad_al-Khatib",
+			"importance": 19,
 			"office": "Q648464",
 			"from": "1970-11-18",
 			"to": "1971-02-22"
@@ -164,6 +181,7 @@
 			"wd": "Q118725",
 			"name": "Hafez al-Assad",
 			"wiki": "Hafez_al-Assad",
+			"importance": 97,
 			"office": "Q648464",
 			"from": "1971-02-22",
 			"to": "1971-03-11"
@@ -172,6 +190,7 @@
 			"wd": "Q118725",
 			"name": "Hafez al-Assad",
 			"wiki": "Hafez_al-Assad",
+			"importance": 97,
 			"office": "Q648464",
 			"from": "1971-03-12",
 			"to": "2000-06-10"
@@ -180,6 +199,7 @@
 			"wd": "Q307237",
 			"name": "Abdul Halim Khaddam",
 			"wiki": "Abdul_Halim_Khaddam",
+			"importance": 31,
 			"office": "Q648464",
 			"from": "2000-06-10",
 			"to": "2000-07-17"
@@ -188,6 +208,7 @@
 			"wd": "Q44329",
 			"name": "Bashar al-Assad",
 			"wiki": "Bashar_al-Assad",
+			"importance": 153,
 			"office": "Q648464",
 			"from": "2000-07-17",
 			"to": "2024-12-08"
@@ -196,6 +217,7 @@
 			"wd": "Q7934206",
 			"name": "Ahmed al-Sharaa",
 			"wiki": "Ahmed_al-Sharaa",
+			"importance": 83,
 			"office": "Q648464",
 			"from": "2025-01-29"
 		},
@@ -203,11 +225,13 @@
 			"wd": "Q4100465",
 			"name": "Nasuhi al-Bukhari",
 			"wiki": "Nasuhi_al-Bukhari",
+			"importance": 10,
 			"office": "Q648464"
 		},
 		{
 			"wd": "Q12216069",
 			"name": "Q12216069",
+			"importance": 1,
 			"office": "Q648464"
 		}
 	]

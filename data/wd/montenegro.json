@@ -32,6 +32,7 @@
 			"wd": "Q4957423",
 			"name": "Branislav Šoškić",
 			"wiki": "Branislav_Šoškić",
+			"importance": 5,
 			"office": "Q1149153",
 			"from": "1985",
 			"to": "1986"
@@ -40,6 +41,7 @@
 			"wd": "Q715893",
 			"name": "Momir Bulatović",
 			"wiki": "Momir_Bulatović",
+			"importance": 34,
 			"office": "Q1149153",
 			"from": "1990-12-23",
 			"to": "1992-04-28"
@@ -48,6 +50,7 @@
 			"wd": "Q715893",
 			"name": "Momir Bulatović",
 			"wiki": "Momir_Bulatović",
+			"importance": 34,
 			"office": "Q1149153",
 			"from": "1992-04-28",
 			"to": "1998-01-15"
@@ -56,6 +59,7 @@
 			"wd": "Q200305",
 			"name": "Milo Đukanović",
 			"wiki": "Milo_Đukanović",
+			"importance": 71,
 			"office": "Q1149153",
 			"from": "1998-01-15",
 			"to": "2002-11-25"
@@ -64,6 +68,7 @@
 			"wd": "Q57542",
 			"name": "Filip Vujanović",
 			"wiki": "Filip_Vujanović",
+			"importance": 71,
 			"office": "Q1149153",
 			"from": "2002-11-25",
 			"to": "2003-05-19"
@@ -72,6 +77,7 @@
 			"wd": "Q1254583",
 			"name": "Dragan Kujović",
 			"wiki": "Dragan_Kujović",
+			"importance": 9,
 			"office": "Q1149153",
 			"from": "2003-05-19",
 			"to": "2003-05-22"
@@ -80,6 +86,7 @@
 			"wd": "Q16085544",
 			"name": "Rifat Rastoder",
 			"wiki": "Rifat_Rastoder",
+			"importance": 7,
 			"office": "Q1149153",
 			"from": "2003-05-19",
 			"to": "2003-05-22"
@@ -88,6 +95,7 @@
 			"wd": "Q57542",
 			"name": "Filip Vujanović",
 			"wiki": "Filip_Vujanović",
+			"importance": 71,
 			"office": "Q1149153",
 			"from": "2003-05-22",
 			"to": "2018-05-20"
@@ -96,6 +104,7 @@
 			"wd": "Q200305",
 			"name": "Milo Đukanović",
 			"wiki": "Milo_Đukanović",
+			"importance": 71,
 			"office": "Q1149153",
 			"from": "2018-05-20",
 			"to": "2023-05-20"
@@ -104,6 +113,7 @@
 			"wd": "Q104417661",
 			"name": "Jakov Milatović",
 			"wiki": "Jakov_Milatović",
+			"importance": 53,
 			"office": "Q1149153",
 			"from": "2023-05-20"
 		},
@@ -111,78 +121,91 @@
 			"wd": "Q3491730",
 			"name": "Božina Ivanović",
 			"wiki": "Božina_Ivanović",
+			"importance": 3,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q4985108",
 			"name": "Budislav Šoškić",
 			"wiki": "Budislav_Šoškić",
+			"importance": 3,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q1254583",
 			"name": "Dragan Kujović",
 			"wiki": "Dragan_Kujović",
+			"importance": 9,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q5448463",
 			"name": "Filip Bajković",
 			"wiki": "Filip_Bajković",
+			"importance": 5,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q3539814",
 			"name": "Marko Orlandić",
 			"wiki": "Marko_Orlandić",
+			"importance": 7,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q27981192",
 			"name": "Miloš Radulović",
 			"wiki": "Miloš_Radulović_(politician)",
+			"importance": 4,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q6871381",
 			"name": "Miodrag Vlahović",
 			"wiki": "Miodrag_Vlahović_(politician,_born_1924)",
+			"importance": 2,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q3444531",
 			"name": "Niko Miljanić",
 			"wiki": "Niko_Miljanić",
+			"importance": 7,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q16380499",
 			"name": "Nikola Kovačević",
 			"wiki": "Nikola_Kovačević_(politician)",
+			"importance": 5,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q3446101",
 			"name": "Radivoje Brajović",
 			"wiki": "Radivoje_Brajović",
+			"importance": 7,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q6591444",
 			"name": "Veljko Milatović",
 			"wiki": "Veljko_Milatović",
+			"importance": 6,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q641395",
 			"name": "Veselin Đuranović",
 			"wiki": "Veselin_Đuranović",
+			"importance": 15,
 			"office": "Q1149153"
 		},
 		{
 			"wd": "Q863032",
 			"name": "Vidoje Žarković",
 			"wiki": "Vidoje_Žarković",
+			"importance": 9,
 			"office": "Q1149153"
 		}
 	]

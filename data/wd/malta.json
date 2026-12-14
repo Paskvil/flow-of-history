@@ -32,6 +32,7 @@
 			"wd": "Q356756",
 			"name": "Anthony Mamo",
 			"wiki": "Anthony_Mamo",
+			"importance": 34,
 			"office": "Q796593",
 			"from": "1974-12-13",
 			"to": "1976-12-27"
@@ -40,6 +41,7 @@
 			"wd": "Q250177",
 			"name": "Anton Buttigieg",
 			"wiki": "Anton_Buttigieg",
+			"importance": 26,
 			"office": "Q796593",
 			"from": "1976-12-27",
 			"to": "1981-12-27"
@@ -48,6 +50,7 @@
 			"wd": "Q168387",
 			"name": "Agatha Barbara",
 			"wiki": "Agatha_Barbara",
+			"importance": 55,
 			"office": "Q796593",
 			"from": "1982-02-15",
 			"to": "1987-02-15"
@@ -56,6 +59,7 @@
 			"wd": "Q167796",
 			"name": "Paul Xuereb",
 			"wiki": "Paul_Xuereb",
+			"importance": 24,
 			"office": "Q796593",
 			"from": "1987-02-16",
 			"to": "1989-04-04"
@@ -64,6 +68,7 @@
 			"wd": "Q167937",
 			"name": "Ċensu Tabone",
 			"wiki": "Ċensu_Tabone",
+			"importance": 30,
 			"office": "Q796593",
 			"from": "1989-04-04",
 			"to": "1994-04-04"
@@ -72,6 +77,7 @@
 			"wd": "Q167699",
 			"name": "Ugo Mifsud Bonnici",
 			"wiki": "Ugo_Mifsud_Bonnici",
+			"importance": 28,
 			"office": "Q796593",
 			"from": "1994-04-04",
 			"to": "1999-04-04"
@@ -80,6 +86,7 @@
 			"wd": "Q167724",
 			"name": "Guido de Marco",
 			"wiki": "Guido_de_Marco",
+			"importance": 38,
 			"office": "Q796593",
 			"from": "1999-04-04",
 			"to": "2004-04-04"
@@ -88,6 +95,7 @@
 			"wd": "Q152511",
 			"name": "Eddie Fenech Adami",
 			"wiki": "Eddie_Fenech_Adami",
+			"importance": 44,
 			"office": "Q796593",
 			"from": "2004-04-04",
 			"to": "2009-04-04"
@@ -96,6 +104,7 @@
 			"wd": "Q57502",
 			"name": "George Abela",
 			"wiki": "George_Abela",
+			"importance": 50,
 			"office": "Q796593",
 			"from": "2009-04-04",
 			"to": "2014-04-04"
@@ -104,6 +113,7 @@
 			"wd": "Q6762928",
 			"name": "Marie-Louise Coleiro Preca",
 			"wiki": "Marie-Louise_Coleiro_Preca",
+			"importance": 59,
 			"office": "Q796593",
 			"from": "2014-04-04",
 			"to": "2019-04-04"
@@ -112,6 +122,7 @@
 			"wd": "Q1508402",
 			"name": "George William Vella",
 			"wiki": "George_Vella",
+			"importance": 47,
 			"office": "Q796593",
 			"from": "2019-04-04",
 			"to": "2024-04-04"
@@ -120,12 +131,14 @@
 			"wd": "Q1647394",
 			"name": "Myriam Spiteri Debono",
 			"wiki": "Myriam_Spiteri_Debono",
+			"importance": 46,
 			"office": "Q796593",
 			"from": "2024-04-04"
 		},
 		{
 			"wd": "Q774900",
 			"name": "William of Aragon, Count of Malta",
+			"importance": 2,
 			"office": "Q796593"
 		}
 	]

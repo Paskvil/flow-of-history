@@ -37,6 +37,7 @@
 			"wd": "Q119702",
 			"name": "Anne of Great Britain",
 			"wiki": "Anne,_Queen_of_Great_Britain",
+			"importance": 94,
 			"office": "Q110324075",
 			"from": "1707-05-12",
 			"to": "1714-08-12"
@@ -45,6 +46,7 @@
 			"wd": "Q130805",
 			"name": "George I of Great Britain",
 			"wiki": "George_I_of_Great_Britain",
+			"importance": 85,
 			"office": "Q110324075",
 			"from": "1714-08-12",
 			"to": "1727-06-22"
@@ -53,6 +55,7 @@
 			"wd": "Q131981",
 			"name": "George II of Great Britain",
 			"wiki": "George_II_of_Great_Britain",
+			"importance": 89,
 			"office": "Q110324075",
 			"from": "1727-06-22",
 			"to": "1760-10-25"
@@ -61,6 +64,7 @@
 			"wd": "Q127318",
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
+			"importance": 108,
 			"office": "Q110324075",
 			"from": "1760-10-25",
 			"to": "1801-01-01"

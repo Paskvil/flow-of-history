@@ -22,6 +22,7 @@
 			"wd": "Q4795097",
 			"name": "Arnold I of Astarac",
 			"wiki": "Arnold_I_of_Astarac",
+			"importance": 4,
 			"office": "Q58356105",
 			"from": "926",
 			"to": "960"
@@ -29,6 +30,7 @@
 		{
 			"wd": "Q14325333",
 			"name": "Garcia Arnaud of Astarac",
+			"importance": 1,
 			"office": "Q58356105",
 			"from": "960",
 			"to": "975"
@@ -36,6 +38,7 @@
 		{
 			"wd": "Q14325435",
 			"name": "Arnaud II d'Astarac",
+			"importance": 2,
 			"office": "Q58356105",
 			"from": "975",
 			"to": "1023"
@@ -44,6 +47,7 @@
 			"wd": "Q3120251",
 			"name": "William I of Astarac",
 			"wiki": "William_I_of_Astarac",
+			"importance": 4,
 			"office": "Q58356105",
 			"from": "1023",
 			"to": "1075"
@@ -52,6 +56,7 @@
 			"wd": "Q18354554",
 			"name": "Sancho I of Astarac",
 			"wiki": "Sancho_I_of_Astarac",
+			"importance": 2,
 			"office": "Q58356105",
 			"from": "1075",
 			"to": "1119"
@@ -59,6 +64,7 @@
 		{
 			"wd": "Q28665586",
 			"name": "Bernard I",
+			"importance": 1,
 			"office": "Q58356105",
 			"from": "1119",
 			"to": "1145"
@@ -66,6 +72,7 @@
 		{
 			"wd": "Q28665600",
 			"name": "Sancho II",
+			"importance": 1,
 			"office": "Q58356105",
 			"from": "1145",
 			"to": "1153"
@@ -74,6 +81,7 @@
 			"wd": "Q4938130",
 			"name": "Bohemond of Astarac",
 			"wiki": "Bohemond_of_Astarac",
+			"importance": 3,
 			"office": "Q58356105",
 			"from": "1153",
 			"to": "1183"
@@ -81,6 +89,7 @@
 		{
 			"wd": "Q58361509",
 			"name": "Marquese of Astarac",
+			"importance": 1,
 			"office": "Q58356105",
 			"from": "1183"
 		},
@@ -88,6 +97,7 @@
 			"wd": "Q1054419",
 			"name": "Centule I of Astarac",
 			"wiki": "Centule_I_of_Astarac",
+			"importance": 3,
 			"office": "Q58356105",
 			"from": "1200",
 			"to": "1230"
@@ -95,6 +105,7 @@
 		{
 			"wd": "Q28664641",
 			"name": "Centule II, Count of Astarac",
+			"importance": 1,
 			"office": "Q58356105",
 			"from": "1230",
 			"to": "1249-08-30"

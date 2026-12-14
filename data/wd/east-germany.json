@@ -54,6 +54,7 @@
 			"wd": "Q65917",
 			"name": "Wilhelm Pieck",
 			"wiki": "Wilhelm_Pieck",
+			"importance": 57,
 			"office": "Q2114953",
 			"from": "1949-10-11",
 			"to": "1960-09-07"
@@ -62,6 +63,7 @@
 			"wd": "Q2628",
 			"name": "Walter Ulbricht",
 			"wiki": "Walter_Ulbricht",
+			"importance": 76,
 			"office": "Q889294",
 			"from": "1960-09-12",
 			"to": "1973-08-01"
@@ -70,6 +72,7 @@
 			"wd": "Q61659",
 			"name": "Friedrich Ebert Jr.",
 			"wiki": "Friedrich_Ebert_Jr.",
+			"importance": 28,
 			"office": "Q889294",
 			"from": "1973-08-01",
 			"to": "1973-10-03"
@@ -78,6 +81,7 @@
 			"wd": "Q2610",
 			"name": "Willi Stoph",
 			"wiki": "Willi_Stoph",
+			"importance": 44,
 			"office": "Q889294",
 			"from": "1973-10-03",
 			"to": "1976-10-26"
@@ -86,6 +90,7 @@
 			"wd": "Q2607",
 			"name": "Erich Honecker",
 			"wiki": "Erich_Honecker",
+			"importance": 97,
 			"office": "Q889294",
 			"from": "1976-10-29",
 			"to": "1989-10-24"
@@ -94,6 +99,7 @@
 			"wd": "Q2602",
 			"name": "Egon Krenz",
 			"wiki": "Egon_Krenz",
+			"importance": 56,
 			"office": "Q889294",
 			"from": "1989-10-17",
 			"to": "1989-12-06"
@@ -102,6 +108,7 @@
 			"wd": "Q2601",
 			"name": "Manfred Gerlach",
 			"wiki": "Manfred_Gerlach",
+			"importance": 36,
 			"office": "Q889294",
 			"from": "1989-12-06",
 			"to": "1990-04-05"

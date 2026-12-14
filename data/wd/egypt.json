@@ -32,6 +32,7 @@
 			"wd": "Q104392",
 			"name": "Mohamed Naguib",
 			"wiki": "Mohamed_Naguib",
+			"importance": 61,
 			"office": "Q15618993",
 			"from": "1953-06-18",
 			"to": "1954-11-14"
@@ -40,6 +41,7 @@
 			"wd": "Q39524",
 			"name": "Gamal Abdel Nasser",
 			"wiki": "Gamal_Abdel_Nasser",
+			"importance": 130,
 			"office": "Q15618993",
 			"from": "1956-06-23",
 			"to": "1970-09-28"
@@ -48,6 +50,7 @@
 			"wd": "Q144615",
 			"name": "Zakaria Mohieddin",
 			"wiki": "Zakaria_Mohieddin",
+			"importance": 17,
 			"office": "Q15618993",
 			"from": "1967-06-09",
 			"to": "1967-06-11"
@@ -56,6 +59,7 @@
 			"wd": "Q42013",
 			"name": "Anwar Sadat",
 			"wiki": "Anwar_Sadat",
+			"importance": 127,
 			"office": "Q15618993",
 			"from": "1970-09-28",
 			"to": "1970-10-15"
@@ -64,6 +68,7 @@
 			"wd": "Q42013",
 			"name": "Anwar Sadat",
 			"wiki": "Anwar_Sadat",
+			"importance": 127,
 			"office": "Q15618993",
 			"from": "1970-10-15",
 			"to": "1981-10-06"
@@ -72,6 +77,7 @@
 			"wd": "Q733919",
 			"name": "Sufi Abu Taleb",
 			"wiki": "Sufi_Abu_Taleb",
+			"importance": 27,
 			"office": "Q15618993",
 			"from": "1981-10-06",
 			"to": "1981-10-14"
@@ -80,6 +86,7 @@
 			"wd": "Q34105",
 			"name": "Hosni Mubarak",
 			"wiki": "Hosni_Mubarak",
+			"importance": 137,
 			"office": "Q15618993",
 			"from": "1981-10-14",
 			"to": "2011-02-11"
@@ -88,6 +95,7 @@
 			"wd": "Q4631",
 			"name": "Mohamed Morsi",
 			"wiki": "Mohamed_Morsi",
+			"importance": 117,
 			"office": "Q15618993",
 			"from": "2012-06-30",
 			"to": "2013-07-03"
@@ -96,6 +104,7 @@
 			"wd": "Q13593432",
 			"name": "Adly Mansour",
 			"wiki": "Adly_Mansour",
+			"importance": 49,
 			"office": "Q15618993",
 			"from": "2013-07-03",
 			"to": "2014-06-08"
@@ -104,6 +113,7 @@
 			"wd": "Q307871",
 			"name": "Abdel Fattah el-Sisi",
 			"wiki": "Abdel_Fattah_el-Sisi",
+			"importance": 106,
 			"office": "Q15618993",
 			"from": "2014-06-08"
 		}

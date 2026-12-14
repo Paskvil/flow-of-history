@@ -52,6 +52,7 @@
 			"wd": "Q334923",
 			"name": "Abu Bakr",
 			"wiki": "Abu_Bakr",
+			"importance": 130,
 			"office": "Q180465",
 			"from": "632-06-11",
 			"to": "634-08-25"
@@ -60,6 +61,7 @@
 			"wd": "Q8467",
 			"name": "Umar ibn Al-Khattāb",
 			"wiki": "Umar",
+			"importance": 154,
 			"office": "Q180465",
 			"from": "634-08-25",
 			"to": "644-11-06"
@@ -68,6 +70,7 @@
 			"wd": "Q37731",
 			"name": "Uthman ibn Affan",
 			"wiki": "Uthman",
+			"importance": 109,
 			"office": "Q180465",
 			"from": "644-11-08",
 			"to": "656-06-17"
@@ -76,6 +79,7 @@
 			"wd": "Q39619",
 			"name": "Alī ibn Abī Ṭālib",
 			"wiki": "Ali",
+			"importance": 152,
 			"office": "Q180465",
 			"from": "656",
 			"to": "661-01-30"
@@ -84,6 +88,7 @@
 			"wd": "Q182914",
 			"name": "Hasan ibn Ali",
 			"wiki": "Hasan_ibn_Ali",
+			"importance": 80,
 			"office": "Q180465",
 			"from": "661",
 			"to": "661-08"

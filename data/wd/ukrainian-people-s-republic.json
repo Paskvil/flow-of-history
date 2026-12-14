@@ -44,6 +44,7 @@
 			"wd": "Q2494143",
 			"name": "Volodymyr Vynnychenko",
 			"wiki": "Volodymyr_Vynnychenko",
+			"importance": 39,
 			"office": "Q97771044",
 			"from": "1918-12-19",
 			"to": "1919-02-13"
@@ -52,6 +53,7 @@
 			"wd": "Q212676",
 			"name": "Symon Petliura",
 			"wiki": "Symon_Petliura",
+			"importance": 64,
 			"office": "Q97771044",
 			"from": "1919-02-13",
 			"to": "1926-05-25"
@@ -60,6 +62,7 @@
 			"wd": "Q510930",
 			"name": "Andriy Livytskyi",
 			"wiki": "Andriy_Livytskyi",
+			"importance": 15,
 			"office": "Q97771044",
 			"from": "1926-05-25",
 			"to": "1948-07-10"

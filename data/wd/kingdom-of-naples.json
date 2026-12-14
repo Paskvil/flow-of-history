@@ -32,6 +32,7 @@
 			"wd": "Q314331",
 			"name": "Charles II of Naples",
 			"wiki": "Charles_II_of_Naples",
+			"importance": 40,
 			"office": "Q21096118",
 			"from": "1285",
 			"to": "1309"
@@ -40,6 +41,7 @@
 			"wd": "Q311861",
 			"name": "Charles III of Naples",
 			"wiki": "Charles_III_of_Naples",
+			"importance": 41,
 			"office": "Q21096118",
 			"from": "1382-05-20",
 			"to": "1386-03-04"
@@ -48,6 +50,7 @@
 			"wd": "Q36234",
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
+			"importance": 75,
 			"office": "Q21096118",
 			"from": "1734-05-10",
 			"to": "1759-10-06"
@@ -56,6 +59,7 @@
 			"wd": "Q7726",
 			"name": "Joseph Bonaparte",
 			"wiki": "Joseph_Bonaparte",
+			"importance": 70,
 			"office": "Q21096118",
 			"from": "1806-03-30",
 			"to": "1808-07-05"
@@ -64,41 +68,48 @@
 			"wd": "Q312304",
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
+			"importance": 54,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q3337857",
 			"name": "Alonso",
+			"importance": 2,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q332717",
 			"name": "Ferdinand II of the Two Sicilies",
 			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
+			"importance": 42,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q317593",
 			"name": "Ladislaus of Naples",
 			"wiki": "Ladislaus_of_Naples",
+			"importance": 36,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q34417",
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
+			"importance": 111,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q2057918",
 			"name": "Philip of Sicily",
 			"wiki": "Philip_of_Sicily",
+			"importance": 14,
 			"office": "Q21096118"
 		},
 		{
 			"wd": "Q193901",
 			"name": "Roger II of Sicily",
 			"wiki": "Roger_II_of_Sicily",
+			"importance": 53,
 			"office": "Q21096118"
 		}
 	]

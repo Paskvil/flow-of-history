@@ -32,6 +32,7 @@
 			"wd": "Q379554",
 			"name": "Jānis Čakste",
 			"wiki": "Jānis_Čakste",
+			"importance": 42,
 			"office": "Q218014",
 			"from": "1922-11-14",
 			"to": "1927-03-14"
@@ -40,6 +41,7 @@
 			"wd": "Q2093627",
 			"name": "Pauls Kalniņš",
 			"wiki": "Pauls_Kalniņš",
+			"importance": 16,
 			"office": "Q218014",
 			"from": "1927-03-14",
 			"to": "1927-04-08"
@@ -48,6 +50,7 @@
 			"wd": "Q366054",
 			"name": "Gustavs Zemgals",
 			"wiki": "Gustavs_Zemgals",
+			"importance": 32,
 			"office": "Q218014",
 			"from": "1927-04-08",
 			"to": "1930-09-04"
@@ -56,6 +59,7 @@
 			"wd": "Q382253",
 			"name": "Alberts Kviesis",
 			"wiki": "Alberts_Kviesis",
+			"importance": 31,
 			"office": "Q218014",
 			"from": "1930-04-09",
 			"to": "1936-04-11"
@@ -64,6 +68,7 @@
 			"wd": "Q298041",
 			"name": "Kārlis Ulmanis",
 			"wiki": "Kārlis_Ulmanis",
+			"importance": 51,
 			"office": "Q218014",
 			"from": "1936-04-11",
 			"to": "1940-07-21"
@@ -72,6 +77,7 @@
 			"wd": "Q60106",
 			"name": "Guntis Ulmanis",
 			"wiki": "Guntis_Ulmanis",
+			"importance": 43,
 			"office": "Q218014",
 			"from": "1993-07-07",
 			"to": "1999-07-07"
@@ -80,6 +86,7 @@
 			"wd": "Q151301",
 			"name": "Vaira Vīķe-Freiberga",
 			"wiki": "Vaira_Vīķe-Freiberga",
+			"importance": 59,
 			"office": "Q218014",
 			"from": "1999-07-08",
 			"to": "2007-07-08"
@@ -88,6 +95,7 @@
 			"wd": "Q182673",
 			"name": "Valdis Zatlers",
 			"wiki": "Valdis_Zatlers",
+			"importance": 60,
 			"office": "Q218014",
 			"from": "2007-07-08",
 			"to": "2011-07-08"
@@ -96,6 +104,7 @@
 			"wd": "Q57506",
 			"name": "Andris Bērziņš",
 			"wiki": "Andris_Bērziņš_(president)",
+			"importance": 52,
 			"office": "Q218014",
 			"from": "2011-07-08",
 			"to": "2015-07-07"
@@ -104,6 +113,7 @@
 			"wd": "Q2416022",
 			"name": "Raimonds Vējonis",
 			"wiki": "Raimonds_Vējonis",
+			"importance": 58,
 			"office": "Q218014",
 			"from": "2015-07-08",
 			"to": "2019-07-08"
@@ -112,6 +122,7 @@
 			"wd": "Q348043",
 			"name": "Egils Levits",
 			"wiki": "Egils_Levits",
+			"importance": 57,
 			"office": "Q218014",
 			"from": "2019-07-08",
 			"to": "2023-07-08"
@@ -120,6 +131,7 @@
 			"wd": "Q3047551",
 			"name": "Edgars Rinkēvičs",
 			"wiki": "Edgars_Rinkēvičs",
+			"importance": 61,
 			"office": "Q218014",
 			"from": "2023-07-08"
 		}

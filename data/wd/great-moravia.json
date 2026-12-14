@@ -36,24 +36,28 @@
 			"wd": "Q433975",
 			"name": "Mojmir I",
 			"wiki": "Mojmir_I_of_Moravia",
+			"importance": 27,
 			"office": "Q9381558"
 		},
 		{
 			"wd": "Q551716",
 			"name": "Mojmir II",
 			"wiki": "Mojmir_II_of_Moravia",
+			"importance": 21,
 			"office": "Q9381558"
 		},
 		{
 			"wd": "Q347148",
 			"name": "Rastislav",
 			"wiki": "Rastislav_of_Moravia",
+			"importance": 33,
 			"office": "Q9381558"
 		},
 		{
 			"wd": "Q437589",
 			"name": "Svatopluk I",
 			"wiki": "Svatopluk_I_of_Moravia",
+			"importance": 34,
 			"office": "Q9381558"
 		}
 	]

@@ -44,6 +44,7 @@
 			"wd": "Q189732",
 			"name": "Leonid Kravchuk",
 			"wiki": "Leonid_Kravchuk",
+			"importance": 88,
 			"office": "Q579677",
 			"from": "1991-12-05",
 			"to": "1994-07-19"
@@ -52,6 +53,7 @@
 			"wd": "Q629702",
 			"name": "Leonid Kuchma",
 			"wiki": "Leonid_Kuchma",
+			"importance": 90,
 			"office": "Q579677",
 			"from": "1994-07-19",
 			"to": "2005-01-23"
@@ -60,6 +62,7 @@
 			"wd": "Q1459699",
 			"name": "Viktor Yushchenko",
 			"wiki": "Viktor_Yushchenko",
+			"importance": 108,
 			"office": "Q579677",
 			"from": "2005-01-23",
 			"to": "2010-02-25"
@@ -68,6 +71,7 @@
 			"wd": "Q1459658",
 			"name": "Viktor Yanukovych",
 			"wiki": "Viktor_Yanukovych",
+			"importance": 119,
 			"office": "Q579677",
 			"from": "2010-02-25",
 			"to": "2014-02-22"
@@ -76,6 +80,7 @@
 			"wd": "Q15850",
 			"name": "Oleksandr Turchynov",
 			"wiki": "Oleksandr_Turchynov",
+			"importance": 65,
 			"office": "Q579677",
 			"from": "2014-02-23",
 			"to": "2014-06-07"
@@ -84,6 +89,7 @@
 			"wd": "Q58077",
 			"name": "Petro Poroshenko",
 			"wiki": "Petro_Poroshenko",
+			"importance": 122,
 			"office": "Q579677",
 			"from": "2014-06-07",
 			"to": "2019-05-20"
@@ -92,12 +98,14 @@
 			"wd": "Q3874799",
 			"name": "Volodymyr Zelenskyy",
 			"wiki": "Volodymyr_Zelenskyy",
+			"importance": 215,
 			"office": "Q579677",
 			"from": "2019-05-20"
 		},
 		{
 			"wd": "Q114042732",
 			"name": "Vasily Petrovych Goloborodko",
+			"importance": 2,
 			"office": "Q579677"
 		}
 	]

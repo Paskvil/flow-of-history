@@ -36,6 +36,7 @@
 			"wd": "Q558533",
 			"name": "Valamir",
 			"wiki": "Valamir",
+			"importance": 30,
 			"office": "Q22953196",
 			"from": "447",
 			"to": "465"
@@ -44,6 +45,7 @@
 			"wd": "Q334777",
 			"name": "Theodemir",
 			"wiki": "Theodemir_(Ostrogothic_king)",
+			"importance": 33,
 			"office": "Q22953196",
 			"from": "470",
 			"to": "475"
@@ -52,6 +54,7 @@
 			"wd": "Q105105",
 			"name": "Theodoric the Great",
 			"wiki": "Theodoric_the_Great",
+			"importance": 86,
 			"office": "Q22953196",
 			"from": "475",
 			"to": "526-09-01"
@@ -60,6 +63,7 @@
 			"wd": "Q110895",
 			"name": "Athalaric",
 			"wiki": "Athalaric",
+			"importance": 45,
 			"office": "Q22953196",
 			"from": "526",
 			"to": "534"
@@ -68,6 +72,7 @@
 			"wd": "Q312601",
 			"name": "Theodahad",
 			"wiki": "Theodahad",
+			"importance": 39,
 			"office": "Q22953196",
 			"from": "534",
 			"to": "536"
@@ -76,6 +81,7 @@
 			"wd": "Q312607",
 			"name": "Vitiges",
 			"wiki": "Vitiges",
+			"importance": 39,
 			"office": "Q22953196",
 			"from": "536",
 			"to": "540"
@@ -84,6 +90,7 @@
 			"wd": "Q159707",
 			"name": "Totila",
 			"wiki": "Totila",
+			"importance": 50,
 			"office": "Q22953196",
 			"from": "541-11",
 			"to": "552-07-03"
@@ -92,6 +99,7 @@
 			"wd": "Q310031",
 			"name": "Teia",
 			"wiki": "Teia",
+			"importance": 34,
 			"office": "Q22953196",
 			"from": "551",
 			"to": "552-09"
@@ -99,40 +107,47 @@
 		{
 			"wd": "Q2576063",
 			"name": "Athanerik",
+			"importance": 4,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q28987",
 			"name": "Ermanaric",
 			"wiki": "Ermanaric",
+			"importance": 39,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q1413462",
 			"name": "Filimer",
 			"wiki": "Filimer",
+			"importance": 11,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q3293815",
 			"name": "Vandalarius",
+			"importance": 8,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q2010788",
 			"name": "Viderico",
+			"importance": 8,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q12093418",
 			"name": "Vinitharius",
 			"wiki": "Vinithar",
+			"importance": 9,
 			"office": "Q22953196"
 		},
 		{
 			"wd": "Q2047960",
 			"name": "Vithimiris",
 			"wiki": "Vithimir",
+			"importance": 20,
 			"office": "Q22953196"
 		}
 	]

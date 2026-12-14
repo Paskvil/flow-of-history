@@ -28,6 +28,7 @@
 			"wd": "Q8581",
 			"name": "Saladin",
 			"wiki": "Saladin",
+			"importance": 159,
 			"office": "Q4115925",
 			"from": "1169",
 			"to": "1193"
@@ -36,6 +37,7 @@
 			"wd": "Q249058",
 			"name": "Al-Aziz Uthman",
 			"wiki": "Al-Aziz_Uthman",
+			"importance": 31,
 			"office": "Q4115925",
 			"from": "1193-03-11",
 			"to": "1198-12-06"
@@ -44,6 +46,7 @@
 			"wd": "Q294031",
 			"name": "Al-Mansur Nasir al-Din Muhammad",
 			"wiki": "Al-Mansur_Nasir_al-Din_Muhammad",
+			"importance": 23,
 			"office": "Q4115925",
 			"from": "1198-12-06",
 			"to": "1200-02"
@@ -52,6 +55,7 @@
 			"wd": "Q285133",
 			"name": "Al-Adil I",
 			"wiki": "Al-Adil_I",
+			"importance": 37,
 			"office": "Q4115925",
 			"from": "1200",
 			"to": "1217"
@@ -60,6 +64,7 @@
 			"wd": "Q293464",
 			"name": "Al-Kamil",
 			"wiki": "Al-Kamil",
+			"importance": 39,
 			"office": "Q4115925",
 			"from": "1218",
 			"to": "1238"
@@ -68,6 +73,7 @@
 			"wd": "Q294314",
 			"name": "Al-Adil II",
 			"wiki": "Al-Adil_II",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1238",
 			"to": "1240"
@@ -76,6 +82,7 @@
 			"wd": "Q293559",
 			"name": "As-Salih Najm al-din Ayyub",
 			"wiki": "As-Salih_Ayyub",
+			"importance": 31,
 			"office": "Q4115925",
 			"from": "1240",
 			"to": "1249"
@@ -84,6 +91,7 @@
 			"wd": "Q327189",
 			"name": "Al-Muazzam Turanshah",
 			"wiki": "Al-Muazzam_Turanshah",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1249",
 			"to": "1250"
@@ -92,6 +100,7 @@
 			"wd": "Q464920",
 			"name": "Shajar al-Durr",
 			"wiki": "Shajar_al-Durr",
+			"importance": 42,
 			"office": "Q4115925",
 			"from": "1250-05-09",
 			"to": "1250-07"
@@ -100,6 +109,7 @@
 			"wd": "Q309461",
 			"name": "Al-Ashraf",
 			"wiki": "Al-Ashraf_Musa,_Sultan_of_Egypt",
+			"importance": 15,
 			"office": "Q4115925",
 			"from": "1250",
 			"to": "1254"
@@ -108,6 +118,7 @@
 			"wd": "Q327441",
 			"name": "Aybak",
 			"wiki": "Aybak",
+			"importance": 31,
 			"office": "Q4115925",
 			"from": "1250-07",
 			"to": "1250-07"
@@ -116,6 +127,7 @@
 			"wd": "Q327441",
 			"name": "Aybak",
 			"wiki": "Aybak",
+			"importance": 31,
 			"office": "Q4115925",
 			"from": "1254",
 			"to": "1257"
@@ -124,6 +136,7 @@
 			"wd": "Q290392",
 			"name": "Al-Mansur Ali",
 			"wiki": "Al-Mansur_Ali",
+			"importance": 30,
 			"office": "Q4115925",
 			"from": "1257",
 			"to": "1259"
@@ -132,6 +145,7 @@
 			"wd": "Q336471",
 			"name": "Qutuz",
 			"wiki": "Qutuz",
+			"importance": 42,
 			"office": "Q4115925",
 			"from": "1259-11",
 			"to": "1260-10-31"
@@ -140,6 +154,7 @@
 			"wd": "Q192960",
 			"name": "Baibars",
 			"wiki": "Baybars",
+			"importance": 52,
 			"office": "Q4115925",
 			"from": "1260-10-31",
 			"to": "1277-07-08"
@@ -148,6 +163,7 @@
 			"wd": "Q349370",
 			"name": "Al-Said Barakah",
 			"wiki": "Al-Sa'id_Baraka",
+			"importance": 26,
 			"office": "Q4115925",
 			"from": "1277-07-10",
 			"to": "1279-08"
@@ -156,6 +172,7 @@
 			"wd": "Q249074",
 			"name": "Solamish",
 			"wiki": "Solamish",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1279-08",
 			"to": "1279-11"
@@ -164,6 +181,7 @@
 			"wd": "Q249121",
 			"name": "Qalawun",
 			"wiki": "Qalawun",
+			"importance": 37,
 			"office": "Q4115925",
 			"from": "1279-11",
 			"to": "1290-11-17"
@@ -172,6 +190,7 @@
 			"wd": "Q392815",
 			"name": "Al-Ashraf Khalil",
 			"wiki": "Al-Ashraf_Khalil",
+			"importance": 31,
 			"office": "Q4115925",
 			"from": "1290-11-19",
 			"to": "1293-12-19"
@@ -180,6 +199,7 @@
 			"wd": "Q293505",
 			"name": "Al-Nasir Muhammad",
 			"wiki": "Al-Nasir_Muhammad",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1293-12-21",
 			"to": "1294-12"
@@ -188,6 +208,7 @@
 			"wd": "Q558359",
 			"name": "Al-Adil Kitbugha",
 			"wiki": "Al-Adil_Kitbugha",
+			"importance": 21,
 			"office": "Q4115925",
 			"from": "1294-12",
 			"to": "1296-12-14"
@@ -196,6 +217,7 @@
 			"wd": "Q558157",
 			"name": "Lajin",
 			"wiki": "Lajin",
+			"importance": 24,
 			"office": "Q4115925",
 			"from": "1296-12-14",
 			"to": "1299-01-23"
@@ -204,6 +226,7 @@
 			"wd": "Q293505",
 			"name": "Al-Nasir Muhammad",
 			"wiki": "Al-Nasir_Muhammad",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1299-01-23",
 			"to": "1309-03"
@@ -212,6 +235,7 @@
 			"wd": "Q558305",
 			"name": "Baibars II",
 			"wiki": "Baybars_II",
+			"importance": 22,
 			"office": "Q4115925",
 			"from": "1308",
 			"to": "1309"
@@ -220,6 +244,7 @@
 			"wd": "Q558305",
 			"name": "Baibars II",
 			"wiki": "Baybars_II",
+			"importance": 22,
 			"office": "Q4115925",
 			"from": "1309-04",
 			"to": "1310-03-13"
@@ -228,6 +253,7 @@
 			"wd": "Q293505",
 			"name": "Al-Nasir Muhammad",
 			"wiki": "Al-Nasir_Muhammad",
+			"importance": 28,
 			"office": "Q4115925",
 			"from": "1310-03-13",
 			"to": "1341-06-14"
@@ -236,6 +262,7 @@
 			"wd": "Q286582",
 			"name": "Saif ad-Din Abu-Bakr",
 			"wiki": "Al-Mansur_Abu_Bakr",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1341-06-15",
 			"to": "1341-08-13"
@@ -244,6 +271,7 @@
 			"wd": "Q425325",
 			"name": "Kujuk",
 			"wiki": "Al-Ashraf_Kujuk",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1341-08-13",
 			"to": "1342-01-29"
@@ -252,6 +280,7 @@
 			"wd": "Q482338",
 			"name": "Shihab ad-Din Ahmad",
 			"wiki": "Al-Nasir_Ahmad,_Sultan_of_Egypt",
+			"importance": 18,
 			"office": "Q4115925",
 			"from": "1342-01-29",
 			"to": "1342-07-05"
@@ -260,6 +289,7 @@
 			"wd": "Q280412",
 			"name": "Al-Salih Ismail",
 			"wiki": "Al-Salih_Ismail,_Sultan_of_Egypt",
+			"importance": 18,
 			"office": "Q4115925",
 			"from": "1342-06",
 			"to": "1345-08"
@@ -268,6 +298,7 @@
 			"wd": "Q294139",
 			"name": "Al-Kamil Shaban",
 			"wiki": "Al-Kamil_Sha'ban",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1345-08",
 			"to": "1346-09"
@@ -276,6 +307,7 @@
 			"wd": "Q294130",
 			"name": "Al-Mudhàffar Hajjí",
 			"wiki": "Al-Muzaffar_Hajji",
+			"importance": 17,
 			"office": "Q4115925",
 			"from": "1346-09",
 			"to": "1347-12"
@@ -284,6 +316,7 @@
 			"wd": "Q288557",
 			"name": "An-Nàssir Hàssan",
 			"wiki": "Al-Nasir_Hasan",
+			"importance": 21,
 			"office": "Q4115925",
 			"from": "1347-12",
 			"to": "1351-08"
@@ -292,6 +325,7 @@
 			"wd": "Q288013",
 			"name": "Al-Salih Salih",
 			"wiki": "As-Salih_Salih",
+			"importance": 18,
 			"office": "Q4115925",
 			"from": "1351",
 			"to": "1354"
@@ -300,6 +334,7 @@
 			"wd": "Q288557",
 			"name": "An-Nàssir Hàssan",
 			"wiki": "Al-Nasir_Hasan",
+			"importance": 21,
 			"office": "Q4115925",
 			"from": "1355-10",
 			"to": "1361-03-25"
@@ -308,6 +343,7 @@
 			"wd": "Q288580",
 			"name": "al-Mansur Muhammad",
 			"wiki": "Al-Mansur_Muhammad,_Sultan_of_Egypt",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1361-03-25",
 			"to": "1363-06-06"
@@ -316,6 +352,7 @@
 			"wd": "Q286592",
 			"name": "Al-Ashraf Sha'ban",
 			"wiki": "Al-Ashraf_Sha'ban",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1363-04-06",
 			"to": "1377-03-23"
@@ -324,6 +361,7 @@
 			"wd": "Q288507",
 			"name": "Al-Mansur Alà-ad-Din Alí",
 			"wiki": "Al-Mansur_Ali_II,_Sultan_of_Egypt",
+			"importance": 16,
 			"office": "Q4115925",
 			"from": "1377-03-23",
 			"to": "1381-05"
@@ -332,6 +370,7 @@
 			"wd": "Q286573",
 			"name": "Al-Salih Hajji",
 			"wiki": "Al-Salih_Hajji",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1381",
 			"to": "1382"
@@ -340,6 +379,7 @@
 			"wd": "Q286573",
 			"name": "Al-Salih Hajji",
 			"wiki": "Al-Salih_Hajji",
+			"importance": 20,
 			"office": "Q4115925",
 			"from": "1389",
 			"to": "1390"
@@ -348,6 +388,7 @@
 			"wd": "Q698037",
 			"name": "Nasir-ad-Din Faraj",
 			"wiki": "An-Nasir_Faraj",
+			"importance": 22,
 			"office": "Q4115925",
 			"from": "1399-07",
 			"to": "1405-09"
@@ -356,6 +397,7 @@
 			"wd": "Q558111",
 			"name": "Al-Manszúr Abd al-Azíz",
 			"wiki": "Izz_al-Din_Abd_al-Aziz",
+			"importance": 16,
 			"office": "Q4115925",
 			"from": "1405-09-29",
 			"to": "1405-11"
@@ -364,6 +406,7 @@
 			"wd": "Q698037",
 			"name": "Nasir-ad-Din Faraj",
 			"wiki": "An-Nasir_Faraj",
+			"importance": 22,
 			"office": "Q4115925",
 			"from": "1405-11",
 			"to": "1412-05"
@@ -372,6 +415,7 @@
 			"wd": "Q210445",
 			"name": "Al-Musta'in",
 			"wiki": "Al-Musta'in_(Egypt)",
+			"importance": 24,
 			"office": "Q4115925",
 			"from": "1412",
 			"to": "1412"
@@ -380,6 +424,7 @@
 			"wd": "Q928434",
 			"name": "Hamoud bin Mohammed Al Busaidi",
 			"wiki": "Hamoud_bin_Mohammed_of_Zanzibar",
+			"importance": 19,
 			"office": "Q4115925",
 			"from": "1896-08-27",
 			"to": "1902-07-18"
@@ -388,24 +433,28 @@
 			"wd": "Q11908849",
 			"name": "Baydara",
 			"wiki": "Baydara",
+			"importance": 5,
 			"office": "Q4115925"
 		},
 		{
 			"wd": "Q311839",
 			"name": "Fuad I of Egypt",
 			"wiki": "Fuad_I_of_Egypt",
+			"importance": 51,
 			"office": "Q4115925"
 		},
 		{
 			"wd": "Q365930",
 			"name": "Hussein Kamel of Egypt",
 			"wiki": "Hussein_Kamel_of_Egypt",
+			"importance": 39,
 			"office": "Q4115925"
 		},
 		{
 			"wd": "Q76876122",
 			"name": "Mohammad ben Ali al-Khalanji",
 			"wiki": "Muhammad_ibn_Ali_al-Khalanji",
+			"importance": 3,
 			"office": "Q4115925"
 		}
 	]

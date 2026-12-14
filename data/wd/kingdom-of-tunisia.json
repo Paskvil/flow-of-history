@@ -32,6 +32,7 @@
 			"wd": "Q3126551",
 			"name": "Hammouda Pacha Bey",
 			"wiki": "Hammuda_Pasha_Bey",
+			"importance": 10,
 			"office": "Q744514",
 			"from": "1631",
 			"to": "1666"
@@ -40,6 +41,7 @@
 			"wd": "Q3318438",
 			"name": "Mohamed Bey El Mouradi",
 			"wiki": "Mohamed_Bey_El_Mouradi",
+			"importance": 5,
 			"office": "Q744514",
 			"from": "1675",
 			"to": "1696-10-14"
@@ -48,6 +50,7 @@
 			"wd": "Q3441162",
 			"name": "Romdhane Bey",
 			"wiki": "Ramadan_(Muradid_bey)",
+			"importance": 5,
 			"office": "Q744514",
 			"from": "1696",
 			"to": "1699"
@@ -56,6 +59,7 @@
 			"wd": "Q3147491",
 			"name": "Ibrahim Sharif",
 			"wiki": "Ibrahim_Sharif_of_Tunis",
+			"importance": 5,
 			"office": "Q744514",
 			"from": "1702-06-09",
 			"to": "1705-07-10"
@@ -64,6 +68,7 @@
 			"wd": "Q1324998",
 			"name": "Al-Husayn I ibn Ali",
 			"wiki": "Al-Husayn_I_ibn_Ali",
+			"importance": 18,
 			"office": "Q744514",
 			"from": "1705-07-15",
 			"to": "1735-09-07"
@@ -72,6 +77,7 @@
 			"wd": "Q2141486",
 			"name": "Abu l-Hasan Ali I",
 			"wiki": "Abu_l-Hasan_Ali_I",
+			"importance": 13,
 			"office": "Q744514",
 			"from": "1735-09-07",
 			"to": "1756-09-02"
@@ -80,6 +86,7 @@
 			"wd": "Q1951856",
 			"name": "Muhammad I ar-Rashid",
 			"wiki": "Muhammad_I_ar-Rashid",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1756-09-22",
 			"to": "1759-02-12"
@@ -88,6 +95,7 @@
 			"wd": "Q2723100",
 			"name": "Ali II ibn Hussein",
 			"wiki": "Ali_II_ibn_Hussein",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1759-02-12",
 			"to": "1782-05-26"
@@ -96,6 +104,7 @@
 			"wd": "Q1573956",
 			"name": "Hammuda Pasha Bey",
 			"wiki": "Hammuda_ibn_Ali",
+			"importance": 13,
 			"office": "Q744514",
 			"from": "1782-05-26",
 			"to": "1814-09-15"
@@ -104,6 +113,7 @@
 			"wd": "Q2723120",
 			"name": "Uthman ibn Ali II",
 			"wiki": "Uthman_ibn_Ali_(bey_of_Tunis)",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1814-09-15",
 			"to": "1814-12-20"
@@ -112,6 +122,7 @@
 			"wd": "Q2551391",
 			"name": "Mahmud ibn Muhammad",
 			"wiki": "Mahmud_ibn_Muhammad",
+			"importance": 12,
 			"office": "Q744514",
 			"from": "1814-12-20",
 			"to": "1824-03-28"
@@ -120,6 +131,7 @@
 			"wd": "Q749874",
 			"name": "Al-Husayn II ibn Mahmud",
 			"wiki": "Al-Husayn_II_ibn_Mahmud",
+			"importance": 12,
 			"office": "Q744514",
 			"from": "1824-03-28",
 			"to": "1835-05-20"
@@ -128,6 +140,7 @@
 			"wd": "Q2551839",
 			"name": "Mustafa I of Tunisia",
 			"wiki": "Mustafa_ibn_Mahmud",
+			"importance": 13,
 			"office": "Q744514",
 			"from": "1835-05-20",
 			"to": "1837-10-10"
@@ -136,6 +149,7 @@
 			"wd": "Q400663",
 			"name": "Ahmad I ibn Mustafa",
 			"wiki": "Ahmad_I_ibn_Mustafa",
+			"importance": 14,
 			"office": "Q744514",
 			"from": "1837-10-10",
 			"to": "1855-05-30"
@@ -144,6 +158,7 @@
 			"wd": "Q1932630",
 			"name": "Muhammad II ibn al-Husayn",
 			"wiki": "Muhammad_II_ibn_al-Husayn",
+			"importance": 12,
 			"office": "Q744514",
 			"from": "1855-05-30",
 			"to": "1859-09-22"
@@ -152,6 +167,7 @@
 			"wd": "Q1588031",
 			"name": "Muhammad III as-Sadiq",
 			"wiki": "Muhammad_III_as-Sadiq",
+			"importance": 15,
 			"office": "Q744514",
 			"from": "1859-09-22",
 			"to": "1882-10-27"
@@ -160,6 +176,7 @@
 			"wd": "Q2551359",
 			"name": "Ali III ibn al-Husayn",
 			"wiki": "Ali_III_ibn_al-Husayn",
+			"importance": 12,
 			"office": "Q744514",
 			"from": "1882-10-28",
 			"to": "1902-06-11"
@@ -168,6 +185,7 @@
 			"wd": "Q2551816",
 			"name": "Muhammad IV al-Hadi",
 			"wiki": "Muhammad_IV_al-Hadi",
+			"importance": 12,
 			"office": "Q744514",
 			"from": "1902-06-11",
 			"to": "1906-05-11"
@@ -176,6 +194,7 @@
 			"wd": "Q2551383",
 			"name": "Muhammad V an-Nasir",
 			"wiki": "Muhammad_V_an-Nasir",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1906-05-11",
 			"to": "1922-07-10"
@@ -184,6 +203,7 @@
 			"wd": "Q2722555",
 			"name": "Muhammad VI al-Habib",
 			"wiki": "Muhammad_VI_al-Habib",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1922-07-08",
 			"to": "1929-02-11"
@@ -192,6 +212,7 @@
 			"wd": "Q977010",
 			"name": "Ahmad II of Tunis",
 			"wiki": "Ahmad_II_of_Tunis",
+			"importance": 11,
 			"office": "Q744514",
 			"from": "1929-02-11",
 			"to": "1942-06-19"
@@ -200,6 +221,7 @@
 			"wd": "Q496706",
 			"name": "Moncef Bey",
 			"wiki": "Moncef_Bey",
+			"importance": 17,
 			"office": "Q744514",
 			"from": "1942-06-19",
 			"to": "1943-05-14"
@@ -208,6 +230,7 @@
 			"wd": "Q943661",
 			"name": "Muhammad VIII of Tunisia",
 			"wiki": "Lamine_Bey",
+			"importance": 25,
 			"office": "Q744514",
 			"from": "1943-05-15",
 			"to": "1957-07-25"

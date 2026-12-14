@@ -40,6 +40,7 @@
 			"wd": "Q347679",
 			"name": "Mircea Snegur",
 			"wiki": "Mircea_Snegur",
+			"importance": 43,
 			"office": "Q312271",
 			"from": "1990-09-03",
 			"to": "1997-01-15"
@@ -48,6 +49,7 @@
 			"wd": "Q355874",
 			"name": "Petru Lucinschi",
 			"wiki": "Petru_Lucinschi",
+			"importance": 34,
 			"office": "Q312271",
 			"from": "1997-01-15",
 			"to": "2001-04-07"
@@ -56,6 +58,7 @@
 			"wd": "Q189435",
 			"name": "Vladimir Voronin",
 			"wiki": "Vladimir_Voronin",
+			"importance": 52,
 			"office": "Q312271",
 			"from": "2001-04-07",
 			"to": "2009-09-11"
@@ -64,6 +67,7 @@
 			"wd": "Q294473",
 			"name": "Mihai Ghimpu",
 			"wiki": "Mihai_Ghimpu",
+			"importance": 37,
 			"office": "Q312271",
 			"from": "2009-09-11",
 			"to": "2010-12-28"
@@ -72,6 +76,7 @@
 			"wd": "Q57685",
 			"name": "Vlad Filat",
 			"wiki": "Vlad_Filat",
+			"importance": 41,
 			"office": "Q312271",
 			"from": "2010-12-28",
 			"to": "2010-12-30"
@@ -80,6 +85,7 @@
 			"wd": "Q312340",
 			"name": "Marian Lupu",
 			"wiki": "Marian_Lupu",
+			"importance": 38,
 			"office": "Q312271",
 			"from": "2010-12-30",
 			"to": "2012-03-23"
@@ -88,6 +94,7 @@
 			"wd": "Q57478",
 			"name": "Nicolae Timofti",
 			"wiki": "Nicolae_Timofti",
+			"importance": 59,
 			"office": "Q312271",
 			"from": "2012-03-22",
 			"to": "2016-12-23"
@@ -96,6 +103,7 @@
 			"wd": "Q4164146",
 			"name": "Igor Dodon",
 			"wiki": "Igor_Dodon",
+			"importance": 64,
 			"office": "Q312271",
 			"from": "2016-12-23",
 			"to": "2020-12-24"
@@ -104,6 +112,7 @@
 			"wd": "Q15071069",
 			"name": "Maia Sandu",
 			"wiki": "Maia_Sandu",
+			"importance": 98,
 			"office": "Q312271",
 			"from": "2020-12-24"
 		}

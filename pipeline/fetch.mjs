@@ -118,16 +118,18 @@ const holders = await batched([...offices.keys()], 150, (v) => `SELECT ?office ?
 	OPTIONAL { ?st pq:P1480 ?circa } }`);
 const people = [...new Set(holders.map((r) => r.person))];
 const personInfo = new Map();
-for (const r of await batched(people, 1500, (v) => `SELECT ?p ?label ?title WHERE { VALUES ?p { ${v} }
+for (const r of await batched(people, 1500, (v) => `SELECT ?p ?label ?title ?n WHERE { VALUES ?p { ${v} }
+	OPTIONAL { ?p wikibase:sitelinks ?n }
 	OPTIONAL { ?p rdfs:label ?label FILTER(LANG(?label) = "en") }
 	OPTIONAL { ?w schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`))
-	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_") });
+	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_"), importance: Number(r.n ?? 0) });
 for (const h of holders) {
 	const info = personInfo.get(h.person) ?? { name: h.person };
 	const ruler = {
 		wd: h.person,
 		name: info.name,
 		...(info.wiki && { wiki: info.wiki }),
+		...(info.importance && { importance: info.importance }),
 		office: h.office,
 		...(h.start && { from: wdDate(h.start, h.sprec, !!h.circa) }),
 		...(h.end && { to: wdDate(h.end, h.eprec, !!h.circa) }),

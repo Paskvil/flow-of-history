@@ -28,6 +28,7 @@
 			"wd": "Q336087",
 			"name": "Arame of Urartu",
 			"wiki": "Arame_of_Urartu",
+			"importance": 31,
 			"office": "Q14488671",
 			"from": "-857",
 			"to": "-843"
@@ -36,6 +37,7 @@
 			"wd": "Q766247",
 			"name": "Lutipri",
 			"wiki": "Lutipri",
+			"importance": 19,
 			"office": "Q14488671",
 			"from": "-843",
 			"to": "-833"
@@ -44,6 +46,7 @@
 			"wd": "Q363475",
 			"name": "Sarduri I",
 			"wiki": "Sarduri_I",
+			"importance": 29,
 			"office": "Q14488671",
 			"from": "-833",
 			"to": "-827"
@@ -52,6 +55,7 @@
 			"wd": "Q369780",
 			"name": "Ishpuini of Urartu",
 			"wiki": "Ishpuini",
+			"importance": 25,
 			"office": "Q14488671",
 			"from": "-827",
 			"to": "-809"
@@ -60,6 +64,7 @@
 			"wd": "Q381947",
 			"name": "Menua",
 			"wiki": "Menua",
+			"importance": 32,
 			"office": "Q14488671",
 			"from": "-809",
 			"to": "-784"
@@ -68,6 +73,7 @@
 			"wd": "Q317030",
 			"name": "Argishti I of Urartu",
 			"wiki": "Argišti_I",
+			"importance": 40,
 			"office": "Q14488671",
 			"from": "-784",
 			"to": "-762"
@@ -76,6 +82,7 @@
 			"wd": "Q353497",
 			"name": "Sarduri II",
 			"wiki": "Sarduri_II",
+			"importance": 31,
 			"office": "Q14488671",
 			"from": "-762",
 			"to": "-734"
@@ -84,6 +91,7 @@
 			"wd": "Q352690",
 			"name": "Rusa I",
 			"wiki": "Rusa_I",
+			"importance": 28,
 			"office": "Q14488671",
 			"from": "-734",
 			"to": "-713"
@@ -92,6 +100,7 @@
 			"wd": "Q380815",
 			"name": "Argishti II",
 			"wiki": "Argišti_II",
+			"importance": 26,
 			"office": "Q14488671",
 			"from": "-713",
 			"to": "-679"
@@ -100,6 +109,7 @@
 			"wd": "Q460078",
 			"name": "Rusa II",
 			"wiki": "Rusa_II",
+			"importance": 25,
 			"office": "Q14488671",
 			"from": "-679",
 			"to": "-638"
@@ -108,6 +118,7 @@
 			"wd": "Q1060531",
 			"name": "Sarduri III",
 			"wiki": "Sarduri_III",
+			"importance": 20,
 			"office": "Q14488671",
 			"from": "-638",
 			"to": "-634"
@@ -116,6 +127,7 @@
 			"wd": "Q673022",
 			"name": "Rusa IV",
 			"wiki": "Rusa_IV",
+			"importance": 19,
 			"office": "Q14488671",
 			"from": "-628",
 			"to": "-614"
@@ -124,6 +136,7 @@
 			"wd": "Q1060828",
 			"name": "Sarduri IV",
 			"wiki": "Sarduri_IV",
+			"importance": 18,
 			"office": "Q14488671",
 			"from": "-614",
 			"to": "-594"
@@ -132,6 +145,7 @@
 			"wd": "Q541989",
 			"name": "Rusa III",
 			"wiki": "Rusa_III",
+			"importance": 23,
 			"office": "Q14488671"
 		}
 	]

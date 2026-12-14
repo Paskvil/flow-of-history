@@ -32,6 +32,7 @@
 			"wd": "Q3778569",
 			"name": "Nure Sofi",
 			"wiki": "Nure_Sofi",
+			"importance": 5,
 			"office": "Q52083500",
 			"from": "1250",
 			"to": "1256"
@@ -40,6 +41,7 @@
 			"wd": "Q6368276",
 			"name": "Karaman Bey",
 			"wiki": "Karim_al-Din_Karaman",
+			"importance": 8,
 			"office": "Q52083500",
 			"from": "1255",
 			"to": "1263"
@@ -48,6 +50,7 @@
 			"wd": "Q3777290",
 			"name": "Mehmet I of Karaman",
 			"wiki": "Mehmed_I_of_Karaman",
+			"importance": 14,
 			"office": "Q52083500",
 			"from": "1261",
 			"to": "1277"
@@ -56,6 +59,7 @@
 			"wd": "Q5626931",
 			"name": "Güneri of Karaman",
 			"wiki": "Güneri_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500",
 			"from": "1277",
 			"to": "1300"
@@ -64,6 +68,7 @@
 			"wd": "Q6734662",
 			"name": "Mahmut of Karaman",
 			"wiki": "Badr_al-Din_Mahmud",
+			"importance": 7,
 			"office": "Q52083500",
 			"from": "1300",
 			"to": "1311"
@@ -72,106 +77,124 @@
 			"wd": "Q4696209",
 			"name": "Ahmet of Karaman",
 			"wiki": "Ahmet_of_Karaman",
+			"importance": 7,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q4705136",
 			"name": "Alaattin Ali of Karaman",
 			"wiki": "Alaattin_Ali_of_Karaman",
+			"importance": 7,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q4887755",
 			"name": "Bengi Ali of Karaman",
 			"wiki": "Bengi_Ali_of_Karaman",
+			"importance": 9,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q5642314",
 			"name": "Halil of Karaman",
 			"wiki": "Halil_of_Karaman",
+			"importance": 9,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q8080024",
 			"name": "İbrahim I of Karaman",
 			"wiki": "Ibrahim_I_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q6011506",
 			"name": "İbrahim II of Karaman",
 			"wiki": "Ibrahim_II_of_Karaman",
+			"importance": 13,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q8080189",
 			"name": "İshak of Karaman",
 			"wiki": "Ishak_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q6628751",
 			"name": "Kasım Bey",
 			"wiki": "Kasım_of_Karaman",
+			"importance": 9,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q6809630",
 			"name": "Mehmet II of Karaman",
 			"wiki": "Mehmed_II_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q6940013",
 			"name": "Musa of Karaman",
 			"wiki": "Musa_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q3337737",
 			"name": "Nefise Hatun",
 			"wiki": "Nefise_Hatun",
+			"importance": 15,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q6581124",
 			"name": "Pir Ahmad of Karaman",
 			"wiki": "Pir_Ahmed",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q7409393",
 			"name": "Sami Sabit Karaman",
 			"wiki": "Sami_Sabit_Karaman",
+			"importance": 5,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q8082464",
 			"name": "Şemseddin of Karaman",
 			"wiki": "Şemseddin_of_Karaman",
+			"importance": 8,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q20101883",
 			"name": "Sulayman Beg",
+			"importance": 2,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q7666721",
 			"name": "Süleyman of Karaman",
 			"wiki": "Süleyman_of_Karaman",
+			"importance": 7,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q20102101",
 			"name": "Turgutoğlu Mahmud Bey",
+			"importance": 2,
 			"office": "Q52083500"
 		},
 		{
 			"wd": "Q11955464",
 			"name": "Yahshi Khan of Karaman",
 			"wiki": "Yahshi_Khan_of_Karaman",
+			"importance": 5,
 			"office": "Q52083500"
 		}
 	]

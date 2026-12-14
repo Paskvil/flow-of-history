@@ -1,0 +1,61 @@
+// search over polity and ruler names: word-prefix matching, every query word must match
+
+import type { Polity, Ruler } from "./data";
+
+export interface Entry {
+	name: string;
+	key: string; // normalized name
+	polity: Polity;
+	ruler?: Ruler;
+	also?: number; // the same person's terms in other polities (Charles V: Spain, Aragon, ...)
+}
+
+export const normalize = (s: string) =>
+	s
+		.normalize("NFKD")
+		.replace(/[̀-ͯ]/g, "")
+		.toLowerCase();
+
+export function buildIndex(polities: Polity[]): Entry[] {
+	const out: Entry[] = [];
+	for (const p of polities) {
+		out.push({ name: p.name, key: normalize(p.name), polity: p });
+		for (const r of p.rulers ?? []) out.push({ name: r.name, key: normalize(r.name), polity: p, ruler: r });
+	}
+	return out;
+}
+
+/** best matches first: whole-name prefix, then word prefixes, then substrings; ties go to the more important (more Wikipedia languages) */
+export function search(index: Entry[], query: string, limit = 40) {
+	const words = normalize(query).split(/\s+/).filter(Boolean);
+	if (!words.length) return { top: [], all: [] };
+	const scored: [Entry, number][] = [];
+	for (const e of index) {
+		let score = 0;
+		for (const w of words) {
+			const at = e.key.indexOf(w);
+			if (at < 0) {
+				score = -1;
+				break;
+			}
+			score += at === 0 ? 3 : /[\s,(-]/.test(e.key[at - 1]) ? 2 : 1;
+		}
+		if (score > 0) scored.push([e, score]);
+	}
+	const imp = (e: Entry) => (e.ruler ? (e.ruler.imp ?? 0) : e.polity.imp);
+	scored.sort(([a, sa], [b, sb]) => sb - sa || imp(b) - imp(a) || a.name.length - b.name.length);
+	// one row per person: their most important polity first, the rest counted
+	const top: Entry[] = [];
+	const byPerson = new Map<string, Entry>();
+	for (const [e] of scored) {
+		const person = e.ruler ? (e.ruler.wiki ?? e.name) : null;
+		const first = person && byPerson.get(person);
+		if (first) first.also = (first.also ?? 0) + 1;
+		else {
+			const row = { ...e, also: 0 };
+			if (person) byPerson.set(person, row);
+			if (top.length < limit) top.push(row);
+		}
+	}
+	return { top, all: scored.map(([e]) => e) };
+}

@@ -12,6 +12,7 @@ export interface Span {
 export interface Ruler extends Span {
 	name: string;
 	wiki?: string;
+	imp?: number; // number of Wikipedia languages with an article
 	row: number; // sub-row inside the polity's bar (overlapping terms), set on load
 	alone: boolean; // overlaps no other term: drawn at full bar height
 }

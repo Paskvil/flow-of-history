@@ -40,6 +40,7 @@
 			"wd": "Q154346",
 			"name": "Jozef Tiso",
 			"wiki": "Jozef_Tiso",
+			"importance": 57,
 			"office": "Q6468838",
 			"from": "1939-10-26",
 			"to": "1945-04-03"
@@ -48,6 +49,7 @@
 			"wd": "Q356990",
 			"name": "Michal Kováč",
 			"wiki": "Michal_Kováč",
+			"importance": 40,
 			"office": "Q6468838",
 			"from": "1993-03-02",
 			"to": "1998-03-02"
@@ -56,6 +58,7 @@
 			"wd": "Q316526",
 			"name": "Vladimír Mečiar",
 			"wiki": "Vladimír_Mečiar",
+			"importance": 44,
 			"office": "Q6468838",
 			"from": "1998-03-02",
 			"to": "1998-10-30"
@@ -64,6 +67,7 @@
 			"wd": "Q57295",
 			"name": "Ivan Gašparovič",
 			"wiki": "Ivan_Gašparovič",
+			"importance": 63,
 			"office": "Q6468838",
 			"from": "1998-07-14",
 			"to": "1998-10-30"
@@ -72,6 +76,7 @@
 			"wd": "Q212765",
 			"name": "Mikuláš Dzurinda",
 			"wiki": "Mikuláš_Dzurinda",
+			"importance": 41,
 			"office": "Q6468838",
 			"from": "1998-10-30",
 			"to": "1999-06-15"
@@ -80,6 +85,7 @@
 			"wd": "Q163813",
 			"name": "Rudolf Schuster",
 			"wiki": "Rudolf_Schuster",
+			"importance": 42,
 			"office": "Q6468838",
 			"from": "1999-06-15",
 			"to": "2004-06-15"
@@ -88,6 +94,7 @@
 			"wd": "Q57295",
 			"name": "Ivan Gašparovič",
 			"wiki": "Ivan_Gašparovič",
+			"importance": 63,
 			"office": "Q6468838",
 			"from": "2004-06-15",
 			"to": "2014-06-15"
@@ -96,6 +103,7 @@
 			"wd": "Q12762303",
 			"name": "Andrej Kiska",
 			"wiki": "Andrej_Kiska",
+			"importance": 66,
 			"office": "Q6468838",
 			"from": "2014-06-15",
 			"to": "2019-06-15"
@@ -104,6 +112,7 @@
 			"wd": "Q26273268",
 			"name": "Zuzana Čaputová",
 			"wiki": "Zuzana_Čaputová",
+			"importance": 103,
 			"office": "Q6468838",
 			"from": "2019-06-15",
 			"to": "2024-06-15"
@@ -112,6 +121,7 @@
 			"wd": "Q17330556",
 			"name": "Peter Pellegrini",
 			"wiki": "Peter_Pellegrini",
+			"importance": 63,
 			"office": "Q6468838",
 			"from": "2024-06-15"
 		}

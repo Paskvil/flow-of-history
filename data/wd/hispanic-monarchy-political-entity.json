@@ -36,6 +36,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
+			"importance": 79,
 			"office": "Q3847454",
 			"from": "1714-09-07",
 			"to": "1724-01-15"
@@ -44,6 +45,7 @@
 			"wd": "Q212457",
 			"name": "Louis I of Spain",
 			"wiki": "Louis_I_of_Spain",
+			"importance": 61,
 			"office": "Q3847454",
 			"from": "1724-01-15",
 			"to": "1724-08-31"
@@ -52,6 +54,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
+			"importance": 79,
 			"office": "Q3847454",
 			"from": "1724-09-06",
 			"to": "1746-07-09"
@@ -60,6 +63,7 @@
 			"wd": "Q193157",
 			"name": "Ferdinand VI of Spain",
 			"wiki": "Ferdinand_VI",
+			"importance": 63,
 			"office": "Q3847454",
 			"from": "1746-07-09",
 			"to": "1759-08-10"
@@ -68,6 +72,7 @@
 			"wd": "Q36234",
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
+			"importance": 75,
 			"office": "Q3847454",
 			"from": "1759-08-10",
 			"to": "1788-12-14"
@@ -76,6 +81,7 @@
 			"wd": "Q183226",
 			"name": "Charles IV of Spain",
 			"wiki": "Charles_IV_of_Spain",
+			"importance": 66,
 			"office": "Q3847454",
 			"from": "1788-12-14",
 			"to": "1808-03-19"
@@ -84,6 +90,7 @@
 			"wd": "Q186256",
 			"name": "Ferdinand VII of Spain",
 			"wiki": "Ferdinand_VII",
+			"importance": 77,
 			"office": "Q3847454",
 			"from": "1808-03-19",
 			"to": "1808-05-04"
@@ -92,6 +99,7 @@
 			"wd": "Q183226",
 			"name": "Charles IV of Spain",
 			"wiki": "Charles_IV_of_Spain",
+			"importance": 66,
 			"office": "Q3847454",
 			"from": "1808-05-05",
 			"to": "1808-05-06"
@@ -100,6 +108,7 @@
 			"wd": "Q7726",
 			"name": "Joseph Bonaparte",
 			"wiki": "Joseph_Bonaparte",
+			"importance": 70,
 			"office": "Q3847454",
 			"from": "1808-06-06",
 			"to": "1813-12-11"
@@ -108,6 +117,7 @@
 			"wd": "Q186256",
 			"name": "Ferdinand VII of Spain",
 			"wiki": "Ferdinand_VII",
+			"importance": 77,
 			"office": "Q3847454",
 			"from": "1814-05-04",
 			"to": "1833-09-29"
@@ -116,6 +126,7 @@
 			"wd": "Q183085",
 			"name": "Isabella II of Spain",
 			"wiki": "Isabella_II",
+			"importance": 78,
 			"office": "Q3847454",
 			"from": "1833",
 			"to": "1868-09-30"
@@ -124,6 +135,7 @@
 			"wd": "Q32432",
 			"name": "Amadeo I of Spain",
 			"wiki": "Amadeo_I_of_Spain",
+			"importance": 63,
 			"office": "Q3847454",
 			"from": "1870-11-16",
 			"to": "1873-02-11"
@@ -132,6 +144,7 @@
 			"wd": "Q32347",
 			"name": "Alfonso XII of Spain",
 			"wiki": "Alfonso_XII",
+			"importance": 65,
 			"office": "Q3847454",
 			"from": "1874-12-29",
 			"to": "1885-11-25"
@@ -140,6 +153,7 @@
 			"wd": "Q18363",
 			"name": "Alfonso XIII",
 			"wiki": "Alfonso_XIII",
+			"importance": 82,
 			"office": "Q3847454",
 			"from": "1886-05-17",
 			"to": "1931-04-14"
@@ -148,6 +162,7 @@
 			"wd": "Q19943",
 			"name": "Juan Carlos I of Spain",
 			"wiki": "Juan_Carlos_I",
+			"importance": 126,
 			"office": "Q3847454",
 			"from": "1975-11-22",
 			"to": "2014-06-17"
@@ -156,6 +171,7 @@
 			"wd": "Q191045",
 			"name": "Felipe VI of Spain",
 			"wiki": "Felipe_VI",
+			"importance": 120,
 			"office": "Q3847454",
 			"from": "2014-06-19"
 		}

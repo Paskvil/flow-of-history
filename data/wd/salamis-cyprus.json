@@ -22,6 +22,7 @@
 			"wd": "Q308023",
 			"name": "Abdemon",
 			"wiki": "Abdemon",
+			"importance": 7,
 			"office": "Q100403855",
 			"to": "-410"
 		},
@@ -29,6 +30,7 @@
 			"wd": "Q463301",
 			"name": "Evagoras",
 			"wiki": "Evagoras_I",
+			"importance": 27,
 			"office": "Q100403855",
 			"to": "-373"
 		},
@@ -36,46 +38,54 @@
 			"wd": "Q11921366",
 			"name": "Evagoras II",
 			"wiki": "Evagoras_II",
+			"importance": 11,
 			"office": "Q100403855",
 			"to": "-359?"
 		},
 		{
 			"wd": "Q11921356",
 			"name": "Evelthon",
+			"importance": 5,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q14848041",
 			"name": "Gorgus of Cyprus",
+			"importance": 3,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q11938705",
 			"name": "Nicocles",
+			"importance": 1,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q715078",
 			"name": "Nicocles",
 			"wiki": "Nicocles_of_Salamis",
+			"importance": 12,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q181585",
 			"name": "Nicocreon",
 			"wiki": "Nicocreon_of_Cyprus",
+			"importance": 13,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q1278391",
 			"name": "Onesilus",
 			"wiki": "Onesilus",
+			"importance": 12,
 			"office": "Q100403855"
 		},
 		{
 			"wd": "Q889243",
 			"name": "Pnytagoras",
 			"wiki": "Pnytagoras",
+			"importance": 10,
 			"office": "Q100403855"
 		}
 	]

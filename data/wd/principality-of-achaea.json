@@ -22,6 +22,7 @@
 			"wd": "Q279147",
 			"name": "Geoffrey I of Villehardouin",
 			"wiki": "Geoffrey_I_of_Villehardouin",
+			"importance": 19,
 			"office": "Q42724549",
 			"from": "1210",
 			"to": "1228"
@@ -30,6 +31,7 @@
 			"wd": "Q314331",
 			"name": "Charles II of Naples",
 			"wiki": "Charles_II_of_Naples",
+			"importance": 40,
 			"office": "Q42724549",
 			"from": "1285",
 			"to": "1289"
@@ -38,6 +40,7 @@
 			"wd": "Q2289061",
 			"name": "Isabelle de Sabran",
 			"wiki": "Isabella_of_Sabran",
+			"importance": 9,
 			"office": "Q42724549",
 			"from": "1313",
 			"to": "1315"
@@ -46,6 +49,7 @@
 			"wd": "Q1410950",
 			"name": "Pedro Bordo de San Superano",
 			"wiki": "Pedro_de_San_Superano",
+			"importance": 12,
 			"office": "Q42724549",
 			"from": "1396",
 			"to": "1402"
@@ -54,6 +58,7 @@
 			"wd": "Q4965723",
 			"name": "Maria II Zaccaria",
 			"wiki": "Maria_Zaccaria",
+			"importance": 11,
 			"office": "Q42724549",
 			"from": "1402",
 			"to": "1404"
@@ -62,131 +67,153 @@
 			"wd": "Q16329979",
 			"name": "Carintana dalle Carceri",
 			"wiki": "Carintana_dalle_Carceri",
+			"importance": 4,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q229192",
 			"name": "Catherine of Valois",
 			"wiki": "Catherine_of_Valois",
+			"importance": 46,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q3273863",
 			"name": "Centurione II Zaccaria",
 			"wiki": "Centurione_II_Zaccaria",
+			"importance": 12,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q203829",
 			"name": "Charles I of Naples",
 			"wiki": "Charles_I_of_Anjou",
+			"importance": 61,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q311861",
 			"name": "Charles III of Naples",
 			"wiki": "Charles_III_of_Naples",
+			"importance": 41,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q597299",
 			"name": "Florent of Hainaut",
 			"wiki": "Florent_of_Hainaut",
+			"importance": 16,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q718267",
 			"name": "Geoffrey II of Villehardouin",
 			"wiki": "Geoffrey_II_of_Villehardouin",
+			"importance": 19,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q2344044",
 			"name": "Hugh of Champlitte",
 			"wiki": "Hugh_of_Champlitte",
+			"importance": 7,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q261720",
 			"name": "Isabella of Villehardouin",
 			"wiki": "Isabella_of_Villehardouin",
+			"importance": 18,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q592881",
 			"name": "James of Baux",
 			"wiki": "James_of_Baux",
+			"importance": 19,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q235381",
 			"name": "Joanna I of Naples",
 			"wiki": "Joanna_I_of_Naples",
+			"importance": 42,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q15118568",
 			"name": "John Asen Zaccaria",
 			"wiki": "John_Asen_Zaccaria",
+			"importance": 9,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q576665",
 			"name": "John of Gravina",
 			"wiki": "John_of_Gravina",
+			"importance": 20,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q317593",
 			"name": "Ladislaus of Naples",
 			"wiki": "Ladislaus_of_Naples",
+			"importance": 36,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q536615",
 			"name": "Louis I, Duke of Bourbon",
 			"wiki": "Louis_I,_Duke_of_Bourbon",
+			"importance": 31,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q576479",
 			"name": "Marie de Bourbon, Princess of Achaea",
 			"wiki": "Marie_de_Bourbon,_Princess_of_Achaea",
+			"importance": 14,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q287015",
 			"name": "Matilda of Hainaut",
 			"wiki": "Matilda_of_Hainaut",
+			"importance": 15,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q707899",
 			"name": "Odo IV, Duke of Burgundy",
 			"wiki": "Odo_IV_of_Burgundy",
+			"importance": 24,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q12884156",
 			"name": "Robert de Champlitte",
+			"importance": 1,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q878347",
 			"name": "Robert, Prince of Taranto",
 			"wiki": "Robert_of_Taranto",
+			"importance": 21,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q451156",
 			"name": "William II of Villehardouin",
 			"wiki": "William_of_Villehardouin",
+			"importance": 25,
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q629482",
 			"name": "William of Champlitte",
 			"wiki": "William_of_Champlitte",
+			"importance": 22,
 			"office": "Q42724549"
 		}
 	]

@@ -36,6 +36,7 @@
 			"wd": "Q716109",
 			"name": "Yemrehana Krestos",
 			"wiki": "Yemrehana_Krestos",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1132",
 			"to": "1172"
@@ -44,6 +45,7 @@
 			"wd": "Q471332",
 			"name": "Gebre Mesqel Lalibela",
 			"wiki": "Gebre_Meskel_Lalibela",
+			"importance": 25,
 			"office": "Q10962705",
 			"from": "1172",
 			"to": "1212"
@@ -52,6 +54,7 @@
 			"wd": "Q717778",
 			"name": "Kedus Harbe",
 			"wiki": "Kedus_Harbe",
+			"importance": 10,
 			"office": "Q10962705",
 			"from": "1172",
 			"to": "1172"
@@ -60,6 +63,7 @@
 			"wd": "Q736179",
 			"name": "Na'akueto La'ab",
 			"wiki": "Na'akueto_La'ab",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1212",
 			"to": "1260"
@@ -68,6 +72,7 @@
 			"wd": "Q342847",
 			"name": "Yetbarak",
 			"wiki": "Yetbarak",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1260",
 			"to": "1268"
@@ -76,6 +81,7 @@
 			"wd": "Q888003",
 			"name": "Yekuno Amlak",
 			"wiki": "Yekuno_Amlak",
+			"importance": 26,
 			"office": "Q10962705",
 			"from": "1270-08-17",
 			"to": "1285-06-26"
@@ -84,6 +90,7 @@
 			"wd": "Q887998",
 			"name": "Yagbe'u Seyon",
 			"wiki": "Yagbe'u_Seyon",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1285",
 			"to": "1295"
@@ -92,6 +99,7 @@
 			"wd": "Q3478545",
 			"name": "Senfa Ared IV",
 			"wiki": "Senfa_Ared_IV",
+			"importance": 4,
 			"office": "Q10962705",
 			"from": "1294",
 			"to": "1295"
@@ -100,6 +108,7 @@
 			"wd": "Q3135105",
 			"name": "Hezba Asgad",
 			"wiki": "Hezba_Asgad",
+			"importance": 4,
 			"office": "Q10962705",
 			"from": "1295",
 			"to": "1296"
@@ -107,6 +116,7 @@
 		{
 			"wd": "Q17464697",
 			"name": "Qedma Asgad",
+			"importance": 3,
 			"office": "Q10962705",
 			"from": "1296",
 			"to": "1297"
@@ -115,6 +125,7 @@
 			"wd": "Q3179180",
 			"name": "Jin Asgad",
 			"wiki": "Jin_Asgad",
+			"importance": 4,
 			"office": "Q10962705",
 			"from": "1297",
 			"to": "1298"
@@ -123,6 +134,7 @@
 			"wd": "Q3460448",
 			"name": "Saba Asgad",
 			"wiki": "Saba_Asgad",
+			"importance": 4,
 			"office": "Q10962705",
 			"from": "1298",
 			"to": "1299"
@@ -131,6 +143,7 @@
 			"wd": "Q328495",
 			"name": "Wedem Arad",
 			"wiki": "Wedem_Arad",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1299",
 			"to": "1314"
@@ -139,6 +152,7 @@
 			"wd": "Q460342",
 			"name": "Amda Seyon I",
 			"wiki": "Amda_Seyon_I",
+			"importance": 21,
 			"office": "Q10962705",
 			"from": "1314",
 			"to": "1344"
@@ -147,6 +161,7 @@
 			"wd": "Q736112",
 			"name": "Newaya Krestos",
 			"wiki": "Newaya_Krestos",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1344",
 			"to": "1372"
@@ -155,6 +170,7 @@
 			"wd": "Q343713",
 			"name": "Newaya Maryam",
 			"wiki": "Newaya_Maryam",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1371",
 			"to": "1380"
@@ -163,6 +179,7 @@
 			"wd": "Q716024",
 			"name": "Dawit I",
 			"wiki": "Dawit_I",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1382",
 			"to": "1413-10-15"
@@ -171,6 +188,7 @@
 			"wd": "Q888016",
 			"name": "Tewodros I",
 			"wiki": "Tewodros_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1413",
 			"to": "1414"
@@ -179,6 +197,7 @@
 			"wd": "Q581685",
 			"name": "Yeshaq I",
 			"wiki": "Yeshaq_I",
+			"importance": 13,
 			"office": "Q10962705",
 			"from": "1414",
 			"to": "1429"
@@ -187,6 +206,7 @@
 			"wd": "Q495619",
 			"name": "Andreyas",
 			"wiki": "Andreyas",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1429",
 			"to": "1430"
@@ -195,6 +215,7 @@
 			"wd": "Q342818",
 			"name": "Takla Maryam",
 			"wiki": "Takla_Maryam",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1430",
 			"to": "1433"
@@ -203,6 +224,7 @@
 			"wd": "Q460316",
 			"name": "Amda Iyasus",
 			"wiki": "Amda_Iyasus",
+			"importance": 10,
 			"office": "Q10962705",
 			"from": "1433",
 			"to": "1434"
@@ -211,6 +233,7 @@
 			"wd": "Q127112",
 			"name": "Sarwe Iyasus",
 			"wiki": "Sarwe_Iyasus",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1433",
 			"to": "1433"
@@ -219,6 +242,7 @@
 			"wd": "Q147677",
 			"name": "Zara Yaqob",
 			"wiki": "Zara_Yaqob",
+			"importance": 28,
 			"office": "Q10962705",
 			"from": "1434-06-28",
 			"to": "1468-09-04"
@@ -227,6 +251,7 @@
 			"wd": "Q733163",
 			"name": "Baeda Maryam I",
 			"wiki": "Baeda_Maryam_I",
+			"importance": 13,
 			"office": "Q10962705",
 			"from": "1468-09-04",
 			"to": "1478-11-17"
@@ -235,6 +260,7 @@
 			"wd": "Q713338",
 			"name": "Eskender",
 			"wiki": "Eskender",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1471-07-24",
 			"to": "1494-05-16"
@@ -243,6 +269,7 @@
 			"wd": "Q460332",
 			"name": "Amda Seyon II",
 			"wiki": "Amda_Seyon_II",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1494",
 			"to": "1494-11-04"
@@ -251,6 +278,7 @@
 			"wd": "Q324688",
 			"name": "Na'od",
 			"wiki": "Na'od",
+			"importance": 8,
 			"office": "Q10962705",
 			"from": "1494",
 			"to": "1508"
@@ -259,6 +287,7 @@
 			"wd": "Q558437",
 			"name": "Lebna Dengel",
 			"wiki": "Dawit_II",
+			"importance": 25,
 			"office": "Q10962705",
 			"from": "1508",
 			"to": "1540"
@@ -267,6 +296,7 @@
 			"wd": "Q887847",
 			"name": "Gelawdewos",
 			"wiki": "Gelawdewos",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1540-09-13",
 			"to": "1559-04-02"
@@ -275,6 +305,7 @@
 			"wd": "Q659242",
 			"name": "Menas of Ethiopia",
 			"wiki": "Menas_of_Ethiopia",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1559",
 			"to": "1563-02-11"
@@ -283,6 +314,7 @@
 			"wd": "Q887763",
 			"name": "Sarsa Dengel",
 			"wiki": "Sarsa_Dengel",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1563",
 			"to": "1597-10-04"
@@ -291,6 +323,7 @@
 			"wd": "Q725222",
 			"name": "Yaqob",
 			"wiki": "Yaqob_of_Ethiopia",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1597",
 			"to": "1603"
@@ -299,6 +332,7 @@
 			"wd": "Q136652",
 			"name": "Za Dengel",
 			"wiki": "Za_Dengel",
+			"importance": 13,
 			"office": "Q10962705",
 			"from": "1603",
 			"to": "1604-10-24"
@@ -307,6 +341,7 @@
 			"wd": "Q725222",
 			"name": "Yaqob",
 			"wiki": "Yaqob_of_Ethiopia",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1604-10-24",
 			"to": "1607-03-10"
@@ -315,6 +350,7 @@
 			"wd": "Q738321",
 			"name": "Susenyos",
 			"wiki": "Susenyos_I",
+			"importance": 23,
 			"office": "Q10962705",
 			"from": "1606",
 			"to": "1632-09-17"
@@ -323,6 +359,7 @@
 			"wd": "Q642265",
 			"name": "Fasiladas",
 			"wiki": "Fasilides",
+			"importance": 26,
 			"office": "Q10962705",
 			"from": "1632",
 			"to": "1667-10-18"
@@ -331,6 +368,7 @@
 			"wd": "Q888036",
 			"name": "Yohannes I",
 			"wiki": "Yohannes_I",
+			"importance": 19,
 			"office": "Q10962705",
 			"from": "1667",
 			"to": "1682-07-19"
@@ -339,6 +377,7 @@
 			"wd": "Q888011",
 			"name": "Iyasu I",
 			"wiki": "Iyasu_I",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1682-07-19",
 			"to": "1706-10-13"
@@ -347,6 +386,7 @@
 			"wd": "Q716286",
 			"name": "Tekle Haymanot I",
 			"wiki": "Tekle_Haymanot_I",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1706-03-27",
 			"to": "1708-06-30"
@@ -355,6 +395,7 @@
 			"wd": "Q887412",
 			"name": "Tewoflos",
 			"wiki": "Tewoflos",
+			"importance": 11,
 			"office": "Q10962705",
 			"from": "1708-07-01",
 			"to": "1711-10-14"
@@ -363,6 +404,7 @@
 			"wd": "Q711866",
 			"name": "Yostos",
 			"wiki": "Yostos",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1711-10-14",
 			"to": "1716-02-19"
@@ -371,6 +413,7 @@
 			"wd": "Q887840",
 			"name": "Dawit III",
 			"wiki": "Dawit_III",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1716-02-08",
 			"to": "1721-05-18"
@@ -379,6 +422,7 @@
 			"wd": "Q732878",
 			"name": "Bakaffa",
 			"wiki": "Bakaffa",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1721-05-18",
 			"to": "1730-09-19"
@@ -387,6 +431,7 @@
 			"wd": "Q735638",
 			"name": "Iyasu II",
 			"wiki": "Iyasu_II",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1730-09-19",
 			"to": "1755-06-27"
@@ -395,6 +440,7 @@
 			"wd": "Q343708",
 			"name": "Iyoas I",
 			"wiki": "Iyoas_I",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1755-06-26",
 			"to": "1769-05-07"
@@ -403,6 +449,7 @@
 			"wd": "Q881197",
 			"name": "Yohannes II",
 			"wiki": "Yohannes_II",
+			"importance": 12,
 			"office": "Q10962705",
 			"from": "1769-05-07",
 			"to": "1769-10-18"
@@ -411,6 +458,7 @@
 			"wd": "Q343723",
 			"name": "Tekle Haymanot II",
 			"wiki": "Tekle_Haymanot_II",
+			"importance": 10,
 			"office": "Q10962705",
 			"from": "1769-10-18",
 			"to": "1777-04-13"
@@ -419,6 +467,7 @@
 			"wd": "Q3339358",
 			"name": "Susenyos II",
 			"wiki": "Susenyos_II",
+			"importance": 7,
 			"office": "Q10962705",
 			"from": "1770-08",
 			"to": "1770-12"
@@ -427,6 +476,7 @@
 			"wd": "Q343719",
 			"name": "Salomon II",
 			"wiki": "Salomon_II_of_Ethiopia",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1777-04-13",
 			"to": "1779-07-20"
@@ -435,6 +485,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1779-07-20",
 			"to": "1784"
@@ -443,6 +494,7 @@
 			"wd": "Q716403",
 			"name": "Iyasu III",
 			"wiki": "Iyasu_III",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1784-02-16",
 			"to": "1788-04-24"
@@ -451,6 +503,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1788",
 			"to": "1789"
@@ -459,6 +512,7 @@
 			"wd": "Q278808",
 			"name": "Hezqeyas",
 			"wiki": "Hezqeyas",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1789-07-26",
 			"to": "1794-01"
@@ -467,6 +521,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1794",
 			"to": "1795"
@@ -475,6 +530,7 @@
 			"wd": "Q797415",
 			"name": "Baeda Maryam II",
 			"wiki": "Baeda_Maryam_II",
+			"importance": 7,
 			"office": "Q10962705",
 			"from": "1795-04-15",
 			"to": "1795-12"
@@ -483,6 +539,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1795",
 			"to": "1796"
@@ -491,6 +548,7 @@
 			"wd": "Q717219",
 			"name": "Salomon III",
 			"wiki": "Salomon_III_of_Ethiopia",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1796-05-20",
 			"to": "1797-07-15"
@@ -499,6 +557,7 @@
 			"wd": "Q342894",
 			"name": "Yonas",
 			"wiki": "Yonas",
+			"importance": 8,
 			"office": "Q10962705",
 			"from": "1797-08-18",
 			"to": "1798-01-04"
@@ -507,6 +566,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1798",
 			"to": "1799"
@@ -515,6 +575,7 @@
 			"wd": "Q717219",
 			"name": "Salomon III",
 			"wiki": "Salomon_III_of_Ethiopia",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1799-06-15",
 			"to": "1799-07-25"
@@ -523,6 +584,7 @@
 			"wd": "Q343733",
 			"name": "Demetros",
 			"wiki": "Demetros",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1799-07-25",
 			"to": "1800-03-24"
@@ -531,6 +593,7 @@
 			"wd": "Q888848",
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1800-03-24",
 			"to": "1800-06"
@@ -539,6 +602,7 @@
 			"wd": "Q343733",
 			"name": "Demetros",
 			"wiki": "Demetros",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1800-06",
 			"to": "1801-06"
@@ -547,6 +611,7 @@
 			"wd": "Q733750",
 			"name": "Egwale Seyon",
 			"wiki": "Egwale_Seyon",
+			"importance": 10,
 			"office": "Q10962705",
 			"from": "1801-06",
 			"to": "1818-06-12"
@@ -555,6 +620,7 @@
 			"wd": "Q343695",
 			"name": "Iyoas II",
 			"wiki": "Iyoas_II",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1818-06-14",
 			"to": "1821-06-03"
@@ -563,6 +629,7 @@
 			"wd": "Q342829",
 			"name": "Gigar",
 			"wiki": "Gigar",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1821-06-03",
 			"to": "1826-04"
@@ -571,6 +638,7 @@
 			"wd": "Q797415",
 			"name": "Baeda Maryam II",
 			"wiki": "Baeda_Maryam_II",
+			"importance": 7,
 			"office": "Q10962705",
 			"from": "1826-04",
 			"to": "1826-04"
@@ -579,6 +647,7 @@
 			"wd": "Q342829",
 			"name": "Gigar",
 			"wiki": "Gigar",
+			"importance": 9,
 			"office": "Q10962705",
 			"from": "1826-04",
 			"to": "1830-06-18"
@@ -587,6 +656,7 @@
 			"wd": "Q888079",
 			"name": "Iyasu IV",
 			"wiki": "Iyasu_IV",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1830-06-25",
 			"to": "1832-03-18"
@@ -595,6 +665,7 @@
 			"wd": "Q888086",
 			"name": "Gebre Krestos",
 			"wiki": "Gebre_Krestos",
+			"importance": 13,
 			"office": "Q10962705",
 			"from": "1832-03-18",
 			"to": "1832-06-08"
@@ -603,6 +674,7 @@
 			"wd": "Q888067",
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1832-10",
 			"to": "1840-08-29"
@@ -611,6 +683,7 @@
 			"wd": "Q611063",
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1840-08-30",
 			"to": "1841-10"
@@ -619,6 +692,7 @@
 			"wd": "Q888067",
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1841-10",
 			"to": "1845"
@@ -627,6 +701,7 @@
 			"wd": "Q888067",
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1845",
 			"to": "1850"
@@ -635,6 +710,7 @@
 			"wd": "Q611063",
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1845",
 			"to": "1845"
@@ -643,6 +719,7 @@
 			"wd": "Q611063",
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
+			"importance": 14,
 			"office": "Q10962705",
 			"from": "1850",
 			"to": "1851"
@@ -651,6 +728,7 @@
 			"wd": "Q888067",
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
+			"importance": 15,
 			"office": "Q10962705",
 			"from": "1851",
 			"to": "1855-02-11"
@@ -659,6 +737,7 @@
 			"wd": "Q262589",
 			"name": "Tewodros II",
 			"wiki": "Tewodros_II",
+			"importance": 39,
 			"office": "Q10962705",
 			"from": "1855-02-11",
 			"to": "1868-04-13"
@@ -667,6 +746,7 @@
 			"wd": "Q315659",
 			"name": "Yohannes IV",
 			"wiki": "Yohannes_IV",
+			"importance": 35,
 			"office": "Q10962705",
 			"from": "1871-07-11",
 			"to": "1889-03-10"
@@ -675,6 +755,7 @@
 			"wd": "Q244748",
 			"name": "Menelik II of Ethiopia",
 			"wiki": "Menelik_II",
+			"importance": 56,
 			"office": "Q10962705",
 			"from": "1889-03-10",
 			"to": "1913-12-12"
@@ -683,6 +764,7 @@
 			"wd": "Q379889",
 			"name": "Iyasu V",
 			"wiki": "Lij_Iyasu",
+			"importance": 30,
 			"office": "Q10962705",
 			"from": "1913-12-12",
 			"to": "1916-09-27"
@@ -691,6 +773,7 @@
 			"wd": "Q148524",
 			"name": "Zewditu I of Ethiopia",
 			"wiki": "Zewditu",
+			"importance": 48,
 			"office": "Q10962705",
 			"from": "1916-09-27",
 			"to": "1930-04-02"
@@ -699,6 +782,7 @@
 			"wd": "Q41178",
 			"name": "Haile Selassie I",
 			"wiki": "Haile_Selassie",
+			"importance": 116,
 			"office": "Q10962705",
 			"from": "1930-04-02",
 			"to": "1974-09-12"
@@ -707,6 +791,7 @@
 			"wd": "Q150642",
 			"name": "Victor Emmanuel III of Italy",
 			"wiki": "Victor_Emmanuel_III",
+			"importance": 77,
 			"office": "Q10962705",
 			"from": "1936-05-09",
 			"to": "1941-05-05"
@@ -715,160 +800,187 @@
 			"wd": "Q4677443",
 			"name": "Actisanes",
 			"wiki": "Actisanes",
+			"importance": 1,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2842498",
 			"name": "Amda Seyon",
 			"wiki": "Amda_Seyon_(usurper)",
+			"importance": 4,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q470528",
 			"name": "Amha Selassie",
 			"wiki": "Amha_Selassie",
+			"importance": 23,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2869831",
 			"name": "Atse Baeda Maryam",
 			"wiki": "Atse_Baeda_Maryam",
+			"importance": 3,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2869837",
 			"name": "Atse Hezqeyas",
 			"wiki": "Atse_Hezqeyas",
+			"importance": 4,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2869833",
 			"name": "Atse Iyasu",
 			"wiki": "Atse_Iyasu",
+			"importance": 3,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q797420",
 			"name": "Ba’eda Mariam III.",
 			"wiki": "Baeda_Maryam_III",
+			"importance": 7,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q3049262",
 			"name": "Egwale Anbesa",
 			"wiki": "Egwale_Anbesa",
+			"importance": 4,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2905074",
 			"name": "Eleni of Ethiopia",
 			"wiki": "Eleni_of_Ethiopia",
+			"importance": 14,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q888871",
 			"name": "Germa Seyum",
 			"wiki": "Germa_Seyum",
+			"importance": 13,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q1270024",
 			"name": "Gudit",
 			"wiki": "Gudit",
+			"importance": 21,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q343684",
 			"name": "Harbai",
 			"wiki": "Harbai",
+			"importance": 6,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q888639",
 			"name": "Jan Seyum",
 			"wiki": "Jan_Seyum",
+			"importance": 12,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q343700",
 			"name": "Mairari",
 			"wiki": "Mairari",
+			"importance": 6,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q365687",
 			"name": "Menelik I",
 			"wiki": "Menelik_I",
+			"importance": 33,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q913749",
 			"name": "Menen Asfaw",
 			"wiki": "Menen_Asfaw",
+			"importance": 20,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q1661138",
 			"name": "Na'od II",
+			"importance": 2,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2901164",
 			"name": "Nebahne Yohannes",
 			"wiki": "Nebahne_Yohannes",
+			"importance": 4,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q27980806",
 			"name": "Nigist Fura",
 			"wiki": "Furra",
+			"importance": 5,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q888773",
 			"name": "Tatadim",
 			"wiki": "Tatadim",
+			"importance": 14,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q59761",
 			"name": "Tekle Giyorgis II",
 			"wiki": "Tekle_Giyorgis_II",
+			"importance": 17,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q887434",
 			"name": "Tekle Haymanot",
 			"wiki": "Mara_Takla_Haymanot",
+			"importance": 15,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q3514357",
 			"name": "Tekle Haymanot of Gondar",
 			"wiki": "Tekle_Haymanot_of_Gondar",
+			"importance": 3,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2541068",
 			"name": "Walda Giyorgis",
+			"importance": 1,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q2901157",
 			"name": "Yeshaq Iyasu",
 			"wiki": "Yeshaq_Iyasu",
+			"importance": 4,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q8054823",
 			"name": "Yolyos",
 			"wiki": "Yolyos",
+			"importance": 2,
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q191549",
 			"name": "Zera Yacob, Crown Prince of Ethiopia",
 			"wiki": "Zera_Yacob_Amha_Selassie",
+			"importance": 16,
 			"office": "Q10962705"
 		}
 	]

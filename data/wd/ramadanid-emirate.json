@@ -46,6 +46,7 @@
 			"wd": "Q52336899",
 			"name": "Şihâbeddîn Ahmed Bey",
 			"wiki": "Ahmed_of_Ramadan",
+			"importance": 3,
 			"office": "Q52336169",
 			"from": "1383",
 			"to": "1416"
@@ -54,6 +55,7 @@
 			"wd": "Q52337377",
 			"name": "İbrâhim II Bey",
 			"wiki": "Ibrahim_II_of_Ramadan",
+			"importance": 3,
 			"office": "Q52336169",
 			"from": "1416",
 			"to": "1418"
@@ -97,6 +99,7 @@
 			"wd": "Q27970551",
 			"name": "Gıyâseddîn Halil Bey",
 			"wiki": "Gıyâseddîn_Halil_Bey",
+			"importance": 2,
 			"office": "Q52336169",
 			"from": "1485",
 			"to": "1510"
@@ -133,6 +136,7 @@
 			"wd": "Q838407",
 			"name": "Piri Mehmed Paşa",
 			"wiki": "Piri_Mehmed_Pasha",
+			"importance": 22,
 			"office": "Q52336169",
 			"from": "1520",
 			"to": "1568"
@@ -140,6 +144,7 @@
 		{
 			"wd": "Q108881268",
 			"name": "Ramazanoğlu Piri Mehmet Paşa",
+			"importance": 3,
 			"office": "Q52336169",
 			"from": "1520",
 			"to": "1567"

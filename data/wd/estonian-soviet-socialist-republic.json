@@ -36,6 +36,7 @@
 			"wd": "Q16408321",
 			"name": "Arnold Koop",
 			"wiki": "Arnold_Koop",
+			"importance": 4,
 			"office": "Q109937335",
 			"from": "1967-04-20",
 			"to": "1968-12-18"
@@ -44,6 +45,7 @@
 			"wd": "Q12365334",
 			"name": "Johannes Lott",
 			"wiki": "Johannes_Lott",
+			"importance": 5,
 			"office": "Q109937335",
 			"from": "1975-07-04",
 			"to": "1978-12-13"
@@ -51,6 +53,7 @@
 		{
 			"wd": "Q12365863",
 			"name": "Jüri Suurhans",
+			"importance": 2,
 			"office": "Q109937335",
 			"from": "1978-12-13",
 			"to": "1982-07-05"
@@ -58,6 +61,7 @@
 		{
 			"wd": "Q16407101",
 			"name": "Valde Roosmaa",
+			"importance": 2,
 			"office": "Q109937335",
 			"from": "1985-03-27",
 			"to": "1989-05-18"
@@ -66,6 +70,7 @@
 			"wd": "Q12362138",
 			"name": "Enn-Arno Sillari",
 			"wiki": "Enn-Arno_Sillari",
+			"importance": 8,
 			"office": "Q109937335",
 			"from": "1989-05-18",
 			"to": "1990-03-28"
@@ -74,6 +79,7 @@
 			"wd": "Q194000",
 			"name": "Arnold Rüütel",
 			"wiki": "Arnold_Rüütel",
+			"importance": 61,
 			"office": "Q109937335",
 			"from": "1990-03-29",
 			"to": "1992-10-06"

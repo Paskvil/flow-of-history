@@ -36,6 +36,7 @@
 			"wd": "Q1405858",
 			"name": "Lucien, Lord of Monaco",
 			"wiki": "Lucien,_Lord_of_Monaco",
+			"importance": 16,
 			"office": "Q2457774",
 			"from": "1505-10-21",
 			"to": "1523-09-01"
@@ -44,6 +45,7 @@
 			"wd": "Q382433",
 			"name": "Charles III, Prince of Monaco",
 			"wiki": "Charles_III_of_Monaco",
+			"importance": 30,
 			"office": "Q2457774",
 			"from": "1856-06-20",
 			"to": "1889-09-10"
@@ -52,6 +54,7 @@
 			"wd": "Q159646",
 			"name": "Albert I, Prince of Monaco",
 			"wiki": "Albert_I_of_Monaco",
+			"importance": 42,
 			"office": "Q2457774",
 			"from": "1889-09-10",
 			"to": "1922-06-26"
@@ -60,6 +63,7 @@
 			"wd": "Q316543",
 			"name": "Louis II, Prince of Monaco",
 			"wiki": "Louis_II_of_Monaco",
+			"importance": 37,
 			"office": "Q2457774",
 			"from": "1922-06-26",
 			"to": "1949-05-09"
@@ -68,6 +72,7 @@
 			"wd": "Q185025",
 			"name": "Rainier III, Prince of Monaco",
 			"wiki": "Rainier_III_of_Monaco",
+			"importance": 62,
 			"office": "Q2457774",
 			"from": "1949-05-09",
 			"to": "2005-04-06"
@@ -76,6 +81,7 @@
 			"wd": "Q3910",
 			"name": "Albert II, Prince of Monaco",
 			"wiki": "Albert_II_of_Monaco",
+			"importance": 90,
 			"office": "Q2457774",
 			"from": "2005-04-06"
 		},
@@ -83,203 +89,238 @@
 			"wd": "Q4155904",
 			"name": "Ambroise, Lord of Monaco",
 			"wiki": "Ambroise,_Lord_of_Monaco",
+			"importance": 7,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q20028204",
 			"name": "Antoni Grimaldi",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q4156028",
 			"name": "Antonie, Lord of Monaco",
 			"wiki": "Anthony_II_of_Monaco",
+			"importance": 7,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q586426",
 			"name": "Antonio I, Prince of Monaco",
 			"wiki": "Antonio_I_of_Monaco",
+			"importance": 23,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q555891",
 			"name": "Charles II, Lord of Monaco",
 			"wiki": "Charles_II_of_Monaco",
+			"importance": 17,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q586317",
 			"name": "Chevalier de Grimaldi",
 			"wiki": "Chevalier_de_Grimaldi",
+			"importance": 12,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q435502",
 			"name": "Claudine, Lady of Monaco",
 			"wiki": "Claudine_of_Monaco",
+			"importance": 18,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q3133945",
 			"name": "Ercole, Marquis of Baux",
 			"wiki": "Ercole,_Marquis_of_Baux",
+			"importance": 11,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q464971",
 			"name": "Florestan, Prince of Monaco",
 			"wiki": "Florestan,_Prince_of_Monaco",
+			"importance": 26,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1943431",
 			"name": "François Grimaldi",
 			"wiki": "François_Grimaldi",
+			"importance": 30,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q24953725",
 			"name": "Fryderyk Landi",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q20028865",
 			"name": "Gabriel Grimaldi",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q4156529",
 			"name": "Gabriel, Lord of Monaco",
 			"wiki": "Gabriel,_Lord_of_Monaco",
+			"importance": 6,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1342608",
 			"name": "Hercule, Lord of Monaco",
 			"wiki": "Ercole,_Lord_of_Monaco",
+			"importance": 18,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1386282",
 			"name": "Honoré I, Lord of Monaco",
 			"wiki": "Honoré_I_of_Monaco",
+			"importance": 17,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q474802",
 			"name": "Honoré II, Prince of Monaco",
 			"wiki": "Honoré_II_of_Monaco",
+			"importance": 20,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q673897",
 			"name": "Honoré III, Prince of Monaco",
 			"wiki": "Honoré_III_of_Monaco",
+			"importance": 26,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q705300",
 			"name": "Honoré V, Prince of Monaco",
 			"wiki": "Honoré_V_of_Monaco",
+			"importance": 23,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q661453",
 			"name": "Jacques, Prince of Monaco",
 			"wiki": "Jacques_I_of_Monaco",
+			"importance": 24,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q11717592",
 			"name": "Jan Grimaldi z Beuil",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q343273",
 			"name": "Jean I, Lord of Monaco",
 			"wiki": "Jean_I_of_Monaco",
+			"importance": 14,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1685579",
 			"name": "Jean II, Lord of Monaco",
 			"wiki": "Jean_II_of_Monaco",
+			"importance": 14,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1801360",
 			"name": "Lamberto, Lord of Monaco",
 			"wiki": "Lamberto,_Lord_of_Monaco",
+			"importance": 16,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q878282",
 			"name": "Louis I, Prince of Monaco",
 			"wiki": "Louis_I_of_Monaco",
+			"importance": 20,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q4156543",
 			"name": "Louis, Lord of Monaco",
 			"wiki": "Louis,_Lord_of_Monaco",
+			"importance": 7,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q260448",
 			"name": "Louise Hippolyte I, Princess of Monaco",
 			"wiki": "Louise_Hippolyte,_Princess_of_Monaco",
+			"importance": 26,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q19947080",
 			"name": "Ludwik Grimaldi",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1403593",
 			"name": "Pomellina Fregoso",
 			"wiki": "Pomellina_Fregoso",
+			"importance": 11,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1905995",
 			"name": "Prince Charles Maurice, Count of Valentinois",
 			"wiki": "Charles-Maurice_of_Monaco,_Count_of_Valentinois",
+			"importance": 7,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1750596",
 			"name": "Prince Joseph of Monaco",
 			"wiki": "Prince_Joseph_of_Monaco",
+			"importance": 12,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q1111673",
 			"name": "Princess Antoinette, Baroness of Massy",
 			"wiki": "Princess_Antoinette,_Baroness_of_Massy",
+			"importance": 22,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q25412681",
 			"name": "Q25412681",
+			"importance": 1,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q950631",
 			"name": "Rainier I of Monaco, Lord of Cagnes",
 			"wiki": "Rainier_I_of_Monaco,_Lord_of_Cagnes",
+			"importance": 23,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q2280749",
 			"name": "Rainier II, Lord of Monaco",
 			"wiki": "Rainier_II_of_Monaco",
+			"importance": 18,
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q24953728",
 			"name": "Stefan Grimaldi",
+			"importance": 1,
 			"office": "Q2457774"
 		}
 	]

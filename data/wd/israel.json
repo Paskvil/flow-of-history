@@ -28,6 +28,7 @@
 			"wd": "Q172183",
 			"name": "Chaim Weizmann",
 			"wiki": "Chaim_Weizmann",
+			"importance": 70,
 			"office": "Q327948",
 			"from": "1949-02-17",
 			"to": "1952-11-09"
@@ -36,6 +37,7 @@
 			"wd": "Q128894",
 			"name": "Yitzhak Ben-Zvi",
 			"wiki": "Yitzhak_Ben-Zvi",
+			"importance": 47,
 			"office": "Q327948",
 			"from": "1952-12-16",
 			"to": "1963-04-23"
@@ -44,6 +46,7 @@
 			"wd": "Q299100",
 			"name": "Zalman Shazar",
 			"wiki": "Zalman_Shazar",
+			"importance": 43,
 			"office": "Q327948",
 			"from": "1963-05-21",
 			"to": "1973-05-24"
@@ -52,6 +55,7 @@
 			"wd": "Q110330",
 			"name": "Ephraim Katzir",
 			"wiki": "Ephraim_Katzir",
+			"importance": 44,
 			"office": "Q327948",
 			"from": "1973-05-24",
 			"to": "1978-05-24"
@@ -60,6 +64,7 @@
 			"wd": "Q311583",
 			"name": "Isaac Navon",
 			"wiki": "Yitzhak_Navon",
+			"importance": 48,
 			"office": "Q327948",
 			"from": "1978-05-29",
 			"to": "1983-05-05"
@@ -68,6 +73,7 @@
 			"wd": "Q295141",
 			"name": "Chaim Herzog",
 			"wiki": "Chaim_Herzog",
+			"importance": 56,
 			"office": "Q327948",
 			"from": "1983-05-05",
 			"to": "1993-05-13"
@@ -76,6 +82,7 @@
 			"wd": "Q128911",
 			"name": "Ezer Weizman",
 			"wiki": "Ezer_Weizman",
+			"importance": 48,
 			"office": "Q327948",
 			"from": "1993-05-13",
 			"to": "2000-06-13"
@@ -84,6 +91,7 @@
 			"wd": "Q181832",
 			"name": "Moshe Katsav",
 			"wiki": "Moshe_Katsav",
+			"importance": 61,
 			"office": "Q327948",
 			"from": "2000-08-01",
 			"to": "2007-07-01"
@@ -92,6 +100,7 @@
 			"wd": "Q57410",
 			"name": "Shimon Peres",
 			"wiki": "Shimon_Peres",
+			"importance": 129,
 			"office": "Q327948",
 			"from": "2007-06-13",
 			"to": "2014-07-28"
@@ -100,6 +109,7 @@
 			"wd": "Q455854",
 			"name": "Reuven Rivlin",
 			"wiki": "Reuven_Rivlin",
+			"importance": 74,
 			"office": "Q327948",
 			"from": "2014-07-24",
 			"to": "2021-07-07"
@@ -108,6 +118,7 @@
 			"wd": "Q983258",
 			"name": "Isaac Herzog",
 			"wiki": "Isaac_Herzog",
+			"importance": 78,
 			"office": "Q327948",
 			"from": "2021-06-02"
 		}

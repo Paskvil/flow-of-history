@@ -32,6 +32,7 @@
 			"wd": "Q317752",
 			"name": "Abdullah as-Sallal",
 			"wiki": "Abdullah_al-Sallal",
+			"importance": 20,
 			"office": "Q865728",
 			"from": "1962-09-27",
 			"to": "1967-11-05"
@@ -40,6 +41,7 @@
 			"wd": "Q317420",
 			"name": "Abd ar-Rahman al-Iryani",
 			"wiki": "Abdul_Rahman_al-Eryani",
+			"importance": 16,
 			"office": "Q865728",
 			"from": "1967-11-05",
 			"to": "1974-06-13"
@@ -48,6 +50,7 @@
 			"wd": "Q715482",
 			"name": "Ibrahim al-Hamdi",
 			"wiki": "Ibrahim_al-Hamdi",
+			"importance": 21,
 			"office": "Q865728",
 			"from": "1974-06-13",
 			"to": "1977-10-11"
@@ -56,6 +59,7 @@
 			"wd": "Q401266",
 			"name": "Ahmed Hussein al-Ghashmi",
 			"wiki": "Ahmad_al-Ghashmi",
+			"importance": 17,
 			"office": "Q865728",
 			"from": "1977-10-11",
 			"to": "1978-06-24"
@@ -64,6 +68,7 @@
 			"wd": "Q307252",
 			"name": "Abdul Karim Abdullah al-Arashi",
 			"wiki": "Abdul_Karim_Abdullah_al-Arashi",
+			"importance": 12,
 			"office": "Q865728",
 			"from": "1978-06-24",
 			"to": "1978-07-18"
@@ -72,6 +77,7 @@
 			"wd": "Q483672",
 			"name": "Ali Abdullah Saleh",
 			"wiki": "Ali_Abdullah_Saleh",
+			"importance": 86,
 			"office": "Q865728",
 			"from": "1978-07-18",
 			"to": "1990-05-22"

@@ -22,6 +22,7 @@
 			"wd": "Q68259",
 			"name": "Henry V, Count Palatine of the Rhine",
 			"wiki": "Henry_V,_Count_Palatine_of_the_Rhine",
+			"importance": 22,
 			"office": "Q19827831",
 			"from": "1195",
 			"to": "1214"
@@ -30,6 +31,7 @@
 			"wd": "Q57195",
 			"name": "Frederick V of the Palatinate",
 			"wiki": "Frederick_V_of_the_Palatinate",
+			"importance": 46,
 			"office": "Q19827831",
 			"from": "1610-09-19",
 			"to": "1623"
@@ -38,6 +40,7 @@
 			"wd": "Q57206",
 			"name": "Maximilian I, Elector of Bavaria",
 			"wiki": "Maximilian_I,_Elector_of_Bavaria",
+			"importance": 47,
 			"office": "Q19827831",
 			"from": "1623-02-23",
 			"to": "1648-10-24"
@@ -46,18 +49,21 @@
 			"wd": "Q813294",
 			"name": "Beatrix of Julich-Berg",
 			"wiki": "Beatrix_of_Berg",
+			"importance": 8,
 			"office": "Q19827831"
 		},
 		{
 			"wd": "Q57989",
 			"name": "Charles I Louis, Elector Palatine",
 			"wiki": "Charles_I_Louis",
+			"importance": 30,
 			"office": "Q19827831"
 		},
 		{
 			"wd": "Q834528",
 			"name": "Henry of Laach",
 			"wiki": "Henry_of_Laach",
+			"importance": 13,
 			"office": "Q19827831"
 		}
 	]

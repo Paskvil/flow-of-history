@@ -41,6 +41,7 @@
 			"wd": "Q319638",
 			"name": "Tomislav of Croatia",
 			"wiki": "Tomislav,_King_of_Croatia",
+			"importance": 41,
 			"office": "Q84020495",
 			"from": "925?",
 			"to": "928?"
@@ -49,6 +50,7 @@
 			"wd": "Q1058383",
 			"name": "Krešimir I of Croatia",
 			"wiki": "Krešimir_I",
+			"importance": 19,
 			"office": "Q84020495",
 			"from": "935",
 			"to": "945"
@@ -57,6 +59,7 @@
 			"wd": "Q589567",
 			"name": "Michael Krešimir II of Croatia",
 			"wiki": "Michael_Krešimir_II",
+			"importance": 21,
 			"office": "Q84020495",
 			"from": "945",
 			"to": "969"
@@ -65,6 +68,7 @@
 			"wd": "Q1177676",
 			"name": "Miroslav of Croatia",
 			"wiki": "Miroslav,_King_of_Croatia",
+			"importance": 16,
 			"office": "Q84020495",
 			"from": "945",
 			"to": "949"
@@ -73,6 +77,7 @@
 			"wd": "Q370256",
 			"name": "Stephen Držislav of Croatia",
 			"wiki": "Stephen_Držislav",
+			"importance": 22,
 			"office": "Q84020495",
 			"from": "969",
 			"to": "997"
@@ -81,6 +86,7 @@
 			"wd": "Q1063734",
 			"name": "Svetoslav of Croatia",
 			"wiki": "Svetoslav_Suronja",
+			"importance": 15,
 			"office": "Q84020495",
 			"from": "997",
 			"to": "1000"
@@ -89,6 +95,7 @@
 			"wd": "Q2470425",
 			"name": "Gojslav of Croatia",
 			"wiki": "Gojslav",
+			"importance": 12,
 			"office": "Q84020495",
 			"from": "1000",
 			"to": "1020"
@@ -97,6 +104,7 @@
 			"wd": "Q1060473",
 			"name": "Krešimir III of Croatia",
 			"wiki": "Krešimir_III",
+			"importance": 16,
 			"office": "Q84020495",
 			"from": "1000",
 			"to": "1030"
@@ -105,6 +113,7 @@
 			"wd": "Q470647",
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
+			"importance": 32,
 			"office": "Q84020495",
 			"from": "1075",
 			"to": "1075"
@@ -113,6 +122,7 @@
 			"wd": "Q470647",
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
+			"importance": 32,
 			"office": "Q84020495",
 			"from": "1076",
 			"to": "1089"
@@ -121,6 +131,7 @@
 			"wd": "Q1060057",
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
+			"importance": 19,
 			"office": "Q84020495",
 			"from": "1089",
 			"to": "1090"
@@ -129,6 +140,7 @@
 			"wd": "Q83066",
 			"name": "Coloman",
 			"wiki": "Coloman,_King_of_Hungary",
+			"importance": 45,
 			"office": "Q84020495",
 			"from": "1102",
 			"to": "1116-02-10"
@@ -137,6 +149,7 @@
 			"wd": "Q157092",
 			"name": "Louis II of Hungary",
 			"wiki": "Louis_II_of_Hungary",
+			"importance": 52,
 			"office": "Q84020495",
 			"from": "1516-03-23",
 			"to": "1526-09-08"
@@ -145,24 +158,28 @@
 			"wd": "Q470647",
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
+			"importance": 32,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q741354",
 			"name": "Petar Snačić",
 			"wiki": "Petar_Snačić",
+			"importance": 19,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q281316",
 			"name": "Peter Krešimir IV of Croatia",
 			"wiki": "Peter_Krešimir_IV",
+			"importance": 29,
 			"office": "Q130407442"
 		},
 		{
 			"wd": "Q1060057",
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
+			"importance": 19,
 			"office": "Q130407442"
 		}
 	]

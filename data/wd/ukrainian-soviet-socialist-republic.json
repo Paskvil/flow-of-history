@@ -87,6 +87,7 @@
 			"wd": "Q1332918",
 			"name": "Fyodor Sergeyev",
 			"wiki": "Fyodor_Sergeyev",
+			"importance": 22,
 			"office": "Q62113252",
 			"from": "1919-01-06",
 			"to": "1919-03-10"
@@ -95,6 +96,7 @@
 			"wd": "Q2620906",
 			"name": "Grigory Petrovsky",
 			"wiki": "Grigory_Petrovsky",
+			"importance": 23,
 			"office": "Q62113252",
 			"from": "1919-03-10",
 			"to": "1938-03-10"
@@ -103,6 +105,7 @@
 			"wd": "Q2025358",
 			"name": "Leonid Korniyets",
 			"wiki": "Leonid_Korniyets",
+			"importance": 9,
 			"office": "Q62113252",
 			"from": "1938-03",
 			"to": "1938-07-25"
@@ -111,6 +114,7 @@
 			"wd": "Q2025358",
 			"name": "Leonid Korniyets",
 			"wiki": "Leonid_Korniyets",
+			"importance": 9,
 			"office": "Q62113417",
 			"from": "1938-07-27",
 			"to": "1939-07-28"
@@ -119,6 +123,7 @@
 			"wd": "Q4148813",
 			"name": "Mykhailo Hrechukha",
 			"wiki": "Mykhailo_Hrechukha",
+			"importance": 7,
 			"office": "Q62113417",
 			"from": "1939-07-28",
 			"to": "1954-01-15"
@@ -127,6 +132,7 @@
 			"wd": "Q708454",
 			"name": "Demyan Korotchenko",
 			"wiki": "Demyan_Korotchenko",
+			"importance": 12,
 			"office": "Q62113417",
 			"from": "1954-01-15",
 			"to": "1969-04-07"
@@ -135,6 +141,7 @@
 			"wd": "Q1994724",
 			"name": "Olexander Liashko",
 			"wiki": "Oleksandr_Liashko",
+			"importance": 12,
 			"office": "Q62113417",
 			"from": "1969-06-19",
 			"to": "1972-06-09"
@@ -143,6 +150,7 @@
 			"wd": "Q4150924",
 			"name": "Ivan Hrushetsky",
 			"wiki": "Ivan_Hrushetsky",
+			"importance": 7,
 			"office": "Q62113417",
 			"from": "1972-07-28",
 			"to": "1976-06-24"
@@ -151,6 +159,7 @@
 			"wd": "Q4105319",
 			"name": "Oleksiy Vatchenko",
 			"wiki": "Oleksiy_Vatchenko",
+			"importance": 9,
 			"office": "Q62113417",
 			"from": "1976-06-24",
 			"to": "1984-11-22"
@@ -159,6 +168,7 @@
 			"wd": "Q2249491",
 			"name": "Valentyna Shevchenko",
 			"wiki": "Valentyna_Shevchenko_(politician)",
+			"importance": 12,
 			"office": "Q62113417",
 			"from": "1984-11-22",
 			"to": "1990-06-04"
@@ -167,6 +177,7 @@
 			"wd": "Q189732",
 			"name": "Leonid Kravchuk",
 			"wiki": "Leonid_Kravchuk",
+			"importance": 88,
 			"office": "Q62113341",
 			"from": "1990-07-23",
 			"to": "1991-12-05"

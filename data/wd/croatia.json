@@ -36,6 +36,7 @@
 			"wd": "Q380529",
 			"name": "Vladimir Nazor",
 			"wiki": "Vladimir_Nazor",
+			"importance": 31,
 			"office": "Q268984",
 			"from": "1946-02-26",
 			"to": "1949-06-19"
@@ -44,6 +45,7 @@
 			"wd": "Q56220",
 			"name": "Ivo Sanader",
 			"wiki": "Ivo_Sanader",
+			"importance": 61,
 			"office": "Q268984",
 			"from": "1995-11-24",
 			"to": "1996-11-05"
@@ -52,6 +54,7 @@
 			"wd": "Q1278802",
 			"name": "Vlatko Pavletić",
 			"wiki": "Vlatko_Pavletić",
+			"importance": 24,
 			"office": "Q268984",
 			"from": "1999-12-10",
 			"to": "2000-02-02"
@@ -60,6 +63,7 @@
 			"wd": "Q1287389",
 			"name": "Zlatko Tomčić",
 			"wiki": "Zlatko_Tomčić",
+			"importance": 16,
 			"office": "Q268984",
 			"from": "2000-02-02",
 			"to": "2000-02-18"
@@ -68,6 +72,7 @@
 			"wd": "Q146496",
 			"name": "Stjepan Mesić",
 			"wiki": "Stjepan_Mesić",
+			"importance": 72,
 			"office": "Q268984",
 			"from": "2000-02-18",
 			"to": "2010-02-18"
@@ -76,6 +81,7 @@
 			"wd": "Q57258",
 			"name": "Ivo Josipović",
 			"wiki": "Ivo_Josipović",
+			"importance": 71,
 			"office": "Q268984",
 			"from": "2010-02-19",
 			"to": "2015-02-18"
@@ -84,6 +90,7 @@
 			"wd": "Q3176299",
 			"name": "Kolinda Grabar-Kitarović",
 			"wiki": "Kolinda_Grabar-Kitarović",
+			"importance": 109,
 			"office": "Q268984",
 			"from": "2015-02-18",
 			"to": "2020-02-18"
@@ -92,6 +99,7 @@
 			"wd": "Q57687",
 			"name": "Zoran Milanović",
 			"wiki": "Zoran_Milanović",
+			"importance": 73,
 			"office": "Q268984",
 			"from": "2020-02-19"
 		},
@@ -99,27 +107,32 @@
 			"wd": "Q12751554",
 			"name": "Ema Derossi-Bjelajac",
 			"wiki": "Ema_Derossi-Bjelajac",
+			"importance": 11,
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q1277948",
 			"name": "Ivo Latin",
+			"importance": 7,
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q2334974",
 			"name": "Jakov Blažević",
 			"wiki": "Jakov_Blažević",
+			"importance": 11,
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q3512801",
 			"name": "Pero Car",
+			"importance": 5,
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q15910784",
 			"name": "Q15910784",
+			"importance": 1,
 			"office": "Q268984"
 		}
 	]

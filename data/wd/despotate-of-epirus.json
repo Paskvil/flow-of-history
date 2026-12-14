@@ -32,6 +32,7 @@
 			"wd": "Q889914",
 			"name": "Nikephoros I Komnenos Doukas",
 			"wiki": "Nikephoros_I_Komnenos_Doukas",
+			"importance": 21,
 			"office": "Q762457",
 			"from": "1266",
 			"to": "1297"
@@ -40,6 +41,7 @@
 			"wd": "Q878381",
 			"name": "Thomas I Komnenos Doukas",
 			"wiki": "Thomas_I_Komnenos_Doukas",
+			"importance": 18,
 			"office": "Q762457",
 			"from": "1297",
 			"to": "1318"
@@ -48,6 +50,7 @@
 			"wd": "Q576971",
 			"name": "Nicholas Orsini",
 			"wiki": "Nicholas_Orsini",
+			"importance": 18,
 			"office": "Q762457",
 			"from": "1318",
 			"to": "1323"
@@ -56,6 +59,7 @@
 			"wd": "Q552601",
 			"name": "John II Orsini",
 			"wiki": "John_II_Orsini",
+			"importance": 21,
 			"office": "Q762457",
 			"from": "1323",
 			"to": "1335"
@@ -64,6 +68,7 @@
 			"wd": "Q2347022",
 			"name": "Nikephoros II Orsini",
 			"wiki": "Nikephoros_II_Orsini",
+			"importance": 18,
 			"office": "Q762457",
 			"from": "1335",
 			"to": "1355"
@@ -72,6 +77,7 @@
 			"wd": "Q2336853",
 			"name": "Esau de' Buondelmonti",
 			"wiki": "Esau_de'_Buondelmonti",
+			"importance": 18,
 			"office": "Q762457",
 			"from": "1385",
 			"to": "1411"
@@ -80,30 +86,35 @@
 			"wd": "Q878387",
 			"name": "Carlo I Tocco",
 			"wiki": "Carlo_I_Tocco",
+			"importance": 18,
 			"office": "Q762457"
 		},
 		{
 			"wd": "Q888476",
 			"name": "Carlo II Tocco",
 			"wiki": "Carlo_II_Tocco",
+			"importance": 16,
 			"office": "Q762457"
 		},
 		{
 			"wd": "Q253704",
 			"name": "Leonardo III Tocco",
 			"wiki": "Leonardo_III_Tocco",
+			"importance": 19,
 			"office": "Q762457"
 		},
 		{
 			"wd": "Q729407",
 			"name": "Michael II Komnenos Doukas",
 			"wiki": "Michael_II_Komnenos_Doukas",
+			"importance": 25,
 			"office": "Q762457"
 		},
 		{
 			"wd": "Q371668",
 			"name": "Theodore Komnenos Doukas",
 			"wiki": "Theodore_Komnenos_Doukas",
+			"importance": 28,
 			"office": "Q762457"
 		}
 	]

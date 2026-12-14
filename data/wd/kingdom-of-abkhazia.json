@@ -47,6 +47,7 @@
 		{
 			"wd": "Q16370051",
 			"name": "Teodos I",
+			"importance": 1,
 			"office": "Q111367040",
 			"from": "610",
 			"to": "630"

@@ -44,6 +44,7 @@
 			"wd": "Q44319",
 			"name": "Maximilian I Joseph of Bavaria",
 			"wiki": "Maximilian_I_Joseph_of_Bavaria",
+			"importance": 53,
 			"office": "Q4389210",
 			"from": "1806",
 			"to": "1825"
@@ -52,6 +53,7 @@
 			"wd": "Q44361",
 			"name": "Ludwig I of Bavaria",
 			"wiki": "Ludwig_I_of_Bavaria",
+			"importance": 59,
 			"office": "Q4389210",
 			"from": "1825-10-13",
 			"to": "1848-03-20"
@@ -60,6 +62,7 @@
 			"wd": "Q44530",
 			"name": "Maximilian II of Bavaria",
 			"wiki": "Maximilian_II_of_Bavaria",
+			"importance": 50,
 			"office": "Q4389210",
 			"from": "1848-03-20",
 			"to": "1864-03-10"
@@ -68,6 +71,7 @@
 			"wd": "Q44039",
 			"name": "Ludwig II of Bavaria",
 			"wiki": "Ludwig_II_of_Bavaria",
+			"importance": 72,
 			"office": "Q4389210",
 			"from": "1864-03-10",
 			"to": "1886-06-13"
@@ -76,6 +80,7 @@
 			"wd": "Q44825",
 			"name": "Otto, King of Bavaria",
 			"wiki": "Otto,_King_of_Bavaria",
+			"importance": 44,
 			"office": "Q4389210",
 			"from": "1886-06-14",
 			"to": "1913-11-05"
@@ -84,6 +89,7 @@
 			"wd": "Q44393",
 			"name": "Ludwig III of Bavaria",
 			"wiki": "Ludwig_III_of_Bavaria",
+			"importance": 47,
 			"office": "Q4389210",
 			"from": "1913-11-05",
 			"to": "1918-11-13"

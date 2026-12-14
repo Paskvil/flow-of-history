@@ -40,6 +40,7 @@
 			"wd": "Q177903",
 			"name": "Stephen I of Hungary",
 			"wiki": "Stephen_I_of_Hungary",
+			"importance": 73,
 			"office": "Q6412254",
 			"from": "1000",
 			"to": "1038"
@@ -48,6 +49,7 @@
 			"wd": "Q314218",
 			"name": "Peter, King of Hungary",
 			"wiki": "Peter,_King_of_Hungary",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1038",
 			"to": "1041"
@@ -56,6 +58,7 @@
 			"wd": "Q312775",
 			"name": "Samuel Aba",
 			"wiki": "Samuel_Aba",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1041",
 			"to": "1044"
@@ -64,6 +67,7 @@
 			"wd": "Q314218",
 			"name": "Peter, King of Hungary",
 			"wiki": "Peter,_King_of_Hungary",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1044",
 			"to": "1046"
@@ -72,6 +76,7 @@
 			"wd": "Q299400",
 			"name": "Andrew I of Hungary",
 			"wiki": "Andrew_I_of_Hungary",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1047",
 			"to": "1060"
@@ -80,6 +85,7 @@
 			"wd": "Q311351",
 			"name": "Béla I of Hungary",
 			"wiki": "Béla_I_of_Hungary",
+			"importance": 46,
 			"office": "Q6412254",
 			"from": "1060",
 			"to": "1063"
@@ -88,6 +94,7 @@
 			"wd": "Q318824",
 			"name": "Solomon",
 			"wiki": "Solomon,_King_of_Hungary",
+			"importance": 40,
 			"office": "Q6412254",
 			"from": "1063",
 			"to": "1074"
@@ -96,6 +103,7 @@
 			"wd": "Q82687",
 			"name": "Géza I of Hungary",
 			"wiki": "Géza_I_of_Hungary",
+			"importance": 44,
 			"office": "Q6412254",
 			"from": "1074",
 			"to": "1077"
@@ -104,6 +112,7 @@
 			"wd": "Q26486",
 			"name": "Ladislaus I of Hungary",
 			"wiki": "Ladislaus_I_of_Hungary",
+			"importance": 50,
 			"office": "Q6412254",
 			"from": "1077",
 			"to": "1095-08-04"
@@ -112,6 +121,7 @@
 			"wd": "Q83066",
 			"name": "Coloman",
 			"wiki": "Coloman,_King_of_Hungary",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1095-08-04",
 			"to": "1116-02-10"
@@ -120,6 +130,7 @@
 			"wd": "Q82448",
 			"name": "Stephen II of Hungary",
 			"wiki": "Stephen_II_of_Hungary",
+			"importance": 44,
 			"office": "Q6412254",
 			"from": "1116",
 			"to": "1131-03"
@@ -128,6 +139,7 @@
 			"wd": "Q82686",
 			"name": "Béla II of Hungary",
 			"wiki": "Béla_II_of_Hungary",
+			"importance": 46,
 			"office": "Q6412254",
 			"from": "1131-03-08",
 			"to": "1141-02-20"
@@ -136,6 +148,7 @@
 			"wd": "Q86940",
 			"name": "Géza II of Hungary",
 			"wiki": "Géza_II_of_Hungary",
+			"importance": 44,
 			"office": "Q6412254",
 			"from": "1141-02-20",
 			"to": "1162-06-07"
@@ -144,6 +157,7 @@
 			"wd": "Q87044",
 			"name": "Ladislaus II of Hungary",
 			"wiki": "Ladislaus_II_of_Hungary",
+			"importance": 39,
 			"office": "Q6412254",
 			"from": "1161",
 			"to": "1162"
@@ -152,6 +166,7 @@
 			"wd": "Q87051",
 			"name": "Stephen III of Hungary",
 			"wiki": "Stephen_III_of_Hungary",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1162",
 			"to": "1172"
@@ -160,6 +175,7 @@
 			"wd": "Q86946",
 			"name": "Stephen IV of Hungary",
 			"wiki": "Stephen_IV_of_Hungary",
+			"importance": 34,
 			"office": "Q6412254",
 			"from": "1163",
 			"to": "1165"
@@ -168,6 +184,7 @@
 			"wd": "Q86953",
 			"name": "Emeric, King of Hungary",
 			"wiki": "Emeric,_King_of_Hungary",
+			"importance": 43,
 			"office": "Q6412254",
 			"from": "1196",
 			"to": "1204-12-07"
@@ -176,6 +193,7 @@
 			"wd": "Q86932",
 			"name": "Ladislaus III of Hungary",
 			"wiki": "Ladislaus_III_of_Hungary",
+			"importance": 46,
 			"office": "Q6412254",
 			"from": "1204",
 			"to": "1205"
@@ -184,6 +202,7 @@
 			"wd": "Q271104",
 			"name": "Andrew II of Hungary",
 			"wiki": "Andrew_II_of_Hungary",
+			"importance": 54,
 			"office": "Q6412254",
 			"from": "1205",
 			"to": "1235-10-02"
@@ -192,6 +211,7 @@
 			"wd": "Q152370",
 			"name": "Béla IV of Hungary",
 			"wiki": "Béla_IV_of_Hungary",
+			"importance": 52,
 			"office": "Q6412254",
 			"from": "1235",
 			"to": "1270"
@@ -200,6 +220,7 @@
 			"wd": "Q158038",
 			"name": "Stephen V of Hungary",
 			"wiki": "Stephen_V_of_Hungary",
+			"importance": 41,
 			"office": "Q6412254",
 			"from": "1270-05-10",
 			"to": "1272-08-13"
@@ -208,6 +229,7 @@
 			"wd": "Q156147",
 			"name": "Ladislaus IV of Hungary",
 			"wiki": "Ladislaus_IV_of_Hungary",
+			"importance": 39,
 			"office": "Q6412254",
 			"from": "1272",
 			"to": "1290"
@@ -216,6 +238,7 @@
 			"wd": "Q298056",
 			"name": "Andrew III of Hungary",
 			"wiki": "Andrew_III_of_Hungary",
+			"importance": 43,
 			"office": "Q6412254",
 			"from": "1290",
 			"to": "1301-01-22"
@@ -224,6 +247,7 @@
 			"wd": "Q54040",
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1301",
 			"to": "1305"
@@ -232,6 +256,7 @@
 			"wd": "Q57323",
 			"name": "Otto V or III, Duke of Bavaria",
 			"wiki": "Otto_III_of_Bavaria",
+			"importance": 38,
 			"office": "Q6412254",
 			"from": "1305-12-14",
 			"to": "1307"
@@ -240,6 +265,7 @@
 			"wd": "Q213061",
 			"name": "Charles I of Hungary",
 			"wiki": "Charles_I_of_Hungary",
+			"importance": 50,
 			"office": "Q6412254",
 			"from": "1308",
 			"to": "1342-07-24"
@@ -248,6 +274,7 @@
 			"wd": "Q154412",
 			"name": "Mary I of Hungary",
 			"wiki": "Mary,_Queen_of_Hungary",
+			"importance": 48,
 			"office": "Q6412254",
 			"from": "1382-09-25",
 			"to": "1386-01-08"
@@ -256,6 +283,7 @@
 			"wd": "Q311861",
 			"name": "Charles III of Naples",
 			"wiki": "Charles_III_of_Naples",
+			"importance": 41,
 			"office": "Q6412254",
 			"from": "1386-01-08",
 			"to": "1386-03-04"
@@ -264,6 +292,7 @@
 			"wd": "Q57124",
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"importance": 73,
 			"office": "Q6412254",
 			"from": "1387-03",
 			"to": "1437-12-18"
@@ -272,6 +301,7 @@
 			"wd": "Q157112",
 			"name": "Albert II of Germany",
 			"wiki": "Albert_II_of_Germany",
+			"importance": 52,
 			"office": "Q6412254",
 			"from": "1437-12-27",
 			"to": "1439-11-05"
@@ -280,6 +310,7 @@
 			"wd": "Q54053",
 			"name": "Władysław III of Poland",
 			"wiki": "Władysław_III_of_Poland",
+			"importance": 52,
 			"office": "Q6412254",
 			"from": "1440-03-17",
 			"to": "1444-11-19"
@@ -288,6 +319,7 @@
 			"wd": "Q116382",
 			"name": "Ladislaus the Posthumous",
 			"wiki": "Ladislaus_the_Posthumous",
+			"importance": 45,
 			"office": "Q6412254",
 			"from": "1440",
 			"to": "1457"
@@ -296,6 +328,7 @@
 			"wd": "Q188634",
 			"name": "Matthias Corvinus",
 			"wiki": "Matthias_Corvinus",
+			"importance": 73,
 			"office": "Q6412254",
 			"from": "1458-02-02",
 			"to": "1490-04-15"
@@ -304,6 +337,7 @@
 			"wd": "Q155599",
 			"name": "Vladislaus II of Bohemia and Hungary",
 			"wiki": "Vladislaus_II_of_Hungary",
+			"importance": 48,
 			"office": "Q6412254",
 			"from": "1490-07-24",
 			"to": "1516-03-23"
@@ -312,6 +346,7 @@
 			"wd": "Q157092",
 			"name": "Louis II of Hungary",
 			"wiki": "Louis_II_of_Hungary",
+			"importance": 52,
 			"office": "Q6412254",
 			"from": "1516-03-23",
 			"to": "1526-09-08"
@@ -320,6 +355,7 @@
 			"wd": "Q32607",
 			"name": "John Zápolya",
 			"wiki": "John_Zápolya",
+			"importance": 49,
 			"office": "Q6412254",
 			"from": "1526",
 			"to": "1540"
@@ -328,6 +364,7 @@
 			"wd": "Q150611",
 			"name": "Ferdinand I, Holy Roman Emperor",
 			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
+			"importance": 78,
 			"office": "Q6412254",
 			"from": "1526-12-27",
 			"to": "1564-08-04"
@@ -336,6 +373,7 @@
 			"wd": "Q150862",
 			"name": "Maximilian II, Holy Roman Emperor",
 			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
+			"importance": 66,
 			"office": "Q6412254",
 			"from": "1564-08-05",
 			"to": "1576-10-22"
@@ -344,6 +382,7 @@
 			"wd": "Q150586",
 			"name": "Emperor Rudolf II",
 			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q6412254",
 			"from": "1576-10-22",
 			"to": "1608-06-25"
@@ -352,6 +391,7 @@
 			"wd": "Q152157",
 			"name": "Matthias, Holy Roman Emperor",
 			"wiki": "Matthias,_Holy_Roman_Emperor",
+			"importance": 60,
 			"office": "Q6412254",
 			"from": "1608-11-19",
 			"to": "1619-03-20"
@@ -360,6 +400,7 @@
 			"wd": "Q150599",
 			"name": "Ferdinand II, Holy Roman Emperor",
 			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q6412254",
 			"from": "1619-03-20",
 			"to": "1637-02-15"
@@ -368,6 +409,7 @@
 			"wd": "Q313494",
 			"name": "Gabriel Bethlen",
 			"wiki": "Gabriel_Bethlen",
+			"importance": 36,
 			"office": "Q6412254",
 			"from": "1620-08-25",
 			"to": "1621-12-31"
@@ -376,6 +418,7 @@
 			"wd": "Q150575",
 			"name": "Ferdinand III, Holy Roman Emperor",
 			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q6412254",
 			"from": "1637-02-15",
 			"to": "1657-04-02"
@@ -384,6 +427,7 @@
 			"wd": "Q157103",
 			"name": "Ferdinand IV, King of the Romans",
 			"wiki": "Ferdinand_IV,_King_of_the_Romans",
+			"importance": 46,
 			"office": "Q6412254",
 			"from": "1647",
 			"to": "1654"
@@ -392,6 +436,7 @@
 			"wd": "Q150494",
 			"name": "Leopold I, Holy Roman Emperor",
 			"wiki": "Leopold_I,_Holy_Roman_Emperor",
+			"importance": 73,
 			"office": "Q6412254",
 			"from": "1657-04-02",
 			"to": "1705-05-05"
@@ -400,6 +445,7 @@
 			"wd": "Q152480",
 			"name": "Joseph I, Holy Roman Emperor",
 			"wiki": "Joseph_I,_Holy_Roman_Emperor",
+			"importance": 65,
 			"office": "Q6412254",
 			"from": "1705-05-05",
 			"to": "1711-04-17"
@@ -408,6 +454,7 @@
 			"wd": "Q150665",
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"importance": 80,
 			"office": "Q6412254",
 			"from": "1711-04-17",
 			"to": "1740-10-20"
@@ -416,6 +463,7 @@
 			"wd": "Q131706",
 			"name": "Maria Theresa of Austria",
 			"wiki": "Maria_Theresa",
+			"importance": 107,
 			"office": "Q6412254",
 			"from": "1740-10-22",
 			"to": "1780-11-24"
@@ -424,6 +472,7 @@
 			"wd": "Q76555",
 			"name": "Joseph II, Holy Roman Emperor",
 			"wiki": "Joseph_II",
+			"importance": 83,
 			"office": "Q6412254",
 			"from": "1780-11-29",
 			"to": "1790-02-20"
@@ -432,6 +481,7 @@
 			"wd": "Q151321",
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q6412254",
 			"from": "1790-11-15",
 			"to": "1792-03-01"
@@ -440,6 +490,7 @@
 			"wd": "Q130834",
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"importance": 90,
 			"office": "Q6412254",
 			"from": "1792-03-01",
 			"to": "1835-03-02"
@@ -448,6 +499,7 @@
 			"wd": "Q183579",
 			"name": "Ferdinand I of Austria",
 			"wiki": "Ferdinand_I_of_Austria",
+			"importance": 67,
 			"office": "Q6412254",
 			"from": "1835-03-02",
 			"to": "1848-12-02"
@@ -456,6 +508,7 @@
 			"wd": "Q51056",
 			"name": "Franz Joseph I of Austria",
 			"wiki": "Franz_Joseph_I",
+			"importance": 100,
 			"office": "Q6412254",
 			"from": "1848-12-02",
 			"to": "1916-11-21"
@@ -464,6 +517,7 @@
 			"wd": "Q51068",
 			"name": "Charles I of Austria",
 			"wiki": "Charles_I_of_Austria",
+			"importance": 72,
 			"office": "Q6412254",
 			"from": "1916-11-21",
 			"to": "1918-11"

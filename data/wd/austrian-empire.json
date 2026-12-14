@@ -64,6 +64,7 @@
 			"wd": "Q130834",
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"importance": 90,
 			"office": "Q166877",
 			"from": "1804-08-11",
 			"to": "1835-03-02"
@@ -72,6 +73,7 @@
 			"wd": "Q183579",
 			"name": "Ferdinand I of Austria",
 			"wiki": "Ferdinand_I_of_Austria",
+			"importance": 67,
 			"office": "Q166877",
 			"from": "1835-03-02",
 			"to": "1848-12-02"
@@ -80,6 +82,7 @@
 			"wd": "Q51056",
 			"name": "Franz Joseph I of Austria",
 			"wiki": "Franz_Joseph_I",
+			"importance": 100,
 			"office": "Q166877",
 			"from": "1848-12-02",
 			"to": "1916-11-21"
@@ -88,6 +91,7 @@
 			"wd": "Q51068",
 			"name": "Charles I of Austria",
 			"wiki": "Charles_I_of_Austria",
+			"importance": 72,
 			"office": "Q166877",
 			"from": "1916-11-21",
 			"to": "1918-11-12"

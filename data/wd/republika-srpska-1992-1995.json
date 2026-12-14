@@ -28,6 +28,7 @@
 			"wd": "Q123923",
 			"name": "Radovan Karadžić",
 			"wiki": "Radovan_Karadžić",
+			"importance": 92,
 			"office": "Q6594693",
 			"from": "1992-04-07",
 			"to": "1996-07-19"
@@ -36,6 +37,7 @@
 			"wd": "Q26769",
 			"name": "Biljana Plavšić",
 			"wiki": "Biljana_Plavšić",
+			"importance": 41,
 			"office": "Q6594693",
 			"from": "1996-07-19",
 			"to": "1998-11-04"
@@ -44,6 +46,7 @@
 			"wd": "Q1117789",
 			"name": "Nikola Poplašen",
 			"wiki": "Nikola_Poplašen",
+			"importance": 15,
 			"office": "Q6594693",
 			"from": "1998-11-04",
 			"to": "1999-03-06"
@@ -52,6 +55,7 @@
 			"wd": "Q3608404",
 			"name": "Petar Djokić",
 			"wiki": "Petar_Đokić",
+			"importance": 5,
 			"office": "Q6594693",
 			"from": "1999-09-02",
 			"to": "2000-01-26"
@@ -60,6 +64,7 @@
 			"wd": "Q2444338",
 			"name": "Mirko Šarović",
 			"wiki": "Mirko_Šarović",
+			"importance": 16,
 			"office": "Q6594693",
 			"from": "2000-01-26",
 			"to": "2002-11-26"
@@ -68,6 +73,7 @@
 			"wd": "Q955513",
 			"name": "Dragan Čavić",
 			"wiki": "Dragan_Čavić",
+			"importance": 17,
 			"office": "Q6594693",
 			"from": "2002-11-28",
 			"to": "2006-11-09"
@@ -76,6 +82,7 @@
 			"wd": "Q350384",
 			"name": "Milan Jelić",
 			"wiki": "Milan_Jelić",
+			"importance": 22,
 			"office": "Q6594693",
 			"from": "2006-11-09",
 			"to": "2007-09-30"
@@ -84,6 +91,7 @@
 			"wd": "Q609400",
 			"name": "Igor Radojičić",
 			"wiki": "Igor_Radojičić",
+			"importance": 12,
 			"office": "Q6594693",
 			"from": "2007-10-01",
 			"to": "2007-12-09"
@@ -92,6 +100,7 @@
 			"wd": "Q45297",
 			"name": "Rajko Kuzmanović",
 			"wiki": "Rajko_Kuzmanović",
+			"importance": 22,
 			"office": "Q6594693",
 			"from": "2007-12-09",
 			"to": "2010-11-15"
@@ -100,6 +109,7 @@
 			"wd": "Q335688",
 			"name": "Milorad Dodik",
 			"wiki": "Milorad_Dodik",
+			"importance": 57,
 			"office": "Q6594693",
 			"from": "2010-11-15",
 			"to": "2018-11-19"
@@ -108,6 +118,7 @@
 			"wd": "Q5528031",
 			"name": "Željka Cvijanović",
 			"wiki": "Željka_Cvijanović",
+			"importance": 46,
 			"office": "Q6594693",
 			"from": "2018-11-19",
 			"to": "2022-11-15"
@@ -116,6 +127,7 @@
 			"wd": "Q335688",
 			"name": "Milorad Dodik",
 			"wiki": "Milorad_Dodik",
+			"importance": 57,
 			"office": "Q6594693",
 			"from": "2022-11-15",
 			"to": "2025-08-18"
@@ -124,6 +136,7 @@
 			"wd": "Q136538608",
 			"name": "Ana Trišić-Babić",
 			"wiki": "Ana_Trišić-Babić",
+			"importance": 9,
 			"office": "Q6594693",
 			"from": "2025-10-18"
 		},
@@ -131,12 +144,14 @@
 			"wd": "Q10836486",
 			"name": "Branko Đerić",
 			"wiki": "Branko_Đerić",
+			"importance": 5,
 			"office": "Q6594693"
 		},
 		{
 			"wd": "Q10836627",
 			"name": "Vladimir Lukić",
 			"wiki": "Vladimir_Lukić",
+			"importance": 9,
 			"office": "Q6594693"
 		}
 	]

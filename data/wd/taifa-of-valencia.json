@@ -42,6 +42,7 @@
 			"wd": "Q1082046",
 			"name": "Mujāhid al-‘Āmirī",
 			"wiki": "Mujahid_al-Amiri",
+			"importance": 15,
 			"office": "Q83487309",
 			"from": "1018",
 			"to": "1021"
@@ -50,6 +51,7 @@
 			"wd": "Q83418419",
 			"name": "Labib al-Fata al-Saqlabi",
 			"wiki": "Labib_al-Fata_al-Saqlabi",
+			"importance": 6,
 			"office": "Q83487309",
 			"from": "1019",
 			"to": "1021"
@@ -58,6 +60,7 @@
 			"wd": "Q8183817",
 			"name": "Abd-al-Aziz al-Mansur",
 			"wiki": "Abd_al-Aziz_al-Mansur",
+			"importance": 7,
 			"office": "Q83487309",
 			"from": "1021",
 			"to": "1061"
@@ -66,6 +69,7 @@
 			"wd": "Q15401861",
 			"name": "Abd al-Malik ibn Abd al-Azīz al-Muẓaffar",
 			"wiki": "Abd_al-Malik_ibn_Abd_al-Aziz_al-Muzaffar",
+			"importance": 5,
 			"office": "Q83487309",
 			"from": "1061",
 			"to": "1065"
@@ -73,6 +77,7 @@
 		{
 			"wd": "Q16159772",
 			"name": "Abu-Bakr ibn Abd-al-Aziz",
+			"importance": 3,
 			"office": "Q83487309",
 			"from": "1075",
 			"to": "1085"
@@ -80,6 +85,7 @@
 		{
 			"wd": "Q11954135",
 			"name": "Uthman ibn Abi-Bakr",
+			"importance": 3,
 			"office": "Q83487309",
 			"from": "1085",
 			"to": "1086"
@@ -88,6 +94,7 @@
 			"wd": "Q3391914",
 			"name": "Yahya II al-Qadir",
 			"wiki": "Yahya_al-Qadir",
+			"importance": 10,
 			"office": "Q83487309",
 			"from": "1086",
 			"to": "1092"
@@ -96,6 +103,7 @@
 			"wd": "Q16126400",
 			"name": "Ibn Jahaf",
 			"wiki": "Ibn_Jahhaf",
+			"importance": 5,
 			"office": "Q83487309",
 			"from": "1092",
 			"to": "1094"
@@ -104,6 +112,7 @@
 			"wd": "Q3574956",
 			"name": "Zayyan ibn Mardanish",
 			"wiki": "Zayyan_ibn_Mardanish",
+			"importance": 8,
 			"office": "Q83487309",
 			"from": "1229",
 			"to": "1238"

@@ -36,6 +36,7 @@
 			"wd": "Q150953",
 			"name": "Henry VI",
 			"wiki": "Henry_VI,_Holy_Roman_Emperor",
+			"importance": 58,
 			"office": "Q58006517",
 			"from": "1195-01-01",
 			"to": "1197-10-05"
@@ -44,6 +45,7 @@
 			"wd": "Q332717",
 			"name": "Ferdinand II of the Two Sicilies",
 			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
+			"importance": 42,
 			"office": "Q58006517",
 			"from": "1830",
 			"to": "1859"

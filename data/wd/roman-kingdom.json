@@ -44,6 +44,7 @@
 			"wd": "Q2186",
 			"name": "Romulus",
 			"wiki": "Romulus",
+			"importance": 54,
 			"office": "Q55375123",
 			"from": "-752",
 			"to": "-715"
@@ -52,6 +53,7 @@
 			"wd": "Q200031",
 			"name": "Numa Pompilius",
 			"wiki": "Numa_Pompilius",
+			"importance": 62,
 			"office": "Q55375123",
 			"from": "-714",
 			"to": "-672"
@@ -60,6 +62,7 @@
 			"wd": "Q200859",
 			"name": "Tullus Hostilius",
 			"wiki": "Tullus_Hostilius",
+			"importance": 57,
 			"office": "Q55375123",
 			"from": "-672",
 			"to": "-641"
@@ -68,6 +71,7 @@
 			"wd": "Q206741",
 			"name": "Ancus Marcius",
 			"wiki": "Ancus_Marcius",
+			"importance": 54,
 			"office": "Q55375123",
 			"from": "-639",
 			"to": "-615"
@@ -76,6 +80,7 @@
 			"wd": "Q212671",
 			"name": "Lucius Tarquinius Priscus",
 			"wiki": "Lucius_Tarquinius_Priscus",
+			"importance": 53,
 			"office": "Q55375123",
 			"from": "-615",
 			"to": "-577"
@@ -84,6 +89,7 @@
 			"wd": "Q192998",
 			"name": "Servius Tullius",
 			"wiki": "Servius_Tullius",
+			"importance": 54,
 			"office": "Q55375123",
 			"from": "-577",
 			"to": "-533"
@@ -92,6 +98,7 @@
 			"wd": "Q193047",
 			"name": "Lucius Tarquinius Superbus",
 			"wiki": "Lucius_Tarquinius_Superbus",
+			"importance": 58,
 			"office": "Q55375123",
 			"from": "-533",
 			"to": "-508"

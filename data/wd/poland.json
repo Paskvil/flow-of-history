@@ -44,6 +44,7 @@
 			"wd": "Q55836",
 			"name": "Gabriel Narutowicz",
 			"wiki": "Gabriel_Narutowicz",
+			"importance": 50,
 			"office": "Q1054799",
 			"from": "1922-12-11",
 			"to": "1922-12-16"
@@ -52,6 +53,7 @@
 			"wd": "Q246296",
 			"name": "Maciej Rataj",
 			"wiki": "Maciej_Rataj",
+			"importance": 27,
 			"office": "Q1054799",
 			"from": "1922-12-16",
 			"to": "1922-12-22"
@@ -60,6 +62,7 @@
 			"wd": "Q55844",
 			"name": "Stanisław Wojciechowski",
 			"wiki": "Stanisław_Wojciechowski",
+			"importance": 36,
 			"office": "Q1054799",
 			"from": "1922-12-22",
 			"to": "1926-05-14"
@@ -68,6 +71,7 @@
 			"wd": "Q246296",
 			"name": "Maciej Rataj",
 			"wiki": "Maciej_Rataj",
+			"importance": 27,
 			"office": "Q1054799",
 			"from": "1926-05-15",
 			"to": "1926-06-04"
@@ -76,6 +80,7 @@
 			"wd": "Q310594",
 			"name": "Ignacy Mościcki",
 			"wiki": "Ignacy_Mościcki",
+			"importance": 45,
 			"office": "Q1054799",
 			"from": "1926-06-04",
 			"to": "1939-09-30"
@@ -84,6 +89,7 @@
 			"wd": "Q55840",
 			"name": "Władysław Raczkiewicz",
 			"wiki": "Władysław_Raczkiewicz",
+			"importance": 37,
 			"office": "Q1054799",
 			"from": "1939-09-30",
 			"to": "1947-06-05"
@@ -92,6 +98,7 @@
 			"wd": "Q55832",
 			"name": "Bolesław Bierut",
 			"wiki": "Bolesław_Bierut",
+			"importance": 56,
 			"office": "Q1054799",
 			"from": "1944-12-31",
 			"to": "1947-02-04"
@@ -100,6 +107,7 @@
 			"wd": "Q55832",
 			"name": "Bolesław Bierut",
 			"wiki": "Bolesław_Bierut",
+			"importance": 56,
 			"office": "Q1054799",
 			"from": "1947-02-05",
 			"to": "1952-11-21"
@@ -108,6 +116,7 @@
 			"wd": "Q712459",
 			"name": "Aleksander Zawadzki",
 			"wiki": "Aleksander_Zawadzki",
+			"importance": 28,
 			"office": "Q1054799",
 			"from": "1952-11-20",
 			"to": "1964-08-07"
@@ -116,6 +125,7 @@
 			"wd": "Q55842",
 			"name": "Kazimierz Sabbat",
 			"wiki": "Kazimierz_Sabbat",
+			"importance": 25,
 			"office": "Q1054799",
 			"from": "1986-04-08",
 			"to": "1989-07-19"
@@ -124,6 +134,7 @@
 			"wd": "Q55835",
 			"name": "Ryszard Kaczorowski",
 			"wiki": "Ryszard_Kaczorowski",
+			"importance": 42,
 			"office": "Q1054799",
 			"from": "1989-07-19",
 			"to": "1990-12-22"
@@ -132,6 +143,7 @@
 			"wd": "Q55834",
 			"name": "Wojciech Jaruzelski",
 			"wiki": "Wojciech_Jaruzelski",
+			"importance": 88,
 			"office": "Q1054799",
 			"from": "1989-07-19",
 			"to": "1990-12-22"
@@ -140,6 +152,7 @@
 			"wd": "Q444",
 			"name": "Lech Wałęsa",
 			"wiki": "Lech_Wałęsa",
+			"importance": 176,
 			"office": "Q1054799",
 			"from": "1990-12-22",
 			"to": "1995-12-22"
@@ -148,6 +161,7 @@
 			"wd": "Q55758",
 			"name": "Aleksander Kwaśniewski",
 			"wiki": "Aleksander_Kwaśniewski",
+			"importance": 79,
 			"office": "Q1054799",
 			"from": "1995-12-23",
 			"to": "2005-12-23"
@@ -156,6 +170,7 @@
 			"wd": "Q2757",
 			"name": "Lech Kaczyński",
 			"wiki": "Lech_Kaczyński",
+			"importance": 116,
 			"office": "Q1054799",
 			"from": "2005-12-23",
 			"to": "2010-04-10"
@@ -164,6 +179,7 @@
 			"wd": "Q42939",
 			"name": "Bronisław Komorowski",
 			"wiki": "Bronisław_Komorowski",
+			"importance": 89,
 			"office": "Q1054799",
 			"from": "2010-08-06",
 			"to": "2015-08-06"
@@ -172,6 +188,7 @@
 			"wd": "Q9151911",
 			"name": "Andrzej Duda",
 			"wiki": "Andrzej_Duda",
+			"importance": 108,
 			"office": "Q1054799",
 			"from": "2015-08-06",
 			"to": "2025-08-06"
@@ -180,6 +197,7 @@
 			"wd": "Q17704749",
 			"name": "Karol Nawrocki",
 			"wiki": "Karol_Nawrocki",
+			"importance": 75,
 			"office": "Q1054799",
 			"from": "2025-08-06"
 		},
@@ -187,12 +205,14 @@
 			"wd": "Q55838",
 			"name": "Stanisław Ostrowski",
 			"wiki": "Stanisław_Ostrowski",
+			"importance": 20,
 			"office": "Q1054799"
 		},
 		{
 			"wd": "Q159603",
 			"name": "Władysław Gomułka",
 			"wiki": "Władysław_Gomułka",
+			"importance": 55,
 			"office": "Q1054799"
 		}
 	]

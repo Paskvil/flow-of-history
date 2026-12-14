@@ -22,6 +22,7 @@
 			"wd": "Q741632",
 			"name": "Agasicles",
 			"wiki": "Agasicles",
+			"importance": 20,
 			"office": "Q107905",
 			"from": "-574",
 			"to": "-549"
@@ -30,6 +31,7 @@
 			"wd": "Q1266372",
 			"name": "Ariston of Sparta",
 			"wiki": "Ariston_of_Sparta",
+			"importance": 26,
 			"office": "Q107905",
 			"from": "-559?",
 			"to": "-509?"
@@ -38,6 +40,7 @@
 			"wd": "Q44228",
 			"name": "Leonidas I",
 			"wiki": "Leonidas_I",
+			"importance": 81,
 			"office": "Q107905",
 			"from": "-490",
 			"to": "-479"
@@ -46,6 +49,7 @@
 			"wd": "Q313731",
 			"name": "Archidamus II",
 			"wiki": "Archidamus_II",
+			"importance": 36,
 			"office": "Q107905",
 			"from": "-475",
 			"to": "-426"
@@ -54,6 +58,7 @@
 			"wd": "Q371564",
 			"name": "Pleistoanax",
 			"wiki": "Pleistoanax",
+			"importance": 30,
 			"office": "Q107905",
 			"from": "-457",
 			"to": "-407"
@@ -62,6 +67,7 @@
 			"wd": "Q433408",
 			"name": "Pausanias",
 			"wiki": "Pausanias_(king_of_Sparta)",
+			"importance": 35,
 			"office": "Q107905",
 			"from": "-444",
 			"to": "-394"
@@ -70,6 +76,7 @@
 			"wd": "Q357594",
 			"name": "Agesipolis I",
 			"wiki": "Agesipolis_I",
+			"importance": 26,
 			"office": "Q107905",
 			"from": "-393",
 			"to": "-379"
@@ -78,6 +85,7 @@
 			"wd": "Q393079",
 			"name": "Agesipolis II",
 			"wiki": "Agesipolis_II",
+			"importance": 22,
 			"office": "Q107905",
 			"from": "-370",
 			"to": "-368"
@@ -86,6 +94,7 @@
 			"wd": "Q464632",
 			"name": "Cleomenes II",
 			"wiki": "Cleomenes_II",
+			"importance": 24,
 			"office": "Q107905",
 			"from": "-369",
 			"to": "-308"
@@ -94,6 +103,7 @@
 			"wd": "Q448580",
 			"name": "Archidamus III",
 			"wiki": "Archidamus_III",
+			"importance": 28,
 			"office": "Q107905",
 			"from": "-359",
 			"to": "-337"
@@ -102,6 +112,7 @@
 			"wd": "Q299479",
 			"name": "Agis IV",
 			"wiki": "Agis_IV",
+			"importance": 39,
 			"office": "Q107905",
 			"from": "-244",
 			"to": "-240"
@@ -110,6 +121,7 @@
 			"wd": "Q911113",
 			"name": "Eudamidas III",
 			"wiki": "Eudamidas_III",
+			"importance": 19,
 			"office": "Q107905",
 			"from": "-240",
 			"to": "-227"
@@ -118,6 +130,7 @@
 			"wd": "Q393082",
 			"name": "Agesipolis III",
 			"wiki": "Agesipolis_III",
+			"importance": 17,
 			"office": "Q107905",
 			"from": "-218",
 			"to": "-214"
@@ -126,196 +139,229 @@
 			"wd": "Q421184",
 			"name": "Acrotatus",
 			"wiki": "Acrotatus_(king_of_Sparta)",
+			"importance": 22,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q271850",
 			"name": "Agesilaus II",
 			"wiki": "Agesilaus_II",
+			"importance": 53,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q202826",
 			"name": "Agis II",
 			"wiki": "Agis_II",
+			"importance": 34,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q314364",
 			"name": "Agis III",
 			"wiki": "Agis_III",
+			"importance": 30,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q488602",
 			"name": "Anaxander",
 			"wiki": "Anaxander",
+			"importance": 24,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q488567",
 			"name": "Anaxandridas I",
 			"wiki": "Anaxandridas_I",
+			"importance": 18,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q349897",
 			"name": "Anaxandridas II",
 			"wiki": "Anaxandridas_II",
+			"importance": 30,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q1266225",
 			"name": "Anaxidamus",
 			"wiki": "Anaxidamus",
+			"importance": 17,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q12762271",
 			"name": "Anaxilaus",
+			"importance": 3,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q1263112",
 			"name": "Archidamus I",
 			"wiki": "Archidamus_I",
+			"importance": 19,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q456953",
 			"name": "Archidamus IV",
 			"wiki": "Archidamus_IV",
+			"importance": 20,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q771518",
 			"name": "Archidamus V",
 			"wiki": "Archidamus_V",
+			"importance": 22,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q521565",
 			"name": "Areus I",
 			"wiki": "Areus_I",
+			"importance": 26,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q643609",
 			"name": "Areus II",
 			"wiki": "Areus_II",
+			"importance": 21,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q373660",
 			"name": "Cleombrotus I",
 			"wiki": "Cleombrotus_I",
+			"importance": 31,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q887780",
 			"name": "Cleombrotus II",
 			"wiki": "Cleombrotus_II",
+			"importance": 21,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q44005",
 			"name": "Cleomenes I",
 			"wiki": "Cleomenes_I",
+			"importance": 38,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q310811",
 			"name": "Cleomenes III",
 			"wiki": "Cleomenes_III",
+			"importance": 35,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q334478",
 			"name": "Demaratus",
 			"wiki": "Demaratus",
+			"importance": 32,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q954786",
 			"name": "Eucleidas",
 			"wiki": "Eucleidas",
+			"importance": 22,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q604024",
 			"name": "Eudamidas I",
 			"wiki": "Eudamidas_I",
+			"importance": 22,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q889042",
 			"name": "Eudamidas II",
 			"wiki": "Eudamidas_II",
+			"importance": 18,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q777923",
 			"name": "Eurycratides",
 			"wiki": "Eurycratides",
+			"importance": 23,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q173795",
 			"name": "Leonidas II",
 			"wiki": "Leonidas_II",
+			"importance": 29,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q2542457",
 			"name": "Leotychidas I",
+			"importance": 7,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q360151",
 			"name": "Leotychidas II",
 			"wiki": "Leotychidas_II",
+			"importance": 31,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q645612",
 			"name": "Lykourgos",
 			"wiki": "Lycurgus_(king_of_Sparta)",
+			"importance": 21,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q2537646",
 			"name": "Nicander of Sparta",
 			"wiki": "Nicander_of_Sparta",
+			"importance": 17,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q10336801",
 			"name": "Nicomedes",
 			"wiki": "Nicomedes_of_Sparta",
+			"importance": 6,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q982885",
 			"name": "Pelops of Sparta",
 			"wiki": "Pelops_of_Sparta",
+			"importance": 18,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q438856",
 			"name": "Pleistarchus",
 			"wiki": "Pleistarchus",
+			"importance": 29,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q460405",
 			"name": "Theopompus of Sparta",
 			"wiki": "Theopompus_of_Sparta",
+			"importance": 23,
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q1266218",
 			"name": "Zeuxidamus",
 			"wiki": "Zeuxidamus",
+			"importance": 17,
 			"office": "Q107905"
 		}
 	]

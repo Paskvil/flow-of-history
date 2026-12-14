@@ -28,6 +28,7 @@
 			"wd": "Q271396",
 			"name": "Ælla of Deira",
 			"wiki": "Ælla_of_Deira",
+			"importance": 21,
 			"office": "Q26728106",
 			"from": "560",
 			"to": "588"
@@ -36,6 +37,7 @@
 			"wd": "Q272250",
 			"name": "Æthelric",
 			"wiki": "Æthelric_of_Deira",
+			"importance": 16,
 			"office": "Q26728106",
 			"from": "588",
 			"to": "616"
@@ -44,6 +46,7 @@
 			"wd": "Q272196",
 			"name": "Æthelfrith of Northumbria",
 			"wiki": "Æthelfrith",
+			"importance": 28,
 			"office": "Q26728106",
 			"from": "604",
 			"to": "616"
@@ -52,6 +55,7 @@
 			"wd": "Q348955",
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
+			"importance": 29,
 			"office": "Q26728106",
 			"from": "616",
 			"to": "633-10-15"
@@ -60,6 +64,7 @@
 			"wd": "Q348955",
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
+			"importance": 29,
 			"office": "Q26728106",
 			"from": "616",
 			"to": "632"
@@ -68,6 +73,7 @@
 			"wd": "Q879949",
 			"name": "Osric of Deira",
 			"wiki": "Osric_of_Deira",
+			"importance": 18,
 			"office": "Q26728106",
 			"from": "633",
 			"to": "644"
@@ -76,6 +82,7 @@
 			"wd": "Q336016",
 			"name": "Oswald of Northumbria",
 			"wiki": "Oswald_of_Northumbria",
+			"importance": 31,
 			"office": "Q26728106",
 			"from": "634",
 			"to": "642-08-08"
@@ -84,6 +91,7 @@
 			"wd": "Q468847",
 			"name": "Oswiu",
 			"wiki": "Oswiu",
+			"importance": 28,
 			"office": "Q26728106",
 			"from": "642",
 			"to": "644"
@@ -92,6 +100,7 @@
 			"wd": "Q879940",
 			"name": "Oswine of Deira",
 			"wiki": "Oswine_of_Deira",
+			"importance": 15,
 			"office": "Q26728106",
 			"from": "644",
 			"to": "651"
@@ -100,6 +109,7 @@
 			"wd": "Q272267",
 			"name": "Œthelwald of Deira",
 			"wiki": "Œthelwald_of_Deira",
+			"importance": 15,
 			"office": "Q26728106",
 			"from": "651",
 			"to": "655"
@@ -108,6 +118,7 @@
 			"wd": "Q272267",
 			"name": "Œthelwald of Deira",
 			"wiki": "Œthelwald_of_Deira",
+			"importance": 15,
 			"office": "Q26728106",
 			"from": "651",
 			"to": "654"
@@ -116,6 +127,7 @@
 			"wd": "Q475760",
 			"name": "Alhfrith of Deira",
 			"wiki": "Alhfrith",
+			"importance": 13,
 			"office": "Q26728106",
 			"from": "654",
 			"to": "664"
@@ -124,6 +136,7 @@
 			"wd": "Q468847",
 			"name": "Oswiu",
 			"wiki": "Oswiu",
+			"importance": 28,
 			"office": "Q26728106",
 			"from": "654",
 			"to": "670"
@@ -132,6 +145,7 @@
 			"wd": "Q468847",
 			"name": "Oswiu",
 			"wiki": "Oswiu",
+			"importance": 28,
 			"office": "Q26728106",
 			"from": "655",
 			"to": "655"
@@ -140,6 +154,7 @@
 			"wd": "Q475760",
 			"name": "Alhfrith of Deira",
 			"wiki": "Alhfrith",
+			"importance": 13,
 			"office": "Q26728106",
 			"from": "656",
 			"to": "664"
@@ -148,6 +163,7 @@
 			"wd": "Q453676",
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
+			"importance": 25,
 			"office": "Q26728106",
 			"from": "664",
 			"to": "670"
@@ -156,6 +172,7 @@
 			"wd": "Q453676",
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
+			"importance": 25,
 			"office": "Q26728106",
 			"from": "665",
 			"to": "670"
@@ -164,6 +181,7 @@
 			"wd": "Q271386",
 			"name": "Ælfwine of Deira",
 			"wiki": "Ælfwine_of_Deira",
+			"importance": 13,
 			"office": "Q26728106",
 			"from": "670",
 			"to": "679"

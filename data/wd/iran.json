@@ -28,6 +28,7 @@
 			"wd": "Q273866",
 			"name": "Abolhassan Banisadr",
 			"wiki": "Abolhassan_Banisadr",
+			"importance": 66,
 			"office": "Q838380",
 			"from": "1980-02-05",
 			"to": "1981-06-22"
@@ -36,6 +37,7 @@
 			"wd": "Q310592",
 			"name": "Mohammad-Ali Rajai",
 			"wiki": "Mohammad-Ali_Rajai",
+			"importance": 61,
 			"office": "Q838380",
 			"from": "1981-08-02",
 			"to": "1981-08-30"
@@ -44,6 +46,7 @@
 			"wd": "Q57336",
 			"name": "Ali Khamenei",
 			"wiki": "Ali_Khamenei",
+			"importance": 162,
 			"office": "Q838380",
 			"from": "1981-10-09",
 			"to": "1989-08-16"
@@ -52,6 +55,7 @@
 			"wd": "Q186111",
 			"name": "Akbar Hashemi Rafsanjani",
 			"wiki": "Akbar_Hashemi_Rafsanjani",
+			"importance": 83,
 			"office": "Q838380",
 			"from": "1989-08-17",
 			"to": "1997-08-02"
@@ -60,6 +64,7 @@
 			"wd": "Q180795",
 			"name": "Mohammad Khatami",
 			"wiki": "Mohammad_Khatami",
+			"importance": 114,
 			"office": "Q838380",
 			"from": "1997-08-02",
 			"to": "2005-08-03"
@@ -68,6 +73,7 @@
 			"wd": "Q34448",
 			"name": "Mahmoud Ahmadinejad",
 			"wiki": "Mahmoud_Ahmadinejad",
+			"importance": 146,
 			"office": "Q838380",
 			"from": "2005-08-03",
 			"to": "2013-08-03"
@@ -76,6 +82,7 @@
 			"wd": "Q348144",
 			"name": "Hassan Rouhani",
 			"wiki": "Hassan_Rouhani",
+			"importance": 123,
 			"office": "Q838380",
 			"from": "2013-08-03",
 			"to": "2021-08-03"
@@ -84,6 +91,7 @@
 			"wd": "Q5947347",
 			"name": "Ebrahim Raisi",
 			"wiki": "Ebrahim_Raisi",
+			"importance": 99,
 			"office": "Q838380",
 			"from": "2021-08-03",
 			"to": "2024-05-19"
@@ -92,6 +100,7 @@
 			"wd": "Q5703610",
 			"name": "Mohammad Mokhber",
 			"wiki": "Mohammad_Mokhber",
+			"importance": 43,
 			"office": "Q838380",
 			"from": "2024-05-19",
 			"to": "2024-07-28"
@@ -100,6 +109,7 @@
 			"wd": "Q5933752",
 			"name": "Masoud Pezeshkian",
 			"wiki": "Masoud_Pezeshkian",
+			"importance": 91,
 			"office": "Q838380",
 			"from": "2024-07-28"
 		}

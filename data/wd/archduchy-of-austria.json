@@ -36,12 +36,14 @@
 			"wd": "Q150665",
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"importance": 80,
 			"office": "Q110636748"
 		},
 		{
 			"wd": "Q151321",
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"importance": 71,
 			"office": "Q110636748"
 		}
 	]

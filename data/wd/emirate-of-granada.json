@@ -36,6 +36,7 @@
 			"wd": "Q3574936",
 			"name": "Zawi ibn Ziri",
 			"wiki": "Zawi_ibn_Ziri",
+			"importance": 15,
 			"office": "Q33083118",
 			"from": "1013",
 			"to": "1019"
@@ -44,6 +45,7 @@
 			"wd": "Q3031826",
 			"name": "Habbus al-Muzaffar",
 			"wiki": "Habbus_al-Muzaffar",
+			"importance": 12,
 			"office": "Q33083118",
 			"from": "1019",
 			"to": "1038"
@@ -52,6 +54,7 @@
 			"wd": "Q2878706",
 			"name": "Badis ben Habus",
 			"wiki": "Badis_ibn_Habus",
+			"importance": 16,
 			"office": "Q33083118",
 			"from": "1038",
 			"to": "1073"
@@ -60,6 +63,7 @@
 			"wd": "Q2820941",
 			"name": "Abdallah ibn Buluggin",
 			"wiki": "Abdallah_ibn_Buluggin",
+			"importance": 15,
 			"office": "Q33083118",
 			"from": "1073"
 		},
@@ -67,6 +71,7 @@
 			"wd": "Q510879",
 			"name": "Muhammad I of Granada",
 			"wiki": "Muhammad_I_of_Granada",
+			"importance": 30,
 			"office": "Q33083118",
 			"from": "1238",
 			"to": "1273-01"
@@ -75,6 +80,7 @@
 			"wd": "Q972278",
 			"name": "Muhammad II of Granada",
 			"wiki": "Muhammad_II_of_Granada",
+			"importance": 22,
 			"office": "Q33083118",
 			"from": "1273-01",
 			"to": "1302-04"
@@ -83,6 +89,7 @@
 			"wd": "Q704786",
 			"name": "Muhammad III of Granada",
 			"wiki": "Muhammad_III_of_Granada",
+			"importance": 24,
 			"office": "Q33083118",
 			"from": "1302-04-16",
 			"to": "1309-03-22"
@@ -91,6 +98,7 @@
 			"wd": "Q321060",
 			"name": "Nasr of Granada",
 			"wiki": "Nasr_of_Granada",
+			"importance": 17,
 			"office": "Q33083118",
 			"from": "1309-03-22",
 			"to": "1314"

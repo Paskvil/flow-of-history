@@ -44,6 +44,7 @@
 			"wd": "Q2720703",
 			"name": "Qutalmish",
 			"wiki": "Qutalmish",
+			"importance": 25,
 			"office": "Q28478595",
 			"from": "1060",
 			"to": "1064"
@@ -52,6 +53,7 @@
 			"wd": "Q730338",
 			"name": "Suleiman ibn Qutulmish",
 			"wiki": "Suleiman_ibn_Qutalmish",
+			"importance": 36,
 			"office": "Q28478595",
 			"from": "1074",
 			"to": "1086"
@@ -60,6 +62,7 @@
 			"wd": "Q345544",
 			"name": "Kilij Arslan I",
 			"wiki": "Kilij_Arslan_I",
+			"importance": 39,
 			"office": "Q28478595",
 			"from": "1092",
 			"to": "1107"
@@ -68,6 +71,7 @@
 			"wd": "Q1378373",
 			"name": "Malik Shah",
 			"wiki": "Malik_Shah_of_Rum",
+			"importance": 21,
 			"office": "Q28478595",
 			"from": "1107",
 			"to": "1116"
@@ -76,6 +80,7 @@
 			"wd": "Q58810",
 			"name": "Mesud",
 			"wiki": "Mesud_I",
+			"importance": 27,
 			"office": "Q28478595",
 			"from": "1116",
 			"to": "1156"
@@ -84,6 +89,7 @@
 			"wd": "Q58982",
 			"name": "Kilij Arslan II",
 			"wiki": "Kilij_Arslan_II",
+			"importance": 26,
 			"office": "Q28478595",
 			"from": "1156",
 			"to": "1192"
@@ -92,6 +98,7 @@
 			"wd": "Q61591",
 			"name": "Kaykhusraw I",
 			"wiki": "Kaykhusraw_I",
+			"importance": 29,
 			"office": "Q28478595",
 			"from": "1192",
 			"to": "1196"
@@ -100,6 +107,7 @@
 			"wd": "Q61595",
 			"name": "Suleiman II",
 			"wiki": "Suleiman_II_of_Rum",
+			"importance": 22,
 			"office": "Q28478595",
 			"from": "1196",
 			"to": "1204"
@@ -108,6 +116,7 @@
 			"wd": "Q125217105",
 			"name": "Tughril ibn Kılıç Arslan II",
 			"wiki": "Tughril_ibn_Kilij_Arslan_II",
+			"importance": 4,
 			"office": "Q28478595",
 			"from": "1202",
 			"to": "1225"
@@ -116,6 +125,7 @@
 			"wd": "Q61596",
 			"name": "Kilij Arslan III",
 			"wiki": "Kilij_Arslan_III",
+			"importance": 23,
 			"office": "Q28478595",
 			"from": "1204",
 			"to": "1205"
@@ -124,6 +134,7 @@
 			"wd": "Q61591",
 			"name": "Kaykhusraw I",
 			"wiki": "Kaykhusraw_I",
+			"importance": 29,
 			"office": "Q28478595",
 			"from": "1205",
 			"to": "1211"
@@ -132,6 +143,7 @@
 			"wd": "Q61593",
 			"name": "Kaykaus I",
 			"wiki": "Kaykaus_I",
+			"importance": 29,
 			"office": "Q28478595",
 			"from": "1211",
 			"to": "1220"
@@ -140,6 +152,7 @@
 			"wd": "Q61964",
 			"name": "Kayqubad baraa I",
 			"wiki": "Kayqubad_I",
+			"importance": 35,
 			"office": "Q28478595",
 			"from": "1220",
 			"to": "1237"
@@ -148,6 +161,7 @@
 			"wd": "Q467001",
 			"name": "Kaykhusraw II",
 			"wiki": "Kaykhusraw_II",
+			"importance": 28,
 			"office": "Q28478595",
 			"from": "1237",
 			"to": "1246"
@@ -156,6 +170,7 @@
 			"wd": "Q1385575",
 			"name": "Kaykaus II",
 			"wiki": "Kaykaus_II",
+			"importance": 24,
 			"office": "Q28478595",
 			"from": "1246",
 			"to": "1262"
@@ -164,6 +179,7 @@
 			"wd": "Q1378313",
 			"name": "Kayqubad II",
 			"wiki": "Kayqubad_II",
+			"importance": 19,
 			"office": "Q28478595",
 			"from": "1249",
 			"to": "1257"
@@ -172,6 +188,7 @@
 			"wd": "Q770205",
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
+			"importance": 22,
 			"office": "Q28478595",
 			"from": "1249"
 		},
@@ -179,6 +196,7 @@
 			"wd": "Q770205",
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
+			"importance": 22,
 			"office": "Q28478595",
 			"from": "1254"
 		},
@@ -186,6 +204,7 @@
 			"wd": "Q770205",
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
+			"importance": 22,
 			"office": "Q28478595",
 			"from": "1257",
 			"to": "1266"
@@ -194,6 +213,7 @@
 			"wd": "Q1378714",
 			"name": "Kaykhusraw III",
 			"wiki": "Kaykhusraw_III",
+			"importance": 20,
 			"office": "Q28478595",
 			"from": "1266",
 			"to": "1284"
@@ -202,6 +222,7 @@
 			"wd": "Q370032",
 			"name": "Mesud II",
 			"wiki": "Mesud_II",
+			"importance": 24,
 			"office": "Q28478595",
 			"from": "1284",
 			"to": "1297"
@@ -210,6 +231,7 @@
 			"wd": "Q1378353",
 			"name": "Kayqubad III",
 			"wiki": "Kayqubad_III",
+			"importance": 22,
 			"office": "Q28478595",
 			"from": "1297",
 			"to": "1303"
@@ -218,6 +240,7 @@
 			"wd": "Q370032",
 			"name": "Mesud II",
 			"wiki": "Mesud_II",
+			"importance": 24,
 			"office": "Q28478595",
 			"from": "1303",
 			"to": "1306"
@@ -226,6 +249,7 @@
 			"wd": "Q47015928",
 			"name": "Mesud III",
 			"wiki": "Mesud_III",
+			"importance": 5,
 			"office": "Q28478595",
 			"from": "1307",
 			"to": "1308"
@@ -234,33 +258,39 @@
 			"wd": "Q4055153",
 			"name": "Abu'l Qasim",
 			"wiki": "Abu'l-Qasim_(Seljuk_governor_of_Nicaea)",
+			"importance": 12,
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q2915023",
 			"name": "Gürcü Hatun",
 			"wiki": "Tamar_(daughter_of_Rusudan_of_Georgia)",
+			"importance": 25,
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q11929711",
 			"name": "Kaykubad III",
+			"importance": 1,
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q47016571",
 			"name": "Kilij Arslan V",
 			"wiki": "Kilij_Arslan_V",
+			"importance": 3,
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q11934731",
 			"name": "Malik Xah II ibn Kilidj Arslan II",
+			"importance": 1,
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q12899453",
 			"name": "Q12899453",
+			"importance": 1,
 			"office": "Q28478595"
 		}
 	]

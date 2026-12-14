@@ -1,7 +1,7 @@
 // the canvas: viewport (time <-> px), drawing, hit testing and pointer/wheel/keyboard input
 
 import { endOf, formatDate, formatYear, NOW, type Polity, type Ruler } from "./data";
-import { BAR_H, HEADER, LANE, laneY, NAME_H, type Layout } from "./layout";
+import { BAR_H, groupHeight, HEADER, LANE, laneY, NAME_H, type Group, type Layout } from "./layout";
 
 export const AXIS = 28; // height of the top and bottom axis strips
 export const MAX_PPY = 100; // max zoom: px per year
@@ -25,9 +25,11 @@ export class Timeline {
 	x0 = 0; // year at the left edge
 	ppy = 1; // px per year
 	scrollY = 0;
-	layout: Layout = { groups: [], laneOf: new Map(), height: 0 };
+	layout: Layout = { groups: [], band: null, laneOf: new Map(), height: 0 };
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
+	matches = new Set<Polity | Ruler>(); // search matches, outlined
+	private bandScroll = 0;
 
 	private ctx: CanvasRenderingContext2D;
 	private w = 0;
@@ -74,6 +76,19 @@ export class Timeline {
 	}
 	minPpy = () => this.w / (MAX_YEAR - MIN_YEAR);
 
+	/** height of the pinned band: all of it, up to a third of the plot */
+	get bandH() {
+		const b = this.layout.band;
+		return b ? Math.min(groupHeight(b), Math.round((this.h - 2 * AXIS) / 3)) : 0;
+	}
+	private get plotTop() {
+		return AXIS + this.bandH;
+	}
+	/** screen y of the top of a group's area */
+	private areaTop(g: Group) {
+		return g.pinned ? AXIS - this.bandScroll : this.plotTop - this.scrollY;
+	}
+
 	/** shows the years [a, b] across the full width */
 	show(a: number, b: number) {
 		this.ppy = clamp(this.w / Math.max(b - a, 1e-3), this.minPpy(), MAX_PPY);
@@ -98,9 +113,9 @@ export class Timeline {
 	/** scrolls so a polity is in view (and its start, if it's off screen) */
 	reveal(p: Polity) {
 		const at = this.layout.laneOf.get(p.id);
-		if (at) {
+		if (at && !at.group.pinned) {
 			const y = laneY(at.group, at.lane);
-			const plotH = this.h - 2 * AXIS;
+			const plotH = this.h - AXIS - this.plotTop;
 			if (y < this.scrollY || y + LANE > this.scrollY + plotH) this.scrollY = y - plotH / 3;
 		}
 		const [a, b] = this.range;
@@ -111,7 +126,8 @@ export class Timeline {
 	private clampView() {
 		const span = this.w / this.ppy;
 		this.x0 = clamp(this.x0, MIN_YEAR - span * 0.5, MAX_YEAR - span * 0.5);
-		this.scrollY = clamp(this.scrollY, 0, Math.max(0, this.layout.height - (this.h - 2 * AXIS) + 40));
+		this.scrollY = clamp(this.scrollY, 0, Math.max(0, this.layout.height - (this.h - AXIS - this.plotTop) + 40));
+		this.bandScroll = clamp(this.bandScroll, 0, this.layout.band ? groupHeight(this.layout.band) - this.bandH : 0);
 		this.redraw();
 		this.hooks.onView();
 	}
@@ -150,36 +166,55 @@ export class Timeline {
 		ctx.fillStyle = c.bg;
 		ctx.fillRect(0, 0, w, h);
 		const [ya, yb] = this.range;
-		const top = AXIS - this.scrollY; // content y -> screen y offset
 
 		ctx.save();
 		ctx.beginPath();
 		ctx.rect(0, AXIS, w, h - 2 * AXIS);
 		ctx.clip();
 		this.drawGrid();
+		ctx.restore();
 
 		const inView = (p: Polity) => endOf(p) + (p.tf ?? 0) / 2 >= ya && p.f - p.ff / 2 <= yb;
-		// connectors first, so bars cover their ends
-		for (const g of this.layout.groups)
-			for (const lane of g.lanes)
-				for (const p of lane.polities) if (p.after) this.drawConnectors(p, top);
-
-		for (const g of this.layout.groups) {
-			const gy = g.y + top;
-			if (gy > h || gy + HEADER + g.lanes.length * LANE < AXIS) continue;
-			// group header: sticky name, rule above
-			ctx.fillStyle = c.rule;
-			ctx.fillRect(0, gy + 0.5, w, 1);
-			ctx.font = this.font.small;
-			ctx.fillStyle = `hsl(${g.region.hue ?? 0} 45% 62%)`;
-			ctx.textBaseline = "middle";
-			ctx.fillText(g.region.name, 8, Math.max(gy + HEADER / 2, AXIS + HEADER / 2));
-			g.lanes.forEach((lane, i) => {
-				const ly = laneY(g, i) + top;
-				if (ly > h || ly + LANE < AXIS) return;
-				for (const p of lane.polities) if (inView(p)) this.drawPolity(p, ly);
-			});
+		const area = (groups: Group[], y0: number, y1: number) => {
+			ctx.save();
+			ctx.beginPath();
+			ctx.rect(0, y0, w, y1 - y0);
+			ctx.clip();
+			// connectors first, so bars cover their ends
+			for (const g of groups) for (const lane of g.lanes) for (const p of lane.polities) if (p.after) this.drawConnectors(p);
+			for (const g of groups) {
+				const top = this.areaTop(g);
+				const gy = g.y + top;
+				if (gy > y1 || gy + groupHeight(g) < y0) continue;
+				// group header: sticky name, rule above
+				ctx.fillStyle = c.rule;
+				ctx.fillRect(0, gy + 0.5, w, 1);
+				ctx.font = this.font.small;
+				ctx.fillStyle = g.pinned ? c.gold : `hsl(${g.region.hue ?? 0} 45% 62%)`;
+				ctx.textBaseline = "middle";
+				ctx.fillText(g.pinned ? "pinned  ×" : g.region.name, 8, Math.max(gy + HEADER / 2, y0 + HEADER / 2));
+				g.lanes.forEach((lane, i) => {
+					const ly = laneY(g, i) + top;
+					if (ly > y1 || ly + LANE < y0) return;
+					for (const p of lane.polities) if (inView(p)) this.drawPolity(p, ly);
+				});
+			}
+			ctx.restore();
+		};
+		const band = this.layout.band;
+		if (band) {
+			area([band], AXIS, this.plotTop);
+			ctx.fillStyle = c.gold;
+			ctx.globalAlpha = 0.5;
+			ctx.fillRect(0, this.plotTop - 1, w, 1);
+			ctx.globalAlpha = 1;
 		}
+		area(this.layout.groups, this.plotTop, h - AXIS);
+
+		ctx.save();
+		ctx.beginPath();
+		ctx.rect(0, AXIS, w, h - 2 * AXIS);
+		ctx.clip();
 		this.drawCursor();
 		ctx.restore();
 
@@ -219,12 +254,18 @@ export class Timeline {
 				const [ry, h] = r.alone ? [by, BAR_H] : [by + r.row * rh, rh];
 				ctx.fillRect(rx0, ry + 0.5, rx1 - rx0 - (rx1 - rx0 > 3 ? 1 : 0), h - 1);
 				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, c.strong);
+				if (this.matches.has(r)) {
+					ctx.strokeStyle = c.gold;
+					ctx.strokeRect(Math.round(rx0) + 0.5, ry + 0.5, Math.max(Math.round(rx1 - rx0) - 1, 1), h - 1);
+				}
 			}
 		}
-		if (hot) {
+		if (hot || this.matches.has(p)) {
 			ctx.strokeStyle = c.gold;
 			ctx.lineWidth = 1;
+			ctx.globalAlpha = hot ? 1 : 0.7;
 			ctx.strokeRect(Math.round(x0) + 0.5, by + 0.5, Math.round(x1 - x0) - 1, BAR_H - 1);
+			ctx.globalAlpha = 1;
 		}
 		// name: sticks to the left edge while the bar is wider than the screen
 		const nx = Math.max(x0, 0) + 2;
@@ -277,19 +318,19 @@ export class Timeline {
 		return wdt;
 	}
 
-	private drawConnectors(p: Polity, top: number) {
+	private drawConnectors(p: Polity) {
 		const to = this.layout.laneOf.get(p.id);
 		if (!to) return;
 		const { ctx } = this;
 		for (const id of p.after!) {
 			const from = this.layout.laneOf.get(id);
-			if (!from || (from.group === to.group && from.lane === to.lane)) continue;
+			if (!from || from.group.pinned !== to.group.pinned || (from.group === to.group && from.lane === to.lane)) continue;
 			const pred = from.group.lanes[from.lane].polities.find((q) => q.id === id)!;
 			const ax = this.X(endOf(pred));
 			const bx = this.X(p.f);
 			if (Math.max(ax, bx) < 0 || Math.min(ax, bx) > this.w) continue;
-			const ay = laneY(from.group, from.lane) + top + NAME_H + BAR_H / 2;
-			const by = laneY(to.group, to.lane) + top + NAME_H + BAR_H / 2;
+			const ay = laneY(from.group, from.lane) + this.areaTop(from.group) + NAME_H + BAR_H / 2;
+			const by = laneY(to.group, to.lane) + this.areaTop(to.group) + NAME_H + BAR_H / 2;
 			// long connectors cross everything in between: only for the polity in focus
 			const focus = [this.highlight, this.hover?.polity.id];
 			const hot = focus.includes(p.id) || focus.includes(id);
@@ -396,9 +437,11 @@ export class Timeline {
 
 	hitTest(x: number, y: number): Hit | null {
 		if (y < AXIS || y > this.h - AXIS) return null;
-		const cy = y - AXIS + this.scrollY;
+		const inBand = y < this.plotTop;
+		const groups = inBand ? [this.layout.band!] : this.layout.groups;
 		const yr = this.year(x);
-		for (const g of this.layout.groups) {
+		for (const g of groups) {
+			const cy = y - this.areaTop(g);
 			const lane = Math.floor((cy - g.y - HEADER) / LANE);
 			if (lane < 0 || lane >= g.lanes.length) continue;
 			const within = cy - laneY(g, lane);
@@ -411,6 +454,14 @@ export class Timeline {
 			return { polity: p, ruler };
 		}
 		return null;
+	}
+
+	/** is (x, y) on the pinned band's header (its "×" clears the pins) */
+	onBandHeader(_x: number, y: number) {
+		const b = this.layout.band;
+		if (!b || y < AXIS || y >= this.plotTop) return false;
+		const cy = y - AXIS + this.bandScroll;
+		return cy < HEADER;
 	}
 
 	// --- input ------------------------------------------------------------------
@@ -428,7 +479,10 @@ export class Timeline {
 				const dy = e.deltaY * unit;
 				if (e.ctrlKey || e.metaKey) this.zoom(Math.exp(-dy * 0.0025), e.offsetX);
 				else if (e.shiftKey) this.pan(-(dy || dx), 0);
-				else this.pan(-dx, dy);
+				else if (e.offsetY < this.plotTop && this.layout.band && groupHeight(this.layout.band) > this.bandH) {
+					this.bandScroll += dy;
+					this.pan(-dx, 0);
+				} else this.pan(-dx, dy);
 			},
 			{ passive: false },
 		);

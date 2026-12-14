@@ -32,12 +32,14 @@
 			"wd": "Q32500",
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"importance": 128,
 			"office": "Q58876855"
 		},
 		{
 			"wd": "Q34417",
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
+			"importance": 111,
 			"office": "Q58876855"
 		}
 	]

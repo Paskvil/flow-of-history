@@ -32,6 +32,7 @@
 			"wd": "Q130734",
 			"name": "Nicholas I of Russia",
 			"wiki": "Nicholas_I_of_Russia",
+			"importance": 106,
 			"office": "Q3257510",
 			"from": "1825-12-01",
 			"to": "1855-03-02"
@@ -40,6 +41,7 @@
 			"wd": "Q40787",
 			"name": "Nicholas II of Russia",
 			"wiki": "Nicholas_II",
+			"importance": 137,
 			"office": "Q3257510",
 			"from": "1894-11-01",
 			"to": "1917-03-15"
@@ -48,6 +50,7 @@
 			"wd": "Q120180",
 			"name": "Alexander III of Russia",
 			"wiki": "Alexander_III_of_Russia",
+			"importance": 99,
 			"office": "Q3257510"
 		}
 	]

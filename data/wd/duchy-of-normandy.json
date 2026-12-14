@@ -28,6 +28,7 @@
 			"wd": "Q273773",
 			"name": "Rollo",
 			"wiki": "Rollo",
+			"importance": 54,
 			"office": "Q460244",
 			"from": "911",
 			"to": "927"
@@ -36,6 +37,7 @@
 			"wd": "Q313017",
 			"name": "William Longsword",
 			"wiki": "William_Longsword",
+			"importance": 39,
 			"office": "Q460244",
 			"from": "927",
 			"to": "942-12-22"
@@ -44,6 +46,7 @@
 			"wd": "Q333359",
 			"name": "Richard I of Normandy",
 			"wiki": "Richard_I_of_Normandy",
+			"importance": 43,
 			"office": "Q460244",
 			"from": "942-12-22",
 			"to": "996"
@@ -52,6 +55,7 @@
 			"wd": "Q312613",
 			"name": "Richard II",
 			"wiki": "Richard_II_of_Normandy",
+			"importance": 42,
 			"office": "Q460244",
 			"from": "996",
 			"to": "1026"
@@ -60,6 +64,7 @@
 			"wd": "Q41381",
 			"name": "Richard III",
 			"wiki": "Richard_III_of_Normandy",
+			"importance": 38,
 			"office": "Q460244",
 			"from": "1026",
 			"to": "1027"
@@ -68,6 +73,7 @@
 			"wd": "Q41380",
 			"name": "Robert I, Duke of Normandy",
 			"wiki": "Robert_I_of_Normandy",
+			"importance": 45,
 			"office": "Q460244",
 			"from": "1027",
 			"to": "1035-07-09"
@@ -76,6 +82,7 @@
 			"wd": "Q37594",
 			"name": "William the Conqueror",
 			"wiki": "William_the_Conqueror",
+			"importance": 113,
 			"office": "Q460244",
 			"from": "1035-07-09",
 			"to": "1087-09-15"
@@ -84,6 +91,7 @@
 			"wd": "Q220994",
 			"name": "Robert Curthose",
 			"wiki": "Robert_Curthose",
+			"importance": 50,
 			"office": "Q460244",
 			"from": "1087-09-15",
 			"to": "1106"
@@ -92,6 +100,7 @@
 			"wd": "Q42305",
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
+			"importance": 113,
 			"office": "Q460244",
 			"from": "1189-09-10",
 			"to": "1199-04-13"
@@ -100,6 +109,7 @@
 			"wd": "Q169992",
 			"name": "John II of France",
 			"wiki": "John_II_of_France",
+			"importance": 67,
 			"office": "Q460244",
 			"from": "1332",
 			"to": "1350"
@@ -108,41 +118,48 @@
 			"wd": "Q728786",
 			"name": "Charles de Valois, Duc de Berry",
 			"wiki": "Charles_of_Valois,_Duke_of_Berry",
+			"importance": 23,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q167782",
 			"name": "Charles V of France",
 			"wiki": "Charles_V_of_France",
+			"importance": 75,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q10269930",
 			"name": "Ebles I, Viscount of Turenne",
+			"importance": 1,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q111490",
 			"name": "Geoffrey Plantagenet, Count of Anjou",
 			"wiki": "Geoffrey_V_of_Anjou",
+			"importance": 53,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q101384",
 			"name": "Henry I of England",
 			"wiki": "Henry_I_of_England",
+			"importance": 81,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q102140",
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
+			"importance": 85,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q160311",
 			"name": "Henry III of England",
 			"wiki": "Henry_III_of_England",
+			"importance": 76,
 			"office": "Q460244",
 			"to": "1259-12"
 		},
@@ -150,48 +167,56 @@
 			"wd": "Q235238",
 			"name": "Henry the Young King",
 			"wiki": "Henry_the_Young_King",
+			"importance": 52,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q126188",
 			"name": "James II of England",
 			"wiki": "James_II_of_England",
+			"importance": 89,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q129308",
 			"name": "John, King of England",
 			"wiki": "John,_King_of_England",
+			"importance": 93,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q4446110",
 			"name": "Matilda of Anjou",
 			"wiki": "Matilda_of_Anjou",
+			"importance": 13,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q391944",
 			"name": "Matilda of Flanders",
 			"wiki": "Matilda_of_Flanders",
+			"importance": 52,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q60849",
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
+			"importance": 68,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q362113",
 			"name": "William Adelin",
 			"wiki": "William_Adelin",
+			"importance": 37,
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q378249",
 			"name": "William Clito",
 			"wiki": "William_Clito",
+			"importance": 28,
 			"office": "Q460244"
 		}
 	]

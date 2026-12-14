@@ -21,6 +21,7 @@
 		{
 			"wd": "Q4439380",
 			"name": "Stanislav Vladimirovich of Kyiv, Prince of Smolensk",
+			"importance": 7,
 			"office": "Q112152621",
 			"from": "1010",
 			"to": "1015"
@@ -29,6 +30,7 @@
 			"wd": "Q4130535",
 			"name": "Vyacheslav Yaroslavich",
 			"wiki": "Vyacheslav_Yaroslavich",
+			"importance": 11,
 			"office": "Q112152621",
 			"from": "1054",
 			"to": "1057"
@@ -37,6 +39,7 @@
 			"wd": "Q4197646",
 			"name": "Igor Yaroslavich",
 			"wiki": "Igor_Yaroslavich",
+			"importance": 13,
 			"office": "Q112152621",
 			"from": "1057",
 			"to": "1060"
