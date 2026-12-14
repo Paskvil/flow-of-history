@@ -51,6 +51,22 @@ for (const f of await readDir("data/wd/")) {
 }
 const byWd = new Map(sources.map((s) => [s.wd, s]));
 
+// a current state whose Wikidata inception claims continuity with its own predecessors (Hungary "1000",
+// next to the Kingdom of Hungary) starts when the first of those predecessors ends
+const preds = (s) => [
+	...(s.rel ?? []).filter((r) => r.type === "replaces" || r.type === "follows").map((r) => byWd.get(r.wd)),
+	...sources.filter((o) => o.rel?.some((r) => (r.type === "replacedBy" || r.type === "followedBy") && r.wd === s.wd)),
+].filter((p) => p && p !== s && p.to);
+for (const s of sources) {
+	if (s.to || !s.state || overrides.get(s.id)?.from) continue;
+	const start = parseDate(s.from).y;
+	const ends = preds(s).map((p) => p.to).filter((to) => parseDate(to).y > start + 150); // short overlaps are real (FRG vs GDR)
+	if (!ends.length) continue;
+	const first = ends.reduce((a, b) => (parseDate(a).y <= parseDate(b).y ? a : b));
+	report.restarted = [...(report.restarted ?? []), `${s.id}: ${s.from} -> ${first}`];
+	s.from = first;
+}
+
 const span = (from, to) => {
 	const f = parseDate(from);
 	const t = to ? parseDate(to) : null;
