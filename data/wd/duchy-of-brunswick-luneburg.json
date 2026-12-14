@@ -37,6 +37,8 @@
 			"name": "George I of Great Britain",
 			"wiki": "George_I_of_Great_Britain",
 			"importance": 85,
+			"born": "1660-06-07",
+			"died": "1727-06-22",
 			"office": "Q54854376",
 			"from": "1698-02-02",
 			"to": "1727-06-22"
@@ -46,6 +48,8 @@
 			"name": "George II of Great Britain",
 			"wiki": "George_II_of_Great_Britain",
 			"importance": 89,
+			"born": "1683-11-10",
+			"died": "1760-10-25",
 			"office": "Q54854376",
 			"from": "1727-06-22",
 			"to": "1760-10-25"
@@ -55,6 +59,8 @@
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
 			"importance": 108,
+			"born": "1738-06-04",
+			"died": "1820-01-29",
 			"office": "Q54854376",
 			"from": "1760-10-25",
 			"to": "1814-10-12"

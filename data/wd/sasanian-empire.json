@@ -71,6 +71,8 @@
 			"name": "Cyrus the Great",
 			"wiki": "Cyrus_the_Great",
 			"importance": 154,
+			"born": "-599",
+			"died": "-529",
 			"office": "Q938153",
 			"from": "-558",
 			"to": "-529"
@@ -80,6 +82,8 @@
 			"name": "Cambyses II",
 			"wiki": "Cambyses_II",
 			"importance": 69,
+			"born": "-558",
+			"died": "-521",
 			"office": "Q938153",
 			"from": "-529",
 			"to": "-521"
@@ -89,6 +93,7 @@
 			"name": "Bardiya",
 			"wiki": "Bardiya",
 			"importance": 45,
+			"died": "-521-09-23",
 			"office": "Q938153",
 			"from": "-521",
 			"to": "-521-09-23"
@@ -98,6 +103,8 @@
 			"name": "Darius I",
 			"wiki": "Darius_the_Great",
 			"importance": 113,
+			"born": "-549",
+			"died": "-485-11",
 			"office": "Q938153",
 			"from": "-521-09-23",
 			"to": "-485-09-26"
@@ -107,6 +114,8 @@
 			"name": "Xerxes I",
 			"wiki": "Xerxes_I",
 			"importance": 94,
+			"born": "-518",
+			"died": "-464-08",
 			"office": "Q938153",
 			"from": "-485-10",
 			"to": "-464-08"
@@ -116,6 +125,8 @@
 			"name": "Sogdianus",
 			"wiki": "Sogdianus",
 			"importance": 45,
+			"born": "-500~c",
+			"died": "-422",
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-422"
@@ -125,6 +136,8 @@
 			"name": "Xerxes II",
 			"wiki": "Xerxes_II",
 			"importance": 49,
+			"born": "-500~c",
+			"died": "-422-01",
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-423"
@@ -134,6 +147,8 @@
 			"name": "Darius II",
 			"wiki": "Darius_II",
 			"importance": 58,
+			"born": "-474",
+			"died": "-403",
 			"office": "Q938153",
 			"from": "-422"
 		},
@@ -142,6 +157,7 @@
 			"name": "Arses",
 			"wiki": "Arses_of_Persia",
 			"importance": 51,
+			"died": "-335-06",
 			"office": "Q938153",
 			"from": "-337",
 			"to": "-335"
@@ -151,6 +167,8 @@
 			"name": "Darius III",
 			"wiki": "Darius_III",
 			"importance": 79,
+			"born": "-379",
+			"died": "-329",
 			"office": "Q938153",
 			"from": "-335",
 			"to": "-329"
@@ -160,6 +178,8 @@
 			"name": "Musa of Parthia",
 			"wiki": "Musa_of_Parthia",
 			"importance": 38,
+			"born": "-45",
+			"died": "100~c",
 			"office": "Q938153",
 			"from": "-1",
 			"to": "4"
@@ -169,6 +189,8 @@
 			"name": "Gondophares",
 			"wiki": "Gondophares",
 			"importance": 26,
+			"born": "-100~c",
+			"died": "49",
 			"office": "Q938153",
 			"from": "19",
 			"to": "49"
@@ -178,6 +200,8 @@
 			"name": "Ardashir I",
 			"wiki": "Ardashir_I",
 			"importance": 67,
+			"born": "180",
+			"died": "241",
 			"office": "Q28108903",
 			"from": "224-04-28",
 			"to": "242-02"
@@ -187,6 +211,8 @@
 			"name": "Shapur I",
 			"wiki": "Shapur_I",
 			"importance": 64,
+			"born": "300~c",
+			"died": "272",
 			"office": "Q28108903",
 			"from": "240-04-12",
 			"to": "270-05"
@@ -196,6 +222,8 @@
 			"name": "Hormizd I",
 			"wiki": "Hormizd_I",
 			"importance": 45,
+			"born": "250~c",
+			"died": "273",
 			"office": "Q28108903",
 			"from": "270-05",
 			"to": "271-06"
@@ -205,6 +233,8 @@
 			"name": "Bahram I",
 			"wiki": "Bahram_I",
 			"importance": 44,
+			"born": "250~c",
+			"died": "276",
 			"office": "Q28108903",
 			"from": "271-06",
 			"to": "274-09"
@@ -214,6 +244,8 @@
 			"name": "Bahram II",
 			"wiki": "Bahram_II",
 			"importance": 42,
+			"born": "250~c",
+			"died": "293",
 			"office": "Q28108903",
 			"from": "274",
 			"to": "293"
@@ -223,6 +255,8 @@
 			"name": "Bahram III",
 			"wiki": "Bahram_III",
 			"importance": 40,
+			"born": "300~c",
+			"died": "293",
 			"office": "Q28108903",
 			"from": "293",
 			"to": "293"
@@ -232,6 +266,8 @@
 			"name": "Narseh",
 			"wiki": "Narseh",
 			"importance": 42,
+			"born": "300~c",
+			"died": "302",
 			"office": "Q28108903",
 			"from": "293",
 			"to": "302"
@@ -241,6 +277,8 @@
 			"name": "Hormizd II",
 			"wiki": "Hormizd_II",
 			"importance": 44,
+			"born": "300~c",
+			"died": "309",
 			"office": "Q28108903",
 			"from": "302",
 			"to": "309"
@@ -250,6 +288,8 @@
 			"name": "Adhur Narseh",
 			"wiki": "Adur_Narseh",
 			"importance": 31,
+			"born": "250~c",
+			"died": "309",
 			"office": "Q28108903",
 			"from": "309-02",
 			"to": "309-03"
@@ -259,6 +299,8 @@
 			"name": "Shapur II",
 			"wiki": "Shapur_II",
 			"importance": 62,
+			"born": "309",
+			"died": "379",
 			"office": "Q28108903",
 			"from": "309",
 			"to": "379"
@@ -268,6 +310,8 @@
 			"name": "Ardashir II",
 			"wiki": "Ardashir_II",
 			"importance": 42,
+			"born": "315~d",
+			"died": "383",
 			"office": "Q28108903",
 			"from": "379",
 			"to": "383"
@@ -277,6 +321,8 @@
 			"name": "Shapur III",
 			"wiki": "Shapur_III",
 			"importance": 41,
+			"born": "400~c",
+			"died": "388-12",
 			"office": "Q28108903",
 			"from": "383",
 			"to": "388-12"
@@ -286,6 +332,8 @@
 			"name": "Bahram IV",
 			"wiki": "Bahram_IV",
 			"importance": 37,
+			"born": "400~c",
+			"died": "399",
 			"office": "Q28108903",
 			"from": "388",
 			"to": "399"
@@ -295,6 +343,8 @@
 			"name": "Yazdegerd I",
 			"wiki": "Yazdegerd_I",
 			"importance": 45,
+			"born": "400~c",
+			"died": "421",
 			"office": "Q28108903",
 			"from": "399",
 			"to": "420-01-22"
@@ -304,6 +354,8 @@
 			"name": "Shapur IV",
 			"wiki": "Shapur_IV",
 			"importance": 24,
+			"born": "400~c",
+			"died": "420",
 			"office": "Q28108903",
 			"from": "420-01-22",
 			"to": "420"
@@ -313,6 +365,8 @@
 			"name": "Bahram V",
 			"wiki": "Bahram_V",
 			"importance": 51,
+			"born": "406",
+			"died": "438",
 			"office": "Q28108903",
 			"from": "420",
 			"to": "438"
@@ -322,6 +376,7 @@
 			"name": "Khosrau the Usurper",
 			"wiki": "Khosrow_(son_of_Bahram_IV)",
 			"importance": 18,
+			"died": "500~c",
 			"office": "Q28108903",
 			"from": "420",
 			"to": "420"
@@ -331,6 +386,8 @@
 			"name": "Yazdegerd II",
 			"wiki": "Yazdegerd_II",
 			"importance": 40,
+			"born": "500~c",
+			"died": "457",
 			"office": "Q28108903",
 			"from": "438",
 			"to": "457"
@@ -340,6 +397,8 @@
 			"name": "Hormizd III",
 			"wiki": "Hormizd_III",
 			"importance": 37,
+			"born": "500~c",
+			"died": "459",
 			"office": "Q28108903",
 			"from": "457",
 			"to": "459"
@@ -349,6 +408,8 @@
 			"name": "Peroz I",
 			"wiki": "Peroz_I",
 			"importance": 44,
+			"born": "459-08-30",
+			"died": "485-01-01",
 			"office": "Q28108903",
 			"from": "459",
 			"to": "484"
@@ -358,6 +419,8 @@
 			"name": "Balash",
 			"wiki": "Balash",
 			"importance": 40,
+			"born": "500~c",
+			"died": "488",
 			"office": "Q28108903",
 			"from": "484",
 			"to": "488"
@@ -367,6 +430,8 @@
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
 			"importance": 44,
+			"born": "473-03-02",
+			"died": "531-09-13",
 			"office": "Q938153",
 			"from": "488",
 			"to": "496"
@@ -376,6 +441,8 @@
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
 			"importance": 44,
+			"born": "473-03-02",
+			"died": "531-09-13",
 			"office": "Q938153",
 			"from": "498",
 			"to": "531"
@@ -385,6 +452,8 @@
 			"name": "Khosrow I",
 			"wiki": "Khosrow_I",
 			"importance": 65,
+			"born": "501",
+			"died": "579",
 			"office": "Q28108903",
 			"from": "531-09-15",
 			"to": "579-02-02"
@@ -394,6 +463,8 @@
 			"name": "Hormizd IV",
 			"wiki": "Hormizd_IV",
 			"importance": 39,
+			"born": "540",
+			"died": "590",
 			"office": "Q28108903",
 			"from": "579",
 			"to": "590"
@@ -403,6 +474,8 @@
 			"name": "Khosrow II",
 			"wiki": "Khosrow_II",
 			"importance": 62,
+			"born": "570",
+			"died": "628-03-02",
 			"office": "Q28108903",
 			"from": "590"
 		},
@@ -411,6 +484,8 @@
 			"name": "Khosrow II",
 			"wiki": "Khosrow_II",
 			"importance": 62,
+			"born": "570",
+			"died": "628-03-02",
 			"office": "Q28108903",
 			"from": "591",
 			"to": "628-03-02"
@@ -420,6 +495,8 @@
 			"name": "Kavadh II",
 			"wiki": "Kavad_II",
 			"importance": 37,
+			"born": "590",
+			"died": "628-09-06",
 			"office": "Q28108903",
 			"from": "628-02-28",
 			"to": "628-09-09"
@@ -429,6 +506,8 @@
 			"name": "Ardashir III",
 			"wiki": "Ardashir_III",
 			"importance": 42,
+			"born": "621",
+			"died": "630-04-27",
 			"office": "Q28108903",
 			"from": "628-09-09",
 			"to": "630-04-30"
@@ -438,6 +517,8 @@
 			"name": "Shahrbaraz",
 			"wiki": "Shahrbaraz",
 			"importance": 38,
+			"born": "600~c",
+			"died": "630-06-12",
 			"office": "Q28108903",
 			"from": "630-04-30",
 			"to": "630-06-12"
@@ -447,6 +528,7 @@
 			"name": "Azarmidokht",
 			"wiki": "Azarmidokht",
 			"importance": 35,
+			"died": "631",
 			"office": "Q28108903",
 			"from": "630",
 			"to": "631"
@@ -456,6 +538,8 @@
 			"name": "Farrokh Hormizd",
 			"wiki": "Farrukh_Hormizd",
 			"importance": 20,
+			"born": "550~c",
+			"died": "631",
 			"office": "Q28108903",
 			"from": "630",
 			"to": "631"
@@ -465,6 +549,8 @@
 			"name": "Yazdegerd III",
 			"wiki": "Yazdegerd_III",
 			"importance": 53,
+			"born": "624",
+			"died": "652",
 			"office": "Q28108903",
 			"from": "632-06-19",
 			"to": "651"
@@ -474,6 +560,8 @@
 			"name": "Artaxerxes I",
 			"wiki": "Artaxerxes_I",
 			"importance": 72,
+			"born": "-500~c",
+			"died": "-423-12",
 			"office": "Q938153"
 		},
 		{
@@ -481,6 +569,8 @@
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
 			"importance": 59,
+			"born": "-451",
+			"died": "-357-02",
 			"office": "Q938153"
 		},
 		{
@@ -488,6 +578,8 @@
 			"name": "Artaxerxes III",
 			"wiki": "Artaxerxes_III",
 			"importance": 61,
+			"born": "-424",
+			"died": "-337-09",
 			"office": "Q938153",
 			"to": "-337"
 		},
@@ -496,6 +588,8 @@
 			"name": "Bahram Chobin",
 			"wiki": "Bahram_Chobin",
 			"importance": 43,
+			"born": "600~c",
+			"died": "592",
 			"office": "Q938153"
 		},
 		{
@@ -503,6 +597,8 @@
 			"name": "Gaumata",
 			"wiki": "Gaumata",
 			"importance": 25,
+			"born": "-600~c",
+			"died": "-521",
 			"office": "Q938153"
 		}
 	]

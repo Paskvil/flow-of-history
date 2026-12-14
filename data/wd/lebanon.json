@@ -29,6 +29,8 @@
 			"name": "Charles Debbas",
 			"wiki": "Charles_Debbas",
 			"importance": 16,
+			"born": "1884-04-16",
+			"died": "1935-08-22",
 			"office": "Q22001564",
 			"from": "1926-09-01",
 			"to": "1934-01-02"
@@ -38,6 +40,8 @@
 			"name": "Habib Pacha Es-Saad",
 			"wiki": "Habib_Pacha_Saad",
 			"importance": 15,
+			"born": "1867",
+			"died": "1942-05-05",
 			"office": "Q22001564",
 			"from": "1934-01-30",
 			"to": "1936-01-20"
@@ -47,6 +51,8 @@
 			"name": "Émile Eddé",
 			"wiki": "Émile_Eddé",
 			"importance": 19,
+			"born": "1883-05-05",
+			"died": "1949-09-27",
 			"office": "Q22001564",
 			"from": "1936-01-20",
 			"to": "1941-04-04"
@@ -56,6 +62,8 @@
 			"name": "Alfred Naqqache",
 			"wiki": "Alfred_Naqqache",
 			"importance": 16,
+			"born": "1888-05-03",
+			"died": "1978-09-26",
 			"office": "Q22001564",
 			"from": "1941-04-09",
 			"to": "1943-03-18"
@@ -65,6 +73,8 @@
 			"name": "Ayoub Tabet",
 			"wiki": "Ayoub_Tabet",
 			"importance": 13,
+			"born": "1874",
+			"died": "1947-02-14",
 			"office": "Q22001564",
 			"from": "1943-03-18",
 			"to": "1943-07-22"
@@ -74,6 +84,8 @@
 			"name": "Petro Trad",
 			"wiki": "Petro_Trad",
 			"importance": 14,
+			"born": "1876",
+			"died": "1947-04-05",
 			"office": "Q22001564",
 			"from": "1943-07-22",
 			"to": "1943-09-21"
@@ -83,6 +95,8 @@
 			"name": "Bechara El Khoury",
 			"wiki": "Bechara_El_Khoury",
 			"importance": 31,
+			"born": "1890-08-10",
+			"died": "1964-01-11",
 			"office": "Q22001564",
 			"from": "1943-09-21",
 			"to": "1943-11-11"
@@ -92,6 +106,8 @@
 			"name": "Émile Eddé",
 			"wiki": "Émile_Eddé",
 			"importance": 19,
+			"born": "1883-05-05",
+			"died": "1949-09-27",
 			"office": "Q22001564",
 			"from": "1943-11-11",
 			"to": "1943-11-22"
@@ -101,6 +117,8 @@
 			"name": "Bechara El Khoury",
 			"wiki": "Bechara_El_Khoury",
 			"importance": 31,
+			"born": "1890-08-10",
+			"died": "1964-01-11",
 			"office": "Q22001564",
 			"from": "1943-11-22",
 			"to": "1952-09-18"
@@ -110,6 +128,8 @@
 			"name": "Camille Chamoun",
 			"wiki": "Camille_Chamoun",
 			"importance": 32,
+			"born": "1900-04-03",
+			"died": "1987-08-07",
 			"office": "Q22001564",
 			"from": "1952-09-23",
 			"to": "1958-09-22"
@@ -119,6 +139,8 @@
 			"name": "Fouad Chehab",
 			"wiki": "Fouad_Chehab",
 			"importance": 28,
+			"born": "1902-03-19",
+			"died": "1973",
 			"office": "Q22001564",
 			"from": "1958-09-23",
 			"to": "1964-09-22"
@@ -128,6 +150,8 @@
 			"name": "Charles Helou",
 			"wiki": "Charles_Helou",
 			"importance": 22,
+			"born": "1913-09-25",
+			"died": "2001-01-07",
 			"office": "Q22001564",
 			"from": "1964-09-23",
 			"to": "1970-09-22"
@@ -137,6 +161,8 @@
 			"name": "Suleiman Frangieh",
 			"wiki": "Suleiman_Frangieh",
 			"importance": 24,
+			"born": "1910-06-15",
+			"died": "1992-07-23",
 			"office": "Q22001564",
 			"from": "1970-09-23",
 			"to": "1976-09-22"
@@ -146,6 +172,8 @@
 			"name": "Elias Sarkis",
 			"wiki": "Élias_Sarkis",
 			"importance": 23,
+			"born": "1924-07-18",
+			"died": "1985-06-26",
 			"office": "Q22001564",
 			"from": "1976-09-23",
 			"to": "1982-09-22"
@@ -155,6 +183,7 @@
 			"name": "Amine Gemayel",
 			"wiki": "Amine_Gemayel",
 			"importance": 37,
+			"born": "1942-01-22",
 			"office": "Q22001564",
 			"from": "1982-09-23",
 			"to": "1988-09-22"
@@ -164,6 +193,7 @@
 			"name": "Michel Aoun",
 			"wiki": "Michel_Aoun",
 			"importance": 73,
+			"born": "1933-09-30",
 			"office": "Q22001564",
 			"from": "1988-09-22",
 			"to": "1990-10-13"
@@ -173,6 +203,8 @@
 			"name": "René Moawad",
 			"wiki": "René_Moawad",
 			"importance": 28,
+			"born": "1925-04-17",
+			"died": "1989-11-22",
 			"office": "Q22001564",
 			"from": "1989-11-05",
 			"to": "1989-11-22"
@@ -182,6 +214,8 @@
 			"name": "Elias Hrawi",
 			"wiki": "Elias_Hrawi",
 			"importance": 35,
+			"born": "1926-09-04",
+			"died": "2006-07-07",
 			"office": "Q22001564",
 			"from": "1989-11-24",
 			"to": "1998-11-23"
@@ -191,6 +225,7 @@
 			"name": "Émile Lahoud",
 			"wiki": "Émile_Lahoud",
 			"importance": 48,
+			"born": "1936-01-12",
 			"office": "Q22001564",
 			"from": "1998-11-24",
 			"to": "2007-11-24"
@@ -200,6 +235,7 @@
 			"name": "Fouad Siniora",
 			"wiki": "Fouad_Siniora",
 			"importance": 41,
+			"born": "1943-07-19",
 			"office": "Q22001564",
 			"from": "2007-11-24",
 			"to": "2008-05-25"
@@ -209,6 +245,7 @@
 			"name": "Michel Suleiman",
 			"wiki": "Michel_Suleiman",
 			"importance": 50,
+			"born": "1948-11-21",
 			"office": "Q22001564",
 			"from": "2008-05-25",
 			"to": "2014-05-24"
@@ -218,6 +255,7 @@
 			"name": "Tammam Salam",
 			"wiki": "Tammam_Salam",
 			"importance": 38,
+			"born": "1945-05-13",
 			"office": "Q22001564",
 			"from": "2014-05-25",
 			"to": "2016-10-31"
@@ -227,6 +265,7 @@
 			"name": "Michel Aoun",
 			"wiki": "Michel_Aoun",
 			"importance": 73,
+			"born": "1933-09-30",
 			"office": "Q22001564",
 			"from": "2016-10-31",
 			"to": "2022-10-30"
@@ -236,6 +275,7 @@
 			"name": "Joseph Aoun",
 			"wiki": "Joseph_Aoun",
 			"importance": 50,
+			"born": "1964-01-10",
 			"office": "Q22001564",
 			"from": "2025-01-09"
 		},
@@ -244,6 +284,8 @@
 			"name": "Pierre-Georges Arlabosse",
 			"wiki": "Pierre-Georges_Arlabosse",
 			"importance": 10,
+			"born": "1891-07-08",
+			"died": "1950-02-08",
 			"office": "Q22001564"
 		},
 		{
@@ -251,6 +293,8 @@
 			"name": "Privat-Antoine Aubouard",
 			"wiki": "Privat-Antoine_Aubouard",
 			"importance": 9,
+			"born": "1874-08-14",
+			"died": "1934-10-09",
 			"office": "Q22001564"
 		}
 	]

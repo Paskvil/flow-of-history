@@ -10,9 +10,12 @@ export interface Span {
 }
 
 export interface Ruler extends Span {
+	wd: string; // the person, same across all their terms and polities
 	name: string;
 	wiki?: string;
 	imp?: number; // number of Wikipedia languages with an article
+	born?: string;
+	died?: string;
 	row: number; // sub-row inside the polity's bar (overlapping terms), set on load
 	alone: boolean; // overlaps no other term: drawn at full bar height
 }

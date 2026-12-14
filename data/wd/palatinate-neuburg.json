@@ -23,6 +23,8 @@
 			"name": "Otto Henry, Elector Palatine",
 			"wiki": "Otto_Henry,_Elector_Palatine",
 			"importance": 23,
+			"born": "1502-04-20",
+			"died": "1559-02-12",
 			"office": "Q141900836",
 			"from": "1505",
 			"to": "1557"
@@ -32,6 +34,8 @@
 			"name": "Philip, Duke of Palatinate-Neuburg",
 			"wiki": "Philip,_Duke_of_Neuburg",
 			"importance": 17,
+			"born": "1503-11-12",
+			"died": "1548",
 			"office": "Q141900836",
 			"from": "1505",
 			"to": "1548"
@@ -41,6 +45,8 @@
 			"name": "Wolfgang, Count Palatine of Zweibrücken",
 			"wiki": "Wolfgang,_Count_Palatine_of_Zweibrücken",
 			"importance": 23,
+			"born": "1526-10-06",
+			"died": "1569-06-21",
 			"office": "Q141900836",
 			"from": "1557",
 			"to": "1569"
@@ -50,6 +56,8 @@
 			"name": "Philip Louis, Count Palatine of Neuburg",
 			"wiki": "Philipp_Ludwig,_Count_Palatine_of_Neuburg",
 			"importance": 25,
+			"born": "1547-10-02",
+			"died": "1614-08-22",
 			"office": "Q141900836",
 			"from": "1569",
 			"to": "1614"
@@ -59,6 +67,8 @@
 			"name": "Wolfgang William, Count Palatine of Neuburg",
 			"wiki": "Wolfgang_Wilhelm,_Count_Palatine_of_Neuburg",
 			"importance": 27,
+			"born": "1578-11-04",
+			"died": "1653-03-20",
 			"office": "Q141900836",
 			"from": "1614",
 			"to": "1653"

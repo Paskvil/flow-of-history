@@ -45,6 +45,8 @@
 			"name": "Volodymyr Vynnychenko",
 			"wiki": "Volodymyr_Vynnychenko",
 			"importance": 39,
+			"born": "1880-07-28",
+			"died": "1951-03-06",
 			"office": "Q97771044",
 			"from": "1918-12-19",
 			"to": "1919-02-13"
@@ -54,6 +56,8 @@
 			"name": "Symon Petliura",
 			"wiki": "Symon_Petliura",
 			"importance": 64,
+			"born": "1879-05-22",
+			"died": "1926-05-25",
 			"office": "Q97771044",
 			"from": "1919-02-13",
 			"to": "1926-05-25"
@@ -63,6 +67,8 @@
 			"name": "Andriy Livytskyi",
 			"wiki": "Andriy_Livytskyi",
 			"importance": 15,
+			"born": "1879-04-12",
+			"died": "1954-01-17",
 			"office": "Q97771044",
 			"from": "1926-05-25",
 			"to": "1948-07-10"

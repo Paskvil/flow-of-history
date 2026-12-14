@@ -37,6 +37,8 @@
 			"name": "Karl I, Prince of Liechtenstein",
 			"wiki": "Karl_I_of_Liechtenstein",
 			"importance": 30,
+			"born": "1569-08-09",
+			"died": "1627-02-12",
 			"office": "Q63415597",
 			"from": "1608",
 			"to": "1627"
@@ -46,6 +48,8 @@
 			"name": "Karl Eusebius, Prince of Liechtenstein",
 			"wiki": "Karl_Eusebius,_Prince_of_Liechtenstein",
 			"importance": 25,
+			"born": "1611-04-11",
+			"died": "1684-02-05",
 			"office": "Q63415597",
 			"from": "1627",
 			"to": "1684"
@@ -55,6 +59,8 @@
 			"name": "Johann I Joseph, Prince of Liechtenstein",
 			"wiki": "Johann_I_Joseph_of_Liechtenstein",
 			"importance": 35,
+			"born": "1760-06-26",
+			"died": "1836-04-20",
 			"office": "Q63415597",
 			"from": "1805",
 			"to": "1836"
@@ -64,6 +70,8 @@
 			"name": "Prince Alois II, Prince of Liechtenstein",
 			"wiki": "Aloys_II_of_Liechtenstein",
 			"importance": 32,
+			"born": "1796-05-26",
+			"died": "1858-11-12",
 			"office": "Q63415597",
 			"from": "1836",
 			"to": "1858"
@@ -73,6 +81,8 @@
 			"name": "Johann II, Prince of Liechtenstein",
 			"wiki": "Johann_II_of_Liechtenstein",
 			"importance": 34,
+			"born": "1840-10-05",
+			"died": "1929-02-11",
 			"office": "Q63415597",
 			"from": "1858",
 			"to": "1929"
@@ -82,6 +92,8 @@
 			"name": "Franz I, Prince of Liechtenstein",
 			"wiki": "Franz_I_of_Liechtenstein",
 			"importance": 35,
+			"born": "1853-08-28",
+			"died": "1938-07-25",
 			"office": "Q63415597",
 			"from": "1929-02-11",
 			"to": "1938-07-25"
@@ -91,6 +103,8 @@
 			"name": "Franz Joseph II, Prince of Liechtenstein",
 			"wiki": "Franz_Joseph_II_of_Liechtenstein",
 			"importance": 39,
+			"born": "1906-08-16",
+			"died": "1989-11-13",
 			"office": "Q63415597",
 			"from": "1938-07-25",
 			"to": "1989-11-13"
@@ -100,6 +114,7 @@
 			"name": "Hans-Adam II, Prince of Liechtenstein",
 			"wiki": "Hans-Adam_II_of_Liechtenstein",
 			"importance": 75,
+			"born": "1945-02-14",
 			"office": "Q63415597",
 			"from": "1989-11-13"
 		}

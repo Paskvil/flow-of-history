@@ -45,6 +45,8 @@
 			"name": "Maximilian I Joseph of Bavaria",
 			"wiki": "Maximilian_I_Joseph_of_Bavaria",
 			"importance": 53,
+			"born": "1756-05-27",
+			"died": "1825-10-13",
 			"office": "Q4389210",
 			"from": "1806",
 			"to": "1825"
@@ -54,6 +56,8 @@
 			"name": "Ludwig I of Bavaria",
 			"wiki": "Ludwig_I_of_Bavaria",
 			"importance": 59,
+			"born": "1786-08-25",
+			"died": "1868-02-29",
 			"office": "Q4389210",
 			"from": "1825-10-13",
 			"to": "1848-03-20"
@@ -63,6 +67,8 @@
 			"name": "Maximilian II of Bavaria",
 			"wiki": "Maximilian_II_of_Bavaria",
 			"importance": 50,
+			"born": "1811-11-28",
+			"died": "1864-03-10",
 			"office": "Q4389210",
 			"from": "1848-03-20",
 			"to": "1864-03-10"
@@ -72,6 +78,8 @@
 			"name": "Ludwig II of Bavaria",
 			"wiki": "Ludwig_II_of_Bavaria",
 			"importance": 72,
+			"born": "1845-08-25",
+			"died": "1886-06-13",
 			"office": "Q4389210",
 			"from": "1864-03-10",
 			"to": "1886-06-13"
@@ -81,6 +89,8 @@
 			"name": "Otto, King of Bavaria",
 			"wiki": "Otto,_King_of_Bavaria",
 			"importance": 44,
+			"born": "1848-04-27",
+			"died": "1916-10-11",
 			"office": "Q4389210",
 			"from": "1886-06-14",
 			"to": "1913-11-05"
@@ -90,6 +100,8 @@
 			"name": "Ludwig III of Bavaria",
 			"wiki": "Ludwig_III_of_Bavaria",
 			"importance": 47,
+			"born": "1845-01-07",
+			"died": "1921-10-18",
 			"office": "Q4389210",
 			"from": "1913-11-05",
 			"to": "1918-11-13"

@@ -33,6 +33,7 @@
 			"name": "Levon Ter-Petrosyan",
 			"wiki": "Levon_Ter-Petrosyan",
 			"importance": 56,
+			"born": "1945-01-09",
 			"office": "Q4283840",
 			"from": "1991-11-11",
 			"to": "1998-02-03"
@@ -42,6 +43,7 @@
 			"name": "Robert Kocharyan",
 			"wiki": "Robert_Kocharyan",
 			"importance": 73,
+			"born": "1954-08-31",
 			"office": "Q4283840",
 			"from": "1998-04-09",
 			"to": "2008-04-09"
@@ -51,6 +53,7 @@
 			"name": "Serzh Sargsyan",
 			"wiki": "Serzh_Sargsyan",
 			"importance": 99,
+			"born": "1954-06-30",
 			"office": "Q4283840",
 			"from": "2008-04-09",
 			"to": "2018-04-09"
@@ -60,6 +63,7 @@
 			"name": "Armen Sarkissian",
 			"wiki": "Armen_Sarkissian",
 			"importance": 74,
+			"born": "1953-06-23",
 			"office": "Q4283840",
 			"from": "2018-04-09",
 			"to": "2022-02-01"
@@ -69,6 +73,7 @@
 			"name": "Alen Simonyan",
 			"wiki": "Alen_Simonyan",
 			"importance": 31,
+			"born": "1980-01-05",
 			"office": "Q4283840",
 			"from": "2022-02-01",
 			"to": "2022-03-13"
@@ -78,6 +83,7 @@
 			"name": "Vahagn Khachatryan",
 			"wiki": "Vahagn_Khachaturyan",
 			"importance": 59,
+			"born": "1959-04-22",
 			"office": "Q4283840",
 			"from": "2022-03-13"
 		}

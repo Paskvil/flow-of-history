@@ -33,6 +33,8 @@
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
 			"importance": 56,
+			"born": "1208-02-09",
+			"died": "1276-08-03",
 			"office": "Q26425683",
 			"from": "1230",
 			"to": "1276-08-03"
@@ -42,6 +44,8 @@
 			"name": "James II of Majorca",
 			"wiki": "James_II_of_Majorca",
 			"importance": 30,
+			"born": "1243-06-07",
+			"died": "1311-06-06",
 			"office": "Q26425683",
 			"from": "1276",
 			"to": "1285"
@@ -51,6 +55,8 @@
 			"name": "Alfonso III of Aragon",
 			"wiki": "Alfonso_III_of_Aragon",
 			"importance": 40,
+			"born": "1265-11-04",
+			"died": "1291-06-18",
 			"office": "Q26425683",
 			"from": "1286",
 			"to": "1291"
@@ -60,6 +66,8 @@
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
 			"importance": 46,
+			"born": "1267-08-17",
+			"died": "1327-11-10",
 			"office": "Q26425683",
 			"from": "1291",
 			"to": "1295"
@@ -69,6 +77,8 @@
 			"name": "James II of Majorca",
 			"wiki": "James_II_of_Majorca",
 			"importance": 30,
+			"born": "1243-06-07",
+			"died": "1311-06-06",
 			"office": "Q26425683",
 			"from": "1295",
 			"to": "1311"
@@ -78,6 +88,8 @@
 			"name": "Sancho of Majorca",
 			"wiki": "Sancho_of_Majorca",
 			"importance": 23,
+			"born": "1276",
+			"died": "1324-09-12",
 			"office": "Q26425683",
 			"from": "1311-06-06",
 			"to": "1324-09-12"
@@ -87,6 +99,8 @@
 			"name": "James III of Majorca",
 			"wiki": "James_III_of_Majorca",
 			"importance": 26,
+			"born": "1315-04-13",
+			"died": "1349-11-02",
 			"office": "Q26425683",
 			"from": "1324-09-12",
 			"to": "1343"
@@ -96,6 +110,8 @@
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
 			"importance": 40,
+			"born": "1319-09-13",
+			"died": "1387-01-06",
 			"office": "Q26425683",
 			"from": "1343",
 			"to": "1387-01-13"
@@ -105,6 +121,8 @@
 			"name": "John I of Aragon",
 			"wiki": "John_I_of_Aragon",
 			"importance": 37,
+			"born": "1351-01-04",
+			"died": "1396-05-27",
 			"office": "Q26425683",
 			"from": "1387-01-13",
 			"to": "1396-05-27"
@@ -114,6 +132,8 @@
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
 			"importance": 54,
+			"born": "1396-03-03",
+			"died": "1458-07-06",
 			"office": "Q26425683"
 		},
 		{
@@ -127,6 +147,8 @@
 			"name": "René of Anjou",
 			"wiki": "René_of_Anjou",
 			"importance": 41,
+			"born": "1409-01-25",
+			"died": "1480-07-19",
 			"office": "Q26425683"
 		}
 	]

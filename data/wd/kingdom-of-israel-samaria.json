@@ -37,6 +37,8 @@
 			"name": "Jeroboam I",
 			"wiki": "Jeroboam",
 			"importance": 46,
+			"born": "-1000~c",
+			"died": "-909",
 			"office": "Q26835654",
 			"from": "-929",
 			"to": "-908"
@@ -46,6 +48,8 @@
 			"name": "Nadab",
 			"wiki": "Nadab_of_Israel",
 			"importance": 42,
+			"born": "-1000~c",
+			"died": "-960~c",
 			"office": "Q26835654",
 			"from": "-908",
 			"to": "-907"
@@ -55,6 +59,8 @@
 			"name": "Baasha",
 			"wiki": "Baasha_of_Israel",
 			"importance": 44,
+			"born": "-1000~c",
+			"died": "-960~c",
 			"office": "Q26835654",
 			"from": "-907",
 			"to": "-885"
@@ -64,6 +70,8 @@
 			"name": "Elah",
 			"wiki": "Elah_(king)",
 			"importance": 42,
+			"born": "-1000~c",
+			"died": "-960~c",
 			"office": "Q26835654",
 			"from": "-885",
 			"to": "-884"
@@ -73,6 +81,8 @@
 			"name": "Omri",
 			"wiki": "Omri",
 			"importance": 42,
+			"born": "-939",
+			"died": "-873",
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-873"
@@ -82,6 +92,8 @@
 			"name": "Tibni",
 			"wiki": "Tibni",
 			"importance": 20,
+			"born": "-950~c",
+			"died": "-879",
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-879"
@@ -91,6 +103,8 @@
 			"name": "Zimri",
 			"wiki": "Zimri_(king)",
 			"importance": 41,
+			"born": "-1000~c",
+			"died": "-872",
 			"office": "Q26835654",
 			"from": "-884",
 			"to": "-884"
@@ -100,6 +114,8 @@
 			"name": "Ahab",
 			"wiki": "Ahab",
 			"importance": 53,
+			"born": "-917",
+			"died": "-851",
 			"office": "Q26835654",
 			"from": "-873",
 			"to": "-852"
@@ -109,6 +125,8 @@
 			"name": "Ahaziah",
 			"wiki": "Ahaziah_of_Israel",
 			"importance": 40,
+			"born": "-869",
+			"died": "-850",
 			"office": "Q26835654",
 			"from": "-852",
 			"to": "-851"
@@ -118,6 +136,8 @@
 			"name": "Jehoram",
 			"wiki": "Jehoram_of_Israel",
 			"importance": 39,
+			"born": "-869",
+			"died": "-840",
 			"office": "Q26835654",
 			"from": "-851",
 			"to": "-840"
@@ -127,6 +147,8 @@
 			"name": "Jehu",
 			"wiki": "Jehu",
 			"importance": 43,
+			"born": "-875",
+			"died": "-813",
 			"office": "Q26835654",
 			"from": "-840",
 			"to": "-813"
@@ -136,6 +158,8 @@
 			"name": "Jehoahaz",
 			"wiki": "Jehoahaz_of_Israel",
 			"importance": 36,
+			"born": "-900~c",
+			"died": "-797",
 			"office": "Q26835654",
 			"from": "-813",
 			"to": "-797"
@@ -145,6 +169,8 @@
 			"name": "Jehoash",
 			"wiki": "Jehoash_of_Israel",
 			"importance": 36,
+			"born": "-900~c",
+			"died": "-781",
 			"office": "Q26835654",
 			"from": "-797",
 			"to": "-781"
@@ -154,6 +180,8 @@
 			"name": "Jeroboam II",
 			"wiki": "Jeroboam_II",
 			"importance": 38,
+			"born": "-850~c",
+			"died": "-752",
 			"office": "Q26835654",
 			"from": "-792",
 			"to": "-752"
@@ -163,6 +191,8 @@
 			"name": "Zechariah",
 			"wiki": "Zechariah_of_Israel",
 			"importance": 36,
+			"born": "-800~c",
+			"died": "-751",
 			"office": "Q26835654",
 			"from": "-752",
 			"to": "-752"
@@ -172,6 +202,8 @@
 			"name": "Menahem",
 			"wiki": "Menahem",
 			"importance": 36,
+			"born": "-800~c",
+			"died": "-741",
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-741"
@@ -181,6 +213,8 @@
 			"name": "Pekah",
 			"wiki": "Pekah",
 			"importance": 39,
+			"born": "-800~c",
+			"died": "-731",
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-731"
@@ -190,6 +224,8 @@
 			"name": "Shallum",
 			"wiki": "Shallum_of_Israel",
 			"importance": 36,
+			"born": "-750~c",
+			"died": "-751",
 			"office": "Q26835654",
 			"from": "-751",
 			"to": "-751"
@@ -199,6 +235,8 @@
 			"name": "Pekahiah",
 			"wiki": "Pekahiah",
 			"importance": 38,
+			"born": "-800~c",
+			"died": "-739",
 			"office": "Q26835654",
 			"from": "-741",
 			"to": "-739"
@@ -208,6 +246,8 @@
 			"name": "Hoshea",
 			"wiki": "Hoshea",
 			"importance": 41,
+			"born": "-758",
+			"died": "-722",
 			"office": "Q26835654",
 			"from": "-731",
 			"to": "-721"

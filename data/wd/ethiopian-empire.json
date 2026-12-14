@@ -37,6 +37,7 @@
 			"name": "Yemrehana Krestos",
 			"wiki": "Yemrehana_Krestos",
 			"importance": 12,
+			"died": "1100~c",
 			"office": "Q10962705",
 			"from": "1132",
 			"to": "1172"
@@ -46,6 +47,8 @@
 			"name": "Gebre Mesqel Lalibela",
 			"wiki": "Gebre_Meskel_Lalibela",
 			"importance": 25,
+			"born": "1200~c",
+			"died": "1300~c",
 			"office": "Q10962705",
 			"from": "1172",
 			"to": "1212"
@@ -55,6 +58,8 @@
 			"name": "Kedus Harbe",
 			"wiki": "Kedus_Harbe",
 			"importance": 10,
+			"born": "1100~c",
+			"died": "1200~c",
 			"office": "Q10962705",
 			"from": "1172",
 			"to": "1172"
@@ -64,6 +69,8 @@
 			"name": "Na'akueto La'ab",
 			"wiki": "Na'akueto_La'ab",
 			"importance": 11,
+			"born": "1200~c",
+			"died": "1300~c",
 			"office": "Q10962705",
 			"from": "1212",
 			"to": "1260"
@@ -73,6 +80,8 @@
 			"name": "Yetbarak",
 			"wiki": "Yetbarak",
 			"importance": 11,
+			"born": "1200~m",
+			"died": "1285",
 			"office": "Q10962705",
 			"from": "1260",
 			"to": "1268"
@@ -82,6 +91,8 @@
 			"name": "Yekuno Amlak",
 			"wiki": "Yekuno_Amlak",
 			"importance": 26,
+			"born": "1300~c",
+			"died": "1285-06-26",
 			"office": "Q10962705",
 			"from": "1270-08-17",
 			"to": "1285-06-26"
@@ -91,6 +102,8 @@
 			"name": "Yagbe'u Seyon",
 			"wiki": "Yagbe'u_Seyon",
 			"importance": 14,
+			"born": "1300~c",
+			"died": "1294",
 			"office": "Q10962705",
 			"from": "1285",
 			"to": "1295"
@@ -144,6 +157,8 @@
 			"name": "Wedem Arad",
 			"wiki": "Wedem_Arad",
 			"importance": 14,
+			"born": "1201~c",
+			"died": "1314",
 			"office": "Q10962705",
 			"from": "1299",
 			"to": "1314"
@@ -153,6 +168,8 @@
 			"name": "Amda Seyon I",
 			"wiki": "Amda_Seyon_I",
 			"importance": 21,
+			"born": "1314",
+			"died": "1344",
 			"office": "Q10962705",
 			"from": "1314",
 			"to": "1344"
@@ -162,6 +179,8 @@
 			"name": "Newaya Krestos",
 			"wiki": "Newaya_Krestos",
 			"importance": 12,
+			"born": "1400~c",
+			"died": "1372",
 			"office": "Q10962705",
 			"from": "1344",
 			"to": "1372"
@@ -171,6 +190,8 @@
 			"name": "Newaya Maryam",
 			"wiki": "Newaya_Maryam",
 			"importance": 11,
+			"born": "1400~c",
+			"died": "1380",
 			"office": "Q10962705",
 			"from": "1371",
 			"to": "1380"
@@ -180,6 +201,8 @@
 			"name": "Dawit I",
 			"wiki": "Dawit_I",
 			"importance": 15,
+			"born": "1350",
+			"died": "1413-10-06",
 			"office": "Q10962705",
 			"from": "1382",
 			"to": "1413-10-15"
@@ -189,6 +212,8 @@
 			"name": "Tewodros I",
 			"wiki": "Tewodros_I",
 			"importance": 14,
+			"born": "1380",
+			"died": "1414",
 			"office": "Q10962705",
 			"from": "1413",
 			"to": "1414"
@@ -198,6 +223,8 @@
 			"name": "Yeshaq I",
 			"wiki": "Yeshaq_I",
 			"importance": 13,
+			"born": "1400~c",
+			"died": "1429",
 			"office": "Q10962705",
 			"from": "1414",
 			"to": "1429"
@@ -207,6 +234,7 @@
 			"name": "Andreyas",
 			"wiki": "Andreyas",
 			"importance": 12,
+			"died": "1430",
 			"office": "Q10962705",
 			"from": "1429",
 			"to": "1430"
@@ -216,6 +244,8 @@
 			"name": "Takla Maryam",
 			"wiki": "Takla_Maryam",
 			"importance": 11,
+			"born": "1400~m",
+			"died": "1433",
 			"office": "Q10962705",
 			"from": "1430",
 			"to": "1433"
@@ -225,6 +255,8 @@
 			"name": "Amda Iyasus",
 			"wiki": "Amda_Iyasus",
 			"importance": 10,
+			"born": "1400~m",
+			"died": "1434",
 			"office": "Q10962705",
 			"from": "1433",
 			"to": "1434"
@@ -234,6 +266,8 @@
 			"name": "Sarwe Iyasus",
 			"wiki": "Sarwe_Iyasus",
 			"importance": 11,
+			"born": "1400~m",
+			"died": "1433",
 			"office": "Q10962705",
 			"from": "1433",
 			"to": "1433"
@@ -243,6 +277,8 @@
 			"name": "Zara Yaqob",
 			"wiki": "Zara_Yaqob",
 			"importance": 28,
+			"born": "1399",
+			"died": "1468-08-26",
 			"office": "Q10962705",
 			"from": "1434-06-28",
 			"to": "1468-09-04"
@@ -252,6 +288,8 @@
 			"name": "Baeda Maryam I",
 			"wiki": "Baeda_Maryam_I",
 			"importance": 13,
+			"born": "1448",
+			"died": "1478-11-17",
 			"office": "Q10962705",
 			"from": "1468-09-04",
 			"to": "1478-11-17"
@@ -261,6 +299,8 @@
 			"name": "Eskender",
 			"wiki": "Eskender",
 			"importance": 12,
+			"born": "1471-07-15",
+			"died": "1494",
 			"office": "Q10962705",
 			"from": "1471-07-24",
 			"to": "1494-05-16"
@@ -270,6 +310,8 @@
 			"name": "Amda Seyon II",
 			"wiki": "Amda_Seyon_II",
 			"importance": 11,
+			"born": "1490",
+			"died": "1494-10-26",
 			"office": "Q10962705",
 			"from": "1494",
 			"to": "1494-11-04"
@@ -279,6 +321,8 @@
 			"name": "Na'od",
 			"wiki": "Na'od",
 			"importance": 8,
+			"born": "1500~c",
+			"died": "1507-08-10",
 			"office": "Q10962705",
 			"from": "1494",
 			"to": "1508"
@@ -288,6 +332,8 @@
 			"name": "Lebna Dengel",
 			"wiki": "Dawit_II",
 			"importance": 25,
+			"born": "1500",
+			"died": "1540-09-02",
 			"office": "Q10962705",
 			"from": "1508",
 			"to": "1540"
@@ -297,6 +343,8 @@
 			"name": "Gelawdewos",
 			"wiki": "Gelawdewos",
 			"importance": 15,
+			"born": "1522",
+			"died": "1559-04-02",
 			"office": "Q10962705",
 			"from": "1540-09-13",
 			"to": "1559-04-02"
@@ -306,6 +354,8 @@
 			"name": "Menas of Ethiopia",
 			"wiki": "Menas_of_Ethiopia",
 			"importance": 12,
+			"born": "1600~c",
+			"died": "1563-02-01",
 			"office": "Q10962705",
 			"from": "1559",
 			"to": "1563-02-11"
@@ -315,6 +365,8 @@
 			"name": "Sarsa Dengel",
 			"wiki": "Sarsa_Dengel",
 			"importance": 14,
+			"born": "1550",
+			"died": "1597-10-04",
 			"office": "Q10962705",
 			"from": "1563",
 			"to": "1597-10-04"
@@ -324,6 +376,8 @@
 			"name": "Yaqob",
 			"wiki": "Yaqob_of_Ethiopia",
 			"importance": 11,
+			"born": "1590~d",
+			"died": "1607-03-10",
 			"office": "Q10962705",
 			"from": "1597",
 			"to": "1603"
@@ -333,6 +387,8 @@
 			"name": "Za Dengel",
 			"wiki": "Za_Dengel",
 			"importance": 13,
+			"born": "1501~c",
+			"died": "1604-10-24",
 			"office": "Q10962705",
 			"from": "1603",
 			"to": "1604-10-24"
@@ -342,6 +398,8 @@
 			"name": "Yaqob",
 			"wiki": "Yaqob_of_Ethiopia",
 			"importance": 11,
+			"born": "1590~d",
+			"died": "1607-03-10",
 			"office": "Q10962705",
 			"from": "1604-10-24",
 			"to": "1607-03-10"
@@ -351,6 +409,8 @@
 			"name": "Susenyos",
 			"wiki": "Susenyos_I",
 			"importance": 23,
+			"born": "1572",
+			"died": "1632-09-17",
 			"office": "Q10962705",
 			"from": "1606",
 			"to": "1632-09-17"
@@ -360,6 +420,8 @@
 			"name": "Fasiladas",
 			"wiki": "Fasilides",
 			"importance": 26,
+			"born": "1603-11-20",
+			"died": "1667-10-18",
 			"office": "Q10962705",
 			"from": "1632",
 			"to": "1667-10-18"
@@ -369,6 +431,8 @@
 			"name": "Yohannes I",
 			"wiki": "Yohannes_I",
 			"importance": 19,
+			"born": "1640",
+			"died": "1682-07-19",
 			"office": "Q10962705",
 			"from": "1667",
 			"to": "1682-07-19"
@@ -378,6 +442,8 @@
 			"name": "Iyasu I",
 			"wiki": "Iyasu_I",
 			"importance": 15,
+			"born": "1654",
+			"died": "1706-10-13",
 			"office": "Q10962705",
 			"from": "1682-07-19",
 			"to": "1706-10-13"
@@ -387,6 +453,8 @@
 			"name": "Tekle Haymanot I",
 			"wiki": "Tekle_Haymanot_I",
 			"importance": 11,
+			"born": "1684-03-28",
+			"died": "1708-06-30",
 			"office": "Q10962705",
 			"from": "1706-03-27",
 			"to": "1708-06-30"
@@ -396,6 +464,8 @@
 			"name": "Tewoflos",
 			"wiki": "Tewoflos",
 			"importance": 11,
+			"born": "1650~c",
+			"died": "1711-10-14",
 			"office": "Q10962705",
 			"from": "1708-07-01",
 			"to": "1711-10-14"
@@ -405,6 +475,8 @@
 			"name": "Yostos",
 			"wiki": "Yostos",
 			"importance": 9,
+			"born": "1650~c",
+			"died": "1716-02-19",
 			"office": "Q10962705",
 			"from": "1711-10-14",
 			"to": "1716-02-19"
@@ -414,6 +486,8 @@
 			"name": "Dawit III",
 			"wiki": "Dawit_III",
 			"importance": 12,
+			"born": "1695",
+			"died": "1721-05-18",
 			"office": "Q10962705",
 			"from": "1716-02-08",
 			"to": "1721-05-18"
@@ -423,6 +497,8 @@
 			"name": "Bakaffa",
 			"wiki": "Bakaffa",
 			"importance": 12,
+			"born": "1650~c",
+			"died": "1730-09-19",
 			"office": "Q10962705",
 			"from": "1721-05-18",
 			"to": "1730-09-19"
@@ -432,6 +508,8 @@
 			"name": "Iyasu II",
 			"wiki": "Iyasu_II",
 			"importance": 15,
+			"born": "1723-10-21",
+			"died": "1755-06-27",
 			"office": "Q10962705",
 			"from": "1730-09-19",
 			"to": "1755-06-27"
@@ -441,6 +519,8 @@
 			"name": "Iyoas I",
 			"wiki": "Iyoas_I",
 			"importance": 12,
+			"born": "1754",
+			"died": "1769-05-14",
 			"office": "Q10962705",
 			"from": "1755-06-26",
 			"to": "1769-05-07"
@@ -450,6 +530,8 @@
 			"name": "Yohannes II",
 			"wiki": "Yohannes_II",
 			"importance": 12,
+			"born": "1697",
+			"died": "1769-10-18",
 			"office": "Q10962705",
 			"from": "1769-05-07",
 			"to": "1769-10-18"
@@ -459,6 +541,8 @@
 			"name": "Tekle Haymanot II",
 			"wiki": "Tekle_Haymanot_II",
 			"importance": 10,
+			"born": "1754",
+			"died": "1777-09-07",
 			"office": "Q10962705",
 			"from": "1769-10-18",
 			"to": "1777-04-13"
@@ -468,6 +552,8 @@
 			"name": "Susenyos II",
 			"wiki": "Susenyos_II",
 			"importance": 7,
+			"born": "1746",
+			"died": "1771",
 			"office": "Q10962705",
 			"from": "1770-08",
 			"to": "1770-12"
@@ -477,6 +563,7 @@
 			"name": "Salomon II",
 			"wiki": "Salomon_II_of_Ethiopia",
 			"importance": 9,
+			"born": "1750~c",
 			"office": "Q10962705",
 			"from": "1777-04-13",
 			"to": "1779-07-20"
@@ -486,6 +573,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1779-07-20",
 			"to": "1784"
@@ -495,6 +584,8 @@
 			"name": "Iyasu III",
 			"wiki": "Iyasu_III",
 			"importance": 9,
+			"born": "1750~c",
+			"died": "1810",
 			"office": "Q10962705",
 			"from": "1784-02-16",
 			"to": "1788-04-24"
@@ -504,6 +595,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1788",
 			"to": "1789"
@@ -513,6 +606,8 @@
 			"name": "Hezqeyas",
 			"wiki": "Hezqeyas",
 			"importance": 9,
+			"born": "1750~c",
+			"died": "1813-09-13",
 			"office": "Q10962705",
 			"from": "1789-07-26",
 			"to": "1794-01"
@@ -522,6 +617,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1794",
 			"to": "1795"
@@ -531,6 +628,8 @@
 			"name": "Baeda Maryam II",
 			"wiki": "Baeda_Maryam_II",
 			"importance": 7,
+			"born": "1749",
+			"died": "1833",
 			"office": "Q10962705",
 			"from": "1795-04-15",
 			"to": "1795-12"
@@ -540,6 +639,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1795",
 			"to": "1796"
@@ -549,6 +650,8 @@
 			"name": "Salomon III",
 			"wiki": "Salomon_III_of_Ethiopia",
 			"importance": 9,
+			"born": "1800~c",
+			"died": "1827",
 			"office": "Q10962705",
 			"from": "1796-05-20",
 			"to": "1797-07-15"
@@ -558,6 +661,8 @@
 			"name": "Yonas",
 			"wiki": "Yonas",
 			"importance": 8,
+			"born": "1797-08-18",
+			"died": "1813-05",
 			"office": "Q10962705",
 			"from": "1797-08-18",
 			"to": "1798-01-04"
@@ -567,6 +672,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1798",
 			"to": "1799"
@@ -576,6 +683,8 @@
 			"name": "Salomon III",
 			"wiki": "Salomon_III_of_Ethiopia",
 			"importance": 9,
+			"born": "1800~c",
+			"died": "1827",
 			"office": "Q10962705",
 			"from": "1799-06-15",
 			"to": "1799-07-25"
@@ -585,6 +694,8 @@
 			"name": "Demetros",
 			"wiki": "Demetros",
 			"importance": 9,
+			"born": "1800~c",
+			"died": "1802",
 			"office": "Q10962705",
 			"from": "1799-07-25",
 			"to": "1800-03-24"
@@ -594,6 +705,8 @@
 			"name": "Tekle Giyorgis I",
 			"wiki": "Tekle_Giyorgis_I",
 			"importance": 14,
+			"born": "1751",
+			"died": "1817-12-12",
 			"office": "Q10962705",
 			"from": "1800-03-24",
 			"to": "1800-06"
@@ -603,6 +716,8 @@
 			"name": "Demetros",
 			"wiki": "Demetros",
 			"importance": 9,
+			"born": "1800~c",
+			"died": "1802",
 			"office": "Q10962705",
 			"from": "1800-06",
 			"to": "1801-06"
@@ -612,6 +727,8 @@
 			"name": "Egwale Seyon",
 			"wiki": "Egwale_Seyon",
 			"importance": 10,
+			"born": "1800~c",
+			"died": "1818-06-12",
 			"office": "Q10962705",
 			"from": "1801-06",
 			"to": "1818-06-12"
@@ -621,6 +738,8 @@
 			"name": "Iyoas II",
 			"wiki": "Iyoas_II",
 			"importance": 9,
+			"born": "1750~c",
+			"died": "1821-06-03",
 			"office": "Q10962705",
 			"from": "1818-06-14",
 			"to": "1821-06-03"
@@ -630,6 +749,8 @@
 			"name": "Gigar",
 			"wiki": "Gigar",
 			"importance": 9,
+			"born": "1745",
+			"died": "1832-11-26",
 			"office": "Q10962705",
 			"from": "1821-06-03",
 			"to": "1826-04"
@@ -639,6 +760,8 @@
 			"name": "Baeda Maryam II",
 			"wiki": "Baeda_Maryam_II",
 			"importance": 7,
+			"born": "1749",
+			"died": "1833",
 			"office": "Q10962705",
 			"from": "1826-04",
 			"to": "1826-04"
@@ -648,6 +771,8 @@
 			"name": "Gigar",
 			"wiki": "Gigar",
 			"importance": 9,
+			"born": "1745",
+			"died": "1832-11-26",
 			"office": "Q10962705",
 			"from": "1826-04",
 			"to": "1830-06-18"
@@ -657,6 +782,8 @@
 			"name": "Iyasu IV",
 			"wiki": "Iyasu_IV",
 			"importance": 14,
+			"born": "1800~m",
+			"died": "1832-03-18",
 			"office": "Q10962705",
 			"from": "1830-06-25",
 			"to": "1832-03-18"
@@ -666,6 +793,8 @@
 			"name": "Gebre Krestos",
 			"wiki": "Gebre_Krestos",
 			"importance": 13,
+			"born": "1750~c",
+			"died": "1832-07-02",
 			"office": "Q10962705",
 			"from": "1832-03-18",
 			"to": "1832-06-08"
@@ -675,6 +804,8 @@
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
 			"importance": 15,
+			"born": "1778",
+			"died": "1855-02-11",
 			"office": "Q10962705",
 			"from": "1832-10",
 			"to": "1840-08-29"
@@ -684,6 +815,8 @@
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
 			"importance": 14,
+			"born": "1797",
+			"died": "1873",
 			"office": "Q10962705",
 			"from": "1840-08-30",
 			"to": "1841-10"
@@ -693,6 +826,8 @@
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
 			"importance": 15,
+			"born": "1778",
+			"died": "1855-02-11",
 			"office": "Q10962705",
 			"from": "1841-10",
 			"to": "1845"
@@ -702,6 +837,8 @@
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
 			"importance": 15,
+			"born": "1778",
+			"died": "1855-02-11",
 			"office": "Q10962705",
 			"from": "1845",
 			"to": "1850"
@@ -711,6 +848,8 @@
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
 			"importance": 14,
+			"born": "1797",
+			"died": "1873",
 			"office": "Q10962705",
 			"from": "1845",
 			"to": "1845"
@@ -720,6 +859,8 @@
 			"name": "Yohannes III",
 			"wiki": "Yohannes_III",
 			"importance": 14,
+			"born": "1797",
+			"died": "1873",
 			"office": "Q10962705",
 			"from": "1850",
 			"to": "1851"
@@ -729,6 +870,8 @@
 			"name": "Sahle Dengel",
 			"wiki": "Sahle_Dengel",
 			"importance": 15,
+			"born": "1778",
+			"died": "1855-02-11",
 			"office": "Q10962705",
 			"from": "1851",
 			"to": "1855-02-11"
@@ -738,6 +881,8 @@
 			"name": "Tewodros II",
 			"wiki": "Tewodros_II",
 			"importance": 39,
+			"born": "1818",
+			"died": "1868-04-13",
 			"office": "Q10962705",
 			"from": "1855-02-11",
 			"to": "1868-04-13"
@@ -747,6 +892,8 @@
 			"name": "Yohannes IV",
 			"wiki": "Yohannes_IV",
 			"importance": 35,
+			"born": "1837-07-11",
+			"died": "1889-03-09",
 			"office": "Q10962705",
 			"from": "1871-07-11",
 			"to": "1889-03-10"
@@ -756,6 +903,8 @@
 			"name": "Menelik II of Ethiopia",
 			"wiki": "Menelik_II",
 			"importance": 56,
+			"born": "1844-08-17",
+			"died": "1913-12-12",
 			"office": "Q10962705",
 			"from": "1889-03-10",
 			"to": "1913-12-12"
@@ -765,6 +914,8 @@
 			"name": "Iyasu V",
 			"wiki": "Lij_Iyasu",
 			"importance": 30,
+			"born": "1895-02-04",
+			"died": "1935-11-25",
 			"office": "Q10962705",
 			"from": "1913-12-12",
 			"to": "1916-09-27"
@@ -774,6 +925,8 @@
 			"name": "Zewditu I of Ethiopia",
 			"wiki": "Zewditu",
 			"importance": 48,
+			"born": "1876-04-29",
+			"died": "1930-04-02",
 			"office": "Q10962705",
 			"from": "1916-09-27",
 			"to": "1930-04-02"
@@ -783,6 +936,8 @@
 			"name": "Haile Selassie I",
 			"wiki": "Haile_Selassie",
 			"importance": 116,
+			"born": "1892-07-23",
+			"died": "1975-08-27",
 			"office": "Q10962705",
 			"from": "1930-04-02",
 			"to": "1974-09-12"
@@ -792,6 +947,8 @@
 			"name": "Victor Emmanuel III of Italy",
 			"wiki": "Victor_Emmanuel_III",
 			"importance": 77,
+			"born": "1869-11-11",
+			"died": "1947-12-28",
 			"office": "Q10962705",
 			"from": "1936-05-09",
 			"to": "1941-05-05"
@@ -801,6 +958,7 @@
 			"name": "Actisanes",
 			"wiki": "Actisanes",
 			"importance": 1,
+			"died": "-270~m",
 			"office": "Q10962705"
 		},
 		{
@@ -808,6 +966,7 @@
 			"name": "Amda Seyon",
 			"wiki": "Amda_Seyon_(usurper)",
 			"importance": 4,
+			"died": "1707",
 			"office": "Q10962705"
 		},
 		{
@@ -815,6 +974,8 @@
 			"name": "Amha Selassie",
 			"wiki": "Amha_Selassie",
 			"importance": 23,
+			"born": "1916-07-27",
+			"died": "1997-01-17",
 			"office": "Q10962705"
 		},
 		{
@@ -843,6 +1004,8 @@
 			"name": "Ba’eda Mariam III.",
 			"wiki": "Baeda_Maryam_III",
 			"importance": 7,
+			"born": "1800~m",
+			"died": "1900~c",
 			"office": "Q10962705"
 		},
 		{
@@ -857,6 +1020,8 @@
 			"name": "Eleni of Ethiopia",
 			"wiki": "Eleni_of_Ethiopia",
 			"importance": 14,
+			"born": "1500~c",
+			"died": "1522",
 			"office": "Q10962705"
 		},
 		{
@@ -864,6 +1029,8 @@
 			"name": "Germa Seyum",
 			"wiki": "Germa_Seyum",
 			"importance": 13,
+			"born": "1000~c",
+			"died": "1100~c",
 			"office": "Q10962705"
 		},
 		{
@@ -871,6 +1038,7 @@
 			"name": "Gudit",
 			"wiki": "Gudit",
 			"importance": 21,
+			"born": "950~c",
 			"office": "Q10962705"
 		},
 		{
@@ -878,6 +1046,8 @@
 			"name": "Harbai",
 			"wiki": "Harbai",
 			"importance": 6,
+			"born": "1300~c",
+			"died": "1330",
 			"office": "Q10962705"
 		},
 		{
@@ -885,6 +1055,7 @@
 			"name": "Jan Seyum",
 			"wiki": "Jan_Seyum",
 			"importance": 12,
+			"born": "1000~c",
 			"office": "Q10962705"
 		},
 		{
@@ -892,6 +1063,7 @@
 			"name": "Mairari",
 			"wiki": "Mairari",
 			"importance": 6,
+			"born": "1300~c",
 			"office": "Q10962705"
 		},
 		{
@@ -899,6 +1071,8 @@
 			"name": "Menelik I",
 			"wiki": "Menelik_I",
 			"importance": 33,
+			"born": "-1000~c",
+			"died": "-1000~c",
 			"office": "Q10962705"
 		},
 		{
@@ -906,12 +1080,16 @@
 			"name": "Menen Asfaw",
 			"wiki": "Menen_Asfaw",
 			"importance": 20,
+			"born": "1891-04-03",
+			"died": "1962-02-15",
 			"office": "Q10962705"
 		},
 		{
 			"wd": "Q1661138",
 			"name": "Na'od II",
 			"importance": 2,
+			"born": "1704",
+			"died": "1722-03-28",
 			"office": "Q10962705"
 		},
 		{
@@ -933,6 +1111,7 @@
 			"name": "Tatadim",
 			"wiki": "Tatadim",
 			"importance": 14,
+			"born": "1000~c",
 			"office": "Q10962705"
 		},
 		{
@@ -940,6 +1119,8 @@
 			"name": "Tekle Giyorgis II",
 			"wiki": "Tekle_Giyorgis_II",
 			"importance": 17,
+			"born": "1836",
+			"died": "1873",
 			"office": "Q10962705"
 		},
 		{
@@ -947,6 +1128,8 @@
 			"name": "Tekle Haymanot",
 			"wiki": "Mara_Takla_Haymanot",
 			"importance": 15,
+			"born": "900~m",
+			"died": "1199~c",
 			"office": "Q10962705"
 		},
 		{
@@ -960,6 +1143,7 @@
 			"wd": "Q2541068",
 			"name": "Walda Giyorgis",
 			"importance": 1,
+			"born": "1700~m",
 			"office": "Q10962705"
 		},
 		{
@@ -967,6 +1151,7 @@
 			"name": "Yeshaq Iyasu",
 			"wiki": "Yeshaq_Iyasu",
 			"importance": 4,
+			"died": "1685",
 			"office": "Q10962705"
 		},
 		{
@@ -974,6 +1159,7 @@
 			"name": "Yolyos",
 			"wiki": "Yolyos",
 			"importance": 2,
+			"died": "1605~c",
 			"office": "Q10962705"
 		},
 		{
@@ -981,6 +1167,7 @@
 			"name": "Zera Yacob, Crown Prince of Ethiopia",
 			"wiki": "Zera_Yacob_Amha_Selassie",
 			"importance": 16,
+			"born": "1953-08-15",
 			"office": "Q10962705"
 		}
 	]

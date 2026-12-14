@@ -33,6 +33,8 @@
 			"name": "Charles II of Naples",
 			"wiki": "Charles_II_of_Naples",
 			"importance": 40,
+			"born": "1254",
+			"died": "1309-05-13",
 			"office": "Q21096118",
 			"from": "1285",
 			"to": "1309"
@@ -42,6 +44,8 @@
 			"name": "Charles III of Naples",
 			"wiki": "Charles_III_of_Naples",
 			"importance": 41,
+			"born": "1345",
+			"died": "1386-02-24",
 			"office": "Q21096118",
 			"from": "1382-05-20",
 			"to": "1386-03-04"
@@ -51,6 +55,8 @@
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
 			"importance": 75,
+			"born": "1716-01-20",
+			"died": "1788-12-14",
 			"office": "Q21096118",
 			"from": "1734-05-10",
 			"to": "1759-10-06"
@@ -60,6 +66,8 @@
 			"name": "Joseph Bonaparte",
 			"wiki": "Joseph_Bonaparte",
 			"importance": 70,
+			"born": "1768-01-07",
+			"died": "1844-07-28",
 			"office": "Q21096118",
 			"from": "1806-03-30",
 			"to": "1808-07-05"
@@ -69,6 +77,8 @@
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
 			"importance": 54,
+			"born": "1396-03-03",
+			"died": "1458-07-06",
 			"office": "Q21096118"
 		},
 		{
@@ -82,6 +92,8 @@
 			"name": "Ferdinand II of the Two Sicilies",
 			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
 			"importance": 42,
+			"born": "1810-01-12",
+			"died": "1859-05-22",
 			"office": "Q21096118"
 		},
 		{
@@ -89,6 +101,8 @@
 			"name": "Ladislaus of Naples",
 			"wiki": "Ladislaus_of_Naples",
 			"importance": 36,
+			"born": "1377-02-15",
+			"died": "1414-08-15",
 			"office": "Q21096118"
 		},
 		{
@@ -96,6 +110,8 @@
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
 			"importance": 111,
+			"born": "1527-05-31",
+			"died": "1598-09-13",
 			"office": "Q21096118"
 		},
 		{
@@ -103,6 +119,8 @@
 			"name": "Philip of Sicily",
 			"wiki": "Philip_of_Sicily",
 			"importance": 14,
+			"born": "1256",
+			"died": "1277-01-01",
 			"office": "Q21096118"
 		},
 		{
@@ -110,6 +128,8 @@
 			"name": "Roger II of Sicily",
 			"wiki": "Roger_II_of_Sicily",
 			"importance": 53,
+			"born": "1095-12-28",
+			"died": "1154-03-05",
 			"office": "Q21096118"
 		}
 	]

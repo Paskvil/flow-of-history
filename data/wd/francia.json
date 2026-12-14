@@ -61,6 +61,8 @@
 			"name": "Arbogast",
 			"wiki": "Arbogast_(magister_militum)",
 			"importance": 31,
+			"born": "340",
+			"died": "394-09-09",
 			"office": "Q22923081",
 			"from": "350",
 			"to": "394"
@@ -70,6 +72,8 @@
 			"name": "Mallobaudes",
 			"wiki": "Mallobaudes",
 			"importance": 18,
+			"born": "400~c",
+			"died": "400~c",
 			"office": "Q22923081",
 			"from": "378~d",
 			"to": "378~d"
@@ -79,6 +83,8 @@
 			"name": "Marcomer",
 			"wiki": "Marcomer",
 			"importance": 21,
+			"born": "400~c",
+			"died": "392",
 			"office": "Q22923081",
 			"from": "380~d",
 			"to": "400~d"
@@ -88,6 +94,8 @@
 			"name": "Merovech",
 			"wiki": "Merovech",
 			"importance": 53,
+			"born": "415",
+			"died": "457",
 			"office": "Q22923081",
 			"from": "450",
 			"to": "458"
@@ -97,6 +105,8 @@
 			"name": "Childeric I",
 			"wiki": "Childeric_I",
 			"importance": 55,
+			"born": "436",
+			"died": "481",
 			"office": "Q22923081",
 			"from": "458",
 			"to": "481"
@@ -106,6 +116,8 @@
 			"name": "Clovis I",
 			"wiki": "Clovis_I",
 			"importance": 91,
+			"born": "466",
+			"died": "511-11-29",
 			"office": "Q22923081",
 			"from": "481",
 			"to": "511-11-29"
@@ -115,6 +127,8 @@
 			"name": "Charibert II",
 			"wiki": "Charibert_II",
 			"importance": 38,
+			"born": "618",
+			"died": "632-04-08",
 			"office": "Q22923081",
 			"from": "629",
 			"to": "632"
@@ -124,6 +138,8 @@
 			"name": "Chilperic of Aquitaine",
 			"wiki": "Chilperic_of_Aquitaine",
 			"importance": 30,
+			"born": "626",
+			"died": "633",
 			"office": "Q22923081",
 			"from": "632",
 			"to": "633"
@@ -133,6 +149,8 @@
 			"name": "Childeric II",
 			"wiki": "Childeric_II",
 			"importance": 45,
+			"born": "655",
+			"died": "675",
 			"office": "Q22923081",
 			"from": "662",
 			"to": "673"
@@ -142,6 +160,8 @@
 			"name": "Childeric II",
 			"wiki": "Childeric_II",
 			"importance": 45,
+			"born": "655",
+			"died": "675",
 			"office": "Q22923081",
 			"from": "673",
 			"to": "675"
@@ -151,6 +171,8 @@
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
 			"importance": 46,
+			"born": "657~d",
+			"died": "691",
 			"office": "Q22923081",
 			"from": "673",
 			"to": "673"
@@ -160,6 +182,8 @@
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
 			"importance": 46,
+			"born": "657~d",
+			"died": "691",
 			"office": "Q22923081",
 			"from": "675",
 			"to": "679"
@@ -169,6 +193,8 @@
 			"name": "Dagobert II",
 			"wiki": "Dagobert_II",
 			"importance": 43,
+			"born": "652",
+			"died": "679-12-26",
 			"office": "Q22923081",
 			"from": "676",
 			"to": "679-12-26"
@@ -178,6 +204,8 @@
 			"name": "Theuderic III",
 			"wiki": "Theuderic_III",
 			"importance": 46,
+			"born": "657~d",
+			"died": "691",
 			"office": "Q22923081",
 			"from": "679",
 			"to": "691"
@@ -187,6 +215,8 @@
 			"name": "Clovis IV",
 			"wiki": "Clovis_IV",
 			"importance": 45,
+			"born": "677",
+			"died": "695",
 			"office": "Q22923081",
 			"from": "691",
 			"to": "695"
@@ -196,6 +226,8 @@
 			"name": "Childebert III",
 			"wiki": "Childebert_III",
 			"importance": 47,
+			"born": "678",
+			"died": "711-04-18",
 			"office": "Q22923081",
 			"from": "695",
 			"to": "711"
@@ -205,6 +237,8 @@
 			"name": "Dagobert III",
 			"wiki": "Dagobert_III",
 			"importance": 48,
+			"born": "698",
+			"died": "715",
 			"office": "Q22923081",
 			"from": "711",
 			"to": "715"
@@ -214,6 +248,8 @@
 			"name": "Chilperic II",
 			"wiki": "Chilperic_II",
 			"importance": 45,
+			"born": "670",
+			"died": "721-02-17",
 			"office": "Q22923081",
 			"from": "715",
 			"to": "719"
@@ -223,6 +259,8 @@
 			"name": "Chlothar IV",
 			"wiki": "Chlothar_IV",
 			"importance": 40,
+			"born": "685",
+			"died": "719",
 			"office": "Q22923081",
 			"from": "717",
 			"to": "719"
@@ -232,6 +270,8 @@
 			"name": "Chilperic II",
 			"wiki": "Chilperic_II",
 			"importance": 45,
+			"born": "670",
+			"died": "721-02-17",
 			"office": "Q22923081",
 			"from": "719",
 			"to": "721"
@@ -241,6 +281,8 @@
 			"name": "Theuderic IV",
 			"wiki": "Theuderic_IV",
 			"importance": 47,
+			"born": "712",
+			"died": "737-04",
 			"office": "Q22923081",
 			"from": "721",
 			"to": "737"
@@ -250,6 +292,8 @@
 			"name": "Childeric III",
 			"wiki": "Childeric_III",
 			"importance": 50,
+			"born": "714",
+			"died": "754",
 			"office": "Q22923081",
 			"from": "743",
 			"to": "751"
@@ -259,6 +303,8 @@
 			"name": "Pepin the Short",
 			"wiki": "Pepin_the_Short",
 			"importance": 83,
+			"born": "714",
+			"died": "768-09-28",
 			"office": "Q22923081",
 			"from": "751-11",
 			"to": "768-09-28"
@@ -268,6 +314,8 @@
 			"name": "Carloman I",
 			"wiki": "Carloman_I",
 			"importance": 54,
+			"born": "751",
+			"died": "771-12-04",
 			"office": "Q22923081",
 			"from": "768-10-13",
 			"to": "771-12-08"
@@ -277,6 +325,8 @@
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
 			"importance": 191,
+			"born": "742-04-06",
+			"died": "814-02-01",
 			"office": "Q22923081",
 			"from": "768-10-13",
 			"to": "814-02-01"
@@ -286,6 +336,8 @@
 			"name": "Louis the Pious",
 			"wiki": "Louis_the_Pious",
 			"importance": 86,
+			"born": "778-09",
+			"died": "840-06-28",
 			"office": "Q22923081",
 			"from": "814-02-01",
 			"to": "840-06-24"
@@ -295,6 +347,8 @@
 			"name": "Lothair II of Lotharingia",
 			"wiki": "Lothair_II",
 			"importance": 43,
+			"born": "827",
+			"died": "869-08-12",
 			"office": "Q22923081",
 			"from": "855",
 			"to": "869"
@@ -304,6 +358,8 @@
 			"name": "Hugh Capet of France",
 			"wiki": "Hugh_Capet",
 			"importance": 80,
+			"born": "940",
+			"died": "996-10-29",
 			"office": "Q22923081",
 			"from": "987-06-08",
 			"to": "996-10-29"
@@ -313,6 +369,8 @@
 			"name": "Robert II of France",
 			"wiki": "Robert_II_of_France",
 			"importance": 63,
+			"born": "972-04-01",
+			"died": "1031-07-26",
 			"office": "Q22923081",
 			"from": "996-10-29",
 			"to": "1031-07-26"
@@ -322,6 +380,8 @@
 			"name": "Henry I of France",
 			"wiki": "Henry_I_of_France",
 			"importance": 65,
+			"born": "1008-05-04",
+			"died": "1060-08-04",
 			"office": "Q22923081",
 			"from": "1031-07-16",
 			"to": "1060-08-10"
@@ -331,6 +391,8 @@
 			"name": "Philip I of France",
 			"wiki": "Philip_I_of_France",
 			"importance": 64,
+			"born": "1052-05-29",
+			"died": "1108-08-05",
 			"office": "Q22923081",
 			"from": "1060-08-10",
 			"to": "1108-08-05"
@@ -340,6 +402,8 @@
 			"name": "Louis VI of France",
 			"wiki": "Louis_VI_of_France",
 			"importance": 65,
+			"born": "1081-12-07",
+			"died": "1137-08-08",
 			"office": "Q22923081",
 			"from": "1108-08-06",
 			"to": "1137-08-08"
@@ -349,6 +413,8 @@
 			"name": "Philip of France",
 			"wiki": "Philip_of_France_(1116–1131)",
 			"importance": 20,
+			"born": "1116-09-05",
+			"died": "1131-10-20",
 			"office": "Q22923081",
 			"from": "1129-04-21",
 			"to": "1131-10-20"
@@ -358,6 +424,8 @@
 			"name": "Louis VII of France",
 			"wiki": "Louis_VII_of_France",
 			"importance": 76,
+			"born": "1120",
+			"died": "1180-09-25",
 			"office": "Q22923081",
 			"from": "1137-08-08",
 			"to": "1180-09-25"
@@ -367,6 +435,8 @@
 			"name": "Ascaric",
 			"wiki": "Ascaricus_and_Merogaisus",
 			"importance": 9,
+			"born": "300~c",
+			"died": "306",
 			"office": "Q22923081"
 		},
 		{
@@ -374,6 +444,8 @@
 			"name": "Balthild",
 			"wiki": "Balthild_of_Chelles",
 			"importance": 22,
+			"born": "626",
+			"died": "680-01-30",
 			"office": "Q22923081"
 		},
 		{
@@ -381,6 +453,8 @@
 			"name": "Chararic",
 			"wiki": "Chararic_(Frankish_king)",
 			"importance": 11,
+			"born": "500~c",
+			"died": "509",
 			"office": "Q22923081"
 		},
 		{
@@ -388,6 +462,8 @@
 			"name": "Charibert I",
 			"wiki": "Charibert_I",
 			"importance": 50,
+			"born": "520",
+			"died": "567",
 			"office": "Q22923081"
 		},
 		{
@@ -395,6 +471,8 @@
 			"name": "Charles of Provence",
 			"wiki": "Charles_of_Provence",
 			"importance": 31,
+			"born": "845",
+			"died": "863-01-29",
 			"office": "Q22923081"
 		},
 		{
@@ -402,6 +480,8 @@
 			"name": "Charles the Child",
 			"wiki": "Charles_the_Child",
 			"importance": 28,
+			"born": "847",
+			"died": "866-10-03",
 			"office": "Q22923081"
 		},
 		{
@@ -409,6 +489,8 @@
 			"name": "Charles the Younger",
 			"wiki": "Charles_the_Younger",
 			"importance": 30,
+			"born": "772",
+			"died": "811-12-08",
 			"office": "Q22923081"
 		},
 		{
@@ -416,6 +498,8 @@
 			"name": "Childebert I",
 			"wiki": "Childebert_I",
 			"importance": 53,
+			"born": "497",
+			"died": "558-12-13",
 			"office": "Q22923081"
 		},
 		{
@@ -423,6 +507,8 @@
 			"name": "Childebert II",
 			"wiki": "Childebert_II",
 			"importance": 46,
+			"born": "570-04-08",
+			"died": "596-03",
 			"office": "Q22923081"
 		},
 		{
@@ -430,6 +516,8 @@
 			"name": "Childebert the Adopted",
 			"wiki": "Childebert_the_Adopted",
 			"importance": 37,
+			"born": "650",
+			"died": "662",
 			"office": "Q22923081"
 		},
 		{
@@ -437,6 +525,8 @@
 			"name": "Chilperic I",
 			"wiki": "Chilperic_I",
 			"importance": 51,
+			"born": "539",
+			"died": "584-09-29",
 			"office": "Q22923081"
 		},
 		{
@@ -444,6 +534,8 @@
 			"name": "Chlodio",
 			"wiki": "Chlodio",
 			"importance": 44,
+			"born": "393",
+			"died": "448",
 			"office": "Q22923081"
 		},
 		{
@@ -451,6 +543,8 @@
 			"name": "Chlodoric the Parricide",
 			"wiki": "Chlodoric_the_Parricide",
 			"importance": 15,
+			"born": "485",
+			"died": "508",
 			"office": "Q22923081"
 		},
 		{
@@ -458,6 +552,8 @@
 			"name": "Chlothar II",
 			"wiki": "Chlothar_II",
 			"importance": 56,
+			"born": "584",
+			"died": "629-10-21",
 			"office": "Q22923081"
 		},
 		{
@@ -465,6 +561,8 @@
 			"name": "Chlothar III",
 			"wiki": "Chlothar_III",
 			"importance": 46,
+			"born": "650",
+			"died": "673",
 			"office": "Q22923081"
 		},
 		{
@@ -478,6 +576,8 @@
 			"name": "Clothar I",
 			"wiki": "Chlothar_I",
 			"importance": 65,
+			"born": "498",
+			"died": "561-12-01",
 			"office": "Q22923081"
 		},
 		{
@@ -485,6 +585,8 @@
 			"name": "Clotilde",
 			"wiki": "Clotilde",
 			"importance": 42,
+			"born": "474",
+			"died": "545-06-03",
 			"office": "Q22923081"
 		},
 		{
@@ -492,6 +594,8 @@
 			"name": "Clovis II",
 			"wiki": "Clovis_II",
 			"importance": 46,
+			"born": "635",
+			"died": "657-10-31",
 			"office": "Q22923081"
 		},
 		{
@@ -499,6 +603,8 @@
 			"name": "Clovis III",
 			"wiki": "Clovis_III",
 			"importance": 37,
+			"born": "670",
+			"died": "676",
 			"office": "Q22923081"
 		},
 		{
@@ -506,6 +612,8 @@
 			"name": "Dagobert I",
 			"wiki": "Dagobert_I",
 			"importance": 52,
+			"born": "611",
+			"died": "639-01-19",
 			"office": "Q22923081"
 		},
 		{
@@ -513,6 +621,8 @@
 			"name": "Fredegund",
 			"wiki": "Fredegund",
 			"importance": 35,
+			"born": "545",
+			"died": "597-12-10",
 			"office": "Q22923081"
 		},
 		{
@@ -520,6 +630,8 @@
 			"name": "Genobaud",
 			"wiki": "Genobaud_(4th_century)",
 			"importance": 12,
+			"born": "400~c",
+			"died": "388",
 			"office": "Q22923081"
 		},
 		{
@@ -527,6 +639,8 @@
 			"name": "Gundoald",
 			"wiki": "Gundoald",
 			"importance": 14,
+			"born": "600~c",
+			"died": "585-03",
 			"office": "Q22923081"
 		},
 		{
@@ -534,6 +648,8 @@
 			"name": "Guntram",
 			"wiki": "Guntram",
 			"importance": 46,
+			"born": "532",
+			"died": "592-03-30",
 			"office": "Q22923081"
 		},
 		{
@@ -541,6 +657,8 @@
 			"name": "Hildegard of Vinzgouw",
 			"wiki": "Hildegard_(queen)",
 			"importance": 32,
+			"born": "758",
+			"died": "783-05-04",
 			"office": "Q22923081"
 		},
 		{
@@ -548,6 +666,8 @@
 			"name": "Hugh Magnus",
 			"wiki": "Hugh_of_France_(son_of_Robert_II)",
 			"importance": 23,
+			"born": "1007",
+			"died": "1025-09-23",
 			"office": "Q22923081"
 		},
 		{
@@ -555,6 +675,7 @@
 			"name": "Lothair II of Italy",
 			"wiki": "Lothair_II_of_Italy",
 			"importance": 30,
+			"died": "950-11-27",
 			"office": "Q22923081"
 		},
 		{
@@ -562,6 +683,8 @@
 			"name": "Louis II of Italy",
 			"wiki": "Louis_II_of_Italy",
 			"importance": 58,
+			"born": "825-11-05",
+			"died": "875-08-16",
 			"office": "Q22923081"
 		},
 		{
@@ -569,12 +692,15 @@
 			"name": "Merogais",
 			"wiki": "Merogais",
 			"importance": 9,
+			"born": "300~c",
+			"died": "306",
 			"office": "Q22923081"
 		},
 		{
 			"wd": "Q3337613",
 			"name": "Nebigast",
 			"importance": 5,
+			"born": "350~c",
 			"office": "Q22923081"
 		},
 		{
@@ -582,6 +708,8 @@
 			"name": "Pepin I of Aquitaine",
 			"wiki": "Pepin_I_of_Aquitaine",
 			"importance": 36,
+			"born": "797",
+			"died": "838-12-17",
 			"office": "Q22923081"
 		},
 		{
@@ -589,6 +717,7 @@
 			"name": "Pepin II of Aquitaine",
 			"wiki": "Pepin_II_of_Aquitaine",
 			"importance": 29,
+			"born": "823",
 			"office": "Q22923081"
 		},
 		{
@@ -596,6 +725,8 @@
 			"name": "Pepin the Hunchback",
 			"wiki": "Pepin_the_Hunchback",
 			"importance": 33,
+			"born": "770",
+			"died": "813",
 			"office": "Q22923081"
 		},
 		{
@@ -603,6 +734,8 @@
 			"name": "Pharamond",
 			"wiki": "Pharamond",
 			"importance": 34,
+			"born": "370",
+			"died": "430",
 			"office": "Q22923081"
 		},
 		{
@@ -610,6 +743,8 @@
 			"name": "Ragnachar",
 			"wiki": "Ragnachar",
 			"importance": 15,
+			"born": "500~c",
+			"died": "509",
 			"office": "Q22923081"
 		},
 		{
@@ -617,6 +752,8 @@
 			"name": "Sigebert I",
 			"wiki": "Sigebert_I",
 			"importance": 43,
+			"born": "535",
+			"died": "575",
 			"office": "Q22923081"
 		},
 		{
@@ -624,6 +761,8 @@
 			"name": "Sigebert II",
 			"wiki": "Sigebert_II",
 			"importance": 41,
+			"born": "602",
+			"died": "613-10-13",
 			"office": "Q22923081"
 		},
 		{
@@ -631,6 +770,8 @@
 			"name": "Sigebert III",
 			"wiki": "Sigebert_III",
 			"importance": 42,
+			"born": "630",
+			"died": "656-02-04",
 			"office": "Q22923081"
 		},
 		{
@@ -638,6 +779,8 @@
 			"name": "Sigebert IV de Franks",
 			"wiki": "Sigebert_IV",
 			"importance": 6,
+			"born": "671",
+			"died": "679",
 			"office": "Q22923081"
 		},
 		{
@@ -645,6 +788,8 @@
 			"name": "Sunno",
 			"wiki": "Sunno",
 			"importance": 13,
+			"born": "400~c",
+			"died": "400~c",
 			"office": "Q22923081"
 		},
 		{
@@ -652,6 +797,8 @@
 			"name": "Theudebald",
 			"wiki": "Theudebald",
 			"importance": 39,
+			"born": "534",
+			"died": "555",
 			"office": "Q22923081"
 		},
 		{
@@ -659,6 +806,8 @@
 			"name": "Theudebert I",
 			"wiki": "Theudebert_I",
 			"importance": 44,
+			"born": "500",
+			"died": "548",
 			"office": "Q22923081"
 		},
 		{
@@ -666,6 +815,8 @@
 			"name": "Theudebert II",
 			"wiki": "Theudebert_II",
 			"importance": 42,
+			"born": "585",
+			"died": "612",
 			"office": "Q22923081"
 		},
 		{
@@ -673,6 +824,7 @@
 			"name": "Theudemeres",
 			"wiki": "Theodemer_(Frankish_king)",
 			"importance": 16,
+			"born": "400~m",
 			"office": "Q22923081"
 		},
 		{
@@ -680,6 +832,8 @@
 			"name": "Theuderic I",
 			"wiki": "Theuderic_I",
 			"importance": 47,
+			"born": "485",
+			"died": "534",
 			"office": "Q22923081"
 		},
 		{
@@ -687,6 +841,8 @@
 			"name": "Waldrada",
 			"wiki": "Waldrada_(Lombard)",
 			"importance": 18,
+			"born": "530",
+			"died": "570",
 			"office": "Q22923081"
 		},
 		{
@@ -694,6 +850,8 @@
 			"name": "Zwentibold",
 			"wiki": "Zwentibold",
 			"importance": 29,
+			"born": "870",
+			"died": "900-08-18",
 			"office": "Q22923081"
 		}
 	]

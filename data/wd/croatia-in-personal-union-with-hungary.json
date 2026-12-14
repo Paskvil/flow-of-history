@@ -33,6 +33,7 @@
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
 			"importance": 32,
+			"died": "1089-04-20",
 			"office": "Q130407442"
 		},
 		{
@@ -40,6 +41,8 @@
 			"name": "Petar Snačić",
 			"wiki": "Petar_Snačić",
 			"importance": 19,
+			"born": "1100~c",
+			"died": "1097",
 			"office": "Q130407442"
 		},
 		{
@@ -47,6 +50,7 @@
 			"name": "Peter Krešimir IV of Croatia",
 			"wiki": "Peter_Krešimir_IV",
 			"importance": 29,
+			"died": "1074",
 			"office": "Q130407442"
 		},
 		{
@@ -54,6 +58,7 @@
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
 			"importance": 19,
+			"died": "1091",
 			"office": "Q130407442"
 		}
 	]

@@ -55,6 +55,8 @@
 			"name": "Wilhelm Pieck",
 			"wiki": "Wilhelm_Pieck",
 			"importance": 57,
+			"born": "1876-01-03",
+			"died": "1960-09-07",
 			"office": "Q2114953",
 			"from": "1949-10-11",
 			"to": "1960-09-07"
@@ -64,6 +66,8 @@
 			"name": "Walter Ulbricht",
 			"wiki": "Walter_Ulbricht",
 			"importance": 76,
+			"born": "1893-06-30",
+			"died": "1973-08-01",
 			"office": "Q889294",
 			"from": "1960-09-12",
 			"to": "1973-08-01"
@@ -73,6 +77,8 @@
 			"name": "Friedrich Ebert Jr.",
 			"wiki": "Friedrich_Ebert_Jr.",
 			"importance": 28,
+			"born": "1894-09-12",
+			"died": "1979-12-04",
 			"office": "Q889294",
 			"from": "1973-08-01",
 			"to": "1973-10-03"
@@ -82,6 +88,8 @@
 			"name": "Willi Stoph",
 			"wiki": "Willi_Stoph",
 			"importance": 44,
+			"born": "1914-07-09",
+			"died": "1999-04-13",
 			"office": "Q889294",
 			"from": "1973-10-03",
 			"to": "1976-10-26"
@@ -91,6 +99,8 @@
 			"name": "Erich Honecker",
 			"wiki": "Erich_Honecker",
 			"importance": 97,
+			"born": "1912-08-25",
+			"died": "1994-05-29",
 			"office": "Q889294",
 			"from": "1976-10-29",
 			"to": "1989-10-24"
@@ -100,6 +110,7 @@
 			"name": "Egon Krenz",
 			"wiki": "Egon_Krenz",
 			"importance": 56,
+			"born": "1937-03-19",
 			"office": "Q889294",
 			"from": "1989-10-17",
 			"to": "1989-12-06"
@@ -109,6 +120,8 @@
 			"name": "Manfred Gerlach",
 			"wiki": "Manfred_Gerlach",
 			"importance": 36,
+			"born": "1928-05-08",
+			"died": "2011-10-17",
 			"office": "Q889294",
 			"from": "1989-12-06",
 			"to": "1990-04-05"

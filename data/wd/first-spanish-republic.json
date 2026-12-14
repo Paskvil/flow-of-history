@@ -41,6 +41,8 @@
 			"name": "Estanislao Figueras",
 			"wiki": "Estanislao_Figueras",
 			"importance": 28,
+			"born": "1819-11-13",
+			"died": "1882-11-11",
 			"office": "Q58330145",
 			"from": "1873-02-12",
 			"to": "1873-06-11"
@@ -50,6 +52,8 @@
 			"name": "Francisco Pi y Margall",
 			"wiki": "Francesc_Pi_i_Margall",
 			"importance": 35,
+			"born": "1824-04-29",
+			"died": "1901-11-29",
 			"office": "Q58330145",
 			"from": "1873-06-11",
 			"to": "1873-07-18"
@@ -59,6 +63,8 @@
 			"name": "Nicolás Salmerón",
 			"wiki": "Nicolás_Salmerón",
 			"importance": 26,
+			"born": "1838-04-10",
+			"died": "1908-09-20",
 			"office": "Q58330145",
 			"from": "1873-07-18",
 			"to": "1873-09-07"
@@ -68,6 +74,8 @@
 			"name": "Emilio Castelar",
 			"wiki": "Emilio_Castelar",
 			"importance": 36,
+			"born": "1832-09-07",
+			"died": "1899-05-25",
 			"office": "Q58330145",
 			"from": "1873-09-07",
 			"to": "1874-01-03"
@@ -77,6 +85,8 @@
 			"name": "Francisco Serrano, 1st Duke of la Torre",
 			"wiki": "Francisco_Serrano,_1st_Duke_of_la_Torre",
 			"importance": 26,
+			"born": "1810-12-17",
+			"died": "1885-11-26",
 			"office": "Q58330145",
 			"from": "1874-01-03",
 			"to": "1874-12-30"

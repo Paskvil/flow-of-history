@@ -23,6 +23,8 @@
 			"name": "Pier Luigi Farnese",
 			"wiki": "Pier_Luigi_Farnese",
 			"importance": 33,
+			"born": "1503-11-29",
+			"died": "1547-09-20",
 			"office": "Q15876288",
 			"from": "1537-03-24",
 			"to": "1545-10-03"
@@ -32,6 +34,8 @@
 			"name": "Ottavio Farnese",
 			"wiki": "Ottavio_Farnese,_Duke_of_Parma",
 			"importance": 29,
+			"born": "1524-10-19",
+			"died": "1586-09-18",
 			"office": "Q15876288",
 			"from": "1545-10-03",
 			"to": "1547-09-20"
@@ -41,6 +45,8 @@
 			"name": "Orazio Farnese, Duke of Castro",
 			"wiki": "Orazio_Farnese,_Duke_of_Castro",
 			"importance": 14,
+			"born": "1532-02",
+			"died": "1553-07-29",
 			"office": "Q15876288",
 			"from": "1547-09-20",
 			"to": "1553-07-28"
@@ -50,6 +56,8 @@
 			"name": "Ottavio Farnese",
 			"wiki": "Ottavio_Farnese,_Duke_of_Parma",
 			"importance": 29,
+			"born": "1524-10-19",
+			"died": "1586-09-18",
 			"office": "Q15876288",
 			"from": "1553-07-28",
 			"to": "1586-09-18"

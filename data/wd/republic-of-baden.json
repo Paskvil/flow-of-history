@@ -42,6 +42,8 @@
 			"name": "Adolf Hitler",
 			"wiki": "Adolf_Hitler",
 			"importance": 329,
+			"born": "1889-04-20",
+			"died": "1945-04-30",
 			"office": "Q646040",
 			"from": "1933-01-30",
 			"to": "1945-04-30"
@@ -51,6 +53,8 @@
 			"name": "Hermann Göring",
 			"wiki": "Hermann_Göring",
 			"importance": 111,
+			"born": "1893-01-12",
+			"died": "1946-10-15",
 			"office": "Q646040",
 			"from": "1933-04-25",
 			"to": "1945-04-23"
@@ -60,6 +64,8 @@
 			"name": "Robert Heinrich Wagner",
 			"wiki": "Robert_Heinrich_Wagner",
 			"importance": 19,
+			"born": "1895-10-13",
+			"died": "1946-08-14",
 			"office": "Q646040",
 			"from": "1933-05-05",
 			"to": "1945-05-08"
@@ -69,6 +75,8 @@
 			"name": "Franz Ritter von Epp",
 			"wiki": "Franz_Ritter_von_Epp",
 			"importance": 28,
+			"born": "1868-10-16",
+			"died": "1947-01-31",
 			"office": "Q646040",
 			"from": "1933",
 			"to": "1945"
@@ -78,6 +86,8 @@
 			"name": "Baldur von Schirach",
 			"wiki": "Baldur_von_Schirach",
 			"importance": 54,
+			"born": "1907-05-09",
+			"died": "1974-08-08",
 			"office": "Q646040"
 		}
 	]

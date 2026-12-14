@@ -29,6 +29,7 @@
 			"name": "Mátyás Szűrös",
 			"wiki": "Mátyás_Szűrös",
 			"importance": 32,
+			"born": "1933-09-11",
 			"office": "Q520765",
 			"from": "1989-10-23",
 			"to": "1990-05-01"
@@ -38,6 +39,8 @@
 			"name": "Árpád Göncz",
 			"wiki": "Árpád_Göncz",
 			"importance": 49,
+			"born": "1922-02-10",
+			"died": "2015-10-06",
 			"office": "Q520765",
 			"from": "1990-05-02",
 			"to": "1990-08-02"
@@ -47,6 +50,8 @@
 			"name": "Árpád Göncz",
 			"wiki": "Árpád_Göncz",
 			"importance": 49,
+			"born": "1922-02-10",
+			"died": "2015-10-06",
 			"office": "Q520765",
 			"from": "1990-08-03",
 			"to": "1995-08-02"
@@ -56,6 +61,8 @@
 			"name": "Árpád Göncz",
 			"wiki": "Árpád_Göncz",
 			"importance": 49,
+			"born": "1922-02-10",
+			"died": "2015-10-06",
 			"office": "Q520765",
 			"from": "1995-08-03",
 			"to": "2000-08-03"
@@ -65,6 +72,8 @@
 			"name": "Ferenc Mádl",
 			"wiki": "Ferenc_Mádl",
 			"importance": 49,
+			"born": "1931-01-29",
+			"died": "2011-05-29",
 			"office": "Q520765",
 			"from": "2000-08-04",
 			"to": "2005-08-04"
@@ -74,6 +83,8 @@
 			"name": "László Sólyom",
 			"wiki": "László_Sólyom",
 			"importance": 60,
+			"born": "1942-01-03",
+			"died": "2023-10-08",
 			"office": "Q520765",
 			"from": "2005-08-05",
 			"to": "2010-08-05"
@@ -83,6 +94,7 @@
 			"name": "Pál Schmitt",
 			"wiki": "Pál_Schmitt",
 			"importance": 57,
+			"born": "1942-05-13",
 			"office": "Q520765",
 			"from": "2010-08-06",
 			"to": "2012-04-02"
@@ -92,6 +104,7 @@
 			"name": "László Kövér",
 			"wiki": "László_Kövér",
 			"importance": 42,
+			"born": "1959-12-29",
 			"office": "Q520765",
 			"from": "2012-04-02",
 			"to": "2012-05-09"
@@ -101,6 +114,7 @@
 			"name": "János Áder",
 			"wiki": "János_Áder",
 			"importance": 78,
+			"born": "1959-05-09",
 			"office": "Q520765",
 			"from": "2012-05-10",
 			"to": "2017-05-09"
@@ -110,6 +124,7 @@
 			"name": "János Áder",
 			"wiki": "János_Áder",
 			"importance": 78,
+			"born": "1959-05-09",
 			"office": "Q520765",
 			"from": "2017-05-10",
 			"to": "2022-05-09"
@@ -119,6 +134,7 @@
 			"name": "Katalin Novák",
 			"wiki": "Katalin_Novák",
 			"importance": 72,
+			"born": "1977-09-06",
 			"office": "Q520765",
 			"from": "2022-05-10",
 			"to": "2024-02-26"
@@ -128,6 +144,7 @@
 			"name": "László Kövér",
 			"wiki": "László_Kövér",
 			"importance": 42,
+			"born": "1959-12-29",
 			"office": "Q520765",
 			"from": "2024-02-26",
 			"to": "2024-03-04"
@@ -137,6 +154,7 @@
 			"name": "Tamás Sulyok",
 			"wiki": "Tamás_Sulyok",
 			"importance": 53,
+			"born": "1956-03-24",
 			"office": "Q520765",
 			"from": "2024-03-05",
 			"to": "2026-07-19"
@@ -146,6 +164,7 @@
 			"name": "Ágnes Forsthoffer",
 			"wiki": "Ágnes_Forsthoffer",
 			"importance": 26,
+			"born": "1980-03-24",
 			"office": "Q520765",
 			"from": "2026-07-20",
 			"to": "2026-08-18"
@@ -155,6 +174,7 @@
 			"name": "András Baka",
 			"wiki": "András_Baka",
 			"importance": 39,
+			"born": "1952-12-11",
 			"office": "Q520765",
 			"from": "2026-08-19"
 		}

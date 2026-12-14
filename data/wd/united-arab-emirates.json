@@ -29,6 +29,8 @@
 			"name": "Zayed bin Sultan Al Nahyan",
 			"wiki": "Zayed_bin_Sultan_Al_Nahyan",
 			"importance": 58,
+			"born": "1918-05-06",
+			"died": "2004-11-02",
 			"office": "Q955006",
 			"from": "1971-12-02",
 			"to": "2004-11-02"
@@ -38,6 +40,8 @@
 			"name": "Maktoum bin Rashid Al Maktoum",
 			"wiki": "Maktoum_bin_Rashid_Al_Maktoum",
 			"importance": 37,
+			"born": "1943-08-15",
+			"died": "2006-01-04",
 			"office": "Q955006",
 			"from": "2004-11-02",
 			"to": "2004-11-03"
@@ -47,6 +51,8 @@
 			"name": "Khalifa bin Zayed Al Nahyan",
 			"wiki": "Khalifa_bin_Zayed_Al_Nahyan",
 			"importance": 80,
+			"born": "1948-09-07",
+			"died": "2022-05-13",
 			"office": "Q955006",
 			"from": "2004-11-03",
 			"to": "2022-05-13"
@@ -56,6 +62,7 @@
 			"name": "Mohammed bin Rashid Al Maktoum",
 			"wiki": "Mohammed_bin_Rashid_Al_Maktoum",
 			"importance": 73,
+			"born": "1949-02-11",
 			"office": "Q955006",
 			"from": "2022-05-13",
 			"to": "2022-05-14"
@@ -65,6 +72,7 @@
 			"name": "Mohammed Bin Zayed Al Nahyan",
 			"wiki": "Mohamed_bin_Zayed_Al_Nahyan",
 			"importance": 62,
+			"born": "1961-03-11",
 			"office": "Q955006",
 			"from": "2022-05-14"
 		}

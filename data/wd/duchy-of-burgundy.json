@@ -23,6 +23,8 @@
 			"name": "Maximilian I",
 			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
 			"importance": 81,
+			"born": "1459-03-31",
+			"died": "1519-01-22",
 			"office": "Q16145107",
 			"from": "1477",
 			"to": "1519-01-22"
@@ -32,6 +34,8 @@
 			"name": "Philip the Bold",
 			"wiki": "Philip_the_Bold",
 			"importance": 48,
+			"born": "1342-01-25",
+			"died": "1404-05-06",
 			"office": "Q16145107"
 		}
 	]

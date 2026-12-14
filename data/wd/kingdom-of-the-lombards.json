@@ -29,6 +29,8 @@
 			"name": "Alboin",
 			"wiki": "Alboin",
 			"importance": 40,
+			"born": "526",
+			"died": "572-06-28",
 			"office": "Q22997793",
 			"from": "560~d",
 			"to": "572"
@@ -38,6 +40,7 @@
 			"name": "Cleph",
 			"wiki": "Cleph",
 			"importance": 34,
+			"died": "574",
 			"office": "Q22997793",
 			"from": "572",
 			"to": "574"
@@ -47,6 +50,8 @@
 			"name": "Authari",
 			"wiki": "Authari",
 			"importance": 34,
+			"born": "550",
+			"died": "590-09-05",
 			"office": "Q22997793",
 			"from": "584",
 			"to": "590-09-07"
@@ -56,6 +61,8 @@
 			"name": "Agilulf",
 			"wiki": "Agilulf",
 			"importance": 32,
+			"born": "555",
+			"died": "616",
 			"office": "Q22997793",
 			"from": "591-05-03",
 			"to": "616-05-04"
@@ -65,6 +72,8 @@
 			"name": "Ansprand",
 			"wiki": "Ansprand",
 			"importance": 30,
+			"born": "657",
+			"died": "712-06-17",
 			"office": "Q22997793",
 			"from": "712-03",
 			"to": "712-07"
@@ -74,6 +83,8 @@
 			"name": "Liutprand, King of the Lombards",
 			"wiki": "Liutprand,_King_of_the_Lombards",
 			"importance": 40,
+			"born": "680~d",
+			"died": "744-01",
 			"office": "Q22997793",
 			"from": "712",
 			"to": "744"
@@ -83,6 +94,8 @@
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
 			"importance": 191,
+			"born": "742-04-06",
+			"died": "814-02-01",
 			"office": "Q22997793",
 			"to": "814-02-01"
 		},
@@ -90,6 +103,7 @@
 			"wd": "Q3981402",
 			"name": "Tassia",
 			"importance": 2,
+			"born": "750~c",
 			"office": "Q22997793"
 		}
 	]

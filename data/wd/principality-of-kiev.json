@@ -23,6 +23,8 @@
 			"name": "Oleg the Wise",
 			"wiki": "Oleg_the_Wise",
 			"importance": 64,
+			"born": "845",
+			"died": "912",
 			"office": "Q26943762",
 			"from": "882",
 			"to": "912"
@@ -32,6 +34,8 @@
 			"name": "Igor of Kiev",
 			"wiki": "Igor_of_Kiev",
 			"importance": 58,
+			"born": "878",
+			"died": "945",
 			"office": "Q26943762",
 			"from": "912",
 			"to": "945"
@@ -41,6 +45,8 @@
 			"name": "Sviatoslav I of Kiev",
 			"wiki": "Sviatoslav_I",
 			"importance": 75,
+			"born": "942",
+			"died": "972",
 			"office": "Q26943762",
 			"from": "945",
 			"to": "972"
@@ -50,6 +56,7 @@
 			"name": "Yaropolk I of Kyiv",
 			"wiki": "Yaropolk_I_of_Kiev",
 			"importance": 39,
+			"died": "978-06-16",
 			"office": "Q26943762",
 			"from": "972",
 			"to": "978"
@@ -59,6 +66,8 @@
 			"name": "Vladimir the Great",
 			"wiki": "Vladimir_the_Great",
 			"importance": 82,
+			"born": "956",
+			"died": "1015-07-21",
 			"office": "Q26943762",
 			"from": "980-06-16",
 			"to": "1015-07-21"
@@ -68,6 +77,8 @@
 			"name": "Sviatopolk I of Kiev",
 			"wiki": "Sviatopolk_I_of_Kiev",
 			"importance": 37,
+			"born": "979",
+			"died": "1019-07-30",
 			"office": "Q26943762",
 			"from": "1015",
 			"to": "1016"
@@ -77,6 +88,8 @@
 			"name": "Yaroslav the Wise",
 			"wiki": "Yaroslav_the_Wise",
 			"importance": 67,
+			"born": "978",
+			"died": "1054-02-26",
 			"office": "Q26943762",
 			"from": "1016",
 			"to": "1018"
@@ -86,6 +99,8 @@
 			"name": "Sviatopolk I of Kiev",
 			"wiki": "Sviatopolk_I_of_Kiev",
 			"importance": 37,
+			"born": "979",
+			"died": "1019-07-30",
 			"office": "Q26943762",
 			"from": "1018",
 			"to": "1019"
@@ -95,6 +110,8 @@
 			"name": "Yaroslav the Wise",
 			"wiki": "Yaroslav_the_Wise",
 			"importance": 67,
+			"born": "978",
+			"died": "1054-02-26",
 			"office": "Q26943762",
 			"from": "1019",
 			"to": "1054-02-26"
@@ -104,6 +121,8 @@
 			"name": "Iziaslav I of Kiev",
 			"wiki": "Iziaslav_I_of_Kiev",
 			"importance": 37,
+			"born": "1024",
+			"died": "1078-10-09",
 			"office": "Q26943762",
 			"from": "1054-02-26",
 			"to": "1068"
@@ -113,6 +132,8 @@
 			"name": "Iziaslav I of Kiev",
 			"wiki": "Iziaslav_I_of_Kiev",
 			"importance": 37,
+			"born": "1024",
+			"died": "1078-10-09",
 			"office": "Q26943762",
 			"from": "1069",
 			"to": "1073"
@@ -122,6 +143,8 @@
 			"name": "Vsevolod I of Kiev",
 			"wiki": "Vsevolod_I_of_Kiev",
 			"importance": 38,
+			"born": "1030",
+			"died": "1093-04-10",
 			"office": "Q26943762",
 			"from": "1076",
 			"to": "1077"
@@ -131,6 +154,8 @@
 			"name": "Iziaslav I of Kiev",
 			"wiki": "Iziaslav_I_of_Kiev",
 			"importance": 37,
+			"born": "1024",
+			"died": "1078-10-09",
 			"office": "Q26943762",
 			"from": "1077",
 			"to": "1078-10-09"
@@ -140,6 +165,8 @@
 			"name": "Vsevolod I of Kiev",
 			"wiki": "Vsevolod_I_of_Kiev",
 			"importance": 38,
+			"born": "1030",
+			"died": "1093-04-10",
 			"office": "Q26943762",
 			"from": "1078",
 			"to": "1093"
@@ -149,6 +176,8 @@
 			"name": "Sviatopolk II of Kiev",
 			"wiki": "Sviatopolk_II_of_Kiev",
 			"importance": 35,
+			"born": "1050-11-14",
+			"died": "1113-04-23",
 			"office": "Q26943762",
 			"from": "1093",
 			"to": "1113"
@@ -158,6 +187,8 @@
 			"name": "Mstislav I of Kiev",
 			"wiki": "Mstislav_I_of_Kiev",
 			"importance": 39,
+			"born": "1076-02",
+			"died": "1132-04-21",
 			"office": "Q26943762",
 			"from": "1125",
 			"to": "1132"
@@ -167,6 +198,8 @@
 			"name": "Yaropolk II of Kiev",
 			"wiki": "Yaropolk_II_of_Kiev",
 			"importance": 28,
+			"born": "1082",
+			"died": "1139-02-25",
 			"office": "Q26943762",
 			"from": "1132",
 			"to": "1139"
@@ -176,6 +209,8 @@
 			"name": "Igor II of Kiev",
 			"wiki": "Igor_II_of_Kiev",
 			"importance": 26,
+			"born": "1096",
+			"died": "1147",
 			"office": "Q26943762",
 			"from": "1146",
 			"to": "1146"
@@ -185,6 +220,8 @@
 			"name": "Vladimir III Mstislavich",
 			"wiki": "Vladimir_III_of_Kiev",
 			"importance": 17,
+			"born": "1132",
+			"died": "1171-06-06",
 			"office": "Q26943762",
 			"from": "1171",
 			"to": "1171-06-06"
@@ -194,6 +231,8 @@
 			"name": "Vsevolod III the Big Nest",
 			"wiki": "Vsevolod_the_Big_Nest",
 			"importance": 37,
+			"born": "1154-10-29",
+			"died": "1212-04-12",
 			"office": "Q26943762",
 			"from": "1173-02",
 			"to": "1173-03-31"
@@ -203,6 +242,8 @@
 			"name": "Sviatoslav III of Kiev",
 			"wiki": "Sviatoslav_III_of_Kiev",
 			"importance": 19,
+			"born": "1123",
+			"died": "1194-08-03",
 			"office": "Q26943762",
 			"from": "1173",
 			"to": "1173"
@@ -212,6 +253,8 @@
 			"name": "Sviatoslav III of Kiev",
 			"wiki": "Sviatoslav_III_of_Kiev",
 			"importance": 19,
+			"born": "1123",
+			"died": "1194-08-03",
 			"office": "Q26943762",
 			"from": "1176",
 			"to": "1181"
@@ -221,6 +264,8 @@
 			"name": "Sviatoslav III of Kiev",
 			"wiki": "Sviatoslav_III_of_Kiev",
 			"importance": 19,
+			"born": "1123",
+			"died": "1194-08-03",
 			"office": "Q26943762",
 			"from": "1181",
 			"to": "1194"
@@ -230,6 +275,8 @@
 			"name": "Alexander Nevsky",
 			"wiki": "Alexander_Nevsky",
 			"importance": 81,
+			"born": "1220-05-20",
+			"died": "1263-11-21",
 			"office": "Q26943762",
 			"from": "1249",
 			"to": "1263"
@@ -239,6 +286,8 @@
 			"name": "Askold",
 			"wiki": "Askold",
 			"importance": 18,
+			"born": "900~c",
+			"died": "882",
 			"office": "Q26943762",
 			"to": "882"
 		},
@@ -247,6 +296,8 @@
 			"name": "Daniel of Galicia",
 			"wiki": "Daniel_of_Galicia",
 			"importance": 36,
+			"born": "1201",
+			"died": "1264",
 			"office": "Q26943762"
 		},
 		{
@@ -254,6 +305,8 @@
 			"name": "Dir",
 			"wiki": "Prince_Dir",
 			"importance": 9,
+			"born": "900~c",
+			"died": "882",
 			"office": "Q26943762",
 			"to": "882"
 		},
@@ -262,6 +315,7 @@
 			"name": "Fiodor of Kyiv",
 			"wiki": "Fyodor_of_Kiev",
 			"importance": 10,
+			"born": "1294",
 			"office": "Q26943762"
 		},
 		{
@@ -269,6 +323,8 @@
 			"name": "Gleb of Kiev",
 			"wiki": "Gleb_of_Kiev",
 			"importance": 16,
+			"born": "1125",
+			"died": "1171-01-27",
 			"office": "Q26943762"
 		},
 		{
@@ -276,6 +332,8 @@
 			"name": "Ingvar of Kiev",
 			"wiki": "Ingvar_of_Kiev",
 			"importance": 20,
+			"born": "1152",
+			"died": "1220",
 			"office": "Q26943762"
 		},
 		{
@@ -283,6 +341,8 @@
 			"name": "Iziaslav II of Kiev",
 			"wiki": "Iziaslav_II_of_Kiev",
 			"importance": 29,
+			"born": "1097",
+			"died": "1154-11-20",
 			"office": "Q26943762"
 		},
 		{
@@ -290,6 +350,8 @@
 			"name": "Iziaslav III of Kiev",
 			"wiki": "Iziaslav_III_of_Kiev",
 			"importance": 21,
+			"born": "1100~d",
+			"died": "1161-03-13",
 			"office": "Q26943762"
 		},
 		{
@@ -297,6 +359,7 @@
 			"name": "Iziaslav IV Vladimirovich",
 			"wiki": "Iziaslav_IV_of_Kiev",
 			"importance": 12,
+			"died": "1201~c",
 			"office": "Q26943762"
 		},
 		{
@@ -304,6 +367,8 @@
 			"name": "Mstislav II of Kiev",
 			"wiki": "Mstislav_II_of_Kiev",
 			"importance": 25,
+			"born": "1200~c",
+			"died": "1170-04-26",
 			"office": "Q26943762"
 		},
 		{
@@ -311,6 +376,8 @@
 			"name": "Mstislav III of Kyiv",
 			"wiki": "Mstislav_III_of_Kiev",
 			"importance": 19,
+			"born": "1150~c",
+			"died": "1223-06-09",
 			"office": "Q26943762"
 		},
 		{
@@ -318,12 +385,16 @@
 			"name": "Mychailo of Chernigiv",
 			"wiki": "Michael_of_Chernigov",
 			"importance": 24,
+			"born": "1185",
+			"died": "1246-09-27",
 			"office": "Q26943762"
 		},
 		{
 			"wd": "Q4439382",
 			"name": "Q4439382",
 			"importance": 4,
+			"born": "1300~m",
+			"died": "1400~c",
 			"office": "Q26943762"
 		},
 		{
@@ -331,6 +402,8 @@
 			"name": "Roman I of Kiev",
 			"wiki": "Roman_I_of_Kiev",
 			"importance": 16,
+			"born": "1135~d",
+			"died": "1180-06-21",
 			"office": "Q26943762"
 		},
 		{
@@ -338,6 +411,8 @@
 			"name": "Rostislav I of Kiev",
 			"wiki": "Rostislav_I_of_Kiev",
 			"importance": 22,
+			"born": "1110",
+			"died": "1167",
 			"office": "Q26943762"
 		},
 		{
@@ -345,6 +420,8 @@
 			"name": "Rostislav II of Kyiv",
 			"wiki": "Rostislav_II_of_Kiev",
 			"importance": 16,
+			"born": "1173-04-12",
+			"died": "1218-03-03",
 			"office": "Q26943762"
 		},
 		{
@@ -352,6 +429,8 @@
 			"name": "Rurik Rostislavich",
 			"wiki": "Rurik_Rostislavich",
 			"importance": 20,
+			"born": "1137",
+			"died": "1212",
 			"office": "Q26943762"
 		},
 		{
@@ -359,6 +438,8 @@
 			"name": "Sviatoslav II of Kiev",
 			"wiki": "Sviatoslav_II_of_Kiev",
 			"importance": 32,
+			"born": "1027",
+			"died": "1076-12-27",
 			"office": "Q26943762"
 		},
 		{
@@ -366,6 +447,8 @@
 			"name": "Viacheslav I of Kiev",
 			"wiki": "Viacheslav_I_of_Kiev",
 			"importance": 22,
+			"born": "1083",
+			"died": "1154-02-09",
 			"office": "Q26943762"
 		},
 		{
@@ -373,6 +456,8 @@
 			"name": "Vladimir II Monomakh",
 			"wiki": "Vladimir_II_Monomakh",
 			"importance": 56,
+			"born": "1053",
+			"died": "1125-05-26",
 			"office": "Q26943762"
 		},
 		{
@@ -380,6 +465,8 @@
 			"name": "Vladimir IV Rurikovich",
 			"wiki": "Vladimir_IV_of_Kiev",
 			"importance": 16,
+			"born": "1187",
+			"died": "1239-03-10",
 			"office": "Q26943762"
 		},
 		{
@@ -387,6 +474,8 @@
 			"name": "Vseslav of Polotsk",
 			"wiki": "Vseslav_of_Polotsk",
 			"importance": 28,
+			"born": "1044",
+			"died": "1101-04-21",
 			"office": "Q26943762"
 		},
 		{
@@ -394,6 +483,8 @@
 			"name": "Vsevolod II of Kiev",
 			"wiki": "Vsevolod_II_of_Kiev",
 			"importance": 28,
+			"born": "1094",
+			"died": "1146-08-08",
 			"office": "Q26943762"
 		},
 		{
@@ -401,6 +492,8 @@
 			"name": "Vsevolod IV of Kyiv",
 			"wiki": "Vsevolod_IV_of_Kiev",
 			"importance": 16,
+			"born": "1158",
+			"died": "1212-08",
 			"office": "Q26943762"
 		},
 		{
@@ -408,6 +501,8 @@
 			"name": "Yaroslav II of Kiev",
 			"wiki": "Yaroslav_II_of_Kiev",
 			"importance": 17,
+			"born": "1132",
+			"died": "1180",
 			"office": "Q26943762"
 		},
 		{
@@ -415,6 +510,8 @@
 			"name": "Yaroslav II of Vladimir",
 			"wiki": "Yaroslav_II_of_Vladimir",
 			"importance": 31,
+			"born": "1191-02-15",
+			"died": "1246-10-07",
 			"office": "Q26943762"
 		},
 		{
@@ -422,6 +519,8 @@
 			"name": "Yuri Dolgorukiy",
 			"wiki": "Yuri_Dolgorukiy",
 			"importance": 52,
+			"born": "1090~d",
+			"died": "1157-05-22",
 			"office": "Q26943762"
 		}
 	]

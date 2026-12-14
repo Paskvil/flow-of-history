@@ -37,6 +37,8 @@
 			"name": "Hussein bin Ali",
 			"wiki": "Hussein,_King_of_Hejaz",
 			"importance": 48,
+			"born": "1854-05-01",
+			"died": "1931-06-04",
 			"office": "Q28548469",
 			"from": "1916-10",
 			"to": "1924-10-03"
@@ -46,6 +48,8 @@
 			"name": "Ali of Hejaz",
 			"wiki": "Ali_bin_Hussein,_King_of_Hejaz",
 			"importance": 29,
+			"born": "1879",
+			"died": "1935-02-14",
 			"office": "Q28548469",
 			"from": "1924-10-03",
 			"to": "1925-12-19"

@@ -29,6 +29,8 @@
 			"name": "Bahij al-Khatib",
 			"wiki": "Bahij_al-Khatib",
 			"importance": 14,
+			"born": "1895",
+			"died": "1981",
 			"office": "Q648464",
 			"from": "1939-07-08",
 			"to": "1941-04-05"
@@ -38,6 +40,8 @@
 			"name": "Shukri al-Quwatli",
 			"wiki": "Shukri_al-Quwatli",
 			"importance": 32,
+			"born": "1891-10-21",
+			"died": "1967",
 			"office": "Q648464",
 			"from": "1946-04-17",
 			"to": "1949-03-29"
@@ -47,6 +51,8 @@
 			"name": "Husni al-Za'im",
 			"wiki": "Husni_al-Za'im",
 			"importance": 26,
+			"born": "1897-05-11",
+			"died": "1949-08-14",
 			"office": "Q648464",
 			"from": "1949-03-30",
 			"to": "1949-08-14"
@@ -56,6 +62,8 @@
 			"name": "Sami al-Henaaui",
 			"wiki": "Sami_al-Hinnawi",
 			"importance": 20,
+			"born": "1898",
+			"died": "1950",
 			"office": "Q648464",
 			"from": "1949-08-14",
 			"to": "1949-12-19"
@@ -65,6 +73,8 @@
 			"name": "Hashim al-Atassi",
 			"wiki": "Hashim_al-Atassi",
 			"importance": 28,
+			"born": "1875-12-06",
+			"died": "1960-12-05",
 			"office": "Q648464",
 			"from": "1949-12",
 			"to": "1951-12-24"
@@ -74,6 +84,8 @@
 			"name": "Fawzi Selu",
 			"wiki": "Fawzi_Selu",
 			"importance": 16,
+			"born": "1905",
+			"died": "1972-04-29",
 			"office": "Q648464",
 			"from": "1951-12-03",
 			"to": "1953-07-11"
@@ -83,6 +95,8 @@
 			"name": "Adib Shishakli",
 			"wiki": "Adib_Shishakli",
 			"importance": 27,
+			"born": "1909",
+			"died": "1964-09-27",
 			"office": "Q648464",
 			"from": "1953-07",
 			"to": "1954-02"
@@ -92,6 +106,8 @@
 			"name": "Hashim al-Atassi",
 			"wiki": "Hashim_al-Atassi",
 			"importance": 28,
+			"born": "1875-12-06",
+			"died": "1960-12-05",
 			"office": "Q648464",
 			"from": "1954-03-01",
 			"to": "1955-09-06"
@@ -101,6 +117,8 @@
 			"name": "Maamun al-Kuzbari",
 			"wiki": "Maamun_al-Kuzbari",
 			"importance": 13,
+			"born": "1914-12",
+			"died": "1998-03-02",
 			"office": "Q648464",
 			"from": "1954",
 			"to": "1954"
@@ -110,6 +128,8 @@
 			"name": "Shukri al-Quwatli",
 			"wiki": "Shukri_al-Quwatli",
 			"importance": 32,
+			"born": "1891-10-21",
+			"died": "1967",
 			"office": "Q648464",
 			"from": "1955-09-05",
 			"to": "1958-02-22"
@@ -119,6 +139,8 @@
 			"name": "Izzat al-Nuss",
 			"wiki": "Izzat_al-Nuss",
 			"importance": 10,
+			"born": "1912",
+			"died": "1976",
 			"office": "Q648464",
 			"from": "1961",
 			"to": "1961"
@@ -128,6 +150,8 @@
 			"name": "Maamun al-Kuzbari",
 			"wiki": "Maamun_al-Kuzbari",
 			"importance": 13,
+			"born": "1914-12",
+			"died": "1998-03-02",
 			"office": "Q648464",
 			"from": "1961",
 			"to": "1961"
@@ -137,6 +161,8 @@
 			"name": "Nazim al-Kudsi",
 			"wiki": "Nazim_al-Qudsi",
 			"importance": 24,
+			"born": "1906-02-14",
+			"died": "1998-02-06",
 			"office": "Q648464",
 			"from": "1961-12-14",
 			"to": "1963-03-08"
@@ -146,6 +172,8 @@
 			"name": "Amin al-Hafez",
 			"wiki": "Amin_al-Hafiz",
 			"importance": 27,
+			"born": "1921-11-12",
+			"died": "2009-12-17",
 			"office": "Q648464",
 			"from": "1963",
 			"to": "1966"
@@ -155,6 +183,8 @@
 			"name": "Luai al-Atassi",
 			"wiki": "Lu'ay_al-Atassi",
 			"importance": 24,
+			"born": "1926",
+			"died": "2003-11-24",
 			"office": "Q648464",
 			"from": "1963",
 			"to": "1963"
@@ -164,6 +194,8 @@
 			"name": "Nureddin al-Atassi",
 			"wiki": "Nureddin_al-Atassi",
 			"importance": 29,
+			"born": "1929-01-11",
+			"died": "1992-12-02",
 			"office": "Q648464",
 			"from": "1966",
 			"to": "1970"
@@ -173,6 +205,8 @@
 			"name": "Ahmad al-Khatib",
 			"wiki": "Ahmad_al-Khatib",
 			"importance": 19,
+			"born": "1933",
+			"died": "1982",
 			"office": "Q648464",
 			"from": "1970-11-18",
 			"to": "1971-02-22"
@@ -182,6 +216,8 @@
 			"name": "Hafez al-Assad",
 			"wiki": "Hafez_al-Assad",
 			"importance": 97,
+			"born": "1930-10-06",
+			"died": "2000-06-10",
 			"office": "Q648464",
 			"from": "1971-02-22",
 			"to": "1971-03-11"
@@ -191,6 +227,8 @@
 			"name": "Hafez al-Assad",
 			"wiki": "Hafez_al-Assad",
 			"importance": 97,
+			"born": "1930-10-06",
+			"died": "2000-06-10",
 			"office": "Q648464",
 			"from": "1971-03-12",
 			"to": "2000-06-10"
@@ -200,6 +238,8 @@
 			"name": "Abdul Halim Khaddam",
 			"wiki": "Abdul_Halim_Khaddam",
 			"importance": 31,
+			"born": "1932-06-21",
+			"died": "2020-03-31",
 			"office": "Q648464",
 			"from": "2000-06-10",
 			"to": "2000-07-17"
@@ -209,6 +249,7 @@
 			"name": "Bashar al-Assad",
 			"wiki": "Bashar_al-Assad",
 			"importance": 153,
+			"born": "1965-09-11",
 			"office": "Q648464",
 			"from": "2000-07-17",
 			"to": "2024-12-08"
@@ -218,6 +259,7 @@
 			"name": "Ahmed al-Sharaa",
 			"wiki": "Ahmed_al-Sharaa",
 			"importance": 83,
+			"born": "1982-10-29",
 			"office": "Q648464",
 			"from": "2025-01-29"
 		},
@@ -226,12 +268,16 @@
 			"name": "Nasuhi al-Bukhari",
 			"wiki": "Nasuhi_al-Bukhari",
 			"importance": 10,
+			"born": "1881",
+			"died": "1961-07-01",
 			"office": "Q648464"
 		},
 		{
 			"wd": "Q12216069",
 			"name": "Q12216069",
 			"importance": 1,
+			"born": "1902",
+			"died": "1989",
 			"office": "Q648464"
 		}
 	]

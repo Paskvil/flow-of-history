@@ -23,6 +23,8 @@
 			"name": "Hildebold",
 			"wiki": "Hildebold_of_Cologne",
 			"importance": 10,
+			"born": "800~c",
+			"died": "818-09-07",
 			"office": "Q105070728",
 			"from": "784"
 		},
@@ -30,6 +32,8 @@
 			"wd": "Q1567390",
 			"name": "Hadebald",
 			"importance": 3,
+			"born": "800~m",
+			"died": "841",
 			"office": "Q105070728",
 			"from": "819",
 			"to": "841"
@@ -38,6 +42,7 @@
 			"wd": "Q1328585",
 			"name": "Hilduin",
 			"importance": 1,
+			"born": "800~m",
 			"office": "Q105070728",
 			"from": "842"
 		},
@@ -45,6 +50,8 @@
 			"wd": "Q1866147",
 			"name": "Liutbert",
 			"importance": 3,
+			"born": "750~c",
+			"died": "871",
 			"office": "Q105070728",
 			"from": "842"
 		},
@@ -53,6 +60,8 @@
 			"name": "Gunther",
 			"wiki": "Gunther_(archbishop_of_Cologne)",
 			"importance": 11,
+			"born": "900~c",
+			"died": "873-07-12",
 			"office": "Q105070728",
 			"from": "850?"
 		},
@@ -61,6 +70,8 @@
 			"name": "Hugh the Abbot",
 			"wiki": "Hugh_the_Abbot",
 			"importance": 14,
+			"born": "850~c",
+			"died": "886-05-16",
 			"office": "Q105070728",
 			"from": "864",
 			"to": "870"
@@ -70,6 +81,8 @@
 			"name": "Wilbert",
 			"wiki": "Wilbert_(archbishop_of_Cologne)",
 			"importance": 8,
+			"born": "900~c",
+			"died": "889",
 			"office": "Q105070728",
 			"from": "870"
 		},
@@ -78,6 +91,8 @@
 			"name": "Herman I",
 			"wiki": "Herman_I_(archbishop_of_Cologne)",
 			"importance": 8,
+			"born": "801~c",
+			"died": "924-04-16",
 			"office": "Q105070728",
 			"from": "890"
 		},
@@ -85,6 +100,8 @@
 			"wd": "Q1867680",
 			"name": "Wichfrid",
 			"importance": 5,
+			"born": "900",
+			"died": "953-07-14",
 			"office": "Q105070728",
 			"from": "924"
 		},
@@ -93,6 +110,8 @@
 			"name": "Bruno the Great",
 			"wiki": "Bruno_the_Great",
 			"importance": 28,
+			"born": "925",
+			"died": "965-10-16",
 			"office": "Q105070728",
 			"from": "953-09-04"
 		},
@@ -100,6 +119,8 @@
 			"wd": "Q896570",
 			"name": "Folcmar",
 			"importance": 6,
+			"born": "1000~c",
+			"died": "969-07-23",
 			"office": "Q105070728",
 			"from": "965"
 		},
@@ -108,6 +129,8 @@
 			"name": "Gero",
 			"wiki": "Gero_(archbishop_of_Cologne)",
 			"importance": 14,
+			"born": "900",
+			"died": "976-07-03",
 			"office": "Q105070728",
 			"from": "969",
 			"to": "976"
@@ -117,6 +140,8 @@
 			"name": "Warin of Cologne",
 			"wiki": "Warin_of_Cologne",
 			"importance": 5,
+			"born": "1000~c",
+			"died": "985-09-26",
 			"office": "Q105070728",
 			"from": "976"
 		},
@@ -125,6 +150,8 @@
 			"name": "Ebergar",
 			"wiki": "Ebergar",
 			"importance": 5,
+			"born": "1000~c",
+			"died": "999-06-16",
 			"office": "Q105070728",
 			"from": "984"
 		},
@@ -133,6 +160,8 @@
 			"name": "Heribert of Cologne",
 			"wiki": "Heribert_of_Cologne",
 			"importance": 17,
+			"born": "970",
+			"died": "1021-03-22",
 			"office": "Q105070728",
 			"from": "999-07-14"
 		},
@@ -141,6 +170,8 @@
 			"name": "Pilgrim",
 			"wiki": "Pilgrim_(archbishop_of_Cologne)",
 			"importance": 11,
+			"born": "1000~c",
+			"died": "1036-08-31",
 			"office": "Q105070728",
 			"from": "1021"
 		},
@@ -149,6 +180,8 @@
 			"name": "Herman II",
 			"wiki": "Herman_II_(archbishop_of_Cologne)",
 			"importance": 15,
+			"born": "995",
+			"died": "1056-02-17",
 			"office": "Q105070728",
 			"from": "1036-08"
 		},
@@ -157,6 +190,8 @@
 			"name": "Anno II, Archbishop of Cologne",
 			"wiki": "Anno_II",
 			"importance": 20,
+			"born": "1010",
+			"died": "1075-12-10",
 			"office": "Q105070728",
 			"from": "1056-03-09",
 			"to": "1075-12-10"
@@ -165,6 +200,8 @@
 			"wd": "Q88065",
 			"name": "Hidolf",
 			"importance": 4,
+			"born": "1061",
+			"died": "1078-07-27",
 			"office": "Q105070728",
 			"from": "1076-03-12"
 		},
@@ -173,6 +210,8 @@
 			"name": "Sigwin von Are",
 			"wiki": "Sigwin_von_Are",
 			"importance": 8,
+			"born": "1100~c",
+			"died": "1089-06-06",
 			"office": "Q105070728",
 			"from": "1078",
 			"to": "1089-06-06"
@@ -181,6 +220,8 @@
 			"wd": "Q896255",
 			"name": "Herman III of Hochstaden",
 			"importance": 6,
+			"born": "1055",
+			"died": "1099-11-27",
 			"office": "Q105070728",
 			"from": "1089-06"
 		},
@@ -189,6 +230,8 @@
 			"name": "Frederick I",
 			"wiki": "Frederick_I_(archbishop_of_Cologne)",
 			"importance": 15,
+			"born": "1075",
+			"died": "1131-10-12",
 			"office": "Q105070728",
 			"from": "1100"
 		},
@@ -197,6 +240,8 @@
 			"name": "Bruno II von Berg",
 			"wiki": "Bruno_II_von_Berg",
 			"importance": 8,
+			"born": "1100",
+			"died": "1137-06-05",
 			"office": "Q105070728",
 			"from": "1132-01-01"
 		},
@@ -204,6 +249,8 @@
 			"wd": "Q1636021",
 			"name": "Hugo von Sponheim",
 			"importance": 4,
+			"born": "1050~c",
+			"died": "1137-07-08",
 			"office": "Q105070728",
 			"from": "1137-06"
 		},
@@ -212,6 +259,8 @@
 			"name": "Arnold I of Cologne",
 			"wiki": "Arnold_I_of_Cologne",
 			"importance": 6,
+			"born": "1100",
+			"died": "1151-04-10",
 			"office": "Q105070728",
 			"from": "1138-04-10"
 		},
@@ -219,6 +268,8 @@
 			"wd": "Q96544",
 			"name": "Arnold of Wied",
 			"importance": 5,
+			"born": "1098",
+			"died": "1156-05-21",
 			"office": "Q105070728",
 			"from": "1151-04-22"
 		},
@@ -227,6 +278,8 @@
 			"name": "Frederick II",
 			"wiki": "Frederick_II_(archbishop_of_Cologne)",
 			"importance": 8,
+			"born": "1120",
+			"died": "1158-12-22",
 			"office": "Q105070728",
 			"from": "1156-06"
 		},
@@ -235,6 +288,8 @@
 			"name": "Rainald of Dassel",
 			"wiki": "Rainald_of_Dassel",
 			"importance": 18,
+			"born": "1114",
+			"died": "1167-08-21",
 			"office": "Q105070728",
 			"from": "1165-10-02"
 		},
@@ -243,6 +298,8 @@
 			"name": "Philip I",
 			"wiki": "Philip_I_(archbishop_of_Cologne)",
 			"importance": 13,
+			"born": "1130",
+			"died": "1191-08-20",
 			"office": "Q105070728",
 			"from": "1168-08-22"
 		},
@@ -251,6 +308,8 @@
 			"name": "Bruno III of Berg",
 			"wiki": "Bruno_III_von_Berg",
 			"importance": 9,
+			"born": "1140",
+			"died": "1200",
 			"office": "Q105070728",
 			"from": "1191",
 			"to": "1193"
@@ -260,6 +319,8 @@
 			"name": "Adolf of Altena",
 			"wiki": "Adolf_of_Altena",
 			"importance": 12,
+			"born": "1157",
+			"died": "1220-04-22",
 			"office": "Q105070728",
 			"from": "1193-11-28",
 			"to": "1205-03-20"
@@ -269,6 +330,8 @@
 			"name": "Bruno Ⅳ. von Sayn",
 			"wiki": "Bruno_IV_von_Sayn",
 			"importance": 5,
+			"born": "1180",
+			"died": "1208-11-09",
 			"office": "Q105070728",
 			"from": "1205-12-30"
 		},
@@ -277,6 +340,8 @@
 			"name": "Dietrich I of Hengebach",
 			"wiki": "Dietrich_I_von_Hengebach",
 			"importance": 5,
+			"born": "1166",
+			"died": "1223",
 			"office": "Q105070728",
 			"from": "1208-12-29",
 			"to": "1212-04-03"
@@ -286,6 +351,8 @@
 			"name": "Engelbert II of Berg",
 			"wiki": "Engelbert_II_of_Berg",
 			"importance": 22,
+			"born": "1185",
+			"died": "1225-11-14",
 			"office": "Q105070728",
 			"from": "1216-03-07",
 			"to": "1225-11-14"
@@ -295,6 +362,8 @@
 			"name": "Henry I of Müllenark",
 			"wiki": "Heinrich_I_von_Müllenark",
 			"importance": 7,
+			"born": "1190",
+			"died": "1238-04-02",
 			"office": "Q105070728",
 			"from": "1226-09-20"
 		},
@@ -303,6 +372,8 @@
 			"name": "Conrad I of Hochstaden",
 			"wiki": "Konrad_von_Hochstaden",
 			"importance": 15,
+			"born": "1205",
+			"died": "1261-09-25",
 			"office": "Q105070728",
 			"from": "1239-10-28"
 		},
@@ -310,6 +381,8 @@
 			"wd": "Q1341910",
 			"name": "Engelbert II of Valkenburg",
 			"importance": 9,
+			"born": "1220",
+			"died": "1274-10-27",
 			"office": "Q105070728",
 			"from": "1262-12-31"
 		},
@@ -318,6 +391,8 @@
 			"name": "Siegfried II of Westerburg",
 			"wiki": "Siegfried_II_of_Westerburg",
 			"importance": 11,
+			"born": "1235",
+			"died": "1297-04-14",
 			"office": "Q105070728",
 			"from": "1275-03-23"
 		},
@@ -326,6 +401,8 @@
 			"name": "Wigbold von Holte",
 			"wiki": "Wigbold_von_Holte",
 			"importance": 6,
+			"born": "1300~c",
+			"died": "1304-04-03",
 			"office": "Q105070728",
 			"from": "1297-05"
 		},
@@ -334,6 +411,8 @@
 			"name": "Henry II of Virneburg",
 			"wiki": "Heinrich_II_of_Virneburg",
 			"importance": 12,
+			"born": "1244",
+			"died": "1332-01-13",
 			"office": "Q105070728",
 			"from": "1306-01",
 			"to": "1332-01-14"
@@ -343,6 +422,8 @@
 			"name": "Walram of Jülich",
 			"wiki": "Walram_of_Jülich",
 			"importance": 11,
+			"born": "1304",
+			"died": "1349-08-22",
 			"office": "Q105070728",
 			"from": "1332-02-04",
 			"to": "1349-08-22"
@@ -352,6 +433,8 @@
 			"name": "Wilhelm von Gennep",
 			"wiki": "Wilhelm_von_Gennep",
 			"importance": 8,
+			"born": "1350~c",
+			"died": "1362-09-23",
 			"office": "Q105070728",
 			"from": "1349-12-26"
 		},
@@ -360,6 +443,8 @@
 			"name": "Adolf III of the Marck",
 			"wiki": "Adolf_III_of_Mark",
 			"importance": 19,
+			"born": "1334",
+			"died": "1394-09-15",
 			"office": "Q105070728",
 			"from": "1363-06-29",
 			"to": "1364-04-23"
@@ -369,6 +454,8 @@
 			"name": "Engelbert III of the Marck, Archbishop of Cologne",
 			"wiki": "Engelbert_III_(archbishop_of_Cologne)",
 			"importance": 12,
+			"born": "1304",
+			"died": "1368-09-02",
 			"office": "Q105070728",
 			"from": "1364",
 			"to": "1368"
@@ -378,6 +465,8 @@
 			"name": "Frederick III of Saarwerden",
 			"wiki": "Friedrich_III_von_Saarwerden",
 			"importance": 9,
+			"born": "1348",
+			"died": "1414-04-17",
 			"office": "Q105070728",
 			"from": "1370-11-21",
 			"to": "1414-04-18"
@@ -386,6 +475,8 @@
 			"wd": "Q658788",
 			"name": "Theodoric II of Moers",
 			"importance": 9,
+			"born": "1385",
+			"died": "1463-02-23",
 			"office": "Q105070728",
 			"from": "1415-02-12",
 			"to": "1446-02-02"
@@ -395,6 +486,8 @@
 			"name": "Ruprecht of the Palatinate",
 			"wiki": "Ruprecht_of_the_Palatinate_(archbishop_of_Cologne)",
 			"importance": 13,
+			"born": "1427-03-08",
+			"died": "1480-08-04",
 			"office": "Q105070728",
 			"from": "1468-04-19"
 		},
@@ -403,6 +496,8 @@
 			"name": "Hermann IV of Hesse",
 			"wiki": "Hermann_IV_of_Hesse",
 			"importance": 12,
+			"born": "1442",
+			"died": "1508-10-29",
 			"office": "Q105070728",
 			"from": "1480",
 			"to": "1508"
@@ -412,6 +507,8 @@
 			"name": "Philip II of Daun-Oberstein",
 			"wiki": "Philip_II_of_Daun-Oberstein",
 			"importance": 6,
+			"born": "1463",
+			"died": "1515-08-13",
 			"office": "Q105070728",
 			"from": "1508-11-23"
 		},
@@ -420,6 +517,8 @@
 			"name": "Hermann of Wied",
 			"wiki": "Hermann_of_Wied",
 			"importance": 12,
+			"born": "1477-01-23",
+			"died": "1552-08-25",
 			"office": "Q105070728",
 			"from": "1515",
 			"to": "1547"
@@ -429,6 +528,8 @@
 			"name": "Adolphus XIII of Holstein",
 			"wiki": "Adolf_III_of_Schauenburg",
 			"importance": 7,
+			"born": "1511-01-29",
+			"died": "1556-09-30",
 			"office": "Q105070728",
 			"from": "1548-04-28"
 		},
@@ -437,6 +538,8 @@
 			"name": "Anton of Schauenburg",
 			"wiki": "Anton_of_Schauenburg",
 			"importance": 11,
+			"born": "1600~c",
+			"died": "1558-06-28",
 			"office": "Q105070728",
 			"from": "1556-10-26"
 		},
@@ -445,6 +548,8 @@
 			"name": "Gebhard I von Mansfeld-Vorderort",
 			"wiki": "Gebhard_I_von_Mansfeld-Vorderort",
 			"importance": 9,
+			"born": "1524",
+			"died": "1562-11-12",
 			"office": "Q105070728",
 			"from": "1558-08-05",
 			"to": "1562"
@@ -454,6 +559,8 @@
 			"name": "Salentin IX of Isenburg-Grenzau",
 			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
 			"importance": 8,
+			"born": "1532",
+			"died": "1610-03-19",
 			"office": "Q105070728",
 			"from": "1568-01-02"
 		},
@@ -462,6 +569,8 @@
 			"name": "Ernest of Bavaria",
 			"wiki": "Ernest_of_Bavaria",
 			"importance": 21,
+			"born": "1554-12-27",
+			"died": "1612-02-17",
 			"office": "Q105070728",
 			"from": "1583"
 		},
@@ -470,6 +579,8 @@
 			"name": "Ferdinand of Bavaria",
 			"wiki": "Ferdinand_of_Bavaria_(bishop)",
 			"importance": 15,
+			"born": "1577-10-16",
+			"died": "1650-09-13",
 			"office": "Q105070728",
 			"from": "1612"
 		},
@@ -478,6 +589,8 @@
 			"name": "Maximilian Henry of Bavaria",
 			"wiki": "Maximilian_Henry_of_Bavaria",
 			"importance": 21,
+			"born": "1621-10-08",
+			"died": "1688-06-03",
 			"office": "Q105070728",
 			"from": "1650-09-13",
 			"to": "1688-06-03"
@@ -487,6 +600,8 @@
 			"name": "Joseph Clemens of Bavaria",
 			"wiki": "Joseph_Clemens_of_Bavaria",
 			"importance": 20,
+			"born": "1671-12-05",
+			"died": "1723-11-12",
 			"office": "Q105070728",
 			"from": "1707-05-01"
 		},
@@ -495,6 +610,8 @@
 			"name": "Clemens August of Bavaria",
 			"wiki": "Clemens_August_of_Bavaria",
 			"importance": 22,
+			"born": "1700-08-17",
+			"died": "1761-02-06",
 			"office": "Q105070728",
 			"from": "1723",
 			"to": "1761"
@@ -504,6 +621,8 @@
 			"name": "Maximilian Frederick of  Königsegg-Rothenfels",
 			"wiki": "Maximilian_Friedrich_von_Königsegg-Rothenfels",
 			"importance": 11,
+			"born": "1708-05-13",
+			"died": "1784-04-15",
 			"office": "Q105070728",
 			"from": "1761-08-16",
 			"to": "1784"
@@ -513,6 +632,8 @@
 			"name": "Archduke Maximilian Francis of Austria",
 			"wiki": "Archduke_Maximilian_Francis_of_Austria",
 			"importance": 33,
+			"born": "1756-12-08",
+			"died": "1801-07-27",
 			"office": "Q105070728",
 			"from": "1785-05-08",
 			"to": "1801"
@@ -522,6 +643,8 @@
 			"name": "Ferdinand August von Spiegel",
 			"wiki": "Ferdinand_August_von_Spiegel",
 			"importance": 8,
+			"born": "1764-12-25",
+			"died": "1835-08-02",
 			"office": "Q105070728",
 			"from": "1825-06-11",
 			"to": "1835"
@@ -531,6 +654,8 @@
 			"name": "Clemens August von Droste-Vischering",
 			"wiki": "Clemens_August_Droste_zu_Vischering",
 			"importance": 13,
+			"born": "1773-01-21",
+			"died": "1845-10-19",
 			"office": "Q105070728",
 			"from": "1835",
 			"to": "1845-10-19"
@@ -540,6 +665,8 @@
 			"name": "Johannes von Geissel",
 			"wiki": "Johannes_von_Geissel",
 			"importance": 16,
+			"born": "1796-02-05",
+			"died": "1864-09-08",
 			"office": "Q105070728",
 			"from": "1845-10-19"
 		},
@@ -548,6 +675,8 @@
 			"name": "Paul Melchers",
 			"wiki": "Paul_Melchers",
 			"importance": 16,
+			"born": "1813-01-06",
+			"died": "1895-12-14",
 			"office": "Q105070728",
 			"from": "1866",
 			"to": "1885"
@@ -557,6 +686,8 @@
 			"name": "Philipp Krementz",
 			"wiki": "Philipp_Krementz",
 			"importance": 14,
+			"born": "1819-12-01",
+			"died": "1899-05-06",
 			"office": "Q105070728",
 			"from": "1885",
 			"to": "1899"
@@ -565,6 +696,8 @@
 			"wd": "Q90802",
 			"name": "Hubert Theophil Simar",
 			"importance": 7,
+			"born": "1835-12-14",
+			"died": "1902-05-24",
 			"office": "Q105070728",
 			"from": "1899",
 			"to": "1902"
@@ -574,6 +707,8 @@
 			"name": "Anton Hubert Fischer",
 			"wiki": "Anton_Hubert_Fischer",
 			"importance": 15,
+			"born": "1840-05-30",
+			"died": "1912-07-30",
 			"office": "Q105070728",
 			"from": "1903-02-14",
 			"to": "1912-07-30"
@@ -583,6 +718,8 @@
 			"name": "Felix von Hartmann",
 			"wiki": "Felix_von_Hartmann",
 			"importance": 17,
+			"born": "1851-12-15",
+			"died": "1919-11-11",
 			"office": "Q105070728",
 			"from": "1912",
 			"to": "1919"
@@ -592,6 +729,8 @@
 			"name": "Karl Joseph Schulte",
 			"wiki": "Karl_Joseph_Schulte",
 			"importance": 18,
+			"born": "1871-09-14",
+			"died": "1941-03-10",
 			"office": "Q105070728",
 			"from": "1920-03-08",
 			"to": "1941-03-11"
@@ -601,6 +740,8 @@
 			"name": "Josef Frings",
 			"wiki": "Josef_Frings",
 			"importance": 22,
+			"born": "1887-02-06",
+			"died": "1978-12-17",
 			"office": "Q105070728",
 			"from": "1942-06-21",
 			"to": "1969"
@@ -610,6 +751,8 @@
 			"name": "Joseph Höffner",
 			"wiki": "Joseph_Höffner",
 			"importance": 22,
+			"born": "1906-12-24",
+			"died": "1987-10-16",
 			"office": "Q105070728",
 			"from": "1969-02-24",
 			"to": "1987-09-14"
@@ -619,6 +762,8 @@
 			"name": "Joachim Meisner",
 			"wiki": "Joachim_Meisner",
 			"importance": 38,
+			"born": "1933-12-25",
+			"died": "2017-07-05",
 			"office": "Q105070728",
 			"from": "1988-12-20",
 			"to": "2014-02-28"
@@ -628,6 +773,7 @@
 			"name": "Rainer Woelki",
 			"wiki": "Rainer_Woelki",
 			"importance": 32,
+			"born": "1956-08-18",
 			"office": "Q105070728",
 			"from": "2014-09-20"
 		},
@@ -636,6 +782,8 @@
 			"name": "Hildebold",
 			"wiki": "Hildebold_of_Cologne",
 			"importance": 10,
+			"born": "800~c",
+			"died": "818-09-07",
 			"office": "Q105070728",
 			"to": "818"
 		}

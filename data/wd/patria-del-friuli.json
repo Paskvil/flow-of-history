@@ -33,6 +33,7 @@
 			"name": "Fortunatianus of Aquileia",
 			"wiki": "Fortunatianus_of_Aquileia",
 			"importance": 16,
+			"died": "369",
 			"office": "Q27981384",
 			"from": "343"
 		},
@@ -41,6 +42,8 @@
 			"name": "Chromatius",
 			"wiki": "Chromatius",
 			"importance": 23,
+			"born": "335~d",
+			"died": "407",
 			"office": "Q27981384",
 			"from": "388",
 			"to": "407"
@@ -50,6 +53,8 @@
 			"name": "Paulinus I of Aquileia",
 			"wiki": "Paulinus_I_of_Aquileia",
 			"importance": 9,
+			"born": "500~m",
+			"died": "571",
 			"office": "Q27981384",
 			"from": "557",
 			"to": "569"
@@ -65,6 +70,7 @@
 			"wd": "Q3722896",
 			"name": "Elia of Aquileia",
 			"importance": 2,
+			"born": "550~c",
 			"office": "Q27981384",
 			"from": "571"
 		},
@@ -72,6 +78,7 @@
 			"wd": "Q3958519",
 			"name": "Severo",
 			"importance": 1,
+			"died": "606",
 			"office": "Q27981384",
 			"from": "587",
 			"to": "606"
@@ -87,6 +94,7 @@
 			"wd": "Q97764241",
 			"name": "Serenus",
 			"importance": 2,
+			"died": "723",
 			"office": "Q27981384",
 			"from": "715",
 			"to": "726"
@@ -95,6 +103,7 @@
 			"wd": "Q97764241",
 			"name": "Serenus",
 			"importance": 2,
+			"died": "723",
 			"office": "Q27981384",
 			"from": "715"
 		},
@@ -102,6 +111,8 @@
 			"wd": "Q3413981",
 			"name": "Callisto",
 			"importance": 2,
+			"born": "601~c",
+			"died": "756",
 			"office": "Q27981384",
 			"from": "726",
 			"to": "756"
@@ -111,6 +122,8 @@
 			"name": "Paulinus II of Aquileia",
 			"wiki": "Paulinus_II_of_Aquileia",
 			"importance": 23,
+			"born": "740~d",
+			"died": "802-01-11",
 			"office": "Q27981384",
 			"from": "787",
 			"to": "802"
@@ -120,6 +133,7 @@
 			"name": "Maxentius of Aquileia",
 			"wiki": "Maxentius_of_Aquileia",
 			"importance": 4,
+			"died": "837",
 			"office": "Q27981384",
 			"from": "811",
 			"to": "833"
@@ -129,6 +143,7 @@
 			"name": "Maxentius of Aquileia",
 			"wiki": "Maxentius_of_Aquileia",
 			"importance": 4,
+			"died": "837",
 			"office": "Q27981384",
 			"from": "811"
 		},
@@ -136,6 +151,7 @@
 			"wd": "Q4008320",
 			"name": "Valperto",
 			"importance": 2,
+			"died": "899",
 			"office": "Q27981384",
 			"from": "875"
 		},
@@ -167,6 +183,7 @@
 			"wd": "Q96971498",
 			"name": "Giovanni IV di Ravenna",
 			"importance": 2,
+			"died": "1019-06-25",
 			"office": "Q27981384",
 			"from": "984",
 			"to": "1019"
@@ -176,6 +193,8 @@
 			"name": "Poppo of Aquileia",
 			"wiki": "Poppo_of_Treffen",
 			"importance": 13,
+			"born": "950~c",
+			"died": "1042-10-04",
 			"office": "Q27981384",
 			"from": "1019"
 		},
@@ -183,6 +202,8 @@
 			"wd": "Q113726",
 			"name": "Eberhard von Aquileia",
 			"importance": 2,
+			"born": "901~c",
+			"died": "1048-11-13",
 			"office": "Q27981384",
 			"from": "1043"
 		},
@@ -191,6 +212,7 @@
 			"name": "Gotebald",
 			"wiki": "Gotebald",
 			"importance": 4,
+			"died": "1063",
 			"office": "Q27981384",
 			"from": "1049"
 		},
@@ -205,6 +227,7 @@
 			"name": "Sieghard von Aquileia",
 			"wiki": "Sigehard_(patriarch_of_Aquileia)",
 			"importance": 7,
+			"died": "1077",
 			"office": "Q27981384",
 			"from": "1068",
 			"to": "1077"
@@ -213,6 +236,8 @@
 			"wd": "Q1599463",
 			"name": "Enrico di Biburgo",
 			"importance": 5,
+			"born": "1050~c",
+			"died": "1084-03-28",
 			"office": "Q27981384",
 			"from": "1077",
 			"to": "1084"
@@ -221,6 +246,8 @@
 			"wd": "Q1599463",
 			"name": "Enrico di Biburgo",
 			"importance": 5,
+			"born": "1050~c",
+			"died": "1084-03-28",
 			"office": "Q27981384",
 			"from": "1077"
 		},
@@ -228,6 +255,7 @@
 			"wd": "Q3506847",
 			"name": "Svatobor",
 			"importance": 5,
+			"died": "1086-02-23",
 			"office": "Q27981384",
 			"from": "1084",
 			"to": "1086"
@@ -236,6 +264,7 @@
 			"wd": "Q3506847",
 			"name": "Svatobor",
 			"importance": 5,
+			"died": "1086-02-23",
 			"office": "Q27981384",
 			"from": "1084"
 		},
@@ -244,6 +273,8 @@
 			"name": "Ulrich von Eppenstein",
 			"wiki": "Ulrich_of_Eppenstein",
 			"importance": 6,
+			"born": "1055",
+			"died": "1121-12-18",
 			"office": "Q27981384",
 			"from": "1085",
 			"to": "1121-12-18"
@@ -253,6 +284,8 @@
 			"name": "Ulrich von Eppenstein",
 			"wiki": "Ulrich_of_Eppenstein",
 			"importance": 6,
+			"born": "1055",
+			"died": "1121-12-18",
 			"office": "Q27981384",
 			"from": "1086"
 		},
@@ -260,6 +293,7 @@
 			"wd": "Q3760960",
 			"name": "Gerardo Primiero",
 			"importance": 1,
+			"died": "1128",
 			"office": "Q27981384",
 			"from": "1122",
 			"to": "1128"
@@ -268,6 +302,7 @@
 			"wd": "Q3760960",
 			"name": "Gerardo Primiero",
 			"importance": 1,
+			"died": "1128",
 			"office": "Q27981384",
 			"from": "1122"
 		},
@@ -275,6 +310,8 @@
 			"wd": "Q101789",
 			"name": "Egilbert",
 			"importance": 5,
+			"born": "1065-05-23",
+			"died": "1146-06-05",
 			"office": "Q27981384",
 			"from": "1129",
 			"to": "1130"
@@ -284,6 +321,7 @@
 			"name": "Pellegrino I of Aquileia",
 			"wiki": "Pellegrinus_I_of_Aquileia",
 			"importance": 5,
+			"died": "1161-08-15",
 			"office": "Q27981384",
 			"from": "1130",
 			"to": "1161"
@@ -293,6 +331,8 @@
 			"name": "Ulrich II of Aquileia",
 			"wiki": "Ulrich_II_of_Aquileia",
 			"importance": 6,
+			"born": "1150~c",
+			"died": "1182-04-08",
 			"office": "Q27981384",
 			"from": "1161",
 			"to": "1182"
@@ -302,6 +342,8 @@
 			"name": "Ulrich II of Aquileia",
 			"wiki": "Ulrich_II_of_Aquileia",
 			"importance": 6,
+			"born": "1150~c",
+			"died": "1182-04-08",
 			"office": "Q27981384",
 			"from": "1161"
 		},
@@ -310,6 +352,8 @@
 			"name": "Godfrey of Hohenstaufen",
 			"wiki": "Godfrey_(patriarch_of_Aquileia)",
 			"importance": 5,
+			"born": "1150~c",
+			"died": "1194-10-16",
 			"office": "Q27981384",
 			"from": "1182",
 			"to": "1194"
@@ -319,6 +363,8 @@
 			"name": "Godfrey of Hohenstaufen",
 			"wiki": "Godfrey_(patriarch_of_Aquileia)",
 			"importance": 5,
+			"born": "1150~c",
+			"died": "1194-10-16",
 			"office": "Q27981384",
 			"from": "1182"
 		},
@@ -327,6 +373,8 @@
 			"name": "Pellegrino II of Aquileia",
 			"wiki": "Pellegrino_II_of_Aquileia",
 			"importance": 3,
+			"born": "1140",
+			"died": "1204",
 			"office": "Q27981384",
 			"from": "1195",
 			"to": "1204"
@@ -336,6 +384,8 @@
 			"name": "Pellegrino II of Aquileia",
 			"wiki": "Pellegrino_II_of_Aquileia",
 			"importance": 3,
+			"born": "1140",
+			"died": "1204",
 			"office": "Q27981384",
 			"from": "1195"
 		},
@@ -344,6 +394,8 @@
 			"name": "Wolfger von Erla",
 			"wiki": "Wolfger_von_Erla",
 			"importance": 7,
+			"born": "1140",
+			"died": "1218-01-30",
 			"office": "Q27981384",
 			"from": "1204"
 		},
@@ -352,6 +404,8 @@
 			"name": "Wolfger von Erla",
 			"wiki": "Wolfger_von_Erla",
 			"importance": 7,
+			"born": "1140",
+			"died": "1218-01-30",
 			"office": "Q27981384",
 			"from": "1204-07-01"
 		},
@@ -360,6 +414,8 @@
 			"name": "Berthold",
 			"wiki": "Berthold_(patriarch_of_Aquileia)",
 			"importance": 17,
+			"born": "1180",
+			"died": "1251-05-30",
 			"office": "Q27981384",
 			"from": "1218-04-03",
 			"to": "1251-05-30"
@@ -369,6 +425,8 @@
 			"name": "Gregorio di Montelongo",
 			"wiki": "Gregorio_di_Montelongo",
 			"importance": 8,
+			"born": "1200",
+			"died": "1269-09-15",
 			"office": "Q27981384",
 			"from": "1251-12-06",
 			"to": "1269-09-15"
@@ -378,6 +436,8 @@
 			"name": "Raimondo della Torre",
 			"wiki": "Raimondo_della_Torre",
 			"importance": 9,
+			"born": "1230",
+			"died": "1299-03-02",
 			"office": "Q27981384",
 			"from": "1273",
 			"to": "1299"
@@ -387,6 +447,8 @@
 			"name": "Pietro Gerra",
 			"wiki": "Pietro_Gerra",
 			"importance": 3,
+			"born": "1201~c",
+			"died": "1301-02-27",
 			"office": "Q27981384",
 			"from": "1299"
 		},
@@ -395,6 +457,8 @@
 			"name": "Pietro Gerra",
 			"wiki": "Pietro_Gerra",
 			"importance": 3,
+			"born": "1201~c",
+			"died": "1301-02-27",
 			"office": "Q27981384",
 			"from": "1299-07-15",
 			"to": "1301-02-27"
@@ -404,6 +468,8 @@
 			"name": "Ottobuono di Razzi",
 			"wiki": "Ottobuono_di_Razzi",
 			"importance": 6,
+			"born": "1201~c",
+			"died": "1315-01-11",
 			"office": "Q27981384",
 			"from": "1302"
 		},
@@ -412,6 +478,8 @@
 			"name": "Ottobuono di Razzi",
 			"wiki": "Ottobuono_di_Razzi",
 			"importance": 6,
+			"born": "1201~c",
+			"died": "1315-01-11",
 			"office": "Q27981384",
 			"from": "1302"
 		},
@@ -420,6 +488,8 @@
 			"name": "Cassono della Torre",
 			"wiki": "Cassone_della_Torre",
 			"importance": 8,
+			"born": "1301~c",
+			"died": "1318-08-28",
 			"office": "Q27981384",
 			"from": "1317-01-18",
 			"to": "1318-08-28"
@@ -429,6 +499,8 @@
 			"name": "Cassono della Torre",
 			"wiki": "Cassone_della_Torre",
 			"importance": 8,
+			"born": "1301~c",
+			"died": "1318-08-28",
 			"office": "Q27981384",
 			"from": "1317"
 		},
@@ -437,6 +509,7 @@
 			"name": "Pagano della Torre",
 			"wiki": "Pagano_della_Torre",
 			"importance": 7,
+			"died": "1331-12-27",
 			"office": "Q27981384",
 			"from": "1319-03-31",
 			"to": "1331-12-27"
@@ -446,6 +519,8 @@
 			"name": "Bertram of St. Genesius",
 			"wiki": "Bertrand_of_Saint-Geniès",
 			"importance": 7,
+			"born": "1258",
+			"died": "1350-06-14",
 			"office": "Q27981384",
 			"from": "1334",
 			"to": "1350"
@@ -455,6 +530,8 @@
 			"name": "Nicolaus of Luxemburg",
 			"wiki": "Nicolaus_of_Luxemburg",
 			"importance": 11,
+			"born": "1322",
+			"died": "1358-07-21",
 			"office": "Q27981384",
 			"from": "1350-10-30",
 			"to": "1358-08-07"
@@ -464,6 +541,7 @@
 			"name": "Lodovico della Torre",
 			"wiki": "Lodovico_della_Torre",
 			"importance": 4,
+			"died": "1365-08-07",
 			"office": "Q27981384",
 			"from": "1359-05-18",
 			"to": "1365-08-07"
@@ -473,6 +551,8 @@
 			"name": "Marquard of Randeck",
 			"wiki": "Marquard_of_Randeck",
 			"importance": 7,
+			"born": "1296",
+			"died": "1381-01-11",
 			"office": "Q27981384",
 			"from": "1365-08-31",
 			"to": "1381-01-11"
@@ -482,6 +562,8 @@
 			"name": "Philippe of Alençon",
 			"wiki": "Philip_of_Alençon",
 			"importance": 12,
+			"born": "1338",
+			"died": "1397-08-24",
 			"office": "Q27981384",
 			"from": "1381"
 		},
@@ -489,6 +571,8 @@
 			"wd": "Q30005102",
 			"name": "John of Moravia",
 			"importance": 8,
+			"born": "1345",
+			"died": "1394-10-20",
 			"office": "Q27981384",
 			"from": "1387"
 		},
@@ -496,6 +580,8 @@
 			"wd": "Q30005102",
 			"name": "John of Moravia",
 			"importance": 8,
+			"born": "1345",
+			"died": "1394-10-20",
 			"office": "Q27981384",
 			"from": "1388-06-21",
 			"to": "1394"
@@ -505,6 +591,8 @@
 			"name": "Antonio Caetani",
 			"wiki": "Antonio_Caetani_(seniore)",
 			"importance": 8,
+			"born": "1360",
+			"died": "1412-01-20",
 			"office": "Q27981384",
 			"from": "1395-02-04",
 			"to": "1402-02-11"
@@ -514,6 +602,8 @@
 			"name": "Antonio Caetani",
 			"wiki": "Antonio_Caetani_(seniore)",
 			"importance": 8,
+			"born": "1360",
+			"died": "1412-01-20",
 			"office": "Q27981384",
 			"from": "1395"
 		},
@@ -522,6 +612,8 @@
 			"name": "Antonio Panciera",
 			"wiki": "Antonio_Panciera",
 			"importance": 10,
+			"born": "1350",
+			"died": "1431-07-12",
 			"office": "Q27981384",
 			"from": "1402-03-08"
 		},
@@ -530,6 +622,8 @@
 			"name": "Antonio Panciera",
 			"wiki": "Antonio_Panciera",
 			"importance": 10,
+			"born": "1350",
+			"died": "1431-07-12",
 			"office": "Q27981384",
 			"from": "1402"
 		},
@@ -537,6 +631,8 @@
 			"wd": "Q3620364",
 			"name": "Antonio da Ponte",
 			"importance": 1,
+			"born": "1400~c",
+			"died": "1429",
 			"office": "Q27981384",
 			"from": "1409"
 		},
@@ -545,6 +641,8 @@
 			"name": "Louis of Teck",
 			"wiki": "Louis_of_Teck",
 			"importance": 6,
+			"born": "1350~c",
+			"died": "1439-07",
 			"office": "Q27981384",
 			"from": "1412"
 		},
@@ -553,6 +651,8 @@
 			"name": "Louis of Teck",
 			"wiki": "Louis_of_Teck",
 			"importance": 6,
+			"born": "1350~c",
+			"died": "1439-07",
 			"office": "Q27981384",
 			"from": "1418",
 			"to": "1439"
@@ -562,6 +662,8 @@
 			"name": "Ludovico Trevisan",
 			"wiki": "Ludovico_Trevisan",
 			"importance": 12,
+			"born": "1401-11-23",
+			"died": "1465-03-31",
 			"office": "Q27981384",
 			"from": "1439",
 			"to": "1465"
@@ -571,6 +673,8 @@
 			"name": "Ludovico Trevisan",
 			"wiki": "Ludovico_Trevisan",
 			"importance": 12,
+			"born": "1401-11-23",
+			"died": "1465-03-31",
 			"office": "Q27981384",
 			"from": "1439"
 		},
@@ -579,6 +683,8 @@
 			"name": "Ludovico Trevisan",
 			"wiki": "Ludovico_Trevisan",
 			"importance": 12,
+			"born": "1401-11-23",
+			"died": "1465-03-31",
 			"office": "Q27981384",
 			"from": "1439-12-27",
 			"to": "1465-03-31"
@@ -588,6 +694,8 @@
 			"name": "Marco Barbo",
 			"wiki": "Marco_Barbo",
 			"importance": 12,
+			"born": "1420",
+			"died": "1491-03-20",
 			"office": "Q27981384",
 			"from": "1470-03-27",
 			"to": "1491-03-11"
@@ -597,6 +705,8 @@
 			"name": "Marco Barbo",
 			"wiki": "Marco_Barbo",
 			"importance": 12,
+			"born": "1420",
+			"died": "1491-03-20",
 			"office": "Q27981384",
 			"from": "1470"
 		},
@@ -605,6 +715,8 @@
 			"name": "Ermolao Barbaro",
 			"wiki": "Ermolao_Barbaro",
 			"importance": 17,
+			"born": "1453-05-30",
+			"died": "1493-06-23",
 			"office": "Q27981384",
 			"from": "1491"
 		},
@@ -613,6 +725,8 @@
 			"name": "Ermolao Barbaro",
 			"wiki": "Ermolao_Barbaro",
 			"importance": 17,
+			"born": "1453-05-30",
+			"died": "1493-06-23",
 			"office": "Q27981384",
 			"from": "1491"
 		},
@@ -620,6 +734,8 @@
 			"wd": "Q3876555",
 			"name": "Nicolò Donà",
 			"importance": 2,
+			"born": "1434",
+			"died": "1497-09-12",
 			"office": "Q27981384",
 			"from": "1493"
 		},
@@ -627,6 +743,8 @@
 			"wd": "Q3876555",
 			"name": "Nicolò Donà",
 			"importance": 2,
+			"born": "1434",
+			"died": "1497-09-12",
 			"office": "Q27981384",
 			"from": "1493-11-13",
 			"to": "1497-09-12"
@@ -636,6 +754,8 @@
 			"name": "Domenico Grimani",
 			"wiki": "Domenico_Grimani",
 			"importance": 16,
+			"born": "1461-02-28",
+			"died": "1523-09-05",
 			"office": "Q27981384",
 			"from": "1497"
 		},
@@ -644,6 +764,8 @@
 			"name": "Domenico Grimani",
 			"wiki": "Domenico_Grimani",
 			"importance": 16,
+			"born": "1461-02-28",
+			"died": "1523-09-05",
 			"office": "Q27981384",
 			"from": "1497-09-22",
 			"to": "1517-01-29"
@@ -653,6 +775,8 @@
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(cardinal)",
 			"importance": 16,
+			"born": "1488",
+			"died": "1546-10-08",
 			"office": "Q27981384",
 			"from": "1517-01-29",
 			"to": "1529-04-28"
@@ -662,6 +786,8 @@
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(cardinal)",
 			"importance": 16,
+			"born": "1488",
+			"died": "1546-10-08",
 			"office": "Q27981384",
 			"from": "1517"
 		},
@@ -669,6 +795,8 @@
 			"wd": "Q1461146",
 			"name": "Marco Grimani",
 			"importance": 4,
+			"born": "1494",
+			"died": "1544",
 			"office": "Q27981384",
 			"from": "1529-04-28",
 			"to": "1533"
@@ -677,6 +805,8 @@
 			"wd": "Q1461146",
 			"name": "Marco Grimani",
 			"importance": 4,
+			"born": "1494",
+			"died": "1544",
 			"office": "Q27981384",
 			"from": "1529"
 		},
@@ -685,6 +815,8 @@
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(cardinal)",
 			"importance": 16,
+			"born": "1488",
+			"died": "1546-10-08",
 			"office": "Q27981384",
 			"from": "1535"
 		},
@@ -693,6 +825,8 @@
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(cardinal)",
 			"importance": 16,
+			"born": "1488",
+			"died": "1546-10-08",
 			"office": "Q27981384",
 			"from": "1535-09-27",
 			"to": "1545-04-02"
@@ -702,6 +836,8 @@
 			"name": "Giovanni Grimani",
 			"wiki": "Giovanni_Grimani",
 			"importance": 6,
+			"born": "1506-07-18",
+			"died": "1593-10-03",
 			"office": "Q27981384",
 			"from": "1545"
 		},
@@ -710,6 +846,8 @@
 			"name": "Daniele Barbaro",
 			"wiki": "Daniele_Barbaro",
 			"importance": 23,
+			"born": "1513-02-18",
+			"died": "1570-04-23",
 			"office": "Q27981384",
 			"from": "1550-12-17",
 			"to": "1574"
@@ -727,6 +865,8 @@
 			"name": "Giovanni Grimani",
 			"wiki": "Giovanni_Grimani",
 			"importance": 6,
+			"born": "1506-07-18",
+			"died": "1593-10-03",
 			"office": "Q27981384",
 			"from": "1585",
 			"to": "1593"
@@ -736,6 +876,8 @@
 			"name": "Francesco Barbaro",
 			"wiki": "Francesco_Barbaro_(patriarch_of_Aquileia)",
 			"importance": 4,
+			"born": "1546",
+			"died": "1616-04-27",
 			"office": "Q27981384",
 			"from": "1593"
 		},
@@ -744,6 +886,8 @@
 			"name": "Francesco Barbaro",
 			"wiki": "Francesco_Barbaro_(patriarch_of_Aquileia)",
 			"importance": 4,
+			"born": "1546",
+			"died": "1616-04-27",
 			"office": "Q27981384",
 			"from": "1593-10-03"
 		},
@@ -751,6 +895,8 @@
 			"wd": "Q3732085",
 			"name": "Ermolao II Barbaro",
 			"importance": 2,
+			"born": "1548-10-10",
+			"died": "1622-12-22",
 			"office": "Q27981384",
 			"from": "1616-04-01"
 		},
@@ -759,6 +905,8 @@
 			"name": "Antonio Grimani",
 			"wiki": "Antonio_Grimani_(patriarch)",
 			"importance": 3,
+			"born": "1557",
+			"died": "1628-01-26",
 			"office": "Q27981384",
 			"from": "1622-12-22"
 		},
@@ -767,6 +915,8 @@
 			"name": "Agostino Gradenigo",
 			"wiki": "Agostino_Gradenigo",
 			"importance": 3,
+			"born": "1570-11-18",
+			"died": "1629-09-26",
 			"office": "Q27981384",
 			"from": "1628-01-26",
 			"to": "1629-09-25"
@@ -776,6 +926,8 @@
 			"name": "Agostino Gradenigo",
 			"wiki": "Agostino_Gradenigo",
 			"importance": 3,
+			"born": "1570-11-18",
+			"died": "1629-09-26",
 			"office": "Q27981384",
 			"from": "1628"
 		},
@@ -784,6 +936,8 @@
 			"name": "Marco Gradenigo",
 			"wiki": "Marco_Gradenigo_(patriarch_of_Aquileia)",
 			"importance": 3,
+			"born": "1589-10-14",
+			"died": "1656-02-16",
 			"office": "Q27981384",
 			"from": "1629"
 		},
@@ -792,6 +946,8 @@
 			"name": "Marco Gradenigo",
 			"wiki": "Marco_Gradenigo_(patriarch_of_Aquileia)",
 			"importance": 3,
+			"born": "1589-10-14",
+			"died": "1656-02-16",
 			"office": "Q27981384",
 			"from": "1629-09-25",
 			"to": "1656-02-16"
@@ -801,6 +957,8 @@
 			"name": "Gerolamo Gradenigo",
 			"wiki": "Gerolamo_Gradenigo",
 			"importance": 2,
+			"born": "1597-08",
+			"died": "1657-12-29",
 			"office": "Q27981384",
 			"from": "1656-02-16",
 			"to": "1657-12-19"
@@ -810,6 +968,8 @@
 			"name": "Giovanni Dolfin",
 			"wiki": "Giovanni_Delfino_(cardinal)",
 			"importance": 10,
+			"born": "1617-04-22",
+			"died": "1699-07-19",
 			"office": "Q27981384",
 			"from": "1657",
 			"to": "1699"
@@ -818,6 +978,8 @@
 			"wd": "Q3708533",
 			"name": "Dionisio Dolfin",
 			"importance": 4,
+			"born": "1663",
+			"died": "1734-08-13",
 			"office": "Q27981384",
 			"from": "1699-07-20",
 			"to": "1734-08-13"
@@ -826,6 +988,8 @@
 			"wd": "Q3014934",
 			"name": "Daniele Dolfin",
 			"importance": 9,
+			"born": "1688-01-22",
+			"died": "1762-03-13",
 			"office": "Q27981384",
 			"from": "1734-08-13",
 			"to": "1751-07-06"

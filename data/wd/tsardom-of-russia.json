@@ -57,6 +57,8 @@
 			"name": "Ivan the Terrible",
 			"wiki": "Ivan_the_Terrible",
 			"importance": 117,
+			"born": "1530-09-04",
+			"died": "1584-03-28",
 			"office": "Q12370489",
 			"from": "1547-01-26",
 			"to": "1584"
@@ -66,6 +68,8 @@
 			"name": "Feodor I of Russia",
 			"wiki": "Feodor_I_of_Russia",
 			"importance": 64,
+			"born": "1557-06-10",
+			"died": "1598-01-17",
 			"office": "Q12370489",
 			"from": "1584-03-18",
 			"to": "1598-01-07"
@@ -75,6 +79,8 @@
 			"name": "Irina Godunova",
 			"wiki": "Irina_Godunova",
 			"importance": 18,
+			"born": "1557",
+			"died": "1603-10-26",
 			"office": "Q12370489",
 			"from": "1598-01-16",
 			"to": "1598-02-21"
@@ -84,6 +90,8 @@
 			"name": "Boris Godunov",
 			"wiki": "Boris_Godunov",
 			"importance": 72,
+			"born": "1552-08-22",
+			"died": "1605-04-23",
 			"office": "Q12370489",
 			"from": "1598-02-17",
 			"to": "1605-04-13"
@@ -93,6 +101,8 @@
 			"name": "Feodor II of Russia",
 			"wiki": "Feodor_II_of_Russia",
 			"importance": 52,
+			"born": "1589",
+			"died": "1605-06-20",
 			"office": "Q12370489",
 			"from": "1605-04-13",
 			"to": "1605-06-01"
@@ -102,6 +112,8 @@
 			"name": "False Dmitriy I",
 			"wiki": "False_Dmitry_I",
 			"importance": 55,
+			"born": "1582-10-19",
+			"died": "1606-05-27",
 			"office": "Q12370489",
 			"from": "1605-06-01",
 			"to": "1606-05-17"
@@ -111,6 +123,8 @@
 			"name": "Vasili IV of Russia",
 			"wiki": "Vasili_IV_of_Russia",
 			"importance": 57,
+			"born": "1552",
+			"died": "1612-09-12",
 			"office": "Q12370489",
 			"from": "1606",
 			"to": "1610"
@@ -120,6 +134,8 @@
 			"name": "Władysław IV Vasa",
 			"wiki": "Władysław_IV_Vasa",
 			"importance": 55,
+			"born": "1595-06-09",
+			"died": "1648-05-20",
 			"office": "Q12370489",
 			"from": "1610",
 			"to": "1613"
@@ -129,6 +145,8 @@
 			"name": "Michael I of Russia",
 			"wiki": "Michael_of_Russia",
 			"importance": 72,
+			"born": "1596-07-22",
+			"died": "1645-07-23",
 			"office": "Q12370489",
 			"from": "1613-03-27",
 			"to": "1645"
@@ -138,6 +156,8 @@
 			"name": "Feodor III of Russia",
 			"wiki": "Feodor_III_of_Russia",
 			"importance": 61,
+			"born": "1661-06-09",
+			"died": "1682-05-07",
 			"office": "Q12370489",
 			"from": "1676",
 			"to": "1682"
@@ -147,6 +167,8 @@
 			"name": "Peter the Great",
 			"wiki": "Peter_the_Great",
 			"importance": 183,
+			"born": "1672-06-09",
+			"died": "1725-02-08",
 			"office": "Q12370489",
 			"from": "1682-05-07",
 			"to": "1721-11-02"
@@ -156,6 +178,8 @@
 			"name": "Ivan V of Russia",
 			"wiki": "Ivan_V_of_Russia",
 			"importance": 65,
+			"born": "1666-09-06",
+			"died": "1696-02-08",
 			"office": "Q12370489",
 			"from": "1682",
 			"to": "1696"

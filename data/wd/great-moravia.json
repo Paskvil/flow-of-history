@@ -37,6 +37,8 @@
 			"name": "Mojmir I",
 			"wiki": "Mojmir_I_of_Moravia",
 			"importance": 27,
+			"born": "795",
+			"died": "846",
 			"office": "Q9381558"
 		},
 		{
@@ -44,6 +46,8 @@
 			"name": "Mojmir II",
 			"wiki": "Mojmir_II_of_Moravia",
 			"importance": 21,
+			"born": "871~d",
+			"died": "906",
 			"office": "Q9381558"
 		},
 		{
@@ -51,6 +55,7 @@
 			"name": "Rastislav",
 			"wiki": "Rastislav_of_Moravia",
 			"importance": 33,
+			"born": "820",
 			"office": "Q9381558"
 		},
 		{
@@ -58,6 +63,8 @@
 			"name": "Svatopluk I",
 			"wiki": "Svatopluk_I_of_Moravia",
 			"importance": 34,
+			"born": "840",
+			"died": "894",
 			"office": "Q9381558"
 		}
 	]

@@ -65,6 +65,8 @@
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
 			"importance": 90,
+			"born": "1768-02-12",
+			"died": "1835-03-02",
 			"office": "Q166877",
 			"from": "1804-08-11",
 			"to": "1835-03-02"
@@ -74,6 +76,8 @@
 			"name": "Ferdinand I of Austria",
 			"wiki": "Ferdinand_I_of_Austria",
 			"importance": 67,
+			"born": "1793-04-19",
+			"died": "1875-06-29",
 			"office": "Q166877",
 			"from": "1835-03-02",
 			"to": "1848-12-02"
@@ -83,6 +87,8 @@
 			"name": "Franz Joseph I of Austria",
 			"wiki": "Franz_Joseph_I",
 			"importance": 100,
+			"born": "1830-08-18",
+			"died": "1916-11-21",
 			"office": "Q166877",
 			"from": "1848-12-02",
 			"to": "1916-11-21"
@@ -92,6 +98,8 @@
 			"name": "Charles I of Austria",
 			"wiki": "Charles_I_of_Austria",
 			"importance": 72,
+			"born": "1887-08-17",
+			"died": "1922-04-01",
 			"office": "Q166877",
 			"from": "1916-11-21",
 			"to": "1918-11-12"

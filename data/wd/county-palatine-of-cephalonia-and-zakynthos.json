@@ -33,6 +33,8 @@
 			"name": "Riccardo Orsini",
 			"wiki": "Richard_Orsini",
 			"importance": 14,
+			"born": "1230",
+			"died": "1303",
 			"office": "Q27068005",
 			"from": "1250~d",
 			"to": "1304"
@@ -42,6 +44,8 @@
 			"name": "John I Orsini",
 			"wiki": "John_I_Orsini",
 			"importance": 13,
+			"born": "1300~c",
+			"died": "1317",
 			"office": "Q27068005",
 			"from": "1303",
 			"to": "1317"
@@ -51,6 +55,8 @@
 			"name": "Nicholas Orsini",
 			"wiki": "Nicholas_Orsini",
 			"importance": 18,
+			"born": "1295",
+			"died": "1323",
 			"office": "Q27068005",
 			"from": "1317",
 			"to": "1323"
@@ -60,6 +66,8 @@
 			"name": "John II Orsini",
 			"wiki": "John_II_Orsini",
 			"importance": 21,
+			"born": "1300",
+			"died": "1337",
 			"office": "Q27068005",
 			"from": "1323",
 			"to": "1325"
@@ -68,6 +76,7 @@
 			"wd": "Q59584783",
 			"name": "Antonio Tocco",
 			"importance": 3,
+			"born": "1500~c",
 			"office": "Q27068005"
 		},
 		{
@@ -75,6 +84,8 @@
 			"name": "Carlo I Tocco",
 			"wiki": "Carlo_I_Tocco",
 			"importance": 18,
+			"born": "1301~c",
+			"died": "1429-07-13",
 			"office": "Q27068005"
 		},
 		{
@@ -82,6 +93,7 @@
 			"name": "Carlo II Tocco",
 			"wiki": "Carlo_II_Tocco",
 			"importance": 16,
+			"died": "1448",
 			"office": "Q27068005"
 		},
 		{
@@ -89,6 +101,8 @@
 			"name": "John of Gravina",
 			"wiki": "John_of_Gravina",
 			"importance": 20,
+			"born": "1294",
+			"died": "1336-04-13",
 			"office": "Q27068005"
 		},
 		{
@@ -96,6 +110,8 @@
 			"name": "Leonardo I Tocco",
 			"wiki": "Leonardo_I_Tocco",
 			"importance": 12,
+			"born": "1310",
+			"died": "1381",
 			"office": "Q27068005"
 		},
 		{
@@ -103,6 +119,8 @@
 			"name": "Leonardo III Tocco",
 			"wiki": "Leonardo_III_Tocco",
 			"importance": 19,
+			"born": "1500~c",
+			"died": "1499",
 			"office": "Q27068005"
 		},
 		{
@@ -110,12 +128,16 @@
 			"name": "Maio I Orsini",
 			"wiki": "Matthew_Orsini",
 			"importance": 13,
+			"born": "1200~c",
+			"died": "1238",
 			"office": "Q27068005"
 		},
 		{
 			"wd": "Q444109",
 			"name": "Matteo II Orsini",
 			"importance": 6,
+			"born": "1200~m",
+			"died": "1300~c",
 			"office": "Q27068005"
 		},
 		{
@@ -123,6 +145,8 @@
 			"name": "Robert, Prince of Taranto",
 			"wiki": "Robert_of_Taranto",
 			"importance": 21,
+			"born": "1318",
+			"died": "1364-09-10",
 			"office": "Q27068005"
 		}
 	]

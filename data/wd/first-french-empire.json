@@ -73,6 +73,8 @@
 			"name": "Napoleon",
 			"wiki": "Napoleon",
 			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
 			"office": "Q5373953",
 			"from": "1804-05-18",
 			"to": "1814-04-06"
@@ -82,6 +84,8 @@
 			"name": "Napoleon",
 			"wiki": "Napoleon",
 			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
 			"office": "Q5373953",
 			"from": "1815-03-20",
 			"to": "1815-06-22"
@@ -91,6 +95,8 @@
 			"name": "Napoleon III",
 			"wiki": "Napoleon_III",
 			"importance": 128,
+			"born": "1808-04-20",
+			"died": "1873-01-09",
 			"office": "Q5373953",
 			"from": "1852-12-02",
 			"to": "1870-09-04"

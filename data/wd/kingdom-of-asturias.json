@@ -41,6 +41,8 @@
 			"name": "Pelagius",
 			"wiki": "Pelagius_of_Asturias",
 			"importance": 55,
+			"born": "685",
+			"died": "737",
 			"office": "Q58769733",
 			"from": "718",
 			"to": "737"
@@ -50,6 +52,8 @@
 			"name": "Favila of Asturias",
 			"wiki": "Favila_of_Asturias",
 			"importance": 35,
+			"born": "700~d",
+			"died": "739",
 			"office": "Q58769733",
 			"from": "737",
 			"to": "739"
@@ -59,6 +63,8 @@
 			"name": "Alfonso I of Asturias",
 			"wiki": "Alfonso_I_of_Asturias",
 			"importance": 38,
+			"born": "705",
+			"died": "757",
 			"office": "Q58769733",
 			"from": "739",
 			"to": "757"
@@ -68,6 +74,8 @@
 			"name": "Fruela I of Asturias",
 			"wiki": "Fruela_I_of_Asturias",
 			"importance": 35,
+			"born": "722",
+			"died": "768-01-18",
 			"office": "Q58769733",
 			"from": "757",
 			"to": "768"
@@ -77,6 +85,8 @@
 			"name": "Aurelius of Asturias",
 			"wiki": "Aurelius_of_Asturias",
 			"importance": 32,
+			"born": "740",
+			"died": "774",
 			"office": "Q58769733",
 			"from": "768",
 			"to": "774"
@@ -86,6 +96,8 @@
 			"name": "Silo of Asturias",
 			"wiki": "Silo_of_Asturias",
 			"importance": 34,
+			"born": "800~c",
+			"died": "783",
 			"office": "Q58769733",
 			"from": "774",
 			"to": "783"
@@ -95,6 +107,8 @@
 			"name": "Mauregatus",
 			"wiki": "Mauregatus",
 			"importance": 30,
+			"born": "800~c",
+			"died": "788",
 			"office": "Q58769733",
 			"from": "783",
 			"to": "788"
@@ -104,6 +118,8 @@
 			"name": "Bermudo I of Asturias",
 			"wiki": "Bermudo_I_of_Asturias",
 			"importance": 30,
+			"born": "750",
+			"died": "797",
 			"office": "Q58769733",
 			"from": "788",
 			"to": "791"
@@ -113,6 +129,8 @@
 			"name": "Alfonso II of Asturias",
 			"wiki": "Alfonso_II_of_Asturias",
 			"importance": 39,
+			"born": "759",
+			"died": "842-03-20",
 			"office": "Q58769733",
 			"from": "791",
 			"to": "842"
@@ -122,6 +140,8 @@
 			"name": "Ramiro I of Asturias",
 			"wiki": "Ramiro_I_of_Asturias",
 			"importance": 36,
+			"born": "791",
+			"died": "850-02-05",
 			"office": "Q58769733",
 			"from": "842",
 			"to": "850"
@@ -131,6 +151,8 @@
 			"name": "Ordoño I of Asturias",
 			"wiki": "Ordoño_I_of_Asturias",
 			"importance": 34,
+			"born": "821",
+			"died": "866-05-31",
 			"office": "Q58769733",
 			"from": "850",
 			"to": "866"
@@ -140,6 +162,8 @@
 			"name": "Alfonso III of Asturias",
 			"wiki": "Alfonso_III_of_Asturias",
 			"importance": 46,
+			"born": "852",
+			"died": "910-12-25",
 			"office": "Q58769733",
 			"from": "866",
 			"to": "910"
@@ -149,6 +173,8 @@
 			"name": "Fruela II of Asturias",
 			"wiki": "Fruela_II_of_Asturias",
 			"importance": 34,
+			"born": "874",
+			"died": "925",
 			"office": "Q58769733",
 			"from": "910",
 			"to": "924"

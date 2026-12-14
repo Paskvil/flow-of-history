@@ -61,6 +61,8 @@
 			"name": "Mu'awiya I",
 			"wiki": "Mu'awiya_I",
 			"importance": 91,
+			"born": "603",
+			"died": "680",
 			"office": "Q67497236",
 			"from": "661-07-31",
 			"to": "680-04-30"
@@ -70,6 +72,8 @@
 			"name": "Yazid I",
 			"wiki": "Yazid_I",
 			"importance": 65,
+			"born": "646",
+			"died": "683-11-14",
 			"office": "Q67497236",
 			"from": "680-04-30",
 			"to": "683-11-14"
@@ -79,6 +83,8 @@
 			"name": "Mu'awiya II",
 			"wiki": "Mu'awiya_II",
 			"importance": 53,
+			"born": "661-03-31",
+			"died": "684-06",
 			"office": "Q67497236",
 			"from": "683-11-14",
 			"to": "684-06"
@@ -88,6 +94,8 @@
 			"name": "Marwan I",
 			"wiki": "Marwan_I",
 			"importance": 57,
+			"born": "623-03-31",
+			"died": "685-05-10",
 			"office": "Q67497236",
 			"from": "684-06",
 			"to": "685-05-10"
@@ -97,6 +105,8 @@
 			"name": "Abd al-Malik ibn Marwan",
 			"wiki": "Abd_al-Malik_ibn_Marwan",
 			"importance": 73,
+			"born": "646",
+			"died": "705-10-13",
 			"office": "Q67497236",
 			"from": "685-04-15",
 			"to": "705-10-08"
@@ -106,6 +116,8 @@
 			"name": "Al-Walid I",
 			"wiki": "Al-Walid_I",
 			"importance": 53,
+			"born": "668",
+			"died": "715-02-27",
 			"office": "Q67497236",
 			"from": "705-10-13",
 			"to": "715-02-27"
@@ -115,6 +127,8 @@
 			"name": "Sulayman ibn Abd al-Malik",
 			"wiki": "Sulayman_ibn_Abd_al-Malik",
 			"importance": 52,
+			"born": "675",
+			"died": "717-09-28",
 			"office": "Q67497236",
 			"from": "715-02-27",
 			"to": "717-09-28"
@@ -124,6 +138,8 @@
 			"name": "Umar II",
 			"wiki": "Umar_ibn_Abd_al-Aziz",
 			"importance": 70,
+			"born": "681-11-05",
+			"died": "720-02-09",
 			"office": "Q67497236",
 			"from": "717-09-28",
 			"to": "720-02-09"
@@ -133,6 +149,8 @@
 			"name": "Yazid II",
 			"wiki": "Yazid_II",
 			"importance": 43,
+			"born": "687",
+			"died": "724-02-01",
 			"office": "Q67497236",
 			"from": "720-02-13",
 			"to": "724-02-01"
@@ -142,6 +160,8 @@
 			"name": "Hisham ibn Abd al-Malik",
 			"wiki": "Hisham_ibn_Abd_al-Malik",
 			"importance": 46,
+			"born": "691",
+			"died": "743-02-10",
 			"office": "Q67497236",
 			"from": "724-01-30",
 			"to": "743-02-10"
@@ -151,6 +171,8 @@
 			"name": "Al-Walid II",
 			"wiki": "Al-Walid_II",
 			"importance": 48,
+			"born": "700~d",
+			"died": "744",
 			"office": "Q67497236",
 			"from": "743-02-10",
 			"to": "744-04-21"
@@ -160,6 +182,8 @@
 			"name": "Yazid III",
 			"wiki": "Yazid_III",
 			"importance": 43,
+			"born": "701",
+			"died": "744-09-29",
 			"office": "Q67497236",
 			"from": "744-04-21",
 			"to": "744-10-08"
@@ -169,6 +193,7 @@
 			"name": "Ibrahim ibn al-Walid",
 			"wiki": "Ibrahim_ibn_al-Walid",
 			"importance": 39,
+			"died": "750-02-02",
 			"office": "Q67497236",
 			"from": "744-10-08",
 			"to": "744-12-08"
@@ -178,6 +203,8 @@
 			"name": "Marwan II",
 			"wiki": "Marwan_II",
 			"importance": 48,
+			"born": "688",
+			"died": "750-08-10",
 			"office": "Q67497236",
 			"from": "744-12-08",
 			"to": "750-01-29"

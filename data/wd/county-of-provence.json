@@ -23,6 +23,8 @@
 			"name": "Gerberga, Countess of Provence",
 			"wiki": "Gerberga_of_Provence",
 			"importance": 18,
+			"born": "1060",
+			"died": "1115",
 			"office": "Q21095877",
 			"from": "1093",
 			"to": "1115"
@@ -32,6 +34,8 @@
 			"name": "Douce I, Countess of Provence",
 			"wiki": "Douce_I_of_Provence",
 			"importance": 20,
+			"born": "1090",
+			"died": "1129",
 			"office": "Q21095877",
 			"from": "1112-02-10",
 			"to": "1129"
@@ -41,6 +45,8 @@
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
 			"importance": 33,
+			"born": "1082-11-17",
+			"died": "1131-07-26",
 			"office": "Q21095877",
 			"from": "1112-02-10",
 			"to": "1131-07-26"
@@ -50,6 +56,8 @@
 			"name": "Alfonso II of Aragon",
 			"wiki": "Alfonso_II_of_Aragon",
 			"importance": 46,
+			"born": "1157-04-01",
+			"died": "1196-05-02",
 			"office": "Q21095877",
 			"from": "1167",
 			"to": "1173"
@@ -59,6 +67,8 @@
 			"name": "Ramon Berenguer III, Count of Provence",
 			"wiki": "Ramon_Berenguer_III_of_Provence",
 			"importance": 20,
+			"born": "1158",
+			"died": "1181-04-05",
 			"office": "Q21095877",
 			"from": "1173",
 			"to": "1181-04-12"
@@ -68,6 +78,8 @@
 			"name": "Sancho, Count of Provence",
 			"wiki": "Sancho_of_Provence",
 			"importance": 17,
+			"born": "1161",
+			"died": "1223",
 			"office": "Q21095877",
 			"from": "1181-04-12",
 			"to": "1185"
@@ -85,6 +97,8 @@
 			"name": "Louis XVIII of France",
 			"wiki": "Louis_XVIII",
 			"importance": 90,
+			"born": "1755-11-17",
+			"died": "1824-09-16",
 			"office": "Q21095877",
 			"from": "1755"
 		},

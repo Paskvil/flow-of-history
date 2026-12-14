@@ -45,6 +45,8 @@
 			"name": "Hermeric",
 			"wiki": "Hermeric",
 			"importance": 29,
+			"born": "380",
+			"died": "441",
 			"office": "Q65028901",
 			"from": "409",
 			"to": "438"
@@ -54,6 +56,8 @@
 			"name": "Rechila",
 			"wiki": "Rechila",
 			"importance": 24,
+			"born": "370",
+			"died": "448",
 			"office": "Q65028901",
 			"from": "438",
 			"to": "448"
@@ -63,6 +67,8 @@
 			"name": "Rechiar",
 			"wiki": "Rechiar",
 			"importance": 22,
+			"born": "415",
+			"died": "456-12",
 			"office": "Q65028901",
 			"from": "448",
 			"to": "456"
@@ -72,6 +78,7 @@
 			"name": "Framta",
 			"wiki": "Framta",
 			"importance": 15,
+			"died": "457",
 			"office": "Q65028901",
 			"from": "456",
 			"to": "457"
@@ -81,6 +88,7 @@
 			"name": "Maldras",
 			"wiki": "Maldras",
 			"importance": 14,
+			"died": "460-02",
 			"office": "Q65028901",
 			"from": "456",
 			"to": "459"
@@ -90,6 +98,7 @@
 			"name": "Frumar",
 			"wiki": "Frumar",
 			"importance": 15,
+			"died": "463",
 			"office": "Q65028901",
 			"from": "459",
 			"to": "463"
@@ -99,6 +108,8 @@
 			"name": "Richimund",
 			"wiki": "Richimund",
 			"importance": 11,
+			"born": "500~c",
+			"died": "463",
 			"office": "Q65028901",
 			"from": "459",
 			"to": "463"
@@ -108,6 +119,8 @@
 			"name": "Remismund",
 			"wiki": "Remismund",
 			"importance": 16,
+			"born": "500~c",
+			"died": "469",
 			"office": "Q65028901",
 			"from": "463"
 		},
@@ -116,6 +129,8 @@
 			"name": "Veremund",
 			"wiki": "Veremund",
 			"importance": 11,
+			"born": "450~c",
+			"died": "500~c",
 			"office": "Q65028901",
 			"from": "469",
 			"to": "508"
@@ -125,6 +140,8 @@
 			"name": "Hermeneric",
 			"wiki": "Hermeneric",
 			"importance": 9,
+			"born": "500~c",
+			"died": "500~c",
 			"office": "Q65028901",
 			"from": "500~c",
 			"to": "500~c"
@@ -134,6 +151,8 @@
 			"name": "Theodemund",
 			"wiki": "Theodemund",
 			"importance": 14,
+			"born": "450~c",
+			"died": "550",
 			"office": "Q65028901",
 			"from": "500~c",
 			"to": "550"
@@ -143,6 +162,7 @@
 			"name": "Chararic",
 			"wiki": "Chararic_(Suebian_king)",
 			"importance": 12,
+			"died": "558",
 			"office": "Q65028901",
 			"from": "550",
 			"to": "559"
@@ -152,6 +172,8 @@
 			"name": "Theodemar",
 			"wiki": "Theodemir_(Suebian_king)",
 			"importance": 13,
+			"born": "550~c",
+			"died": "570",
 			"office": "Q65028901",
 			"from": "559",
 			"to": "570"
@@ -161,6 +183,8 @@
 			"name": "Miro",
 			"wiki": "Miro_(Suebian_king)",
 			"importance": 17,
+			"born": "600~c",
+			"died": "583",
 			"office": "Q65028901",
 			"from": "570",
 			"to": "583"
@@ -170,6 +194,8 @@
 			"name": "Eboric",
 			"wiki": "Eboric",
 			"importance": 14,
+			"born": "501~c",
+			"died": "584~c",
 			"office": "Q65028901",
 			"from": "583",
 			"to": "584"
@@ -179,6 +205,8 @@
 			"name": "Andeca",
 			"wiki": "Audeca",
 			"importance": 16,
+			"born": "501~c",
+			"died": "585",
 			"office": "Q65028901",
 			"from": "584",
 			"to": "585"
@@ -188,6 +216,8 @@
 			"name": "Liuvigild",
 			"wiki": "Liuvigild",
 			"importance": 39,
+			"born": "519",
+			"died": "586-04-23",
 			"office": "Q65028901",
 			"from": "585",
 			"to": "586"
@@ -197,6 +227,8 @@
 			"name": "Malaric",
 			"wiki": "Malaric",
 			"importance": 14,
+			"born": "501~c",
+			"died": "586~c",
 			"office": "Q65028901",
 			"from": "585",
 			"to": "586"
@@ -206,6 +238,8 @@
 			"name": "Wittiza",
 			"wiki": "Wittiza",
 			"importance": 32,
+			"born": "686",
+			"died": "710",
 			"office": "Q65028901",
 			"from": "694",
 			"to": "710"
@@ -215,6 +249,8 @@
 			"name": "Heremigarius",
 			"wiki": "Heremigar",
 			"importance": 12,
+			"born": "400",
+			"died": "429",
 			"office": "Q65028901"
 		},
 		{

@@ -33,6 +33,8 @@
 			"name": "Tomáš Garrigue Masaryk",
 			"wiki": "Tomáš_Masaryk",
 			"importance": 96,
+			"born": "1850-03-07",
+			"died": "1937-09-14",
 			"office": "Q15233311",
 			"from": "1918-11-14",
 			"to": "1935-12-14"
@@ -42,6 +44,8 @@
 			"name": "Edvard Beneš",
 			"wiki": "Edvard_Beneš",
 			"importance": 71,
+			"born": "1884-05-28",
+			"died": "1948-09-03",
 			"office": "Q15233311",
 			"from": "1935-12-18",
 			"to": "1938-10-05"
@@ -51,6 +55,8 @@
 			"name": "Emil Hácha",
 			"wiki": "Emil_Hácha",
 			"importance": 48,
+			"born": "1872-07-12",
+			"died": "1945-06-27",
 			"office": "Q15233311",
 			"from": "1938-11-30",
 			"to": "1939-03-14"
@@ -60,6 +66,8 @@
 			"name": "Edvard Beneš",
 			"wiki": "Edvard_Beneš",
 			"importance": 71,
+			"born": "1884-05-28",
+			"died": "1948-09-03",
 			"office": "Q15233311",
 			"from": "1945-04-02",
 			"to": "1948-06-07"
@@ -69,6 +77,8 @@
 			"name": "Klement Gottwald",
 			"wiki": "Klement_Gottwald",
 			"importance": 61,
+			"born": "1896-11-23",
+			"died": "1953-03-14",
 			"office": "Q15233311",
 			"from": "1948-06-14",
 			"to": "1953-03-14"
@@ -78,6 +88,8 @@
 			"name": "Antonín Zápotocký",
 			"wiki": "Antonín_Zápotocký",
 			"importance": 46,
+			"born": "1884-12-19",
+			"died": "1957-11-13",
 			"office": "Q15233311",
 			"from": "1953-03-21",
 			"to": "1957-11-13"
@@ -87,6 +99,8 @@
 			"name": "Antonín Novotný",
 			"wiki": "Antonín_Novotný",
 			"importance": 49,
+			"born": "1904-12-10",
+			"died": "1975-01-28",
 			"office": "Q15233311",
 			"from": "1957-11-19",
 			"to": "1968-03-22"
@@ -96,6 +110,8 @@
 			"name": "Ludvík Svoboda",
 			"wiki": "Ludvík_Svoboda",
 			"importance": 55,
+			"born": "1895-11-25",
+			"died": "1979-09-20",
 			"office": "Q15233311",
 			"from": "1968-03-30",
 			"to": "1975-05-28"
@@ -105,6 +121,8 @@
 			"name": "Gustáv Husák",
 			"wiki": "Gustáv_Husák",
 			"importance": 68,
+			"born": "1913-01-10",
+			"died": "1991-11-18",
 			"office": "Q15233311",
 			"from": "1975-05-29",
 			"to": "1989-12-10"
@@ -114,6 +132,8 @@
 			"name": "Václav Havel",
 			"wiki": "Václav_Havel",
 			"importance": 145,
+			"born": "1936-10-05",
+			"died": "2011-12-18",
 			"office": "Q15233311",
 			"from": "1989-12-29",
 			"to": "1992-07-20"

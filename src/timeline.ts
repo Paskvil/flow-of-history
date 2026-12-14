@@ -47,7 +47,9 @@ export class Timeline {
 		strong: css("--text-strong"),
 		gold: css("--gold"),
 	};
-	private font = { name: `500 11px "Martian Mono", monospace`, small: `10px "Martian Mono", monospace`, ruler: `11px "Schibsted Grotesk", sans-serif` };
+	private font = { name: `600 12px "Schibsted Grotesk", sans-serif`, small: `500 11px "Schibsted Grotesk", sans-serif`, ruler: `11.5px "Schibsted Grotesk", sans-serif` };
+	private static BAND_BG = "hsl(345 50% 7%)"; // muted burgundy at about the lightness of --prussian
+	private static PINNED_LABEL = "pinned ×";
 
 	constructor(
 		private canvas: HTMLCanvasElement,
@@ -192,7 +194,7 @@ export class Timeline {
 				ctx.font = this.font.small;
 				ctx.fillStyle = g.pinned ? c.gold : `hsl(${g.region.hue ?? 0} 45% 62%)`;
 				ctx.textBaseline = "middle";
-				ctx.fillText(g.pinned ? "pinned  ×" : g.region.name, 8, Math.max(gy + HEADER / 2, y0 + HEADER / 2));
+				ctx.fillText(g.pinned ? Timeline.PINNED_LABEL : g.region.name, 8, Math.max(gy + HEADER / 2, y0 + HEADER / 2));
 				g.lanes.forEach((lane, i) => {
 					const ly = laneY(g, i) + top;
 					if (ly > y1 || ly + LANE < y0) return;
@@ -203,6 +205,8 @@ export class Timeline {
 		};
 		const band = this.layout.band;
 		if (band) {
+			ctx.fillStyle = Timeline.BAND_BG;
+			ctx.fillRect(0, AXIS, w, this.bandH);
 			area([band], AXIS, this.plotTop);
 			ctx.fillStyle = c.gold;
 			ctx.globalAlpha = 0.5;
@@ -456,12 +460,11 @@ export class Timeline {
 		return null;
 	}
 
-	/** is (x, y) on the pinned band's header (its "×" clears the pins) */
-	onBandHeader(_x: number, y: number) {
-		const b = this.layout.band;
-		if (!b || y < AXIS || y >= this.plotTop) return false;
+	/** is (x, y) on the band's "pinned ×" label (which clears the pins) */
+	onPinnedLabel(x: number, y: number) {
+		if (!this.layout.band || y < AXIS || y >= this.plotTop) return false;
 		const cy = y - AXIS + this.bandScroll;
-		return cy < HEADER;
+		return cy >= 4 && cy < HEADER - 4 && x >= 4 && x <= 12 + this.measure(Timeline.PINNED_LABEL, this.font.small);
 	}
 
 	// --- input ------------------------------------------------------------------
@@ -505,6 +508,7 @@ export class Timeline {
 				}
 			}
 			this.setHover(drag?.moved ? null : this.hitTest(e.offsetX, e.offsetY), e);
+			if (!drag?.moved && this.onPinnedLabel(e.offsetX, e.offsetY)) this.canvas.classList.add("over");
 			this.redraw();
 		});
 		cv.addEventListener("pointerup", (e) => {

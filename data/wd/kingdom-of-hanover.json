@@ -41,6 +41,8 @@
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
 			"importance": 108,
+			"born": "1738-06-04",
+			"died": "1820-01-29",
 			"office": "Q16852400",
 			"from": "1814-10-12",
 			"to": "1820-01-29"
@@ -50,6 +52,8 @@
 			"name": "George IV of the United Kingdom",
 			"wiki": "George_IV",
 			"importance": 94,
+			"born": "1762-08-12",
+			"died": "1830-06-26",
 			"office": "Q16852400",
 			"from": "1820-01-29",
 			"to": "1830-06-26"
@@ -59,6 +63,8 @@
 			"name": "William IV",
 			"wiki": "William_IV",
 			"importance": 97,
+			"born": "1765-08-21",
+			"died": "1837-06-20",
 			"office": "Q16852400",
 			"from": "1830-06-26",
 			"to": "1837-06-20"
@@ -68,6 +74,8 @@
 			"name": "Ernest Augustus, King of Hanover",
 			"wiki": "Ernest_Augustus,_King_of_Hanover",
 			"importance": 48,
+			"born": "1771-06-05",
+			"died": "1851-11-18",
 			"office": "Q16852400",
 			"from": "1837-06-20"
 		}

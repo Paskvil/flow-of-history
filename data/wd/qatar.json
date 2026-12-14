@@ -23,6 +23,8 @@
 			"name": "Muhammad ibn Thani",
 			"wiki": "Mohammed_bin_Thani",
 			"importance": 22,
+			"born": "1788",
+			"died": "1878-12-18",
 			"office": "Q25711499",
 			"from": "1851",
 			"to": "1878-12-18"
@@ -32,6 +34,8 @@
 			"name": "Jassim bin Mohammed bin Thani",
 			"wiki": "Jassim_bin_Mohammed_Al_Thani",
 			"importance": 18,
+			"born": "1821",
+			"died": "1913",
 			"office": "Q25711499",
 			"from": "1878-12-18",
 			"to": "1913-07-17"
@@ -41,6 +45,8 @@
 			"name": "Ahmed bin Muhammed Al Thani",
 			"wiki": "Ahmed_bin_Mohammed_Al_Thani",
 			"importance": 4,
+			"born": "1853",
+			"died": "1905-12",
 			"office": "Q25711499",
 			"from": "1898",
 			"to": "1905"
@@ -50,6 +56,8 @@
 			"name": "Mohammed bin Jassim Al Thani",
 			"wiki": "Mohammed_bin_Jassim_Al_Thani",
 			"importance": 5,
+			"born": "1881-01-17",
+			"died": "1971-04-08",
 			"office": "Q25711499",
 			"from": "1913",
 			"to": "1914"
@@ -59,6 +67,8 @@
 			"name": "Abdullah bin Jassim Al Thani",
 			"wiki": "Abdullah_bin_Jassim_Al_Thani",
 			"importance": 18,
+			"born": "1855",
+			"died": "1957",
 			"office": "Q25711499",
 			"from": "1914-07-17",
 			"to": "1949-08-20"
@@ -68,6 +78,8 @@
 			"name": "Ali bin Abdullah Al Thani",
 			"wiki": "Ali_bin_Abdullah_Al_Thani",
 			"importance": 17,
+			"born": "1892",
+			"died": "1974",
 			"office": "Q25711499",
 			"from": "1949-08-20",
 			"to": "1960-10-24"
@@ -77,6 +89,8 @@
 			"name": "Ahmad bin Ali Al Thani",
 			"wiki": "Ahmad_bin_Ali_Al_Thani",
 			"importance": 24,
+			"born": "1920",
+			"died": "1977-11-25",
 			"office": "Q25711499",
 			"from": "1960-10-24",
 			"to": "1972-02-22"
@@ -86,6 +100,8 @@
 			"name": "Khalifa bin Hamad Al Thani",
 			"wiki": "Khalifa_bin_Hamad_Al_Thani",
 			"importance": 36,
+			"born": "1932-09-17",
+			"died": "2016-10-23",
 			"office": "Q25711499",
 			"from": "1972-02-22",
 			"to": "1995-06-27"
@@ -95,6 +111,8 @@
 			"name": "Hamad bin Khalifa Al Thani",
 			"wiki": "Hamad_bin_Khalifa_Al_Thani",
 			"importance": 61,
+			"born": "1952-01-01",
+			"died": "2026-07-12",
 			"office": "Q25711499",
 			"from": "1995-06-27",
 			"to": "2013-06-25"
@@ -104,6 +122,7 @@
 			"name": "Tamim bin Hamad Al Thani",
 			"wiki": "Tamim_bin_Hamad_Al_Thani",
 			"importance": 77,
+			"born": "1980-03-25",
 			"office": "Q25711499",
 			"from": "2013-06-25"
 		}

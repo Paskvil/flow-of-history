@@ -29,6 +29,8 @@
 			"name": "Rollo",
 			"wiki": "Rollo",
 			"importance": 54,
+			"born": "860",
+			"died": "932",
 			"office": "Q460244",
 			"from": "911",
 			"to": "927"
@@ -38,6 +40,8 @@
 			"name": "William Longsword",
 			"wiki": "William_Longsword",
 			"importance": 39,
+			"born": "905",
+			"died": "942-12-22",
 			"office": "Q460244",
 			"from": "927",
 			"to": "942-12-22"
@@ -47,6 +51,8 @@
 			"name": "Richard I of Normandy",
 			"wiki": "Richard_I_of_Normandy",
 			"importance": 43,
+			"born": "933-08-28",
+			"died": "996-11-25",
 			"office": "Q460244",
 			"from": "942-12-22",
 			"to": "996"
@@ -56,6 +62,8 @@
 			"name": "Richard II",
 			"wiki": "Richard_II_of_Normandy",
 			"importance": 42,
+			"born": "963-08-28",
+			"died": "1026-08-29",
 			"office": "Q460244",
 			"from": "996",
 			"to": "1026"
@@ -65,6 +73,8 @@
 			"name": "Richard III",
 			"wiki": "Richard_III_of_Normandy",
 			"importance": 38,
+			"born": "1001",
+			"died": "1027-08-12",
 			"office": "Q460244",
 			"from": "1026",
 			"to": "1027"
@@ -74,6 +84,8 @@
 			"name": "Robert I, Duke of Normandy",
 			"wiki": "Robert_I_of_Normandy",
 			"importance": 45,
+			"born": "1004-06-28",
+			"died": "1035-07-09",
 			"office": "Q460244",
 			"from": "1027",
 			"to": "1035-07-09"
@@ -83,6 +95,8 @@
 			"name": "William the Conqueror",
 			"wiki": "William_the_Conqueror",
 			"importance": 113,
+			"born": "1028-11-14",
+			"died": "1087-09-15",
 			"office": "Q460244",
 			"from": "1035-07-09",
 			"to": "1087-09-15"
@@ -92,6 +106,8 @@
 			"name": "Robert Curthose",
 			"wiki": "Robert_Curthose",
 			"importance": 50,
+			"born": "1051",
+			"died": "1134-02-17",
 			"office": "Q460244",
 			"from": "1087-09-15",
 			"to": "1106"
@@ -101,6 +117,8 @@
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
 			"importance": 113,
+			"born": "1157-09-15",
+			"died": "1199-04-13",
 			"office": "Q460244",
 			"from": "1189-09-10",
 			"to": "1199-04-13"
@@ -110,6 +128,8 @@
 			"name": "John II of France",
 			"wiki": "John_II_of_France",
 			"importance": 67,
+			"born": "1319-05-04",
+			"died": "1364-04-16",
 			"office": "Q460244",
 			"from": "1332",
 			"to": "1350"
@@ -119,6 +139,8 @@
 			"name": "Charles de Valois, Duc de Berry",
 			"wiki": "Charles_of_Valois,_Duke_of_Berry",
 			"importance": 23,
+			"born": "1447-01-04",
+			"died": "1472-06-02",
 			"office": "Q460244"
 		},
 		{
@@ -126,12 +148,15 @@
 			"name": "Charles V of France",
 			"wiki": "Charles_V_of_France",
 			"importance": 75,
+			"born": "1338-01-29",
+			"died": "1380-09-24",
 			"office": "Q460244"
 		},
 		{
 			"wd": "Q10269930",
 			"name": "Ebles I, Viscount of Turenne",
 			"importance": 1,
+			"died": "1031-01-18",
 			"office": "Q460244"
 		},
 		{
@@ -139,6 +164,8 @@
 			"name": "Geoffrey Plantagenet, Count of Anjou",
 			"wiki": "Geoffrey_V_of_Anjou",
 			"importance": 53,
+			"born": "1113-08-31",
+			"died": "1151-09-14",
 			"office": "Q460244"
 		},
 		{
@@ -146,6 +173,8 @@
 			"name": "Henry I of England",
 			"wiki": "Henry_I_of_England",
 			"importance": 81,
+			"born": "1068",
+			"died": "1135-12-08",
 			"office": "Q460244"
 		},
 		{
@@ -153,6 +182,8 @@
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
 			"importance": 85,
+			"born": "1133-03-12",
+			"died": "1189-07-13",
 			"office": "Q460244"
 		},
 		{
@@ -160,6 +191,8 @@
 			"name": "Henry III of England",
 			"wiki": "Henry_III_of_England",
 			"importance": 76,
+			"born": "1207-10-08",
+			"died": "1272-11-23",
 			"office": "Q460244",
 			"to": "1259-12"
 		},
@@ -168,6 +201,8 @@
 			"name": "Henry the Young King",
 			"wiki": "Henry_the_Young_King",
 			"importance": 52,
+			"born": "1155-03-07",
+			"died": "1183-06-18",
 			"office": "Q460244"
 		},
 		{
@@ -175,6 +210,8 @@
 			"name": "James II of England",
 			"wiki": "James_II_of_England",
 			"importance": 89,
+			"born": "1633-10-24",
+			"died": "1701-09-16",
 			"office": "Q460244"
 		},
 		{
@@ -182,6 +219,8 @@
 			"name": "John, King of England",
 			"wiki": "John,_King_of_England",
 			"importance": 93,
+			"born": "1166-12-31",
+			"died": "1216-10-26",
 			"office": "Q460244"
 		},
 		{
@@ -189,6 +228,8 @@
 			"name": "Matilda of Anjou",
 			"wiki": "Matilda_of_Anjou",
 			"importance": 13,
+			"born": "1101",
+			"died": "1154",
 			"office": "Q460244"
 		},
 		{
@@ -196,6 +237,8 @@
 			"name": "Matilda of Flanders",
 			"wiki": "Matilda_of_Flanders",
 			"importance": 52,
+			"born": "1031",
+			"died": "1083-11-08",
 			"office": "Q460244"
 		},
 		{
@@ -203,6 +246,8 @@
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
 			"importance": 68,
+			"born": "1095",
+			"died": "1154-11-01",
 			"office": "Q460244"
 		},
 		{
@@ -210,6 +255,8 @@
 			"name": "William Adelin",
 			"wiki": "William_Adelin",
 			"importance": 37,
+			"born": "1103-08-12",
+			"died": "1120-11-25",
 			"office": "Q460244"
 		},
 		{
@@ -217,6 +264,8 @@
 			"name": "William Clito",
 			"wiki": "William_Clito",
 			"importance": 28,
+			"born": "1102-11-01",
+			"died": "1128-08-04",
 			"office": "Q460244"
 		}
 	]

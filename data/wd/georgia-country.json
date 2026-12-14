@@ -33,6 +33,8 @@
 			"name": "Zviad Gamsakhurdia",
 			"wiki": "Zviad_Gamsakhurdia",
 			"importance": 76,
+			"born": "1939-03-31",
+			"died": "1993-12-31",
 			"office": "Q843405",
 			"from": "1991-04-14",
 			"to": "1992-01-06"
@@ -42,6 +44,8 @@
 			"name": "Eduard Shevardnadze",
 			"wiki": "Eduard_Shevardnadze",
 			"importance": 100,
+			"born": "1928-01-25",
+			"died": "2014-07-07",
 			"office": "Q843405",
 			"from": "1995-11-26",
 			"to": "2003-11-23"
@@ -51,6 +55,7 @@
 			"name": "Nino Burjanadze",
 			"wiki": "Nino_Burjanadze",
 			"importance": 49,
+			"born": "1964-07-16",
 			"office": "Q843405",
 			"from": "2003-11-23",
 			"to": "2004-01-25"
@@ -60,6 +65,7 @@
 			"name": "Mikheil Saakashvili",
 			"wiki": "Mikheil_Saakashvili",
 			"importance": 121,
+			"born": "1967-12-21",
 			"office": "Q843405",
 			"from": "2004-01-25",
 			"to": "2007-11-25"
@@ -69,6 +75,7 @@
 			"name": "Nino Burjanadze",
 			"wiki": "Nino_Burjanadze",
 			"importance": 49,
+			"born": "1964-07-16",
 			"office": "Q843405",
 			"from": "2007-11-25",
 			"to": "2008-01-20"
@@ -78,6 +85,7 @@
 			"name": "Mikheil Saakashvili",
 			"wiki": "Mikheil_Saakashvili",
 			"importance": 121,
+			"born": "1967-12-21",
 			"office": "Q843405",
 			"from": "2008-01-20",
 			"to": "2013-11-17"
@@ -87,6 +95,7 @@
 			"name": "Giorgi Marghvilashvili",
 			"wiki": "Giorgi_Margvelashvili",
 			"importance": 77,
+			"born": "1969-09-04",
 			"office": "Q843405",
 			"from": "2013-11-17",
 			"to": "2018-12-16"
@@ -96,6 +105,7 @@
 			"name": "Salome Zourabichvili",
 			"wiki": "Salomé_Zourabichvili",
 			"importance": 90,
+			"born": "1952-03-18",
 			"office": "Q843405",
 			"from": "2018-12-16",
 			"to": "2024-12-29"
@@ -105,6 +115,7 @@
 			"name": "Mikheil Kavelashvili",
 			"wiki": "Mikheil_Kavelashvili",
 			"importance": 43,
+			"born": "1971-07-22",
 			"office": "Q843405",
 			"from": "2024-12-29"
 		}

@@ -42,6 +42,8 @@
 			"name": "Pelagius",
 			"wiki": "Pelagius_of_Asturias",
 			"importance": 55,
+			"born": "685",
+			"died": "737",
 			"office": "Q58802148",
 			"from": "718",
 			"to": "737"
@@ -51,6 +53,8 @@
 			"name": "Fruela I of Asturias",
 			"wiki": "Fruela_I_of_Asturias",
 			"importance": 35,
+			"born": "722",
+			"died": "768-01-18",
 			"office": "Q58802148",
 			"from": "757",
 			"to": "768"
@@ -60,6 +64,8 @@
 			"name": "Froila Vermúdez",
 			"wiki": "Fruela_(usurper)",
 			"importance": 3,
+			"born": "840",
+			"died": "866",
 			"office": "Q58802148",
 			"from": "866",
 			"to": "866"
@@ -69,6 +75,8 @@
 			"name": "Elvira Menendez",
 			"wiki": "Elvira_Menéndez_(died_921)",
 			"importance": 12,
+			"born": "870",
+			"died": "921",
 			"office": "Q58802148",
 			"from": "910",
 			"to": "924"
@@ -78,6 +86,8 @@
 			"name": "Ordoño II of León",
 			"wiki": "Ordoño_II_of_León",
 			"importance": 37,
+			"born": "871",
+			"died": "924-06",
 			"office": "Q58802148",
 			"from": "910",
 			"to": "924"
@@ -87,6 +97,8 @@
 			"name": "Alfonso Fróilaz",
 			"wiki": "Alfonso_Fróilaz",
 			"importance": 22,
+			"born": "911",
+			"died": "933",
 			"office": "Q58802148",
 			"from": "925",
 			"to": "926"
@@ -96,6 +108,8 @@
 			"name": "Sancho Ordóñez",
 			"wiki": "Sancho_Ordóñez",
 			"importance": 16,
+			"born": "896",
+			"died": "929",
 			"office": "Q58802148",
 			"from": "926",
 			"to": "929"
@@ -105,6 +119,8 @@
 			"name": "Bermudo III of León",
 			"wiki": "Bermudo_III_of_León",
 			"importance": 32,
+			"born": "1017",
+			"died": "1037-09-05",
 			"office": "Q58802148",
 			"from": "1028",
 			"to": "1037"
@@ -114,6 +130,8 @@
 			"name": "García II of Galicia",
 			"wiki": "García_II_of_Galicia",
 			"importance": 30,
+			"born": "1042",
+			"died": "1090-03-22",
 			"office": "Q58802148",
 			"from": "1065",
 			"to": "1071"
@@ -123,6 +141,8 @@
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
 			"importance": 50,
+			"born": "1040-06",
+			"died": "1109-07-08",
 			"office": "Q58802148",
 			"from": "1071",
 			"to": "1072"
@@ -132,6 +152,8 @@
 			"name": "García II of Galicia",
 			"wiki": "García_II_of_Galicia",
 			"importance": 30,
+			"born": "1042",
+			"died": "1090-03-22",
 			"office": "Q58802148",
 			"from": "1072",
 			"to": "1073"
@@ -141,6 +163,8 @@
 			"name": "Sancho II of León and Castile",
 			"wiki": "Sancho_II_of_Castile_and_León",
 			"importance": 43,
+			"born": "1036",
+			"died": "1072-10-13",
 			"office": "Q58802148",
 			"from": "1072",
 			"to": "1072-10-13"
@@ -150,6 +174,8 @@
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
 			"importance": 50,
+			"born": "1040-06",
+			"died": "1109-07-08",
 			"office": "Q58802148",
 			"from": "1073",
 			"to": "1109-07-08"
@@ -159,6 +185,8 @@
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
 			"importance": 44,
+			"born": "1073",
+			"died": "1134-09-14",
 			"office": "Q58008017",
 			"from": "1109",
 			"to": "1115"
@@ -168,6 +196,8 @@
 			"name": "Urraca of León",
 			"wiki": "Urraca_of_León_and_Castile",
 			"importance": 43,
+			"born": "1081",
+			"died": "1126-03-15",
 			"office": "Q58802148",
 			"from": "1109",
 			"to": "1126-03-15"
@@ -177,6 +207,8 @@
 			"name": "Alfonso VII of Castile",
 			"wiki": "Alfonso_VII_of_León_and_Castile",
 			"importance": 45,
+			"born": "1105-03-08",
+			"died": "1157-08-28",
 			"office": "Q58802148",
 			"from": "1111",
 			"to": "1157"
@@ -186,6 +218,8 @@
 			"name": "Ferdinand II of León",
 			"wiki": "Ferdinand_II_of_León",
 			"importance": 37,
+			"born": "1137",
+			"died": "1188-01-29",
 			"office": "Q58802148",
 			"from": "1157",
 			"to": "1188"
@@ -195,6 +229,8 @@
 			"name": "Alfonso IX of León",
 			"wiki": "Alfonso_IX_of_León",
 			"importance": 47,
+			"born": "1171-08-22",
+			"died": "1230-09-23",
 			"office": "Q58802148",
 			"from": "1188",
 			"to": "1230"
@@ -204,6 +240,8 @@
 			"name": "Alfonso II of Asturias",
 			"wiki": "Alfonso_II_of_Asturias",
 			"importance": 39,
+			"born": "759",
+			"died": "842-03-20",
 			"office": "Q58802148"
 		},
 		{
@@ -211,6 +249,8 @@
 			"name": "Bermudo II of León",
 			"wiki": "Bermudo_II_of_León",
 			"importance": 31,
+			"born": "948",
+			"died": "999-09-09",
 			"office": "Q58802148"
 		},
 		{
@@ -218,6 +258,8 @@
 			"name": "Ordoño IV of León",
 			"wiki": "Ordoño_IV_of_León",
 			"importance": 30,
+			"born": "925",
+			"died": "963",
 			"office": "Q58802148"
 		}
 	]

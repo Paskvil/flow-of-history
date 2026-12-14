@@ -61,6 +61,8 @@
 			"name": "Ismail I",
 			"wiki": "Ismail_I",
 			"importance": 83,
+			"born": "1487-07-17",
+			"died": "1524-05-23",
 			"office": "Q20110796",
 			"from": "1502-01-01",
 			"to": "1524-06-02"
@@ -70,6 +72,8 @@
 			"name": "Tahmasp I",
 			"wiki": "Tahmasp_I",
 			"importance": 60,
+			"born": "1514-03-04",
+			"died": "1576-05-24",
 			"office": "Q20110796",
 			"from": "1524-06-02",
 			"to": "1576-06-04"
@@ -79,6 +83,8 @@
 			"name": "Ismail II",
 			"wiki": "Ismail_II",
 			"importance": 46,
+			"born": "1533-09-10",
+			"died": "1577-12-04",
 			"office": "Q20110796",
 			"from": "1576-09-01",
 			"to": "1577-12-04"
@@ -88,6 +94,8 @@
 			"name": "Mohammad Khodabanda",
 			"wiki": "Mohammad_Khodabanda",
 			"importance": 43,
+			"born": "1531",
+			"died": "1595-07",
 			"office": "Q20110796",
 			"from": "1578-02-21",
 			"to": "1587-10"
@@ -97,6 +105,8 @@
 			"name": "Abbas the Great",
 			"wiki": "Abbas_the_Great",
 			"importance": 84,
+			"born": "1571-02-06",
+			"died": "1629-01-19",
 			"office": "Q20110796",
 			"from": "1588-10-01",
 			"to": "1629-01-19"
@@ -106,6 +116,8 @@
 			"name": "Safi of Persia",
 			"wiki": "Safi_of_Persia",
 			"importance": 42,
+			"born": "1611",
+			"died": "1642-05-11",
 			"office": "Q20110796",
 			"from": "1629-01-28",
 			"to": "1642-05-02"
@@ -115,6 +127,8 @@
 			"name": "Abbas II of Persia",
 			"wiki": "Abbas_II_of_Persia",
 			"importance": 50,
+			"born": "1633-12-20",
+			"died": "1666-10-05",
 			"office": "Q20110796",
 			"from": "1642-05-15",
 			"to": "1666-10-26"
@@ -124,6 +138,8 @@
 			"name": "Suleiman I of Persia",
 			"wiki": "Suleiman_I_of_Persia",
 			"importance": 39,
+			"born": "1648",
+			"died": "1694-07-29",
 			"office": "Q20110796",
 			"from": "1666-11-01",
 			"to": "1694-07-29"
@@ -133,6 +149,8 @@
 			"name": "Sultan Husayn",
 			"wiki": "Soltan_Hoseyn",
 			"importance": 41,
+			"born": "1668-10",
+			"died": "1726",
 			"office": "Q20110796",
 			"from": "1694",
 			"to": "1722"
@@ -142,6 +160,8 @@
 			"name": "Tahmasp II",
 			"wiki": "Tahmasp_II",
 			"importance": 37,
+			"born": "1704-12-03",
+			"died": "1740-02-11",
 			"office": "Q20110796",
 			"from": "1729",
 			"to": "1732-09-07"

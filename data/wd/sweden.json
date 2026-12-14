@@ -23,6 +23,8 @@
 			"name": "Eric the Victorious",
 			"wiki": "Eric_the_Victorious",
 			"importance": 44,
+			"born": "945",
+			"died": "995",
 			"office": "Q1268572",
 			"from": "970",
 			"to": "995"
@@ -32,6 +34,8 @@
 			"name": "Olof Björnsson",
 			"wiki": "Olof_Björnsson",
 			"importance": 19,
+			"born": "1000~c",
+			"died": "975",
 			"office": "Q1268572",
 			"from": "970",
 			"to": "975"
@@ -41,6 +45,7 @@
 			"name": "Ring of Sweden",
 			"wiki": "Ring_of_Sweden",
 			"importance": 9,
+			"died": "999~c",
 			"office": "Q1268572",
 			"from": "993",
 			"to": "1000~c"
@@ -50,6 +55,8 @@
 			"name": "Olof Skötkonung",
 			"wiki": "Olof_Skötkonung",
 			"importance": 42,
+			"born": "980",
+			"died": "1022",
 			"office": "Q1268572",
 			"from": "995",
 			"to": "1022"
@@ -59,6 +66,8 @@
 			"name": "Anund Jacob",
 			"wiki": "Anund_Jacob",
 			"importance": 37,
+			"born": "1008-07-30",
+			"died": "1050-10-08",
 			"office": "Q1268572",
 			"from": "1022",
 			"to": "1050-10-14"
@@ -68,6 +77,8 @@
 			"name": "Emund the Old",
 			"wiki": "Emund_the_Old",
 			"importance": 32,
+			"born": "1000~c",
+			"died": "1060",
 			"office": "Q1268572",
 			"from": "1050",
 			"to": "1060"
@@ -77,6 +88,8 @@
 			"name": "Stenkil",
 			"wiki": "Stenkil",
 			"importance": 28,
+			"born": "1030",
+			"died": "1066",
 			"office": "Q1268572",
 			"from": "1060",
 			"to": "1066"
@@ -86,6 +99,8 @@
 			"name": "Eric Stenkilsson",
 			"wiki": "Eric_Stenkilsson",
 			"importance": 19,
+			"born": "1055",
+			"died": "1067",
 			"office": "Q1268572",
 			"from": "1066",
 			"to": "1067"
@@ -95,6 +110,7 @@
 			"name": "Eric the Pagan",
 			"wiki": "Eric_the_Pagan",
 			"importance": 18,
+			"died": "1067",
 			"office": "Q1268572",
 			"from": "1066",
 			"to": "1067"
@@ -104,6 +120,8 @@
 			"name": "Halsten Stenkilsson",
 			"wiki": "Halsten_Stenkilsson",
 			"importance": 30,
+			"born": "1050",
+			"died": "1081",
 			"office": "Q1268572",
 			"from": "1067",
 			"to": "1070"
@@ -113,6 +131,7 @@
 			"name": "Anund Gårdske",
 			"wiki": "Anund_from_Russia",
 			"importance": 26,
+			"born": "1004",
 			"office": "Q1268572",
 			"from": "1070",
 			"to": "1075"
@@ -122,6 +141,8 @@
 			"name": "Blot-Sweyn",
 			"wiki": "Blot-Sweyn",
 			"importance": 28,
+			"born": "1001~c",
+			"died": "1087",
 			"office": "Q1268572",
 			"from": "1084",
 			"to": "1118"
@@ -131,6 +152,8 @@
 			"name": "Inge the Younger",
 			"wiki": "Inge_the_Younger",
 			"importance": 31,
+			"born": "1074",
+			"died": "1125",
 			"office": "Q1268572",
 			"from": "1105",
 			"to": "1125"
@@ -140,6 +163,8 @@
 			"name": "Philip of Sweden",
 			"wiki": "Philip_of_Sweden",
 			"importance": 30,
+			"born": "1070~d",
+			"died": "1118",
 			"office": "Q1268572",
 			"from": "1105",
 			"to": "1118"
@@ -149,6 +174,8 @@
 			"name": "Eric IX of Sweden",
 			"wiki": "Saint_Erik",
 			"importance": 44,
+			"born": "1120",
+			"died": "1160-05-25",
 			"office": "Q1268572",
 			"from": "1156",
 			"to": "1160-05-25"
@@ -158,6 +185,8 @@
 			"name": "Magnus Henriksson",
 			"wiki": "Magnus_Henriksson",
 			"importance": 33,
+			"born": "1130",
+			"died": "1161",
 			"office": "Q1268572",
 			"from": "1160",
 			"to": "1161"
@@ -167,6 +196,8 @@
 			"name": "Karl Sverkersson",
 			"wiki": "Karl_Sverkersson",
 			"importance": 34,
+			"born": "1130",
+			"died": "1167-04-12",
 			"office": "Q1268572",
 			"from": "1161",
 			"to": "1167"
@@ -176,6 +207,8 @@
 			"name": "Canute I of Sweden",
 			"wiki": "Knut_Eriksson",
 			"importance": 31,
+			"born": "1150",
+			"died": "1196-04-15",
 			"office": "Q1268572",
 			"from": "1173",
 			"to": "1196"
@@ -185,6 +218,8 @@
 			"name": "Canute I of Sweden",
 			"wiki": "Knut_Eriksson",
 			"importance": 31,
+			"born": "1150",
+			"died": "1196-04-15",
 			"office": "Q1268572",
 			"from": "1173",
 			"to": "1195"
@@ -194,6 +229,8 @@
 			"name": "Sverker II of Sweden",
 			"wiki": "Sverker_the_Younger",
 			"importance": 29,
+			"born": "1164",
+			"died": "1210-07-17",
 			"office": "Q1268572",
 			"from": "1195",
 			"to": "1208"
@@ -203,6 +240,8 @@
 			"name": "Eric X of Sweden",
 			"wiki": "Erik_Knutsson",
 			"importance": 32,
+			"born": "1180",
+			"died": "1216-04-10",
 			"office": "Q1268572",
 			"from": "1208",
 			"to": "1216-04-17"
@@ -212,6 +251,8 @@
 			"name": "John I of Sweden",
 			"wiki": "Johan_Sverkersson",
 			"importance": 33,
+			"born": "1201",
+			"died": "1222-03-10",
 			"office": "Q1268572",
 			"from": "1216",
 			"to": "1222-03-17"
@@ -221,6 +262,8 @@
 			"name": "Eric XI of Sweden",
 			"wiki": "Erik_Eriksson",
 			"importance": 33,
+			"born": "1216",
+			"died": "1250-02-02",
 			"office": "Q1268572",
 			"from": "1222",
 			"to": "1229"
@@ -230,6 +273,8 @@
 			"name": "Canute II of Sweden",
 			"wiki": "Knut_Långe",
 			"importance": 29,
+			"born": "1200~m",
+			"died": "1234",
 			"office": "Q1268572",
 			"from": "1229",
 			"to": "1234"
@@ -239,6 +284,8 @@
 			"name": "Eric XI of Sweden",
 			"wiki": "Erik_Eriksson",
 			"importance": 33,
+			"born": "1216",
+			"died": "1250-02-02",
 			"office": "Q1268572",
 			"from": "1234",
 			"to": "1250-02-09"
@@ -248,6 +295,8 @@
 			"name": "Valdemar",
 			"wiki": "Valdemar,_King_of_Sweden",
 			"importance": 33,
+			"born": "1243",
+			"died": "1302-12-26",
 			"office": "Q1268572",
 			"from": "1250",
 			"to": "1275"
@@ -257,6 +306,8 @@
 			"name": "Magnus III of Sweden",
 			"wiki": "Magnus_Ladulås",
 			"importance": 38,
+			"born": "1240",
+			"died": "1290-12-25",
 			"office": "Q1268572",
 			"from": "1275",
 			"to": "1290-12-25"
@@ -266,6 +317,8 @@
 			"name": "Birger, King of Sweden",
 			"wiki": "Birger,_King_of_Sweden",
 			"importance": 31,
+			"born": "1280",
+			"died": "1321-06-08",
 			"office": "Q1268572",
 			"from": "1290",
 			"to": "1319"
@@ -275,6 +328,8 @@
 			"name": "Magnus IV of Sweden",
 			"wiki": "Magnus_Eriksson",
 			"importance": 39,
+			"born": "1316-05",
+			"died": "1374-12-01",
 			"office": "Q1268572",
 			"from": "1319-07-14",
 			"to": "1364-02-23"
@@ -284,6 +339,8 @@
 			"name": "Eric XII of Sweden",
 			"wiki": "Erik_Magnusson,_King_of_Sweden",
 			"importance": 35,
+			"born": "1339",
+			"died": "1359-06-20",
 			"office": "Q1268572",
 			"from": "1356",
 			"to": "1359"
@@ -293,6 +350,8 @@
 			"name": "Haakon VI of Norway",
 			"wiki": "Haakon_VI",
 			"importance": 39,
+			"born": "1340-08",
+			"died": "1380-05-01",
 			"office": "Q1268572",
 			"from": "1362",
 			"to": "1364"
@@ -302,6 +361,8 @@
 			"name": "Albert, King of Sweden",
 			"wiki": "Albert,_King_of_Sweden",
 			"importance": 38,
+			"born": "1340",
+			"died": "1412",
 			"office": "Q1268572",
 			"from": "1364-02-23",
 			"to": "1389-03-04"
@@ -311,6 +372,8 @@
 			"name": "Margaret I of Denmark",
 			"wiki": "Margaret_I_of_Denmark",
 			"importance": 63,
+			"born": "1353",
+			"died": "1412-10-28",
 			"office": "Q1268572",
 			"from": "1389-03-04",
 			"to": "1412-11-06"
@@ -320,6 +383,8 @@
 			"name": "Eric of Pomerania",
 			"wiki": "Erik_of_Pomerania",
 			"importance": 49,
+			"born": "1381",
+			"died": "1459-05-03",
 			"office": "Q1268572",
 			"from": "1396-07-31",
 			"to": "1434-08-25"
@@ -329,6 +394,8 @@
 			"name": "Eric of Pomerania",
 			"wiki": "Erik_of_Pomerania",
 			"importance": 49,
+			"born": "1381",
+			"died": "1459-05-03",
 			"office": "Q1268572",
 			"from": "1435-10-23",
 			"to": "1436-01-20"
@@ -338,6 +405,8 @@
 			"name": "Eric of Pomerania",
 			"wiki": "Erik_of_Pomerania",
 			"importance": 49,
+			"born": "1381",
+			"died": "1459-05-03",
 			"office": "Q1268572",
 			"from": "1436-09-10",
 			"to": "1439"
@@ -347,6 +416,8 @@
 			"name": "Christopher of Bavaria",
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
+			"born": "1416-02-26",
+			"died": "1448-01-05",
 			"office": "Q1268572",
 			"from": "1441-09-22",
 			"to": "1448-01-15"
@@ -356,6 +427,8 @@
 			"name": "Karl Knutsson",
 			"wiki": "Karl_Knutsson",
 			"importance": 48,
+			"born": "1409-10-14",
+			"died": "1470-05-15",
 			"office": "Q1268572",
 			"from": "1448-06-29",
 			"to": "1457-03-05"
@@ -365,6 +438,8 @@
 			"name": "Christian I of Denmark",
 			"wiki": "Christian_I_of_Denmark",
 			"importance": 61,
+			"born": "1426-02",
+			"died": "1481-05-30",
 			"office": "Q1268572",
 			"from": "1457-07-02",
 			"to": "1464-07-02"
@@ -374,6 +449,8 @@
 			"name": "Karl Knutsson",
 			"wiki": "Karl_Knutsson",
 			"importance": 48,
+			"born": "1409-10-14",
+			"died": "1470-05-15",
 			"office": "Q1268572",
 			"from": "1464-08-18",
 			"to": "1465-02-08"
@@ -383,6 +460,8 @@
 			"name": "John, King of Denmark",
 			"wiki": "Hans,_King_of_Denmark",
 			"importance": 49,
+			"born": "1455-02-11",
+			"died": "1513-02-20",
 			"office": "Q1268572",
 			"from": "1497-10-15",
 			"to": "1501-08-11"
@@ -392,6 +471,8 @@
 			"name": "Christian II of Denmark",
 			"wiki": "Christian_II_of_Denmark",
 			"importance": 58,
+			"born": "1481-07-10",
+			"died": "1559-02-04",
 			"office": "Q1268572",
 			"from": "1520",
 			"to": "1521"
@@ -401,6 +482,8 @@
 			"name": "Gustav I of Sweden",
 			"wiki": "Gustav_Vasa",
 			"importance": 72,
+			"born": "1496-05-21",
+			"died": "1560-10-09",
 			"office": "Q1268572",
 			"from": "1523-06-16",
 			"to": "1560-10-09"
@@ -410,6 +493,8 @@
 			"name": "Eric XIV of Sweden",
 			"wiki": "Erik_XIV",
 			"importance": 52,
+			"born": "1533-12-23",
+			"died": "1577-02-26",
 			"office": "Q1268572",
 			"from": "1560-10-09",
 			"to": "1568-10-09"
@@ -419,6 +504,8 @@
 			"name": "John III of Sweden",
 			"wiki": "John_III_of_Sweden",
 			"importance": 57,
+			"born": "1537-12-30",
+			"died": "1592-11-17",
 			"office": "Q1268572",
 			"from": "1568-10-10",
 			"to": "1592-11-17"
@@ -428,6 +515,8 @@
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
 			"importance": 71,
+			"born": "1566-06-20",
+			"died": "1632-04-29",
 			"office": "Q1268572",
 			"from": "1592-11-17",
 			"to": "1599-07-24"
@@ -437,6 +526,8 @@
 			"name": "Charles IX of Sweden",
 			"wiki": "Charles_IX_of_Sweden",
 			"importance": 63,
+			"born": "1550-10-04",
+			"died": "1611-10-30",
 			"office": "Q1268572",
 			"from": "1604-03-22",
 			"to": "1611-10-30"
@@ -446,6 +537,8 @@
 			"name": "Gustavus Adolphus of Sweden",
 			"wiki": "Gustavus_Adolphus",
 			"importance": 84,
+			"born": "1594-12-19",
+			"died": "1632-11-16",
 			"office": "Q1268572",
 			"from": "1611-11-09",
 			"to": "1632-11-16"
@@ -455,6 +548,8 @@
 			"name": "Christina of Sweden",
 			"wiki": "Christina,_Queen_of_Sweden",
 			"importance": 86,
+			"born": "1626-12-18",
+			"died": "1689-04-19",
 			"office": "Q1268572",
 			"from": "1632-11-16",
 			"to": "1654-06-16"
@@ -464,6 +559,8 @@
 			"name": "Charles X Gustav of Sweden",
 			"wiki": "Charles_X_Gustav",
 			"importance": 58,
+			"born": "1622-11-08",
+			"died": "1660-02-13",
 			"office": "Q1268572",
 			"from": "1654-06-06",
 			"to": "1660-02-13"
@@ -473,6 +570,8 @@
 			"name": "Charles XI of Sweden",
 			"wiki": "Charles_XI_of_Sweden",
 			"importance": 55,
+			"born": "1655-12-04",
+			"died": "1697-04-15",
 			"office": "Q1268572",
 			"from": "1660-02-23",
 			"to": "1697-04-15"
@@ -482,6 +581,8 @@
 			"name": "Carl XII of Sweden",
 			"wiki": "Charles_XII_of_Sweden",
 			"importance": 81,
+			"born": "1682-06-27",
+			"died": "1718-12-11",
 			"office": "Q1268572",
 			"from": "1697-04-15",
 			"to": "1718-12-10"
@@ -491,6 +592,8 @@
 			"name": "Ulrika Eleonora I of Sweden",
 			"wiki": "Ulrika_Eleonora_of_Sweden",
 			"importance": 53,
+			"born": "1688-01-23",
+			"died": "1741-11-24",
 			"office": "Q1268572",
 			"from": "1718-12-05",
 			"to": "1720-02-29"
@@ -500,6 +603,8 @@
 			"name": "Frederick I of Sweden",
 			"wiki": "Frederick_I_of_Sweden",
 			"importance": 48,
+			"born": "1676-04-28",
+			"died": "1751-03-25",
 			"office": "Q1268572",
 			"from": "1720-03-24",
 			"to": "1751-04-05"
@@ -509,6 +614,8 @@
 			"name": "Adolf Fredrik of Sweden",
 			"wiki": "Adolf_Frederick_of_Sweden",
 			"importance": 48,
+			"born": "1710-05-14",
+			"died": "1771-02-12",
 			"office": "Q1268572",
 			"from": "1751-03-25",
 			"to": "1771-02-12"
@@ -518,6 +625,8 @@
 			"name": "Gustav III of Sweden",
 			"wiki": "Gustav_III",
 			"importance": 61,
+			"born": "1746-01-24",
+			"died": "1792-03-29",
 			"office": "Q1268572",
 			"from": "1771-02-12",
 			"to": "1792-03-29"
@@ -527,6 +636,8 @@
 			"name": "Gustav IV Adolf of Sweden",
 			"wiki": "Gustav_IV_Adolf",
 			"importance": 53,
+			"born": "1778-11-01",
+			"died": "1837-02-07",
 			"office": "Q1268572",
 			"from": "1792-03-29",
 			"to": "1809-03-29"
@@ -536,6 +647,8 @@
 			"name": "Charles XIII of Sweden",
 			"wiki": "Charles_XIII",
 			"importance": 57,
+			"born": "1748-10-07",
+			"died": "1818-02-05",
 			"office": "Q1268572",
 			"from": "1809-06-06",
 			"to": "1818-02-05"
@@ -545,6 +658,8 @@
 			"name": "Charles XIV John of Sweden",
 			"wiki": "Charles_XIV_John",
 			"importance": 80,
+			"born": "1763-01-26",
+			"died": "1844-03-08",
 			"office": "Q1268572",
 			"from": "1818-02-05",
 			"to": "1844-03-08"
@@ -554,6 +669,8 @@
 			"name": "Oscar I of Sweden",
 			"wiki": "Oscar_I_of_Sweden",
 			"importance": 62,
+			"born": "1799-07-04",
+			"died": "1859-07-08",
 			"office": "Q1268572",
 			"from": "1844-03-08",
 			"to": "1859-07-08"
@@ -563,6 +680,8 @@
 			"name": "Carl XV of Sweden",
 			"wiki": "Charles_XV",
 			"importance": 69,
+			"born": "1826-05-03",
+			"died": "1872-09-18",
 			"office": "Q1268572",
 			"from": "1859-07-08",
 			"to": "1872-09-18"
@@ -572,6 +691,8 @@
 			"name": "Oscar II of Sweden",
 			"wiki": "Oscar_II",
 			"importance": 64,
+			"born": "1829-01-21",
+			"died": "1907-12-08",
 			"office": "Q1268572",
 			"from": "1872-09-18",
 			"to": "1907-12-08"
@@ -581,6 +702,8 @@
 			"name": "Gustaf V of Sweden",
 			"wiki": "Gustaf_V",
 			"importance": 69,
+			"born": "1858-06-16",
+			"died": "1950-10-29",
 			"office": "Q1268572",
 			"from": "1907-12-08",
 			"to": "1950-10-29"
@@ -590,6 +713,8 @@
 			"name": "Gustaf VI Adolf of Sweden",
 			"wiki": "Gustaf_VI_Adolf",
 			"importance": 65,
+			"born": "1882-11-11",
+			"died": "1973-09-15",
 			"office": "Q1268572",
 			"from": "1950-10-29",
 			"to": "1973-09-15"
@@ -599,6 +724,7 @@
 			"name": "Carl XVI Gustaf of Sweden",
 			"wiki": "Carl_XVI_Gustaf",
 			"importance": 103,
+			"born": "1946-04-30",
 			"office": "Q1268572",
 			"from": "1973-09-15"
 		},
@@ -607,6 +733,8 @@
 			"name": "Björn Eriksson",
 			"wiki": "Björn_Eriksson",
 			"importance": 14,
+			"born": "875",
+			"died": "950",
 			"office": "Q1268572"
 		},
 		{
@@ -614,6 +742,7 @@
 			"name": "Björn Ironside",
 			"wiki": "Björn_Ironside",
 			"importance": 38,
+			"born": "800~c",
 			"office": "Q1268572"
 		},
 		{
@@ -628,6 +757,7 @@
 			"name": "Domar",
 			"wiki": "Domar",
 			"importance": 14,
+			"born": "364",
 			"office": "Q1268572"
 		},
 		{
@@ -641,6 +771,7 @@
 			"name": "Emund Eriksson",
 			"wiki": "Emund_Eriksson",
 			"importance": 9,
+			"died": "970",
 			"office": "Q1268572"
 		},
 		{
@@ -654,6 +785,8 @@
 			"name": "Eric Anundsson",
 			"wiki": "Eric_Anundsson",
 			"importance": 13,
+			"born": "849",
+			"died": "880",
 			"office": "Q1268572"
 		},
 		{
@@ -661,6 +794,7 @@
 			"name": "Erik Årsäll",
 			"wiki": "Erik_Årsäll",
 			"importance": 13,
+			"died": "1088",
 			"office": "Q1268572"
 		},
 		{
@@ -668,6 +802,7 @@
 			"name": "Erik Björnsson",
 			"wiki": "Erik_Björnsson",
 			"importance": 12,
+			"died": "900~c",
 			"office": "Q1268572"
 		},
 		{
@@ -675,6 +810,7 @@
 			"name": "Erik Refilsson",
 			"wiki": "Erik_Refilsson",
 			"importance": 10,
+			"born": "808",
 			"office": "Q1268572"
 		},
 		{
@@ -682,6 +818,7 @@
 			"name": "Erik Ringsson",
 			"wiki": "Erik_Ringsson",
 			"importance": 9,
+			"born": "900~d",
 			"office": "Q1268572"
 		},
 		{
@@ -689,6 +826,7 @@
 			"name": "Eysteinn Beli",
 			"wiki": "Eysteinn_Beli",
 			"importance": 9,
+			"born": "686",
 			"office": "Q1268572"
 		},
 		{
@@ -696,6 +834,8 @@
 			"name": "Håkan the Red",
 			"wiki": "Håkan_the_Red",
 			"importance": 31,
+			"born": "1040",
+			"died": "1079",
 			"office": "Q1268572"
 		},
 		{
@@ -703,6 +843,8 @@
 			"name": "Herrauðr",
 			"wiki": "Herrauðr",
 			"importance": 5,
+			"born": "745",
+			"died": "900~c",
 			"office": "Q1268572"
 		},
 		{
@@ -710,6 +852,8 @@
 			"name": "Inge the Elder",
 			"wiki": "Inge_the_Elder",
 			"importance": 34,
+			"born": "1060~d",
+			"died": "1105",
 			"office": "Q1268572"
 		},
 		{
@@ -717,6 +861,7 @@
 			"name": "Ingjaldr",
 			"wiki": "Ingjald",
 			"importance": 14,
+			"died": "700~c",
 			"office": "Q1268572"
 		},
 		{
@@ -724,6 +869,7 @@
 			"name": "Ingvar",
 			"wiki": "Ingvar",
 			"importance": 15,
+			"died": "700~c",
 			"office": "Q1268572"
 		},
 		{
@@ -731,6 +877,8 @@
 			"name": "Kol of Sweden",
 			"wiki": "Kol_of_Sweden",
 			"importance": 16,
+			"born": "1100",
+			"died": "1173",
 			"office": "Q1268572"
 		},
 		{
@@ -738,6 +886,8 @@
 			"name": "Magnus I of Sweden",
 			"wiki": "Magnus_the_Strong",
 			"importance": 35,
+			"born": "1106",
+			"died": "1134-06-04",
 			"office": "Q1268572"
 		},
 		{
@@ -745,6 +895,7 @@
 			"name": "Ohthere",
 			"wiki": "Ohthere",
 			"importance": 13,
+			"born": "551",
 			"office": "Q1268572"
 		},
 		{
@@ -752,6 +903,7 @@
 			"name": "Olof (I) of Sweden",
 			"wiki": "Olof_(Swedish_king_852)",
 			"importance": 8,
+			"died": "899~c",
 			"office": "Q1268572"
 		},
 		{
@@ -759,6 +911,8 @@
 			"name": "Ragnvald Knaphövde",
 			"wiki": "Ragnvald_Knaphövde",
 			"importance": 27,
+			"born": "1100",
+			"died": "1126",
 			"office": "Q1268572"
 		},
 		{
@@ -766,6 +920,8 @@
 			"name": "Sigurd Hring",
 			"wiki": "Sigurd_Ring",
 			"importance": 21,
+			"born": "800~c",
+			"died": "799~c",
 			"office": "Q1268572"
 		},
 		{
@@ -773,6 +929,8 @@
 			"name": "Sverker I of Sweden",
 			"wiki": "Sverker_the_Elder",
 			"importance": 35,
+			"born": "1100",
+			"died": "1157-01-01",
 			"office": "Q1268572"
 		}
 	]

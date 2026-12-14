@@ -45,6 +45,8 @@
 			"name": "John Hunyadi",
 			"wiki": "John_Hunyadi",
 			"importance": 47,
+			"born": "1407",
+			"died": "1456-08-20",
 			"office": "Q16931742",
 			"from": "1446",
 			"to": "1453"
@@ -54,6 +56,8 @@
 			"name": "Archduke Joseph August of Austria",
 			"wiki": "Archduke_Joseph_August_of_Austria",
 			"importance": 29,
+			"born": "1872-08-09",
+			"died": "1962-07-06",
 			"office": "Q16931742",
 			"from": "1919-08-06",
 			"to": "1919-08-23"
@@ -63,6 +67,8 @@
 			"name": "Miklós Horthy",
 			"wiki": "Miklós_Horthy",
 			"importance": 68,
+			"born": "1868-06-18",
+			"died": "1957-02-09",
 			"office": "Q16931742",
 			"from": "1920-03-01",
 			"to": "1944-10-15"
@@ -72,6 +78,8 @@
 			"name": "Lajos Kossuth",
 			"wiki": "Lajos_Kossuth",
 			"importance": 65,
+			"born": "1802-09-19",
+			"died": "1894-03-20",
 			"office": "Q16931742"
 		}
 	]

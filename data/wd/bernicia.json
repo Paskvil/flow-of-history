@@ -29,6 +29,8 @@
 			"name": "Ida",
 			"wiki": "Ida_of_Bernicia",
 			"importance": 26,
+			"born": "450~c",
+			"died": "559",
 			"office": "Q26728742",
 			"from": "547",
 			"to": "559"
@@ -38,6 +40,8 @@
 			"name": "Glappa of Bernicia",
 			"wiki": "Glappa_of_Bernicia",
 			"importance": 21,
+			"born": "550~c",
+			"died": "560",
 			"office": "Q26728742",
 			"from": "559",
 			"to": "560"
@@ -47,6 +51,8 @@
 			"name": "Adda of Bernicia",
 			"wiki": "Adda_of_Bernicia",
 			"importance": 20,
+			"born": "501~c",
+			"died": "568",
 			"office": "Q26728742",
 			"from": "560",
 			"to": "568"
@@ -56,6 +62,8 @@
 			"name": "Æthelric",
 			"wiki": "Æthelric_of_Bernicia",
 			"importance": 17,
+			"born": "600~c",
+			"died": "572",
 			"office": "Q26728742",
 			"from": "568",
 			"to": "572"
@@ -65,6 +73,8 @@
 			"name": "Theodric of Bernicia",
 			"wiki": "Theodric_of_Bernicia",
 			"importance": 16,
+			"born": "600~c",
+			"died": "579",
 			"office": "Q26728742",
 			"from": "572",
 			"to": "579"
@@ -74,6 +84,8 @@
 			"name": "Frithuwald of Bernicia",
 			"wiki": "Frithuwald_of_Bernicia",
 			"importance": 15,
+			"born": "501~c",
+			"died": "585",
 			"office": "Q26728742",
 			"from": "579",
 			"to": "585"
@@ -83,6 +95,8 @@
 			"name": "Hussa of Bernicia",
 			"wiki": "Hussa_of_Bernicia",
 			"importance": 18,
+			"born": "600~c",
+			"died": "592",
 			"office": "Q26728742",
 			"from": "585",
 			"to": "592"
@@ -92,6 +106,8 @@
 			"name": "Hussa of Bernicia",
 			"wiki": "Hussa_of_Bernicia",
 			"importance": 18,
+			"born": "600~c",
+			"died": "592",
 			"office": "Q26728742",
 			"from": "585",
 			"to": "593"
@@ -101,6 +117,8 @@
 			"name": "Æthelfrith of Northumbria",
 			"wiki": "Æthelfrith",
 			"importance": 28,
+			"born": "600~c",
+			"died": "616",
 			"office": "Q26728742",
 			"from": "592",
 			"to": "616"
@@ -110,6 +128,8 @@
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
 			"importance": 29,
+			"born": "586",
+			"died": "633-10-15",
 			"office": "Q26728742",
 			"from": "616",
 			"to": "632"
@@ -119,6 +139,8 @@
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
 			"importance": 29,
+			"born": "586",
+			"died": "633-10-15",
 			"office": "Q26728742",
 			"from": "616",
 			"to": "633-10-15"
@@ -128,6 +150,8 @@
 			"name": "Eanfrith of Bernicia",
 			"wiki": "Eanfrith_of_Bernicia",
 			"importance": 17,
+			"born": "590",
+			"died": "630~d",
 			"office": "Q26728742",
 			"from": "632",
 			"to": "633"
@@ -137,6 +161,8 @@
 			"name": "Eanfrith of Bernicia",
 			"wiki": "Eanfrith_of_Bernicia",
 			"importance": 17,
+			"born": "590",
+			"died": "630~d",
 			"office": "Q26728742",
 			"from": "633",
 			"to": "634"
@@ -146,6 +172,8 @@
 			"name": "Oswald of Northumbria",
 			"wiki": "Oswald_of_Northumbria",
 			"importance": 31,
+			"born": "604",
+			"died": "642-08-08",
 			"office": "Q26728742",
 			"from": "634",
 			"to": "642-08-08"
@@ -155,6 +183,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q26728742",
 			"from": "642-08-08",
 			"to": "670"
@@ -164,6 +194,8 @@
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
 			"importance": 25,
+			"born": "646",
+			"died": "685-05-23",
 			"office": "Q26728742",
 			"from": "670",
 			"to": "685"

@@ -45,6 +45,8 @@
 			"name": "Qutalmish",
 			"wiki": "Qutalmish",
 			"importance": 25,
+			"born": "1001~c",
+			"died": "1064",
 			"office": "Q28478595",
 			"from": "1060",
 			"to": "1064"
@@ -54,6 +56,8 @@
 			"name": "Suleiman ibn Qutulmish",
 			"wiki": "Suleiman_ibn_Qutalmish",
 			"importance": 36,
+			"born": "1041",
+			"died": "1086",
 			"office": "Q28478595",
 			"from": "1074",
 			"to": "1086"
@@ -63,6 +67,8 @@
 			"name": "Kilij Arslan I",
 			"wiki": "Kilij_Arslan_I",
 			"importance": 39,
+			"born": "1079",
+			"died": "1107",
 			"office": "Q28478595",
 			"from": "1092",
 			"to": "1107"
@@ -72,6 +78,8 @@
 			"name": "Malik Shah",
 			"wiki": "Malik_Shah_of_Rum",
 			"importance": 21,
+			"born": "1096",
+			"died": "1116",
 			"office": "Q28478595",
 			"from": "1107",
 			"to": "1116"
@@ -81,6 +89,8 @@
 			"name": "Mesud",
 			"wiki": "Mesud_I",
 			"importance": 27,
+			"born": "1095",
+			"died": "1156",
 			"office": "Q28478595",
 			"from": "1116",
 			"to": "1156"
@@ -90,6 +100,8 @@
 			"name": "Kilij Arslan II",
 			"wiki": "Kilij_Arslan_II",
 			"importance": 26,
+			"born": "1113",
+			"died": "1192-09-02",
 			"office": "Q28478595",
 			"from": "1156",
 			"to": "1192"
@@ -99,6 +111,8 @@
 			"name": "Kaykhusraw I",
 			"wiki": "Kaykhusraw_I",
 			"importance": 29,
+			"born": "1177",
+			"died": "1211",
 			"office": "Q28478595",
 			"from": "1192",
 			"to": "1196"
@@ -108,6 +122,8 @@
 			"name": "Suleiman II",
 			"wiki": "Suleiman_II_of_Rum",
 			"importance": 22,
+			"born": "1170~d",
+			"died": "1204-07",
 			"office": "Q28478595",
 			"from": "1196",
 			"to": "1204"
@@ -126,6 +142,8 @@
 			"name": "Kilij Arslan III",
 			"wiki": "Kilij_Arslan_III",
 			"importance": 23,
+			"born": "1190~d",
+			"died": "1205",
 			"office": "Q28478595",
 			"from": "1204",
 			"to": "1205"
@@ -135,6 +153,8 @@
 			"name": "Kaykhusraw I",
 			"wiki": "Kaykhusraw_I",
 			"importance": 29,
+			"born": "1177",
+			"died": "1211",
 			"office": "Q28478595",
 			"from": "1205",
 			"to": "1211"
@@ -144,6 +164,8 @@
 			"name": "Kaykaus I",
 			"wiki": "Kaykaus_I",
 			"importance": 29,
+			"born": "1190~d",
+			"died": "1220",
 			"office": "Q28478595",
 			"from": "1211",
 			"to": "1220"
@@ -153,6 +175,8 @@
 			"name": "Kayqubad baraa I",
 			"wiki": "Kayqubad_I",
 			"importance": 35,
+			"born": "1190",
+			"died": "1237",
 			"office": "Q28478595",
 			"from": "1220",
 			"to": "1237"
@@ -162,6 +186,8 @@
 			"name": "Kaykhusraw II",
 			"wiki": "Kaykhusraw_II",
 			"importance": 28,
+			"born": "1221",
+			"died": "1246",
 			"office": "Q28478595",
 			"from": "1237",
 			"to": "1246"
@@ -171,6 +197,8 @@
 			"name": "Kaykaus II",
 			"wiki": "Kaykaus_II",
 			"importance": 24,
+			"born": "1234",
+			"died": "1279",
 			"office": "Q28478595",
 			"from": "1246",
 			"to": "1262"
@@ -180,6 +208,8 @@
 			"name": "Kayqubad II",
 			"wiki": "Kayqubad_II",
 			"importance": 19,
+			"born": "1239",
+			"died": "1257",
 			"office": "Q28478595",
 			"from": "1249",
 			"to": "1257"
@@ -189,6 +219,8 @@
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
 			"importance": 22,
+			"born": "1230~d",
+			"died": "1265",
 			"office": "Q28478595",
 			"from": "1249"
 		},
@@ -197,6 +229,8 @@
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
 			"importance": 22,
+			"born": "1230~d",
+			"died": "1265",
 			"office": "Q28478595",
 			"from": "1254"
 		},
@@ -205,6 +239,8 @@
 			"name": "Kilij Arslan IV",
 			"wiki": "Kilij_Arslan_IV",
 			"importance": 22,
+			"born": "1230~d",
+			"died": "1265",
 			"office": "Q28478595",
 			"from": "1257",
 			"to": "1266"
@@ -214,6 +250,8 @@
 			"name": "Kaykhusraw III",
 			"wiki": "Kaykhusraw_III",
 			"importance": 20,
+			"born": "1259",
+			"died": "1284",
 			"office": "Q28478595",
 			"from": "1266",
 			"to": "1284"
@@ -223,6 +261,8 @@
 			"name": "Mesud II",
 			"wiki": "Mesud_II",
 			"importance": 24,
+			"born": "1260~d",
+			"died": "1308",
 			"office": "Q28478595",
 			"from": "1284",
 			"to": "1297"
@@ -232,6 +272,8 @@
 			"name": "Kayqubad III",
 			"wiki": "Kayqubad_III",
 			"importance": 22,
+			"born": "1280~d",
+			"died": "1303",
 			"office": "Q28478595",
 			"from": "1297",
 			"to": "1303"
@@ -241,6 +283,8 @@
 			"name": "Mesud II",
 			"wiki": "Mesud_II",
 			"importance": 24,
+			"born": "1260~d",
+			"died": "1308",
 			"office": "Q28478595",
 			"from": "1303",
 			"to": "1306"
@@ -250,6 +294,7 @@
 			"name": "Mesud III",
 			"wiki": "Mesud_III",
 			"importance": 5,
+			"died": "1308",
 			"office": "Q28478595",
 			"from": "1307",
 			"to": "1308"
@@ -259,6 +304,8 @@
 			"name": "Abu'l Qasim",
 			"wiki": "Abu'l-Qasim_(Seljuk_governor_of_Nicaea)",
 			"importance": 12,
+			"born": "1001~c",
+			"died": "1092",
 			"office": "Q28478595"
 		},
 		{
@@ -266,6 +313,8 @@
 			"name": "Gürcü Hatun",
 			"wiki": "Tamar_(daughter_of_Rusudan_of_Georgia)",
 			"importance": 25,
+			"born": "1227",
+			"died": "1286",
 			"office": "Q28478595"
 		},
 		{
@@ -279,18 +328,21 @@
 			"name": "Kilij Arslan V",
 			"wiki": "Kilij_Arslan_V",
 			"importance": 3,
+			"died": "1318",
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q11934731",
 			"name": "Malik Xah II ibn Kilidj Arslan II",
 			"importance": 1,
+			"died": "1197",
 			"office": "Q28478595"
 		},
 		{
 			"wd": "Q12899453",
 			"name": "Q12899453",
 			"importance": 1,
+			"born": "1150~c",
 			"office": "Q28478595"
 		}
 	]

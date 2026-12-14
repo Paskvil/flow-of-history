@@ -29,6 +29,8 @@
 			"name": "Zog I of Albania",
 			"wiki": "Zog_I",
 			"importance": 63,
+			"born": "1895-10-08",
+			"died": "1961-04-09",
 			"office": "Q1625960",
 			"from": "1925-02-01",
 			"to": "1928-09-01"
@@ -38,6 +40,8 @@
 			"name": "Omer Nishani",
 			"wiki": "Omer_Nishani",
 			"importance": 25,
+			"born": "1887-02-05",
+			"died": "1954-05-26",
 			"office": "Q1625960",
 			"from": "1946-03-16",
 			"to": "1953-08-01"
@@ -47,6 +51,8 @@
 			"name": "Haxhi Lleshi",
 			"wiki": "Haxhi_Lleshi",
 			"importance": 31,
+			"born": "1913-10-19",
+			"died": "1998-01-01",
 			"office": "Q1625960",
 			"from": "1953-08-01",
 			"to": "1982-11-22"
@@ -56,6 +62,8 @@
 			"name": "Ramiz Alia",
 			"wiki": "Ramiz_Alia",
 			"importance": 55,
+			"born": "1925-10-18",
+			"died": "2011-10-07",
 			"office": "Q1625960",
 			"from": "1991-04-30",
 			"to": "1992-04-03"
@@ -65,6 +73,7 @@
 			"name": "Kastriot Islami",
 			"wiki": "Kastriot_Islami",
 			"importance": 17,
+			"born": "1952-08-18",
 			"office": "Q1625960",
 			"from": "1992-04-03",
 			"to": "1992-04-06"
@@ -74,6 +83,8 @@
 			"name": "Pjetër Arbnori",
 			"wiki": "Pjetër_Arbnori",
 			"importance": 18,
+			"born": "1935-01-18",
+			"died": "2006-07-08",
 			"office": "Q1625960",
 			"from": "1992-04-06",
 			"to": "1992-04-09"
@@ -83,6 +94,7 @@
 			"name": "Sali Berisha",
 			"wiki": "Sali_Berisha",
 			"importance": 73,
+			"born": "1944-10-15",
 			"office": "Q1625960",
 			"from": "1992-04-09",
 			"to": "1997-07-24"
@@ -92,6 +104,7 @@
 			"name": "Rexhep Meidani",
 			"wiki": "Rexhep_Meidani",
 			"importance": 47,
+			"born": "1944-08-17",
 			"office": "Q1625960",
 			"from": "1997-07-24",
 			"to": "2002-07-24"
@@ -101,6 +114,7 @@
 			"name": "Skënder Gjinushi",
 			"wiki": "Skënder_Gjinushi",
 			"importance": 16,
+			"born": "1949-12-24",
 			"office": "Q1625960",
 			"from": "1997-07-24",
 			"to": "1997-07-24"
@@ -110,6 +124,7 @@
 			"name": "Alfred Moisiu",
 			"wiki": "Alfred_Moisiu",
 			"importance": 53,
+			"born": "1929-12-01",
 			"office": "Q1625960",
 			"from": "2002-07-24",
 			"to": "2007-07-24"
@@ -119,6 +134,7 @@
 			"name": "Bamir Topi",
 			"wiki": "Bamir_Topi",
 			"importance": 62,
+			"born": "1957-04-24",
 			"office": "Q1625960",
 			"from": "2007-07-24",
 			"to": "2012-07-24"
@@ -128,6 +144,8 @@
 			"name": "Bujar Nishani",
 			"wiki": "Bujar_Nishani",
 			"importance": 67,
+			"born": "1966-09-29",
+			"died": "2022-05-28",
 			"office": "Q1625960",
 			"from": "2012-07-24",
 			"to": "2017-07-24"
@@ -137,6 +155,7 @@
 			"name": "Ilir Meta",
 			"wiki": "Ilir_Meta",
 			"importance": 62,
+			"born": "1969-03-24",
 			"office": "Q1625960",
 			"from": "2017-07-24",
 			"to": "2022-07-24"
@@ -146,6 +165,7 @@
 			"name": "Bajram Begaj",
 			"wiki": "Bajram_Begaj",
 			"importance": 54,
+			"born": "1967-03-20",
 			"office": "Q1625960",
 			"from": "2022-07-24"
 		}

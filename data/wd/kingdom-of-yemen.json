@@ -33,6 +33,8 @@
 			"name": "Yahya Muhammad Hamid ed-Din",
 			"wiki": "Yahya_Muhammad_Hamid_ed-Din",
 			"importance": 30,
+			"born": "1869-06-18",
+			"died": "1948-02-17",
 			"office": "Q26037668",
 			"from": "1918",
 			"to": "1948-02-17"
@@ -42,6 +44,8 @@
 			"name": "Ahmad bin Yahya",
 			"wiki": "Ahmad_bin_Yahya",
 			"importance": 23,
+			"born": "1891-06-18",
+			"died": "1962-09-19",
 			"office": "Q26037668",
 			"from": "1948-02-17",
 			"to": "1962-09-19"
@@ -51,6 +55,8 @@
 			"name": "Muhammad al-Badr",
 			"wiki": "Muhammad_al-Badr",
 			"importance": 25,
+			"born": "1929-02-25",
+			"died": "1996-08-06",
 			"office": "Q26037668",
 			"from": "1962-09-19",
 			"to": "1962-09-26"

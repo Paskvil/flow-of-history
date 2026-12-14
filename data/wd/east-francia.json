@@ -41,6 +41,8 @@
 			"name": "Louis the German",
 			"wiki": "Louis_the_German",
 			"importance": 61,
+			"born": "806",
+			"died": "876-09-01",
 			"office": "Q125664067",
 			"from": "843",
 			"to": "876"
@@ -50,6 +52,8 @@
 			"name": "Louis III the Younger",
 			"wiki": "Louis_the_Younger",
 			"importance": 39,
+			"born": "835",
+			"died": "882-01-24",
 			"office": "Q125664067",
 			"from": "876",
 			"to": "882"
@@ -59,6 +63,8 @@
 			"name": "Charles the Fat",
 			"wiki": "Charles_the_Fat",
 			"importance": 73,
+			"born": "832",
+			"died": "888-01-13",
 			"office": "Q125664067",
 			"from": "882",
 			"to": "887"
@@ -68,6 +74,8 @@
 			"name": "Arnulf of Carinthia",
 			"wiki": "Arnulf_of_Carinthia",
 			"importance": 61,
+			"born": "850",
+			"died": "899-12-12",
 			"office": "Q125664067",
 			"from": "887",
 			"to": "899"
@@ -77,6 +85,8 @@
 			"name": "Louis the Child",
 			"wiki": "Louis_the_Child",
 			"importance": 48,
+			"born": "893-07",
+			"died": "911-10-04",
 			"office": "Q125664067",
 			"from": "900",
 			"to": "911"
@@ -86,6 +96,8 @@
 			"name": "Conrad I of Germany",
 			"wiki": "Conrad_I_of_Germany",
 			"importance": 49,
+			"born": "881",
+			"died": "918-12-23",
 			"office": "Q125664067",
 			"from": "911",
 			"to": "918"
@@ -95,6 +107,8 @@
 			"name": "Henry I the Fowler",
 			"wiki": "Henry_the_Fowler",
 			"importance": 68,
+			"born": "876",
+			"died": "936-07-07",
 			"office": "Q125664067",
 			"from": "919",
 			"to": "936"
@@ -104,6 +118,8 @@
 			"name": "Otto I the Great",
 			"wiki": "Otto_the_Great",
 			"importance": 91,
+			"born": "912-11-28",
+			"died": "973-05-12",
 			"office": "Q125664067",
 			"from": "936",
 			"to": "973"

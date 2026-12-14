@@ -61,6 +61,8 @@
 			"name": "Marcello Tegalliano",
 			"wiki": "Marcello_Tegalliano",
 			"importance": 30,
+			"born": "700~c",
+			"died": "726",
 			"office": "Q858316",
 			"from": "717",
 			"to": "726"
@@ -70,6 +72,8 @@
 			"name": "Orso Ipato",
 			"wiki": "Orso_Ipato",
 			"importance": 26,
+			"born": "1000~m",
+			"died": "737",
 			"office": "Q858316",
 			"from": "726",
 			"to": "737"
@@ -79,6 +83,8 @@
 			"name": "Teodato Ipato",
 			"wiki": "Teodato_Ipato",
 			"importance": 24,
+			"born": "750~c",
+			"died": "800~c",
 			"office": "Q858316",
 			"from": "742",
 			"to": "755"
@@ -88,6 +94,8 @@
 			"name": "Galla Gaulo",
 			"wiki": "Galla_Gaulo",
 			"importance": 25,
+			"born": "750~c",
+			"died": "756",
 			"office": "Q858316",
 			"from": "755",
 			"to": "756"
@@ -97,6 +105,7 @@
 			"name": "Domenico Monegario",
 			"wiki": "Domenico_Monegario",
 			"importance": 24,
+			"born": "750~c",
 			"office": "Q858316",
 			"from": "756",
 			"to": "764"
@@ -106,6 +115,8 @@
 			"name": "Maurizio Galbaio",
 			"wiki": "Maurizio_Galbaio",
 			"importance": 23,
+			"born": "800~c",
+			"died": "797",
 			"office": "Q858316",
 			"from": "764",
 			"to": "797"
@@ -115,6 +126,8 @@
 			"name": "Giovanni Galbaio",
 			"wiki": "Giovanni_Galbaio",
 			"importance": 23,
+			"born": "800~c",
+			"died": "804",
 			"office": "Q858316",
 			"from": "797",
 			"to": "803"
@@ -124,6 +137,8 @@
 			"name": "Obelerio degli Antenori",
 			"wiki": "Obelerio_degli_Antenori",
 			"importance": 23,
+			"born": "800~c",
+			"died": "831",
 			"office": "Q858316",
 			"from": "804",
 			"to": "810"
@@ -133,6 +148,8 @@
 			"name": "Agnello Participazio",
 			"wiki": "Agnello_Participazio",
 			"importance": 26,
+			"born": "800~c",
+			"died": "827",
 			"office": "Q858316",
 			"from": "810",
 			"to": "827"
@@ -142,6 +159,8 @@
 			"name": "Giustiniano Participazio",
 			"wiki": "Giustiniano_Participazio",
 			"importance": 26,
+			"born": "800~c",
+			"died": "829",
 			"office": "Q858316",
 			"from": "827",
 			"to": "829"
@@ -151,6 +170,8 @@
 			"name": "Giovanni I Participazio",
 			"wiki": "Giovanni_I_Participazio",
 			"importance": 21,
+			"born": "750~c",
+			"died": "836",
 			"office": "Q858316",
 			"from": "829",
 			"to": "836"
@@ -160,6 +181,8 @@
 			"name": "Pietro Tradonico",
 			"wiki": "Pietro_Tradonico",
 			"importance": 24,
+			"born": "750~c",
+			"died": "864-09-13",
 			"office": "Q858316",
 			"from": "836",
 			"to": "864"
@@ -169,6 +192,8 @@
 			"name": "Orso I Participazio",
 			"wiki": "Orso_I_Participazio",
 			"importance": 20,
+			"born": "900~c",
+			"died": "881",
 			"office": "Q858316",
 			"from": "864",
 			"to": "881"
@@ -178,6 +203,8 @@
 			"name": "Giovanni II Participazio",
 			"wiki": "Giovanni_II_Participazio",
 			"importance": 19,
+			"born": "900~c",
+			"died": "887",
 			"office": "Q858316",
 			"from": "881",
 			"to": "887"
@@ -187,6 +214,8 @@
 			"name": "Pietro I Candiano",
 			"wiki": "Pietro_I_Candiano",
 			"importance": 24,
+			"born": "842",
+			"died": "887-09-18",
 			"office": "Q858316",
 			"from": "887",
 			"to": "888"
@@ -196,6 +225,8 @@
 			"name": "Pietro Tribuno",
 			"wiki": "Pietro_Tribuno",
 			"importance": 20,
+			"born": "900~c",
+			"died": "911",
 			"office": "Q858316",
 			"from": "887",
 			"to": "911"
@@ -205,6 +236,7 @@
 			"name": "Orso II Participazio",
 			"wiki": "Orso_II_Participazio",
 			"importance": 19,
+			"born": "850~c",
 			"office": "Q858316",
 			"from": "912",
 			"to": "932"
@@ -214,6 +246,8 @@
 			"name": "Pietro II Candiano",
 			"wiki": "Pietro_II_Candiano",
 			"importance": 21,
+			"born": "872",
+			"died": "939",
 			"office": "Q858316",
 			"from": "932",
 			"to": "939"
@@ -223,6 +257,8 @@
 			"name": "Pietro Participazio",
 			"wiki": "Pietro_Participazio",
 			"importance": 21,
+			"born": "900~c",
+			"died": "942",
 			"office": "Q858316",
 			"from": "939",
 			"to": "942"
@@ -232,6 +268,8 @@
 			"name": "Pietro III Candiano",
 			"wiki": "Pietro_III_Candiano",
 			"importance": 20,
+			"born": "901~c",
+			"died": "959",
 			"office": "Q858316",
 			"from": "942",
 			"to": "959"
@@ -241,6 +279,8 @@
 			"name": "Pietro IV Candiano",
 			"wiki": "Pietro_IV_Candiano",
 			"importance": 21,
+			"born": "901~c",
+			"died": "976-08-16",
 			"office": "Q858316",
 			"from": "959",
 			"to": "976"
@@ -250,6 +290,8 @@
 			"name": "Pietro I Orseolo",
 			"wiki": "Pietro_I_Orseolo",
 			"importance": 25,
+			"born": "928",
+			"died": "987-01-10",
 			"office": "Q858316",
 			"from": "976",
 			"to": "978"
@@ -259,6 +301,8 @@
 			"name": "Vitale Candiano",
 			"wiki": "Vitale_Candiano",
 			"importance": 21,
+			"born": "901~c",
+			"died": "979",
 			"office": "Q858316",
 			"from": "978-09-06",
 			"to": "979-10"
@@ -268,6 +312,8 @@
 			"name": "Tribuno Memmo",
 			"wiki": "Tribuno_Memmo",
 			"importance": 23,
+			"born": "1000~c",
+			"died": "991",
 			"office": "Q858316",
 			"from": "979",
 			"to": "991"
@@ -277,6 +323,8 @@
 			"name": "Pietro II Orseolo",
 			"wiki": "Pietro_II_Orseolo",
 			"importance": 32,
+			"born": "961",
+			"died": "1009-09",
 			"office": "Q858316",
 			"from": "991",
 			"to": "1009"
@@ -286,6 +334,8 @@
 			"name": "Otto Orseolo",
 			"wiki": "Otto_Orseolo",
 			"importance": 23,
+			"born": "993",
+			"died": "1032",
 			"office": "Q858316",
 			"from": "1009",
 			"to": "1026"
@@ -295,6 +345,7 @@
 			"name": "Pietro Barbolano",
 			"wiki": "Pietro_Barbolano",
 			"importance": 17,
+			"born": "950~c",
 			"office": "Q858316",
 			"from": "1026",
 			"to": "1032"
@@ -304,6 +355,8 @@
 			"name": "Domenico Flabanico",
 			"wiki": "Domenico_Flabanico",
 			"importance": 18,
+			"born": "950~c",
+			"died": "1042",
 			"office": "Q858316",
 			"from": "1032",
 			"to": "1041"
@@ -313,6 +366,8 @@
 			"name": "Domenico I Contarini",
 			"wiki": "Domenico_I_Contarini",
 			"importance": 20,
+			"born": "950~c",
+			"died": "1071",
 			"office": "Q858316",
 			"from": "1043",
 			"to": "1071"
@@ -322,6 +377,7 @@
 			"name": "Domenico Selvo",
 			"wiki": "Domenico_Selvo",
 			"importance": 23,
+			"born": "1100~c",
 			"office": "Q858316",
 			"from": "1071",
 			"to": "1084"
@@ -331,6 +387,8 @@
 			"name": "Vitale Faliero",
 			"wiki": "Vitale_Faliero",
 			"importance": 26,
+			"born": "1100~c",
+			"died": "1095-12",
 			"office": "Q858316",
 			"from": "1084",
 			"to": "1095"
@@ -340,6 +398,8 @@
 			"name": "Vitale I Michiel",
 			"wiki": "Vitale_I_Michiel",
 			"importance": 22,
+			"born": "1100~c",
+			"died": "1102",
 			"office": "Q858316",
 			"from": "1096",
 			"to": "1102"
@@ -349,6 +409,8 @@
 			"name": "Ordelafo Faliero",
 			"wiki": "Ordelafo_Faliero",
 			"importance": 23,
+			"born": "1070",
+			"died": "1117",
 			"office": "Q858316",
 			"from": "1102",
 			"to": "1117"
@@ -358,6 +420,8 @@
 			"name": "Domenico Michiel",
 			"wiki": "Domenico_Michiel",
 			"importance": 22,
+			"born": "1050~c",
+			"died": "1130",
 			"office": "Q858316",
 			"from": "1117",
 			"to": "1129"
@@ -367,6 +431,8 @@
 			"name": "Pietro Polani",
 			"wiki": "Pietro_Polani",
 			"importance": 21,
+			"born": "1098",
+			"died": "1148",
 			"office": "Q858316",
 			"from": "1130",
 			"to": "1147"
@@ -376,6 +442,8 @@
 			"name": "Domenico Morosini",
 			"wiki": "Domenico_Morosini",
 			"importance": 19,
+			"born": "1080",
+			"died": "1156",
 			"office": "Q858316",
 			"from": "1148",
 			"to": "1156"
@@ -385,6 +453,8 @@
 			"name": "Vitale II Michiel",
 			"wiki": "Vitale_II_Michiel",
 			"importance": 23,
+			"born": "1150~c",
+			"died": "1172-05-28",
 			"office": "Q858316",
 			"from": "1155",
 			"to": "1172"
@@ -394,6 +464,8 @@
 			"name": "Sebastiano Ziani",
 			"wiki": "Sebastiano_Ziani",
 			"importance": 26,
+			"born": "1102",
+			"died": "1178-04-13",
 			"office": "Q858316",
 			"from": "1172-10-06",
 			"to": "1178-06-04"
@@ -403,6 +475,8 @@
 			"name": "Orio Mastropiero",
 			"wiki": "Orio_Mastropiero",
 			"importance": 22,
+			"born": "1150~c",
+			"died": "1192",
 			"office": "Q858316",
 			"from": "1178-04-24",
 			"to": "1192"
@@ -412,6 +486,8 @@
 			"name": "Enrico Dandolo",
 			"wiki": "Enrico_Dandolo",
 			"importance": 46,
+			"born": "1107",
+			"died": "1205-05",
 			"office": "Q858316",
 			"from": "1192-06-28",
 			"to": "1205-06-08"
@@ -421,6 +497,8 @@
 			"name": "Pietro Ziani",
 			"wiki": "Pietro_Ziani",
 			"importance": 23,
+			"born": "1153",
+			"died": "1229-03-20",
 			"office": "Q858316",
 			"from": "1205-08-22",
 			"to": "1229-02"
@@ -430,6 +508,8 @@
 			"name": "Jacopo Tiepolo",
 			"wiki": "Jacopo_Tiepolo",
 			"importance": 25,
+			"born": "1160~d",
+			"died": "1249-07-26",
 			"office": "Q858316",
 			"from": "1229-03-13",
 			"to": "1249-05-09"
@@ -439,6 +519,8 @@
 			"name": "Marino Morosini",
 			"wiki": "Marino_Morosini",
 			"importance": 21,
+			"born": "1181",
+			"died": "1253-01-08",
 			"office": "Q858316",
 			"from": "1249-06-20",
 			"to": "1253-01-08"
@@ -448,6 +530,8 @@
 			"name": "Reniero Zeno",
 			"wiki": "Reniero_Zeno",
 			"importance": 21,
+			"born": "1200",
+			"died": "1268-07-14",
 			"office": "Q858316",
 			"from": "1253-01-15",
 			"to": "1268-07-14"
@@ -457,6 +541,8 @@
 			"name": "Lorenzo Tiepolo",
 			"wiki": "Lorenzo_Tiepolo",
 			"importance": 23,
+			"born": "1300~c",
+			"died": "1275-08-22",
 			"office": "Q858316",
 			"from": "1268-07-30",
 			"to": "1275-08-22"
@@ -466,6 +552,8 @@
 			"name": "Jacopo Contarini",
 			"wiki": "Jacopo_Contarini",
 			"importance": 20,
+			"born": "1194",
+			"died": "1280-04-13",
 			"office": "Q858316",
 			"from": "1275-09-13",
 			"to": "1280-03-13"
@@ -475,6 +563,8 @@
 			"name": "Giovanni Dandolo",
 			"wiki": "Giovanni_Dandolo",
 			"importance": 21,
+			"born": "1300~c",
+			"died": "1289-11-02",
 			"office": "Q858316",
 			"from": "1280-04-07",
 			"to": "1289-11-09"
@@ -484,6 +574,8 @@
 			"name": "Pietro Gradenigo",
 			"wiki": "Pietro_Gradenigo",
 			"importance": 22,
+			"born": "1251",
+			"died": "1311-08-13",
 			"office": "Q858316",
 			"from": "1289-12-02",
 			"to": "1311-08-21"
@@ -493,6 +585,8 @@
 			"name": "Marino Zorzi",
 			"wiki": "Marino_Zorzi",
 			"importance": 21,
+			"born": "1231",
+			"died": "1312-07-11",
 			"office": "Q858316",
 			"from": "1311-08-31",
 			"to": "1312-07-11"
@@ -502,6 +596,8 @@
 			"name": "Giovanni Soranzo",
 			"wiki": "Giovanni_Soranzo",
 			"importance": 19,
+			"born": "1240",
+			"died": "1329-01-08",
 			"office": "Q858316",
 			"from": "1312-07-21",
 			"to": "1329-01-08"
@@ -511,6 +607,8 @@
 			"name": "Francesco Dandolo",
 			"wiki": "Francesco_Dandolo",
 			"importance": 21,
+			"born": "1258",
+			"died": "1339-11-08",
 			"office": "Q858316",
 			"from": "1329-01-12",
 			"to": "1339-11-08"
@@ -520,6 +618,8 @@
 			"name": "Bartolomeo Gradenigo",
 			"wiki": "Bartolomeo_Gradenigo",
 			"importance": 21,
+			"born": "1263-02",
+			"died": "1342-12-28",
 			"office": "Q858316",
 			"from": "1339-11-15",
 			"to": "1343-01-05"
@@ -529,6 +629,8 @@
 			"name": "Andrea Dandolo",
 			"wiki": "Andrea_Dandolo",
 			"importance": 30,
+			"born": "1306-05-08",
+			"died": "1354-09-15",
 			"office": "Q858316",
 			"from": "1343-01-12",
 			"to": "1354-09-15"
@@ -538,6 +640,8 @@
 			"name": "Marino Faliero",
 			"wiki": "Marino_Faliero",
 			"importance": 26,
+			"born": "1274",
+			"died": "1355-04-25",
 			"office": "Q858316",
 			"from": "1354-09-19",
 			"to": "1355-04-23"
@@ -547,6 +651,8 @@
 			"name": "Giovanni Gradenigo",
 			"wiki": "Giovanni_Gradenigo",
 			"importance": 20,
+			"born": "1273",
+			"died": "1356-08-16",
 			"office": "Q858316",
 			"from": "1355-04-29",
 			"to": "1356-08-16"
@@ -556,6 +662,8 @@
 			"name": "Giovanni Dolfin",
 			"wiki": "Giovanni_Dolfin",
 			"importance": 21,
+			"born": "1303",
+			"died": "1361-07-12",
 			"office": "Q858316",
 			"from": "1356-08-21",
 			"to": "1361-07-20"
@@ -565,6 +673,8 @@
 			"name": "Lorenzo Celsi",
 			"wiki": "Lorenzo_Celsi",
 			"importance": 18,
+			"born": "1310",
+			"died": "1365-07-18",
 			"office": "Q858316",
 			"from": "1361-07-24",
 			"to": "1365-07-26"
@@ -574,6 +684,8 @@
 			"name": "Marco Cornaro",
 			"wiki": "Marco_Cornaro",
 			"importance": 21,
+			"born": "1285",
+			"died": "1368-01-21",
 			"office": "Q858316",
 			"from": "1365-07-29",
 			"to": "1368-01-21"
@@ -583,6 +695,8 @@
 			"name": "Andrea Contarini",
 			"wiki": "Andrea_Contarini",
 			"importance": 19,
+			"born": "1300",
+			"died": "1382-06-13",
 			"office": "Q858316",
 			"from": "1368-01-28",
 			"to": "1382-06-13"
@@ -592,6 +706,8 @@
 			"name": "Michele Morosini",
 			"wiki": "Michele_Morosini",
 			"importance": 19,
+			"born": "1308",
+			"died": "1382-10-16",
 			"office": "Q858316",
 			"from": "1382-06-18",
 			"to": "1382-10-24"
@@ -601,6 +717,8 @@
 			"name": "Antonio Venier",
 			"wiki": "Antonio_Venier",
 			"importance": 19,
+			"born": "1330",
+			"died": "1400-11-23",
 			"office": "Q858316",
 			"from": "1382-10-29",
 			"to": "1400-12-02"
@@ -610,6 +728,8 @@
 			"name": "Michele Steno",
 			"wiki": "Michele_Steno",
 			"importance": 22,
+			"born": "1331",
+			"died": "1413-12-26",
 			"office": "Q858316",
 			"from": "1400-12-10",
 			"to": "1414-01-04"
@@ -619,6 +739,8 @@
 			"name": "Tommaso Mocenigo",
 			"wiki": "Tommaso_Mocenigo",
 			"importance": 26,
+			"born": "1343",
+			"died": "1423-04-04",
 			"office": "Q858316",
 			"from": "1414-01-16",
 			"to": "1423-04-13"
@@ -628,6 +750,8 @@
 			"name": "Francesco Foscari",
 			"wiki": "Francesco_Foscari",
 			"importance": 32,
+			"born": "1373-06-19",
+			"died": "1457-11-10",
 			"office": "Q858316",
 			"from": "1423-04-24",
 			"to": "1457-10-31"
@@ -637,6 +761,8 @@
 			"name": "Pasquale Malipiero",
 			"wiki": "Pasquale_Malipiero",
 			"importance": 19,
+			"born": "1392",
+			"died": "1462-05-07",
 			"office": "Q858316",
 			"from": "1457-11-08",
 			"to": "1462-05-16"
@@ -646,6 +772,8 @@
 			"name": "Cristoforo Moro",
 			"wiki": "Cristoforo_Moro",
 			"importance": 22,
+			"born": "1390",
+			"died": "1471-11-18",
 			"office": "Q858316",
 			"from": "1462-05-21",
 			"to": "1471-11-18"
@@ -655,6 +783,8 @@
 			"name": "Nicolò Tron",
 			"wiki": "Nicolò_Tron",
 			"importance": 20,
+			"born": "1399",
+			"died": "1473-07-28",
 			"office": "Q858316",
 			"from": "1471-12-04",
 			"to": "1473-08-06"
@@ -664,6 +794,8 @@
 			"name": "Nicolò Marcello",
 			"wiki": "Nicolò_Marcello",
 			"importance": 19,
+			"born": "1397",
+			"died": "1474-12-01",
 			"office": "Q858316",
 			"from": "1473-08-22",
 			"to": "1474-12-10"
@@ -673,6 +805,8 @@
 			"name": "Pietro Mocenigo",
 			"wiki": "Pietro_Mocenigo",
 			"importance": 21,
+			"born": "1406",
+			"died": "1476-02-23",
 			"office": "Q858316",
 			"from": "1474-12-23",
 			"to": "1476-03-03"
@@ -682,6 +816,8 @@
 			"name": "Andrea Vendramin",
 			"wiki": "Andrea_Vendramin",
 			"importance": 21,
+			"born": "1393",
+			"died": "1478-05-05",
 			"office": "Q858316",
 			"from": "1476-03-14",
 			"to": "1478-05-14"
@@ -691,6 +827,8 @@
 			"name": "Giovanni Mocenigo",
 			"wiki": "Giovanni_Mocenigo",
 			"importance": 24,
+			"born": "1409",
+			"died": "1485-09-23",
 			"office": "Q858316",
 			"from": "1478-05-27",
 			"to": "1485-09-23"
@@ -700,6 +838,8 @@
 			"name": "Marco Barbarigo",
 			"wiki": "Marco_Barbarigo",
 			"importance": 20,
+			"born": "1413",
+			"died": "1486-08-23",
 			"office": "Q858316",
 			"from": "1485-11-28",
 			"to": "1486-08-23"
@@ -709,6 +849,8 @@
 			"name": "Agostino Barbarigo",
 			"wiki": "Agostino_Barbarigo",
 			"importance": 23,
+			"born": "1419-06-12",
+			"died": "1501-08-30",
 			"office": "Q858316",
 			"from": "1486-09-08",
 			"to": "1501-09-30"
@@ -718,6 +860,8 @@
 			"name": "Leonardo Loredan",
 			"wiki": "Leonardo_Loredan",
 			"importance": 30,
+			"born": "1436-11-25",
+			"died": "1521-07-01",
 			"office": "Q858316",
 			"from": "1501-10-12",
 			"to": "1521-07-01"
@@ -727,6 +871,8 @@
 			"name": "Antonio Grimani",
 			"wiki": "Antonio_Grimani",
 			"importance": 22,
+			"born": "1435-01-06",
+			"died": "1523-05-17",
 			"office": "Q858316",
 			"from": "1521-07-16",
 			"to": "1523-05-17"
@@ -736,6 +882,8 @@
 			"name": "Andrea Gritti",
 			"wiki": "Andrea_Gritti",
 			"importance": 32,
+			"born": "1455-04-26",
+			"died": "1539-01-07",
 			"office": "Q858316",
 			"from": "1523-05-30",
 			"to": "1538-05-17"
@@ -745,6 +893,8 @@
 			"name": "Pietro Lando",
 			"wiki": "Pietro_Lando",
 			"importance": 20,
+			"born": "1462",
+			"died": "1545-11-09",
 			"office": "Q858316",
 			"from": "1538-01-29",
 			"to": "1545-11-19"
@@ -754,6 +904,8 @@
 			"name": "Francesco Donato",
 			"wiki": "Francesco_Donato",
 			"importance": 19,
+			"born": "1468",
+			"died": "1553-05-23",
 			"office": "Q858316",
 			"from": "1545-12-04",
 			"to": "1553-06-02"
@@ -763,6 +915,8 @@
 			"name": "Marcantonio Trivisan",
 			"wiki": "Marcantonio_Trivisan",
 			"importance": 21,
+			"born": "1475",
+			"died": "1554-05-31",
 			"office": "Q858316",
 			"from": "1553-07-14",
 			"to": "1554-06-10"
@@ -772,6 +926,8 @@
 			"name": "Francesco Venier",
 			"wiki": "Francesco_Venier",
 			"importance": 19,
+			"born": "1489",
+			"died": "1556-06-12",
 			"office": "Q858316",
 			"from": "1554-06-21",
 			"to": "1556-06-12"
@@ -781,6 +937,8 @@
 			"name": "Lorenzo Priuli",
 			"wiki": "Lorenzo_Priuli",
 			"importance": 18,
+			"born": "1489",
+			"died": "1559-08-17",
 			"office": "Q858316",
 			"from": "1556-06-24",
 			"to": "1559-08-27"
@@ -790,6 +948,8 @@
 			"name": "Girolamo Priuli (1486–1567)",
 			"wiki": "Girolamo_Priuli_(1486–1567)",
 			"importance": 24,
+			"born": "1486",
+			"died": "1567-11-14",
 			"office": "Q858316",
 			"from": "1559-09-11",
 			"to": "1567-11-14"
@@ -799,6 +959,8 @@
 			"name": "Pietro Loredan",
 			"wiki": "Pietro_Loredan_(doge)",
 			"importance": 21,
+			"born": "1482",
+			"died": "1570-05-03",
 			"office": "Q858316",
 			"from": "1567-12-06",
 			"to": "1570-05-13"
@@ -808,6 +970,8 @@
 			"name": "Alvise I Mocenigo",
 			"wiki": "Alvise_I_Mocenigo",
 			"importance": 20,
+			"born": "1507-11-05",
+			"died": "1577-06-14",
 			"office": "Q858316",
 			"from": "1570-05",
 			"to": "1577-06-14"
@@ -817,6 +981,8 @@
 			"name": "Sebastiano Venier",
 			"wiki": "Sebastiano_Venier",
 			"importance": 31,
+			"born": "1496",
+			"died": "1578-03-03",
 			"office": "Q858316",
 			"from": "1577-06-21",
 			"to": "1578-03-13"
@@ -826,6 +992,8 @@
 			"name": "Nicolò da Ponte",
 			"wiki": "Nicolò_da_Ponte",
 			"importance": 22,
+			"born": "1491-01-15",
+			"died": "1585-07-30",
 			"office": "Q858316",
 			"from": "1578-03-21",
 			"to": "1585-07-30"
@@ -835,6 +1003,8 @@
 			"name": "Pasquale Cicogna",
 			"wiki": "Pasquale_Cicogna",
 			"importance": 22,
+			"born": "1509-05-27",
+			"died": "1595-04-02",
 			"office": "Q858316",
 			"from": "1585-08-18",
 			"to": "1595-04-02"
@@ -844,6 +1014,8 @@
 			"name": "Marino Grimani",
 			"wiki": "Marino_Grimani_(doge)",
 			"importance": 21,
+			"born": "1532-07-11",
+			"died": "1605-12-25",
 			"office": "Q858316",
 			"from": "1595-04-26",
 			"to": "1605-12-25"
@@ -853,6 +1025,8 @@
 			"name": "Morosina Morosini-Grimani",
 			"wiki": "Morosina_Morosini",
 			"importance": 7,
+			"born": "1545",
+			"died": "1614-01-21",
 			"office": "Q858316",
 			"from": "1595",
 			"to": "1605"
@@ -862,6 +1036,8 @@
 			"name": "Leonardo Donato",
 			"wiki": "Leonardo_Donato",
 			"importance": 20,
+			"born": "1536-02-12",
+			"died": "1612-07-16",
 			"office": "Q858316",
 			"from": "1606-01-10",
 			"to": "1612-07-16"
@@ -871,6 +1047,8 @@
 			"name": "Marcantonio Memmo",
 			"wiki": "Marcantonio_Memmo",
 			"importance": 21,
+			"born": "1536-11-11",
+			"died": "1615-10-31",
 			"office": "Q858316",
 			"from": "1612-07-24",
 			"to": "1615-10-31"
@@ -880,6 +1058,8 @@
 			"name": "Giovanni Bembo",
 			"wiki": "Giovanni_Bembo",
 			"importance": 20,
+			"born": "1543-08-21",
+			"died": "1618-03-16",
 			"office": "Q858316",
 			"from": "1615-12-02",
 			"to": "1618-03-16"
@@ -889,6 +1069,8 @@
 			"name": "Nicolò Donato",
 			"wiki": "Nicolò_Donato",
 			"importance": 20,
+			"born": "1539-02-07",
+			"died": "1618-05-09",
 			"office": "Q858316",
 			"from": "1618-04-04",
 			"to": "1618-05-09"
@@ -898,6 +1080,8 @@
 			"name": "Antonio Priuli",
 			"wiki": "Antonio_Priuli_(doge)",
 			"importance": 21,
+			"born": "1548-05-10",
+			"died": "1623-05-17",
 			"office": "Q858316",
 			"from": "1618-05-17",
 			"to": "1623-08-12"
@@ -907,6 +1091,8 @@
 			"name": "Francesco Contarini",
 			"wiki": "Francesco_Contarini",
 			"importance": 19,
+			"born": "1566-12-08",
+			"died": "1624-12-06",
 			"office": "Q858316",
 			"from": "1623-09-08",
 			"to": "1624-12-06"
@@ -916,6 +1102,8 @@
 			"name": "Giovanni I Cornaro",
 			"wiki": "Giovanni_I_Cornaro",
 			"importance": 19,
+			"born": "1551-01-21",
+			"died": "1629-12-23",
 			"office": "Q858316",
 			"from": "1625-01-04",
 			"to": "1629-12-23"
@@ -925,6 +1113,8 @@
 			"name": "Nicolò Contarini",
 			"wiki": "Nicolò_Contarini",
 			"importance": 20,
+			"born": "1553-10-06",
+			"died": "1631-04-02",
 			"office": "Q858316",
 			"from": "1630-01-18",
 			"to": "1631-04-02"
@@ -934,6 +1124,8 @@
 			"name": "Francesco Erizzo",
 			"wiki": "Francesco_Erizzo",
 			"importance": 21,
+			"born": "1566-02-18",
+			"died": "1646-01-03",
 			"office": "Q858316",
 			"from": "1631-04-10",
 			"to": "1646-01-03"
@@ -943,6 +1135,8 @@
 			"name": "Francesco Molin",
 			"wiki": "Francesco_Molin",
 			"importance": 22,
+			"born": "1575-05-01",
+			"died": "1655-02-27",
 			"office": "Q858316",
 			"from": "1646-01-20",
 			"to": "1655-02-27"
@@ -952,6 +1146,8 @@
 			"name": "Carlo Contarini",
 			"wiki": "Carlo_Contarini",
 			"importance": 20,
+			"born": "1580-07-05",
+			"died": "1656-05-01",
 			"office": "Q858316",
 			"from": "1655-03-27",
 			"to": "1656-05-01"
@@ -961,6 +1157,8 @@
 			"name": "Francesco Cornaro",
 			"wiki": "Francesco_Cornaro_(doge)",
 			"importance": 17,
+			"born": "1585-03-06",
+			"died": "1656-06-05",
 			"office": "Q858316",
 			"from": "1656-05-17",
 			"to": "1656-06-05"
@@ -970,6 +1168,8 @@
 			"name": "Bertuccio Valiero",
 			"wiki": "Bertuccio_Valier",
 			"importance": 19,
+			"born": "1596-07-01",
+			"died": "1658-03-29",
 			"office": "Q858316",
 			"from": "1656-06-15",
 			"to": "1658-03-29"
@@ -979,6 +1179,8 @@
 			"name": "Giovanni Pesaro",
 			"wiki": "Giovanni_Pesaro",
 			"importance": 18,
+			"born": "1589-09-01",
+			"died": "1659-09-30",
 			"office": "Q858316",
 			"from": "1658-04-08",
 			"to": "1659-09-30"
@@ -988,6 +1190,8 @@
 			"name": "Domenico II Contarini",
 			"wiki": "Domenico_II_Contarini",
 			"importance": 19,
+			"born": "1585-01-28",
+			"died": "1675-01-26",
 			"office": "Q858316",
 			"from": "1659-10-16",
 			"to": "1675-01-26"
@@ -997,6 +1201,8 @@
 			"name": "Nicolò Sagredo",
 			"wiki": "Nicolò_Sagredo",
 			"importance": 20,
+			"born": "1606-12-08",
+			"died": "1676-08-14",
 			"office": "Q858316",
 			"from": "1675-02-06",
 			"to": "1676-08-14"
@@ -1005,6 +1211,8 @@
 			"wd": "Q3107337",
 			"name": "Giovanni Sagredo",
 			"importance": 6,
+			"born": "1616-02-02",
+			"died": "1682-08-10",
 			"office": "Q858316",
 			"from": "1676-08-14",
 			"to": "1676-08-26"
@@ -1014,6 +1222,8 @@
 			"name": "Alvise Contarini",
 			"wiki": "Alvise_Contarini",
 			"importance": 21,
+			"born": "1601-10-24",
+			"died": "1684-01-15",
 			"office": "Q858316",
 			"from": "1676-08-26",
 			"to": "1684-01-15"
@@ -1023,6 +1233,8 @@
 			"name": "Marcantonio Giustinian",
 			"wiki": "Marcantonio_Giustinian",
 			"importance": 22,
+			"born": "1619-03-02",
+			"died": "1688-03-23",
 			"office": "Q858316",
 			"from": "1684-01-26",
 			"to": "1688-03-23"
@@ -1032,6 +1244,8 @@
 			"name": "Francesco Morosini",
 			"wiki": "Francesco_Morosini",
 			"importance": 35,
+			"born": "1619-02-26",
+			"died": "1694-01-16",
 			"office": "Q858316",
 			"from": "1688-04-03",
 			"to": "1694-01-06"
@@ -1041,6 +1255,8 @@
 			"name": "Silvestro Valiero",
 			"wiki": "Silvestro_Valier",
 			"importance": 20,
+			"born": "1630-03-28",
+			"died": "1700-07-07",
 			"office": "Q858316",
 			"from": "1694-02-25",
 			"to": "1700-07-07"
@@ -1050,6 +1266,8 @@
 			"name": "Alvise II Mocenigo",
 			"wiki": "Alvise_II_Mocenigo",
 			"importance": 22,
+			"born": "1628-01-03",
+			"died": "1709-05-06",
 			"office": "Q858316",
 			"from": "1700-07-17",
 			"to": "1709-05-06"
@@ -1059,6 +1277,8 @@
 			"name": "Giovanni II Cornaro",
 			"wiki": "Giovanni_II_Cornaro",
 			"importance": 18,
+			"born": "1647-08-04",
+			"died": "1722-08-12",
 			"office": "Q858316",
 			"from": "1709-05-22",
 			"to": "1722-08-12"
@@ -1068,6 +1288,8 @@
 			"name": "Sebastiano Mocenigo",
 			"wiki": "Alvise_III_Mocenigo",
 			"importance": 20,
+			"born": "1662-08-29",
+			"died": "1732-05-21",
 			"office": "Q858316",
 			"from": "1722-08-24",
 			"to": "1732-05-21"
@@ -1077,6 +1299,8 @@
 			"name": "Carlo Ruzzini",
 			"wiki": "Carlo_Ruzzini",
 			"importance": 24,
+			"born": "1653-11-11",
+			"died": "1735-01-05",
 			"office": "Q858316",
 			"from": "1732-06-02",
 			"to": "1735-01-05"
@@ -1086,6 +1310,8 @@
 			"name": "Alvise Pisani",
 			"wiki": "Alvise_Pisani",
 			"importance": 22,
+			"born": "1664-01-01",
+			"died": "1741-06-17",
 			"office": "Q858316",
 			"from": "1735-01-17",
 			"to": "1741-06-17"
@@ -1095,6 +1321,8 @@
 			"name": "Pietro Grimani",
 			"wiki": "Pietro_Grimani",
 			"importance": 21,
+			"born": "1677-10-05",
+			"died": "1752-03-07",
 			"office": "Q858316",
 			"from": "1741-06-30",
 			"to": "1752-03-07"
@@ -1104,6 +1332,8 @@
 			"name": "Francesco Loredan",
 			"wiki": "Francesco_Loredan",
 			"importance": 22,
+			"born": "1685-02-09",
+			"died": "1762-05-19",
 			"office": "Q858316",
 			"from": "1752-03-18",
 			"to": "1762-05-19"
@@ -1113,6 +1343,8 @@
 			"name": "Marco Foscarini",
 			"wiki": "Marco_Foscarini",
 			"importance": 23,
+			"born": "1696-02-04",
+			"died": "1763-03-31",
 			"office": "Q858316",
 			"from": "1762-05-31",
 			"to": "1763-03-31"
@@ -1122,6 +1354,8 @@
 			"name": "Alvise Giovanni Mocenigo",
 			"wiki": "Alvise_Giovanni_Mocenigo",
 			"importance": 24,
+			"born": "1701-05-19",
+			"died": "1778-12-31",
 			"office": "Q858316",
 			"from": "1763-04-19",
 			"to": "1778-12-31"
@@ -1131,6 +1365,8 @@
 			"name": "Paolo Renier",
 			"wiki": "Paolo_Renier",
 			"importance": 21,
+			"born": "1710-11-21",
+			"died": "1789-02-13",
 			"office": "Q858316",
 			"from": "1779-01-14",
 			"to": "1789-02-13"
@@ -1140,6 +1376,8 @@
 			"name": "Ludovico Manin",
 			"wiki": "Ludovico_Manin",
 			"importance": 32,
+			"born": "1725-05-14",
+			"died": "1802-10-24",
 			"office": "Q858316",
 			"from": "1789-05-09",
 			"to": "1797-05-12"
@@ -1159,6 +1397,8 @@
 			"name": "Paolo Lucio Anafesto",
 			"wiki": "Paolo_Lucio_Anafesto",
 			"importance": 33,
+			"born": "700~c",
+			"died": "717",
 			"office": "Q858316",
 			"to": "717"
 		},
@@ -1166,6 +1406,7 @@
 			"wd": "Q76504046",
 			"name": "Valentinus",
 			"importance": 1,
+			"born": "750~c",
 			"office": "Q858316"
 		}
 	]

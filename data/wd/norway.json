@@ -23,6 +23,8 @@
 			"name": "Harald Fairhair",
 			"wiki": "Harald_Fairhair",
 			"importance": 53,
+			"born": "851",
+			"died": "933",
 			"office": "Q1294765",
 			"from": "924",
 			"to": "930"
@@ -32,6 +34,8 @@
 			"name": "Eric Bloodaxe",
 			"wiki": "Eric_Bloodaxe",
 			"importance": 46,
+			"born": "895",
+			"died": "954",
 			"office": "Q1294765",
 			"from": "931",
 			"to": "933"
@@ -41,6 +45,8 @@
 			"name": "Haakon the Good",
 			"wiki": "Haakon_the_Good",
 			"importance": 42,
+			"born": "918",
+			"died": "961",
 			"office": "Q1294765",
 			"from": "933",
 			"to": "961"
@@ -50,6 +56,8 @@
 			"name": "Harald Greycloak",
 			"wiki": "Harald_Greycloak",
 			"importance": 37,
+			"born": "935",
+			"died": "970",
 			"office": "Q1294765",
 			"from": "961",
 			"to": "970"
@@ -59,6 +67,8 @@
 			"name": "Swein Forkbeard",
 			"wiki": "Swein_Forkbeard",
 			"importance": 60,
+			"born": "963-04-22",
+			"died": "1014-02-09",
 			"office": "Q1294765",
 			"from": "986",
 			"to": "995"
@@ -68,6 +78,8 @@
 			"name": "Swein Forkbeard",
 			"wiki": "Swein_Forkbeard",
 			"importance": 60,
+			"born": "963-04-22",
+			"died": "1014-02-09",
 			"office": "Q1294765",
 			"from": "1000",
 			"to": "1014-02-09"
@@ -77,6 +89,8 @@
 			"name": "Olaf II of Norway",
 			"wiki": "Olaf_Haraldsson",
 			"importance": 48,
+			"born": "995",
+			"died": "1030-07-29",
 			"office": "Q1294765",
 			"from": "1015",
 			"to": "1028"
@@ -86,6 +100,8 @@
 			"name": "Cnut the Great",
 			"wiki": "Cnut",
 			"importance": 78,
+			"born": "994",
+			"died": "1035-11-12",
 			"office": "Q1294765",
 			"from": "1028",
 			"to": "1035"
@@ -95,6 +111,8 @@
 			"name": "Magnus the Good",
 			"wiki": "Magnus_the_Good",
 			"importance": 45,
+			"born": "1024",
+			"died": "1047-10-31",
 			"office": "Q1294765",
 			"from": "1035",
 			"to": "1047"
@@ -104,6 +122,8 @@
 			"name": "Magnus II of Norway",
 			"wiki": "Magnus_II_of_Norway",
 			"importance": 33,
+			"born": "1048",
+			"died": "1069-05-04",
 			"office": "Q1294765",
 			"from": "1066",
 			"to": "1069"
@@ -113,6 +133,8 @@
 			"name": "Olaf III of Norway",
 			"wiki": "Olaf_III_of_Norway",
 			"importance": 37,
+			"born": "1050",
+			"died": "1093-09-28",
 			"office": "Q1294765",
 			"from": "1067",
 			"to": "1093"
@@ -122,6 +144,8 @@
 			"name": "Haakon Magnusson of Norway",
 			"wiki": "Haakon_Toresfostre",
 			"importance": 32,
+			"born": "1068",
+			"died": "1095-02",
 			"office": "Q1294765",
 			"from": "1093",
 			"to": "1095"
@@ -131,6 +155,8 @@
 			"name": "Magnus Barefoot",
 			"wiki": "Magnus_Barefoot",
 			"importance": 42,
+			"born": "1073",
+			"died": "1103-08-24",
 			"office": "Q1294765",
 			"from": "1093",
 			"to": "1103"
@@ -140,6 +166,8 @@
 			"name": "Eystein I of Norway",
 			"wiki": "Eystein_Magnusson",
 			"importance": 35,
+			"born": "1088",
+			"died": "1123-09-05",
 			"office": "Q1294765",
 			"from": "1103",
 			"to": "1123"
@@ -149,6 +177,8 @@
 			"name": "Olav Magnusson of Norway",
 			"wiki": "Olav_Magnusson",
 			"importance": 32,
+			"born": "1099",
+			"died": "1115-12-29",
 			"office": "Q1294765",
 			"from": "1103",
 			"to": "1115"
@@ -158,6 +188,8 @@
 			"name": "Sigurd the Crusader",
 			"wiki": "Sigurd_the_Crusader",
 			"importance": 43,
+			"born": "1090",
+			"died": "1130-04-02",
 			"office": "Q1294765",
 			"from": "1103",
 			"to": "1130"
@@ -167,6 +199,8 @@
 			"name": "Harald IV of Norway",
 			"wiki": "Harald_Gille",
 			"importance": 35,
+			"born": "1102",
+			"died": "1136-12-14",
 			"office": "Q1294765",
 			"from": "1130",
 			"to": "1136-12-21"
@@ -176,6 +210,8 @@
 			"name": "Magnus IV of Norway",
 			"wiki": "Magnus_Sigurdsson",
 			"importance": 37,
+			"born": "1115",
+			"died": "1139-11-19",
 			"office": "Q1294765",
 			"from": "1130",
 			"to": "1135"
@@ -185,6 +221,8 @@
 			"name": "Inge I of Norway",
 			"wiki": "Inge_Haraldsson",
 			"importance": 33,
+			"born": "1135",
+			"died": "1161-02-03",
 			"office": "Q1294765",
 			"from": "1136",
 			"to": "1161"
@@ -194,6 +232,8 @@
 			"name": "Eystein II",
 			"wiki": "Eystein_Haraldsson",
 			"importance": 31,
+			"born": "1125",
+			"died": "1157-08-28",
 			"office": "Q1294765",
 			"from": "1142",
 			"to": "1157"
@@ -203,6 +243,8 @@
 			"name": "Haakon II of Norway",
 			"wiki": "Haakon_II",
 			"importance": 34,
+			"born": "1147",
+			"died": "1162-07-14",
 			"office": "Q1294765",
 			"from": "1157",
 			"to": "1162"
@@ -212,6 +254,8 @@
 			"name": "Sigurd Markusfostre",
 			"wiki": "Sigurd_Markusfostre",
 			"importance": 15,
+			"born": "1155",
+			"died": "1163-10-06",
 			"office": "Q1294765",
 			"from": "1162",
 			"to": "1163"
@@ -221,6 +265,8 @@
 			"name": "Magnus V of Norway",
 			"wiki": "Magnus_Erlingsson",
 			"importance": 33,
+			"born": "1156",
+			"died": "1184-06-22",
 			"office": "Q1294765",
 			"from": "1163",
 			"to": "1184"
@@ -230,6 +276,8 @@
 			"name": "Sverre of Norway",
 			"wiki": "Sverre_of_Norway",
 			"importance": 40,
+			"born": "1151",
+			"died": "1202-03-16",
 			"office": "Q1294765",
 			"from": "1184",
 			"to": "1202"
@@ -239,6 +287,8 @@
 			"name": "Haakon III of Norway",
 			"wiki": "Haakon_III",
 			"importance": 35,
+			"born": "1182",
+			"died": "1204-01-08",
 			"office": "Q1294765",
 			"from": "1202",
 			"to": "1204"
@@ -248,6 +298,8 @@
 			"name": "Guttorm of Norway",
 			"wiki": "Guttorm_of_Norway",
 			"importance": 30,
+			"born": "1199",
+			"died": "1204-08-18",
 			"office": "Q1294765",
 			"from": "1204",
 			"to": "1204"
@@ -257,6 +309,8 @@
 			"name": "Inge II of Norway",
 			"wiki": "Inge_Bårdsson",
 			"importance": 31,
+			"born": "1185",
+			"died": "1217-04-30",
 			"office": "Q1294765",
 			"from": "1205",
 			"to": "1217"
@@ -266,6 +320,8 @@
 			"name": "Haakon IV of Norway",
 			"wiki": "Haakon_IV",
 			"importance": 46,
+			"born": "1204",
+			"died": "1263-12-23",
 			"office": "Q1294765",
 			"from": "1217",
 			"to": "1263"
@@ -275,6 +331,8 @@
 			"name": "Magnus VI of Norway",
 			"wiki": "Magnus_the_Lawmender",
 			"importance": 39,
+			"born": "1238-05-08",
+			"died": "1280-05-16",
 			"office": "Q1294765",
 			"from": "1263",
 			"to": "1280"
@@ -284,6 +342,8 @@
 			"name": "Eric II of Norway",
 			"wiki": "Eric_II_of_Norway",
 			"importance": 38,
+			"born": "1268-10-11",
+			"died": "1299-07-22",
 			"office": "Q1294765",
 			"from": "1280",
 			"to": "1299"
@@ -293,6 +353,8 @@
 			"name": "Haakon V of Norway",
 			"wiki": "Haakon_V",
 			"importance": 38,
+			"born": "1270-04-10",
+			"died": "1319-05-08",
 			"office": "Q1294765",
 			"from": "1299",
 			"to": "1319"
@@ -302,6 +364,8 @@
 			"name": "Magnus IV of Sweden",
 			"wiki": "Magnus_Eriksson",
 			"importance": 39,
+			"born": "1316-05",
+			"died": "1374-12-01",
 			"office": "Q1294765",
 			"from": "1319",
 			"to": "1355"
@@ -311,6 +375,8 @@
 			"name": "Haakon VI of Norway",
 			"wiki": "Haakon_VI",
 			"importance": 39,
+			"born": "1340-08",
+			"died": "1380-05-01",
 			"office": "Q1294765",
 			"from": "1355",
 			"to": "1380"
@@ -320,6 +386,8 @@
 			"name": "Olaf II of Denmark",
 			"wiki": "Olaf_II_of_Denmark",
 			"importance": 43,
+			"born": "1370",
+			"died": "1387-08-11",
 			"office": "Q1294765",
 			"from": "1380",
 			"to": "1387-08-11"
@@ -329,6 +397,8 @@
 			"name": "Margaret I of Denmark",
 			"wiki": "Margaret_I_of_Denmark",
 			"importance": 63,
+			"born": "1353",
+			"died": "1412-10-28",
 			"office": "Q1294765",
 			"from": "1388-02-10",
 			"to": "1412-11-06"
@@ -338,6 +408,8 @@
 			"name": "Eric of Pomerania",
 			"wiki": "Erik_of_Pomerania",
 			"importance": 49,
+			"born": "1381",
+			"died": "1459-05-03",
 			"office": "Q1294765",
 			"from": "1389",
 			"to": "1442"
@@ -347,6 +419,8 @@
 			"name": "Christopher of Bavaria",
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
+			"born": "1416-02-26",
+			"died": "1448-01-05",
 			"office": "Q1294765",
 			"from": "1442-06",
 			"to": "1448-01"
@@ -356,6 +430,8 @@
 			"name": "Karl Knutsson",
 			"wiki": "Karl_Knutsson",
 			"importance": 48,
+			"born": "1409-10-14",
+			"died": "1470-05-15",
 			"office": "Q1294765",
 			"from": "1449-11-03",
 			"to": "1450-05-22"
@@ -365,6 +441,8 @@
 			"name": "Christian I of Denmark",
 			"wiki": "Christian_I_of_Denmark",
 			"importance": 61,
+			"born": "1426-02",
+			"died": "1481-05-30",
 			"office": "Q1294765",
 			"from": "1450-05-22",
 			"to": "1481-05-30"
@@ -374,6 +452,8 @@
 			"name": "John, King of Denmark",
 			"wiki": "Hans,_King_of_Denmark",
 			"importance": 49,
+			"born": "1455-02-11",
+			"died": "1513-02-20",
 			"office": "Q1294765",
 			"from": "1483",
 			"to": "1513"
@@ -383,6 +463,8 @@
 			"name": "Christian II of Denmark",
 			"wiki": "Christian_II_of_Denmark",
 			"importance": 58,
+			"born": "1481-07-10",
+			"died": "1559-02-04",
 			"office": "Q1294765",
 			"from": "1513",
 			"to": "1523"
@@ -392,6 +474,8 @@
 			"name": "Frederick I of Denmark",
 			"wiki": "Frederick_I_of_Denmark",
 			"importance": 48,
+			"born": "1471-10-16",
+			"died": "1533-04-20",
 			"office": "Q1294765",
 			"from": "1523",
 			"to": "1533-04-20"
@@ -401,6 +485,8 @@
 			"name": "Christian III of Denmark",
 			"wiki": "Christian_III_of_Denmark",
 			"importance": 52,
+			"born": "1503-08-22",
+			"died": "1559-01-11",
 			"office": "Q1294765",
 			"from": "1537",
 			"to": "1559-01-11"
@@ -410,6 +496,8 @@
 			"name": "Frederick II of Denmark",
 			"wiki": "Frederick_II_of_Denmark",
 			"importance": 53,
+			"born": "1534-07-11",
+			"died": "1588-04-14",
 			"office": "Q1294765",
 			"from": "1559-01-11",
 			"to": "1588-04-14"
@@ -419,6 +507,8 @@
 			"name": "Christian IV of Denmark",
 			"wiki": "Christian_IV_of_Denmark",
 			"importance": 66,
+			"born": "1577-04-22",
+			"died": "1648-03-09",
 			"office": "Q1294765",
 			"from": "1588-04-14",
 			"to": "1648-03-09"
@@ -428,6 +518,8 @@
 			"name": "Frederick III of Denmark",
 			"wiki": "Frederick_III_of_Denmark",
 			"importance": 56,
+			"born": "1609-03-28",
+			"died": "1670-02-19",
 			"office": "Q1294765",
 			"from": "1648-07-16",
 			"to": "1670-02-19"
@@ -437,6 +529,8 @@
 			"name": "Christian V of Denmark",
 			"wiki": "Christian_V_of_Denmark",
 			"importance": 47,
+			"born": "1646-04-25",
+			"died": "1699-09-04",
 			"office": "Q1294765",
 			"from": "1670-02-19",
 			"to": "1699-09-04"
@@ -446,6 +540,8 @@
 			"name": "Frederik IV of Denmark",
 			"wiki": "Frederick_IV_of_Denmark",
 			"importance": 51,
+			"born": "1671-10-21",
+			"died": "1730-10-12",
 			"office": "Q1294765",
 			"from": "1699-09-04",
 			"to": "1730-10-12"
@@ -455,6 +551,8 @@
 			"name": "Christian VI of Denmark",
 			"wiki": "Christian_VI",
 			"importance": 49,
+			"born": "1699-11-30",
+			"died": "1746-08-06",
 			"office": "Q1294765",
 			"from": "1730-10-12",
 			"to": "1746-08-06"
@@ -464,6 +562,8 @@
 			"name": "Frederick V of Denmark",
 			"wiki": "Frederick_V_of_Denmark",
 			"importance": 57,
+			"born": "1723-03-31",
+			"died": "1766-01-14",
 			"office": "Q1294765",
 			"from": "1746-08-06",
 			"to": "1766-01-14"
@@ -473,6 +573,8 @@
 			"name": "Christian VII of Denmark",
 			"wiki": "Christian_VII",
 			"importance": 56,
+			"born": "1749-01-29",
+			"died": "1808-03-13",
 			"office": "Q1294765",
 			"from": "1766-01-14",
 			"to": "1808-03-13"
@@ -482,6 +584,8 @@
 			"name": "Frederick VI of Denmark",
 			"wiki": "Frederick_VI_of_Denmark",
 			"importance": 54,
+			"born": "1768-01-28",
+			"died": "1839-12-03",
 			"office": "Q1294765",
 			"from": "1808-03-13",
 			"to": "1814"
@@ -491,6 +595,8 @@
 			"name": "Christian VIII of Denmark",
 			"wiki": "Christian_VIII",
 			"importance": 56,
+			"born": "1786-09-18",
+			"died": "1848-01-20",
 			"office": "Q1294765",
 			"from": "1814-05-17",
 			"to": "1814-10-10"
@@ -500,6 +606,8 @@
 			"name": "Charles XIII of Sweden",
 			"wiki": "Charles_XIII",
 			"importance": 57,
+			"born": "1748-10-07",
+			"died": "1818-02-05",
 			"office": "Q1294765",
 			"from": "1814-11-14",
 			"to": "1818-02-05"
@@ -509,6 +617,8 @@
 			"name": "Charles XIV John of Sweden",
 			"wiki": "Charles_XIV_John",
 			"importance": 80,
+			"born": "1763-01-26",
+			"died": "1844-03-08",
 			"office": "Q1294765",
 			"from": "1818-02-05",
 			"to": "1844-03-08"
@@ -518,6 +628,8 @@
 			"name": "Oscar I of Sweden",
 			"wiki": "Oscar_I_of_Sweden",
 			"importance": 62,
+			"born": "1799-07-04",
+			"died": "1859-07-08",
 			"office": "Q1294765",
 			"from": "1844-03-08",
 			"to": "1859-07-08"
@@ -527,6 +639,8 @@
 			"name": "Carl XV of Sweden",
 			"wiki": "Charles_XV",
 			"importance": 69,
+			"born": "1826-05-03",
+			"died": "1872-09-18",
 			"office": "Q1294765",
 			"from": "1859-07-08",
 			"to": "1872-09-18"
@@ -536,6 +650,8 @@
 			"name": "Oscar II of Sweden",
 			"wiki": "Oscar_II",
 			"importance": 64,
+			"born": "1829-01-21",
+			"died": "1907-12-08",
 			"office": "Q1294765",
 			"from": "1872-09-18",
 			"to": "1905-06-07"
@@ -545,6 +661,8 @@
 			"name": "Haakon VII of Norway",
 			"wiki": "Haakon_VII",
 			"importance": 72,
+			"born": "1872-08-03",
+			"died": "1957-09-21",
 			"office": "Q1294765",
 			"from": "1905-11-18",
 			"to": "1957-09-21"
@@ -554,6 +672,8 @@
 			"name": "Olav V of Norway",
 			"wiki": "Olav_V",
 			"importance": 69,
+			"born": "1903-07-02",
+			"died": "1991-01-17",
 			"office": "Q1294765",
 			"from": "1957-09-21",
 			"to": "1991-01-17"
@@ -563,6 +683,8 @@
 			"name": "Harald V of Norway",
 			"wiki": "Harald_V",
 			"importance": 109,
+			"born": "1937-02-21",
+			"died": "2026-08-28",
 			"office": "Q1294765",
 			"from": "1991-01-17",
 			"to": "2026-08-28"
@@ -572,6 +694,7 @@
 			"name": "Haakon VIII of Norway",
 			"wiki": "Haakon_VIII",
 			"importance": 77,
+			"born": "1973-07-20",
 			"office": "Q1294765",
 			"from": "2026-08-28"
 		},
@@ -580,6 +703,8 @@
 			"name": "Gudrød Bjørnsson",
 			"wiki": "Gudrød_Bjørnsson",
 			"importance": 11,
+			"born": "950~c",
+			"died": "968",
 			"office": "Q1294765"
 		},
 		{
@@ -587,6 +712,8 @@
 			"name": "Halfdan Hvitbeinn",
 			"wiki": "Halfdan_Hvitbeinn",
 			"importance": 12,
+			"born": "601~c",
+			"died": "800~c",
 			"office": "Q1294765"
 		},
 		{
@@ -594,6 +721,8 @@
 			"name": "Halfdan the Mild",
 			"wiki": "Halfdan_the_Mild",
 			"importance": 11,
+			"born": "701~c",
+			"died": "802",
 			"office": "Q1294765"
 		},
 		{
@@ -601,6 +730,7 @@
 			"name": "Harald Granraude",
 			"wiki": "Harald_Granraude",
 			"importance": 9,
+			"born": "750~c",
 			"office": "Q1294765"
 		}
 	]

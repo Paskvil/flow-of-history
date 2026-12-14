@@ -45,6 +45,8 @@
 			"name": "Romulus",
 			"wiki": "Romulus",
 			"importance": 54,
+			"born": "-770",
+			"died": "-716-06-27",
 			"office": "Q55375123",
 			"from": "-752",
 			"to": "-715"
@@ -54,6 +56,8 @@
 			"name": "Numa Pompilius",
 			"wiki": "Numa_Pompilius",
 			"importance": 62,
+			"born": "-752-04-13",
+			"died": "-670",
 			"office": "Q55375123",
 			"from": "-714",
 			"to": "-672"
@@ -63,6 +67,8 @@
 			"name": "Tullus Hostilius",
 			"wiki": "Tullus_Hostilius",
 			"importance": 57,
+			"born": "-709",
+			"died": "-641",
 			"office": "Q55375123",
 			"from": "-672",
 			"to": "-641"
@@ -72,6 +78,8 @@
 			"name": "Ancus Marcius",
 			"wiki": "Ancus_Marcius",
 			"importance": 54,
+			"born": "-674",
+			"died": "-615",
 			"office": "Q55375123",
 			"from": "-639",
 			"to": "-615"
@@ -81,6 +89,8 @@
 			"name": "Lucius Tarquinius Priscus",
 			"wiki": "Lucius_Tarquinius_Priscus",
 			"importance": 53,
+			"born": "-700~c",
+			"died": "-577",
 			"office": "Q55375123",
 			"from": "-615",
 			"to": "-577"
@@ -90,6 +100,8 @@
 			"name": "Servius Tullius",
 			"wiki": "Servius_Tullius",
 			"importance": 54,
+			"born": "-600~c",
+			"died": "-534",
 			"office": "Q55375123",
 			"from": "-577",
 			"to": "-533"
@@ -99,6 +111,8 @@
 			"name": "Lucius Tarquinius Superbus",
 			"wiki": "Lucius_Tarquinius_Superbus",
 			"importance": 58,
+			"born": "-600~c",
+			"died": "-494",
 			"office": "Q55375123",
 			"from": "-533",
 			"to": "-508"

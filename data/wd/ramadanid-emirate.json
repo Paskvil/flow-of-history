@@ -47,6 +47,7 @@
 			"name": "Şihâbeddîn Ahmed Bey",
 			"wiki": "Ahmed_of_Ramadan",
 			"importance": 3,
+			"died": "1417",
 			"office": "Q52336169",
 			"from": "1383",
 			"to": "1416"
@@ -56,6 +57,7 @@
 			"name": "İbrâhim II Bey",
 			"wiki": "Ibrahim_II_of_Ramadan",
 			"importance": 3,
+			"died": "1427",
 			"office": "Q52336169",
 			"from": "1416",
 			"to": "1418"
@@ -100,6 +102,7 @@
 			"name": "Gıyâseddîn Halil Bey",
 			"wiki": "Gıyâseddîn_Halil_Bey",
 			"importance": 2,
+			"died": "1511",
 			"office": "Q52336169",
 			"from": "1485",
 			"to": "1510"
@@ -137,6 +140,8 @@
 			"name": "Piri Mehmed Paşa",
 			"wiki": "Piri_Mehmed_Pasha",
 			"importance": 22,
+			"born": "1458",
+			"died": "1532",
 			"office": "Q52336169",
 			"from": "1520",
 			"to": "1568"
@@ -145,6 +150,7 @@
 			"wd": "Q108881268",
 			"name": "Ramazanoğlu Piri Mehmet Paşa",
 			"importance": 3,
+			"died": "1567",
 			"office": "Q52336169",
 			"from": "1520",
 			"to": "1567"
@@ -173,6 +179,8 @@
 		{
 			"wd": "Q52344284",
 			"name": "Pir Mansur Bey",
+			"born": "1600~c",
+			"died": "1700~c",
 			"office": "Q52336169",
 			"from": "1594",
 			"to": "1608"

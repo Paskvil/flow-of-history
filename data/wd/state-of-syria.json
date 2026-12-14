@@ -33,6 +33,8 @@
 			"name": "Subhi Bey Barakat",
 			"wiki": "Subhi_Bey_Barakat",
 			"importance": 22,
+			"born": "1889",
+			"died": "1939",
 			"office": "Q64841617",
 			"from": "1925-01-01",
 			"to": "1925-12-21"
@@ -42,6 +44,8 @@
 			"name": "François Pierre-Alype",
 			"wiki": "François_Pierre-Alype",
 			"importance": 11,
+			"born": "1886-04-13",
+			"died": "1956-02-05",
 			"office": "Q64841617",
 			"from": "1926-02-09",
 			"to": "1926-04-28"
@@ -51,6 +55,8 @@
 			"name": "Ahmad Nami",
 			"wiki": "Ahmad_Nami",
 			"importance": 17,
+			"born": "1873",
+			"died": "1962-12-13",
 			"office": "Q64841617",
 			"from": "1926-04-28",
 			"to": "1928-02-25"
@@ -60,6 +66,8 @@
 			"name": "Taj al-Din al-Hasani",
 			"wiki": "Taj_al-Din_al-Hasani",
 			"importance": 14,
+			"born": "1885",
+			"died": "1943",
 			"office": "Q64841617",
 			"from": "1928",
 			"to": "1931"

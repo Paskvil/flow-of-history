@@ -37,6 +37,8 @@
 			"name": "Henry VI",
 			"wiki": "Henry_VI,_Holy_Roman_Emperor",
 			"importance": 58,
+			"born": "1165-11-08",
+			"died": "1197-10-05",
 			"office": "Q58006517",
 			"from": "1195-01-01",
 			"to": "1197-10-05"
@@ -46,6 +48,8 @@
 			"name": "Ferdinand II of the Two Sicilies",
 			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
 			"importance": 42,
+			"born": "1810-01-12",
+			"died": "1859-05-22",
 			"office": "Q58006517",
 			"from": "1830",
 			"to": "1859"

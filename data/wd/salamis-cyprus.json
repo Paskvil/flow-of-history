@@ -23,6 +23,7 @@
 			"name": "Abdemon",
 			"wiki": "Abdemon",
 			"importance": 7,
+			"born": "-500~c",
 			"office": "Q100403855",
 			"to": "-410"
 		},
@@ -31,6 +32,8 @@
 			"name": "Evagoras",
 			"wiki": "Evagoras_I",
 			"importance": 27,
+			"born": "-435~d",
+			"died": "-374~d",
 			"office": "Q100403855",
 			"to": "-373"
 		},
@@ -39,6 +42,8 @@
 			"name": "Evagoras II",
 			"wiki": "Evagoras_II",
 			"importance": 11,
+			"born": "-400~c",
+			"died": "-400~c",
 			"office": "Q100403855",
 			"to": "-359?"
 		},
@@ -65,6 +70,7 @@
 			"name": "Nicocles",
 			"wiki": "Nicocles_of_Salamis",
 			"importance": 12,
+			"born": "-394",
 			"office": "Q100403855"
 		},
 		{
@@ -72,6 +78,8 @@
 			"name": "Nicocreon",
 			"wiki": "Nicocreon_of_Cyprus",
 			"importance": 13,
+			"born": "-400~c",
+			"died": "-310",
 			"office": "Q100403855"
 		},
 		{
@@ -79,6 +87,8 @@
 			"name": "Onesilus",
 			"wiki": "Onesilus",
 			"importance": 12,
+			"born": "-501~c",
+			"died": "-496",
 			"office": "Q100403855"
 		},
 		{
@@ -86,6 +96,8 @@
 			"name": "Pnytagoras",
 			"wiki": "Pnytagoras",
 			"importance": 10,
+			"born": "-400~m",
+			"died": "-330~d",
 			"office": "Q100403855"
 		}
 	]

@@ -41,6 +41,8 @@
 			"name": "Theodor Heuss",
 			"wiki": "Theodor_Heuss",
 			"importance": 70,
+			"born": "1884-01-31",
+			"died": "1963-12-12",
 			"office": "Q25223",
 			"from": "1949-09-12",
 			"to": "1959-09-12"
@@ -50,6 +52,8 @@
 			"name": "Heinrich Lübke",
 			"wiki": "Heinrich_Lübke",
 			"importance": 62,
+			"born": "1894-10-14",
+			"died": "1972-04-06",
 			"office": "Q25223",
 			"from": "1959-09-13",
 			"to": "1969-06-30"
@@ -59,6 +63,8 @@
 			"name": "Gustav Heinemann",
 			"wiki": "Gustav_Heinemann",
 			"importance": 67,
+			"born": "1899-07-23",
+			"died": "1976-07-07",
 			"office": "Q25223",
 			"from": "1969-07-01",
 			"to": "1974-06-30"
@@ -68,6 +74,8 @@
 			"name": "Walter Scheel",
 			"wiki": "Walter_Scheel",
 			"importance": 70,
+			"born": "1919-07-08",
+			"died": "2016-08-24",
 			"office": "Q25223",
 			"from": "1974-07-01",
 			"to": "1979-06-30"
@@ -77,6 +85,8 @@
 			"name": "Karl Carstens",
 			"wiki": "Karl_Carstens",
 			"importance": 64,
+			"born": "1914-12-14",
+			"died": "1992-05-30",
 			"office": "Q25223",
 			"from": "1979-07-01",
 			"to": "1984-06-30"
@@ -86,6 +96,8 @@
 			"name": "Richard von Weizsäcker",
 			"wiki": "Richard_von_Weizsäcker",
 			"importance": 86,
+			"born": "1920-04-15",
+			"died": "2015-01-31",
 			"office": "Q25223",
 			"from": "1984-07-01",
 			"to": "1994-06-30"
@@ -95,6 +107,8 @@
 			"name": "Roman Herzog",
 			"wiki": "Roman_Herzog",
 			"importance": 73,
+			"born": "1934-04-05",
+			"died": "2017-01-10",
 			"office": "Q25223",
 			"from": "1994-07-01",
 			"to": "1999-06-30"
@@ -104,6 +118,8 @@
 			"name": "Johannes Rau",
 			"wiki": "Johannes_Rau",
 			"importance": 78,
+			"born": "1931-01-16",
+			"died": "2006-01-27",
 			"office": "Q25223",
 			"from": "1999-07-01",
 			"to": "2004-06-30"
@@ -113,6 +129,8 @@
 			"name": "Horst Köhler",
 			"wiki": "Horst_Köhler",
 			"importance": 96,
+			"born": "1943-02-22",
+			"died": "2025-02-01",
 			"office": "Q25223",
 			"from": "2004-07-01",
 			"to": "2010-05-31"
@@ -122,6 +140,7 @@
 			"name": "Christian Wulff",
 			"wiki": "Christian_Wulff",
 			"importance": 92,
+			"born": "1959-06-19",
 			"office": "Q25223",
 			"from": "2010-06-30",
 			"to": "2012-02-17"
@@ -131,6 +150,7 @@
 			"name": "Joachim Gauck",
 			"wiki": "Joachim_Gauck",
 			"importance": 98,
+			"born": "1940-01-24",
 			"office": "Q25223",
 			"from": "2012-03-18",
 			"to": "2017-03-18"
@@ -140,6 +160,7 @@
 			"name": "Frank-Walter Steinmeier",
 			"wiki": "Frank-Walter_Steinmeier",
 			"importance": 115,
+			"born": "1956-01-05",
 			"office": "Q25223",
 			"from": "2017-03-19"
 		}

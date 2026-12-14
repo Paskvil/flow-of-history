@@ -29,6 +29,8 @@
 			"name": "Ivan Stambolić",
 			"wiki": "Ivan_Stambolić",
 			"importance": 28,
+			"born": "1936-11-05",
+			"died": "2000-08-25",
 			"office": "Q889830",
 			"from": "1986-05-05",
 			"to": "1987-12-14"
@@ -38,6 +40,8 @@
 			"name": "Slobodan Milošević",
 			"wiki": "Slobodan_Milošević",
 			"importance": 105,
+			"born": "1941-08-29",
+			"died": "2006-03-11",
 			"office": "Q889830",
 			"from": "1989-05-08",
 			"to": "1997-07-23"
@@ -47,6 +51,8 @@
 			"name": "Dragan Tomić",
 			"wiki": "Dragan_Tomić_(Serbian_politician,_born_1935)",
 			"importance": 19,
+			"born": "1935-12-09",
+			"died": "2022-06-21",
 			"office": "Q889830",
 			"from": "1997-07-23",
 			"to": "1997-12-29"
@@ -56,6 +62,8 @@
 			"name": "Milan Milutinović",
 			"wiki": "Milan_Milutinović",
 			"importance": 39,
+			"born": "1942-12-19",
+			"died": "2023-07-02",
 			"office": "Q889830",
 			"from": "1997-12-29",
 			"to": "2002-12-29"
@@ -65,6 +73,7 @@
 			"name": "Nataša Mićić",
 			"wiki": "Nataša_Mićić",
 			"importance": 17,
+			"born": "1965-11-02",
 			"office": "Q889830",
 			"from": "2002-12-29",
 			"to": "2004-02-04"
@@ -74,6 +83,7 @@
 			"name": "Dragan Maršićanin",
 			"wiki": "Dragan_Maršićanin",
 			"importance": 12,
+			"born": "1950-01-26",
 			"office": "Q889830",
 			"from": "2004-02-04",
 			"to": "2004-03-03"
@@ -83,6 +93,7 @@
 			"name": "Vojislav Mihailović",
 			"wiki": "Vojislav_Mihailović",
 			"importance": 12,
+			"born": "1951-09-03",
 			"office": "Q889830",
 			"from": "2004-03-03",
 			"to": "2004-03-04"
@@ -92,6 +103,7 @@
 			"name": "Predrag Marković",
 			"wiki": "Predrag_Marković",
 			"importance": 16,
+			"born": "1955-12-07",
 			"office": "Q889830",
 			"from": "2004-03-04",
 			"to": "2004-07-11"
@@ -101,6 +113,7 @@
 			"name": "Boris Tadić",
 			"wiki": "Boris_Tadić",
 			"importance": 76,
+			"born": "1958-01-15",
 			"office": "Q889830",
 			"from": "2004-07-11",
 			"to": "2012-04-05"
@@ -110,6 +123,7 @@
 			"name": "Slavica Đukić Dejanović",
 			"wiki": "Slavica_Đukić_Dejanović",
 			"importance": 31,
+			"born": "1951-07-04",
 			"office": "Q889830",
 			"from": "2012-04-05",
 			"to": "2012-05-31"
@@ -119,6 +133,7 @@
 			"name": "Tomislav Nikolić",
 			"wiki": "Tomislav_Nikolić",
 			"importance": 76,
+			"born": "1952-02-15",
 			"office": "Q889830",
 			"from": "2012-05-31",
 			"to": "2017-05-31"
@@ -128,6 +143,7 @@
 			"name": "Aleksandar Vučić",
 			"wiki": "Aleksandar_Vučić",
 			"importance": 90,
+			"born": "1970-03-05",
 			"office": "Q889830",
 			"from": "2017-05-31",
 			"to": "2026-09-27"
@@ -137,6 +153,7 @@
 			"name": "Ana Brnabić",
 			"wiki": "Ana_Brnabić",
 			"importance": 74,
+			"born": "1975-09-28",
 			"office": "Q889830",
 			"from": "2026-09-28",
 			"to": "2026-11-17"
@@ -146,6 +163,7 @@
 			"name": "Aleksandar Čupić",
 			"wiki": "Aleksandar_Čupić",
 			"importance": 24,
+			"born": "1978-02-17",
 			"office": "Q889830",
 			"from": "2026-11-19"
 		},
@@ -154,6 +172,8 @@
 			"name": "Dušan Čkrebić",
 			"wiki": "Dušan_Čkrebić",
 			"importance": 12,
+			"born": "1927-08-07",
+			"died": "2022-04-07",
 			"office": "Q889830"
 		},
 		{
@@ -161,6 +181,8 @@
 			"name": "Jovan Veselinov",
 			"wiki": "Jovan_Veselinov",
 			"importance": 8,
+			"born": "1906-01-20",
+			"died": "1982-02-08",
 			"office": "Q889830"
 		},
 		{
@@ -168,6 +190,8 @@
 			"name": "Miloš Minić",
 			"wiki": "Miloš_Minić",
 			"importance": 11,
+			"born": "1914-08-28",
+			"died": "2003-09-05",
 			"office": "Q889830"
 		},
 		{
@@ -175,6 +199,8 @@
 			"name": "Petar Gračanin",
 			"wiki": "Petar_Gračanin",
 			"importance": 9,
+			"born": "1923-06-22",
+			"died": "2004-06-27",
 			"office": "Q889830"
 		},
 		{
@@ -182,6 +208,8 @@
 			"name": "Petar Stambolić",
 			"wiki": "Petar_Stambolić",
 			"importance": 25,
+			"born": "1912-07-12",
+			"died": "2007-09-21",
 			"office": "Q889830"
 		},
 		{
@@ -189,6 +217,8 @@
 			"name": "Siniša Stanković",
 			"wiki": "Siniša_Stanković",
 			"importance": 10,
+			"born": "1892-03-26",
+			"died": "1974-02-24",
 			"office": "Q889830"
 		}
 	]

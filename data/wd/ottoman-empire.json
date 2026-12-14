@@ -73,6 +73,8 @@
 			"name": "Osman I",
 			"wiki": "Osman_I",
 			"importance": 103,
+			"born": "1258-08-30",
+			"died": "1326-08-09",
 			"office": "Q15315411",
 			"from": "1299-10-04",
 			"to": "1324-08-29"
@@ -82,6 +84,8 @@
 			"name": "Orhan",
 			"wiki": "Orhan",
 			"importance": 85,
+			"born": "1281-02-13",
+			"died": "1362-03",
 			"office": "Q15315411",
 			"from": "1326",
 			"to": "1362"
@@ -91,6 +95,8 @@
 			"name": "Murad I",
 			"wiki": "Murad_I",
 			"importance": 77,
+			"born": "1326-06-29",
+			"died": "1389-07-06",
 			"office": "Q15315411",
 			"from": "1362",
 			"to": "1389"
@@ -100,6 +106,8 @@
 			"name": "Bayezid I",
 			"wiki": "Bayezid_I",
 			"importance": 86,
+			"born": "1354-03-08",
+			"died": "1403-03-17",
 			"office": "Q15315411",
 			"from": "1389",
 			"to": "1402"
@@ -109,6 +117,8 @@
 			"name": "Mehmed I",
 			"wiki": "Mehmed_I",
 			"importance": 74,
+			"born": "1386",
+			"died": "1421-05-26",
 			"office": "Q15315411",
 			"from": "1413-07-14",
 			"to": "1421-06-13"
@@ -118,6 +128,8 @@
 			"name": "Murad II",
 			"wiki": "Murad_II",
 			"importance": 82,
+			"born": "1404-06",
+			"died": "1451-02-12",
 			"office": "Q15315411",
 			"from": "1421-06-13",
 			"to": "1444-08-10"
@@ -127,6 +139,8 @@
 			"name": "Mehmed II",
 			"wiki": "Mehmed_II",
 			"importance": 123,
+			"born": "1432-04-08",
+			"died": "1481-05-12",
 			"office": "Q15315411",
 			"from": "1444",
 			"to": "1446"
@@ -136,6 +150,8 @@
 			"name": "Murad II",
 			"wiki": "Murad_II",
 			"importance": 82,
+			"born": "1404-06",
+			"died": "1451-02-12",
 			"office": "Q15315411",
 			"from": "1446-09-10",
 			"to": "1451-02-21"
@@ -145,6 +161,8 @@
 			"name": "Mehmed II",
 			"wiki": "Mehmed_II",
 			"importance": 123,
+			"born": "1432-04-08",
+			"died": "1481-05-12",
 			"office": "Q15315411",
 			"from": "1451-02-21",
 			"to": "1481-05-21"
@@ -154,6 +172,8 @@
 			"name": "Bayezid II",
 			"wiki": "Bayezid_II",
 			"importance": 80,
+			"born": "1447-12-12",
+			"died": "1512-06-05",
 			"office": "Q15315411",
 			"from": "1481",
 			"to": "1512"
@@ -163,6 +183,8 @@
 			"name": "Selim I",
 			"wiki": "Selim_I",
 			"importance": 91,
+			"born": "1470-10-19",
+			"died": "1520-10-02",
 			"office": "Q15315411",
 			"from": "1512-05-15",
 			"to": "1520-10-02"
@@ -172,6 +194,8 @@
 			"name": "Suleiman the Magnificent",
 			"wiki": "Suleiman_the_Magnificent",
 			"importance": 154,
+			"born": "1494-11-15",
+			"died": "1566-09-06",
 			"office": "Q15315411",
 			"from": "1520-10-20",
 			"to": "1566-09-27"
@@ -181,6 +205,8 @@
 			"name": "Selim II",
 			"wiki": "Selim_II",
 			"importance": 78,
+			"born": "1524-06-09",
+			"died": "1574-12-23",
 			"office": "Q15315411",
 			"from": "1566",
 			"to": "1574"
@@ -190,6 +216,8 @@
 			"name": "Murad III",
 			"wiki": "Murad_III",
 			"importance": 80,
+			"born": "1546-07-14",
+			"died": "1595-01-16",
 			"office": "Q15315411",
 			"from": "1574",
 			"to": "1595"
@@ -199,6 +227,8 @@
 			"name": "Mehmed III",
 			"wiki": "Mehmed_III",
 			"importance": 75,
+			"born": "1566-06-05",
+			"died": "1603-12-22",
 			"office": "Q15315411",
 			"from": "1595-01-15",
 			"to": "1603-12-22"
@@ -208,6 +238,8 @@
 			"name": "Ahmed I",
 			"wiki": "Ahmed_I",
 			"importance": 74,
+			"born": "1590-04-18",
+			"died": "1617-11-22",
 			"office": "Q15315411",
 			"from": "1603",
 			"to": "1617"
@@ -217,6 +249,8 @@
 			"name": "Mustafa I",
 			"wiki": "Mustafa_I",
 			"importance": 72,
+			"born": "1591-06-24",
+			"died": "1639-01-20",
 			"office": "Q15315411",
 			"from": "1617-11-22",
 			"to": "1618-02-26"
@@ -226,6 +260,8 @@
 			"name": "Osman II",
 			"wiki": "Osman_II",
 			"importance": 75,
+			"born": "1604-11-03",
+			"died": "1622-05-20",
 			"office": "Q15315411",
 			"from": "1618-02-26",
 			"to": "1622-03-20"
@@ -235,6 +271,8 @@
 			"name": "Mustafa I",
 			"wiki": "Mustafa_I",
 			"importance": 72,
+			"born": "1591-06-24",
+			"died": "1639-01-20",
 			"office": "Q15315411",
 			"from": "1622-05-20",
 			"to": "1623-09-10"
@@ -244,6 +282,8 @@
 			"name": "Murad IV",
 			"wiki": "Murad_IV",
 			"importance": 75,
+			"born": "1612-07-27",
+			"died": "1640-02-18",
 			"office": "Q15315411",
 			"from": "1623-09-10",
 			"to": "1640-02-09"
@@ -253,6 +293,8 @@
 			"name": "Ibrahim I",
 			"wiki": "Ibrahim_of_the_Ottoman_Empire",
 			"importance": 74,
+			"born": "1615-11-05",
+			"died": "1648-08-18",
 			"office": "Q15315411",
 			"from": "1640-02-09",
 			"to": "1648-08-12"
@@ -262,6 +304,8 @@
 			"name": "Mehmed IV",
 			"wiki": "Mehmed_IV",
 			"importance": 73,
+			"born": "1642-01-02",
+			"died": "1693-01-06",
 			"office": "Q15315411",
 			"from": "1648-08-12",
 			"to": "1687-11-08"
@@ -271,6 +315,8 @@
 			"name": "Suleiman II",
 			"wiki": "Suleiman_II_(Ottoman_sultan)",
 			"importance": 72,
+			"born": "1642-04-15",
+			"died": "1691-06-22",
 			"office": "Q15315411",
 			"from": "1687-11-08",
 			"to": "1691-06-22"
@@ -280,6 +326,8 @@
 			"name": "Ahmed II",
 			"wiki": "Ahmed_II",
 			"importance": 67,
+			"born": "1643-02-25",
+			"died": "1695-02-06",
 			"office": "Q15315411",
 			"from": "1691-06-22",
 			"to": "1695-02-06"
@@ -289,6 +337,8 @@
 			"name": "Mustafa II",
 			"wiki": "Mustafa_II",
 			"importance": 68,
+			"born": "1664-06-05",
+			"died": "1703-12-28",
 			"office": "Q15315411",
 			"from": "1695-02-06",
 			"to": "1703-12-28"
@@ -298,6 +348,8 @@
 			"name": "Ahmed III",
 			"wiki": "Ahmed_III",
 			"importance": 72,
+			"born": "1673-12-30",
+			"died": "1736-07-01",
 			"office": "Q15315411",
 			"from": "1703-12-28",
 			"to": "1730-09-20"
@@ -307,6 +359,8 @@
 			"name": "Mahmud I",
 			"wiki": "Mahmud_I",
 			"importance": 69,
+			"born": "1696-08-02",
+			"died": "1754-12-13",
 			"office": "Q15315411",
 			"from": "1730-09-20",
 			"to": "1754-12-13"
@@ -316,6 +370,8 @@
 			"name": "Osman III",
 			"wiki": "Osman_III",
 			"importance": 67,
+			"born": "1699-01-02",
+			"died": "1757-10-30",
 			"office": "Q15315411",
 			"from": "1754-12-13",
 			"to": "1757-10-30"
@@ -325,6 +381,8 @@
 			"name": "Mustafa III",
 			"wiki": "Mustafa_III",
 			"importance": 70,
+			"born": "1717-01-28",
+			"died": "1774-01-21",
 			"office": "Q15315411",
 			"from": "1757-10-30",
 			"to": "1774-01-21"
@@ -334,6 +392,8 @@
 			"name": "Abdul Hamid I",
 			"wiki": "Abdul_Hamid_I",
 			"importance": 72,
+			"born": "1725-03-20",
+			"died": "1789-04-07",
 			"office": "Q15315411",
 			"from": "1774-01-21",
 			"to": "1789-04-07"
@@ -343,6 +403,8 @@
 			"name": "Selim III",
 			"wiki": "Selim_III",
 			"importance": 76,
+			"born": "1761-12-24",
+			"died": "1808-07-29",
 			"office": "Q15315411",
 			"from": "1789-04-07",
 			"to": "1807-05-29"
@@ -352,6 +414,8 @@
 			"name": "Mustafa IV",
 			"wiki": "Mustafa_IV",
 			"importance": 66,
+			"born": "1779-09-08",
+			"died": "1808-11-17",
 			"office": "Q15315411",
 			"from": "1807-05-29",
 			"to": "1808-11-15"
@@ -361,6 +425,8 @@
 			"name": "Mahmud II",
 			"wiki": "Mahmud_II",
 			"importance": 79,
+			"born": "1785-07-20",
+			"died": "1839-07-01",
 			"office": "Q15315411",
 			"from": "1808-11-15",
 			"to": "1839-07-01"
@@ -370,6 +436,8 @@
 			"name": "Abdülmecid I",
 			"wiki": "Abdülmecid_I",
 			"importance": 74,
+			"born": "1823-04-25",
+			"died": "1861-06-25",
 			"office": "Q15315411",
 			"from": "1839-07-02",
 			"to": "1861-06-25"
@@ -379,6 +447,8 @@
 			"name": "Abdülaziz",
 			"wiki": "Abdulaziz",
 			"importance": 75,
+			"born": "1830-02-08",
+			"died": "1876-06-04",
 			"office": "Q15315411",
 			"from": "1861-06-25",
 			"to": "1876-05-30"
@@ -388,6 +458,8 @@
 			"name": "Murad V",
 			"wiki": "Murad_V",
 			"importance": 67,
+			"born": "1840-09-21",
+			"died": "1904-08-29",
 			"office": "Q15315411",
 			"from": "1876-05-30",
 			"to": "1876-08-31"
@@ -397,6 +469,8 @@
 			"name": "Abdul Hamid II",
 			"wiki": "Abdul_Hamid_II",
 			"importance": 104,
+			"born": "1842-09-21",
+			"died": "1918-02-10",
 			"office": "Q15315411",
 			"from": "1876-08-31",
 			"to": "1909-04-27"
@@ -406,6 +480,8 @@
 			"name": "Mehmed V",
 			"wiki": "Mehmed_V",
 			"importance": 73,
+			"born": "1844-11-02",
+			"died": "1918-07-03",
 			"office": "Q15315411",
 			"from": "1909-04-27",
 			"to": "1918-07-03"
@@ -415,6 +491,8 @@
 			"name": "Mehmed VI",
 			"wiki": "Mehmed_VI",
 			"importance": 81,
+			"born": "1861-01-14",
+			"died": "1926-05-16",
 			"office": "Q15315411",
 			"from": "1918-07-03",
 			"to": "1922-11-19"
@@ -424,6 +502,8 @@
 			"name": "Mehmed Abdülaziz Efendi",
 			"wiki": "Şehzade_Mehmed_Abdulaziz",
 			"importance": 15,
+			"born": "1901-09-26",
+			"died": "1977-01-19",
 			"office": "Q15315411",
 			"from": "1973-05-19",
 			"to": "1977-01-19"
@@ -433,6 +513,8 @@
 			"name": "Şehzade Ali Vâsib",
 			"wiki": "Şehzade_Ali_Vasib",
 			"importance": 17,
+			"born": "1903-10-14",
+			"died": "1983-12-09",
 			"office": "Q15315411",
 			"from": "1977-01-19",
 			"to": "1983-12-09"
@@ -442,6 +524,8 @@
 			"name": "Ahmed Nihad Efendi",
 			"wiki": "Şehzade_Ahmed_Nihad",
 			"importance": 25,
+			"born": "1883-07-05",
+			"died": "1954-06-04",
 			"office": "Q15315411"
 		},
 		{
@@ -449,6 +533,8 @@
 			"name": "Cem Sultan",
 			"wiki": "Cem_Sultan",
 			"importance": 37,
+			"born": "1459-12-31",
+			"died": "1495-03-05",
 			"office": "Q15315411"
 		},
 		{
@@ -456,6 +542,8 @@
 			"name": "İsa Çelebi",
 			"wiki": "İsa_Çelebi",
 			"importance": 25,
+			"born": "1378",
+			"died": "1403-09",
 			"office": "Q15315411"
 		},
 		{
@@ -463,6 +551,8 @@
 			"name": "Mehmed Orhan Osmanoğlu",
 			"wiki": "Şehzade_Mehmed_Orhan",
 			"importance": 23,
+			"born": "1909-07-11",
+			"died": "1994-03-12",
 			"office": "Q15315411"
 		},
 		{
@@ -470,6 +560,8 @@
 			"name": "Musa Çelebi",
 			"wiki": "Musa_Çelebi",
 			"importance": 31,
+			"born": "1388",
+			"died": "1413-07-14",
 			"office": "Q15315411"
 		},
 		{
@@ -477,6 +569,8 @@
 			"name": "Osman Fuad Efendi",
 			"wiki": "Şehzade_Osman_Fuad",
 			"importance": 18,
+			"born": "1895-02-24",
+			"died": "1973-05-19",
 			"office": "Q15315411"
 		},
 		{
@@ -484,6 +578,8 @@
 			"name": "Şehzade Mehmed Ertuğrul",
 			"wiki": "Şehzade_Mehmed_Ertuğrul",
 			"importance": 8,
+			"born": "1912-09-05",
+			"died": "1944-07-02",
 			"office": "Q15315411"
 		}
 	]

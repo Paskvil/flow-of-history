@@ -33,6 +33,8 @@
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
 			"importance": 56,
+			"born": "1208-02-09",
+			"died": "1276-08-03",
 			"office": "Q58006132",
 			"from": "1238",
 			"to": "1276-08-03"
@@ -42,6 +44,8 @@
 			"name": "Peter III of Aragon",
 			"wiki": "Peter_III_of_Aragon",
 			"importance": 52,
+			"born": "1240",
+			"died": "1285-11-18",
 			"office": "Q58006132",
 			"from": "1276",
 			"to": "1285"

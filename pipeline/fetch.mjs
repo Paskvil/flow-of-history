@@ -123,6 +123,16 @@ for (const r of await batched(people, 1500, (v) => `SELECT ?p ?label ?title ?n W
 	OPTIONAL { ?p rdfs:label ?label FILTER(LANG(?label) = "en") }
 	OPTIONAL { ?w schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`))
 	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_"), importance: Number(r.n ?? 0) });
+// birth and death, with precision (several values: the preferred one, else the earliest)
+const lifeRows = await batched(people, 1500, (v) => `SELECT ?p ?which ?t ?prec ?rank WHERE { VALUES ?p { ${v} }
+	VALUES (?prop ?psv ?which) { (p:P569 psv:P569 "born") (p:P570 psv:P570 "died") }
+	?p ?prop ?st . ?st ?psv ?v ; wikibase:rank ?rank . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
+	FILTER(?rank != wikibase:DeprecatedRank) }`);
+lifeRows.sort((a, b) => Number(b.rank.endsWith("PreferredRank")) - Number(a.rank.endsWith("PreferredRank")) || Date.parse(a.t) - Date.parse(b.t));
+for (const r of lifeRows) {
+	const info = personInfo.get(r.p);
+	if (info && !info[r.which]) info[r.which] = wdDate(r.t, r.prec) ?? undefined;
+}
 for (const h of holders) {
 	const info = personInfo.get(h.person) ?? { name: h.person };
 	const ruler = {
@@ -130,6 +140,8 @@ for (const h of holders) {
 		name: info.name,
 		...(info.wiki && { wiki: info.wiki }),
 		...(info.importance && { importance: info.importance }),
+		...(info.born && { born: info.born }),
+		...(info.died && { died: info.died }),
 		office: h.office,
 		...(h.start && { from: wdDate(h.start, h.sprec, !!h.circa) }),
 		...(h.end && { to: wdDate(h.end, h.eprec, !!h.circa) }),

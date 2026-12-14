@@ -37,6 +37,8 @@
 			"name": "Berengar the Wise",
 			"wiki": "Berengar_the_Wise",
 			"importance": 16,
+			"born": "790",
+			"died": "835",
 			"office": "Q58002672",
 			"from": "816",
 			"to": "833"
@@ -46,6 +48,8 @@
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
 			"importance": 19,
+			"born": "900~c",
+			"died": "867",
 			"office": "Q58002672",
 			"from": "834",
 			"to": "844"
@@ -55,6 +59,8 @@
 			"name": "Fredelo, Count of Toulouse",
 			"wiki": "Fredelo",
 			"importance": 11,
+			"born": "815",
+			"died": "852",
 			"office": "Q58002672",
 			"from": "844",
 			"to": "852"
@@ -64,6 +70,8 @@
 			"name": "Raymond I, Count of Pallars and Ribagorza",
 			"wiki": "Raymond_I_of_Ribagorza",
 			"importance": 13,
+			"born": "860",
+			"died": "920",
 			"office": "Q58002672",
 			"from": "872",
 			"to": "920"
@@ -72,6 +80,8 @@
 			"wd": "Q2069285",
 			"name": "Bernardo I de Ribagorza",
 			"importance": 6,
+			"born": "880",
+			"died": "955",
 			"office": "Q58002672",
 			"from": "920",
 			"to": "955"
@@ -80,6 +90,8 @@
 			"wd": "Q4389784",
 			"name": "Ramon II of Ribagorza",
 			"importance": 7,
+			"born": "901~c",
+			"died": "970",
 			"office": "Q58002672",
 			"from": "955",
 			"to": "970"
@@ -88,6 +100,8 @@
 			"wd": "Q4475939",
 			"name": "Unifred, Count of Ribagorza",
 			"importance": 5,
+			"born": "901~c",
+			"died": "979",
 			"office": "Q58002672",
 			"from": "970",
 			"to": "979"
@@ -96,6 +110,8 @@
 			"wd": "Q8264047",
 			"name": "Arnold, Count of Ribagorza",
 			"importance": 3,
+			"born": "901~c",
+			"died": "990",
 			"office": "Q58002672",
 			"from": "979",
 			"to": "990"
@@ -104,6 +120,8 @@
 			"wd": "Q4203738",
 			"name": "Isarn, Count of Ribagorza",
 			"importance": 4,
+			"born": "901~c",
+			"died": "1003-03-03",
 			"office": "Q58002672",
 			"from": "990",
 			"to": "1003"
@@ -113,6 +131,8 @@
 			"name": "Tota, Countess of Ribagorza",
 			"wiki": "Tota_of_Ribagorza",
 			"importance": 7,
+			"born": "901~c",
+			"died": "1019",
 			"office": "Q58002672",
 			"from": "1003",
 			"to": "1011"
@@ -122,6 +142,8 @@
 			"name": "William Isarn",
 			"wiki": "William_Isarn",
 			"importance": 6,
+			"born": "901~c",
+			"died": "1017",
 			"office": "Q58002672",
 			"from": "1011",
 			"to": "1017"
@@ -131,6 +153,8 @@
 			"name": "Sancho III of Navarre",
 			"wiki": "Sancho_III_of_Pamplona",
 			"importance": 40,
+			"born": "985",
+			"died": "1035-10-24",
 			"office": "Q58002672",
 			"from": "1018",
 			"to": "1035"
@@ -140,6 +164,8 @@
 			"name": "Gonzalo of Sobrarbe and Ribagorza",
 			"wiki": "Gonzalo_of_Sobrarbe_and_Ribagorza",
 			"importance": 11,
+			"born": "1017",
+			"died": "1045-06-26",
 			"office": "Q58002672",
 			"from": "1035",
 			"to": "1043"
@@ -149,6 +175,8 @@
 			"name": "Ramiro I of Aragon",
 			"wiki": "Ramiro_I_of_Aragon",
 			"importance": 37,
+			"born": "1008",
+			"died": "1063-05-14",
 			"office": "Q58002672",
 			"from": "1043",
 			"to": "1063"
@@ -158,6 +186,8 @@
 			"name": "Sancho Ramírez",
 			"wiki": "Sancho_Ramírez",
 			"importance": 40,
+			"born": "1045",
+			"died": "1094-06-10",
 			"office": "Q58002672",
 			"from": "1063",
 			"to": "1085"
@@ -167,6 +197,8 @@
 			"name": "Peter I of Aragon and Pamplona",
 			"wiki": "Peter_I_of_Aragon_and_Pamplona",
 			"importance": 38,
+			"born": "1068",
+			"died": "1104",
 			"office": "Q58002672",
 			"from": "1085",
 			"to": "1104"
@@ -176,6 +208,8 @@
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
 			"importance": 44,
+			"born": "1073",
+			"died": "1134-09-14",
 			"office": "Q58002672",
 			"from": "1104",
 			"to": "1134"
@@ -185,6 +219,8 @@
 			"name": "Ramiro II of Aragon",
 			"wiki": "Ramiro_II_of_Aragon",
 			"importance": 39,
+			"born": "1080",
+			"died": "1157-08-23",
 			"office": "Q58002672",
 			"from": "1134-10-06",
 			"to": "1157"
@@ -194,6 +230,8 @@
 			"name": "Peter IV of Ribagorza",
 			"wiki": "Peter,_Count_of_Ribagorza",
 			"importance": 9,
+			"born": "1305",
+			"died": "1380",
 			"office": "Q58002672",
 			"from": "1322",
 			"to": "1381"
@@ -203,6 +241,8 @@
 			"name": "Alfonso of Aragon the Elder",
 			"wiki": "Alfonso_I,_Duke_of_Gandia",
 			"importance": 12,
+			"born": "1332",
+			"died": "1412-03-14",
 			"office": "Q58002672",
 			"from": "1381",
 			"to": "1412"
@@ -212,6 +252,8 @@
 			"name": "Alfonso of Aragon the Younger",
 			"wiki": "Alfonso_II,_Duke_of_Gandia",
 			"importance": 11,
+			"born": "1358",
+			"died": "1425",
 			"office": "Q58002672",
 			"from": "1412",
 			"to": "1425"
@@ -221,6 +263,8 @@
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
 			"importance": 46,
+			"born": "1398-07-07",
+			"died": "1479-01-29",
 			"office": "Q58002672",
 			"from": "1425",
 			"to": "1458"
@@ -230,6 +274,8 @@
 			"name": "Ferdinand II of Aragon",
 			"wiki": "Ferdinand_II_of_Aragon",
 			"importance": 90,
+			"born": "1452-03-19",
+			"died": "1516-02-02",
 			"office": "Q58002672",
 			"from": "1458",
 			"to": "1469"
@@ -239,6 +285,8 @@
 			"name": "Alfonso de Aragón y Escobar",
 			"wiki": "Alfonso_de_Aragón_y_Escobar",
 			"importance": 11,
+			"born": "1417",
+			"died": "1485",
 			"office": "Q58002672",
 			"from": "1469",
 			"to": "1485"
@@ -247,6 +295,8 @@
 			"wd": "Q5953209",
 			"name": "Juan de Gurrea y Aragón",
 			"importance": 2,
+			"born": "1543",
+			"died": "1573-04-06",
 			"office": "Q58002672",
 			"from": "1565",
 			"to": "1573"
@@ -256,6 +306,8 @@
 			"name": "Juan de Aragón y de Jonqueras, 2nd count of Ribagorza",
 			"wiki": "Juan_II_de_Ribagorza",
 			"importance": 11,
+			"born": "1457-03-27",
+			"died": "1528",
 			"office": "Q58002672"
 		}
 	]

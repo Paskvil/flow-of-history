@@ -29,6 +29,8 @@
 			"name": "Kaarlo Juho Ståhlberg",
 			"wiki": "Kaarlo_Juho_Ståhlberg",
 			"importance": 56,
+			"born": "1865-01-28",
+			"died": "1952-09-22",
 			"office": "Q29558",
 			"from": "1919-07-25",
 			"to": "1925-03-02"
@@ -38,6 +40,8 @@
 			"name": "Lauri Kristian Relander",
 			"wiki": "Lauri_Kristian_Relander",
 			"importance": 48,
+			"born": "1883-05-31",
+			"died": "1942-02-09",
 			"office": "Q29558",
 			"from": "1925-03-02",
 			"to": "1931-03-01"
@@ -47,6 +51,8 @@
 			"name": "Pehr Evind Svinhufvud",
 			"wiki": "Pehr_Evind_Svinhufvud",
 			"importance": 54,
+			"born": "1861-12-15",
+			"died": "1944-02-29",
 			"office": "Q29558",
 			"from": "1931-03-01",
 			"to": "1937-03-01"
@@ -56,6 +62,8 @@
 			"name": "Kyösti Kallio",
 			"wiki": "Kyösti_Kallio",
 			"importance": 50,
+			"born": "1873-04-10",
+			"died": "1940-12-19",
 			"office": "Q29558",
 			"from": "1937-03-01",
 			"to": "1940-12-19"
@@ -65,6 +73,8 @@
 			"name": "Risto Ryti",
 			"wiki": "Risto_Ryti",
 			"importance": 55,
+			"born": "1889-02-03",
+			"died": "1956-10-25",
 			"office": "Q29558",
 			"from": "1940-12-19",
 			"to": "1944-08-01"
@@ -74,6 +84,8 @@
 			"name": "Carl Gustaf Emil Mannerheim",
 			"wiki": "Carl_Gustaf_Emil_Mannerheim",
 			"importance": 88,
+			"born": "1867-06-16",
+			"died": "1951-01-27",
 			"office": "Q29558",
 			"from": "1944-08-04",
 			"to": "1946-03-04"
@@ -83,6 +95,8 @@
 			"name": "Juho Kusti Paasikivi",
 			"wiki": "Juho_Kusti_Paasikivi",
 			"importance": 65,
+			"born": "1870-11-27",
+			"died": "1956-12-14",
 			"office": "Q29558",
 			"from": "1946-03-11",
 			"to": "1956-03-01"
@@ -92,6 +106,8 @@
 			"name": "Urho Kekkonen",
 			"wiki": "Urho_Kekkonen",
 			"importance": 75,
+			"born": "1900-09-03",
+			"died": "1986-08-31",
 			"office": "Q29558",
 			"from": "1956-03-01",
 			"to": "1982-01-27"
@@ -101,6 +117,8 @@
 			"name": "Mauno Koivisto",
 			"wiki": "Mauno_Koivisto",
 			"importance": 67,
+			"born": "1923-11-25",
+			"died": "2017-05-12",
 			"office": "Q29558",
 			"from": "1982-01-27",
 			"to": "1994-03-01"
@@ -110,6 +128,8 @@
 			"name": "Martti Ahtisaari",
 			"wiki": "Martti_Ahtisaari",
 			"importance": 103,
+			"born": "1937-06-23",
+			"died": "2023-10-16",
 			"office": "Q29558",
 			"from": "1994-03-01",
 			"to": "2000-03-01"
@@ -119,6 +139,7 @@
 			"name": "Tarja Halonen",
 			"wiki": "Tarja_Halonen",
 			"importance": 97,
+			"born": "1943-12-24",
 			"office": "Q29558",
 			"from": "2000-03-01",
 			"to": "2012-03-01"
@@ -128,6 +149,7 @@
 			"name": "Sauli Niinistö",
 			"wiki": "Sauli_Niinistö",
 			"importance": 100,
+			"born": "1948-08-24",
 			"office": "Q29558",
 			"from": "2012-03-01",
 			"to": "2024-03-01"
@@ -137,6 +159,7 @@
 			"name": "Alexander Stubb",
 			"wiki": "Alexander_Stubb",
 			"importance": 72,
+			"born": "1968-04-01",
 			"office": "Q29558",
 			"from": "2024-03-01"
 		}

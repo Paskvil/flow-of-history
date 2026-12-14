@@ -42,6 +42,7 @@
 			"name": "Tomislav of Croatia",
 			"wiki": "Tomislav,_King_of_Croatia",
 			"importance": 41,
+			"died": "928",
 			"office": "Q84020495",
 			"from": "925?",
 			"to": "928?"
@@ -51,6 +52,8 @@
 			"name": "Krešimir I of Croatia",
 			"wiki": "Krešimir_I",
 			"importance": 19,
+			"born": "800~m",
+			"died": "945",
 			"office": "Q84020495",
 			"from": "935",
 			"to": "945"
@@ -60,6 +63,8 @@
 			"name": "Michael Krešimir II of Croatia",
 			"wiki": "Michael_Krešimir_II",
 			"importance": 21,
+			"born": "950~c",
+			"died": "969",
 			"office": "Q84020495",
 			"from": "945",
 			"to": "969"
@@ -69,6 +74,8 @@
 			"name": "Miroslav of Croatia",
 			"wiki": "Miroslav,_King_of_Croatia",
 			"importance": 16,
+			"born": "1000~c",
+			"died": "949",
 			"office": "Q84020495",
 			"from": "945",
 			"to": "949"
@@ -78,6 +85,8 @@
 			"name": "Stephen Držislav of Croatia",
 			"wiki": "Stephen_Držislav",
 			"importance": 22,
+			"born": "1000~c",
+			"died": "996",
 			"office": "Q84020495",
 			"from": "969",
 			"to": "997"
@@ -87,6 +96,7 @@
 			"name": "Svetoslav of Croatia",
 			"wiki": "Svetoslav_Suronja",
 			"importance": 15,
+			"born": "950~c",
 			"office": "Q84020495",
 			"from": "997",
 			"to": "1000"
@@ -96,6 +106,7 @@
 			"name": "Gojslav of Croatia",
 			"wiki": "Gojslav",
 			"importance": 12,
+			"died": "1020",
 			"office": "Q84020495",
 			"from": "1000",
 			"to": "1020"
@@ -105,6 +116,8 @@
 			"name": "Krešimir III of Croatia",
 			"wiki": "Krešimir_III",
 			"importance": 16,
+			"born": "950~c",
+			"died": "1030",
 			"office": "Q84020495",
 			"from": "1000",
 			"to": "1030"
@@ -114,6 +127,7 @@
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
 			"importance": 32,
+			"died": "1089-04-20",
 			"office": "Q84020495",
 			"from": "1075",
 			"to": "1075"
@@ -123,6 +137,7 @@
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
 			"importance": 32,
+			"died": "1089-04-20",
 			"office": "Q84020495",
 			"from": "1076",
 			"to": "1089"
@@ -132,6 +147,7 @@
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
 			"importance": 19,
+			"died": "1091",
 			"office": "Q84020495",
 			"from": "1089",
 			"to": "1090"
@@ -141,6 +157,8 @@
 			"name": "Coloman",
 			"wiki": "Coloman,_King_of_Hungary",
 			"importance": 45,
+			"born": "1070",
+			"died": "1116-02-03",
 			"office": "Q84020495",
 			"from": "1102",
 			"to": "1116-02-10"
@@ -150,6 +168,8 @@
 			"name": "Louis II of Hungary",
 			"wiki": "Louis_II_of_Hungary",
 			"importance": 52,
+			"born": "1506-07-11",
+			"died": "1526-08-29",
 			"office": "Q84020495",
 			"from": "1516-03-23",
 			"to": "1526-09-08"
@@ -159,6 +179,7 @@
 			"name": "Demetrius Zvonimir of Croatia",
 			"wiki": "Demetrius_Zvonimir",
 			"importance": 32,
+			"died": "1089-04-20",
 			"office": "Q130407442"
 		},
 		{
@@ -166,6 +187,8 @@
 			"name": "Petar Snačić",
 			"wiki": "Petar_Snačić",
 			"importance": 19,
+			"born": "1100~c",
+			"died": "1097",
 			"office": "Q130407442"
 		},
 		{
@@ -173,6 +196,7 @@
 			"name": "Peter Krešimir IV of Croatia",
 			"wiki": "Peter_Krešimir_IV",
 			"importance": 29,
+			"died": "1074",
 			"office": "Q130407442"
 		},
 		{
@@ -180,6 +204,7 @@
 			"name": "Stephen II of Croatia",
 			"wiki": "Stephen_II_of_Croatia",
 			"importance": 19,
+			"died": "1091",
 			"office": "Q130407442"
 		}
 	]

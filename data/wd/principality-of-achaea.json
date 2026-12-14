@@ -23,6 +23,8 @@
 			"name": "Geoffrey I of Villehardouin",
 			"wiki": "Geoffrey_I_of_Villehardouin",
 			"importance": 19,
+			"born": "1169",
+			"died": "1228",
 			"office": "Q42724549",
 			"from": "1210",
 			"to": "1228"
@@ -32,6 +34,8 @@
 			"name": "Charles II of Naples",
 			"wiki": "Charles_II_of_Naples",
 			"importance": 40,
+			"born": "1254",
+			"died": "1309-05-13",
 			"office": "Q42724549",
 			"from": "1285",
 			"to": "1289"
@@ -41,6 +45,8 @@
 			"name": "Isabelle de Sabran",
 			"wiki": "Isabella_of_Sabran",
 			"importance": 9,
+			"born": "1297",
+			"died": "1315-05-15",
 			"office": "Q42724549",
 			"from": "1313",
 			"to": "1315"
@@ -50,6 +56,8 @@
 			"name": "Pedro Bordo de San Superano",
 			"wiki": "Pedro_de_San_Superano",
 			"importance": 12,
+			"born": "1340~c",
+			"died": "1402-11",
 			"office": "Q42724549",
 			"from": "1396",
 			"to": "1402"
@@ -59,6 +67,7 @@
 			"name": "Maria II Zaccaria",
 			"wiki": "Maria_Zaccaria",
 			"importance": 11,
+			"born": "1400~c",
 			"office": "Q42724549",
 			"from": "1402",
 			"to": "1404"
@@ -68,6 +77,7 @@
 			"name": "Carintana dalle Carceri",
 			"wiki": "Carintana_dalle_Carceri",
 			"importance": 4,
+			"died": "1255",
 			"office": "Q42724549"
 		},
 		{
@@ -75,6 +85,8 @@
 			"name": "Catherine of Valois",
 			"wiki": "Catherine_of_Valois",
 			"importance": 46,
+			"born": "1401-11-05",
+			"died": "1437-01-12",
 			"office": "Q42724549"
 		},
 		{
@@ -82,6 +94,8 @@
 			"name": "Centurione II Zaccaria",
 			"wiki": "Centurione_II_Zaccaria",
 			"importance": 12,
+			"born": "1301~c",
+			"died": "1432",
 			"office": "Q42724549"
 		},
 		{
@@ -89,6 +103,8 @@
 			"name": "Charles I of Naples",
 			"wiki": "Charles_I_of_Anjou",
 			"importance": 61,
+			"born": "1226-03-21",
+			"died": "1285-01-14",
 			"office": "Q42724549"
 		},
 		{
@@ -96,6 +112,8 @@
 			"name": "Charles III of Naples",
 			"wiki": "Charles_III_of_Naples",
 			"importance": 41,
+			"born": "1345",
+			"died": "1386-02-24",
 			"office": "Q42724549"
 		},
 		{
@@ -103,6 +121,8 @@
 			"name": "Florent of Hainaut",
 			"wiki": "Florent_of_Hainaut",
 			"importance": 16,
+			"born": "1255",
+			"died": "1297-01-30",
 			"office": "Q42724549"
 		},
 		{
@@ -110,6 +130,8 @@
 			"name": "Geoffrey II of Villehardouin",
 			"wiki": "Geoffrey_II_of_Villehardouin",
 			"importance": 19,
+			"born": "1194",
+			"died": "1245",
 			"office": "Q42724549"
 		},
 		{
@@ -117,6 +139,8 @@
 			"name": "Hugh of Champlitte",
 			"wiki": "Hugh_of_Champlitte",
 			"importance": 7,
+			"born": "1150~c",
+			"died": "1209",
 			"office": "Q42724549"
 		},
 		{
@@ -124,6 +148,8 @@
 			"name": "Isabella of Villehardouin",
 			"wiki": "Isabella_of_Villehardouin",
 			"importance": 18,
+			"born": "1263",
+			"died": "1312",
 			"office": "Q42724549"
 		},
 		{
@@ -131,6 +157,8 @@
 			"name": "James of Baux",
 			"wiki": "James_of_Baux",
 			"importance": 19,
+			"born": "1354",
+			"died": "1383-07-15",
 			"office": "Q42724549"
 		},
 		{
@@ -138,6 +166,8 @@
 			"name": "Joanna I of Naples",
 			"wiki": "Joanna_I_of_Naples",
 			"importance": 42,
+			"born": "1326",
+			"died": "1382",
 			"office": "Q42724549"
 		},
 		{
@@ -145,6 +175,8 @@
 			"name": "John Asen Zaccaria",
 			"wiki": "John_Asen_Zaccaria",
 			"importance": 9,
+			"born": "1450~c",
+			"died": "1469",
 			"office": "Q42724549"
 		},
 		{
@@ -152,6 +184,8 @@
 			"name": "John of Gravina",
 			"wiki": "John_of_Gravina",
 			"importance": 20,
+			"born": "1294",
+			"died": "1336-04-13",
 			"office": "Q42724549"
 		},
 		{
@@ -159,6 +193,8 @@
 			"name": "Ladislaus of Naples",
 			"wiki": "Ladislaus_of_Naples",
 			"importance": 36,
+			"born": "1377-02-15",
+			"died": "1414-08-15",
 			"office": "Q42724549"
 		},
 		{
@@ -166,6 +202,8 @@
 			"name": "Louis I, Duke of Bourbon",
 			"wiki": "Louis_I,_Duke_of_Bourbon",
 			"importance": 31,
+			"born": "1279",
+			"died": "1341-01-30",
 			"office": "Q42724549"
 		},
 		{
@@ -173,6 +211,8 @@
 			"name": "Marie de Bourbon, Princess of Achaea",
 			"wiki": "Marie_de_Bourbon,_Princess_of_Achaea",
 			"importance": 14,
+			"born": "1318",
+			"died": "1387",
 			"office": "Q42724549"
 		},
 		{
@@ -180,6 +220,8 @@
 			"name": "Matilda of Hainaut",
 			"wiki": "Matilda_of_Hainaut",
 			"importance": 15,
+			"born": "1293-12-07",
+			"died": "1331",
 			"office": "Q42724549"
 		},
 		{
@@ -187,12 +229,15 @@
 			"name": "Odo IV, Duke of Burgundy",
 			"wiki": "Odo_IV_of_Burgundy",
 			"importance": 24,
+			"born": "1295",
+			"died": "1350-04-03",
 			"office": "Q42724549"
 		},
 		{
 			"wd": "Q12884156",
 			"name": "Robert de Champlitte",
 			"importance": 1,
+			"born": "1200~c",
 			"office": "Q42724549"
 		},
 		{
@@ -200,6 +245,8 @@
 			"name": "Robert, Prince of Taranto",
 			"wiki": "Robert_of_Taranto",
 			"importance": 21,
+			"born": "1318",
+			"died": "1364-09-10",
 			"office": "Q42724549"
 		},
 		{
@@ -207,6 +254,8 @@
 			"name": "William II of Villehardouin",
 			"wiki": "William_of_Villehardouin",
 			"importance": 25,
+			"born": "1211",
+			"died": "1278-05-01",
 			"office": "Q42724549"
 		},
 		{
@@ -214,6 +263,8 @@
 			"name": "William of Champlitte",
 			"wiki": "William_of_Champlitte",
 			"importance": 22,
+			"born": "1160~d",
+			"died": "1209",
 			"office": "Q42724549"
 		}
 	]

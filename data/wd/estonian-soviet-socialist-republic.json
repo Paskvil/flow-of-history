@@ -37,6 +37,8 @@
 			"name": "Arnold Koop",
 			"wiki": "Arnold_Koop",
 			"importance": 4,
+			"born": "1922-07-16",
+			"died": "1988-04-21",
 			"office": "Q109937335",
 			"from": "1967-04-20",
 			"to": "1968-12-18"
@@ -46,6 +48,8 @@
 			"name": "Johannes Lott",
 			"wiki": "Johannes_Lott",
 			"importance": 5,
+			"born": "1930-02-28",
+			"died": "2024-06-03",
 			"office": "Q109937335",
 			"from": "1975-07-04",
 			"to": "1978-12-13"
@@ -54,6 +58,8 @@
 			"wd": "Q12365863",
 			"name": "Jüri Suurhans",
 			"importance": 2,
+			"born": "1921-12-16",
+			"died": "1984-03-11",
 			"office": "Q109937335",
 			"from": "1978-12-13",
 			"to": "1982-07-05"
@@ -62,6 +68,8 @@
 			"wd": "Q16407101",
 			"name": "Valde Roosmaa",
 			"importance": 2,
+			"born": "1930",
+			"died": "2020-01-28",
 			"office": "Q109937335",
 			"from": "1985-03-27",
 			"to": "1989-05-18"
@@ -71,6 +79,7 @@
 			"name": "Enn-Arno Sillari",
 			"wiki": "Enn-Arno_Sillari",
 			"importance": 8,
+			"born": "1944-03-04",
 			"office": "Q109937335",
 			"from": "1989-05-18",
 			"to": "1990-03-28"
@@ -80,6 +89,8 @@
 			"name": "Arnold Rüütel",
 			"wiki": "Arnold_Rüütel",
 			"importance": 61,
+			"born": "1928-05-10",
+			"died": "2024-12-31",
 			"office": "Q109937335",
 			"from": "1990-03-29",
 			"to": "1992-10-06"

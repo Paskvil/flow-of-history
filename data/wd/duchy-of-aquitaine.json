@@ -23,6 +23,8 @@
 			"name": "Felix of Aquitaine",
 			"wiki": "Felix_of_Aquitaine",
 			"importance": 17,
+			"born": "650~c",
+			"died": "675",
 			"office": "Q21096233",
 			"from": "660",
 			"to": "670"
@@ -32,6 +34,8 @@
 			"name": "Lupus I of Aquitaine",
 			"wiki": "Lupus_I_of_Aquitaine",
 			"importance": 17,
+			"born": "650~c",
+			"died": "710~d",
 			"office": "Q21096233",
 			"from": "670",
 			"to": "688"
@@ -41,6 +45,8 @@
 			"name": "Odo the Great",
 			"wiki": "Odo_the_Great",
 			"importance": 30,
+			"born": "650~d",
+			"died": "735",
 			"office": "Q21096233",
 			"from": "688",
 			"to": "735"
@@ -50,6 +56,8 @@
 			"name": "Hunald of Aquitaine",
 			"wiki": "Hunald_I",
 			"importance": 22,
+			"born": "705",
+			"died": "774",
 			"office": "Q21096233",
 			"from": "735",
 			"to": "744"
@@ -59,6 +67,8 @@
 			"name": "Waifer of Aquitaine",
 			"wiki": "Waiofar",
 			"importance": 19,
+			"born": "800~c",
+			"died": "768-06-06",
 			"office": "Q21096233",
 			"from": "745",
 			"to": "768"
@@ -68,6 +78,7 @@
 			"name": "Hunold II of Aquitaine",
 			"wiki": "Hunald_II",
 			"importance": 13,
+			"born": "750~c",
 			"office": "Q21096233",
 			"from": "768",
 			"to": "769"
@@ -77,6 +88,8 @@
 			"name": "Odo of Gascony",
 			"wiki": "Odo_of_Gascony",
 			"importance": 15,
+			"born": "1012",
+			"died": "1039-03-10",
 			"office": "Q21096233",
 			"from": "1038",
 			"to": "1039"
@@ -86,6 +99,8 @@
 			"name": "Eleanor of Aquitaine",
 			"wiki": "Eleanor_of_Aquitaine",
 			"importance": 69,
+			"born": "1124",
+			"died": "1204-04-01",
 			"office": "Q21096233",
 			"from": "1137-04-16",
 			"to": "1204"
@@ -95,6 +110,8 @@
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
 			"importance": 85,
+			"born": "1133-03-12",
+			"died": "1189-07-13",
 			"office": "Q21096233"
 		},
 		{
@@ -102,6 +119,8 @@
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
 			"importance": 76,
+			"born": "1421-12-15",
+			"died": "1471-05-30",
 			"office": "Q21096233"
 		},
 		{
@@ -109,6 +128,8 @@
 			"name": "Louis VII of France",
 			"wiki": "Louis_VII_of_France",
 			"importance": 76,
+			"born": "1120",
+			"died": "1180-09-25",
 			"office": "Q21096233"
 		},
 		{
@@ -116,6 +137,8 @@
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
 			"importance": 113,
+			"born": "1157-09-15",
+			"died": "1199-04-13",
 			"office": "Q21096233"
 		}
 	]

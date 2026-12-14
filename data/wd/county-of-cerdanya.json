@@ -37,6 +37,8 @@
 			"name": "Borrell, Count of Ausona",
 			"wiki": "Borrell,_Count_of_Osona",
 			"importance": 12,
+			"born": "800~c",
+			"died": "820",
 			"office": "Q26295432",
 			"from": "798",
 			"to": "820"
@@ -46,6 +48,8 @@
 			"name": "Bello of Carcassonne",
 			"wiki": "Bello_of_Carcassonne",
 			"importance": 12,
+			"born": "770",
+			"died": "812",
 			"office": "Q26295432",
 			"from": "800",
 			"to": "812"
@@ -55,6 +59,8 @@
 			"name": "Aznar Galíndez I",
 			"wiki": "Aznar_Galíndez_I",
 			"importance": 23,
+			"born": "780",
+			"died": "839",
 			"office": "Q26295432",
 			"from": "820",
 			"to": "824"
@@ -64,6 +70,8 @@
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
 			"importance": 19,
+			"born": "900~c",
+			"died": "867",
 			"office": "Q26295432",
 			"from": "824",
 			"to": "834"
@@ -73,6 +81,8 @@
 			"name": "Sunifred, Count of Barcelona",
 			"wiki": "Sunifred_of_Barcelona",
 			"importance": 17,
+			"born": "810",
+			"died": "848",
 			"office": "Q26295432",
 			"from": "834",
 			"to": "848"
@@ -82,6 +92,8 @@
 			"name": "Solomon, Count of Cerdanya and Urgell",
 			"wiki": "Solomon_of_Urgell",
 			"importance": 9,
+			"born": "900~c",
+			"died": "873",
 			"office": "Q26295432",
 			"from": "848",
 			"to": "869"
@@ -91,6 +103,7 @@
 			"name": "Guifré el Pilós",
 			"wiki": "Wilfred_the_Hairy",
 			"importance": 31,
+			"died": "897-08-15",
 			"office": "Q26295432",
 			"from": "870",
 			"to": "897-08-15"
@@ -100,6 +113,8 @@
 			"name": "Miró II of Cerdanya",
 			"wiki": "Miró_II_of_Cerdanya",
 			"importance": 11,
+			"born": "878",
+			"died": "927",
 			"office": "Q26295432",
 			"from": "897",
 			"to": "927"
@@ -109,6 +124,8 @@
 			"name": "Sunifred II of Cerdanya",
 			"wiki": "Sunifred_II_of_Cerdanya",
 			"importance": 10,
+			"born": "915",
+			"died": "968",
 			"office": "Q26295432",
 			"from": "927",
 			"to": "968"
@@ -118,6 +135,8 @@
 			"name": "Miró III of Cerdanya",
 			"wiki": "Miró_III_of_Cerdanya",
 			"importance": 10,
+			"born": "1000~c",
+			"died": "984-01-27",
 			"office": "Q26295432",
 			"from": "968",
 			"to": "984"
@@ -127,6 +146,8 @@
 			"name": "Oliba Cabreta",
 			"wiki": "Oliba_Cabreta",
 			"importance": 12,
+			"born": "920",
+			"died": "990",
 			"office": "Q26295432",
 			"from": "968",
 			"to": "988"
@@ -136,6 +157,8 @@
 			"name": "Bernard, Count of Cerdanya",
 			"wiki": "Bernard,_Count_of_Cerdanya",
 			"importance": 9,
+			"born": "1100~c",
+			"died": "1117",
 			"office": "Q26295432",
 			"from": "1109",
 			"to": "1117"
@@ -145,6 +168,8 @@
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
 			"importance": 33,
+			"born": "1082-11-17",
+			"died": "1131-07-26",
 			"office": "Q26295432",
 			"from": "1117"
 		},
@@ -153,6 +178,8 @@
 			"name": "Ramon Berenguer III, Count of Provence",
 			"wiki": "Ramon_Berenguer_III_of_Provence",
 			"importance": 20,
+			"born": "1158",
+			"died": "1181-04-05",
 			"office": "Q26295432",
 			"from": "1162-08-13",
 			"to": "1168"
@@ -162,6 +189,8 @@
 			"name": "Sancho, Count of Provence",
 			"wiki": "Sancho_of_Provence",
 			"importance": 17,
+			"born": "1161",
+			"died": "1223",
 			"office": "Q26295432",
 			"from": "1168",
 			"to": "1212"
@@ -171,6 +200,8 @@
 			"name": "Nuño Sánchez",
 			"wiki": "Nuño_Sánchez",
 			"importance": 12,
+			"born": "1185",
+			"died": "1247",
 			"office": "Q26295432",
 			"from": "1212",
 			"to": "1242"
@@ -180,6 +211,8 @@
 			"name": "Sancho of Majorca",
 			"wiki": "Sancho_of_Majorca",
 			"importance": 23,
+			"born": "1276",
+			"died": "1324-09-12",
 			"office": "Q26295432",
 			"from": "1311-06-06",
 			"to": "1324-09-12"
@@ -189,6 +222,8 @@
 			"name": "James III of Majorca",
 			"wiki": "James_III_of_Majorca",
 			"importance": 26,
+			"born": "1315-04-13",
+			"died": "1349-11-02",
 			"office": "Q26295432",
 			"from": "1324-09-12",
 			"to": "1344-07-30"

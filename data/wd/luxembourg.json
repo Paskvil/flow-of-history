@@ -29,6 +29,8 @@
 			"name": "William I of the Netherlands",
 			"wiki": "William_I_of_the_Netherlands",
 			"importance": 62,
+			"born": "1772-08-24",
+			"died": "1843-12-12",
 			"office": "Q3276071",
 			"from": "1815-03-16",
 			"to": "1840-10-07"
@@ -38,6 +40,8 @@
 			"name": "William III of the Netherlands",
 			"wiki": "William_III_of_the_Netherlands",
 			"importance": 56,
+			"born": "1817-02-19",
+			"died": "1890-11-23",
 			"office": "Q3276071",
 			"from": "1849-03-17",
 			"to": "1890-11-23"

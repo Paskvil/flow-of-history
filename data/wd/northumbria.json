@@ -41,6 +41,8 @@
 			"name": "Æthelfrith of Northumbria",
 			"wiki": "Æthelfrith",
 			"importance": 28,
+			"born": "600~c",
+			"died": "616",
 			"office": "Q21162517",
 			"from": "604",
 			"to": "616"
@@ -50,6 +52,8 @@
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
 			"importance": 29,
+			"born": "586",
+			"died": "633-10-15",
 			"office": "Q21162517",
 			"from": "616",
 			"to": "633-10-15"
@@ -59,6 +63,8 @@
 			"name": "Oswald of Northumbria",
 			"wiki": "Oswald_of_Northumbria",
 			"importance": 31,
+			"born": "604",
+			"died": "642-08-08",
 			"office": "Q21162517",
 			"from": "634",
 			"to": "642-08-08"
@@ -68,6 +74,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q21162517",
 			"from": "655",
 			"to": "670"
@@ -77,6 +85,8 @@
 			"name": "Aldfrith",
 			"wiki": "Aldfrith_of_Northumbria",
 			"importance": 21,
+			"born": "600~d",
+			"died": "705",
 			"office": "Q21162517",
 			"from": "665",
 			"to": "670"
@@ -86,6 +96,8 @@
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
 			"importance": 25,
+			"born": "646",
+			"died": "685-05-23",
 			"office": "Q21162517",
 			"from": "670-02-18",
 			"to": "685"
@@ -95,6 +107,8 @@
 			"name": "Aldfrith",
 			"wiki": "Aldfrith_of_Northumbria",
 			"importance": 21,
+			"born": "600~d",
+			"died": "705",
 			"office": "Q21162517",
 			"from": "685",
 			"to": "704"
@@ -104,6 +118,8 @@
 			"name": "Eadwulf I",
 			"wiki": "Eadwulf_I_of_Northumbria",
 			"importance": 16,
+			"born": "700~c",
+			"died": "717",
 			"office": "Q21162517",
 			"from": "704-12",
 			"to": "705-03-05"
@@ -113,6 +129,8 @@
 			"name": "Osred I",
 			"wiki": "Osred_I_of_Northumbria",
 			"importance": 18,
+			"born": "697",
+			"died": "716",
 			"office": "Q21162517",
 			"from": "705",
 			"to": "716"
@@ -122,6 +140,8 @@
 			"name": "Coenred",
 			"wiki": "Coenred_of_Northumbria",
 			"importance": 16,
+			"born": "700~c",
+			"died": "718",
 			"office": "Q21162517",
 			"from": "716",
 			"to": "718"
@@ -131,6 +151,8 @@
 			"name": "Osric",
 			"wiki": "Osric_of_Northumbria",
 			"importance": 17,
+			"born": "650~c",
+			"died": "729-05-13",
 			"office": "Q21162517",
 			"from": "718",
 			"to": "729-05-13"
@@ -140,6 +162,8 @@
 			"name": "Ceolwulf of Northumbria",
 			"wiki": "Ceolwulf_of_Northumbria",
 			"importance": 17,
+			"born": "695",
+			"died": "765-01-19",
 			"office": "Q21162517",
 			"from": "729",
 			"to": "737"
@@ -149,6 +173,7 @@
 			"name": "Eadberht",
 			"wiki": "Eadberht_of_Northumbria",
 			"importance": 18,
+			"died": "768-08-24",
 			"office": "Q21162517",
 			"from": "737",
 			"to": "758"
@@ -158,6 +183,8 @@
 			"name": "Oswulf",
 			"wiki": "Oswulf_of_Northumbria",
 			"importance": 17,
+			"born": "800~c",
+			"died": "759-07-28",
 			"office": "Q21162517",
 			"from": "758",
 			"to": "759-07"
@@ -167,6 +194,8 @@
 			"name": "Æthelwald Moll",
 			"wiki": "Æthelwald_Moll_of_Northumbria",
 			"importance": 14,
+			"born": "750~c",
+			"died": "765-11-03",
 			"office": "Q21162517",
 			"from": "759-05-12",
 			"to": "765-11-03"
@@ -176,6 +205,7 @@
 			"name": "Alhred",
 			"wiki": "Alhred_of_Northumbria",
 			"importance": 17,
+			"born": "750~c",
 			"office": "Q21162517",
 			"from": "765",
 			"to": "774"
@@ -185,6 +215,8 @@
 			"name": "Æthelred I",
 			"wiki": "Æthelred_I_of_Northumbria",
 			"importance": 17,
+			"born": "760~d",
+			"died": "796",
 			"office": "Q21162517",
 			"from": "774",
 			"to": "779"
@@ -194,6 +226,8 @@
 			"name": "Ælfwald I",
 			"wiki": "Ælfwald_I_of_Northumbria",
 			"importance": 19,
+			"born": "759",
+			"died": "788-09-27",
 			"office": "Q21162517",
 			"from": "779",
 			"to": "788"
@@ -203,6 +237,8 @@
 			"name": "Osred II",
 			"wiki": "Osred_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "792-09-18",
 			"office": "Q21162517",
 			"from": "788",
 			"to": "790"
@@ -212,6 +248,8 @@
 			"name": "Osred II",
 			"wiki": "Osred_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "792-09-18",
 			"office": "Q21162517",
 			"from": "789",
 			"to": "790"
@@ -221,6 +259,8 @@
 			"name": "Æthelred I",
 			"wiki": "Æthelred_I_of_Northumbria",
 			"importance": 17,
+			"born": "760~d",
+			"died": "796",
 			"office": "Q21162517",
 			"from": "790",
 			"to": "796"
@@ -230,6 +270,8 @@
 			"name": "Æthelred I",
 			"wiki": "Æthelred_I_of_Northumbria",
 			"importance": 17,
+			"born": "760~d",
+			"died": "796",
 			"office": "Q21162517",
 			"from": "788~d",
 			"to": "796-04-22"
@@ -239,6 +281,8 @@
 			"name": "Osbald",
 			"wiki": "Osbald_of_Northumbria",
 			"importance": 18,
+			"born": "800~c",
+			"died": "799",
 			"office": "Q21162517",
 			"from": "796-04-22",
 			"to": "796-05-18"
@@ -248,6 +292,8 @@
 			"name": "Eardwulf",
 			"wiki": "Eardwulf_of_Northumbria",
 			"importance": 19,
+			"born": "765",
+			"died": "810",
 			"office": "Q21162517",
 			"from": "796-05-18",
 			"to": "806"
@@ -257,6 +303,8 @@
 			"name": "Ælfwald II of Northumbria",
 			"wiki": "Ælfwald_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "808",
 			"office": "Q21162517",
 			"from": "806?",
 			"to": "808?"
@@ -266,6 +314,8 @@
 			"name": "Ælfwald II of Northumbria",
 			"wiki": "Ælfwald_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "808",
 			"office": "Q21162517",
 			"from": "806?",
 			"to": "808?"
@@ -275,6 +325,8 @@
 			"name": "Eanred",
 			"wiki": "Eanred_of_Northumbria",
 			"importance": 19,
+			"born": "780",
+			"died": "841",
 			"office": "Q21162517",
 			"from": "808?",
 			"to": "840~d?"
@@ -284,6 +336,8 @@
 			"name": "Eardwulf",
 			"wiki": "Eardwulf_of_Northumbria",
 			"importance": 19,
+			"born": "765",
+			"died": "810",
 			"office": "Q21162517",
 			"from": "808?",
 			"to": "811~d?"
@@ -293,6 +347,8 @@
 			"name": "Eanred",
 			"wiki": "Eanred_of_Northumbria",
 			"importance": 19,
+			"born": "780",
+			"died": "841",
 			"office": "Q21162517",
 			"from": "810~d?",
 			"to": "844?"
@@ -302,6 +358,8 @@
 			"name": "Ælfwald II of Northumbria",
 			"wiki": "Ælfwald_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "808",
 			"office": "Q21162517",
 			"from": "844?",
 			"to": "848~d?"
@@ -311,6 +369,8 @@
 			"name": "Ælfwald II of Northumbria",
 			"wiki": "Ælfwald_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "808",
 			"office": "Q21162517",
 			"from": "844?",
 			"to": "853?"
@@ -320,6 +380,8 @@
 			"name": "Rædwulf",
 			"wiki": "Rædwulf_of_Northumbria",
 			"importance": 19,
+			"born": "800~m",
+			"died": "844",
 			"office": "Q21162517",
 			"from": "844?",
 			"to": "844?"
@@ -329,6 +391,8 @@
 			"name": "Ælfwald II of Northumbria",
 			"wiki": "Ælfwald_II_of_Northumbria",
 			"importance": 19,
+			"born": "800~c",
+			"died": "808",
 			"office": "Q21162517",
 			"from": "840~d?",
 			"to": "844?"
@@ -338,6 +402,8 @@
 			"name": "Osberht",
 			"wiki": "Osberht_of_Northumbria",
 			"importance": 16,
+			"born": "850~c",
+			"died": "867-03-25",
 			"office": "Q21162517",
 			"from": "840~d?",
 			"to": "860~d?"
@@ -347,6 +413,8 @@
 			"name": "Æthelred II",
 			"wiki": "Æthelred_II_of_Northumbria",
 			"importance": 18,
+			"born": "810",
+			"died": "848",
 			"office": "Q21162517",
 			"from": "854",
 			"to": "858"
@@ -356,6 +424,8 @@
 			"name": "Osberht",
 			"wiki": "Osberht_of_Northumbria",
 			"importance": 16,
+			"born": "850~c",
+			"died": "867-03-25",
 			"office": "Q21162517",
 			"from": "850~d?",
 			"to": "860~d?"
@@ -365,6 +435,8 @@
 			"name": "Æthelred II",
 			"wiki": "Æthelred_II_of_Northumbria",
 			"importance": 18,
+			"born": "810",
+			"died": "848",
 			"office": "Q21162517",
 			"from": "858",
 			"to": "862"
@@ -374,6 +446,8 @@
 			"name": "Ælla",
 			"wiki": "Ælla_of_Northumbria",
 			"importance": 27,
+			"born": "800~c",
+			"died": "867-03-25",
 			"office": "Q21162517",
 			"from": "860~d",
 			"to": "867"
@@ -383,6 +457,8 @@
 			"name": "Ecgberht I of Northumbria",
 			"wiki": "Ecgberht_I_of_Northumbria",
 			"importance": 16,
+			"born": "800~m",
+			"died": "873",
 			"office": "Q21162517",
 			"from": "867",
 			"to": "872"
@@ -392,6 +468,8 @@
 			"name": "Ricsige of Northumbria",
 			"wiki": "Ricsige_of_Northumbria",
 			"importance": 12,
+			"born": "800~m",
+			"died": "876",
 			"office": "Q21162517",
 			"from": "872",
 			"to": "876"
@@ -401,6 +479,8 @@
 			"name": "Ecgberht II of Northumbria",
 			"wiki": "Ecgberht_II_of_Northumbria",
 			"importance": 10,
+			"born": "900~c",
+			"died": "878",
 			"office": "Q21162517",
 			"from": "876",
 			"to": "878"
@@ -410,6 +490,8 @@
 			"name": "Guthred",
 			"wiki": "Guthred",
 			"importance": 14,
+			"born": "850~c",
+			"died": "895",
 			"office": "Q21162517",
 			"from": "883",
 			"to": "895"
@@ -419,6 +501,8 @@
 			"name": "Eadwulf I of Bamburgh",
 			"wiki": "Eadwulf_I_of_Bamburgh",
 			"importance": 8,
+			"born": "801~c",
+			"died": "913",
 			"office": "Q21162517",
 			"from": "890",
 			"to": "913"
@@ -428,6 +512,7 @@
 			"name": "Siefredus of Northumbria",
 			"wiki": "Siefredus_of_Northumbria",
 			"importance": 10,
+			"born": "900~c",
 			"office": "Q21162517",
 			"from": "895",
 			"to": "900"
@@ -437,6 +522,8 @@
 			"name": "Æthelwold of Wessex",
 			"wiki": "Æthelwold_ætheling",
 			"importance": 15,
+			"born": "801~c",
+			"died": "902-12-18",
 			"office": "Q21162517",
 			"from": "900",
 			"to": "902"
@@ -455,6 +542,7 @@
 			"name": "Cnut of Northumbria",
 			"wiki": "Cnut_of_Northumbria",
 			"importance": 11,
+			"born": "850~c",
 			"office": "Q21162517",
 			"from": "900",
 			"to": "905"
@@ -464,6 +552,7 @@
 			"name": "Eowils and Halfdan",
 			"wiki": "Eowils_and_Halfdan",
 			"importance": 9,
+			"died": "910-08-10",
 			"office": "Q21162517",
 			"from": "902",
 			"to": "910"
@@ -473,6 +562,8 @@
 			"name": "Eric Bloodaxe",
 			"wiki": "Eric_Bloodaxe",
 			"importance": 46,
+			"born": "895",
+			"died": "954",
 			"office": "Q21162517",
 			"from": "947",
 			"to": "954"
@@ -482,6 +573,8 @@
 			"name": "Eric Bloodaxe",
 			"wiki": "Eric_Bloodaxe",
 			"importance": 46,
+			"born": "895",
+			"died": "954",
 			"office": "Q21162517",
 			"from": "947",
 			"to": "949"
@@ -491,6 +584,8 @@
 			"name": "Eric Bloodaxe",
 			"wiki": "Eric_Bloodaxe",
 			"importance": 46,
+			"born": "895",
+			"died": "954",
 			"office": "Q21162517",
 			"from": "952",
 			"to": "954"
@@ -500,6 +595,8 @@
 			"name": "Eric Bloodaxe",
 			"wiki": "Eric_Bloodaxe",
 			"importance": 46,
+			"born": "895",
+			"died": "954",
 			"office": "Q21162517",
 			"from": "952",
 			"to": "949"
@@ -509,6 +606,7 @@
 			"name": "Ælfflæd of Mercia",
 			"wiki": "Ælfflæd_of_Mercia",
 			"importance": 12,
+			"born": "750~c",
 			"office": "Q21162517"
 		},
 		{
@@ -516,6 +614,8 @@
 			"name": "Beornhæth",
 			"wiki": "Beornhæth",
 			"importance": 3,
+			"born": "700~c",
+			"died": "700~c",
 			"office": "Q21162517"
 		},
 		{
@@ -523,6 +623,7 @@
 			"name": "Eadwulf Cudel",
 			"wiki": "Eadwulf_Cudel",
 			"importance": 4,
+			"died": "1019",
 			"office": "Q21162517"
 		},
 		{
@@ -530,6 +631,7 @@
 			"name": "Eadwulf III of Bamburgh",
 			"wiki": "Eadwulf_IV_of_Bamburgh",
 			"importance": 5,
+			"died": "1041",
 			"office": "Q21162517"
 		},
 		{
@@ -537,6 +639,7 @@
 			"name": "Ealdred of Bamburgh",
 			"wiki": "Ealdred_II_of_Bamburgh",
 			"importance": 4,
+			"died": "1038",
 			"office": "Q21162517"
 		},
 		{
@@ -544,6 +647,7 @@
 			"name": "Ealdred of Northumbria",
 			"wiki": "Ealdred_I_of_Bamburgh",
 			"importance": 7,
+			"died": "901~c",
 			"office": "Q21162517"
 		},
 		{
@@ -557,6 +661,8 @@
 			"name": "Gofraid ua Ímair",
 			"wiki": "Gofraid_ua_Ímair",
 			"importance": 11,
+			"born": "900~c",
+			"died": "934",
 			"office": "Q21162517"
 		},
 		{
@@ -564,6 +670,8 @@
 			"name": "Olaf Cuaran",
 			"wiki": "Amlaíb_Cuarán",
 			"importance": 18,
+			"born": "1000~c",
+			"died": "981",
 			"office": "Q21162517"
 		},
 		{
@@ -571,6 +679,8 @@
 			"name": "Olaf III Guthfrithson",
 			"wiki": "Olaf_Guthfrithson",
 			"importance": 19,
+			"born": "900~c",
+			"died": "941",
 			"office": "Q21162517"
 		},
 		{
@@ -578,6 +688,8 @@
 			"name": "Osulf I of Bamburgh",
 			"wiki": "Oswulf_I_of_Bamburgh",
 			"importance": 7,
+			"born": "950~c",
+			"died": "963",
 			"office": "Q21162517"
 		},
 		{
@@ -585,6 +697,7 @@
 			"name": "Ragnall ua Ímair",
 			"wiki": "Ragnall_ua_Ímair",
 			"importance": 14,
+			"died": "921",
 			"office": "Q21162517"
 		},
 		{
@@ -592,6 +705,8 @@
 			"name": "Sitric Cáech",
 			"wiki": "Sitric_Cáech",
 			"importance": 14,
+			"born": "900~c",
+			"died": "927",
 			"office": "Q21162517"
 		}
 	]

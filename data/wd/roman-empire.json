@@ -44,6 +44,8 @@
 			"name": "Augustus",
 			"wiki": "Augustus",
 			"importance": 248,
+			"born": "-62-09-21",
+			"died": "14-08-17",
 			"office": "Q842606",
 			"from": "-26-01",
 			"to": "14-08-17"
@@ -53,6 +55,8 @@
 			"name": "Tiberius",
 			"wiki": "Tiberius",
 			"importance": 120,
+			"born": "-41-11-14",
+			"died": "37-03-14",
 			"office": "Q842606",
 			"from": "14-09-16",
 			"to": "37-03-14"
@@ -62,6 +66,8 @@
 			"name": "Caligula",
 			"wiki": "Caligula",
 			"importance": 132,
+			"born": "12-08-29",
+			"died": "41-01-22",
 			"office": "Q842606",
 			"from": "37-03-16",
 			"to": "41-01-22"
@@ -71,6 +77,8 @@
 			"name": "Claudius",
 			"wiki": "Claudius",
 			"importance": 110,
+			"born": "-9-07-30",
+			"died": "54-10-11",
 			"office": "Q842606",
 			"from": "41-01-23",
 			"to": "54-10-11"
@@ -80,6 +88,8 @@
 			"name": "Nero",
 			"wiki": "Nero",
 			"importance": 138,
+			"born": "37-12-13",
+			"died": "68-06-07",
 			"office": "Q842606",
 			"from": "54-10-11",
 			"to": "68-06-07"
@@ -89,6 +99,8 @@
 			"name": "Galba",
 			"wiki": "Galba",
 			"importance": 92,
+			"born": "-2-12-22",
+			"died": "69-01-13",
 			"office": "Q842606",
 			"from": "68-06-06",
 			"to": "69-01-13"
@@ -98,6 +110,8 @@
 			"name": "Otho",
 			"wiki": "Otho",
 			"importance": 87,
+			"born": "32-04-26",
+			"died": "69-04-14",
 			"office": "Q842606",
 			"from": "69-01-13",
 			"to": "69-04-14"
@@ -107,6 +121,8 @@
 			"name": "Vitellius",
 			"wiki": "Vitellius",
 			"importance": 85,
+			"born": "15-09-22",
+			"died": "69-12-20",
 			"office": "Q842606",
 			"from": "69-04-15",
 			"to": "69-12-18"
@@ -116,6 +132,8 @@
 			"name": "Vespasian",
 			"wiki": "Vespasian",
 			"importance": 114,
+			"born": "9-11-15",
+			"died": "79-06-02",
 			"office": "Q842606",
 			"from": "69-12-19",
 			"to": "79-06-22"
@@ -125,6 +143,8 @@
 			"name": "Titus",
 			"wiki": "Titus",
 			"importance": 103,
+			"born": "39-12-28",
+			"died": "81-09-11",
 			"office": "Q842606",
 			"from": "79-06-22",
 			"to": "81-09-11"
@@ -134,6 +154,8 @@
 			"name": "Domitian",
 			"wiki": "Domitian",
 			"importance": 99,
+			"born": "51-10-22",
+			"died": "96-09-16",
 			"office": "Q842606",
 			"from": "81-09-12",
 			"to": "96-09-16"
@@ -143,6 +165,8 @@
 			"name": "Nerva",
 			"wiki": "Nerva",
 			"importance": 84,
+			"born": "30-11-06",
+			"died": "98-01-25",
 			"office": "Q842606",
 			"from": "96",
 			"to": "98-01-25"
@@ -152,6 +176,8 @@
 			"name": "Trajan",
 			"wiki": "Trajan",
 			"importance": 116,
+			"born": "53-09-16",
+			"died": "117-08-06",
 			"office": "Q842606",
 			"from": "98-01-26",
 			"to": "117-08-06"
@@ -161,6 +187,8 @@
 			"name": "Hadrian",
 			"wiki": "Hadrian",
 			"importance": 113,
+			"born": "76-01-22",
+			"died": "138-07-09",
 			"office": "Q842606",
 			"from": "117-08-10",
 			"to": "138-07-09"
@@ -170,6 +198,8 @@
 			"name": "Antoninus Pius",
 			"wiki": "Antoninus_Pius",
 			"importance": 94,
+			"born": "86-09-17",
+			"died": "161-03-06",
 			"office": "Q842606",
 			"from": "138-07-09",
 			"to": "161-03-06"
@@ -179,6 +209,8 @@
 			"name": "Lucius Verus",
 			"wiki": "Lucius_Verus",
 			"importance": 75,
+			"born": "130-12-14",
+			"died": "169-01-22",
 			"office": "Q842606",
 			"from": "161-03-06",
 			"to": "169-03"
@@ -188,6 +220,8 @@
 			"name": "Marcus Aurelius",
 			"wiki": "Marcus_Aurelius",
 			"importance": 178,
+			"born": "121-04-25",
+			"died": "180-03-16",
 			"office": "Q842606",
 			"from": "161-03-06",
 			"to": "180-03-16"
@@ -197,6 +231,8 @@
 			"name": "Commodus",
 			"wiki": "Commodus",
 			"importance": 85,
+			"born": "161-08-30",
+			"died": "192-12-30",
 			"office": "Q842606",
 			"from": "177",
 			"to": "192-12-30"
@@ -206,6 +242,8 @@
 			"name": "Pertinax",
 			"wiki": "Pertinax",
 			"importance": 78,
+			"born": "126-07-31",
+			"died": "193-03-27",
 			"office": "Q842606",
 			"from": "192-12-31",
 			"to": "193-03-27"
@@ -215,6 +253,8 @@
 			"name": "Didius Julianus",
 			"wiki": "Didius_Julianus",
 			"importance": 79,
+			"born": "133-01-27",
+			"died": "193-05-31",
 			"office": "Q842606",
 			"from": "193-03-27",
 			"to": "193-05-31"
@@ -224,6 +264,8 @@
 			"name": "Septimius Severus",
 			"wiki": "Septimius_Severus",
 			"importance": 93,
+			"born": "146",
+			"died": "211-02-04",
 			"office": "Q842606",
 			"from": "193-04-08",
 			"to": "211-02-04"
@@ -233,6 +275,8 @@
 			"name": "Caracalla",
 			"wiki": "Caracalla",
 			"importance": 89,
+			"born": "188-04-03",
+			"died": "217-04-08",
 			"office": "Q842606",
 			"from": "198",
 			"to": "217-04-08"
@@ -242,6 +286,8 @@
 			"name": "Geta",
 			"wiki": "Geta_(emperor)",
 			"importance": 67,
+			"born": "189-03-06",
+			"died": "211-12-26",
 			"office": "Q842606",
 			"from": "209",
 			"to": "211-12-26"
@@ -251,6 +297,8 @@
 			"name": "Macrinus",
 			"wiki": "Macrinus",
 			"importance": 80,
+			"born": "164",
+			"died": "218",
 			"office": "Q842606",
 			"from": "217-04-11",
 			"to": "218-06-08"
@@ -260,6 +308,8 @@
 			"name": "Diadumenian",
 			"wiki": "Diadumenian",
 			"importance": 60,
+			"born": "208-09-14",
+			"died": "218-06-08",
 			"office": "Q842606",
 			"from": "218-05",
 			"to": "218-06"
@@ -269,6 +319,8 @@
 			"name": "Elagabalus",
 			"wiki": "Elagabalus",
 			"importance": 85,
+			"born": "203-03-20",
+			"died": "222-03-11",
 			"office": "Q842606",
 			"from": "218-06-08",
 			"to": "222-03-11"
@@ -278,6 +330,8 @@
 			"name": "Severus Alexander",
 			"wiki": "Severus_Alexander",
 			"importance": 81,
+			"born": "208-10-01",
+			"died": "235-03-19",
 			"office": "Q842606",
 			"from": "222-03-13",
 			"to": "235-03-18"
@@ -287,6 +341,8 @@
 			"name": "Maximinus Thrax",
 			"wiki": "Maximinus_Thrax",
 			"importance": 73,
+			"born": "173",
+			"died": "238-05-10",
 			"office": "Q842606",
 			"from": "235-03-20",
 			"to": "238-06-01"
@@ -296,6 +352,8 @@
 			"name": "Gordian I",
 			"wiki": "Gordian_I",
 			"importance": 69,
+			"born": "159",
+			"died": "238-04-12",
 			"office": "Q842606",
 			"from": "238-03-22",
 			"to": "238-04-12"
@@ -305,6 +363,8 @@
 			"name": "Gordian II",
 			"wiki": "Gordian_II",
 			"importance": 63,
+			"born": "190~d",
+			"died": "238-04-12",
 			"office": "Q842606",
 			"from": "238-03-22",
 			"to": "238-04-12"
@@ -314,6 +374,8 @@
 			"name": "Balbinus",
 			"wiki": "Balbinus",
 			"importance": 64,
+			"born": "178",
+			"died": "238-07-29",
 			"office": "Q842606",
 			"from": "238-04-22",
 			"to": "238-07-29"
@@ -323,6 +385,8 @@
 			"name": "Gordian III",
 			"wiki": "Gordian_III",
 			"importance": 69,
+			"born": "225-01-20",
+			"died": "244-02-11",
 			"office": "Q842606",
 			"from": "238-04-22",
 			"to": "244-02-11"
@@ -332,6 +396,8 @@
 			"name": "Pupienus",
 			"wiki": "Pupienus",
 			"importance": 65,
+			"born": "170~c",
+			"died": "238-07-29",
 			"office": "Q842606",
 			"from": "238-04-22",
 			"to": "238-07-29"
@@ -341,6 +407,8 @@
 			"name": "Philip the Arab",
 			"wiki": "Philip_the_Arab",
 			"importance": 76,
+			"born": "204",
+			"died": "249-10",
 			"office": "Q842606",
 			"from": "244-02",
 			"to": "249-09"
@@ -350,6 +418,8 @@
 			"name": "Pacatian",
 			"wiki": "Pacatian",
 			"importance": 27,
+			"born": "200~m",
+			"died": "248",
 			"office": "Q842606",
 			"from": "248",
 			"to": "248"
@@ -359,6 +429,8 @@
 			"name": "Silbannacus",
 			"wiki": "Silbannacus",
 			"importance": 24,
+			"born": "200~c",
+			"died": "300~c",
 			"office": "Q842606",
 			"from": "248",
 			"to": "248"
@@ -368,6 +440,8 @@
 			"name": "Decius",
 			"wiki": "Decius",
 			"importance": 79,
+			"born": "201",
+			"died": "251-07-01",
 			"office": "Q842606",
 			"from": "249-09",
 			"to": "251-06"
@@ -377,6 +451,8 @@
 			"name": "Hostilian",
 			"wiki": "Hostilian",
 			"importance": 57,
+			"born": "230",
+			"died": "251-11",
 			"office": "Q842606",
 			"from": "251-06",
 			"to": "251-11"
@@ -386,6 +462,8 @@
 			"name": "Trebonianus Gallus",
 			"wiki": "Trebonianus_Gallus",
 			"importance": 64,
+			"born": "206",
+			"died": "253-08",
 			"office": "Q842606",
 			"from": "251-06",
 			"to": "253-08"
@@ -395,6 +473,8 @@
 			"name": "Herennius Etruscus",
 			"wiki": "Herennius_Etruscus",
 			"importance": 51,
+			"born": "227",
+			"died": "251-07-01",
 			"office": "Q842606",
 			"from": "251",
 			"to": "251-06"
@@ -404,6 +484,8 @@
 			"name": "Volusian",
 			"wiki": "Volusianus",
 			"importance": 55,
+			"born": "230",
+			"died": "253-08",
 			"office": "Q842606",
 			"from": "251",
 			"to": "253"
@@ -413,6 +495,8 @@
 			"name": "Aemilian",
 			"wiki": "Aemilianus",
 			"importance": 65,
+			"born": "207",
+			"died": "253-09",
 			"office": "Q842606",
 			"from": "253-08",
 			"to": "253-10"
@@ -422,6 +506,8 @@
 			"name": "Gallienus",
 			"wiki": "Gallienus",
 			"importance": 68,
+			"born": "218",
+			"died": "268",
 			"office": "Q842606",
 			"from": "253-10",
 			"to": "268-09"
@@ -431,6 +517,8 @@
 			"name": "Valerian",
 			"wiki": "Valerian_(emperor)",
 			"importance": 74,
+			"born": "199",
+			"died": "260~d",
 			"office": "Q842606",
 			"from": "253-10",
 			"to": "260"
@@ -440,6 +528,8 @@
 			"name": "Ingenuus",
 			"wiki": "Ingenuus",
 			"importance": 28,
+			"born": "200~m",
+			"died": "260",
 			"office": "Q842606",
 			"from": "258",
 			"to": "260"
@@ -449,6 +539,8 @@
 			"name": "Macrianus Major",
 			"wiki": "Macrianus_Major",
 			"importance": 25,
+			"born": "250~c",
+			"died": "261",
 			"office": "Q842606",
 			"from": "260",
 			"to": "261"
@@ -458,6 +550,8 @@
 			"name": "Saloninus",
 			"wiki": "Saloninus",
 			"importance": 47,
+			"born": "242",
+			"died": "260",
 			"office": "Q842606",
 			"from": "260",
 			"to": "260"
@@ -467,6 +561,8 @@
 			"name": "Claudius Gothicus",
 			"wiki": "Claudius_Gothicus",
 			"importance": 70,
+			"born": "214-05-10",
+			"died": "270",
 			"office": "Q842606",
 			"from": "268-09",
 			"to": "270-01"
@@ -476,6 +572,8 @@
 			"name": "Quintillus",
 			"wiki": "Quintillus",
 			"importance": 64,
+			"born": "212",
+			"died": "270-10",
 			"office": "Q842606",
 			"from": "270-01",
 			"to": "270-10"
@@ -485,6 +583,8 @@
 			"name": "Quintillus",
 			"wiki": "Quintillus",
 			"importance": 64,
+			"born": "212",
+			"died": "270-10",
 			"office": "Q842606",
 			"from": "270-08",
 			"to": "270-10"
@@ -494,6 +594,8 @@
 			"name": "Aurelian",
 			"wiki": "Aurelian",
 			"importance": 86,
+			"born": "214-09-09",
+			"died": "275-10",
 			"office": "Q842606",
 			"from": "270-09",
 			"to": "275-09-25"
@@ -503,6 +605,8 @@
 			"name": "Tacitus",
 			"wiki": "Tacitus_(emperor)",
 			"importance": 64,
+			"born": "200",
+			"died": "276-06",
 			"office": "Q842606",
 			"from": "275-09-25",
 			"to": "276-04"
@@ -512,6 +616,8 @@
 			"name": "Florian",
 			"wiki": "Florianus",
 			"importance": 59,
+			"born": "232-08-19",
+			"died": "276-09-09",
 			"office": "Q842606",
 			"from": "276-06",
 			"to": "276-09"
@@ -521,6 +627,8 @@
 			"name": "Probus",
 			"wiki": "Probus_(emperor)",
 			"importance": 65,
+			"born": "232-08-09",
+			"died": "282",
 			"office": "Q842606",
 			"from": "276-09",
 			"to": "282-09"
@@ -530,6 +638,8 @@
 			"name": "Carus",
 			"wiki": "Carus",
 			"importance": 60,
+			"born": "222",
+			"died": "283",
 			"office": "Q842606",
 			"from": "282-09",
 			"to": "283-07"
@@ -539,6 +649,8 @@
 			"name": "Carinus",
 			"wiki": "Carinus",
 			"importance": 58,
+			"born": "250",
+			"died": "285-07",
 			"office": "Q842606",
 			"from": "283-07",
 			"to": "285"
@@ -548,6 +660,8 @@
 			"name": "Numerian",
 			"wiki": "Numerian",
 			"importance": 55,
+			"born": "254",
+			"died": "284-11",
 			"office": "Q842606",
 			"from": "283-07",
 			"to": "284"
@@ -557,6 +671,8 @@
 			"name": "Diocletian",
 			"wiki": "Diocletian",
 			"importance": 97,
+			"born": "240~d",
+			"died": "316-12-04",
 			"office": "Q842606",
 			"from": "284-11-20",
 			"to": "305-05-02"
@@ -566,6 +682,8 @@
 			"name": "Maximian",
 			"wiki": "Maximian",
 			"importance": 66,
+			"born": "240",
+			"died": "310-07",
 			"office": "Q842606",
 			"from": "286-04-01",
 			"to": "305-05-02"
@@ -575,6 +693,8 @@
 			"name": "Constantius Chlorus",
 			"wiki": "Constantius_Chlorus",
 			"importance": 76,
+			"born": "250",
+			"died": "306-07-26",
 			"office": "Q842606",
 			"from": "305-05-01",
 			"to": "306-07-25"
@@ -584,6 +704,8 @@
 			"name": "Galerius",
 			"wiki": "Galerius",
 			"importance": 65,
+			"born": "258",
+			"died": "311-05-05",
 			"office": "Q842606",
 			"from": "305-05-01",
 			"to": "311-05"
@@ -593,6 +715,8 @@
 			"name": "Severus",
 			"wiki": "Severus_II",
 			"importance": 58,
+			"born": "300~c",
+			"died": "307-09",
 			"office": "Q842606",
 			"from": "306",
 			"to": "307"
@@ -602,6 +726,8 @@
 			"name": "Constantine the Great",
 			"wiki": "Constantine_the_Great",
 			"importance": 161,
+			"born": "272-02-27",
+			"died": "337-05-23",
 			"office": "Q842606",
 			"from": "306-07-25",
 			"to": "337-05-22"
@@ -611,6 +737,8 @@
 			"name": "Maxentius",
 			"wiki": "Maxentius",
 			"importance": 64,
+			"born": "278",
+			"died": "312-10-29",
 			"office": "Q842606",
 			"from": "306-10-28",
 			"to": "312-10-28"
@@ -620,6 +748,8 @@
 			"name": "Licinius",
 			"wiki": "Licinius",
 			"importance": 69,
+			"born": "263",
+			"died": "325",
 			"office": "Q842606",
 			"from": "308-11-11",
 			"to": "324-09-18"
@@ -629,6 +759,8 @@
 			"name": "Maximinus Daza",
 			"wiki": "Maximinus_Daza",
 			"importance": 57,
+			"born": "270-11-20",
+			"died": "313-08",
 			"office": "Q842606",
 			"from": "311-05-01",
 			"to": "313"
@@ -638,6 +770,8 @@
 			"name": "Valerius Valens",
 			"wiki": "Valerius_Valens",
 			"importance": 39,
+			"born": "300~c",
+			"died": "317-03",
 			"office": "Q842606",
 			"from": "316",
 			"to": "317-03-02"
@@ -647,6 +781,8 @@
 			"name": "Martinianus",
 			"wiki": "Martinian_(emperor)",
 			"importance": 42,
+			"born": "250~c",
+			"died": "324",
 			"office": "Q842606",
 			"from": "324-07",
 			"to": "324-09-19"
@@ -656,6 +792,8 @@
 			"name": "Constans",
 			"wiki": "Constans",
 			"importance": 58,
+			"born": "320",
+			"died": "350-01-18",
 			"office": "Q842606",
 			"from": "337-05-22",
 			"to": "350"
@@ -665,6 +803,8 @@
 			"name": "Constantine II",
 			"wiki": "Constantine_II_(emperor)",
 			"importance": 68,
+			"born": "316-02",
+			"died": "340-04",
 			"office": "Q842606",
 			"from": "337-05-22",
 			"to": "340"
@@ -674,6 +814,8 @@
 			"name": "Constantius II",
 			"wiki": "Constantius_II",
 			"importance": 76,
+			"born": "317-08-07",
+			"died": "361-11-03",
 			"office": "Q842606",
 			"from": "337-05-22",
 			"to": "361-11-03"
@@ -683,6 +825,7 @@
 			"name": "Vetranio",
 			"wiki": "Vetranio",
 			"importance": 41,
+			"died": "356",
 			"office": "Q842606",
 			"from": "350-03-01",
 			"to": "350-12-25"
@@ -692,6 +835,8 @@
 			"name": "Julian",
 			"wiki": "Julian_(emperor)",
 			"importance": 94,
+			"born": "331-11-18",
+			"died": "363-06-27",
 			"office": "Q842606",
 			"from": "360-02",
 			"to": "363-06"
@@ -701,6 +846,8 @@
 			"name": "Jovian",
 			"wiki": "Jovian_(emperor)",
 			"importance": 64,
+			"born": "331",
+			"died": "364-02-17",
 			"office": "Q842606",
 			"from": "363-06-26",
 			"to": "364-02-17"
@@ -710,6 +857,8 @@
 			"name": "Valentinian I",
 			"wiki": "Valentinian_I",
 			"importance": 74,
+			"born": "321-07-04",
+			"died": "375-11-18",
 			"office": "Q842606",
 			"from": "364-02-27",
 			"to": "375-11-18"
@@ -719,6 +868,8 @@
 			"name": "Valens",
 			"wiki": "Valens",
 			"importance": 71,
+			"born": "328",
+			"died": "378-08-10",
 			"office": "Q842606",
 			"from": "364-03-28",
 			"to": "378-08-09"
@@ -728,6 +879,8 @@
 			"name": "Gratian",
 			"wiki": "Gratian",
 			"importance": 61,
+			"born": "359-04-19",
+			"died": "383-08-26",
 			"office": "Q842606",
 			"from": "367-08-04",
 			"to": "383-08-25"
@@ -737,6 +890,8 @@
 			"name": "Valentinian II",
 			"wiki": "Valentinian_II",
 			"importance": 56,
+			"born": "371",
+			"died": "392-05-16",
 			"office": "Q842606",
 			"from": "375-11-17",
 			"to": "392-05-15"
@@ -746,6 +901,8 @@
 			"name": "Theodosius I",
 			"wiki": "Theodosius_I",
 			"importance": 95,
+			"born": "347-01-12",
+			"died": "395-01-18",
 			"office": "Q842606",
 			"from": "379-01-20",
 			"to": "395-01-18"
@@ -755,6 +912,8 @@
 			"name": "Flavius Victor",
 			"wiki": "Victor_(emperor)",
 			"importance": 27,
+			"born": "400~c",
+			"died": "388",
 			"office": "Q842606",
 			"from": "384",
 			"to": "388"
@@ -764,6 +923,8 @@
 			"name": "Theodosius II",
 			"wiki": "Theodosius_II",
 			"importance": 75,
+			"born": "401-04-11",
+			"died": "450-07-29",
 			"office": "Q842606",
 			"from": "402-01",
 			"to": "450-07-28"
@@ -773,6 +934,8 @@
 			"name": "Bonosus",
 			"wiki": "Bonosus_(usurper)",
 			"importance": 23,
+			"born": "300~c",
+			"died": "281",
 			"office": "Q842606"
 		},
 		{
@@ -780,12 +943,15 @@
 			"name": "Constans II",
 			"wiki": "Constans_II_(son_of_Constantine_III)",
 			"importance": 29,
+			"born": "400~c",
+			"died": "411",
 			"office": "Q842606"
 		},
 		{
 			"wd": "Q1200638",
 			"name": "Desiderius",
 			"importance": 3,
+			"died": "353",
 			"office": "Q842606"
 		},
 		{
@@ -793,6 +959,8 @@
 			"name": "Firmus",
 			"wiki": "Firmus",
 			"importance": 16,
+			"born": "201~c",
+			"died": "273",
 			"office": "Q842606"
 		},
 		{
@@ -800,6 +968,8 @@
 			"name": "Flavius Severianus",
 			"wiki": "Flavius_Severianus",
 			"importance": 12,
+			"born": "300~c",
+			"died": "313",
 			"office": "Q842606"
 		},
 		{
@@ -807,6 +977,8 @@
 			"name": "Gaius Julius Verus Maximus",
 			"wiki": "Gaius_Julius_Verus_Maximus",
 			"importance": 18,
+			"born": "216",
+			"died": "238-05-10",
 			"office": "Q842606"
 		},
 		{
@@ -814,6 +986,8 @@
 			"name": "Gratian",
 			"wiki": "Gratian_(usurper)",
 			"importance": 17,
+			"born": "400~c",
+			"died": "407",
 			"office": "Q842606"
 		},
 		{
@@ -821,6 +995,7 @@
 			"name": "Jotapianus",
 			"wiki": "Jotapian",
 			"importance": 24,
+			"died": "249",
 			"office": "Q842606"
 		},
 		{
@@ -828,6 +1003,8 @@
 			"name": "Julius Saturninus",
 			"wiki": "Julius_Saturninus",
 			"importance": 22,
+			"born": "300~c",
+			"died": "280",
 			"office": "Q842606"
 		},
 		{
@@ -835,6 +1012,8 @@
 			"name": "Magnus Maximus",
 			"wiki": "Magnus_Maximus",
 			"importance": 50,
+			"born": "335",
+			"died": "388-08-28",
 			"office": "Q842606"
 		},
 		{
@@ -842,6 +1021,8 @@
 			"name": "Marcellus",
 			"wiki": "Marcellus_(usurper)",
 			"importance": 12,
+			"born": "400~c",
+			"died": "366",
 			"office": "Q842606"
 		},
 		{
@@ -849,6 +1030,8 @@
 			"name": "Marcus",
 			"wiki": "Marcus_(son_of_Basiliscus)",
 			"importance": 22,
+			"born": "500~c",
+			"died": "476",
 			"office": "Q842606"
 		},
 		{
@@ -856,6 +1039,8 @@
 			"name": "Marcus",
 			"wiki": "Marcus_(usurper)",
 			"importance": 17,
+			"born": "400~c",
+			"died": "406",
 			"office": "Q842606"
 		},
 		{
@@ -863,6 +1048,8 @@
 			"name": "Maurice",
 			"wiki": "Maurice_(emperor)",
 			"importance": 68,
+			"born": "539",
+			"died": "602-11-30",
 			"office": "Q842606"
 		},
 		{
@@ -870,6 +1057,8 @@
 			"name": "Maximus of Hispania",
 			"wiki": "Maximus_of_Hispania",
 			"importance": 22,
+			"born": "400~c",
+			"died": "422",
 			"office": "Q842606"
 		},
 		{
@@ -877,6 +1066,8 @@
 			"name": "Procopius",
 			"wiki": "Procopius_(usurper)",
 			"importance": 29,
+			"born": "326",
+			"died": "366-05-28",
 			"office": "Q842606"
 		},
 		{
@@ -884,6 +1075,8 @@
 			"name": "Regalianus",
 			"wiki": "Regalian",
 			"importance": 31,
+			"born": "250~c",
+			"died": "260",
 			"office": "Q842606"
 		},
 		{
@@ -891,6 +1084,8 @@
 			"name": "Sabinian",
 			"wiki": "Sabinian_(proconsul)",
 			"importance": 24,
+			"born": "200~m",
+			"died": "240~d",
 			"office": "Q842606"
 		},
 		{
@@ -898,6 +1093,8 @@
 			"name": "Sabinus Iulianus",
 			"wiki": "Julian_of_Pannonia",
 			"importance": 18,
+			"born": "300~c",
+			"died": "285",
 			"office": "Q842606"
 		},
 		{
@@ -905,6 +1102,8 @@
 			"name": "Sebastianus",
 			"wiki": "Sebastianus",
 			"importance": 18,
+			"born": "400~c",
+			"died": "413",
 			"office": "Q842606"
 		},
 		{
@@ -912,6 +1111,8 @@
 			"name": "Septimius",
 			"wiki": "Septimius_(usurper)",
 			"importance": 16,
+			"born": "250~c",
+			"died": "271",
 			"office": "Q842606"
 		},
 		{
@@ -919,6 +1120,8 @@
 			"name": "Silvanus",
 			"wiki": "Silvanus_(magister_peditum)",
 			"importance": 22,
+			"born": "400~c",
+			"died": "355-09-08",
 			"office": "Q842606"
 		},
 		{
@@ -926,6 +1129,7 @@
 			"name": "Sponsianus",
 			"wiki": "Sponsianus",
 			"importance": 24,
+			"born": "200~c",
 			"office": "Q842606"
 		},
 		{
@@ -933,6 +1137,8 @@
 			"name": "Uranius",
 			"wiki": "Uranius",
 			"importance": 21,
+			"born": "200~m",
+			"died": "254",
 			"office": "Q842606"
 		},
 		{
@@ -940,6 +1146,8 @@
 			"name": "Valerian II",
 			"wiki": "Valerian_II",
 			"importance": 24,
+			"born": "250",
+			"died": "257",
 			"office": "Q842606"
 		},
 		{
@@ -947,6 +1155,8 @@
 			"name": "Victorinus Junior",
 			"wiki": "Victorinus_Junior",
 			"importance": 10,
+			"born": "300~c",
+			"died": "271",
 			"office": "Q842606"
 		}
 	]

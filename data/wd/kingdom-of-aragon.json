@@ -74,6 +74,8 @@
 			"name": "Ramiro I of Aragon",
 			"wiki": "Ramiro_I_of_Aragon",
 			"importance": 37,
+			"born": "1008",
+			"died": "1063-05-14",
 			"office": "Q24349189",
 			"from": "1035-10-24",
 			"to": "1063-05-14"
@@ -83,6 +85,8 @@
 			"name": "Sancho Ramírez",
 			"wiki": "Sancho_Ramírez",
 			"importance": 40,
+			"born": "1045",
+			"died": "1094-06-10",
 			"office": "Q24349189",
 			"from": "1063",
 			"to": "1094"
@@ -92,6 +96,8 @@
 			"name": "Peter I of Aragon and Pamplona",
 			"wiki": "Peter_I_of_Aragon_and_Pamplona",
 			"importance": 38,
+			"born": "1068",
+			"died": "1104",
 			"office": "Q24349189",
 			"from": "1094",
 			"to": "1104"
@@ -101,6 +107,8 @@
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
 			"importance": 44,
+			"born": "1073",
+			"died": "1134-09-14",
 			"office": "Q24349189",
 			"from": "1104",
 			"to": "1134"
@@ -110,6 +118,8 @@
 			"name": "Ramiro II of Aragon",
 			"wiki": "Ramiro_II_of_Aragon",
 			"importance": 39,
+			"born": "1080",
+			"died": "1157-08-23",
 			"office": "Q24349189",
 			"from": "1134-10-06",
 			"to": "1137-11-20"
@@ -119,6 +129,8 @@
 			"name": "Petronilla of Aragon",
 			"wiki": "Petronilla_of_Aragon",
 			"importance": 39,
+			"born": "1136-07-06",
+			"died": "1174-10-22",
 			"office": "Q24349189",
 			"from": "1137-11-20",
 			"to": "1164-07-25"
@@ -128,6 +140,8 @@
 			"name": "Alfonso II of Aragon",
 			"wiki": "Alfonso_II_of_Aragon",
 			"importance": 46,
+			"born": "1157-04-01",
+			"died": "1196-05-02",
 			"office": "Q58631963",
 			"from": "1164-11-18",
 			"to": "1196-05-02"
@@ -137,6 +151,8 @@
 			"name": "Alfonso II of Aragon",
 			"wiki": "Alfonso_II_of_Aragon",
 			"importance": 46,
+			"born": "1157-04-01",
+			"died": "1196-05-02",
 			"office": "Q24349189",
 			"from": "1164-11-18",
 			"to": "1196-05-02"
@@ -146,6 +162,8 @@
 			"name": "Peter II of Aragon",
 			"wiki": "Peter_II_of_Aragon",
 			"importance": 41,
+			"born": "1177",
+			"died": "1213-09-19",
 			"office": "Q58631963",
 			"from": "1196",
 			"to": "1213"
@@ -155,6 +173,8 @@
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
 			"importance": 56,
+			"born": "1208-02-09",
+			"died": "1276-08-03",
 			"office": "Q58631963",
 			"from": "1213",
 			"to": "1276-08-03"
@@ -164,6 +184,8 @@
 			"name": "Alfonso III of Aragon",
 			"wiki": "Alfonso_III_of_Aragon",
 			"importance": 40,
+			"born": "1265-11-04",
+			"died": "1291-06-18",
 			"office": "Q58631963",
 			"from": "1285",
 			"to": "1291"
@@ -173,6 +195,8 @@
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
 			"importance": 46,
+			"born": "1267-08-17",
+			"died": "1327-11-10",
 			"office": "Q58631963",
 			"from": "1291",
 			"to": "1327-11-10"
@@ -182,6 +206,8 @@
 			"name": "Alfonso IV of Aragon",
 			"wiki": "Alfonso_IV_of_Aragon",
 			"importance": 36,
+			"born": "1299-01",
+			"died": "1336-01-24",
 			"office": "Q58631963",
 			"from": "1327-11-18",
 			"to": "1336-02-01"
@@ -191,6 +217,8 @@
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
 			"importance": 40,
+			"born": "1319-09-13",
+			"died": "1387-01-06",
 			"office": "Q58631963",
 			"from": "1336-02-09",
 			"to": "1387-01-13"
@@ -200,6 +228,8 @@
 			"name": "John I of Aragon",
 			"wiki": "John_I_of_Aragon",
 			"importance": 37,
+			"born": "1351-01-04",
+			"died": "1396-05-27",
 			"office": "Q58631963",
 			"from": "1387-01-13",
 			"to": "1396-05-27"
@@ -209,6 +239,8 @@
 			"name": "Martin of Aragon",
 			"wiki": "Martin_of_Aragon",
 			"importance": 41,
+			"born": "1356",
+			"died": "1410-05-31",
 			"office": "Q58631963",
 			"from": "1396-05-27",
 			"to": "1410-06-09"
@@ -218,6 +250,8 @@
 			"name": "Ferdinand I of Aragon",
 			"wiki": "Ferdinand_I_of_Aragon",
 			"importance": 44,
+			"born": "1380-11-02",
+			"died": "1416-04-11",
 			"office": "Q58631963",
 			"from": "1412-07-07",
 			"to": "1416-04-11"
@@ -227,6 +261,8 @@
 			"name": "Alfonso V of Aragon",
 			"wiki": "Alfonso_V_of_Aragon",
 			"importance": 54,
+			"born": "1396-03-03",
+			"died": "1458-07-06",
 			"office": "Q58631963",
 			"from": "1416-04-11",
 			"to": "1458-07-06"
@@ -236,6 +272,8 @@
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
 			"importance": 46,
+			"born": "1398-07-07",
+			"died": "1479-01-29",
 			"office": "Q58631963",
 			"from": "1458-07-06",
 			"to": "1479-01-29"
@@ -245,6 +283,8 @@
 			"name": "Ferdinand II of Aragon",
 			"wiki": "Ferdinand_II_of_Aragon",
 			"importance": 90,
+			"born": "1452-03-19",
+			"died": "1516-02-02",
 			"office": "Q58631963",
 			"from": "1479-01-29",
 			"to": "1516-02-02"
@@ -254,6 +294,8 @@
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
 			"importance": 128,
+			"born": "1500-03-05",
+			"died": "1558-10-01",
 			"office": "Q58631963",
 			"from": "1516-02-12",
 			"to": "1556-01-26"
@@ -263,6 +305,8 @@
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
 			"importance": 111,
+			"born": "1527-05-31",
+			"died": "1598-09-13",
 			"office": "Q58631963",
 			"from": "1556-01-26",
 			"to": "1598-09-13"
@@ -272,6 +316,8 @@
 			"name": "Philip III of Spain",
 			"wiki": "Philip_III_of_Spain",
 			"importance": 80,
+			"born": "1578-04-24",
+			"died": "1621-03-31",
 			"office": "Q58631963",
 			"from": "1598-09-13",
 			"to": "1621-03-31"
@@ -281,6 +327,8 @@
 			"name": "Philip IV of Spain",
 			"wiki": "Philip_IV_of_Spain",
 			"importance": 83,
+			"born": "1605-04-08",
+			"died": "1665-09-17",
 			"office": "Q58631963",
 			"from": "1621-03-31",
 			"to": "1665-09-17"
@@ -290,6 +338,8 @@
 			"name": "Charles II of Spain",
 			"wiki": "Charles_II_of_Spain",
 			"importance": 83,
+			"born": "1661-11-06",
+			"died": "1700-11-01",
 			"office": "Q58631963",
 			"from": "1665-09-17",
 			"to": "1700-11-01"
@@ -299,6 +349,8 @@
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
 			"importance": 79,
+			"born": "1683-12-19",
+			"died": "1746-07-09",
 			"office": "Q58631963",
 			"from": "1700-11-16",
 			"to": "1706-06-29"
@@ -308,6 +360,8 @@
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
 			"importance": 80,
+			"born": "1685-10-01",
+			"died": "1740-10-20",
 			"office": "Q58631963",
 			"from": "1706-06-29",
 			"to": "1714-09-07"

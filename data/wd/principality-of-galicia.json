@@ -33,6 +33,8 @@
 			"name": "Andrew of Hungary",
 			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
 			"importance": 12,
+			"born": "1210",
+			"died": "1234-01",
 			"office": "Q100709407",
 			"from": "1226",
 			"to": "1229"
@@ -42,6 +44,8 @@
 			"name": "Coloman of Galicia-Lodomeria",
 			"wiki": "Coloman_of_Galicia",
 			"importance": 18,
+			"born": "1208",
+			"died": "1241-06",
 			"office": "Q100709407"
 		}
 	]

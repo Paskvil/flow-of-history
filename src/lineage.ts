@@ -1,23 +1,25 @@
-// a polity's lineage: the chain of predecessors and successors it belongs to (Francia -> West Francia -> Kingdom of France -> ...)
+// a polity's lineage: all its ancestors (predecessors of predecessors ...) and all its descendants
 
-import { endOf, type Polity } from "./data";
-
-const OVERLAP = 50; // years a predecessor may outlive its successor's start and still count
-const NEAR = 10; // gaps below this count as equal, so importance decides (UK over the Irish Free State after 1922)
-const dist = (gap: number) => Math.max(Math.abs(gap), NEAR);
+import type { Polity } from "./data";
 
 /**
- * follows the succession links both ways, one polity per step: the closest in time (within NEAR years), then the most important.
- * a chain, not the whole connected graph - Francia's other successors (East Francia -> Holy Roman Empire) stay out
+ * ancestors are followed only backwards and descendants only forwards - never sideways into siblings, or
+ * Kingdom of France -> Francia -> East Francia -> Holy Roman Empire -> ... would pull in a web of 83 polities
  */
 export function lineage(p: Polity, all: Polity[], byId: Map<string, Polity>): Polity[] {
 	const successors = new Map<string, Polity[]>();
 	for (const q of all) for (const a of q.after ?? []) (successors.get(a) ?? successors.set(a, []).get(a)!).push(q);
-	const chain = [p];
-	const best = (cands: Polity[], gap: (q: Polity) => number) =>
-		cands.filter((q) => !chain.includes(q) && gap(q) >= -OVERLAP).sort((a, b) => dist(gap(a)) - dist(gap(b)) || b.imp - a.imp)[0];
-
-	for (let cur = p, prev; (prev = best((cur.after ?? []).map((id) => byId.get(id)!).filter(Boolean), (q) => cur.f - endOf(q))); cur = prev) chain.unshift(prev);
-	for (let cur = p, next; (next = best(successors.get(cur.id) ?? [], (q) => q.f - endOf(cur))); cur = next) chain.push(next);
-	return chain;
+	const tree = new Set([p]);
+	const walk = (from: Polity, next: (q: Polity) => Polity[]) => {
+		const stack = [from];
+		while (stack.length)
+			for (const n of next(stack.pop()!))
+				if (!tree.has(n)) {
+					tree.add(n);
+					stack.push(n);
+				}
+	};
+	walk(p, (q) => (q.after ?? []).map((id) => byId.get(id)!).filter(Boolean));
+	walk(p, (q) => successors.get(q.id) ?? []);
+	return [...tree];
 }

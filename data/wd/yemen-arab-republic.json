@@ -33,6 +33,8 @@
 			"name": "Abdullah as-Sallal",
 			"wiki": "Abdullah_al-Sallal",
 			"importance": 20,
+			"born": "1917-01-09",
+			"died": "1994-03-05",
 			"office": "Q865728",
 			"from": "1962-09-27",
 			"to": "1967-11-05"
@@ -42,6 +44,8 @@
 			"name": "Abd ar-Rahman al-Iryani",
 			"wiki": "Abdul_Rahman_al-Eryani",
 			"importance": 16,
+			"born": "1910-06-10",
+			"died": "1998-03-14",
 			"office": "Q865728",
 			"from": "1967-11-05",
 			"to": "1974-06-13"
@@ -51,6 +55,8 @@
 			"name": "Ibrahim al-Hamdi",
 			"wiki": "Ibrahim_al-Hamdi",
 			"importance": 21,
+			"born": "1943-09-30",
+			"died": "1977-10-11",
 			"office": "Q865728",
 			"from": "1974-06-13",
 			"to": "1977-10-11"
@@ -60,6 +66,8 @@
 			"name": "Ahmed Hussein al-Ghashmi",
 			"wiki": "Ahmad_al-Ghashmi",
 			"importance": 17,
+			"born": "1941-08-21",
+			"died": "1978-06-24",
 			"office": "Q865728",
 			"from": "1977-10-11",
 			"to": "1978-06-24"
@@ -69,6 +77,8 @@
 			"name": "Abdul Karim Abdullah al-Arashi",
 			"wiki": "Abdul_Karim_Abdullah_al-Arashi",
 			"importance": 12,
+			"born": "1934-12-01",
+			"died": "2006-06-10",
 			"office": "Q865728",
 			"from": "1978-06-24",
 			"to": "1978-07-18"
@@ -78,6 +88,8 @@
 			"name": "Ali Abdullah Saleh",
 			"wiki": "Ali_Abdullah_Saleh",
 			"importance": 86,
+			"born": "1947-03-21",
+			"died": "2017-12-04",
 			"office": "Q865728",
 			"from": "1978-07-18",
 			"to": "1990-05-22"

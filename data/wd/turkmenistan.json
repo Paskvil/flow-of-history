@@ -29,6 +29,8 @@
 			"name": "Saparmurat Niyazov",
 			"wiki": "Saparmurat_Niyazov",
 			"importance": 90,
+			"born": "1940-02-19",
+			"died": "2006-12-21",
 			"office": "Q1155759",
 			"from": "1990-10-27",
 			"to": "2006-12-21"
@@ -38,6 +40,7 @@
 			"name": "Gurbanguly Berdimuhamedow",
 			"wiki": "Gurbanguly_Berdimuhamedow",
 			"importance": 90,
+			"born": "1957-06-29",
 			"office": "Q1155759",
 			"from": "2006-12-21",
 			"to": "2007-02-14"
@@ -47,6 +50,7 @@
 			"name": "Gurbanguly Berdimuhamedow",
 			"wiki": "Gurbanguly_Berdimuhamedow",
 			"importance": 90,
+			"born": "1957-06-29",
 			"office": "Q1155759",
 			"from": "2007-02-14",
 			"to": "2022-03-19"
@@ -56,6 +60,7 @@
 			"name": "Serdar Berdimuhamedow",
 			"wiki": "Serdar_Berdimuhamedow",
 			"importance": 61,
+			"born": "1981-09-22",
 			"office": "Q1155759",
 			"from": "2022-03-19"
 		}

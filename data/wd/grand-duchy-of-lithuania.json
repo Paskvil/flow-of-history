@@ -29,6 +29,8 @@
 			"name": "Mindaugas",
 			"wiki": "Mindaugas",
 			"importance": 51,
+			"born": "1203",
+			"died": "1263-09-12",
 			"office": "Q2639920",
 			"from": "1236",
 			"to": "1253"
@@ -38,6 +40,8 @@
 			"name": "Treniota",
 			"wiki": "Treniota",
 			"importance": 30,
+			"born": "1210",
+			"died": "1264",
 			"office": "Q2639920",
 			"from": "1263",
 			"to": "1264"
@@ -47,6 +51,8 @@
 			"name": "Wojsiełk",
 			"wiki": "Vaišvilkas",
 			"importance": 28,
+			"born": "1223",
+			"died": "1268-12-23",
 			"office": "Q2639920",
 			"from": "1264",
 			"to": "1267"
@@ -56,6 +62,8 @@
 			"name": "Shvarn",
 			"wiki": "Shvarn",
 			"importance": 29,
+			"born": "1230",
+			"died": "1269",
 			"office": "Q2639920",
 			"from": "1267",
 			"to": "1269"
@@ -65,6 +73,8 @@
 			"name": "Traidenis",
 			"wiki": "Traidenis",
 			"importance": 24,
+			"born": "1300~c",
+			"died": "1282",
 			"office": "Q2639920",
 			"from": "1269",
 			"to": "1282"
@@ -74,6 +84,8 @@
 			"name": "Butigeidis",
 			"wiki": "Butigeidis",
 			"importance": 19,
+			"born": "1240",
+			"died": "1292",
 			"office": "Q2639920",
 			"from": "1282",
 			"to": "1292"
@@ -83,6 +95,8 @@
 			"name": "Butvydas",
 			"wiki": "Butvydas",
 			"importance": 20,
+			"born": "1261",
+			"died": "1296",
 			"office": "Q2639920",
 			"from": "1292",
 			"to": "1296"
@@ -92,6 +106,8 @@
 			"name": "Vytenis",
 			"wiki": "Vytenis",
 			"importance": 25,
+			"born": "1276",
+			"died": "1316",
 			"office": "Q2639920",
 			"from": "1295",
 			"to": "1316"
@@ -101,6 +117,7 @@
 			"name": "Jaunutis",
 			"wiki": "Jaunutis",
 			"importance": 26,
+			"born": "1300",
 			"office": "Q2639920",
 			"from": "1341",
 			"to": "1345"
@@ -110,6 +127,8 @@
 			"name": "Algirdas",
 			"wiki": "Algirdas",
 			"importance": 42,
+			"born": "1296",
+			"died": "1377-05-24",
 			"office": "Q2639920",
 			"from": "1345",
 			"to": "1377"
@@ -119,6 +138,8 @@
 			"name": "Kęstutis",
 			"wiki": "Kęstutis",
 			"importance": 34,
+			"born": "1297",
+			"died": "1382-08-23",
 			"office": "Q2639920",
 			"from": "1381",
 			"to": "1382"
@@ -128,6 +149,8 @@
 			"name": "Vytautas",
 			"wiki": "Vytautas_the_Great",
 			"importance": 57,
+			"born": "1350",
+			"died": "1430-11-05",
 			"office": "Q2639920",
 			"from": "1392-08-12",
 			"to": "1430-11-05"
@@ -137,6 +160,8 @@
 			"name": "Švitrigaila / Svidrigiello",
 			"wiki": "Švitrigaila",
 			"importance": 26,
+			"born": "1356",
+			"died": "1452-02-19",
 			"office": "Q2639920",
 			"from": "1430",
 			"to": "1432"
@@ -146,6 +171,8 @@
 			"name": "Sigismund Kęstutaitis",
 			"wiki": "Sigismund_Kęstutaitis",
 			"importance": 25,
+			"born": "1365",
+			"died": "1440-03-29",
 			"office": "Q2639920",
 			"from": "1432",
 			"to": "1440"
@@ -155,6 +182,8 @@
 			"name": "Casimir IV Jagiellon",
 			"wiki": "Casimir_IV_Jagiellon",
 			"importance": 51,
+			"born": "1427-11-30",
+			"died": "1492-06-07",
 			"office": "Q2639920",
 			"from": "1440",
 			"to": "1492-06-16"
@@ -164,6 +193,8 @@
 			"name": "Augustus III of Poland",
 			"wiki": "Augustus_III_of_Poland",
 			"importance": 55,
+			"born": "1696-10-17",
+			"died": "1763-10-05",
 			"office": "Q2639920",
 			"from": "1734-06-30",
 			"to": "1763-10-05"
@@ -173,6 +204,8 @@
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
 			"importance": 71,
+			"born": "1566-06-20",
+			"died": "1632-04-29",
 			"office": "Q2639920"
 		}
 	]

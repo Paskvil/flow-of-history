@@ -86,6 +86,8 @@
 			"wd": "Q16549537",
 			"name": "Giovanni di Causetta Giannini",
 			"importance": 1,
+			"born": "1250~c",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1302-04-09",
 			"to": "1302-10-09"
@@ -94,6 +96,8 @@
 			"wd": "Q16164347",
 			"name": "Arimino Baracone",
 			"importance": 1,
+			"born": "1250~c",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1303-04-09",
 			"to": "1303-10-09"
@@ -102,6 +106,8 @@
 			"wd": "Q16601170",
 			"name": "Simone da Sterpeto",
 			"importance": 1,
+			"born": "1250~c",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1303-04-09",
 			"to": "1303-10-09"
@@ -110,6 +116,7 @@
 			"wd": "Q16613314",
 			"name": "Venturuccio di Giannuccio",
 			"importance": 1,
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1321-04-09",
 			"to": "1321-10-09"
@@ -118,6 +125,8 @@
 			"wd": "Q16549537",
 			"name": "Giovanni di Causetta Giannini",
 			"importance": 1,
+			"born": "1250~c",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1323-04-09",
 			"to": "1323-10-09"
@@ -134,6 +143,7 @@
 			"wd": "Q16579618",
 			"name": "Mule Acatolli di Piandavello",
 			"importance": 1,
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1325",
 			"to": "1320~d"
@@ -142,6 +152,7 @@
 			"wd": "Q16600553",
 			"name": "Ser Bonanni Notaio",
 			"importance": 1,
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1325",
 			"to": "1320~d"
@@ -157,6 +168,7 @@
 			"wd": "Q16165360",
 			"name": "Muzolo da Bauti",
 			"importance": 1,
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1336",
 			"to": "1330~d"
@@ -165,6 +177,7 @@
 			"wd": "Q16613317",
 			"name": "Venturuzzo di Franceschino",
 			"importance": 1,
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1336",
 			"to": "1330~d"
@@ -260,6 +273,7 @@
 		{
 			"wd": "Q98104749",
 			"name": "Cecco di Chillo",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1343",
 			"to": "1340~d"
@@ -267,6 +281,7 @@
 		{
 			"wd": "Q98104986",
 			"name": "Franzolino di Chillo",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1343",
 			"to": "1400~c"
@@ -274,6 +289,7 @@
 		{
 			"wd": "Q98104881",
 			"name": "Foschino Calcigni",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1347"
 		},
@@ -330,6 +346,7 @@
 		{
 			"wd": "Q98104881",
 			"name": "Foschino Calcigni",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1357-04-09",
 			"to": "1357-10-09"
@@ -380,6 +397,7 @@
 		{
 			"wd": "Q98104881",
 			"name": "Foschino Calcigni",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1360-10-09",
 			"to": "1361-04-09"
@@ -423,6 +441,7 @@
 		{
 			"wd": "Q98104749",
 			"name": "Cecco di Chillo",
+			"died": "1400~c",
 			"office": "Q258045",
 			"from": "1364-04-09",
 			"to": "1364-10-09"
@@ -3795,6 +3814,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1492-10-10",
 			"to": "1493-04-10"
@@ -3803,6 +3823,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1492-10-10",
 			"to": "1493-04-10"
@@ -3922,6 +3943,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1496-10-10",
 			"to": "1497-04-10"
@@ -3937,6 +3959,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1496-10",
 			"to": "1497-04"
@@ -4020,6 +4043,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1499-10-10",
 			"to": "1500-04-10"
@@ -4035,6 +4059,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1499-10",
 			"to": "1500-04"
@@ -4171,6 +4196,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1503-10-11",
 			"to": "1504-04-11"
@@ -4187,6 +4213,7 @@
 			"wd": "Q3642149",
 			"name": "Bonifazio di Andrea",
 			"importance": 3,
+			"died": "1510",
 			"office": "Q258045",
 			"from": "1503-10",
 			"to": "1504-04"
@@ -6235,6 +6262,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1567-10-11",
 			"to": "1568-04-11"
@@ -6465,6 +6494,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1575-04-11",
 			"to": "1575-10-11"
@@ -6681,6 +6712,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1581-10-11",
 			"to": "1582-04-11"
@@ -6800,6 +6833,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1585-10-01",
 			"to": "1586-04-01"
@@ -6910,6 +6945,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1589-04-01",
 			"to": "1589-10-01"
@@ -7044,6 +7081,8 @@
 			"wd": "Q98105163",
 			"name": "Giuliano Corbelli",
 			"importance": 1,
+			"born": "1515",
+			"died": "1602",
 			"office": "Q258045",
 			"from": "1593-04-01",
 			"to": "1593-10-01"
@@ -8360,6 +8399,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1634-10-01",
 			"to": "1635-04-01"
@@ -8446,6 +8487,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1637-10-01",
 			"to": "1638-04-01"
@@ -8502,6 +8544,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1639-04-01",
 			"to": "1639-10-01"
@@ -8598,6 +8642,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1642-04-01",
 			"to": "1642-10-01"
@@ -8724,6 +8769,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1646-04-01",
 			"to": "1646-10-01"
@@ -8788,6 +8835,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1648-04-01",
 			"to": "1648-10-01"
@@ -8883,6 +8931,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1651-04-01",
 			"to": "1651-10-01"
@@ -8939,6 +8989,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1653-04-01",
 			"to": "1653-10-01"
@@ -9043,6 +9094,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1656-04-01",
 			"to": "1656-10-01"
@@ -9059,6 +9112,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1656-10-01",
 			"to": "1657-04-01"
@@ -9162,6 +9216,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1660-04-01",
 			"to": "1660-10-01"
@@ -9170,6 +9225,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1660-04-01",
 			"to": "1660-10-01"
@@ -9297,6 +9354,8 @@
 			"wd": "Q28668588",
 			"name": "Vincenzo Lorenzoni",
 			"importance": 4,
+			"born": "1583-11-11",
+			"died": "1664-10-27",
 			"office": "Q258045",
 			"from": "1664-04-01",
 			"to": "1664-10-01"
@@ -9313,6 +9372,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1664-10-01",
 			"to": "1665-04-01"
@@ -9535,6 +9595,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1671-10-01",
 			"to": "1672-04-01"
@@ -9638,6 +9699,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1675-04-01",
 			"to": "1675-10-01"
@@ -9836,6 +9898,7 @@
 			"wd": "Q70381275",
 			"name": "Giovanni Serafini",
 			"importance": 2,
+			"born": "1600~c",
 			"office": "Q258045",
 			"from": "1681-04-01",
 			"to": "1681-10-01"
@@ -10152,6 +10215,8 @@
 			"wd": "Q11687263",
 			"name": "Baldassarre Tini",
 			"importance": 2,
+			"born": "1650~c",
+			"died": "1719",
 			"office": "Q258045",
 			"from": "1691-04-01",
 			"to": "1691-10-01"
@@ -10430,6 +10495,8 @@
 			"wd": "Q11687263",
 			"name": "Baldassarre Tini",
 			"importance": 2,
+			"born": "1650~c",
+			"died": "1719",
 			"office": "Q258045",
 			"from": "1700-04-01",
 			"to": "1700-10-01"
@@ -10541,6 +10608,8 @@
 			"wd": "Q11687263",
 			"name": "Baldassarre Tini",
 			"importance": 2,
+			"born": "1650~c",
+			"died": "1719",
 			"office": "Q258045",
 			"from": "1703-10-01",
 			"to": "1704-04-01"
@@ -10694,6 +10763,8 @@
 			"wd": "Q11687263",
 			"name": "Baldassarre Tini",
 			"importance": 2,
+			"born": "1650~c",
+			"died": "1719",
 			"office": "Q258045",
 			"from": "1708-10-01",
 			"to": "1709-04-01"
@@ -11006,6 +11077,8 @@
 			"wd": "Q11687263",
 			"name": "Baldassarre Tini",
 			"importance": 2,
+			"born": "1650~c",
+			"died": "1719",
 			"office": "Q258045",
 			"from": "1719-04-01",
 			"to": "1719-10-01"
@@ -11667,6 +11740,8 @@
 		{
 			"wd": "Q35620099",
 			"name": "Girolamo Gozi",
+			"born": "1702-09-05",
+			"died": "1781-03-02",
 			"office": "Q258045",
 			"from": "1742-04-01",
 			"to": "1742-10-01"
@@ -11758,6 +11833,8 @@
 		{
 			"wd": "Q35620099",
 			"name": "Girolamo Gozi",
+			"born": "1702-09-05",
+			"died": "1781-03-02",
 			"office": "Q258045",
 			"from": "1745-10-01",
 			"to": "1746-04-01"
@@ -11999,6 +12076,8 @@
 		{
 			"wd": "Q35620099",
 			"name": "Girolamo Gozi",
+			"born": "1702-09-05",
+			"died": "1781-03-02",
 			"office": "Q258045",
 			"from": "1754-04-01",
 			"to": "1754-10-01"
@@ -12264,6 +12343,8 @@
 		{
 			"wd": "Q35620099",
 			"name": "Girolamo Gozi",
+			"born": "1702-09-05",
+			"died": "1781-03-02",
 			"office": "Q258045",
 			"from": "1763-10-01",
 			"to": "1764-04-01"
@@ -14370,6 +14451,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045",
 			"from": "1838-10-01",
 			"to": "1839-04-01"
@@ -14470,6 +14553,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045",
 			"from": "1842-04-01",
 			"to": "1842-10-01"
@@ -14573,6 +14658,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045",
 			"from": "1845-10-01",
 			"to": "1846-04-01"
@@ -14673,6 +14760,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045",
 			"from": "1849-04-01",
 			"to": "1849-10-01"
@@ -14787,6 +14876,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045",
 			"from": "1853-04-01",
 			"to": "1853-10-01"
@@ -14903,6 +14994,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1857-04-01",
 			"to": "1857-10-01"
@@ -15033,6 +15125,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1861-10-01",
 			"to": "1862-04-01"
@@ -15179,6 +15272,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1866-10-01",
 			"to": "1867-04-01"
@@ -15295,6 +15389,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1870-10-01",
 			"to": "1871-04-01"
@@ -15390,6 +15485,8 @@
 			"name": "Marino Fattori",
 			"wiki": "Marino_Fattori",
 			"importance": 5,
+			"born": "1832-03-25",
+			"died": "1896-04-27",
 			"office": "Q258045",
 			"from": "1873-10-01",
 			"to": "1874-04-01"
@@ -15413,6 +15510,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1874-10-01",
 			"to": "1875-04-01"
@@ -15516,6 +15614,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1878-04-01",
 			"to": "1878-10-01"
@@ -15619,6 +15718,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1881-10-01",
 			"to": "1882-04-01"
@@ -15643,6 +15743,8 @@
 			"name": "Marino Fattori",
 			"wiki": "Marino_Fattori",
 			"importance": 5,
+			"born": "1832-03-25",
+			"died": "1896-04-27",
 			"office": "Q258045",
 			"from": "1882-04-01",
 			"to": "1882-10-01"
@@ -15736,6 +15838,8 @@
 		{
 			"wd": "Q98104632",
 			"name": "Antonio Michetti",
+			"born": "1829-11-04",
+			"died": "1909-07-18",
 			"office": "Q258045",
 			"from": "1885-10-01",
 			"to": "1886-04-01"
@@ -15753,6 +15857,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1886-04-01",
 			"to": "1886-10-01"
@@ -15784,6 +15889,8 @@
 			"name": "Marino Fattori",
 			"wiki": "Marino_Fattori",
 			"importance": 5,
+			"born": "1832-03-25",
+			"died": "1896-04-27",
 			"office": "Q258045",
 			"from": "1887-04-01",
 			"to": "1887-10-01"
@@ -15858,6 +15965,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1889-10-01",
 			"to": "1890-04-01"
@@ -15917,6 +16025,8 @@
 		{
 			"wd": "Q98104632",
 			"name": "Antonio Michetti",
+			"born": "1829-11-04",
+			"died": "1909-07-18",
 			"office": "Q258045",
 			"from": "1891-10-01",
 			"to": "1892-04-01"
@@ -15979,6 +16089,8 @@
 			"name": "Marino Fattori",
 			"wiki": "Marino_Fattori",
 			"importance": 5,
+			"born": "1832-03-25",
+			"died": "1896-04-27",
 			"office": "Q258045",
 			"from": "1893-10-01",
 			"to": "1894-04-01"
@@ -16034,6 +16146,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1895-04-01",
 			"to": "1895-10-01"
@@ -16049,6 +16162,7 @@
 			"wd": "Q16613572",
 			"name": "Vincenzo Mularoni",
 			"importance": 2,
+			"born": "1900~c",
 			"office": "Q258045",
 			"from": "1895-10-01",
 			"to": "1896-04-01"
@@ -16188,6 +16302,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1900-04-01",
 			"to": "1900-10-01"
@@ -16315,6 +16430,7 @@
 			"wd": "Q16613572",
 			"name": "Vincenzo Mularoni",
 			"importance": 2,
+			"born": "1900~c",
 			"office": "Q258045",
 			"from": "1904-04-01",
 			"to": "1904-10-01"
@@ -16523,6 +16639,7 @@
 			"name": "Luigi Lonfernini",
 			"wiki": "Luigi_Lonfernini",
 			"importance": 6,
+			"born": "1938-08-31",
 			"office": "Q258045",
 			"from": "1910-10-01",
 			"to": "1911-04-01"
@@ -16628,6 +16745,7 @@
 			"name": "Domenico Fattori",
 			"wiki": "Domenico_Fattori",
 			"importance": 7,
+			"died": "1914",
 			"office": "Q258045",
 			"from": "1914-04-01",
 			"to": "1914-10-01"
@@ -16685,6 +16803,7 @@
 			"name": "Luigi Lonfernini",
 			"wiki": "Luigi_Lonfernini",
 			"importance": 6,
+			"born": "1938-08-31",
 			"office": "Q258045",
 			"from": "1915-10-01",
 			"to": "1916-04-01"
@@ -16925,6 +17044,8 @@
 			"name": "Giuliano Gozi",
 			"wiki": "Giuliano_Gozi",
 			"importance": 14,
+			"born": "1894-08-07",
+			"died": "1955-01-18",
 			"office": "Q258045",
 			"from": "1923-04-01",
 			"to": "1923-10-01"
@@ -17022,6 +17143,8 @@
 			"name": "Giuliano Gozi",
 			"wiki": "Giuliano_Gozi",
 			"importance": 14,
+			"born": "1894-08-07",
+			"died": "1955-01-18",
 			"office": "Q258045",
 			"from": "1926-10-01",
 			"to": "1927-04-01"
@@ -17126,6 +17249,8 @@
 			"wd": "Q98104851",
 			"name": "Ezio Balducci",
 			"importance": 2,
+			"born": "1904-08-23",
+			"died": "1957-01-30",
 			"office": "Q258045",
 			"from": "1929-10-01",
 			"to": "1930-04-01"
@@ -17198,6 +17323,8 @@
 			"name": "Giuliano Gozi",
 			"wiki": "Giuliano_Gozi",
 			"importance": 14,
+			"born": "1894-08-07",
+			"died": "1955-01-18",
 			"office": "Q258045",
 			"from": "1932-04-01",
 			"to": "1932-10-01"
@@ -17358,6 +17485,8 @@
 			"name": "Giuliano Gozi",
 			"wiki": "Giuliano_Gozi",
 			"importance": 14,
+			"born": "1894-08-07",
+			"died": "1955-01-18",
 			"office": "Q258045",
 			"from": "1937-04-01",
 			"to": "1937-10-01"
@@ -17501,6 +17630,8 @@
 			"name": "Giuliano Gozi",
 			"wiki": "Giuliano_Gozi",
 			"importance": 14,
+			"born": "1894-08-07",
+			"died": "1955-01-18",
 			"office": "Q258045",
 			"from": "1941-10-01",
 			"to": "1942-04-01"
@@ -17573,6 +17704,8 @@
 			"wd": "Q18411735",
 			"name": "Francesco Balsimelli",
 			"importance": 2,
+			"born": "1894-01-29",
+			"died": "1974-02-21",
 			"office": "Q258045",
 			"from": "1944-04-01",
 			"to": "1944-10-01"
@@ -17589,6 +17722,8 @@
 			"wd": "Q27467941",
 			"name": "Leonida Suzzi Valli",
 			"importance": 4,
+			"born": "1912-09-30",
+			"died": "1982-08-14",
 			"office": "Q258045",
 			"from": "1944-10-01",
 			"to": "1945-04-01"
@@ -17604,6 +17739,8 @@
 			"wd": "Q98104582",
 			"name": "Alvaro Casali",
 			"importance": 2,
+			"born": "1896",
+			"died": "1978",
 			"office": "Q258045",
 			"from": "1945-04-01",
 			"to": "1945-10-01"
@@ -17636,6 +17773,8 @@
 			"wd": "Q98105211",
 			"name": "Giuseppe Forcellini",
 			"importance": 2,
+			"born": "1901~m",
+			"died": "1960-09-17",
 			"office": "Q258045",
 			"from": "1946-04-01",
 			"to": "1946-10-01"
@@ -17644,6 +17783,8 @@
 			"wd": "Q98105744",
 			"name": "Vincenzo Pedini",
 			"importance": 2,
+			"born": "1920-08-23",
+			"died": "1987-01-20",
 			"office": "Q258045",
 			"from": "1946-04-01",
 			"to": "1946-10-01"
@@ -17756,6 +17897,8 @@
 			"wd": "Q98105744",
 			"name": "Vincenzo Pedini",
 			"importance": 2,
+			"born": "1920-08-23",
+			"died": "1987-01-20",
 			"office": "Q258045",
 			"from": "1949-10-01",
 			"to": "1950-04-01"
@@ -17764,6 +17907,8 @@
 			"wd": "Q98105211",
 			"name": "Giuseppe Forcellini",
 			"importance": 2,
+			"born": "1901~m",
+			"died": "1960-09-17",
 			"office": "Q258045",
 			"from": "1950-04-01",
 			"to": "1950-10-01"
@@ -17796,6 +17941,8 @@
 			"wd": "Q98104582",
 			"name": "Alvaro Casali",
 			"importance": 2,
+			"born": "1896",
+			"died": "1978",
 			"office": "Q258045",
 			"from": "1951-04-01",
 			"to": "1951-10-01"
@@ -17868,6 +18015,8 @@
 			"wd": "Q98105744",
 			"name": "Vincenzo Pedini",
 			"importance": 2,
+			"born": "1920-08-23",
+			"died": "1987-01-20",
 			"office": "Q258045",
 			"from": "1953-04-01",
 			"to": "1953-10-01"
@@ -17892,6 +18041,8 @@
 			"wd": "Q98105211",
 			"name": "Giuseppe Forcellini",
 			"importance": 2,
+			"born": "1901~m",
+			"died": "1960-09-17",
 			"office": "Q258045",
 			"from": "1954-04-01",
 			"to": "1954-10-01"
@@ -17941,6 +18092,8 @@
 			"name": "Giuseppe Maiani",
 			"wiki": "Giuseppe_Maiani",
 			"importance": 4,
+			"born": "1924-11-05",
+			"died": "2016-05-12",
 			"office": "Q258045",
 			"from": "1955-10-01",
 			"to": "1956-04-01"
@@ -17957,6 +18110,8 @@
 			"wd": "Q98104843",
 			"name": "Enrico Andreoli",
 			"importance": 2,
+			"born": "1921-05-22",
+			"died": "2000-11-06",
 			"office": "Q258045",
 			"from": "1956-04-01",
 			"to": "1956-10-01"
@@ -17997,6 +18152,8 @@
 			"wd": "Q16335472",
 			"name": "Primo Marani",
 			"importance": 2,
+			"born": "1922-12-09",
+			"died": "2013-01-10",
 			"office": "Q258045",
 			"from": "1957-04-01",
 			"to": "1957-10-01"
@@ -18005,6 +18162,7 @@
 			"wd": "Q16677101",
 			"name": "Federico Micheloni",
 			"importance": 2,
+			"died": "2006",
 			"office": "Q258045",
 			"from": "1957-10-01",
 			"to": "1958-04-01"
@@ -18020,6 +18178,8 @@
 			"wd": "Q16335597",
 			"name": "Giovanni Zaccaria Savoretti",
 			"importance": 3,
+			"born": "1920",
+			"died": "2011-07-29",
 			"office": "Q258045",
 			"from": "1958-04-01",
 			"to": "1958-10-01"
@@ -18044,6 +18204,8 @@
 			"wd": "Q3904202",
 			"name": "Pietro Reffi",
 			"importance": 4,
+			"born": "1927-04-24",
+			"died": "2013-06-25",
 			"office": "Q258045",
 			"from": "1958-10-01",
 			"to": "1959-04-01"
@@ -18068,6 +18230,8 @@
 			"wd": "Q28335744",
 			"name": "Ferruccio Piva",
 			"importance": 3,
+			"born": "1924",
+			"died": "2008-10-21",
 			"office": "Q258045",
 			"from": "1959-10-01",
 			"to": "1960-04-01"
@@ -18076,6 +18240,8 @@
 			"wd": "Q98105211",
 			"name": "Giuseppe Forcellini",
 			"importance": 2,
+			"born": "1901~m",
+			"died": "1960-09-17",
 			"office": "Q258045",
 			"from": "1959-10-01",
 			"to": "1960-04-01"
@@ -18084,6 +18250,8 @@
 			"wd": "Q98104582",
 			"name": "Alvaro Casali",
 			"importance": 2,
+			"born": "1896",
+			"died": "1978",
 			"office": "Q258045",
 			"from": "1960-04-01",
 			"to": "1960-10-01"
@@ -18108,6 +18276,8 @@
 			"wd": "Q98105538",
 			"name": "Pietro Giancecchi",
 			"importance": 2,
+			"born": "1922",
+			"died": "2005-01-05",
 			"office": "Q258045",
 			"from": "1960-10-01",
 			"to": "1961-04-01"
@@ -18116,6 +18286,7 @@
 			"wd": "Q16677101",
 			"name": "Federico Micheloni",
 			"importance": 2,
+			"died": "2006",
 			"office": "Q258045",
 			"from": "1961-04-01",
 			"to": "1961-10-01"
@@ -18125,6 +18296,8 @@
 			"name": "Giancarlo Ghironzi",
 			"wiki": "Giancarlo_Ghironzi",
 			"importance": 7,
+			"born": "1932-02-25",
+			"died": "2020-03-14",
 			"office": "Q258045",
 			"from": "1961-04-01",
 			"to": "1961-10-01"
@@ -18133,6 +18306,8 @@
 			"wd": "Q98105149",
 			"name": "Giovanni Vito Marcucci",
 			"importance": 2,
+			"born": "1927-06-15",
+			"died": "2011-04-11",
 			"office": "Q258045",
 			"from": "1961-10-01",
 			"to": "1962-04-01"
@@ -18157,6 +18332,7 @@
 			"wd": "Q119520693",
 			"name": "Francesco Valli",
 			"importance": 1,
+			"died": "2012-03-31",
 			"office": "Q258045",
 			"from": "1962-04-01",
 			"to": "1962-10-01"
@@ -18181,6 +18357,8 @@
 			"wd": "Q27467941",
 			"name": "Leonida Suzzi Valli",
 			"importance": 4,
+			"born": "1912-09-30",
+			"died": "1982-08-14",
 			"office": "Q258045",
 			"from": "1963-04-01",
 			"to": "1963-10-01"
@@ -18237,6 +18415,7 @@
 			"wd": "Q3902926",
 			"name": "Pier Marino Mularoni",
 			"importance": 3,
+			"born": "1962-09-06",
 			"office": "Q258045",
 			"from": "1964-10-01",
 			"to": "1965-04-01"
@@ -18253,6 +18432,8 @@
 			"wd": "Q28335744",
 			"name": "Ferruccio Piva",
 			"importance": 3,
+			"born": "1924",
+			"died": "2008-10-21",
 			"office": "Q258045",
 			"from": "1965-04-01",
 			"to": "1965-10-01"
@@ -18261,6 +18442,8 @@
 			"wd": "Q98104582",
 			"name": "Alvaro Casali",
 			"importance": 2,
+			"born": "1896",
+			"died": "1978",
 			"office": "Q258045",
 			"from": "1965-10-01",
 			"to": "1966-04-01"
@@ -18269,6 +18452,8 @@
 			"wd": "Q3904202",
 			"name": "Pietro Reffi",
 			"importance": 4,
+			"born": "1927-04-24",
+			"died": "2013-06-25",
 			"office": "Q258045",
 			"from": "1965-10-01",
 			"to": "1966-04-01"
@@ -18277,6 +18462,7 @@
 			"wd": "Q98104840",
 			"name": "Emilio Della Balda",
 			"importance": 2,
+			"born": "1937",
 			"office": "Q258045",
 			"from": "1966-04-01",
 			"to": "1966-10-01"
@@ -18285,6 +18471,7 @@
 			"wd": "Q119520693",
 			"name": "Francesco Valli",
 			"importance": 1,
+			"died": "2012-03-31",
 			"office": "Q258045",
 			"from": "1966-04-01",
 			"to": "1966-10-01"
@@ -18301,6 +18488,8 @@
 			"wd": "Q98105149",
 			"name": "Giovanni Vito Marcucci",
 			"importance": 2,
+			"born": "1927-06-15",
+			"died": "2011-04-11",
 			"office": "Q258045",
 			"from": "1966-10-01",
 			"to": "1967-04-01"
@@ -18341,6 +18530,8 @@
 			"wd": "Q98104822",
 			"name": "Dante Rossi",
 			"importance": 2,
+			"born": "1931",
+			"died": "2024-07-27",
 			"office": "Q258045",
 			"from": "1968-04-01",
 			"to": "1968-10-01"
@@ -18365,6 +18556,8 @@
 			"wd": "Q98105538",
 			"name": "Pietro Giancecchi",
 			"importance": 2,
+			"born": "1922",
+			"died": "2005-01-05",
 			"office": "Q258045",
 			"from": "1968-10-01",
 			"to": "1969-04-01"
@@ -18373,6 +18566,8 @@
 			"wd": "Q28335744",
 			"name": "Ferruccio Piva",
 			"importance": 3,
+			"born": "1924",
+			"died": "2008-10-21",
 			"office": "Q258045",
 			"from": "1969-04-01",
 			"to": "1969-10-01"
@@ -18389,6 +18584,8 @@
 			"wd": "Q98104582",
 			"name": "Alvaro Casali",
 			"importance": 2,
+			"born": "1896",
+			"died": "1978",
 			"office": "Q258045",
 			"from": "1969-10-01",
 			"to": "1970-04-01"
@@ -18398,6 +18595,8 @@
 			"name": "Giancarlo Ghironzi",
 			"wiki": "Giancarlo_Ghironzi",
 			"importance": 7,
+			"born": "1932-02-25",
+			"died": "2020-03-14",
 			"office": "Q258045",
 			"from": "1969-10-01",
 			"to": "1970-04-01"
@@ -18414,6 +18613,7 @@
 			"wd": "Q119520693",
 			"name": "Francesco Valli",
 			"importance": 1,
+			"died": "2012-03-31",
 			"office": "Q258045",
 			"from": "1970-04-01",
 			"to": "1970-10-01"
@@ -18447,6 +18647,7 @@
 			"name": "Luigi Lonfernini",
 			"wiki": "Luigi_Lonfernini",
 			"importance": 6,
+			"born": "1938-08-31",
 			"office": "Q258045",
 			"from": "1971-04-01",
 			"to": "1971-10-01"
@@ -18464,6 +18665,7 @@
 			"name": "Marino Vagnetti",
 			"wiki": "Marino_Vagnetti",
 			"importance": 3,
+			"born": "1924-02-11",
 			"office": "Q258045",
 			"from": "1971-10-01",
 			"to": "1972-04-01"
@@ -18519,6 +18721,7 @@
 			"wd": "Q3619743",
 			"name": "Antonio Lazzaro Volpinari",
 			"importance": 4,
+			"born": "1943-10-27",
 			"office": "Q258045",
 			"from": "1973-10-01",
 			"to": "1974-04-01"
@@ -18534,6 +18737,8 @@
 			"wd": "Q28335744",
 			"name": "Ferruccio Piva",
 			"importance": 3,
+			"born": "1924",
+			"died": "2008-10-21",
 			"office": "Q258045",
 			"from": "1974-04-01",
 			"to": "1974-10-01"
@@ -18542,6 +18747,8 @@
 			"wd": "Q30088645",
 			"name": "Giordano Bruno Reffi",
 			"importance": 2,
+			"born": "1921",
+			"died": "1998-05-11",
 			"office": "Q258045",
 			"from": "1974-04-01",
 			"to": "1974-10-01"
@@ -18550,6 +18757,8 @@
 			"wd": "Q98104843",
 			"name": "Enrico Andreoli",
 			"importance": 2,
+			"born": "1921-05-22",
+			"died": "2000-11-06",
 			"office": "Q258045",
 			"from": "1974-10-01",
 			"to": "1975-04-01"
@@ -18558,6 +18767,7 @@
 			"wd": "Q119520693",
 			"name": "Francesco Valli",
 			"importance": 1,
+			"died": "2012-03-31",
 			"office": "Q258045",
 			"from": "1974-10-01",
 			"to": "1975-04-01"
@@ -18566,6 +18776,7 @@
 			"wd": "Q3608224",
 			"name": "Alberto Cecchetti",
 			"importance": 4,
+			"born": "1944-01-09",
 			"office": "Q258045",
 			"from": "1975-04-01",
 			"to": "1975-10-01"
@@ -18582,6 +18793,8 @@
 			"wd": "Q98105149",
 			"name": "Giovanni Vito Marcucci",
 			"importance": 2,
+			"born": "1927-06-15",
+			"died": "2011-04-11",
 			"office": "Q258045",
 			"from": "1975-10-01",
 			"to": "1976-04-01"
@@ -18598,6 +18811,7 @@
 			"wd": "Q21525768",
 			"name": "Clelio Galassi",
 			"importance": 2,
+			"born": "1950-03-02",
 			"office": "Q258045",
 			"from": "1976-04-01",
 			"to": "1976-10-01"
@@ -18607,6 +18821,8 @@
 			"name": "Marino Venturini",
 			"wiki": "Marino_Venturini",
 			"importance": 3,
+			"born": "1944-03-23",
+			"died": "2019-06-05",
 			"office": "Q258045",
 			"from": "1976-04-01",
 			"to": "1976-10-01"
@@ -18639,6 +18855,7 @@
 			"wd": "Q3619743",
 			"name": "Antonio Lazzaro Volpinari",
 			"importance": 4,
+			"born": "1943-10-27",
 			"office": "Q258045",
 			"from": "1977-04-01",
 			"to": "1977-10-01"
@@ -18647,6 +18864,8 @@
 			"wd": "Q30088645",
 			"name": "Giordano Bruno Reffi",
 			"importance": 2,
+			"born": "1921",
+			"died": "1998-05-11",
 			"office": "Q258045",
 			"from": "1977-10-01",
 			"to": "1978-04-01"
@@ -18655,6 +18874,7 @@
 			"wd": "Q3991881",
 			"name": "Tito Masi",
 			"importance": 3,
+			"born": "1949-01-20",
 			"office": "Q258045",
 			"from": "1977-10-01",
 			"to": "1978-04-01"
@@ -18663,6 +18883,8 @@
 			"wd": "Q98104843",
 			"name": "Enrico Andreoli",
 			"importance": 2,
+			"born": "1921-05-22",
+			"died": "2000-11-06",
 			"office": "Q258045",
 			"from": "1978-04-01",
 			"to": "1978-10-01"
@@ -18671,6 +18893,7 @@
 			"wd": "Q119520693",
 			"name": "Francesco Valli",
 			"importance": 1,
+			"died": "2012-03-31",
 			"office": "Q258045",
 			"from": "1978-04-01",
 			"to": "1978-10-01"
@@ -18688,6 +18911,8 @@
 			"name": "Ermenegildo Gasperoni",
 			"wiki": "Ermenegildo_Gasperoni",
 			"importance": 8,
+			"born": "1906-08-04",
+			"died": "1994-06-26",
 			"office": "Q258045",
 			"from": "1978-10-01",
 			"to": "1979-04-01"
@@ -18705,6 +18930,8 @@
 			"name": "Marino Bollini",
 			"wiki": "Marino_Bollini",
 			"importance": 5,
+			"born": "1933-02-25",
+			"died": "2020-01-10",
 			"office": "Q258045",
 			"from": "1979-04-01",
 			"to": "1979-10-01"
@@ -18713,6 +18940,7 @@
 			"wd": "Q3761114",
 			"name": "Germano De Biagi",
 			"importance": 3,
+			"born": "1940",
 			"office": "Q258045",
 			"from": "1979-10-01",
 			"to": "1980-04-01"
@@ -18722,6 +18950,8 @@
 			"name": "Giuseppe Amici",
 			"wiki": "Giuseppe_Amici",
 			"importance": 6,
+			"born": "1939-01-06",
+			"died": "2006-02-23",
 			"office": "Q258045",
 			"from": "1979-10-01",
 			"to": "1980-04-01"
@@ -18738,6 +18968,8 @@
 			"wd": "Q16335472",
 			"name": "Primo Marani",
 			"importance": 2,
+			"born": "1922-12-09",
+			"died": "2013-01-10",
 			"office": "Q258045",
 			"from": "1980-04-01",
 			"to": "1980-10-01"
@@ -18761,6 +18993,8 @@
 			"wd": "Q28058679",
 			"name": "Gastone Pasolini",
 			"importance": 4,
+			"born": "1932-01-23",
+			"died": "2016-12-19",
 			"office": "Q258045",
 			"from": "1981-04-01",
 			"to": "1981-10-01"
@@ -18770,6 +19004,7 @@
 			"name": "Maria Lea Pedini-Angelini",
 			"wiki": "Maria_Lea_Pedini-Angelini",
 			"importance": 16,
+			"born": "1954-07-15",
 			"office": "Q258045",
 			"from": "1981-04-01",
 			"to": "1981-10-01"
@@ -18787,6 +19022,8 @@
 			"name": "Ubaldo Biordi",
 			"wiki": "Ubaldo_Biordi",
 			"importance": 5,
+			"born": "1938",
+			"died": "2026-05-02",
 			"office": "Q258045",
 			"from": "1981-10-01",
 			"to": "1982-04-01"
@@ -18796,6 +19033,8 @@
 			"name": "Giuseppe Maiani",
 			"wiki": "Giuseppe_Maiani",
 			"importance": 4,
+			"born": "1924-11-05",
+			"died": "2016-05-12",
 			"office": "Q258045",
 			"from": "1982-04-01",
 			"to": "1982-10-01"
@@ -18805,6 +19044,8 @@
 			"name": "Marino Venturini",
 			"wiki": "Marino_Venturini",
 			"importance": 3,
+			"born": "1944-03-23",
+			"died": "2019-06-05",
 			"office": "Q258045",
 			"from": "1982-04-01",
 			"to": "1982-10-01"
@@ -18813,6 +19054,7 @@
 			"wd": "Q98105252",
 			"name": "Libero Barulli",
 			"importance": 2,
+			"born": "1947-09-30",
 			"office": "Q258045",
 			"from": "1982-10-01",
 			"to": "1983-04-01"
@@ -18837,6 +19079,7 @@
 			"wd": "Q21196994",
 			"name": "Massimo Roberto Rossini",
 			"importance": 2,
+			"born": "1945",
 			"office": "Q258045",
 			"from": "1983-04-01",
 			"to": "1983-10-01"
@@ -18845,6 +19088,7 @@
 			"wd": "Q3761114",
 			"name": "Germano De Biagi",
 			"importance": 3,
+			"born": "1940",
 			"office": "Q258045",
 			"from": "1983-10-01",
 			"to": "1984-04-01"
@@ -18854,6 +19098,7 @@
 			"name": "Renzo Renzi",
 			"wiki": "Renzo_Renzi",
 			"importance": 2,
+			"born": "1956",
 			"office": "Q258045",
 			"from": "1983-10-01",
 			"to": "1984-04-01"
@@ -18863,6 +19108,7 @@
 			"name": "Giorgio Crescentini",
 			"wiki": "Giorgio_Crescentini",
 			"importance": 6,
+			"born": "1950-03-08",
 			"office": "Q258045",
 			"from": "1984-04-01",
 			"to": "1984-10-01"
@@ -18872,6 +19118,7 @@
 			"name": "Gloriana Ranocchini",
 			"wiki": "Gloriana_Ranocchini",
 			"importance": 6,
+			"born": "1957",
 			"office": "Q258045",
 			"from": "1984-04-01",
 			"to": "1984-10-01"
@@ -18881,6 +19128,8 @@
 			"name": "Giuseppe Amici",
 			"wiki": "Giuseppe_Amici",
 			"importance": 6,
+			"born": "1939-01-06",
+			"died": "2006-02-23",
 			"office": "Q258045",
 			"from": "1984-10-01",
 			"to": "1985-04-01"
@@ -18890,6 +19139,8 @@
 			"name": "Marino Bollini",
 			"wiki": "Marino_Bollini",
 			"importance": 5,
+			"born": "1933-02-25",
+			"died": "2020-01-10",
 			"office": "Q258045",
 			"from": "1984-10-01",
 			"to": "1985-04-01"
@@ -18899,6 +19150,7 @@
 			"name": "Enzo Colombini",
 			"wiki": "Enzo_Colombini",
 			"importance": 6,
+			"born": "1958-06-10",
 			"office": "Q258045",
 			"from": "1985-04-01",
 			"to": "1985-10-01"
@@ -18908,6 +19160,7 @@
 			"name": "Severiano Tura",
 			"wiki": "Severiano_Tura",
 			"importance": 3,
+			"born": "1953~c",
 			"office": "Q258045",
 			"from": "1985-04-01",
 			"to": "1985-10-01"
@@ -18916,6 +19169,8 @@
 			"wd": "Q1124340",
 			"name": "Pier Paolo Gasperoni",
 			"importance": 5,
+			"born": "1950-06-29",
+			"died": "1997-07",
 			"office": "Q258045",
 			"from": "1985-10-01",
 			"to": "1986-04-01"
@@ -18925,6 +19180,8 @@
 			"name": "Ubaldo Biordi",
 			"wiki": "Ubaldo_Biordi",
 			"importance": 5,
+			"born": "1938",
+			"died": "2026-05-02",
 			"office": "Q258045",
 			"from": "1985-10-01",
 			"to": "1986-04-01"
@@ -18942,6 +19199,8 @@
 			"name": "Marino Venturini",
 			"wiki": "Marino_Venturini",
 			"importance": 3,
+			"born": "1944-03-23",
+			"died": "2019-06-05",
 			"office": "Q258045",
 			"from": "1986-04-01",
 			"to": "1986-10-01"
@@ -18951,6 +19210,8 @@
 			"name": "Giuseppe Arzilli",
 			"wiki": "Giuseppe_Arzilli",
 			"importance": 6,
+			"born": "1941-02-20",
+			"died": "2023-11-19",
 			"office": "Q258045",
 			"from": "1986-10-01",
 			"to": "1987-04-01"
@@ -18968,6 +19229,8 @@
 			"name": "Carlo Franciosi",
 			"wiki": "Carlo_Franciosi",
 			"importance": 3,
+			"born": "1935-04-01",
+			"died": "2021-12-27",
 			"office": "Q258045",
 			"from": "1987-04-01",
 			"to": "1987-10-01"
@@ -18977,6 +19240,7 @@
 			"name": "Renzo Renzi",
 			"wiki": "Renzo_Renzi",
 			"importance": 2,
+			"born": "1956",
 			"office": "Q258045",
 			"from": "1987-04-01",
 			"to": "1987-10-01"
@@ -18986,6 +19250,8 @@
 			"name": "Gianfranco Terenzi",
 			"wiki": "Gianfranco_Terenzi",
 			"importance": 15,
+			"born": "1941-01-02",
+			"died": "2020-05-20",
 			"office": "Q258045",
 			"from": "1987-10-01",
 			"to": "1988-04-01"
@@ -19009,6 +19275,8 @@
 			"name": "Umberto Barulli",
 			"wiki": "Umberto_Barulli",
 			"importance": 2,
+			"born": "1921",
+			"died": "1993",
 			"office": "Q258045",
 			"from": "1988-04-01",
 			"to": "1988-10-01"
@@ -19034,6 +19302,7 @@
 			"name": "Marino Vagnetti",
 			"wiki": "Marino_Vagnetti",
 			"importance": 3,
+			"born": "1924-02-11",
 			"office": "Q258045",
 			"from": "1989-04-01",
 			"to": "1989-10-01"
@@ -19042,6 +19311,7 @@
 			"wd": "Q98105409",
 			"name": "Mauro Fiorini",
 			"importance": 1,
+			"born": "1956-06-07",
 			"office": "Q258045",
 			"from": "1989-04-01",
 			"to": "1989-10-01"
@@ -19051,6 +19321,7 @@
 			"name": "Gloriana Ranocchini",
 			"wiki": "Gloriana_Ranocchini",
 			"importance": 6,
+			"born": "1957",
 			"office": "Q258045",
 			"from": "1989-10-01",
 			"to": "1990-04-01"
@@ -19075,6 +19346,7 @@
 			"wd": "Q3887178",
 			"name": "Ottaviano Rossi",
 			"importance": 2,
+			"born": "1952",
 			"office": "Q258045",
 			"from": "1990-04-01",
 			"to": "1990-10-01"
@@ -19084,6 +19356,7 @@
 			"name": "Cesare Gasperoni",
 			"wiki": "Cesare_Gasperoni",
 			"importance": 8,
+			"born": "1944-10-17",
 			"office": "Q258045",
 			"from": "1990-10-01",
 			"to": "1991-04-01"
@@ -19092,6 +19365,7 @@
 			"wd": "Q42044386",
 			"name": "Roberto Bucci",
 			"importance": 3,
+			"born": "1950~c",
 			"office": "Q258045",
 			"from": "1990-10-01",
 			"to": "1991-04-01"
@@ -19100,6 +19374,7 @@
 			"wd": "Q18411174",
 			"name": "Claudio Podeschi",
 			"importance": 2,
+			"born": "1956-10-20",
 			"office": "Q258045",
 			"from": "1991-04-01",
 			"to": "1991-10-01"
@@ -19108,6 +19383,7 @@
 			"wd": "Q65497283",
 			"name": "Domenico Bernardini",
 			"importance": 2,
+			"born": "1956-09-17",
 			"office": "Q258045",
 			"from": "1991-04-01",
 			"to": "1991-10-01"
@@ -19117,6 +19393,7 @@
 			"name": "Edda Ceccoli",
 			"wiki": "Edda_Ceccoli",
 			"importance": 8,
+			"born": "1947-06-26",
 			"office": "Q258045",
 			"from": "1991-10-01",
 			"to": "1992-04-01"
@@ -19126,6 +19403,7 @@
 			"name": "Marino Riccardi",
 			"wiki": "Marino_Riccardi",
 			"importance": 17,
+			"born": "1958-07-09",
 			"office": "Q258045",
 			"from": "1991-10-01",
 			"to": "1992-04-01"
@@ -19135,6 +19413,7 @@
 			"name": "Ernesto Benedettini",
 			"wiki": "Ernesto_Benedettini",
 			"importance": 9,
+			"born": "1948-03-05",
 			"office": "Q258045",
 			"from": "1992-04-01",
 			"to": "1992-10-01"
@@ -19143,6 +19422,7 @@
 			"wd": "Q3761114",
 			"name": "Germano De Biagi",
 			"importance": 3,
+			"born": "1940",
 			"office": "Q258045",
 			"from": "1992-04-01",
 			"to": "1992-10-01"
@@ -19151,6 +19431,7 @@
 			"wd": "Q3848227",
 			"name": "Marino Zanotti",
 			"importance": 3,
+			"born": "1952-04-29",
 			"office": "Q258045",
 			"from": "1992-10-01",
 			"to": "1993-04-01"
@@ -19160,6 +19441,8 @@
 			"name": "Romeo Morri",
 			"wiki": "Romeo_Morri",
 			"importance": 4,
+			"born": "1952-03-10",
+			"died": "2022-06-08",
 			"office": "Q258045",
 			"from": "1992-10-01",
 			"to": "1993-04-01"
@@ -19169,6 +19452,7 @@
 			"name": "Patrizia Busignani",
 			"wiki": "Patrizia_Busignani",
 			"importance": 7,
+			"born": "1959-05-11",
 			"office": "Q258045",
 			"from": "1993-04-01",
 			"to": "1993-10-01"
@@ -19186,6 +19470,8 @@
 			"name": "Gian Luigi Berti",
 			"wiki": "Gian_Luigi_Berti",
 			"importance": 5,
+			"born": "1930-05-16",
+			"died": "2014-02-27",
 			"office": "Q258045",
 			"from": "1993-10-01",
 			"to": "1994-04-01"
@@ -19194,6 +19480,7 @@
 			"wd": "Q3895838",
 			"name": "Paride Andreoli",
 			"importance": 3,
+			"born": "1956-09-15",
 			"office": "Q258045",
 			"from": "1993-10-01",
 			"to": "1994-04-01"
@@ -19202,6 +19489,7 @@
 			"wd": "Q3608224",
 			"name": "Alberto Cecchetti",
 			"importance": 4,
+			"born": "1944-01-09",
 			"office": "Q258045",
 			"from": "1994-04-01",
 			"to": "1994-10-01"
@@ -19218,6 +19506,7 @@
 			"wd": "Q42661397",
 			"name": "Luciano Ciavatta",
 			"importance": 2,
+			"born": "1955-12-01",
 			"office": "Q258045",
 			"from": "1994-10-01",
 			"to": "1995-04-01"
@@ -19226,6 +19515,7 @@
 			"wd": "Q42616674",
 			"name": "Renzo Ghiotti",
 			"importance": 2,
+			"born": "1951-05-21",
 			"office": "Q258045",
 			"from": "1994-10-01",
 			"to": "1995-04-01"
@@ -19235,6 +19525,8 @@
 			"name": "Marino Bollini",
 			"wiki": "Marino_Bollini",
 			"importance": 5,
+			"born": "1933-02-25",
+			"died": "2020-01-10",
 			"office": "Q258045",
 			"from": "1995-04-01",
 			"to": "1995-10-01"
@@ -19252,6 +19544,8 @@
 			"name": "Marino Venturini",
 			"wiki": "Marino_Venturini",
 			"importance": 3,
+			"born": "1944-03-23",
+			"died": "2019-06-05",
 			"office": "Q258045",
 			"from": "1995-10-01",
 			"to": "1996-04-01"
@@ -19267,6 +19561,8 @@
 			"wd": "Q1124340",
 			"name": "Pier Paolo Gasperoni",
 			"importance": 5,
+			"born": "1950-06-29",
+			"died": "1997-07",
 			"office": "Q258045",
 			"from": "1996-04-01",
 			"to": "1996-10-01"
@@ -19275,6 +19571,7 @@
 			"wd": "Q3903726",
 			"name": "Pietro Bugli",
 			"importance": 3,
+			"born": "1954-10-21",
 			"office": "Q258045",
 			"from": "1996-04-01",
 			"to": "1996-10-01"
@@ -19284,6 +19581,7 @@
 			"name": "Gian Carlo Venturini",
 			"wiki": "Gian_Carlo_Venturini",
 			"importance": 11,
+			"born": "1962-02-25",
 			"office": "Q258045",
 			"from": "1996-10-01",
 			"to": "1997-04-01"
@@ -19293,6 +19591,7 @@
 			"name": "Maurizio Rattini",
 			"wiki": "Maurizio_Rattini",
 			"importance": 8,
+			"born": "1949-11-13",
 			"office": "Q258045",
 			"from": "1996-10-01",
 			"to": "1997-04-01"
@@ -19301,6 +19600,7 @@
 			"wd": "Q3895838",
 			"name": "Paride Andreoli",
 			"importance": 3,
+			"born": "1956-09-15",
 			"office": "Q258045",
 			"from": "1997-04-01",
 			"to": "1997-10-01"
@@ -19309,6 +19609,7 @@
 			"wd": "Q3902926",
 			"name": "Pier Marino Mularoni",
 			"importance": 3,
+			"born": "1962-09-06",
 			"office": "Q258045",
 			"from": "1997-04-01",
 			"to": "1997-10-01"
@@ -19317,6 +19618,7 @@
 			"wd": "Q3839873",
 			"name": "Luigi Mazza",
 			"importance": 3,
+			"born": "1960-10-12",
 			"office": "Q258045",
 			"from": "1997-10-01",
 			"to": "1998-04-01"
@@ -19325,6 +19627,7 @@
 			"wd": "Q3848227",
 			"name": "Marino Zanotti",
 			"importance": 3,
+			"born": "1952-04-29",
 			"office": "Q258045",
 			"from": "1997-10-01",
 			"to": "1998-04-01"
@@ -19333,6 +19636,7 @@
 			"wd": "Q3608224",
 			"name": "Alberto Cecchetti",
 			"importance": 4,
+			"born": "1944-01-09",
 			"office": "Q258045",
 			"from": "1998-04-01",
 			"to": "1998-10-01"
@@ -19342,6 +19646,7 @@
 			"name": "Loris Francini",
 			"wiki": "Loris_Francini",
 			"importance": 9,
+			"born": "1962-08-12",
 			"office": "Q258045",
 			"from": "1998-04-01",
 			"to": "1998-10-01"
@@ -19351,6 +19656,7 @@
 			"name": "Paolo Bollini",
 			"wiki": "Paolo_Bollini",
 			"importance": 7,
+			"born": "1960",
 			"office": "Q258045",
 			"from": "1998-10-01",
 			"to": "1999-04-01"
@@ -19359,6 +19665,7 @@
 			"wd": "Q3903698",
 			"name": "Pietro Berti",
 			"importance": 3,
+			"born": "1967",
 			"office": "Q258045",
 			"from": "1998-10-01",
 			"to": "1999-04-01"
@@ -19368,6 +19675,7 @@
 			"name": "Antonello Bacciocchi",
 			"wiki": "Antonello_Bacciocchi",
 			"importance": 9,
+			"born": "1957-11-02",
 			"office": "Q258045",
 			"from": "1999-04-01",
 			"to": "1999-10-01"
@@ -19377,6 +19685,7 @@
 			"name": "Rosa Zafferani",
 			"wiki": "Rosa_Zafferani",
 			"importance": 11,
+			"born": "1960-08-16",
 			"office": "Q258045",
 			"from": "1999-04-01",
 			"to": "1999-10-01"
@@ -19386,6 +19695,8 @@
 			"name": "Giuseppe Arzilli",
 			"wiki": "Giuseppe_Arzilli",
 			"importance": 6,
+			"born": "1941-02-20",
+			"died": "2023-11-19",
 			"office": "Q258045",
 			"from": "1999-10-01",
 			"to": "2000-04-01"
@@ -19395,6 +19706,8 @@
 			"name": "Marino Bollini",
 			"wiki": "Marino_Bollini",
 			"importance": 5,
+			"born": "1933-02-25",
+			"died": "2020-01-10",
 			"office": "Q258045",
 			"from": "1999-10-01",
 			"to": "2000-04-01"
@@ -19404,6 +19717,7 @@
 			"name": "Gian Marco Marcucci",
 			"wiki": "Gian_Marco_Marcucci",
 			"importance": 7,
+			"born": "1954-07-25",
 			"office": "Q258045",
 			"from": "2000-04-01",
 			"to": "2000-10-01"
@@ -19413,6 +19727,7 @@
 			"name": "Maria Domenica Michelotti",
 			"wiki": "Maria_Domenica_Michelotti",
 			"importance": 9,
+			"born": "1952-10-08",
 			"office": "Q258045",
 			"from": "2000-04-01",
 			"to": "2000-10-01"
@@ -19422,6 +19737,7 @@
 			"name": "Enzo Colombini",
 			"wiki": "Enzo_Colombini",
 			"importance": 6,
+			"born": "1958-06-10",
 			"office": "Q258045",
 			"from": "2000-10-01",
 			"to": "2001-04-01"
@@ -19431,6 +19747,8 @@
 			"name": "Gianfranco Terenzi",
 			"wiki": "Gianfranco_Terenzi",
 			"importance": 15,
+			"born": "1941-01-02",
+			"died": "2020-05-20",
 			"office": "Q258045",
 			"from": "2000-10-01",
 			"to": "2001-04-01"
@@ -19440,6 +19758,7 @@
 			"name": "Fabio Berardi",
 			"wiki": "Fabio_Berardi",
 			"importance": 12,
+			"born": "1959-05-26",
 			"office": "Q258045",
 			"from": "2001-04-01",
 			"to": "2001-10-01"
@@ -19449,6 +19768,7 @@
 			"name": "Luigi Lonfernini",
 			"wiki": "Luigi_Lonfernini",
 			"importance": 6,
+			"born": "1938-08-31",
 			"office": "Q258045",
 			"from": "2001-04-01",
 			"to": "2001-10-01"
@@ -19457,6 +19777,7 @@
 			"wd": "Q3608224",
 			"name": "Alberto Cecchetti",
 			"importance": 4,
+			"born": "1944-01-09",
 			"office": "Q258045",
 			"from": "2001-10-01",
 			"to": "2002-04-01"
@@ -19465,6 +19786,7 @@
 			"wd": "Q3764629",
 			"name": "Gino Giovagnoli",
 			"importance": 4,
+			"born": "1951-04-18",
 			"office": "Q258045",
 			"from": "2001-10-01",
 			"to": "2002-04-01"
@@ -19473,6 +19795,7 @@
 			"wd": "Q3619743",
 			"name": "Antonio Lazzaro Volpinari",
 			"importance": 4,
+			"born": "1943-10-27",
 			"office": "Q258045",
 			"from": "2002-04-01",
 			"to": "2002-10-01"
@@ -19482,6 +19805,7 @@
 			"name": "Giovanni Francesco Ugolini",
 			"wiki": "Giovanni_Francesco_Ugolini",
 			"importance": 10,
+			"born": "1953-02-28",
 			"office": "Q258045",
 			"from": "2002-04-01",
 			"to": "2002-10-01"
@@ -19490,6 +19814,7 @@
 			"wd": "Q3770918",
 			"name": "Giuseppe Maria Morganti",
 			"importance": 5,
+			"born": "1955-03-12",
 			"office": "Q258045",
 			"from": "2002-10-01",
 			"to": "2003-04-01"
@@ -19498,6 +19823,7 @@
 			"wd": "Q3852797",
 			"name": "Mauro Chiaruzzi",
 			"importance": 4,
+			"born": "1952-10-13",
 			"office": "Q258045",
 			"from": "2002-10-01",
 			"to": "2003-04-01"
@@ -19506,6 +19832,7 @@
 			"wd": "Q3852797",
 			"name": "Mauro Chiaruzzi",
 			"importance": 4,
+			"born": "1952-10-13",
 			"office": "Q258045",
 			"from": "2002-10-01",
 			"to": "2003-04-01"
@@ -19514,6 +19841,7 @@
 			"wd": "Q3767372",
 			"name": "Giovanni Giannoni",
 			"importance": 3,
+			"born": "1948-12-31",
 			"office": "Q258045",
 			"from": "2003-04-01",
 			"to": "2003-10-01"
@@ -19522,6 +19850,7 @@
 			"wd": "Q3902925",
 			"name": "Pier Marino Menicucci",
 			"importance": 3,
+			"born": "1958-09-15",
 			"office": "Q258045",
 			"from": "2003-04-01",
 			"to": "2003-10-01"
@@ -19531,6 +19860,7 @@
 			"name": "Giovanni Lonfernini",
 			"wiki": "Giovanni_Lonfernini",
 			"importance": 6,
+			"born": "1976-10-02",
 			"office": "Q258045",
 			"from": "2003-10-01",
 			"to": "2004-04-01"
@@ -19540,6 +19870,7 @@
 			"name": "Valeria Ciavatta",
 			"wiki": "Valeria_Ciavatta",
 			"importance": 19,
+			"born": "1959-01-16",
 			"office": "Q258045",
 			"from": "2003-10-01",
 			"to": "2004-04-01"
@@ -19549,6 +19880,7 @@
 			"name": "Marino Riccardi",
 			"wiki": "Marino_Riccardi",
 			"importance": 17,
+			"born": "1958-07-09",
 			"office": "Q258045",
 			"from": "2004-04-01",
 			"to": "2004-10-01"
@@ -19558,6 +19890,7 @@
 			"name": "Paolo Bollini",
 			"wiki": "Paolo_Bollini",
 			"importance": 7,
+			"born": "1960",
 			"office": "Q258045",
 			"from": "2004-04-01",
 			"to": "2004-10-01"
@@ -19567,6 +19900,8 @@
 			"name": "Giuseppe Arzilli",
 			"wiki": "Giuseppe_Arzilli",
 			"importance": 6,
+			"born": "1941-02-20",
+			"died": "2023-11-19",
 			"office": "Q258045",
 			"from": "2004-10-01",
 			"to": "2005-04-01"
@@ -19576,6 +19911,7 @@
 			"name": "Roberto Raschi",
 			"wiki": "Roberto_Raschi",
 			"importance": 6,
+			"born": "1964-08-11",
 			"office": "Q258045",
 			"from": "2004-10-01",
 			"to": "2005-04-01"
@@ -19585,6 +19921,7 @@
 			"name": "Cesare Gasperoni",
 			"wiki": "Cesare_Gasperoni",
 			"importance": 8,
+			"born": "1944-10-17",
 			"office": "Q258045",
 			"from": "2005-04-01",
 			"to": "2005-10-01"
@@ -19594,6 +19931,8 @@
 			"name": "Fausta Morganti",
 			"wiki": "Fausta_Morganti",
 			"importance": 18,
+			"born": "1944-08-20",
+			"died": "2021-02-02",
 			"office": "Q258045",
 			"from": "2005-04-01",
 			"to": "2005-10-01"
@@ -19603,6 +19942,7 @@
 			"name": "Antonello Bacciocchi",
 			"wiki": "Antonello_Bacciocchi",
 			"importance": 9,
+			"born": "1957-11-02",
 			"office": "Q258045",
 			"from": "2005-10-01",
 			"to": "2006-04-01"
@@ -19612,6 +19952,7 @@
 			"name": "Claudio Muccioli",
 			"wiki": "Claudio_Muccioli",
 			"importance": 8,
+			"born": "1958-04-08",
 			"office": "Q258045",
 			"from": "2005-10-01",
 			"to": "2006-04-01"
@@ -19621,6 +19962,8 @@
 			"name": "Gianfranco Terenzi",
 			"wiki": "Gianfranco_Terenzi",
 			"importance": 15,
+			"born": "1941-01-02",
+			"died": "2020-05-20",
 			"office": "Q258045",
 			"from": "2006-04-01",
 			"to": "2006-10-01"
@@ -19630,6 +19973,7 @@
 			"name": "Loris Francini",
 			"wiki": "Loris_Francini",
 			"importance": 9,
+			"born": "1962-08-12",
 			"office": "Q258045",
 			"from": "2006-04-01",
 			"to": "2006-10-01"
@@ -19639,6 +19983,8 @@
 			"name": "Antonio Carattoni",
 			"wiki": "Antonio_Carattoni",
 			"importance": 10,
+			"born": "1945-11-08",
+			"died": "2026-11-05",
 			"office": "Q258045",
 			"from": "2006-10-01",
 			"to": "2007-04-01"
@@ -19648,6 +19994,7 @@
 			"name": "Roberto Giorgetti",
 			"wiki": "Roberto_Giorgetti",
 			"importance": 10,
+			"born": "1962-11-04",
 			"office": "Q258045",
 			"from": "2006-10-01",
 			"to": "2007-04-01"
@@ -19657,6 +20004,7 @@
 			"name": "Alessandro Mancini",
 			"wiki": "Alessandro_Mancini",
 			"importance": 21,
+			"born": "1975-10-04",
 			"office": "Q258045",
 			"from": "2007-04-01",
 			"to": "2007-10-01"
@@ -19666,6 +20014,7 @@
 			"name": "Alessandro Rossi",
 			"wiki": "Alessandro_Rossi_(Captain_Regent)",
 			"importance": 17,
+			"born": "1967-08-10",
 			"office": "Q258045",
 			"from": "2007-04-01",
 			"to": "2007-10-01"
@@ -19675,6 +20024,7 @@
 			"name": "Alberto Selva",
 			"wiki": "Alberto_Selva",
 			"importance": 11,
+			"born": "1964-09-21",
 			"office": "Q258045",
 			"from": "2007-10-01",
 			"to": "2008-04-01"
@@ -19684,6 +20034,7 @@
 			"name": "Mirko Tomassoni",
 			"wiki": "Mirko_Tomassoni",
 			"importance": 13,
+			"born": "1969-04-24",
 			"office": "Q258045",
 			"from": "2007-10-01",
 			"to": "2008-04-01"
@@ -19693,6 +20044,7 @@
 			"name": "Federico Pedini Amati",
 			"wiki": "Federico_Pedini_Amati",
 			"importance": 9,
+			"born": "1976-08-11",
 			"office": "Q258045",
 			"from": "2008-04-01",
 			"to": "2008-10-01"
@@ -19702,6 +20054,7 @@
 			"name": "Rosa Zafferani",
 			"wiki": "Rosa_Zafferani",
 			"importance": 11,
+			"born": "1960-08-16",
 			"office": "Q258045",
 			"from": "2008-04-01",
 			"to": "2008-10-01"
@@ -19711,6 +20064,7 @@
 			"name": "Assunta Meloni",
 			"wiki": "Assunta_Meloni",
 			"importance": 11,
+			"born": "1951-04-21",
 			"office": "Q258045",
 			"from": "2008-10-01",
 			"to": "2009-04-01"
@@ -19720,6 +20074,7 @@
 			"name": "Ernesto Benedettini",
 			"wiki": "Ernesto_Benedettini",
 			"importance": 9,
+			"born": "1948-03-05",
 			"office": "Q258045",
 			"from": "2008-10-01",
 			"to": "2009-04-01"
@@ -19729,6 +20084,7 @@
 			"name": "Massimo Cenci",
 			"wiki": "Massimo_Cenci",
 			"importance": 10,
+			"born": "1967-06-08",
 			"office": "Q258045",
 			"from": "2009-04-01",
 			"to": "2009-10-01"
@@ -19738,6 +20094,7 @@
 			"name": "Oscar Mina",
 			"wiki": "Oscar_Mina",
 			"importance": 14,
+			"born": "1958-09-24",
 			"office": "Q258045",
 			"from": "2009-04-01",
 			"to": "2009-10-01"
@@ -19747,6 +20104,7 @@
 			"name": "Francesco Mussoni",
 			"wiki": "Francesco_Mussoni",
 			"importance": 17,
+			"born": "1971-05-15",
 			"office": "Q258045",
 			"from": "2009-10-01",
 			"to": "2010-04-01"
@@ -19756,6 +20114,7 @@
 			"name": "Stefano Palmieri",
 			"wiki": "Stefano_Palmieri",
 			"importance": 18,
+			"born": "1964-09-18",
 			"office": "Q258045",
 			"from": "2009-10-01",
 			"to": "2010-04-01"
@@ -19765,6 +20124,8 @@
 			"name": "Glauco Sansovini",
 			"wiki": "Glauco_Sansovini",
 			"importance": 10,
+			"born": "1938-05-20",
+			"died": "2019-05-21",
 			"office": "Q258045",
 			"from": "2010-04-01",
 			"to": "2010-10-01"
@@ -19774,6 +20135,7 @@
 			"name": "Marco Conti",
 			"wiki": "Marco_Conti",
 			"importance": 8,
+			"born": "1969-04-14",
 			"office": "Q258045",
 			"from": "2010-04-01",
 			"to": "2010-10-01"
@@ -19783,6 +20145,7 @@
 			"name": "Andrea Zafferani",
 			"wiki": "Andrea_Zafferani",
 			"importance": 11,
+			"born": "1982-12-19",
 			"office": "Q258045",
 			"from": "2010-10-01",
 			"to": "2011-04-01"
@@ -19792,6 +20155,7 @@
 			"name": "Giovanni Francesco Ugolini",
 			"wiki": "Giovanni_Francesco_Ugolini",
 			"importance": 10,
+			"born": "1953-02-28",
 			"office": "Q258045",
 			"from": "2010-10-01",
 			"to": "2011-04-01"
@@ -19801,6 +20165,7 @@
 			"name": "Filippo Tamagnini",
 			"wiki": "Filippo_Tamagnini",
 			"importance": 17,
+			"born": "1972-01-30",
 			"office": "Q258045",
 			"from": "2011-04-01",
 			"to": "2011-10-01"
@@ -19810,6 +20175,7 @@
 			"name": "Maria Luisa Berti",
 			"wiki": "Maria_Luisa_Berti",
 			"importance": 19,
+			"born": "1971-10-06",
 			"office": "Q258045",
 			"from": "2011-04-01",
 			"to": "2011-10-01"
@@ -19819,6 +20185,7 @@
 			"name": "Gabriele Gatti",
 			"wiki": "Gabriele_Gatti",
 			"importance": 10,
+			"born": "1953-03-27",
 			"office": "Q258045",
 			"from": "2011-10-01",
 			"to": "2012-04-01"
@@ -19828,6 +20195,8 @@
 			"name": "Matteo Fiorini",
 			"wiki": "Matteo_Fiorini",
 			"importance": 12,
+			"born": "1978-02-10",
+			"died": "2026-08-21",
 			"office": "Q258045",
 			"from": "2011-10-01",
 			"to": "2012-04-01"
@@ -19837,6 +20206,7 @@
 			"name": "Italo Righi",
 			"wiki": "Italo_Righi",
 			"importance": 13,
+			"born": "1959-06-14",
 			"office": "Q258045",
 			"from": "2012-04-01",
 			"to": "2012-10-01"
@@ -19846,6 +20216,7 @@
 			"name": "Maurizio Rattini",
 			"wiki": "Maurizio_Rattini",
 			"importance": 8,
+			"born": "1949-11-13",
 			"office": "Q258045",
 			"from": "2012-04-01",
 			"to": "2012-10-01"
@@ -19855,6 +20226,7 @@
 			"name": "Denise Bronzetti",
 			"wiki": "Denise_Bronzetti",
 			"importance": 18,
+			"born": "1972-12-12",
 			"office": "Q258045",
 			"from": "2012-10-01",
 			"to": "2013-04-01"
@@ -19864,6 +20236,7 @@
 			"name": "Teodoro Lonfernini",
 			"wiki": "Teodoro_Lonfernini",
 			"importance": 9,
+			"born": "1976-05-12",
 			"office": "Q258045",
 			"from": "2012-10-01",
 			"to": "2013-04-01"
@@ -19873,6 +20246,7 @@
 			"name": "Antonella Mularoni",
 			"wiki": "Antonella_Mularoni",
 			"importance": 18,
+			"born": "1961-09-27",
 			"office": "Q258045",
 			"from": "2013-04-01",
 			"to": "2013-10-01"
@@ -19882,6 +20256,7 @@
 			"name": "Denis Amici",
 			"wiki": "Denis_Amici",
 			"importance": 10,
+			"born": "1972-06-10",
 			"office": "Q258045",
 			"from": "2013-04-01",
 			"to": "2013-10-01"
@@ -19891,6 +20266,7 @@
 			"name": "Anna Maria Muccioli",
 			"wiki": "Anna_Maria_Muccioli",
 			"importance": 13,
+			"born": "1964-08-15",
 			"office": "Q258045",
 			"from": "2013-10-01",
 			"to": "2014-04-01"
@@ -19900,6 +20276,7 @@
 			"name": "Gian Carlo Capicchioni",
 			"wiki": "Gian_Carlo_Capicchioni",
 			"importance": 9,
+			"born": "1956-02-19",
 			"office": "Q258045",
 			"from": "2013-10-01",
 			"to": "2014-04-01"
@@ -19909,6 +20286,7 @@
 			"name": "Luca Beccari",
 			"wiki": "Luca_Beccari",
 			"importance": 18,
+			"born": "1974-10-29",
 			"office": "Q258045",
 			"from": "2014-04-01",
 			"to": "2014-10-01"
@@ -19918,6 +20296,7 @@
 			"name": "Valeria Ciavatta",
 			"wiki": "Valeria_Ciavatta",
 			"importance": 19,
+			"born": "1959-01-16",
 			"office": "Q258045",
 			"from": "2014-04-01",
 			"to": "2014-10-01"
@@ -19927,6 +20306,7 @@
 			"name": "Valeria Ciavatta",
 			"wiki": "Valeria_Ciavatta",
 			"importance": 19,
+			"born": "1959-01-16",
 			"office": "Q258045",
 			"from": "2014-04-01",
 			"to": "2014-10-01"
@@ -19936,6 +20316,8 @@
 			"name": "Gianfranco Terenzi",
 			"wiki": "Gianfranco_Terenzi",
 			"importance": 15,
+			"born": "1941-01-02",
+			"died": "2020-05-20",
 			"office": "Q258045",
 			"from": "2014-10-01",
 			"to": "2015-04-01"
@@ -19945,6 +20327,7 @@
 			"name": "Guerrino Zanotti",
 			"wiki": "Guerrino_Zanotti",
 			"importance": 13,
+			"born": "1962-10-24",
 			"office": "Q258045",
 			"from": "2014-10-01",
 			"to": "2015-04-01"
@@ -19954,6 +20337,7 @@
 			"name": "Andrea Belluzzi",
 			"wiki": "Andrea_Belluzzi",
 			"importance": 12,
+			"born": "1968-03-29",
 			"office": "Q258045",
 			"from": "2015-04-01",
 			"to": "2015-10-01"
@@ -19963,6 +20347,7 @@
 			"name": "Roberto Venturini",
 			"wiki": "Roberto_Venturini",
 			"importance": 12,
+			"born": "1960-12-30",
 			"office": "Q258045",
 			"from": "2015-04-01",
 			"to": "2015-10-01"
@@ -19972,6 +20357,7 @@
 			"name": "Lorella Stefanelli",
 			"wiki": "Lorella_Stefanelli",
 			"importance": 17,
+			"born": "1959-02-20",
 			"office": "Q258045",
 			"from": "2015-10-01",
 			"to": "2016-04-01"
@@ -19981,6 +20367,7 @@
 			"name": "Nicola Renzi",
 			"wiki": "Nicola_Renzi",
 			"importance": 17,
+			"born": "1979-07-18",
 			"office": "Q258045",
 			"from": "2015-10-01",
 			"to": "2016-04-01"
@@ -19990,6 +20377,7 @@
 			"name": "Gian Nicola Berti",
 			"wiki": "Gian_Nicola_Berti",
 			"importance": 14,
+			"born": "1960-08-09",
 			"office": "Q258045",
 			"from": "2016-04-01",
 			"to": "2016-10-01"
@@ -19999,6 +20387,7 @@
 			"name": "Massimo Andrea Ugolini",
 			"wiki": "Massimo_Andrea_Ugolini",
 			"importance": 12,
+			"born": "1978-07-26",
 			"office": "Q258045",
 			"from": "2016-04-01",
 			"to": "2016-10-01"
@@ -20008,6 +20397,7 @@
 			"name": "Fabio Berardi",
 			"wiki": "Fabio_Berardi",
 			"importance": 12,
+			"born": "1959-05-26",
 			"office": "Q258045",
 			"from": "2016-10-01",
 			"to": "2017-04-01"
@@ -20017,6 +20407,7 @@
 			"name": "Fabio Berardi",
 			"wiki": "Fabio_Berardi",
 			"importance": 12,
+			"born": "1959-05-26",
 			"office": "Q258045",
 			"from": "2016-10-01",
 			"to": "2017-04-01"
@@ -20026,6 +20417,7 @@
 			"name": "Marino Riccardi",
 			"wiki": "Marino_Riccardi",
 			"importance": 17,
+			"born": "1958-07-09",
 			"office": "Q258045",
 			"from": "2016-10-01",
 			"to": "2017-04-01"
@@ -20035,6 +20427,7 @@
 			"name": "Marino Riccardi",
 			"wiki": "Marino_Riccardi",
 			"importance": 17,
+			"born": "1958-07-09",
 			"office": "Q258045",
 			"from": "2016-10-01",
 			"to": "2017-03-30"
@@ -20044,6 +20437,7 @@
 			"name": "Mimma Zavoli",
 			"wiki": "Mimma_Zavoli",
 			"importance": 16,
+			"born": "1963-02-13",
 			"office": "Q258045",
 			"from": "2017-04-01",
 			"to": "2017-10-01"
@@ -20053,6 +20447,7 @@
 			"name": "Mimma Zavoli",
 			"wiki": "Mimma_Zavoli",
 			"importance": 16,
+			"born": "1963-02-13",
 			"office": "Q258045",
 			"from": "2017-04-01",
 			"to": "2017-10-01"
@@ -20062,6 +20457,7 @@
 			"name": "Vanessa D'Ambrosio",
 			"wiki": "Vanessa_D'Ambrosio",
 			"importance": 16,
+			"born": "1988-04-26",
 			"office": "Q258045",
 			"from": "2017-04-01",
 			"to": "2017-10-01"
@@ -20071,6 +20467,7 @@
 			"name": "Enrico Carattoni",
 			"wiki": "Enrico_Carattoni",
 			"importance": 11,
+			"born": "1985-05-18",
 			"office": "Q258045",
 			"from": "2017-10-01",
 			"to": "2018-04-01"
@@ -20080,6 +20477,7 @@
 			"name": "Enrico Carattoni",
 			"wiki": "Enrico_Carattoni",
 			"importance": 11,
+			"born": "1985-05-18",
 			"office": "Q258045",
 			"from": "2017-10-01",
 			"to": "2018-04-01"
@@ -20089,6 +20487,8 @@
 			"name": "Matteo Fiorini",
 			"wiki": "Matteo_Fiorini",
 			"importance": 12,
+			"born": "1978-02-10",
+			"died": "2026-08-21",
 			"office": "Q258045",
 			"from": "2017-10-01",
 			"to": "2018-04-01"
@@ -20098,6 +20498,7 @@
 			"name": "Matteo Ciacci",
 			"wiki": "Matteo_Ciacci",
 			"importance": 15,
+			"born": "1990-05-05",
 			"office": "Q258045",
 			"from": "2018-04-01",
 			"to": "2018-10-01"
@@ -20107,6 +20508,7 @@
 			"name": "Stefano Palmieri",
 			"wiki": "Stefano_Palmieri",
 			"importance": 18,
+			"born": "1964-09-18",
 			"office": "Q258045",
 			"from": "2018-04-01",
 			"to": "2018-10-01"
@@ -20116,6 +20518,7 @@
 			"name": "Luca Santolini",
 			"wiki": "Luca_Santolini",
 			"importance": 13,
+			"born": "1985-02-22",
 			"office": "Q258045",
 			"from": "2018-10-01",
 			"to": "2019-04-01"
@@ -20125,6 +20528,7 @@
 			"name": "Mirko Tomassoni",
 			"wiki": "Mirko_Tomassoni",
 			"importance": 13,
+			"born": "1969-04-24",
 			"office": "Q258045",
 			"from": "2018-10-01",
 			"to": "2019-04-01"
@@ -20134,6 +20538,7 @@
 			"name": "Michele Muratori",
 			"wiki": "Michele_Muratori",
 			"importance": 12,
+			"born": "1983-12-13",
 			"office": "Q258045",
 			"from": "2019-04-01",
 			"to": "2019-10-01"
@@ -20143,6 +20548,7 @@
 			"name": "Nicola Selva",
 			"wiki": "Nicola_Selva",
 			"importance": 11,
+			"born": "1962-07-04",
 			"office": "Q258045",
 			"from": "2019-04-01",
 			"to": "2019-10-01"
@@ -20152,6 +20558,7 @@
 			"name": "Luca Boschi",
 			"wiki": "Luca_Boschi",
 			"importance": 11,
+			"born": "1972-12-29",
 			"office": "Q258045",
 			"from": "2019-10-01",
 			"to": "2020-04-01"
@@ -20161,6 +20568,8 @@
 			"name": "Mariella Mularoni",
 			"wiki": "Mariella_Mularoni",
 			"importance": 19,
+			"born": "1962-10-15",
+			"died": "2026-05-29",
 			"office": "Q258045",
 			"from": "2019-10-01",
 			"to": "2020-04-01"
@@ -20170,6 +20579,7 @@
 			"name": "Alessandro Mancini",
 			"wiki": "Alessandro_Mancini",
 			"importance": 21,
+			"born": "1975-10-04",
 			"office": "Q258045",
 			"from": "2020-04-01",
 			"to": "2020-10-01"
@@ -20179,6 +20589,7 @@
 			"name": "Grazia Zafferani",
 			"wiki": "Grazia_Zafferani",
 			"importance": 19,
+			"born": "1972-12-31",
 			"office": "Q258045",
 			"from": "2020-04-01",
 			"to": "2020-10-01"
@@ -20188,6 +20599,7 @@
 			"name": "Alessandro Cardelli",
 			"wiki": "Alessandro_Cardelli",
 			"importance": 13,
+			"born": "1991-05-07",
 			"office": "Q258045",
 			"from": "2020-10-01",
 			"to": "2021-04-01"
@@ -20197,6 +20609,7 @@
 			"name": "Mirko Dolcini",
 			"wiki": "Mirko_Dolcini",
 			"importance": 8,
+			"born": "1973-11-13",
 			"office": "Q258045",
 			"from": "2020-10-01",
 			"to": "2021-04-01"
@@ -20206,6 +20619,7 @@
 			"name": "Gian Carlo Venturini",
 			"wiki": "Gian_Carlo_Venturini",
 			"importance": 11,
+			"born": "1962-02-25",
 			"office": "Q258045",
 			"from": "2021-04-01",
 			"to": "2021-10-01"
@@ -20215,6 +20629,7 @@
 			"name": "Marco Nicolini",
 			"wiki": "Marco_Nicolini",
 			"importance": 13,
+			"born": "1970-09-15",
 			"office": "Q258045",
 			"from": "2021-04-01",
 			"to": "2021-10-01"
@@ -20224,6 +20639,7 @@
 			"name": "Francesco Mussoni",
 			"wiki": "Francesco_Mussoni",
 			"importance": 17,
+			"born": "1971-05-15",
 			"office": "Q258045",
 			"from": "2021-10-01",
 			"to": "2022-04-01"
@@ -20233,6 +20649,7 @@
 			"name": "Giacomo Simoncini",
 			"wiki": "Giacomo_Simoncini",
 			"importance": 15,
+			"born": "1994-11-30",
 			"office": "Q258045",
 			"from": "2021-10-01",
 			"to": "2022-04-01"
@@ -20242,6 +20659,7 @@
 			"name": "Oscar Mina",
 			"wiki": "Oscar_Mina",
 			"importance": 14,
+			"born": "1958-09-24",
 			"office": "Q258045",
 			"from": "2022-04-01",
 			"to": "2022-10-01"
@@ -20251,6 +20669,7 @@
 			"name": "Paolo Rondelli",
 			"wiki": "Paolo_Rondelli",
 			"importance": 21,
+			"born": "1963-06-17",
 			"office": "Q258045",
 			"from": "2022-04-01",
 			"to": "2022-10-01"
@@ -20260,6 +20679,7 @@
 			"name": "Manuel Ciavatta",
 			"wiki": "Manuel_Ciavatta",
 			"importance": 13,
+			"born": "1976-12-27",
 			"office": "Q258045",
 			"from": "2022-10-01",
 			"to": "2023-04-01"
@@ -20269,6 +20689,7 @@
 			"name": "Maria Luisa Berti",
 			"wiki": "Maria_Luisa_Berti",
 			"importance": 19,
+			"born": "1971-10-06",
 			"office": "Q258045",
 			"from": "2022-10-01",
 			"to": "2023-04-01"
@@ -20278,6 +20699,7 @@
 			"name": "Filippo Tamagnini",
 			"wiki": "Filippo_Tamagnini",
 			"importance": 17,
+			"born": "1972-01-30",
 			"office": "Q258045",
 			"from": "2023-10-01",
 			"to": "2024-04-01"
@@ -20287,6 +20709,7 @@
 			"name": "Lorenzo Bugli",
 			"wiki": "Lorenzo_Bugli",
 			"importance": 11,
+			"born": "1995-02-20",
 			"office": "Q258045",
 			"from": "2025-10-01",
 			"to": "2026-04-01"
@@ -20296,6 +20719,7 @@
 			"name": "Matteo Rossi",
 			"wiki": "Matteo_Rossi_(politician)",
 			"importance": 11,
+			"born": "1986-07-09",
 			"office": "Q258045",
 			"from": "2025-10-01",
 			"to": "2026-04-01"
@@ -20305,6 +20729,7 @@
 			"name": "William Casali",
 			"wiki": "William_Casali",
 			"importance": 7,
+			"born": "1976-11-15",
 			"office": "Q258045",
 			"from": "2026-10-01"
 		},
@@ -20313,6 +20738,7 @@
 			"name": "Alice Mina",
 			"wiki": "Alice_Mina",
 			"importance": 11,
+			"born": "1987-04-22",
 			"office": "Q258045"
 		},
 		{
@@ -20356,6 +20782,8 @@
 			"name": "Domenico Maria Belzoppi",
 			"wiki": "Domenico_Maria_Belzoppi",
 			"importance": 4,
+			"born": "1796-11-14",
+			"died": "1864-02-08",
 			"office": "Q258045"
 		},
 		{
@@ -20410,12 +20838,14 @@
 			"name": "Gerardo Giovagnoli",
 			"wiki": "Gerardo_Giovagnoli",
 			"importance": 6,
+			"born": "1976-05-31",
 			"office": "Q258045"
 		},
 		{
 			"wd": "Q3761114",
 			"name": "Germano De Biagi",
 			"importance": 3,
+			"born": "1940",
 			"office": "Q258045"
 		},
 		{
@@ -20435,6 +20865,8 @@
 			"name": "Gian Luigi Berti",
 			"wiki": "Gian_Luigi_Berti",
 			"importance": 5,
+			"born": "1930-05-16",
+			"died": "2014-02-27",
 			"office": "Q258045"
 		},
 		{
@@ -20448,6 +20880,8 @@
 			"name": "Giuseppe Amici",
 			"wiki": "Giuseppe_Amici",
 			"importance": 6,
+			"born": "1939-01-06",
+			"died": "2006-02-23",
 			"office": "Q258045"
 		},
 		{
@@ -20461,6 +20895,8 @@
 			"name": "Giuseppe Maiani",
 			"wiki": "Giuseppe_Maiani",
 			"importance": 4,
+			"born": "1924-11-05",
+			"died": "2016-05-12",
 			"office": "Q258045"
 		},
 		{
@@ -20498,12 +20934,15 @@
 			"wd": "Q126489806",
 			"name": "Marino Fattori",
 			"importance": 1,
+			"born": "1897-07-22",
+			"died": "1945-05-06",
 			"office": "Q258045"
 		},
 		{
 			"wd": "Q3848227",
 			"name": "Marino Zanotti",
 			"importance": 3,
+			"born": "1952-04-29",
 			"office": "Q258045"
 		},
 		{
@@ -20511,6 +20950,7 @@
 			"name": "Severiano Tura",
 			"wiki": "Severiano_Tura",
 			"importance": 3,
+			"born": "1953~c",
 			"office": "Q258045"
 		},
 		{
@@ -20524,6 +20964,7 @@
 			"name": "Vladimiro Selva",
 			"wiki": "Vladimiro_Selva",
 			"importance": 10,
+			"born": "1970-10-19",
 			"office": "Q258045"
 		}
 	]

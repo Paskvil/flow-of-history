@@ -46,6 +46,8 @@
 			"name": "Frederick I of Prussia",
 			"wiki": "Frederick_I_of_Prussia",
 			"importance": 64,
+			"born": "1657-07-11",
+			"died": "1713-02-25",
 			"office": "Q3240735",
 			"from": "1701-01-18",
 			"to": "1713-02-25"
@@ -55,6 +57,8 @@
 			"name": "Friedrich Wilhelm I of Prussia",
 			"wiki": "Frederick_William_I_of_Prussia",
 			"importance": 61,
+			"born": "1688-08-14",
+			"died": "1740-05-31",
 			"office": "Q3240735",
 			"from": "1713-02-25",
 			"to": "1740-05-31"
@@ -64,6 +68,8 @@
 			"name": "Frederick II of Prussia",
 			"wiki": "Frederick_the_Great",
 			"importance": 124,
+			"born": "1712-01-24",
+			"died": "1786-08-17",
 			"office": "Q3240735",
 			"from": "1740",
 			"to": "1786"
@@ -73,6 +79,8 @@
 			"name": "Friedrich Wilhelm II of Prussia",
 			"wiki": "Frederick_William_II_of_Prussia",
 			"importance": 55,
+			"born": "1744-09-25",
+			"died": "1797-11-16",
 			"office": "Q3240735",
 			"from": "1786-08-17",
 			"to": "1797-11-16"
@@ -82,6 +90,8 @@
 			"name": "Frederick William III of Prussia",
 			"wiki": "Frederick_William_III",
 			"importance": 61,
+			"born": "1770-08-03",
+			"died": "1840-06-07",
 			"office": "Q3240735",
 			"from": "1797",
 			"to": "1840"
@@ -91,6 +101,8 @@
 			"name": "Frederick William IV of Prussia",
 			"wiki": "Frederick_William_IV",
 			"importance": 66,
+			"born": "1795-10-15",
+			"died": "1861-01-02",
 			"office": "Q3240735",
 			"from": "1840-06-07",
 			"to": "1861-01-02"
@@ -100,6 +112,8 @@
 			"name": "Wilhelm I",
 			"wiki": "Wilhelm_I",
 			"importance": 92,
+			"born": "1797-03-22",
+			"died": "1888-03-09",
 			"office": "Q3240735",
 			"from": "1861-01-02",
 			"to": "1888-03-09"
@@ -109,6 +123,8 @@
 			"name": "Frederick III, German Emperor",
 			"wiki": "Frederick_III,_German_Emperor",
 			"importance": 76,
+			"born": "1831-10-18",
+			"died": "1888-06-15",
 			"office": "Q3240735",
 			"from": "1888-03-09",
 			"to": "1888-06-15"
@@ -118,6 +134,8 @@
 			"name": "Wilhelm II",
 			"wiki": "Wilhelm_II",
 			"importance": 130,
+			"born": "1859-01-27",
+			"died": "1941-06-04",
 			"office": "Q3240735",
 			"from": "1888-06-15",
 			"to": "1918-11-09"
@@ -127,6 +145,8 @@
 			"name": "Friedrich Ebert",
 			"wiki": "Friedrich_Ebert",
 			"importance": 79,
+			"born": "1871-02-04",
+			"died": "1925-02-28",
 			"office": "Q157740",
 			"from": "1919-02-11",
 			"to": "1925-02-28"
@@ -136,6 +156,8 @@
 			"name": "Paul von Hindenburg",
 			"wiki": "Paul_von_Hindenburg",
 			"importance": 109,
+			"born": "1847-10-02",
+			"died": "1934-08-02",
 			"office": "Q157740",
 			"from": "1925-05-12",
 			"to": "1934-08-02"
@@ -145,6 +167,8 @@
 			"name": "Adolf Hitler",
 			"wiki": "Adolf_Hitler",
 			"importance": 329,
+			"born": "1889-04-20",
+			"died": "1945-04-30",
 			"office": "Q157740",
 			"from": "1934-08-02",
 			"to": "1945-04-30"
@@ -154,6 +178,8 @@
 			"name": "Karl Dönitz",
 			"wiki": "Karl_Dönitz",
 			"importance": 88,
+			"born": "1891-09-16",
+			"died": "1980-12-24",
 			"office": "Q157740",
 			"from": "1945-04-30",
 			"to": "1945-05-23"

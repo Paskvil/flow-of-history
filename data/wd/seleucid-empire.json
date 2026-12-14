@@ -33,6 +33,8 @@
 			"name": "Seleucus I Nicator",
 			"wiki": "Seleucus_I_Nicator",
 			"importance": 74,
+			"born": "-357",
+			"died": "-280",
 			"office": "Q28089939",
 			"from": "-311",
 			"to": "-280"
@@ -42,6 +44,8 @@
 			"name": "Antiochus I Soter",
 			"wiki": "Antiochus_I_Soter",
 			"importance": 52,
+			"born": "-323",
+			"died": "-260",
 			"office": "Q28089939",
 			"from": "-280",
 			"to": "-260"
@@ -50,6 +54,8 @@
 			"wd": "Q888435",
 			"name": "Seleucus",
 			"importance": 6,
+			"born": "-292",
+			"died": "-265",
 			"office": "Q28089939",
 			"from": "-279",
 			"to": "-265"
@@ -59,6 +65,8 @@
 			"name": "Antiochus II Theos",
 			"wiki": "Antiochus_II_Theos",
 			"importance": 47,
+			"born": "-285",
+			"died": "-245",
 			"office": "Q28089939",
 			"from": "-260",
 			"to": "-245"
@@ -68,6 +76,8 @@
 			"name": "Seleucus II Callinicus",
 			"wiki": "Seleucus_II_Callinicus",
 			"importance": 46,
+			"born": "-264",
+			"died": "-224",
 			"office": "Q28089939",
 			"from": "-245",
 			"to": "-224"
@@ -77,6 +87,8 @@
 			"name": "Seleucus III Ceraunus",
 			"wiki": "Seleucus_III_Ceraunus",
 			"importance": 41,
+			"born": "-242",
+			"died": "-222",
 			"office": "Q28089939",
 			"from": "-224",
 			"to": "-222"
@@ -86,6 +98,8 @@
 			"name": "Antiochus III the Great",
 			"wiki": "Antiochus_III_the_Great",
 			"importance": 64,
+			"born": "-241",
+			"died": "-186-06-30",
 			"office": "Q28089939",
 			"from": "-223",
 			"to": "-186"
@@ -95,6 +109,8 @@
 			"name": "Antiochus III the Great",
 			"wiki": "Antiochus_III_the_Great",
 			"importance": 64,
+			"born": "-241",
+			"died": "-186-06-30",
 			"office": "Q28089939",
 			"from": "-222",
 			"to": "-186"
@@ -104,6 +120,8 @@
 			"name": "Antiochus",
 			"wiki": "Antiochus_(son_of_Antiochus_III_the_Great)",
 			"importance": 11,
+			"born": "-220",
+			"died": "-192",
 			"office": "Q28089939",
 			"from": "-209",
 			"to": "-192"
@@ -113,6 +131,8 @@
 			"name": "Seleucus IV Philopator",
 			"wiki": "Seleucus_IV_Philopator",
 			"importance": 41,
+			"born": "-216",
+			"died": "-174",
 			"office": "Q28089939",
 			"from": "-186",
 			"to": "-174"
@@ -122,6 +142,8 @@
 			"name": "Antiochus IV Epiphanes",
 			"wiki": "Antiochus_IV_Epiphanes",
 			"importance": 57,
+			"born": "-214",
+			"died": "-163",
 			"office": "Q28089939",
 			"from": "-174",
 			"to": "-163"
@@ -131,6 +153,8 @@
 			"name": "Antiochus V",
 			"wiki": "Antiochus_V_Eupator",
 			"importance": 38,
+			"born": "-172",
+			"died": "-161",
 			"office": "Q28089939",
 			"from": "-162",
 			"to": "-160"
@@ -140,6 +164,8 @@
 			"name": "Demetrius I Soter",
 			"wiki": "Demetrius_I_Soter",
 			"importance": 41,
+			"born": "-186",
+			"died": "-149",
 			"office": "Q28089939",
 			"from": "-160",
 			"to": "-149"
@@ -149,6 +175,8 @@
 			"name": "Alexander Balas",
 			"wiki": "Alexander_Balas",
 			"importance": 37,
+			"born": "-150~c",
+			"died": "-144",
 			"office": "Q28089939",
 			"from": "-149",
 			"to": "-145"
@@ -158,6 +186,8 @@
 			"name": "Antiochus XII Dionysus",
 			"wiki": "Antiochus_XII_Dionysus",
 			"importance": 34,
+			"born": "-150~c",
+			"died": "-83",
 			"office": "Q28089939",
 			"from": "-86",
 			"to": "-81"
@@ -167,6 +197,8 @@
 			"name": "Antiochus XIII Asiaticus",
 			"wiki": "Antiochus_XIII_Asiaticus",
 			"importance": 35,
+			"born": "-84",
+			"died": "-63",
 			"office": "Q28089939",
 			"from": "-68",
 			"to": "-63"
@@ -176,6 +208,8 @@
 			"name": "Achaeus",
 			"wiki": "Achaeus_(son_of_Seleucus_I_Nicator)",
 			"importance": 10,
+			"born": "-400~c",
+			"died": "-300~c",
 			"office": "Q28089939"
 		},
 		{
@@ -183,6 +217,8 @@
 			"name": "Alexandros II Zabinas",
 			"wiki": "Alexander_II_Zabinas",
 			"importance": 35,
+			"born": "-200~c",
+			"died": "-122",
 			"office": "Q28089939"
 		},
 		{
@@ -190,6 +226,8 @@
 			"name": "Andromachus",
 			"wiki": "Andromachus_(son_of_Achaeus)",
 			"importance": 11,
+			"born": "-300~c",
+			"died": "-300~c",
 			"office": "Q28089939"
 		},
 		{
@@ -203,6 +241,8 @@
 			"name": "Antiochis",
 			"wiki": "Antiochis_(sister_of_Antiochus_III)",
 			"importance": 12,
+			"born": "-241~d",
+			"died": "-260~c",
 			"office": "Q28089939"
 		},
 		{
@@ -210,6 +250,8 @@
 			"name": "Antiochus",
 			"wiki": "Antiochus_(son_of_Seleucus_IV)",
 			"importance": 11,
+			"born": "-200~c",
+			"died": "-169",
 			"office": "Q28089939"
 		},
 		{
@@ -217,6 +259,7 @@
 			"name": "Antiochus Hierax",
 			"wiki": "Antiochus_Hierax",
 			"importance": 25,
+			"died": "-225",
 			"office": "Q28089939"
 		},
 		{
@@ -224,6 +267,8 @@
 			"name": "Antiochus IX Cyzicenus",
 			"wiki": "Antiochus_IX_Cyzicenus",
 			"importance": 34,
+			"born": "-134",
+			"died": "-95",
 			"office": "Q28089939"
 		},
 		{
@@ -231,6 +276,8 @@
 			"name": "Antiochus VI Dionysus",
 			"wiki": "Antiochus_VI_Dionysus",
 			"importance": 37,
+			"born": "-147",
+			"died": "-141",
 			"office": "Q28089939"
 		},
 		{
@@ -238,6 +285,8 @@
 			"name": "Antiochus VII Sidetes",
 			"wiki": "Antiochus_VII_Sidetes",
 			"importance": 38,
+			"born": "-163",
+			"died": "-129",
 			"office": "Q28089939"
 		},
 		{
@@ -245,6 +294,8 @@
 			"name": "Antiochus VIII Grypus",
 			"wiki": "Antiochus_VIII_Grypus",
 			"importance": 33,
+			"born": "-140",
+			"died": "-95",
 			"office": "Q28089939"
 		},
 		{
@@ -252,6 +303,8 @@
 			"name": "Antiochus X Eusebes",
 			"wiki": "Antiochus_X_Eusebes",
 			"importance": 34,
+			"born": "-200~c",
+			"died": "-87",
 			"office": "Q28089939"
 		},
 		{
@@ -259,6 +312,8 @@
 			"name": "Antiochus XI Epiphanes",
 			"wiki": "Antiochus_XI_Epiphanes",
 			"importance": 34,
+			"born": "-110~d",
+			"died": "-91",
 			"office": "Q28089939"
 		},
 		{
@@ -273,6 +328,8 @@
 			"name": "Cleopatra IV of Egypt",
 			"wiki": "Cleopatra_IV",
 			"importance": 41,
+			"born": "-137",
+			"died": "-111",
 			"office": "Q28089939"
 		},
 		{
@@ -280,6 +337,8 @@
 			"name": "Cleopatra Selene of Egypt and Syria",
 			"wiki": "Cleopatra_Selene_of_Syria",
 			"importance": 35,
+			"born": "-134",
+			"died": "-68",
 			"office": "Q28089939"
 		},
 		{
@@ -287,6 +346,8 @@
 			"name": "Cleopatra Thea",
 			"wiki": "Cleopatra_Thea",
 			"importance": 40,
+			"born": "-163",
+			"died": "-120",
 			"office": "Q28089939"
 		},
 		{
@@ -294,6 +355,8 @@
 			"name": "Demetrius II Nicator",
 			"wiki": "Demetrius_II_Nicator",
 			"importance": 38,
+			"born": "-160",
+			"died": "-124",
 			"office": "Q28089939"
 		},
 		{
@@ -301,6 +364,8 @@
 			"name": "Demetrius III Eucaerus",
 			"wiki": "Demetrius_III_Eucaerus",
 			"importance": 35,
+			"born": "-150~c",
+			"died": "-87",
 			"office": "Q28089939"
 		},
 		{
@@ -315,12 +380,15 @@
 			"name": "Diodotus Tryphon",
 			"wiki": "Diodotus_Tryphon",
 			"importance": 38,
+			"born": "-150~c",
+			"died": "-137",
 			"office": "Q28089939"
 		},
 		{
 			"wd": "Q1271627",
 			"name": "Heracleon",
 			"importance": 2,
+			"born": "-200~c",
 			"office": "Q28089939"
 		},
 		{
@@ -328,6 +396,8 @@
 			"name": "Hermeias",
 			"wiki": "Hermeias",
 			"importance": 9,
+			"born": "-300~c",
+			"died": "-219",
 			"office": "Q28089939"
 		},
 		{
@@ -335,6 +405,8 @@
 			"name": "Laodice I",
 			"wiki": "Laodice_I",
 			"importance": 23,
+			"born": "-300~c",
+			"died": "-260~c",
 			"office": "Q28089939"
 		},
 		{
@@ -342,6 +414,8 @@
 			"name": "Laodice II",
 			"wiki": "Laodice_II",
 			"importance": 20,
+			"born": "-300~c",
+			"died": "-300~c",
 			"office": "Q28089939"
 		},
 		{
@@ -349,6 +423,8 @@
 			"name": "Laodice III",
 			"wiki": "Laodice_III",
 			"importance": 26,
+			"born": "-300~c",
+			"died": "-200~c",
 			"office": "Q28089939"
 		},
 		{
@@ -356,6 +432,8 @@
 			"name": "Laodice of Pontus",
 			"wiki": "Laodice_of_Pontus",
 			"importance": 14,
+			"born": "-300~c",
+			"died": "-260~c",
 			"office": "Q28089939"
 		},
 		{
@@ -363,12 +441,15 @@
 			"name": "Laodice VII Thea",
 			"wiki": "Laodice_VII_Thea",
 			"importance": 14,
+			"born": "-101~c",
+			"died": "-100~c",
 			"office": "Q28089939"
 		},
 		{
 			"wd": "Q1805703",
 			"name": "Laodike",
 			"importance": 3,
+			"born": "-200~c",
 			"office": "Q28089939"
 		},
 		{
@@ -376,6 +457,7 @@
 			"name": "Nysa",
 			"wiki": "Nysa_(wife_of_Pharnaces_I_of_Pontus)",
 			"importance": 8,
+			"born": "-150~c",
 			"office": "Q28089939"
 		},
 		{
@@ -383,6 +465,8 @@
 			"name": "Philip I Philadelphus",
 			"wiki": "Philip_I_Philadelphus",
 			"importance": 34,
+			"born": "-124",
+			"died": "-82",
 			"office": "Q28089939"
 		},
 		{
@@ -390,6 +474,8 @@
 			"name": "Philip II Philoromaeus",
 			"wiki": "Philip_II_Philoromaeus",
 			"importance": 33,
+			"born": "-50~c",
+			"died": "-50~d",
 			"office": "Q28089939"
 		},
 		{
@@ -397,6 +483,7 @@
 			"name": "Rhodogune of Parthia",
 			"wiki": "Rhodogune_of_Parthia",
 			"importance": 16,
+			"born": "-101~c",
 			"office": "Q28089939"
 		},
 		{
@@ -410,6 +497,8 @@
 			"name": "Seleucus V",
 			"wiki": "Seleucus_V_Philometor",
 			"importance": 32,
+			"born": "-200~c",
+			"died": "-124",
 			"office": "Q28089939"
 		},
 		{
@@ -417,6 +506,8 @@
 			"name": "Seleucus VI Epiphanes",
 			"wiki": "Seleucus_VI_Epiphanes",
 			"importance": 34,
+			"born": "-150~c",
+			"died": "-93",
 			"office": "Q28089939"
 		},
 		{
@@ -424,6 +515,7 @@
 			"name": "Seleucus VII Kybiosaktes",
 			"wiki": "Seleucus_VII_Philometor",
 			"importance": 28,
+			"died": "-50~d",
 			"office": "Q28089939"
 		},
 		{
@@ -438,6 +530,8 @@
 			"name": "Stratonice of Macedon",
 			"wiki": "Stratonice_of_Macedon",
 			"importance": 17,
+			"born": "-250~c",
+			"died": "-300~c",
 			"office": "Q28089939"
 		},
 		{
@@ -445,6 +539,8 @@
 			"name": "Stratonice of Syria",
 			"wiki": "Stratonice_of_Syria",
 			"importance": 28,
+			"born": "-317",
+			"died": "-267",
 			"office": "Q28089939"
 		},
 		{
@@ -452,6 +548,8 @@
 			"name": "Tryphaena",
 			"wiki": "Tryphaena",
 			"importance": 22,
+			"born": "-140",
+			"died": "-111",
 			"office": "Q28089939"
 		}
 	]

@@ -62,6 +62,8 @@
 			"name": "Albert von Levetzow",
 			"wiki": "Albert_von_Levetzow",
 			"importance": 7,
+			"born": "1827-09-12",
+			"died": "1903-08-12",
 			"office": "Q1312424",
 			"from": "1881",
 			"to": "1884"
@@ -71,6 +73,8 @@
 			"name": "Albert von Levetzow",
 			"wiki": "Albert_von_Levetzow",
 			"importance": 7,
+			"born": "1827-09-12",
+			"died": "1903-08-12",
 			"office": "Q1312424",
 			"from": "1888",
 			"to": "1895"
@@ -80,6 +84,8 @@
 			"name": "Friedrich Ebert",
 			"wiki": "Friedrich_Ebert",
 			"importance": 79,
+			"born": "1871-02-04",
+			"died": "1925-02-28",
 			"office": "Q157740",
 			"from": "1919-02-11",
 			"to": "1925-02-28"
@@ -89,6 +95,8 @@
 			"name": "Paul von Hindenburg",
 			"wiki": "Paul_von_Hindenburg",
 			"importance": 109,
+			"born": "1847-10-02",
+			"died": "1934-08-02",
 			"office": "Q157740",
 			"from": "1925-05-12",
 			"to": "1934-08-02"
@@ -98,6 +106,8 @@
 			"name": "Adolf Hitler",
 			"wiki": "Adolf_Hitler",
 			"importance": 329,
+			"born": "1889-04-20",
+			"died": "1945-04-30",
 			"office": "Q157740",
 			"from": "1934-08-02",
 			"to": "1945-04-30"
@@ -107,6 +117,8 @@
 			"name": "Karl Dönitz",
 			"wiki": "Karl_Dönitz",
 			"importance": 88,
+			"born": "1891-09-16",
+			"died": "1980-12-24",
 			"office": "Q157740",
 			"from": "1945-04-30",
 			"to": "1945-05-23"

@@ -33,6 +33,8 @@
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
 			"importance": 128,
+			"born": "1500-03-05",
+			"died": "1558-10-01",
 			"office": "Q58876855"
 		},
 		{
@@ -40,6 +42,8 @@
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
 			"importance": 111,
+			"born": "1527-05-31",
+			"died": "1598-09-13",
 			"office": "Q58876855"
 		}
 	]

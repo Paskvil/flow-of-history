@@ -125,6 +125,8 @@
 			"name": "Charlemagne",
 			"wiki": "Charlemagne",
 			"importance": 191,
+			"born": "742-04-06",
+			"died": "814-02-01",
 			"office": "Q181765",
 			"from": "800-12-29",
 			"to": "814-02-01"
@@ -134,6 +136,8 @@
 			"name": "Charles the Bald",
 			"wiki": "Charles_the_Bald",
 			"importance": 86,
+			"born": "823-06-17",
+			"died": "877-10-10",
 			"office": "Q181765",
 			"from": "875",
 			"to": "877"
@@ -143,6 +147,8 @@
 			"name": "Guy III of Spoleto",
 			"wiki": "Guy_III_of_Spoleto",
 			"importance": 46,
+			"born": "855",
+			"died": "894-12-16",
 			"office": "Q181765",
 			"from": "889-02-20",
 			"to": "894-11"
@@ -152,6 +158,8 @@
 			"name": "Lambert II of Spoleto",
 			"wiki": "Lambert_of_Italy",
 			"importance": 47,
+			"born": "876",
+			"died": "898-10-19",
 			"office": "Q181765",
 			"from": "894-11",
 			"to": "898-10-19"
@@ -161,6 +169,8 @@
 			"name": "Louis the Blind",
 			"wiki": "Louis_the_Blind",
 			"importance": 42,
+			"born": "880",
+			"died": "928-06-10",
 			"office": "Q181765",
 			"from": "901-02-27",
 			"to": "905-07-26"
@@ -170,6 +180,8 @@
 			"name": "Berengar I of Italy",
 			"wiki": "Berengar_I_of_Italy",
 			"importance": 48,
+			"born": "840~d",
+			"died": "924-04-12",
 			"office": "Q181765",
 			"from": "915-12",
 			"to": "924-04-12"
@@ -179,6 +191,8 @@
 			"name": "Otto I the Great",
 			"wiki": "Otto_the_Great",
 			"importance": 91,
+			"born": "912-11-28",
+			"died": "973-05-12",
 			"office": "Q181765",
 			"from": "962-02-07",
 			"to": "973-05-12"
@@ -188,6 +202,8 @@
 			"name": "Otto II",
 			"wiki": "Otto_II,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "955",
+			"died": "983-12-07",
 			"office": "Q181765",
 			"from": "973-05-12",
 			"to": "983-12-12"
@@ -197,6 +213,8 @@
 			"name": "Otto III",
 			"wiki": "Otto_III,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "980",
+			"died": "1002-01-23",
 			"office": "Q181765",
 			"from": "996-05-26",
 			"to": "1002-01-29"
@@ -206,6 +224,8 @@
 			"name": "Henry II, Holy Roman Emperor",
 			"wiki": "Henry_II,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "973-05-11",
+			"died": "1024-07-19",
 			"office": "Q181765",
 			"from": "1014-02-20",
 			"to": "1024-07-19"
@@ -215,6 +235,8 @@
 			"name": "Conrad II",
 			"wiki": "Conrad_II,_Holy_Roman_Emperor",
 			"importance": 54,
+			"born": "990",
+			"died": "1039-06-04",
 			"office": "Q181765",
 			"from": "1027-04-01",
 			"to": "1039-06-10"
@@ -224,6 +246,8 @@
 			"name": "Henry III",
 			"wiki": "Henry_III,_Holy_Roman_Emperor",
 			"importance": 59,
+			"born": "1016-11-03",
+			"died": "1056-10-05",
 			"office": "Q181765",
 			"from": "1046-12-31",
 			"to": "1056-10-11"
@@ -233,6 +257,8 @@
 			"name": "Henry IV",
 			"wiki": "Henry_IV,_Holy_Roman_Emperor",
 			"importance": 72,
+			"born": "1050-11-17",
+			"died": "1106-08-14",
 			"office": "Q181765",
 			"from": "1084",
 			"to": "1106-01-07"
@@ -242,6 +268,8 @@
 			"name": "Henry V",
 			"wiki": "Henry_V,_Holy_Roman_Emperor",
 			"importance": 55,
+			"born": "1086-08-17",
+			"died": "1125-05-30",
 			"office": "Q181765",
 			"from": "1111-04-20",
 			"to": "1125-05-30"
@@ -251,6 +279,8 @@
 			"name": "Lothair III",
 			"wiki": "Lothair_III,_Holy_Roman_Emperor",
 			"importance": 49,
+			"born": "1075-06-15",
+			"died": "1137-12-11",
 			"office": "Q181765",
 			"from": "1133",
 			"to": "1137"
@@ -260,6 +290,8 @@
 			"name": "Frederick Barbarossa",
 			"wiki": "Frederick_Barbarossa",
 			"importance": 101,
+			"born": "1122-12",
+			"died": "1190-06-17",
 			"office": "Q181765",
 			"from": "1155",
 			"to": "1190-06-10"
@@ -269,6 +301,8 @@
 			"name": "Henry VI",
 			"wiki": "Henry_VI,_Holy_Roman_Emperor",
 			"importance": 58,
+			"born": "1165-11-08",
+			"died": "1197-10-05",
 			"office": "Q181765",
 			"from": "1191",
 			"to": "1197-10-05"
@@ -278,6 +312,8 @@
 			"name": "Otto IV, Holy Roman Emperor",
 			"wiki": "Otto_IV,_Holy_Roman_Emperor",
 			"importance": 58,
+			"born": "1175",
+			"died": "1218-05-26",
 			"office": "Q181765",
 			"from": "1209",
 			"to": "1218"
@@ -287,6 +323,8 @@
 			"name": "Frederick II, Holy Roman Emperor",
 			"wiki": "Frederick_II,_Holy_Roman_Emperor",
 			"importance": 93,
+			"born": "1195-01-02",
+			"died": "1250-12-20",
 			"office": "Q181765",
 			"from": "1220-11-29",
 			"to": "1250-12-20"
@@ -296,6 +334,8 @@
 			"name": "Henry VII, Holy Roman Emperor",
 			"wiki": "Henry_VII,_Holy_Roman_Emperor",
 			"importance": 52,
+			"born": "1275-07-12",
+			"died": "1313-09-01",
 			"office": "Q181765",
 			"from": "1312-07-07",
 			"to": "1313-09-01"
@@ -305,6 +345,8 @@
 			"name": "Louis IV of Bavaria",
 			"wiki": "Louis_IV,_Holy_Roman_Emperor",
 			"importance": 58,
+			"born": "1282-04-08",
+			"died": "1347-10-19",
 			"office": "Q181765",
 			"from": "1328",
 			"to": "1347"
@@ -314,6 +356,8 @@
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
 			"importance": 83,
+			"born": "1316-05-14",
+			"died": "1378-11-29",
 			"office": "Q181765",
 			"from": "1355-01-14",
 			"to": "1378-12-07"
@@ -323,6 +367,8 @@
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1368-02-22",
+			"died": "1437-12-18",
 			"office": "Q181765",
 			"from": "1433",
 			"to": "1437"
@@ -332,6 +378,8 @@
 			"name": "Frederick III, Holy Roman Emperor",
 			"wiki": "Frederick_III,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "1415-09-30",
+			"died": "1493-08-27",
 			"office": "Q181765",
 			"from": "1452-03-28",
 			"to": "1493-08-28"
@@ -341,6 +389,8 @@
 			"name": "Maximilian I",
 			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
 			"importance": 81,
+			"born": "1459-03-31",
+			"died": "1519-01-22",
 			"office": "Q181765",
 			"from": "1508-02-14",
 			"to": "1519-01-22"
@@ -350,6 +400,8 @@
 			"name": "Charles V, Holy Roman Emperor",
 			"wiki": "Charles_V,_Holy_Roman_Emperor",
 			"importance": 128,
+			"born": "1500-03-05",
+			"died": "1558-10-01",
 			"office": "Q181765",
 			"from": "1519",
 			"to": "1556-02-05"
@@ -359,6 +411,8 @@
 			"name": "Ferdinand I, Holy Roman Emperor",
 			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
 			"importance": 78,
+			"born": "1503-03-20",
+			"died": "1564-07-25",
 			"office": "Q181765",
 			"from": "1556-08-27",
 			"to": "1564-07-25"
@@ -368,6 +422,8 @@
 			"name": "Maximilian II, Holy Roman Emperor",
 			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "1527-08-10",
+			"died": "1576-10-12",
 			"office": "Q181765",
 			"from": "1564-07-25",
 			"to": "1576-10-12"
@@ -377,6 +433,8 @@
 			"name": "Emperor Rudolf II",
 			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1552-07-28",
+			"died": "1612-01-20",
 			"office": "Q181765",
 			"from": "1576-10-12",
 			"to": "1612-01-20"
@@ -386,6 +444,8 @@
 			"name": "Matthias, Holy Roman Emperor",
 			"wiki": "Matthias,_Holy_Roman_Emperor",
 			"importance": 60,
+			"born": "1557-03-06",
+			"died": "1619-03-20",
 			"office": "Q181765",
 			"from": "1612-06-13",
 			"to": "1619-03-20"
@@ -395,6 +455,8 @@
 			"name": "Ferdinand II, Holy Roman Emperor",
 			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1578-07-09",
+			"died": "1637-02-15",
 			"office": "Q181765",
 			"from": "1619-08-28",
 			"to": "1637-02-15"
@@ -404,6 +466,8 @@
 			"name": "Ferdinand III, Holy Roman Emperor",
 			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1608-07-13",
+			"died": "1657-04-02",
 			"office": "Q181765",
 			"from": "1637-11-18",
 			"to": "1657-04-02"
@@ -413,6 +477,8 @@
 			"name": "Leopold I, Holy Roman Emperor",
 			"wiki": "Leopold_I,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1640-06-09",
+			"died": "1705-05-05",
 			"office": "Q181765",
 			"from": "1658-07-18",
 			"to": "1705-05-05"
@@ -422,6 +488,8 @@
 			"name": "Joseph I, Holy Roman Emperor",
 			"wiki": "Joseph_I,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1678-07-26",
+			"died": "1711-04-17",
 			"office": "Q181765",
 			"from": "1705-05-05",
 			"to": "1711-04-17"
@@ -431,6 +499,8 @@
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
 			"importance": 80,
+			"born": "1685-10-01",
+			"died": "1740-10-20",
 			"office": "Q181765",
 			"from": "1711",
 			"to": "1740"
@@ -440,6 +510,8 @@
 			"name": "Charles VII, Holy Roman Emperor",
 			"wiki": "Charles_VII,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "1697-08-06",
+			"died": "1745-01-20",
 			"office": "Q181765",
 			"from": "1742-01-24",
 			"to": "1745-01-20"
@@ -449,6 +521,8 @@
 			"name": "Francis I, Holy Roman Emperor",
 			"wiki": "Francis_I,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1708-12-08",
+			"died": "1765-08-18",
 			"office": "Q181765",
 			"from": "1745-10-04",
 			"to": "1765-08-18"
@@ -458,6 +532,8 @@
 			"name": "Joseph II, Holy Roman Emperor",
 			"wiki": "Joseph_II",
 			"importance": 83,
+			"born": "1741-03-13",
+			"died": "1790-02-20",
 			"office": "Q181765",
 			"from": "1765",
 			"to": "1790"
@@ -467,6 +543,8 @@
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1747-05-05",
+			"died": "1792-03-01",
 			"office": "Q181765",
 			"from": "1790-10-06",
 			"to": "1792-03-01"
@@ -476,6 +554,8 @@
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
 			"importance": 90,
+			"born": "1768-02-12",
+			"died": "1835-03-02",
 			"office": "Q181765",
 			"from": "1792-07-05",
 			"to": "1806-08-06"

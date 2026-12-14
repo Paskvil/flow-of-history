@@ -33,6 +33,8 @@
 			"name": "William II of Athens",
 			"wiki": "William_II_of_Athens",
 			"importance": 18,
+			"born": "1312",
+			"died": "1338-08-22",
 			"office": "Q61793446",
 			"from": "1319",
 			"to": "1338"
@@ -42,6 +44,8 @@
 			"name": "John, marquess of Randazzo",
 			"wiki": "John_of_Randazzo",
 			"importance": 17,
+			"born": "1317",
+			"died": "1348-04-03",
 			"office": "Q61793446",
 			"from": "1338",
 			"to": "1348"
@@ -51,6 +55,7 @@
 			"name": "Frederick I, Duke of Athens and Neopatria",
 			"wiki": "Frederick_of_Randazzo",
 			"importance": 13,
+			"died": "1355-07-11",
 			"office": "Q61793446",
 			"from": "1348",
 			"to": "1355"
@@ -60,6 +65,8 @@
 			"name": "Frederick III the Simple",
 			"wiki": "Frederick_the_Simple",
 			"importance": 25,
+			"born": "1341-09-01",
+			"died": "1377-01-27",
 			"office": "Q61793446",
 			"from": "1355",
 			"to": "1377"
@@ -69,6 +76,8 @@
 			"name": "Maria, Queen of Sicily",
 			"wiki": "Maria,_Queen_of_Sicily",
 			"importance": 27,
+			"born": "1363-07-10",
+			"died": "1401-06-03",
 			"office": "Q61793446",
 			"from": "1377",
 			"to": "1381"
@@ -78,6 +87,8 @@
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
 			"importance": 40,
+			"born": "1319-09-13",
+			"died": "1387-01-06",
 			"office": "Q61793446",
 			"from": "1381",
 			"to": "1387-01-13"

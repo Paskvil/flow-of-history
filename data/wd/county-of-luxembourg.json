@@ -38,6 +38,8 @@
 			"name": "Siegfried of Luxembourg",
 			"wiki": "Siegfried,_Count_of_the_Ardennes",
 			"importance": 28,
+			"born": "919",
+			"died": "998-10-28",
 			"office": "Q95975116",
 			"from": "963",
 			"to": "998"
@@ -47,6 +49,8 @@
 			"name": "Henry V, Duke of Bavaria",
 			"wiki": "Henry_V_of_Bavaria",
 			"importance": 30,
+			"born": "960",
+			"died": "1026-03-05",
 			"office": "Q95975116",
 			"from": "998",
 			"to": "1026"
@@ -56,6 +60,8 @@
 			"name": "Henry VII, Duke of Bavaria",
 			"wiki": "Henry_VII_of_Bavaria",
 			"importance": 26,
+			"born": "1005",
+			"died": "1047-10-20",
 			"office": "Q95975116",
 			"from": "1026",
 			"to": "1047"
@@ -65,6 +71,8 @@
 			"name": "Giselbert of Luxembourg",
 			"wiki": "Giselbert_of_Luxembourg",
 			"importance": 22,
+			"born": "1007",
+			"died": "1059-08-20",
 			"office": "Q95975116",
 			"from": "1047",
 			"to": "1057"
@@ -74,6 +82,8 @@
 			"name": "Conrad I, Count of Luxembourg",
 			"wiki": "Conrad_I_of_Luxembourg",
 			"importance": 22,
+			"born": "1040",
+			"died": "1086-08-14",
 			"office": "Q95975116",
 			"from": "1057",
 			"to": "1086"
@@ -83,6 +93,8 @@
 			"name": "Henry III, Count of Luxembourg",
 			"wiki": "Henry_III_of_Luxembourg",
 			"importance": 16,
+			"born": "1070",
+			"died": "1096",
 			"office": "Q95975116",
 			"from": "1086",
 			"to": "1096"
@@ -92,6 +104,8 @@
 			"name": "William, Count of Luxembourg",
 			"wiki": "William,_Count_of_Luxembourg",
 			"importance": 18,
+			"born": "1078",
+			"died": "1131-04-24",
 			"office": "Q95975116",
 			"from": "1096",
 			"to": "1128"
@@ -101,6 +115,8 @@
 			"name": "Conrad II, Count of Luxembourg",
 			"wiki": "Conrad_II_of_Luxembourg",
 			"importance": 19,
+			"born": "1106",
+			"died": "1135-05-30",
 			"office": "Q95975116",
 			"from": "1128",
 			"to": "1136"
@@ -110,6 +126,8 @@
 			"name": "Henry IV, Count of Luxembourg",
 			"wiki": "Henry_the_Blind",
 			"importance": 23,
+			"born": "1113",
+			"died": "1196-08-21",
 			"office": "Q95975116",
 			"from": "1136",
 			"to": "1196"
@@ -119,6 +137,8 @@
 			"name": "Countess Ermesinde II, Countess of Luxembourg",
 			"wiki": "Ermesinde,_Countess_of_Luxembourg",
 			"importance": 22,
+			"born": "1186",
+			"died": "1247-02-19",
 			"office": "Q95975116",
 			"from": "1197",
 			"to": "1247"
@@ -128,6 +148,8 @@
 			"name": "Henry V, Count of Luxembourg",
 			"wiki": "Henry_V_of_Luxembourg",
 			"importance": 27,
+			"born": "1216",
+			"died": "1281-12-24",
 			"office": "Q95975116",
 			"from": "1247",
 			"to": "1281"
@@ -137,6 +159,8 @@
 			"name": "Henry VI, Count of Luxembourg",
 			"wiki": "Henry_VI_of_Luxembourg",
 			"importance": 27,
+			"born": "1240",
+			"died": "1288-06-12",
 			"office": "Q95975116",
 			"from": "1281",
 			"to": "1288"
@@ -146,6 +170,8 @@
 			"name": "Henry VII, Holy Roman Emperor",
 			"wiki": "Henry_VII,_Holy_Roman_Emperor",
 			"importance": 52,
+			"born": "1275-07-12",
+			"died": "1313-09-01",
 			"office": "Q95975116",
 			"from": "1288",
 			"to": "1313"
@@ -155,6 +181,8 @@
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
 			"importance": 52,
+			"born": "1296-08-17",
+			"died": "1346-09-03",
 			"office": "Q95975116",
 			"from": "1313",
 			"to": "1346"
@@ -164,6 +192,8 @@
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
 			"importance": 83,
+			"born": "1316-05-14",
+			"died": "1378-11-29",
 			"office": "Q95975116",
 			"from": "1346",
 			"to": "1353"
@@ -173,6 +203,8 @@
 			"name": "William II of the Netherlands",
 			"wiki": "William_II_of_the_Netherlands",
 			"importance": 58,
+			"born": "1792-12-06",
+			"died": "1849-03-17",
 			"office": "Q113956811",
 			"from": "1840-10-07",
 			"to": "1849-03-17"
@@ -182,6 +214,8 @@
 			"name": "Adolphe, Grand Duke of Luxembourg",
 			"wiki": "Adolphe,_Grand_Duke_of_Luxembourg",
 			"importance": 42,
+			"born": "1817-07-24",
+			"died": "1905-11-17",
 			"office": "Q113956811",
 			"from": "1890-11-23",
 			"to": "1905-11-17"
@@ -191,6 +225,8 @@
 			"name": "William IV, Grand Duke of Luxembourg",
 			"wiki": "William_IV_of_Luxembourg",
 			"importance": 40,
+			"born": "1852-04-22",
+			"died": "1912-02-25",
 			"office": "Q113956811",
 			"from": "1905-11-17",
 			"to": "1912-02-25"
@@ -200,6 +236,8 @@
 			"name": "Marie-Adélaïde, Grand Duchess of Luxembourg",
 			"wiki": "Marie-Adélaïde,_Grand_Duchess_of_Luxembourg",
 			"importance": 44,
+			"born": "1894-06-14",
+			"died": "1924-01-24",
 			"office": "Q113956811",
 			"from": "1912-02-25",
 			"to": "1919-01-14"
@@ -209,6 +247,8 @@
 			"name": "Charlotte, Grand Duchess of Luxembourg",
 			"wiki": "Charlotte,_Grand_Duchess_of_Luxembourg",
 			"importance": 46,
+			"born": "1896-01-23",
+			"died": "1985-07-09",
 			"office": "Q113956811",
 			"from": "1919-01-14",
 			"to": "1964-11-12"
@@ -218,6 +258,8 @@
 			"name": "Jean, Grand Duke of Luxembourg",
 			"wiki": "Jean,_Grand_Duke_of_Luxembourg",
 			"importance": 47,
+			"born": "1921-01-05",
+			"died": "2019-04-23",
 			"office": "Q113956811",
 			"from": "1964-11-12",
 			"to": "2000-10-07"
@@ -227,6 +269,7 @@
 			"name": "Henri I, Grand Duke of Luxembourg",
 			"wiki": "Henri,_Grand_Duke_of_Luxembourg",
 			"importance": 76,
+			"born": "1955-04-16",
 			"office": "Q113956811",
 			"from": "2000-10-07",
 			"to": "2025-10-03"
@@ -236,6 +279,7 @@
 			"name": "Guillaume V, Grand Duke of Luxembourg",
 			"wiki": "Guillaume_V_of_Luxembourg",
 			"importance": 56,
+			"born": "1981-11-11",
 			"office": "Q113956811",
 			"from": "2025-10-03"
 		},
@@ -244,6 +288,8 @@
 			"name": "Duchess Anna I, Duchess of Luxembourg",
 			"wiki": "Anne_of_Austria,_Landgravine_of_Thuringia",
 			"importance": 24,
+			"born": "1432-04-21",
+			"died": "1462-11-22",
 			"office": "Q113956811"
 		}
 	]

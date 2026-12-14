@@ -33,6 +33,8 @@
 			"name": "Jānis Čakste",
 			"wiki": "Jānis_Čakste",
 			"importance": 42,
+			"born": "1859-09-14",
+			"died": "1927-03-14",
 			"office": "Q218014",
 			"from": "1922-11-14",
 			"to": "1927-03-14"
@@ -42,6 +44,8 @@
 			"name": "Pauls Kalniņš",
 			"wiki": "Pauls_Kalniņš",
 			"importance": 16,
+			"born": "1872-03-03",
+			"died": "1945-08-26",
 			"office": "Q218014",
 			"from": "1927-03-14",
 			"to": "1927-04-08"
@@ -51,6 +55,8 @@
 			"name": "Gustavs Zemgals",
 			"wiki": "Gustavs_Zemgals",
 			"importance": 32,
+			"born": "1871-08-12",
+			"died": "1939-01-06",
 			"office": "Q218014",
 			"from": "1927-04-08",
 			"to": "1930-09-04"
@@ -60,6 +66,8 @@
 			"name": "Alberts Kviesis",
 			"wiki": "Alberts_Kviesis",
 			"importance": 31,
+			"born": "1881-12-22",
+			"died": "1944-08-09",
 			"office": "Q218014",
 			"from": "1930-04-09",
 			"to": "1936-04-11"
@@ -69,6 +77,8 @@
 			"name": "Kārlis Ulmanis",
 			"wiki": "Kārlis_Ulmanis",
 			"importance": 51,
+			"born": "1877-09-04",
+			"died": "1942-09-20",
 			"office": "Q218014",
 			"from": "1936-04-11",
 			"to": "1940-07-21"
@@ -78,6 +88,7 @@
 			"name": "Guntis Ulmanis",
 			"wiki": "Guntis_Ulmanis",
 			"importance": 43,
+			"born": "1939-09-13",
 			"office": "Q218014",
 			"from": "1993-07-07",
 			"to": "1999-07-07"
@@ -87,6 +98,7 @@
 			"name": "Vaira Vīķe-Freiberga",
 			"wiki": "Vaira_Vīķe-Freiberga",
 			"importance": 59,
+			"born": "1937-12-01",
 			"office": "Q218014",
 			"from": "1999-07-08",
 			"to": "2007-07-08"
@@ -96,6 +108,7 @@
 			"name": "Valdis Zatlers",
 			"wiki": "Valdis_Zatlers",
 			"importance": 60,
+			"born": "1955-03-22",
 			"office": "Q218014",
 			"from": "2007-07-08",
 			"to": "2011-07-08"
@@ -105,6 +118,7 @@
 			"name": "Andris Bērziņš",
 			"wiki": "Andris_Bērziņš_(president)",
 			"importance": 52,
+			"born": "1944-12-10",
 			"office": "Q218014",
 			"from": "2011-07-08",
 			"to": "2015-07-07"
@@ -114,6 +128,7 @@
 			"name": "Raimonds Vējonis",
 			"wiki": "Raimonds_Vējonis",
 			"importance": 58,
+			"born": "1966-06-15",
 			"office": "Q218014",
 			"from": "2015-07-08",
 			"to": "2019-07-08"
@@ -123,6 +138,7 @@
 			"name": "Egils Levits",
 			"wiki": "Egils_Levits",
 			"importance": 57,
+			"born": "1955-06-30",
 			"office": "Q218014",
 			"from": "2019-07-08",
 			"to": "2023-07-08"
@@ -132,6 +148,7 @@
 			"name": "Edgars Rinkēvičs",
 			"wiki": "Edgars_Rinkēvičs",
 			"importance": 61,
+			"born": "1973-09-21",
 			"office": "Q218014",
 			"from": "2023-07-08"
 		}

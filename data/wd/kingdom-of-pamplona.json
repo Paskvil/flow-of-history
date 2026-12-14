@@ -37,6 +37,7 @@
 			"name": "Inigo Arista",
 			"wiki": "Íñigo_Arista",
 			"importance": 33,
+			"born": "771",
 			"office": "Q58007279",
 			"from": "816",
 			"to": "852"
@@ -46,6 +47,8 @@
 			"name": "García Íñiguez of Pamplona",
 			"wiki": "García_Íñiguez",
 			"importance": 29,
+			"born": "810",
+			"died": "881",
 			"office": "Q58007279",
 			"from": "852",
 			"to": "882"
@@ -55,6 +58,8 @@
 			"name": "Fortún Garcés of Pamplona",
 			"wiki": "Fortún_Garcés_of_Pamplona",
 			"importance": 28,
+			"born": "826",
+			"died": "922",
 			"office": "Q58007279",
 			"from": "882",
 			"to": "905"
@@ -64,6 +69,8 @@
 			"name": "Sancho I of Pamplona",
 			"wiki": "Sancho_I_of_Pamplona",
 			"importance": 33,
+			"born": "875",
+			"died": "925-12-16",
 			"office": "Q58007279",
 			"from": "905",
 			"to": "925"
@@ -73,6 +80,7 @@
 			"name": "Jimeno Garcés of Pamplona",
 			"wiki": "Jimeno_Garcés",
 			"importance": 24,
+			"died": "931-06-03",
 			"office": "Q58007279",
 			"from": "925",
 			"to": "931"
@@ -82,6 +90,8 @@
 			"name": "Sancho II of Pamplona",
 			"wiki": "Sancho_II_of_Pamplona",
 			"importance": 31,
+			"born": "936",
+			"died": "994-12",
 			"office": "Q58007279",
 			"from": "970",
 			"to": "994"
@@ -91,6 +101,8 @@
 			"name": "García Sánchez II of Pamplona",
 			"wiki": "García_Sánchez_II_of_Pamplona",
 			"importance": 31,
+			"born": "960~d",
+			"died": "1000-08-04",
 			"office": "Q58007279",
 			"from": "994",
 			"to": "1000"
@@ -100,6 +112,8 @@
 			"name": "Sancho III of Navarre",
 			"wiki": "Sancho_III_of_Pamplona",
 			"importance": 40,
+			"born": "985",
+			"died": "1035-10-24",
 			"office": "Q58007279",
 			"from": "1000",
 			"to": "1035"
@@ -109,6 +123,8 @@
 			"name": "García Sánchez III of Pamplona",
 			"wiki": "García_Sánchez_III_of_Pamplona",
 			"importance": 31,
+			"born": "1012",
+			"died": "1054-09-01",
 			"office": "Q58007279",
 			"from": "1035",
 			"to": "1054"
@@ -118,6 +134,8 @@
 			"name": "Sancho IV of Navarre",
 			"wiki": "Sancho_IV_of_Pamplona",
 			"importance": 31,
+			"born": "1039",
+			"died": "1076-06-10",
 			"office": "Q58007279",
 			"from": "1054",
 			"to": "1076"
@@ -127,6 +145,8 @@
 			"name": "Sancho Ramírez",
 			"wiki": "Sancho_Ramírez",
 			"importance": 40,
+			"born": "1045",
+			"died": "1094-06-10",
 			"office": "Q58007279",
 			"from": "1076",
 			"to": "1094"
@@ -136,6 +156,8 @@
 			"name": "Peter I of Aragon and Pamplona",
 			"wiki": "Peter_I_of_Aragon_and_Pamplona",
 			"importance": 38,
+			"born": "1068",
+			"died": "1104",
 			"office": "Q58007279",
 			"from": "1094",
 			"to": "1104"
@@ -145,6 +167,8 @@
 			"name": "Alphonse the Battler",
 			"wiki": "Alfonso_the_Battler",
 			"importance": 44,
+			"born": "1073",
+			"died": "1134-09-14",
 			"office": "Q58007279",
 			"from": "1104",
 			"to": "1134"
@@ -154,6 +178,8 @@
 			"name": "García Ramírez of Navarre",
 			"wiki": "García_Ramírez_of_Navarre",
 			"importance": 32,
+			"born": "1110~d",
+			"died": "1150-11-28",
 			"office": "Q58007279",
 			"from": "1134",
 			"to": "1150"
@@ -163,6 +189,8 @@
 			"name": "Sancho VI of Navarre",
 			"wiki": "Sancho_VI_of_Navarre",
 			"importance": 37,
+			"born": "1132-04-21",
+			"died": "1194-07-04",
 			"office": "Q58007279",
 			"from": "1150",
 			"to": "1162"

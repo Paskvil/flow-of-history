@@ -23,6 +23,8 @@
 			"name": "Æscwine of Essex",
 			"wiki": "Æscwine_of_Essex",
 			"importance": 20,
+			"born": "501~c",
+			"died": "587",
 			"office": "Q27213339",
 			"from": "527",
 			"to": "587"
@@ -32,6 +34,8 @@
 			"name": "Ecgberht",
 			"wiki": "Ecgberht,_King_of_Wessex",
 			"importance": 57,
+			"born": "771",
+			"died": "839",
 			"office": "Q27213339",
 			"from": "825",
 			"to": "839"
@@ -41,6 +45,8 @@
 			"name": "Offa of Essex",
 			"wiki": "Offa_of_Essex",
 			"importance": 14,
+			"born": "700~c",
+			"died": "709~c",
 			"office": "Q27213339"
 		},
 		{
@@ -48,6 +54,8 @@
 			"name": "Sæbbi of Essex",
 			"wiki": "Sæbbi_of_Essex",
 			"importance": 17,
+			"born": "700~c",
+			"died": "694-09-01",
 			"office": "Q27213339"
 		},
 		{
@@ -55,6 +63,7 @@
 			"name": "Sæberht of Essex",
 			"wiki": "Sæberht_of_Essex",
 			"importance": 21,
+			"died": "616",
 			"office": "Q27213339"
 		},
 		{
@@ -62,6 +71,8 @@
 			"name": "Saelred of Essex",
 			"wiki": "Saelred_of_Essex",
 			"importance": 15,
+			"born": "601~c",
+			"died": "746",
 			"office": "Q27213339",
 			"to": "746"
 		},
@@ -84,6 +95,8 @@
 			"name": "Sigeberht the Good",
 			"wiki": "Sigeberht_the_Good",
 			"importance": 18,
+			"born": "601~c",
+			"died": "660",
 			"office": "Q27213339"
 		},
 		{
@@ -91,6 +104,8 @@
 			"name": "Sigeberht the Little",
 			"wiki": "Sigeberht_the_Little",
 			"importance": 17,
+			"born": "600~c",
+			"died": "653",
 			"office": "Q27213339"
 		},
 		{
@@ -98,6 +113,7 @@
 			"name": "Sigeheard of Essex",
 			"wiki": "Sigeheard_of_Essex",
 			"importance": 17,
+			"born": "700~c",
 			"office": "Q27213339"
 		},
 		{
@@ -105,6 +121,8 @@
 			"name": "Sigered of Essex",
 			"wiki": "Sigered_of_Essex",
 			"importance": 17,
+			"born": "701~c",
+			"died": "823~c",
 			"office": "Q27213339"
 		},
 		{
@@ -112,6 +130,7 @@
 			"name": "Sigeric II",
 			"wiki": "Sigeric_II_of_Essex",
 			"importance": 7,
+			"born": "800~c",
 			"office": "Q27213339"
 		},
 		{
@@ -119,6 +138,8 @@
 			"name": "Sigeric of Essex",
 			"wiki": "Sigeric_I_of_Essex",
 			"importance": 18,
+			"born": "701~c",
+			"died": "798~m",
 			"office": "Q27213339"
 		},
 		{
@@ -126,6 +147,8 @@
 			"name": "Sighere of Essex",
 			"wiki": "Sighere_of_Essex",
 			"importance": 17,
+			"born": "600~m",
+			"died": "689",
 			"office": "Q27213339"
 		},
 		{
@@ -133,6 +156,8 @@
 			"name": "Sledd of Essex",
 			"wiki": "Sledd_of_Essex",
 			"importance": 23,
+			"born": "501~c",
+			"died": "604~c",
 			"office": "Q27213339"
 		},
 		{
@@ -140,6 +165,8 @@
 			"name": "Swæfberht of Essex",
 			"wiki": "Swæfberht_of_Essex",
 			"importance": 16,
+			"born": "700~c",
+			"died": "738",
 			"office": "Q27213339"
 		},
 		{
@@ -147,6 +174,7 @@
 			"name": "Swæfred of Essex",
 			"wiki": "Swæfred_of_Essex",
 			"importance": 16,
+			"born": "700~c",
 			"office": "Q27213339"
 		},
 		{
@@ -154,6 +182,8 @@
 			"name": "Swithhelm of Essex",
 			"wiki": "Swithhelm_of_Essex",
 			"importance": 18,
+			"born": "600~m",
+			"died": "664",
 			"office": "Q27213339"
 		},
 		{
@@ -161,6 +191,8 @@
 			"name": "Swithred of Essex",
 			"wiki": "Swithred_of_Essex",
 			"importance": 14,
+			"born": "800~c",
+			"died": "758",
 			"office": "Q27213339"
 		}
 	]

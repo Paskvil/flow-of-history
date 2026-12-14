@@ -23,6 +23,8 @@
 			"name": "Yasser Arafat",
 			"wiki": "Yasser_Arafat",
 			"importance": 155,
+			"born": "1929-08-04",
+			"died": "2004-11-11",
 			"office": "Q3911022",
 			"from": "1989-04-02",
 			"to": "2004-11-11"
@@ -32,6 +34,7 @@
 			"name": "Mahmoud Abbas",
 			"wiki": "Mahmoud_Abbas",
 			"importance": 100,
+			"born": "1935-11-15",
 			"office": "Q3911022",
 			"from": "2008-10-14"
 		}

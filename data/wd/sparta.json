@@ -23,6 +23,8 @@
 			"name": "Agasicles",
 			"wiki": "Agasicles",
 			"importance": 20,
+			"born": "-600~c",
+			"died": "-600~c",
 			"office": "Q107905",
 			"from": "-574",
 			"to": "-549"
@@ -32,6 +34,8 @@
 			"name": "Ariston of Sparta",
 			"wiki": "Ariston_of_Sparta",
 			"importance": 26,
+			"born": "-550~c",
+			"died": "-510~d",
 			"office": "Q107905",
 			"from": "-559?",
 			"to": "-509?"
@@ -41,6 +45,7 @@
 			"name": "Leonidas I",
 			"wiki": "Leonidas_I",
 			"importance": 81,
+			"died": "-479-08-06",
 			"office": "Q107905",
 			"from": "-490",
 			"to": "-479"
@@ -50,6 +55,8 @@
 			"name": "Archidamus II",
 			"wiki": "Archidamus_II",
 			"importance": 36,
+			"born": "-450~c",
+			"died": "-420~d",
 			"office": "Q107905",
 			"from": "-475",
 			"to": "-426"
@@ -59,6 +66,8 @@
 			"name": "Pleistoanax",
 			"wiki": "Pleistoanax",
 			"importance": 30,
+			"born": "-500~c",
+			"died": "-407",
 			"office": "Q107905",
 			"from": "-457",
 			"to": "-407"
@@ -68,6 +77,7 @@
 			"name": "Pausanias",
 			"wiki": "Pausanias_(king_of_Sparta)",
 			"importance": 35,
+			"died": "-384",
 			"office": "Q107905",
 			"from": "-444",
 			"to": "-394"
@@ -77,6 +87,8 @@
 			"name": "Agesipolis I",
 			"wiki": "Agesipolis_I",
 			"importance": 26,
+			"born": "-409",
+			"died": "-379",
 			"office": "Q107905",
 			"from": "-393",
 			"to": "-379"
@@ -86,6 +98,8 @@
 			"name": "Agesipolis II",
 			"wiki": "Agesipolis_II",
 			"importance": 22,
+			"born": "-400~c",
+			"died": "-368",
 			"office": "Q107905",
 			"from": "-370",
 			"to": "-368"
@@ -95,6 +109,8 @@
 			"name": "Cleomenes II",
 			"wiki": "Cleomenes_II",
 			"importance": 24,
+			"born": "-350~c",
+			"died": "-308",
 			"office": "Q107905",
 			"from": "-369",
 			"to": "-308"
@@ -104,6 +120,8 @@
 			"name": "Archidamus III",
 			"wiki": "Archidamus_III",
 			"importance": 28,
+			"born": "-400~c",
+			"died": "-337",
 			"office": "Q107905",
 			"from": "-359",
 			"to": "-337"
@@ -113,6 +131,8 @@
 			"name": "Agis IV",
 			"wiki": "Agis_IV",
 			"importance": 39,
+			"born": "-264",
+			"died": "-240",
 			"office": "Q107905",
 			"from": "-244",
 			"to": "-240"
@@ -122,6 +142,8 @@
 			"name": "Eudamidas III",
 			"wiki": "Eudamidas_III",
 			"importance": 19,
+			"born": "-240",
+			"died": "-227",
 			"office": "Q107905",
 			"from": "-240",
 			"to": "-227"
@@ -131,6 +153,7 @@
 			"name": "Agesipolis III",
 			"wiki": "Agesipolis_III",
 			"importance": 17,
+			"died": "-182",
 			"office": "Q107905",
 			"from": "-218",
 			"to": "-214"
@@ -140,6 +163,8 @@
 			"name": "Acrotatus",
 			"wiki": "Acrotatus_(king_of_Sparta)",
 			"importance": 22,
+			"born": "-400~c",
+			"died": "-261",
 			"office": "Q107905"
 		},
 		{
@@ -147,6 +172,8 @@
 			"name": "Agesilaus II",
 			"wiki": "Agesilaus_II",
 			"importance": 53,
+			"born": "-443",
+			"died": "-359",
 			"office": "Q107905"
 		},
 		{
@@ -154,6 +181,8 @@
 			"name": "Agis II",
 			"wiki": "Agis_II",
 			"importance": 34,
+			"born": "-469",
+			"died": "-397",
 			"office": "Q107905"
 		},
 		{
@@ -161,6 +190,8 @@
 			"name": "Agis III",
 			"wiki": "Agis_III",
 			"importance": 30,
+			"born": "-350~c",
+			"died": "-330",
 			"office": "Q107905"
 		},
 		{
@@ -175,6 +206,8 @@
 			"name": "Anaxandridas I",
 			"wiki": "Anaxandridas_I",
 			"importance": 18,
+			"born": "-650~c",
+			"died": "-700~c",
 			"office": "Q107905"
 		},
 		{
@@ -182,6 +215,8 @@
 			"name": "Anaxandridas II",
 			"wiki": "Anaxandridas_II",
 			"importance": 30,
+			"born": "-560~d",
+			"died": "-519",
 			"office": "Q107905"
 		},
 		{
@@ -189,6 +224,7 @@
 			"name": "Anaxidamus",
 			"wiki": "Anaxidamus",
 			"importance": 17,
+			"born": "-650~c",
 			"office": "Q107905"
 		},
 		{
@@ -202,6 +238,7 @@
 			"name": "Archidamus I",
 			"wiki": "Archidamus_I",
 			"importance": 19,
+			"born": "-599",
 			"office": "Q107905"
 		},
 		{
@@ -209,6 +246,8 @@
 			"name": "Archidamus IV",
 			"wiki": "Archidamus_IV",
 			"importance": 20,
+			"born": "-400~c",
+			"died": "-300~c",
 			"office": "Q107905"
 		},
 		{
@@ -216,6 +255,8 @@
 			"name": "Archidamus V",
 			"wiki": "Archidamus_V",
 			"importance": 22,
+			"born": "-250~c",
+			"died": "-220~d",
 			"office": "Q107905"
 		},
 		{
@@ -223,6 +264,8 @@
 			"name": "Areus I",
 			"wiki": "Areus_I",
 			"importance": 26,
+			"born": "-350~c",
+			"died": "-264",
 			"office": "Q107905"
 		},
 		{
@@ -230,6 +273,8 @@
 			"name": "Areus II",
 			"wiki": "Areus_II",
 			"importance": 21,
+			"born": "-261",
+			"died": "-253",
 			"office": "Q107905"
 		},
 		{
@@ -237,6 +282,8 @@
 			"name": "Cleombrotus I",
 			"wiki": "Cleombrotus_I",
 			"importance": 31,
+			"born": "-500~c",
+			"died": "-370",
 			"office": "Q107905"
 		},
 		{
@@ -244,6 +291,8 @@
 			"name": "Cleombrotus II",
 			"wiki": "Cleombrotus_II",
 			"importance": 21,
+			"born": "-250~c",
+			"died": "-300~c",
 			"office": "Q107905"
 		},
 		{
@@ -251,6 +300,8 @@
 			"name": "Cleomenes I",
 			"wiki": "Cleomenes_I",
 			"importance": 38,
+			"born": "-600~c",
+			"died": "-489",
 			"office": "Q107905"
 		},
 		{
@@ -258,6 +309,8 @@
 			"name": "Cleomenes III",
 			"wiki": "Cleomenes_III",
 			"importance": 35,
+			"born": "-259",
+			"died": "-218",
 			"office": "Q107905"
 		},
 		{
@@ -265,6 +318,8 @@
 			"name": "Demaratus",
 			"wiki": "Demaratus",
 			"importance": 32,
+			"born": "-600~c",
+			"died": "-500~c",
 			"office": "Q107905"
 		},
 		{
@@ -272,6 +327,8 @@
 			"name": "Eucleidas",
 			"wiki": "Eucleidas",
 			"importance": 22,
+			"born": "-201~c",
+			"died": "-221",
 			"office": "Q107905"
 		},
 		{
@@ -279,6 +336,8 @@
 			"name": "Eudamidas I",
 			"wiki": "Eudamidas_I",
 			"importance": 22,
+			"born": "-400~c",
+			"died": "-300~c",
 			"office": "Q107905"
 		},
 		{
@@ -286,6 +345,8 @@
 			"name": "Eudamidas II",
 			"wiki": "Eudamidas_II",
 			"importance": 18,
+			"born": "-350~c",
+			"died": "-243",
 			"office": "Q107905"
 		},
 		{
@@ -293,6 +354,8 @@
 			"name": "Eurycratides",
 			"wiki": "Eurycratides",
 			"importance": 23,
+			"born": "-600~c",
+			"died": "-589",
 			"office": "Q107905"
 		},
 		{
@@ -300,12 +363,16 @@
 			"name": "Leonidas II",
 			"wiki": "Leonidas_II",
 			"importance": 29,
+			"born": "-314",
+			"died": "-234",
 			"office": "Q107905"
 		},
 		{
 			"wd": "Q2542457",
 			"name": "Leotychidas I",
 			"importance": 7,
+			"born": "-700~c",
+			"died": "-700~c",
 			"office": "Q107905"
 		},
 		{
@@ -313,6 +380,8 @@
 			"name": "Leotychidas II",
 			"wiki": "Leotychidas_II",
 			"importance": 31,
+			"born": "-540~d",
+			"died": "-468",
 			"office": "Q107905"
 		},
 		{
@@ -320,6 +389,7 @@
 			"name": "Lykourgos",
 			"wiki": "Lycurgus_(king_of_Sparta)",
 			"importance": 21,
+			"born": "-250~c",
 			"office": "Q107905"
 		},
 		{
@@ -327,6 +397,7 @@
 			"name": "Nicander of Sparta",
 			"wiki": "Nicander_of_Sparta",
 			"importance": 17,
+			"died": "-750~c",
 			"office": "Q107905"
 		},
 		{
@@ -341,6 +412,7 @@
 			"name": "Pelops of Sparta",
 			"wiki": "Pelops_of_Sparta",
 			"importance": 18,
+			"died": "-198",
 			"office": "Q107905"
 		},
 		{
@@ -348,6 +420,8 @@
 			"name": "Pleistarchus",
 			"wiki": "Pleistarchus",
 			"importance": 29,
+			"born": "-500~c",
+			"died": "-457",
 			"office": "Q107905"
 		},
 		{
@@ -355,6 +429,8 @@
 			"name": "Theopompus of Sparta",
 			"wiki": "Theopompus_of_Sparta",
 			"importance": 23,
+			"born": "-800~c",
+			"died": "-700~c",
 			"office": "Q107905"
 		},
 		{
@@ -362,6 +438,8 @@
 			"name": "Zeuxidamus",
 			"wiki": "Zeuxidamus",
 			"importance": 17,
+			"born": "-800~c",
+			"died": "-760~c",
 			"office": "Q107905"
 		}
 	]

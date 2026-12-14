@@ -23,6 +23,8 @@
 			"name": "Frederick II, Holy Roman Emperor",
 			"wiki": "Frederick_II,_Holy_Roman_Emperor",
 			"importance": 93,
+			"born": "1195-01-02",
+			"died": "1250-12-20",
 			"office": "Q3930923",
 			"from": "1198-05-24"
 		},
@@ -31,6 +33,8 @@
 			"name": "Peter III of Aragon",
 			"wiki": "Peter_III_of_Aragon",
 			"importance": 52,
+			"born": "1240",
+			"died": "1285-11-18",
 			"office": "Q3930923",
 			"from": "1282",
 			"to": "1285"
@@ -40,6 +44,8 @@
 			"name": "Frederick III of Sicily",
 			"wiki": "Frederick_III_of_Sicily",
 			"importance": 36,
+			"born": "1272-12-13",
+			"died": "1337-07-03",
 			"office": "Q3930923",
 			"from": "1295",
 			"to": "1337"
@@ -49,6 +55,8 @@
 			"name": "Martin I of Sicily",
 			"wiki": "Martin_I_of_Sicily",
 			"importance": 31,
+			"born": "1374-08-02",
+			"died": "1409-08-03",
 			"office": "Q3930923",
 			"from": "1401-06-03",
 			"to": "1409-08-03"
@@ -58,6 +66,8 @@
 			"name": "Martin of Aragon",
 			"wiki": "Martin_of_Aragon",
 			"importance": 41,
+			"born": "1356",
+			"died": "1410-05-31",
 			"office": "Q3930923",
 			"from": "1409",
 			"to": "1410-06-09"
@@ -67,6 +77,8 @@
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
 			"importance": 46,
+			"born": "1398-07-07",
+			"died": "1479-01-29",
 			"office": "Q3930923",
 			"from": "1458-07-06",
 			"to": "1468"
@@ -76,6 +88,8 @@
 			"name": "Victor Amadeus II of Savoy",
 			"wiki": "Victor_Amadeus_II",
 			"importance": 51,
+			"born": "1666-05-14",
+			"died": "1732-10-31",
 			"office": "Q3930923",
 			"from": "1713",
 			"to": "1720"
@@ -85,6 +99,8 @@
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
 			"importance": 75,
+			"born": "1716-01-20",
+			"died": "1788-12-14",
 			"office": "Q3930923",
 			"from": "1734-09-02",
 			"to": "1759-10-06"
@@ -94,6 +110,8 @@
 			"name": "Frederick III the Simple",
 			"wiki": "Frederick_the_Simple",
 			"importance": 25,
+			"born": "1341-09-01",
+			"died": "1377-01-27",
 			"office": "Q3930923"
 		},
 		{
@@ -101,6 +119,8 @@
 			"name": "James II of Aragon",
 			"wiki": "James_II_of_Aragon",
 			"importance": 46,
+			"born": "1267-08-17",
+			"died": "1327-11-10",
 			"office": "Q3930923"
 		},
 		{
@@ -108,6 +128,8 @@
 			"name": "Manfred, King of Sicily",
 			"wiki": "Manfred,_King_of_Sicily",
 			"importance": 44,
+			"born": "1232",
+			"died": "1266-03-05",
 			"office": "Q3930923"
 		},
 		{
@@ -115,6 +137,8 @@
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
 			"importance": 111,
+			"born": "1527-05-31",
+			"died": "1598-09-13",
 			"office": "Q3930923"
 		},
 		{
@@ -122,6 +146,8 @@
 			"name": "Tancred, King of Sicily",
 			"wiki": "Tancred_of_Sicily",
 			"importance": 38,
+			"born": "1138",
+			"died": "1194-02-27",
 			"office": "Q3930923"
 		}
 	]

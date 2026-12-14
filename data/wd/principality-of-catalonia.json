@@ -57,6 +57,8 @@
 			"name": "Sima Lun",
 			"wiki": "Sima_Lun",
 			"importance": 18,
+			"born": "240",
+			"died": "301-04-14",
 			"office": "Q2747456",
 			"from": "277",
 			"to": "301"
@@ -66,6 +68,8 @@
 			"name": "Sima Yu",
 			"wiki": "Sima_Yu",
 			"importance": 8,
+			"born": "278",
+			"died": "300",
 			"office": "Q2747456",
 			"from": "290",
 			"to": "300"
@@ -75,6 +79,8 @@
 			"name": "Murong Huang",
 			"wiki": "Murong_Huang",
 			"importance": 14,
+			"born": "297",
+			"died": "348",
 			"office": "Q2747456",
 			"from": "337",
 			"to": "348"
@@ -84,6 +90,8 @@
 			"name": "Fu Hong",
 			"wiki": "Fu_Hong",
 			"importance": 7,
+			"born": "284",
+			"died": "350",
 			"office": "Q2747456",
 			"from": "350",
 			"to": "350"
@@ -93,6 +101,8 @@
 			"name": "Fú Jiàn",
 			"wiki": "Fu_Jian_(317–355)",
 			"importance": 13,
+			"born": "317",
+			"died": "355-07-11",
 			"office": "Q2747456",
 			"from": "351",
 			"to": "351"
@@ -102,6 +112,8 @@
 			"name": "Lü Guang",
 			"wiki": "Lü_Guang",
 			"importance": 12,
+			"born": "337",
+			"died": "400",
 			"office": "Q2747456",
 			"from": "389",
 			"to": "396"
@@ -111,6 +123,8 @@
 			"name": "Yang Xingmi",
 			"wiki": "Yang_Xingmi",
 			"importance": 12,
+			"born": "852",
+			"died": "905-12-24",
 			"office": "Q2747456",
 			"from": "904",
 			"to": "905"
@@ -120,6 +134,8 @@
 			"name": "Yang Wo",
 			"wiki": "Yang_Wo",
 			"importance": 11,
+			"born": "886",
+			"died": "908-06-14",
 			"office": "Q2747456",
 			"from": "905",
 			"to": "908"
@@ -129,6 +145,8 @@
 			"name": "Wang Shenzhi",
 			"wiki": "Wang_Shenzhi",
 			"importance": 15,
+			"born": "862",
+			"died": "925",
 			"office": "Q2747456",
 			"from": "909",
 			"to": "925"
@@ -138,6 +156,8 @@
 			"name": "Jovan Vladimir",
 			"wiki": "Jovan_Vladimir",
 			"importance": 31,
+			"born": "990",
+			"died": "1016-05-28",
 			"office": "Q2747456",
 			"from": "1000",
 			"to": "1016"
@@ -147,6 +167,8 @@
 			"name": "Li Deming",
 			"wiki": "Li_Deming",
 			"importance": 8,
+			"born": "981",
+			"died": "1032",
 			"office": "Q2747456",
 			"from": "1004",
 			"to": "1032"
@@ -163,6 +185,8 @@
 			"name": "Yongle Emperor",
 			"wiki": "Yongle_Emperor",
 			"importance": 58,
+			"born": "1360-05-10",
+			"died": "1424-08-21",
 			"office": "Q2747456",
 			"from": "1370",
 			"to": "1402-07"
@@ -172,6 +196,7 @@
 			"name": "Dondup Tseten Dorje",
 			"wiki": "Dondup_Tseten_Dorje",
 			"importance": 6,
+			"died": "1620",
 			"office": "Q2747456",
 			"from": "1544"
 		},
@@ -180,6 +205,8 @@
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
 			"importance": 20,
+			"born": "1536-10-31",
+			"died": "1586-12-06",
 			"office": "Q2747456",
 			"from": "1551",
 			"to": "1570"
@@ -189,6 +216,8 @@
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
 			"importance": 20,
+			"born": "1536-10-31",
+			"died": "1586-12-06",
 			"office": "Q2747456",
 			"from": "1553",
 			"to": "1570"
@@ -198,6 +227,8 @@
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
 			"importance": 20,
+			"born": "1536-10-31",
+			"died": "1586-12-06",
 			"office": "Q2747456",
 			"from": "1561",
 			"to": "1570"
@@ -207,6 +238,8 @@
 			"name": "Joachim Ernest, Prince of Anhalt",
 			"wiki": "Joachim_Ernest,_Prince_of_Anhalt",
 			"importance": 20,
+			"born": "1536-10-31",
+			"died": "1586-12-06",
 			"office": "Q2747456",
 			"from": "1562",
 			"to": "1570"
@@ -214,6 +247,8 @@
 		{
 			"wd": "Q55227533",
 			"name": "Francesco Filiberto Ferrero Fieschi",
+			"born": "1576-06-06",
+			"died": "1628",
 			"office": "Q2747456",
 			"from": "1598",
 			"to": "1629"
@@ -244,6 +279,7 @@
 			"name": "Negasi Krestos",
 			"wiki": "Nagasi_Krestos",
 			"importance": 4,
+			"died": "1703",
 			"office": "Q2747456",
 			"from": "1682",
 			"to": "1703"
@@ -260,6 +296,8 @@
 			"name": "George I of Great Britain",
 			"wiki": "George_I_of_Great_Britain",
 			"importance": 85,
+			"born": "1660-06-07",
+			"died": "1727-06-22",
 			"office": "Q2747456",
 			"from": "1698-02-12",
 			"to": "1705"
@@ -269,6 +307,8 @@
 			"name": "Sebestyanos",
 			"wiki": "Sebestyanos",
 			"importance": 3,
+			"born": "1703",
+			"died": "1718",
 			"office": "Q2747456",
 			"from": "1703",
 			"to": "1718"
@@ -278,6 +318,7 @@
 			"name": "Qedami Qal",
 			"wiki": "Kidane_Kale",
 			"importance": 2,
+			"died": "1745",
 			"office": "Q2747456",
 			"from": "1718",
 			"to": "1744"
@@ -287,6 +328,7 @@
 			"name": "Amha Iyasus",
 			"wiki": "Amha_Iyasus",
 			"importance": 4,
+			"died": "1774",
 			"office": "Q2747456",
 			"from": "1744",
 			"to": "1775"
@@ -296,6 +338,7 @@
 			"name": "Asfaw Wossen",
 			"wiki": "Asfaw_Wossen_(ruler_of_Shewa)",
 			"importance": 1,
+			"born": "1770",
 			"office": "Q2747456",
 			"from": "1770",
 			"to": "1808"
@@ -305,6 +348,8 @@
 			"name": "Augustus Christian Frederick, Duke of Anhalt-Köthen",
 			"wiki": "Augustus_Christian_Frederick,_Duke_of_Anhalt-Köthen",
 			"importance": 17,
+			"born": "1769-11-18",
+			"died": "1812-05-05",
 			"office": "Q2747456",
 			"from": "1789",
 			"to": "1806-04-18"
@@ -314,6 +359,7 @@
 			"name": "Wossen Seged",
 			"wiki": "Wossen_Seged",
 			"importance": 1,
+			"died": "1813-06",
 			"office": "Q2747456",
 			"from": "1808",
 			"to": "1813-06"
@@ -323,6 +369,8 @@
 			"name": "No Muong",
 			"wiki": "No_Muong",
 			"importance": 4,
+			"born": "1800~c",
+			"died": "1811",
 			"office": "Q2747456",
 			"from": "1811",
 			"to": "1811"
@@ -332,6 +380,8 @@
 			"name": "Sahle Selassie",
 			"wiki": "Sahle_Selassie",
 			"importance": 8,
+			"born": "1795",
+			"died": "1847-10-12",
 			"office": "Q2747456",
 			"from": "1813",
 			"to": "1847"
@@ -340,6 +390,8 @@
 			"wd": "Q2767652",
 			"name": "Shivbhadrasinhji Gohil",
 			"importance": 1,
+			"born": "1933-12-23",
+			"died": "2024-05-31",
 			"office": "Q2747456",
 			"from": "1933-12-23",
 			"to": "1947"
@@ -349,6 +401,8 @@
 			"name": "Harald V of Norway",
 			"wiki": "Harald_V",
 			"importance": 109,
+			"born": "1937-02-21",
+			"died": "2026-08-28",
 			"office": "Q2747456",
 			"from": "1937-02-21",
 			"to": "1957-09-21"
@@ -358,6 +412,8 @@
 			"name": "Paddy Roy Bates",
 			"wiki": "Roy_Bates",
 			"importance": 28,
+			"born": "1921-08-29",
+			"died": "2012-10-09",
 			"office": "Q2747456",
 			"from": "1967-09-02",
 			"to": "2012-10-09"
@@ -367,6 +423,7 @@
 			"name": "Haakon VIII of Norway",
 			"wiki": "Haakon_VIII",
 			"importance": 77,
+			"born": "1973-07-20",
 			"office": "Q2747456",
 			"from": "1973",
 			"to": "1991"
@@ -376,6 +433,7 @@
 			"name": "Michael Bates",
 			"wiki": "Michael_Bates_(Sealand)",
 			"importance": 13,
+			"born": "1952",
 			"office": "Q2747456",
 			"from": "2012-10"
 		},
@@ -411,6 +469,8 @@
 			"name": "Anarawd ap Gruffydd",
 			"wiki": "Anarawd_ap_Gruffudd",
 			"importance": 8,
+			"born": "1106",
+			"died": "1143",
 			"office": "Q2747456"
 		},
 		{
@@ -457,12 +517,15 @@
 			"name": "Brochwel Ysgithrog",
 			"wiki": "Brochfael_Ysgithrog",
 			"importance": 9,
+			"born": "502",
+			"died": "560",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q11910188",
 			"name": "Buri Bars",
 			"importance": 1,
+			"died": "1095",
 			"office": "Q2747456"
 		},
 		{
@@ -470,6 +533,8 @@
 			"name": "Cadwaladr ap Gruffudd",
 			"wiki": "Cadwaladr_ap_Gruffudd",
 			"importance": 8,
+			"born": "1200~c",
+			"died": "1172-02-29",
 			"office": "Q2747456"
 		},
 		{
@@ -477,6 +542,8 @@
 			"name": "Cadwgan ap Bleddyn",
 			"wiki": "Cadwgan_ap_Bleddyn",
 			"importance": 8,
+			"born": "1051",
+			"died": "1111",
 			"office": "Q2747456"
 		},
 		{
@@ -484,6 +551,8 @@
 			"name": "Caradog ap Gruffudd",
 			"wiki": "Caradog_ap_Gruffudd",
 			"importance": 8,
+			"born": "1050~c",
+			"died": "1081",
 			"office": "Q2747456"
 		},
 		{
@@ -491,6 +560,8 @@
 			"name": "Chram",
 			"wiki": "Chram",
 			"importance": 18,
+			"born": "600~c",
+			"died": "560-12",
 			"office": "Q2747456"
 		},
 		{
@@ -504,6 +575,8 @@
 			"name": "Cynan ab Iago",
 			"wiki": "Cynan_ab_Iago",
 			"importance": 8,
+			"born": "1014",
+			"died": "1063-10-14",
 			"office": "Q2747456"
 		},
 		{
@@ -511,17 +584,22 @@
 			"name": "Cynan ab Owain Gwynedd",
 			"wiki": "Cynan_ab_Owain_Gwynedd",
 			"importance": 5,
+			"born": "1150~c",
+			"died": "1174",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q20732717",
 			"name": "Cynan ap Hywel",
 			"importance": 1,
+			"born": "1150~c",
+			"died": "1242",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q20641831",
 			"name": "Cynwrig ap Rhys",
+			"died": "1237",
 			"office": "Q2747456"
 		},
 		{
@@ -529,6 +607,8 @@
 			"name": "Dafydd ap Gruffudd",
 			"wiki": "Dafydd_ap_Gruffudd",
 			"importance": 16,
+			"born": "1238-07-18",
+			"died": "1283-10-10",
 			"office": "Q2747456"
 		},
 		{
@@ -536,6 +616,8 @@
 			"name": "Damrong Rajanubhab",
 			"wiki": "Damrong_Rajanubhab",
 			"importance": 23,
+			"born": "1862-06-21",
+			"died": "1943-12-01",
 			"office": "Q2747456"
 		},
 		{
@@ -549,6 +631,8 @@
 			"name": "Djedefhor",
 			"wiki": "Djedefhor",
 			"importance": 23,
+			"born": "-2600~c",
+			"died": "-2600~c",
 			"office": "Q2747456"
 		},
 		{
@@ -556,6 +640,8 @@
 			"name": "Edwin of Tegeingl",
 			"wiki": "Edwin_of_Tegeingl",
 			"importance": 1,
+			"born": "1017",
+			"died": "1073",
 			"office": "Q2747456"
 		},
 		{
@@ -575,6 +661,8 @@
 			"name": "Gruffudd ap Llywelyn ab Iorwerth",
 			"wiki": "Gruffudd_ap_Llywelyn_ab_Iorwerth",
 			"importance": 12,
+			"born": "1200",
+			"died": "1244-03-08",
 			"office": "Q2747456"
 		},
 		{
@@ -593,6 +681,8 @@
 			"name": "Infante Antonio Pascual of Spain",
 			"wiki": "Infante_Antonio_Pascual_of_Spain",
 			"importance": 19,
+			"born": "1755-12-31",
+			"died": "1817-04-20",
 			"office": "Q2747456"
 		},
 		{
@@ -600,6 +690,8 @@
 			"name": "Jahangir Mirza ibn Timur",
 			"wiki": "Jahangir_Mirza_(Timurid_prince)",
 			"importance": 18,
+			"born": "1355",
+			"died": "1376",
 			"office": "Q2747456"
 		},
 		{
@@ -607,12 +699,16 @@
 			"name": "Johanna Elisabeth of Baden-Durlach",
 			"wiki": "Johanna_Elisabeth_of_Baden-Durlach",
 			"importance": 13,
+			"born": "1680-10-03",
+			"died": "1757-07-02",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q22115475",
 			"name": "John Bruce",
 			"importance": 1,
+			"born": "1324-03-13",
+			"died": "1327-10",
 			"office": "Q2747456"
 		},
 		{
@@ -620,6 +716,8 @@
 			"name": "Jonathan",
 			"wiki": "Jonathan_(1_Samuel)",
 			"importance": 33,
+			"born": "-1061",
+			"died": "-1009",
 			"office": "Q2747456"
 		},
 		{
@@ -627,6 +725,7 @@
 			"name": "Lambert Mieszkowic",
 			"wiki": "Lambert_Mieszkowic",
 			"importance": 9,
+			"born": "981",
 			"office": "Q2747456"
 		},
 		{
@@ -646,6 +745,8 @@
 			"name": "Maredudd ap Gruffydd",
 			"wiki": "Maredudd_ap_Gruffudd",
 			"importance": 7,
+			"born": "1130",
+			"died": "1155",
 			"office": "Q2747456"
 		},
 		{
@@ -653,6 +754,8 @@
 			"name": "Maredudd ap Rhys Gryg",
 			"wiki": "Maredudd_ap_Rhys_Gryg",
 			"importance": 6,
+			"born": "1250~c",
+			"died": "1271-07-27",
 			"office": "Q2747456"
 		},
 		{
@@ -660,6 +763,8 @@
 			"name": "Mehmed Abdülkadir Efendi",
 			"wiki": "Şehzade_Mehmed_Abdülkadir",
 			"importance": 18,
+			"born": "1878-01-16",
+			"died": "1944-03-16",
 			"office": "Q2747456"
 		},
 		{
@@ -674,6 +779,7 @@
 			"name": "Mieszko Mieszkowic",
 			"wiki": "Mieszko_Mieszkowic",
 			"importance": 8,
+			"born": "978",
 			"office": "Q2747456"
 		},
 		{
@@ -681,6 +787,8 @@
 			"name": "Mirza Abul-Qasim Babur bin Baysonqor",
 			"wiki": "Abul-Qasim_Babur_Mirza",
 			"importance": 20,
+			"born": "1422",
+			"died": "1457-03-31",
 			"office": "Q2747456"
 		},
 		{
@@ -688,6 +796,8 @@
 			"name": "Nest ferch Rhys",
 			"wiki": "Nest_ferch_Rhys",
 			"importance": 10,
+			"born": "1085",
+			"died": "1136",
 			"office": "Q2747456"
 		},
 		{
@@ -695,6 +805,7 @@
 			"name": "Netjeraperef",
 			"wiki": "Netjeraperef",
 			"importance": 10,
+			"born": "-2600~m",
 			"office": "Q2747456"
 		},
 		{
@@ -702,12 +813,16 @@
 			"name": "Owain ap Cadwgan",
 			"wiki": "Owain_ap_Cadwgan",
 			"importance": 8,
+			"born": "1085",
+			"died": "1116",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q15867490",
 			"name": "Owain ap Gruffydd",
 			"importance": 1,
+			"born": "1200~c",
+			"died": "1236-01-18",
 			"office": "Q2747456"
 		},
 		{
@@ -715,6 +830,7 @@
 			"name": "Owain Brogyntyn",
 			"wiki": "Owain_Brogyntyn",
 			"importance": 4,
+			"born": "1200~c",
 			"office": "Q2747456"
 		},
 		{
@@ -722,12 +838,16 @@
 			"name": "Owain Fychan",
 			"wiki": "Owain_Fychan",
 			"importance": 4,
+			"born": "1200~c",
+			"died": "1187",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q4153691",
 			"name": "Peter of Murom",
 			"importance": 4,
+			"born": "1167",
+			"died": "1228-06-25",
 			"office": "Q2747456"
 		},
 		{
@@ -735,6 +855,8 @@
 			"name": "Pribina",
 			"wiki": "Pribina",
 			"importance": 27,
+			"born": "800",
+			"died": "860-03-21",
 			"office": "Q2747456"
 		},
 		{
@@ -742,6 +864,7 @@
 			"name": "Prince Daniel, Duke of Västergötland",
 			"wiki": "Prince_Daniel,_Duke_of_Västergötland",
 			"importance": 44,
+			"born": "1973-09-15",
 			"office": "Q2747456"
 		},
 		{
@@ -749,6 +872,7 @@
 			"name": "Prince Dipangkorn Rasmijoti of Thailand",
 			"wiki": "Dipangkorn_Rasmijoti",
 			"importance": 26,
+			"born": "2005-04-29",
 			"office": "Q2747456"
 		},
 		{
@@ -756,6 +880,7 @@
 			"name": "Prince Edward, Duke of Edinburgh",
 			"wiki": "Prince_Edward,_Duke_of_Edinburgh",
 			"importance": 61,
+			"born": "1964-03-10",
 			"office": "Q2747456"
 		},
 		{
@@ -763,6 +888,8 @@
 			"name": "Prince George, Duke of Kent",
 			"wiki": "Prince_George,_Duke_of_Kent",
 			"importance": 40,
+			"born": "1902-12-20",
+			"died": "1942-08-25",
 			"office": "Q2747456"
 		},
 		{
@@ -770,6 +897,8 @@
 			"name": "Prince Mahidol Adulyadej, Prince of Songkhla",
 			"wiki": "Mahidol_Adulyadej",
 			"importance": 21,
+			"born": "1892-01-01",
+			"died": "1929-09-24",
 			"office": "Q2747456"
 		},
 		{
@@ -777,6 +906,7 @@
 			"name": "Prince Sverre Magnus of Norway",
 			"wiki": "Prince_Sverre_Magnus_of_Norway",
 			"importance": 40,
+			"born": "2005-12-03",
 			"office": "Q2747456"
 		},
 		{
@@ -784,6 +914,8 @@
 			"name": "Princess Pingyang",
 			"wiki": "Princess_Pingyang",
 			"importance": 18,
+			"born": "598",
+			"died": "623-03-17",
 			"office": "Q2747456"
 		},
 		{
@@ -807,6 +939,8 @@
 			"wd": "Q24055259",
 			"name": "Q24055259",
 			"importance": 1,
+			"born": "1289",
+			"died": "1405-07-15",
 			"office": "Q2747456"
 		},
 		{
@@ -828,6 +962,8 @@
 			"name": "Rhodri ab Owain Gwynedd",
 			"wiki": "Rhodri_ab_Owain_Gwynedd",
 			"importance": 7,
+			"born": "1135",
+			"died": "1195",
 			"office": "Q2747456"
 		},
 		{
@@ -835,6 +971,8 @@
 			"name": "Rhodri ap Gruffudd",
 			"wiki": "Rhodri_ap_Gruffudd",
 			"importance": 4,
+			"born": "1230~d",
+			"died": "1315",
 			"office": "Q2747456"
 		},
 		{
@@ -842,6 +980,7 @@
 			"name": "Rhys ap Tewdwr",
 			"wiki": "Rhys_ap_Tewdwr",
 			"importance": 13,
+			"died": "1093-04",
 			"office": "Q2747456"
 		},
 		{
@@ -849,6 +988,8 @@
 			"name": "Rhys Gryg",
 			"wiki": "Rhys_Gryg",
 			"importance": 7,
+			"born": "1160",
+			"died": "1234",
 			"office": "Q2747456"
 		},
 		{
@@ -856,6 +997,8 @@
 			"name": "Şehzade Bayezid",
 			"wiki": "Şehzade_Bayezid_(son_of_Ahmed_I)",
 			"importance": 17,
+			"born": "1612-12-12",
+			"died": "1635-08-08",
 			"office": "Q2747456"
 		},
 		{
@@ -863,6 +1006,8 @@
 			"name": "Sergei Nikolaevich Trubetskoy",
 			"wiki": "Sergei_Nikolaevich_Trubetskoy",
 			"importance": 15,
+			"born": "1862-08-04",
+			"died": "1905-10-12",
 			"office": "Q2747456"
 		},
 		{
@@ -877,12 +1022,16 @@
 			"name": "Susima",
 			"wiki": "Susima",
 			"importance": 7,
+			"born": "-303",
+			"died": "-269",
 			"office": "Q2747456"
 		},
 		{
 			"wd": "Q3526512",
 			"name": "Théodore de Bauffremont-Courtenay",
 			"importance": 1,
+			"born": "1793-12-22",
+			"died": "1853-01-22",
 			"office": "Q2747456"
 		},
 		{
@@ -890,6 +1039,8 @@
 			"name": "Tughtakin ibn Ayyub",
 			"wiki": "Tughtakin_ibn_Ayyub",
 			"importance": 8,
+			"born": "1140~d",
+			"died": "1197",
 			"office": "Q2747456"
 		},
 		{
@@ -904,6 +1055,8 @@
 			"name": "Vittorio Emanuele, Prince of Naples",
 			"wiki": "Vittorio_Emanuele,_Prince_of_Naples",
 			"importance": 37,
+			"born": "1937-02-12",
+			"died": "2024-02-03",
 			"office": "Q2747456"
 		},
 		{
@@ -911,6 +1064,8 @@
 			"name": "Vladislaus II of Opole",
 			"wiki": "Vladislaus_II_of_Opole",
 			"importance": 18,
+			"born": "1332",
+			"died": "1401-05-27",
 			"office": "Q2747456"
 		},
 		{

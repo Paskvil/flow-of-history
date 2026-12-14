@@ -33,6 +33,7 @@
 			"name": "Hammouda Pacha Bey",
 			"wiki": "Hammuda_Pasha_Bey",
 			"importance": 10,
+			"died": "1666-04-13",
 			"office": "Q744514",
 			"from": "1631",
 			"to": "1666"
@@ -42,6 +43,8 @@
 			"name": "Mohamed Bey El Mouradi",
 			"wiki": "Mohamed_Bey_El_Mouradi",
 			"importance": 5,
+			"born": "1650~c",
+			"died": "1696-10-14",
 			"office": "Q744514",
 			"from": "1675",
 			"to": "1696-10-14"
@@ -51,6 +54,8 @@
 			"name": "Romdhane Bey",
 			"wiki": "Ramadan_(Muradid_bey)",
 			"importance": 5,
+			"born": "1650~c",
+			"died": "1699-03-16",
 			"office": "Q744514",
 			"from": "1696",
 			"to": "1699"
@@ -60,6 +65,8 @@
 			"name": "Ibrahim Sharif",
 			"wiki": "Ibrahim_Sharif_of_Tunis",
 			"importance": 5,
+			"born": "1640",
+			"died": "1705",
 			"office": "Q744514",
 			"from": "1702-06-09",
 			"to": "1705-07-10"
@@ -69,6 +76,8 @@
 			"name": "Al-Husayn I ibn Ali",
 			"wiki": "Al-Husayn_I_ibn_Ali",
 			"importance": 18,
+			"born": "1670",
+			"died": "1740-09-13",
 			"office": "Q744514",
 			"from": "1705-07-15",
 			"to": "1735-09-07"
@@ -78,6 +87,8 @@
 			"name": "Abu l-Hasan Ali I",
 			"wiki": "Abu_l-Hasan_Ali_I",
 			"importance": 13,
+			"born": "1688-06-30",
+			"died": "1756-09-22",
 			"office": "Q744514",
 			"from": "1735-09-07",
 			"to": "1756-09-02"
@@ -87,6 +98,8 @@
 			"name": "Muhammad I ar-Rashid",
 			"wiki": "Muhammad_I_ar-Rashid",
 			"importance": 11,
+			"born": "1710",
+			"died": "1759-02-12",
 			"office": "Q744514",
 			"from": "1756-09-22",
 			"to": "1759-02-12"
@@ -96,6 +109,8 @@
 			"name": "Ali II ibn Hussein",
 			"wiki": "Ali_II_ibn_Hussein",
 			"importance": 11,
+			"born": "1712-11-24",
+			"died": "1782-05-26",
 			"office": "Q744514",
 			"from": "1759-02-12",
 			"to": "1782-05-26"
@@ -105,6 +120,8 @@
 			"name": "Hammuda Pasha Bey",
 			"wiki": "Hammuda_ibn_Ali",
 			"importance": 13,
+			"born": "1759-12-09",
+			"died": "1814-09-15",
 			"office": "Q744514",
 			"from": "1782-05-26",
 			"to": "1814-09-15"
@@ -114,6 +131,8 @@
 			"name": "Uthman ibn Ali II",
 			"wiki": "Uthman_ibn_Ali_(bey_of_Tunis)",
 			"importance": 11,
+			"born": "1763-05-27",
+			"died": "1814-12-20",
 			"office": "Q744514",
 			"from": "1814-09-15",
 			"to": "1814-12-20"
@@ -123,6 +142,8 @@
 			"name": "Mahmud ibn Muhammad",
 			"wiki": "Mahmud_ibn_Muhammad",
 			"importance": 12,
+			"born": "1756",
+			"died": "1824",
 			"office": "Q744514",
 			"from": "1814-12-20",
 			"to": "1824-03-28"
@@ -132,6 +153,8 @@
 			"name": "Al-Husayn II ibn Mahmud",
 			"wiki": "Al-Husayn_II_ibn_Mahmud",
 			"importance": 12,
+			"born": "1784-03-05",
+			"died": "1835",
 			"office": "Q744514",
 			"from": "1824-03-28",
 			"to": "1835-05-20"
@@ -141,6 +164,8 @@
 			"name": "Mustafa I of Tunisia",
 			"wiki": "Mustafa_ibn_Mahmud",
 			"importance": 13,
+			"born": "1787",
+			"died": "1837-10-10",
 			"office": "Q744514",
 			"from": "1835-05-20",
 			"to": "1837-10-10"
@@ -150,6 +175,8 @@
 			"name": "Ahmad I ibn Mustafa",
 			"wiki": "Ahmad_I_ibn_Mustafa",
 			"importance": 14,
+			"born": "1806-12-02",
+			"died": "1855-05-30",
 			"office": "Q744514",
 			"from": "1837-10-10",
 			"to": "1855-05-30"
@@ -159,6 +186,8 @@
 			"name": "Muhammad II ibn al-Husayn",
 			"wiki": "Muhammad_II_ibn_al-Husayn",
 			"importance": 12,
+			"born": "1811",
+			"died": "1859-09-22",
 			"office": "Q744514",
 			"from": "1855-05-30",
 			"to": "1859-09-22"
@@ -168,6 +197,8 @@
 			"name": "Muhammad III as-Sadiq",
 			"wiki": "Muhammad_III_as-Sadiq",
 			"importance": 15,
+			"born": "1813-02-07",
+			"died": "1882-10-28",
 			"office": "Q744514",
 			"from": "1859-09-22",
 			"to": "1882-10-27"
@@ -177,6 +208,8 @@
 			"name": "Ali III ibn al-Husayn",
 			"wiki": "Ali_III_ibn_al-Husayn",
 			"importance": 12,
+			"born": "1817-08-14",
+			"died": "1902-06-11",
 			"office": "Q744514",
 			"from": "1882-10-28",
 			"to": "1902-06-11"
@@ -186,6 +219,8 @@
 			"name": "Muhammad IV al-Hadi",
 			"wiki": "Muhammad_IV_al-Hadi",
 			"importance": 12,
+			"born": "1855-06-24",
+			"died": "1906-05-11",
 			"office": "Q744514",
 			"from": "1902-06-11",
 			"to": "1906-05-11"
@@ -195,6 +230,8 @@
 			"name": "Muhammad V an-Nasir",
 			"wiki": "Muhammad_V_an-Nasir",
 			"importance": 11,
+			"born": "1855",
+			"died": "1922-07-08",
 			"office": "Q744514",
 			"from": "1906-05-11",
 			"to": "1922-07-10"
@@ -204,6 +241,8 @@
 			"name": "Muhammad VI al-Habib",
 			"wiki": "Muhammad_VI_al-Habib",
 			"importance": 11,
+			"born": "1858-08-13",
+			"died": "1929-02-13",
 			"office": "Q744514",
 			"from": "1922-07-08",
 			"to": "1929-02-11"
@@ -213,6 +252,8 @@
 			"name": "Ahmad II of Tunis",
 			"wiki": "Ahmad_II_of_Tunis",
 			"importance": 11,
+			"born": "1862-04-13",
+			"died": "1942-06-19",
 			"office": "Q744514",
 			"from": "1929-02-11",
 			"to": "1942-06-19"
@@ -222,6 +263,8 @@
 			"name": "Moncef Bey",
 			"wiki": "Moncef_Bey",
 			"importance": 17,
+			"born": "1881",
+			"died": "1948-09-01",
 			"office": "Q744514",
 			"from": "1942-06-19",
 			"to": "1943-05-14"
@@ -231,6 +274,8 @@
 			"name": "Muhammad VIII of Tunisia",
 			"wiki": "Lamine_Bey",
 			"importance": 25,
+			"born": "1881-09-04",
+			"died": "1962-09-30",
 			"office": "Q744514",
 			"from": "1943-05-15",
 			"to": "1957-07-25"

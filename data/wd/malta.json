@@ -33,6 +33,8 @@
 			"name": "Anthony Mamo",
 			"wiki": "Anthony_Mamo",
 			"importance": 34,
+			"born": "1909-01-09",
+			"died": "2008-05-01",
 			"office": "Q796593",
 			"from": "1974-12-13",
 			"to": "1976-12-27"
@@ -42,6 +44,8 @@
 			"name": "Anton Buttigieg",
 			"wiki": "Anton_Buttigieg",
 			"importance": 26,
+			"born": "1912-02-19",
+			"died": "1983-05-05",
 			"office": "Q796593",
 			"from": "1976-12-27",
 			"to": "1981-12-27"
@@ -51,6 +55,8 @@
 			"name": "Agatha Barbara",
 			"wiki": "Agatha_Barbara",
 			"importance": 55,
+			"born": "1923-03-11",
+			"died": "2002-02-04",
 			"office": "Q796593",
 			"from": "1982-02-15",
 			"to": "1987-02-15"
@@ -60,6 +66,8 @@
 			"name": "Paul Xuereb",
 			"wiki": "Paul_Xuereb",
 			"importance": 24,
+			"born": "1923-07-21",
+			"died": "1994-09-06",
 			"office": "Q796593",
 			"from": "1987-02-16",
 			"to": "1989-04-04"
@@ -69,6 +77,8 @@
 			"name": "Ċensu Tabone",
 			"wiki": "Ċensu_Tabone",
 			"importance": 30,
+			"born": "1913-03-30",
+			"died": "2012-03-14",
 			"office": "Q796593",
 			"from": "1989-04-04",
 			"to": "1994-04-04"
@@ -78,6 +88,7 @@
 			"name": "Ugo Mifsud Bonnici",
 			"wiki": "Ugo_Mifsud_Bonnici",
 			"importance": 28,
+			"born": "1932-11-08",
 			"office": "Q796593",
 			"from": "1994-04-04",
 			"to": "1999-04-04"
@@ -87,6 +98,8 @@
 			"name": "Guido de Marco",
 			"wiki": "Guido_de_Marco",
 			"importance": 38,
+			"born": "1931-07-22",
+			"died": "2010-08-12",
 			"office": "Q796593",
 			"from": "1999-04-04",
 			"to": "2004-04-04"
@@ -96,6 +109,7 @@
 			"name": "Eddie Fenech Adami",
 			"wiki": "Eddie_Fenech_Adami",
 			"importance": 44,
+			"born": "1934-02-07",
 			"office": "Q796593",
 			"from": "2004-04-04",
 			"to": "2009-04-04"
@@ -105,6 +119,7 @@
 			"name": "George Abela",
 			"wiki": "George_Abela",
 			"importance": 50,
+			"born": "1948-04-22",
 			"office": "Q796593",
 			"from": "2009-04-04",
 			"to": "2014-04-04"
@@ -114,6 +129,7 @@
 			"name": "Marie-Louise Coleiro Preca",
 			"wiki": "Marie-Louise_Coleiro_Preca",
 			"importance": 59,
+			"born": "1958-12-07",
 			"office": "Q796593",
 			"from": "2014-04-04",
 			"to": "2019-04-04"
@@ -123,6 +139,7 @@
 			"name": "George William Vella",
 			"wiki": "George_Vella",
 			"importance": 47,
+			"born": "1942-04-24",
 			"office": "Q796593",
 			"from": "2019-04-04",
 			"to": "2024-04-04"
@@ -132,6 +149,7 @@
 			"name": "Myriam Spiteri Debono",
 			"wiki": "Myriam_Spiteri_Debono",
 			"importance": 46,
+			"born": "1952-10-25",
 			"office": "Q796593",
 			"from": "2024-04-04"
 		},
@@ -139,6 +157,8 @@
 			"wd": "Q774900",
 			"name": "William of Aragon, Count of Malta",
 			"importance": 2,
+			"born": "1365~d",
+			"died": "1450~c",
 			"office": "Q796593"
 		}
 	]

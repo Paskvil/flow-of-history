@@ -71,6 +71,8 @@
 			"name": "Josip Broz Tito",
 			"wiki": "Josip_Broz_Tito",
 			"importance": 130,
+			"born": "1892-05-07",
+			"died": "1980-05-04",
 			"office": "Q24944203",
 			"from": "1953-01-14",
 			"to": "1980-05-04"
@@ -80,6 +82,8 @@
 			"name": "Lazar Koliševski",
 			"wiki": "Lazar_Koliševski",
 			"importance": 24,
+			"born": "1914-02-12",
+			"died": "2000-07-06",
 			"office": "Q16761225",
 			"from": "1980-05-04",
 			"to": "1980-05-15"
@@ -89,6 +93,8 @@
 			"name": "Cvijetin Mijatović",
 			"wiki": "Cvijetin_Mijatović",
 			"importance": 17,
+			"born": "1913-01-08",
+			"died": "1993-11-15",
 			"office": "Q16761225",
 			"from": "1980-05-15",
 			"to": "1981-05-15"
@@ -98,6 +104,8 @@
 			"name": "Sergej Kraigher",
 			"wiki": "Sergej_Kraigher",
 			"importance": 18,
+			"born": "1914-05-30",
+			"died": "2001-01-17",
 			"office": "Q16761225",
 			"from": "1981-05-15",
 			"to": "1982-05-15"
@@ -107,6 +115,8 @@
 			"name": "Petar Stambolić",
 			"wiki": "Petar_Stambolić",
 			"importance": 25,
+			"born": "1912-07-12",
+			"died": "2007-09-21",
 			"office": "Q16761225",
 			"from": "1982-05-15",
 			"to": "1983-05-15"
@@ -116,6 +126,8 @@
 			"name": "Mika Špiljak",
 			"wiki": "Mika_Špiljak",
 			"importance": 21,
+			"born": "1916-11-28",
+			"died": "2007-05-18",
 			"office": "Q16761225",
 			"from": "1983-05-15",
 			"to": "1984-05-15"
@@ -125,6 +137,8 @@
 			"name": "Veselin Đuranović",
 			"wiki": "Veselin_Đuranović",
 			"importance": 15,
+			"born": "1925-05-17",
+			"died": "1997-08-30",
 			"office": "Q16761225",
 			"from": "1984-05-15",
 			"to": "1985-05-15"
@@ -134,6 +148,8 @@
 			"name": "Radovan Vlajković",
 			"wiki": "Radovan_Vlajković",
 			"importance": 12,
+			"born": "1924-11-08",
+			"died": "2001-11-12",
 			"office": "Q16761225",
 			"from": "1985-05-15",
 			"to": "1986-05-15"
@@ -143,6 +159,8 @@
 			"name": "Sinan Hasani",
 			"wiki": "Sinan_Hasani",
 			"importance": 19,
+			"born": "1922-05-14",
+			"died": "2010-08-29",
 			"office": "Q16761225",
 			"from": "1986-05-15",
 			"to": "1987-05-15"
@@ -152,6 +170,8 @@
 			"name": "Lazar Mojsov",
 			"wiki": "Lazar_Mojsov",
 			"importance": 28,
+			"born": "1920-12-19",
+			"died": "2011-08-25",
 			"office": "Q16761225",
 			"from": "1987-05-15",
 			"to": "1988-05-15"
@@ -161,6 +181,8 @@
 			"name": "Raif Dizdarević",
 			"wiki": "Raif_Dizdarević",
 			"importance": 31,
+			"born": "1926-12-09",
+			"died": "2026-09-02",
 			"office": "Q16761225",
 			"from": "1988-05-15",
 			"to": "1989-05-15"
@@ -170,6 +192,8 @@
 			"name": "Janez Drnovšek",
 			"wiki": "Janez_Drnovšek",
 			"importance": 64,
+			"born": "1950-05-17",
+			"died": "2008-02-23",
 			"office": "Q16761225",
 			"from": "1989-05-15",
 			"to": "1990-05-15"
@@ -179,6 +203,8 @@
 			"name": "Borisav Jović",
 			"wiki": "Borisav_Jović",
 			"importance": 31,
+			"born": "1928-10-19",
+			"died": "2021-09-13",
 			"office": "Q61039224",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
@@ -188,6 +214,8 @@
 			"name": "Borisav Jović",
 			"wiki": "Borisav_Jović",
 			"importance": 31,
+			"born": "1928-10-19",
+			"died": "2021-09-13",
 			"office": "Q16761225",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
@@ -197,6 +225,8 @@
 			"name": "Sejdo Bajramović",
 			"wiki": "Sejdo_Bajramović",
 			"importance": 10,
+			"born": "1927",
+			"died": "1993",
 			"office": "Q16761225",
 			"from": "1991-05-16",
 			"to": "1991-06-30"
@@ -206,6 +236,7 @@
 			"name": "Stjepan Mesić",
 			"wiki": "Stjepan_Mesić",
 			"importance": 72,
+			"born": "1934-12-24",
 			"office": "Q16761225",
 			"from": "1991-06-30",
 			"to": "1991-12-05"
@@ -215,6 +246,8 @@
 			"name": "Branko Kostić",
 			"wiki": "Branko_Kostić",
 			"importance": 17,
+			"born": "1939-08-28",
+			"died": "2020-08-20",
 			"office": "Q16761225",
 			"from": "1991-12-05",
 			"to": "1992-06-15"
@@ -224,6 +257,8 @@
 			"name": "Dobrica Ćosić",
 			"wiki": "Dobrica_Ćosić",
 			"importance": 43,
+			"born": "1921-12-29",
+			"died": "2014-05-18",
 			"office": "Q24944203",
 			"from": "1992-06-15",
 			"to": "1993-06-01"
@@ -233,6 +268,7 @@
 			"name": "Zoran Lilić",
 			"wiki": "Zoran_Lilić",
 			"importance": 19,
+			"born": "1953-08-27",
 			"office": "Q61039224",
 			"from": "1993-06-25",
 			"to": "1997-06-25"
@@ -242,6 +278,8 @@
 			"name": "Slobodan Milošević",
 			"wiki": "Slobodan_Milošević",
 			"importance": 105,
+			"born": "1941-08-29",
+			"died": "2006-03-11",
 			"office": "Q24944203",
 			"from": "1997-07-23",
 			"to": "2000-10-07"
@@ -251,6 +289,7 @@
 			"name": "Vojislav Koštunica",
 			"wiki": "Vojislav_Koštunica",
 			"importance": 57,
+			"born": "1944-03-24",
 			"office": "Q61039224",
 			"from": "2000-10-07",
 			"to": "2003-03-07"

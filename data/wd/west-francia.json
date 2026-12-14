@@ -41,6 +41,8 @@
 			"name": "Charles the Bald",
 			"wiki": "Charles_the_Bald",
 			"importance": 86,
+			"born": "823-06-17",
+			"died": "877-10-10",
 			"office": "Q29168087",
 			"from": "843-08-15",
 			"to": "877-10-10"
@@ -50,6 +52,8 @@
 			"name": "Louis the Stammerer",
 			"wiki": "Louis_the_Stammerer",
 			"importance": 59,
+			"born": "846-11-05",
+			"died": "879-04-14",
 			"office": "Q29168087",
 			"from": "877-10-10",
 			"to": "879-04-15"
@@ -59,6 +63,8 @@
 			"name": "Carloman II of France",
 			"wiki": "Carloman_II",
 			"importance": 54,
+			"born": "866",
+			"died": "884-12-10",
 			"office": "Q29168087",
 			"from": "879-04-15",
 			"to": "884-12-10"
@@ -68,6 +74,8 @@
 			"name": "Louis III of France",
 			"wiki": "Louis_III_of_France",
 			"importance": 56,
+			"born": "863",
+			"died": "882-08-09",
 			"office": "Q29168087",
 			"from": "879-04-15",
 			"to": "882-08-09"
@@ -77,6 +85,8 @@
 			"name": "Charles the Fat",
 			"wiki": "Charles_the_Fat",
 			"importance": 73,
+			"born": "832",
+			"died": "888-01-13",
 			"office": "Q29168087",
 			"from": "885-06",
 			"to": "887-11"
@@ -86,6 +96,7 @@
 			"name": "Odo of France",
 			"wiki": "Odo_of_France",
 			"importance": 51,
+			"died": "898-01-07",
 			"office": "Q29168087",
 			"from": "888-03-04",
 			"to": "898-01-07"
@@ -95,6 +106,8 @@
 			"name": "Charles the Simple",
 			"wiki": "Charles_the_Simple",
 			"importance": 67,
+			"born": "879-09-21",
+			"died": "929-10-12",
 			"office": "Q29168087",
 			"from": "898-01-07",
 			"to": "922-07-05"
@@ -104,6 +117,8 @@
 			"name": "Robert I of France",
 			"wiki": "Robert_I_of_France",
 			"importance": 60,
+			"born": "860-08-19",
+			"died": "923-06-20",
 			"office": "Q29168087",
 			"from": "922-07-04",
 			"to": "923-06-20"
@@ -113,6 +128,8 @@
 			"name": "Rudolph of France",
 			"wiki": "Rudolph_of_France",
 			"importance": 49,
+			"born": "890",
+			"died": "936-01",
 			"office": "Q29168087",
 			"from": "923-06-20",
 			"to": "936-01-20"
@@ -122,6 +139,8 @@
 			"name": "Louis IV of France",
 			"wiki": "Louis_IV_of_France",
 			"importance": 56,
+			"born": "920-09",
+			"died": "954-09-15",
 			"office": "Q29168087",
 			"from": "936-06-24",
 			"to": "954-09-15"
@@ -131,6 +150,8 @@
 			"name": "Lothair of France",
 			"wiki": "Lothair_of_France",
 			"importance": 51,
+			"born": "941",
+			"died": "986-03-02",
 			"office": "Q29168087",
 			"from": "954-09-15",
 			"to": "986-03-07"
@@ -140,6 +161,8 @@
 			"name": "Louis V of France",
 			"wiki": "Louis_V_of_France",
 			"importance": 56,
+			"born": "966",
+			"died": "987-05-27",
 			"office": "Q29168087",
 			"from": "986-03-07",
 			"to": "987-05-26"

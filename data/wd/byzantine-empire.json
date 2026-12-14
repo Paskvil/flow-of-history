@@ -93,6 +93,8 @@
 			"name": "Constans",
 			"wiki": "Constans",
 			"importance": 58,
+			"born": "320",
+			"died": "350-01-18",
 			"office": "Q18577504",
 			"from": "337-05-23",
 			"to": "350-01"
@@ -102,6 +104,8 @@
 			"name": "Constantius II",
 			"wiki": "Constantius_II",
 			"importance": 76,
+			"born": "317-08-07",
+			"died": "361-11-03",
 			"office": "Q18577504",
 			"from": "337-05-23",
 			"to": "361-10-06"
@@ -111,6 +115,8 @@
 			"name": "Jovian",
 			"wiki": "Jovian_(emperor)",
 			"importance": 64,
+			"born": "331",
+			"died": "364-02-17",
 			"office": "Q18577504",
 			"from": "363-06-29",
 			"to": "364-02-18"
@@ -120,6 +126,8 @@
 			"name": "Valens",
 			"wiki": "Valens",
 			"importance": 71,
+			"born": "328",
+			"died": "378-08-10",
 			"office": "Q18577504",
 			"from": "364-03-29",
 			"to": "378-08-10"
@@ -129,6 +137,8 @@
 			"name": "Theodosius I",
 			"wiki": "Theodosius_I",
 			"importance": 95,
+			"born": "347-01-12",
+			"died": "395-01-18",
 			"office": "Q18577504",
 			"from": "379-01-20",
 			"to": "395-01-18"
@@ -138,6 +148,8 @@
 			"name": "Arcadius",
 			"wiki": "Arcadius",
 			"importance": 74,
+			"born": "377-01-02",
+			"died": "408-05-02",
 			"office": "Q18577504",
 			"from": "395-01-18",
 			"to": "408-05-02"
@@ -147,6 +159,8 @@
 			"name": "Aelia Eudoxia",
 			"wiki": "Aelia_Eudoxia",
 			"importance": 36,
+			"born": "301~c",
+			"died": "404-10-07",
 			"office": "Q18577504",
 			"from": "395",
 			"to": "404"
@@ -156,6 +170,8 @@
 			"name": "Theodosius II",
 			"wiki": "Theodosius_II",
 			"importance": 75,
+			"born": "401-04-11",
+			"died": "450-07-29",
 			"office": "Q18577504",
 			"from": "408-05-02",
 			"to": "450-07-29"
@@ -165,6 +181,8 @@
 			"name": "Aelia Eudocia",
 			"wiki": "Aelia_Eudocia",
 			"importance": 42,
+			"born": "401~d",
+			"died": "460-10-21",
 			"office": "Q18577504",
 			"from": "421",
 			"to": "450"
@@ -174,6 +192,8 @@
 			"name": "Marcian",
 			"wiki": "Marcian",
 			"importance": 63,
+			"born": "392",
+			"died": "457-01-27",
 			"office": "Q18577504",
 			"from": "450",
 			"to": "457-01"
@@ -183,6 +203,8 @@
 			"name": "Pulcheria",
 			"wiki": "Pulcheria",
 			"importance": 44,
+			"born": "399-01-20",
+			"died": "453-07",
 			"office": "Q18577504",
 			"from": "450",
 			"to": "453"
@@ -192,6 +214,8 @@
 			"name": "Leo I",
 			"wiki": "Leo_I_(emperor)",
 			"importance": 60,
+			"born": "401",
+			"died": "474-01-20",
 			"office": "Q18577504",
 			"from": "457-02-08",
 			"to": "474-01-19"
@@ -201,6 +225,7 @@
 			"name": "Verina",
 			"wiki": "Verina",
 			"importance": 27,
+			"died": "484",
 			"office": "Q18577504",
 			"from": "457",
 			"to": "474"
@@ -210,6 +235,8 @@
 			"name": "Leo II",
 			"wiki": "Leo_II_(emperor)",
 			"importance": 55,
+			"born": "467",
+			"died": "474-11-17",
 			"office": "Q18577504",
 			"from": "474-01-19",
 			"to": "474-11-18"
@@ -219,6 +246,8 @@
 			"name": "Zeno",
 			"wiki": "Zeno_(emperor)",
 			"importance": 66,
+			"born": "425",
+			"died": "491-04-10",
 			"office": "Q18577504",
 			"from": "474-02-10",
 			"to": "475-01-10"
@@ -228,6 +257,8 @@
 			"name": "Ariadne",
 			"wiki": "Ariadne_(empress)",
 			"importance": 29,
+			"born": "452",
+			"died": "515",
 			"office": "Q18577504",
 			"from": "474",
 			"to": "475"
@@ -237,6 +268,8 @@
 			"name": "Basiliscus",
 			"wiki": "Basiliscus",
 			"importance": 56,
+			"born": "500~c",
+			"died": "476",
 			"office": "Q18577504",
 			"from": "475-01-10",
 			"to": "476-08"
@@ -246,6 +279,8 @@
 			"name": "Zenonis",
 			"wiki": "Zenonis",
 			"importance": 17,
+			"born": "500~c",
+			"died": "470~d",
 			"office": "Q18577504",
 			"from": "475",
 			"to": "476"
@@ -255,6 +290,8 @@
 			"name": "Ariadne",
 			"wiki": "Ariadne_(empress)",
 			"importance": 29,
+			"born": "452",
+			"died": "515",
 			"office": "Q18577504",
 			"from": "476",
 			"to": "515"
@@ -264,6 +301,8 @@
 			"name": "Zeno",
 			"wiki": "Zeno_(emperor)",
 			"importance": 66,
+			"born": "425",
+			"died": "491-04-10",
 			"office": "Q18577504",
 			"from": "476-08",
 			"to": "491-04-10"
@@ -273,6 +312,8 @@
 			"name": "Anastasius I",
 			"wiki": "Anastasius_I_Dicorus",
 			"importance": 61,
+			"born": "430",
+			"died": "518-07-09",
 			"office": "Q18577504",
 			"from": "491-04-12",
 			"to": "518-07-11"
@@ -282,6 +323,8 @@
 			"name": "Justin I",
 			"wiki": "Justin_I",
 			"importance": 64,
+			"born": "450",
+			"died": "527-08-03",
 			"office": "Q18577504",
 			"from": "518",
 			"to": "527-08-03"
@@ -291,6 +334,8 @@
 			"name": "Justinian I",
 			"wiki": "Justinian_I",
 			"importance": 120,
+			"born": "482-05-12",
+			"died": "565-11-16",
 			"office": "Q18577504",
 			"from": "527-04-03",
 			"to": "565-11-16"
@@ -300,6 +345,8 @@
 			"name": "Theodora",
 			"wiki": "Theodora_(wife_of_Justinian_I)",
 			"importance": 65,
+			"born": "500",
+			"died": "548-06-30",
 			"office": "Q18577504",
 			"from": "527-08-11",
 			"to": "548-06-30"
@@ -309,6 +356,8 @@
 			"name": "Sophia",
 			"wiki": "Sophia_(empress)",
 			"importance": 24,
+			"born": "530",
+			"died": "600~d",
 			"office": "Q18577504",
 			"from": "565",
 			"to": "578"
@@ -318,6 +367,8 @@
 			"name": "Justin II",
 			"wiki": "Justin_II",
 			"importance": 59,
+			"born": "520",
+			"died": "578-10-07",
 			"office": "Q18577504",
 			"from": "565-11-17",
 			"to": "574"
@@ -327,6 +378,8 @@
 			"name": "Tiberius II Constantine",
 			"wiki": "Tiberius_II_Constantine",
 			"importance": 57,
+			"born": "520",
+			"died": "582-08-16",
 			"office": "Q18577504",
 			"from": "574",
 			"to": "582"
@@ -336,6 +389,8 @@
 			"name": "Ino Anastasia",
 			"wiki": "Ino_Anastasia",
 			"importance": 21,
+			"born": "600~c",
+			"died": "593",
 			"office": "Q18577504",
 			"from": "578",
 			"to": "582"
@@ -345,6 +400,8 @@
 			"name": "Constantina",
 			"wiki": "Constantina_(empress)",
 			"importance": 21,
+			"born": "560",
+			"died": "605",
 			"office": "Q18577504",
 			"from": "582",
 			"to": "602"
@@ -354,6 +411,8 @@
 			"name": "Maurice",
 			"wiki": "Maurice_(emperor)",
 			"importance": 68,
+			"born": "539",
+			"died": "602-11-30",
 			"office": "Q18577504",
 			"from": "582-08-16",
 			"to": "602-11-30"
@@ -363,6 +422,8 @@
 			"name": "Phocas",
 			"wiki": "Phocas",
 			"importance": 59,
+			"born": "547",
+			"died": "610-10-08",
 			"office": "Q18577504",
 			"from": "602",
 			"to": "610"
@@ -372,6 +433,8 @@
 			"name": "Heraclius",
 			"wiki": "Heraclius",
 			"importance": 90,
+			"born": "575",
+			"died": "641-02-11",
 			"office": "Q18577504",
 			"from": "610-10-08",
 			"to": "641-02-14"
@@ -381,6 +444,8 @@
 			"name": "Heraclius Constantine",
 			"wiki": "Heraclius_Constantine",
 			"importance": 57,
+			"born": "612-05-06",
+			"died": "641-05-27",
 			"office": "Q18577504",
 			"from": "641-02",
 			"to": "641-05"
@@ -390,6 +455,8 @@
 			"name": "Heraklonas",
 			"wiki": "Heraclonas",
 			"importance": 51,
+			"born": "618",
+			"died": "641",
 			"office": "Q18577504",
 			"from": "641-02",
 			"to": "641-09"
@@ -399,6 +466,8 @@
 			"name": "Gregoria",
 			"wiki": "Gregoria",
 			"importance": 18,
+			"born": "700~c",
+			"died": "700~c",
 			"office": "Q18577504",
 			"from": "641",
 			"to": "642"
@@ -408,6 +477,8 @@
 			"name": "Constans II",
 			"wiki": "Constans_II",
 			"importance": 61,
+			"born": "630-11-07",
+			"died": "668-09-15",
 			"office": "Q18577504",
 			"from": "641-09",
 			"to": "668-09-18"
@@ -417,6 +488,8 @@
 			"name": "Constantine IV",
 			"wiki": "Constantine_IV",
 			"importance": 58,
+			"born": "652",
+			"died": "685-07-13",
 			"office": "Q18577504",
 			"from": "654",
 			"to": "685-09-17"
@@ -426,6 +499,7 @@
 			"name": "Heraclius",
 			"wiki": "Heraclius_(son_of_Constans_II)",
 			"importance": 15,
+			"born": "650~d",
 			"office": "Q18577504",
 			"from": "659",
 			"to": "681"
@@ -435,6 +509,7 @@
 			"name": "Anastasia",
 			"wiki": "Anastasia_(wife_of_Constantine_IV)",
 			"importance": 15,
+			"born": "650",
 			"office": "Q18577504",
 			"from": "668",
 			"to": "685"
@@ -444,6 +519,8 @@
 			"name": "Justinian II",
 			"wiki": "Justinian_II",
 			"importance": 63,
+			"born": "669",
+			"died": "711-12-11",
 			"office": "Q18577504",
 			"from": "685-09-17",
 			"to": "695"
@@ -453,6 +530,8 @@
 			"name": "Leontius",
 			"wiki": "Leontius",
 			"importance": 52,
+			"born": "660",
+			"died": "706-02-19",
 			"office": "Q18577504",
 			"from": "695",
 			"to": "698"
@@ -462,6 +541,8 @@
 			"name": "Tiberios III",
 			"wiki": "Tiberius_III",
 			"importance": 54,
+			"born": "700~c",
+			"died": "706-02-19",
 			"office": "Q18577504",
 			"from": "698",
 			"to": "705"
@@ -471,6 +552,8 @@
 			"name": "Justinian II",
 			"wiki": "Justinian_II",
 			"importance": 63,
+			"born": "669",
+			"died": "711-12-11",
 			"office": "Q18577504",
 			"from": "705",
 			"to": "711-12-15"
@@ -480,6 +563,8 @@
 			"name": "Philippikos Bardanes",
 			"wiki": "Philippicus",
 			"importance": 52,
+			"born": "700~c",
+			"died": "714-01-24",
 			"office": "Q18577504",
 			"from": "711-12-19",
 			"to": "713-06-11"
@@ -489,6 +574,8 @@
 			"name": "Anastasios II",
 			"wiki": "Anastasius_II_(emperor)",
 			"importance": 51,
+			"born": "700~c",
+			"died": "719-06-05",
 			"office": "Q18577504",
 			"from": "713-06",
 			"to": "715-11"
@@ -498,6 +585,8 @@
 			"name": "Theodosios III",
 			"wiki": "Theodosius_III",
 			"importance": 51,
+			"born": "700~c",
+			"died": "722",
 			"office": "Q18577504",
 			"from": "715-05",
 			"to": "717-03-29"
@@ -507,6 +596,8 @@
 			"name": "Leo III the Syrian",
 			"wiki": "Leo_III_the_Isaurian",
 			"importance": 69,
+			"born": "675",
+			"died": "741-06-22",
 			"office": "Q18577504",
 			"from": "717-03-29",
 			"to": "741-06-22"
@@ -516,6 +607,8 @@
 			"name": "Konstantinos V",
 			"wiki": "Constantine_V",
 			"importance": 59,
+			"born": "718",
+			"died": "775-09-18",
 			"office": "Q18577504",
 			"from": "741-06-22",
 			"to": "775-09-18"
@@ -525,6 +618,8 @@
 			"name": "Leo IV the Khazar",
 			"wiki": "Leo_IV_the_Khazar",
 			"importance": 53,
+			"born": "750-01-25",
+			"died": "780-09-08",
 			"office": "Q18577504",
 			"from": "775-09-18",
 			"to": "780-06-22"
@@ -534,6 +629,8 @@
 			"name": "Konstantinos VI",
 			"wiki": "Constantine_VI",
 			"importance": 53,
+			"born": "771-01-18",
+			"died": "798",
 			"office": "Q18577504",
 			"from": "780-09-12",
 			"to": "797-08-05"
@@ -543,6 +640,8 @@
 			"name": "Irene of Athens",
 			"wiki": "Irene_of_Athens",
 			"importance": 66,
+			"born": "752",
+			"died": "803-08-09",
 			"office": "Q18577504",
 			"from": "797",
 			"to": "802-11-04"
@@ -552,6 +651,8 @@
 			"name": "Nikephoros I",
 			"wiki": "Nikephoros_I",
 			"importance": 59,
+			"born": "750",
+			"died": "811-07-30",
 			"office": "Q18577504",
 			"from": "802-11-04",
 			"to": "811-07-30"
@@ -561,6 +662,8 @@
 			"name": "Stauracius",
 			"wiki": "Staurakios",
 			"importance": 52,
+			"born": "775",
+			"died": "812-01-15",
 			"office": "Q18577504",
 			"from": "811-07-30",
 			"to": "811-10-06"
@@ -570,6 +673,8 @@
 			"name": "Michael I Rangabe",
 			"wiki": "Michael_I_Rangabe",
 			"importance": 55,
+			"born": "770",
+			"died": "844-01-11",
 			"office": "Q18577504",
 			"from": "811-10-06",
 			"to": "813-06-26"
@@ -579,6 +684,8 @@
 			"name": "Staurakios",
 			"wiki": "Staurakios_(son_of_Michael_I)",
 			"importance": 4,
+			"born": "800",
+			"died": "813",
 			"office": "Q18577504",
 			"from": "811-12-29",
 			"to": "813"
@@ -588,6 +695,8 @@
 			"name": "Leo V the Armenian",
 			"wiki": "Leo_V_the_Armenian",
 			"importance": 54,
+			"born": "775",
+			"died": "821-01-02",
 			"office": "Q18577504",
 			"from": "813-06-26",
 			"to": "820-12-29"
@@ -597,6 +706,8 @@
 			"name": "Michael II",
 			"wiki": "Michael_II",
 			"importance": 52,
+			"born": "770",
+			"died": "829-10-06",
 			"office": "Q18577504",
 			"from": "820-12-29",
 			"to": "829-10-06"
@@ -606,6 +717,8 @@
 			"name": "Theophilos",
 			"wiki": "Theophilos_(emperor)",
 			"importance": 53,
+			"born": "813",
+			"died": "842-01-24",
 			"office": "Q18577504",
 			"from": "829-10-06",
 			"to": "842-01-24"
@@ -615,6 +728,8 @@
 			"name": "Michael III",
 			"wiki": "Michael_III",
 			"importance": 55,
+			"born": "840-01-13",
+			"died": "867-09-25",
 			"office": "Q18577504",
 			"from": "842",
 			"to": "867"
@@ -624,6 +739,8 @@
 			"name": "Basil I",
 			"wiki": "Basil_I",
 			"importance": 60,
+			"born": "811",
+			"died": "886-09-02",
 			"office": "Q18577504",
 			"from": "867",
 			"to": "886"
@@ -633,6 +750,8 @@
 			"name": "Leo VI the Wise",
 			"wiki": "Leo_VI_the_Wise",
 			"importance": 61,
+			"born": "866-09-23",
+			"died": "912-05-16",
 			"office": "Q18577504",
 			"from": "886-09-02",
 			"to": "912-05-16"
@@ -642,6 +761,8 @@
 			"name": "Alexander",
 			"wiki": "Alexander_(Byzantine_emperor)",
 			"importance": 47,
+			"born": "872-11-23",
+			"died": "913-06-06",
 			"office": "Q18577504",
 			"from": "912-05-16",
 			"to": "913-06-11"
@@ -651,6 +772,8 @@
 			"name": "Konstantinos VII",
 			"wiki": "Constantine_VII",
 			"importance": 70,
+			"born": "905-05-23",
+			"died": "959-11-14",
 			"office": "Q18577504",
 			"from": "913-06-11",
 			"to": "959-11-14"
@@ -660,6 +783,8 @@
 			"name": "Romanos I Lekapenos",
 			"wiki": "Romanos_I_Lekapenos",
 			"importance": 52,
+			"born": "870",
+			"died": "948-06-15",
 			"office": "Q18577504",
 			"from": "920",
 			"to": "944"
@@ -669,6 +794,8 @@
 			"name": "Christopher Lekapenos",
 			"wiki": "Christopher_Lekapenos",
 			"importance": 27,
+			"born": "890",
+			"died": "931",
 			"office": "Q18577504",
 			"from": "921",
 			"to": "931"
@@ -678,6 +805,8 @@
 			"name": "Romanos II",
 			"wiki": "Romanos_II",
 			"importance": 50,
+			"born": "938",
+			"died": "963-03-15",
 			"office": "Q18577504",
 			"from": "959-11-14",
 			"to": "963-03-20"
@@ -687,6 +816,8 @@
 			"name": "Nikephoros II Phokas",
 			"wiki": "Nikephoros_II_Phokas",
 			"importance": 54,
+			"born": "912",
+			"died": "969-12-16",
 			"office": "Q18577504",
 			"from": "963-08-21",
 			"to": "969-12-16"
@@ -696,6 +827,8 @@
 			"name": "John I Tzimiskes",
 			"wiki": "John_I_Tzimiskes",
 			"importance": 57,
+			"born": "925",
+			"died": "976-01-10",
 			"office": "Q18577504",
 			"from": "969-12-16",
 			"to": "976-01-15"
@@ -705,6 +838,8 @@
 			"name": "Basil II",
 			"wiki": "Basil_II",
 			"importance": 70,
+			"born": "958",
+			"died": "1025-12-21",
 			"office": "Q18577504",
 			"from": "976-01-15",
 			"to": "1025-12-21"
@@ -714,6 +849,8 @@
 			"name": "Konstantinos VIII",
 			"wiki": "Constantine_VIII",
 			"importance": 52,
+			"born": "960",
+			"died": "1028-11-21",
 			"office": "Q18577504",
 			"from": "1025-12-21",
 			"to": "1028-11-21"
@@ -723,6 +860,8 @@
 			"name": "Romanos III Argyros",
 			"wiki": "Romanos_III_Argyros",
 			"importance": 50,
+			"born": "968",
+			"died": "1034-04-17",
 			"office": "Q18577504",
 			"from": "1028-11-21",
 			"to": "1034-04-17"
@@ -732,6 +871,8 @@
 			"name": "Michael IV the Paphlagonian",
 			"wiki": "Michael_IV_the_Paphlagonian",
 			"importance": 46,
+			"born": "1010",
+			"died": "1041-12-16",
 			"office": "Q18577504",
 			"from": "1034-04-17",
 			"to": "1041-12-16"
@@ -741,6 +882,8 @@
 			"name": "Michael V Kalaphates",
 			"wiki": "Michael_V_Kalaphates",
 			"importance": 48,
+			"born": "1015",
+			"died": "1042-08-30",
 			"office": "Q18577504",
 			"from": "1041-12-16",
 			"to": "1042-04-26"
@@ -750,6 +893,8 @@
 			"name": "Theodora Porphyrogenita",
 			"wiki": "Theodora_Porphyrogenita",
 			"importance": 51,
+			"born": "984",
+			"died": "1056-09-06",
 			"office": "Q18577504",
 			"from": "1042-04-25",
 			"to": "1056-09-06"
@@ -759,6 +904,8 @@
 			"name": "Konstantinos IX Monomachos",
 			"wiki": "Constantine_IX_Monomachos",
 			"importance": 56,
+			"born": "1000",
+			"died": "1055-01-17",
 			"office": "Q18577504",
 			"from": "1042-06-17",
 			"to": "1055-01-17"
@@ -768,6 +915,8 @@
 			"name": "Zoe Porphyrogenita",
 			"wiki": "Zoe_Porphyrogenita",
 			"importance": 54,
+			"born": "978",
+			"died": "1050-06",
 			"office": "Q18577504",
 			"from": "1042",
 			"to": "1055"
@@ -777,6 +926,8 @@
 			"name": "Michael VI Bringas",
 			"wiki": "Michael_VI_Bringas",
 			"importance": 46,
+			"born": "995",
+			"died": "1059",
 			"office": "Q18577504",
 			"from": "1056-09",
 			"to": "1057-09-06"
@@ -786,6 +937,8 @@
 			"name": "Isaac I Komnenos",
 			"wiki": "Isaac_I_Komnenos",
 			"importance": 53,
+			"born": "1007",
+			"died": "1060",
 			"office": "Q18577504",
 			"from": "1057-06-11",
 			"to": "1059-11-28"
@@ -795,6 +948,8 @@
 			"name": "Konstantinos X Doukas",
 			"wiki": "Constantine_X_Doukas",
 			"importance": 52,
+			"born": "1006",
+			"died": "1067-05-28",
 			"office": "Q18577504",
 			"from": "1059-11-30",
 			"to": "1067-05-28"
@@ -804,6 +959,8 @@
 			"name": "Konstantios Doukas",
 			"wiki": "Konstantios_Doukas",
 			"importance": 20,
+			"born": "1060",
+			"died": "1081-10-24",
 			"office": "Q18577504",
 			"from": "1060",
 			"to": "1078"
@@ -813,6 +970,8 @@
 			"name": "Michael VII Doukas",
 			"wiki": "Michael_VII_Doukas",
 			"importance": 49,
+			"born": "1059",
+			"died": "1078",
 			"office": "Q18577504",
 			"from": "1067-05-28",
 			"to": "1078-03-30"
@@ -822,6 +981,7 @@
 			"name": "Andronikos Doukas",
 			"wiki": "Andronikos_Doukas_(co-emperor)",
 			"importance": 19,
+			"born": "1058",
 			"office": "Q18577504",
 			"from": "1068",
 			"to": "1070~d"
@@ -831,6 +991,8 @@
 			"name": "Romanos IV Diogenes",
 			"wiki": "Romanos_IV_Diogenes",
 			"importance": 53,
+			"born": "1030",
+			"died": "1072-08-10",
 			"office": "Q18577504",
 			"from": "1068",
 			"to": "1071"
@@ -840,6 +1002,8 @@
 			"name": "Nikephoros III Botaneiates",
 			"wiki": "Nikephoros_III_Botaneiates",
 			"importance": 50,
+			"born": "1001",
+			"died": "1081-12-16",
 			"office": "Q18577504",
 			"from": "1078-04-06",
 			"to": "1081-04-10"
@@ -849,6 +1013,8 @@
 			"name": "Alexios I Komnenos",
 			"wiki": "Alexios_I_Komnenos",
 			"importance": 71,
+			"born": "1048",
+			"died": "1118-08-15",
 			"office": "Q18577504",
 			"from": "1081-04-10",
 			"to": "1118-08-22"
@@ -858,6 +1024,8 @@
 			"name": "John II Komnenos",
 			"wiki": "John_II_Komnenos",
 			"importance": 57,
+			"born": "1087-09-19",
+			"died": "1143-04-15",
 			"office": "Q18577504",
 			"from": "1118-08-22",
 			"to": "1143-04-15"
@@ -867,6 +1035,8 @@
 			"name": "Manuel I Komnenos",
 			"wiki": "Manuel_I_Komnenos",
 			"importance": 72,
+			"born": "1118-12-05",
+			"died": "1180-10-01",
 			"office": "Q18577504",
 			"from": "1143-04-15",
 			"to": "1180-10-01"
@@ -876,6 +1046,8 @@
 			"name": "Alexios II Komnenos",
 			"wiki": "Alexios_II_Komnenos",
 			"importance": 49,
+			"born": "1169-09-10",
+			"died": "1183-09-24",
 			"office": "Q18577504",
 			"from": "1180-10-01",
 			"to": "1183-10"
@@ -885,6 +1057,8 @@
 			"name": "Andronikos I Komnenos",
 			"wiki": "Andronikos_I_Komnenos",
 			"importance": 57,
+			"born": "1118",
+			"died": "1185-09-12",
 			"office": "Q18577504",
 			"from": "1183",
 			"to": "1185-09-18"
@@ -894,6 +1068,8 @@
 			"name": "Isaac II Angelos",
 			"wiki": "Isaac_II_Angelos",
 			"importance": 49,
+			"born": "1155",
+			"died": "1204-02-04",
 			"office": "Q18577504",
 			"from": "1185",
 			"to": "1195"
@@ -903,6 +1079,8 @@
 			"name": "Alexios III Angelos",
 			"wiki": "Alexios_III_Angelos",
 			"importance": 51,
+			"born": "1153",
+			"died": "1211",
 			"office": "Q18577504",
 			"from": "1195-03",
 			"to": "1203-07-24"
@@ -912,6 +1090,8 @@
 			"name": "Isaac II Angelos",
 			"wiki": "Isaac_II_Angelos",
 			"importance": 49,
+			"born": "1155",
+			"died": "1204-02-04",
 			"office": "Q18577504",
 			"from": "1203",
 			"to": "1204"
@@ -921,6 +1101,8 @@
 			"name": "Alexios IV Angelos",
 			"wiki": "Alexios_IV_Angelos",
 			"importance": 55,
+			"born": "1182",
+			"died": "1204-02-15",
 			"office": "Q18577504",
 			"from": "1203-07-26",
 			"to": "1204-02-03"
@@ -930,6 +1112,8 @@
 			"name": "Alexios V Doukas",
 			"wiki": "Alexios_V_Doukas",
 			"importance": 50,
+			"born": "1140",
+			"died": "1204",
 			"office": "Q18577504",
 			"from": "1204-02-12",
 			"to": "1204-04-20"
@@ -939,6 +1123,8 @@
 			"name": "Konstantinos Laskaris",
 			"wiki": "Constantine_Laskaris",
 			"importance": 36,
+			"born": "1170",
+			"died": "1205-03-26",
 			"office": "Q18577504",
 			"from": "1204",
 			"to": "1205"
@@ -948,6 +1134,8 @@
 			"name": "Nicholas Laskaris",
 			"wiki": "Nicholas_Laskaris",
 			"importance": 5,
+			"born": "1200",
+			"died": "1210",
 			"office": "Q18577504",
 			"from": "1208",
 			"to": "1210"
@@ -957,6 +1145,8 @@
 			"name": "John IV Laskaris",
 			"wiki": "John_IV_Doukas_Laskaris",
 			"importance": 50,
+			"born": "1251-01-01",
+			"died": "1305",
 			"office": "Q18577504",
 			"from": "1259-01-08",
 			"to": "1262-01-01"
@@ -966,6 +1156,8 @@
 			"name": "Michael VIII Palaiologos",
 			"wiki": "Michael_VIII_Palaiologos",
 			"importance": 58,
+			"born": "1224",
+			"died": "1282-12-18",
 			"office": "Q18577504",
 			"from": "1261-08-22",
 			"to": "1282-12-18"
@@ -975,6 +1167,8 @@
 			"name": "Anna of Hungary",
 			"wiki": "Anna_of_Hungary_(Byzantine_empress)",
 			"importance": 22,
+			"born": "1260",
+			"died": "1281",
 			"office": "Q18577504",
 			"from": "1273",
 			"to": "1281"
@@ -984,6 +1178,8 @@
 			"name": "Andronikos II Palaiologos",
 			"wiki": "Andronikos_II_Palaiologos",
 			"importance": 55,
+			"born": "1258",
+			"died": "1332-02-13",
 			"office": "Q18577504",
 			"from": "1282-12-18",
 			"to": "1328-06-01"
@@ -993,6 +1189,8 @@
 			"name": "Andronikos III Palaiologos",
 			"wiki": "Andronikos_III_Palaiologos",
 			"importance": 54,
+			"born": "1297-03-25",
+			"died": "1341-06-15",
 			"office": "Q18577504",
 			"from": "1328-06-01",
 			"to": "1341-06-23"
@@ -1002,6 +1200,8 @@
 			"name": "John V Palaiologos",
 			"wiki": "John_V_Palaiologos",
 			"importance": 55,
+			"born": "1332-06-26",
+			"died": "1391-02-24",
 			"office": "Q18577504",
 			"from": "1341-06-23",
 			"to": "1376-08-20"
@@ -1011,6 +1211,8 @@
 			"name": "John VI Kantakouzenos",
 			"wiki": "John_VI_Kantakouzenos",
 			"importance": 56,
+			"born": "1292",
+			"died": "1383-06-23",
 			"office": "Q18577504",
 			"from": "1347-04-08",
 			"to": "1354-12-18"
@@ -1020,6 +1222,8 @@
 			"name": "Andronikos IV Palaiologos",
 			"wiki": "Andronikos_IV_Palaiologos",
 			"importance": 47,
+			"born": "1348-04-19",
+			"died": "1385-07-06",
 			"office": "Q18577504",
 			"from": "1376-08-20",
 			"to": "1379-07-09"
@@ -1029,6 +1233,8 @@
 			"name": "John V Palaiologos",
 			"wiki": "John_V_Palaiologos",
 			"importance": 55,
+			"born": "1332-06-26",
+			"died": "1391-02-24",
 			"office": "Q18577504",
 			"from": "1379-07-09",
 			"to": "1390-04-22"
@@ -1038,6 +1244,8 @@
 			"name": "John VII Palaiologos",
 			"wiki": "John_VII_Palaiologos",
 			"importance": 50,
+			"born": "1370",
+			"died": "1408-10-01",
 			"office": "Q18577504",
 			"from": "1390-04-22",
 			"to": "1390-09"
@@ -1047,6 +1255,8 @@
 			"name": "John V Palaiologos",
 			"wiki": "John_V_Palaiologos",
 			"importance": 55,
+			"born": "1332-06-26",
+			"died": "1391-02-24",
 			"office": "Q18577504",
 			"from": "1390-09-25",
 			"to": "1391-02-24"
@@ -1056,6 +1266,8 @@
 			"name": "Manuel II Palaiologos",
 			"wiki": "Manuel_II_Palaiologos",
 			"importance": 61,
+			"born": "1350-07-05",
+			"died": "1425-07-30",
 			"office": "Q18577504",
 			"from": "1391-02-24",
 			"to": "1425-07-30"
@@ -1065,6 +1277,8 @@
 			"name": "Irene Gattilusio",
 			"wiki": "Irene_Gattilusio",
 			"importance": 18,
+			"born": "1301~c",
+			"died": "1440-01-10",
 			"office": "Q18577504",
 			"from": "1399",
 			"to": "1408"
@@ -1074,6 +1288,8 @@
 			"name": "Andronikos V Palaiologos",
 			"wiki": "Andronikos_V_Palaiologos",
 			"importance": 32,
+			"born": "1400",
+			"died": "1407",
 			"office": "Q18577504",
 			"from": "1403",
 			"to": "1407"
@@ -1083,6 +1299,8 @@
 			"name": "Anna of Moscow",
 			"wiki": "Anna_of_Moscow",
 			"importance": 17,
+			"born": "1393",
+			"died": "1417-08",
 			"office": "Q18577504",
 			"from": "1416",
 			"to": "1417"
@@ -1092,6 +1310,8 @@
 			"name": "John VIII Palaiologos",
 			"wiki": "John_VIII_Palaiologos",
 			"importance": 52,
+			"born": "1392-12-26",
+			"died": "1448-11-09",
 			"office": "Q18577504",
 			"from": "1425",
 			"to": "1448"
@@ -1101,6 +1321,8 @@
 			"name": "Konstantinos XI Palaiologos",
 			"wiki": "Constantine_XI_Palaiologos",
 			"importance": 77,
+			"born": "1404-02-17",
+			"died": "1453-06-07",
 			"office": "Q18577504",
 			"from": "1449-01-15",
 			"to": "1453-06-07"
@@ -1110,6 +1332,8 @@
 			"name": "Alexios Komnenos",
 			"wiki": "Alexios_Komnenos_(co-emperor)",
 			"importance": 25,
+			"born": "1106",
+			"died": "1142-08-09",
 			"office": "Q18577504"
 		},
 		{
@@ -1124,6 +1348,8 @@
 			"name": "Basil Onomagoulos",
 			"wiki": "Basil_Onomagoulos",
 			"importance": 10,
+			"born": "700~c",
+			"died": "717",
 			"office": "Q18577504"
 		},
 		{
@@ -1131,6 +1357,8 @@
 			"name": "Constantine",
 			"wiki": "Constantine_(son_of_Basil_I)",
 			"importance": 12,
+			"born": "859",
+			"died": "879-09-03",
 			"office": "Q18577504"
 		},
 		{
@@ -1138,6 +1366,8 @@
 			"name": "Constantine",
 			"wiki": "Constantine_(son_of_Theophilos)",
 			"importance": 17,
+			"born": "825~d",
+			"died": "830~d",
 			"office": "Q18577504"
 		},
 		{
@@ -1145,6 +1375,8 @@
 			"name": "Constantine",
 			"wiki": "Constantine_(son_of_Leo_V)",
 			"importance": 20,
+			"born": "800~d",
+			"died": "801~c",
 			"office": "Q18577504"
 		},
 		{
@@ -1152,6 +1384,8 @@
 			"name": "Constantine Diogenes",
 			"wiki": "Constantine_Diogenes_(son_of_Romanos_IV)",
 			"importance": 14,
+			"born": "1001~c",
+			"died": "1073",
 			"office": "Q18577504"
 		},
 		{
@@ -1165,6 +1399,8 @@
 			"name": "David",
 			"wiki": "David_(son_of_Heraclius)",
 			"importance": 14,
+			"born": "631-11-07",
+			"died": "641",
 			"office": "Q18577504"
 		},
 		{
@@ -1178,6 +1414,8 @@
 			"name": "John Komnenos",
 			"wiki": "John_Komnenos_(son_of_Andronikos_I)",
 			"importance": 12,
+			"born": "1159",
+			"died": "1185-09-12",
 			"office": "Q18577504"
 		},
 		{
@@ -1185,6 +1423,8 @@
 			"name": "Konstantinos Doukas",
 			"wiki": "Constantine_Doukas_(co-emperor)",
 			"importance": 24,
+			"born": "1074",
+			"died": "1095",
 			"office": "Q18577504"
 		},
 		{
@@ -1192,6 +1432,7 @@
 			"name": "Konstantinos Lekapenos",
 			"wiki": "Constantine_Lekapenos",
 			"importance": 24,
+			"died": "950~d",
 			"office": "Q18577504"
 		},
 		{
@@ -1199,6 +1440,8 @@
 			"name": "Leo Diogenes",
 			"wiki": "Leo_Diogenes",
 			"importance": 15,
+			"born": "1069",
+			"died": "1087",
 			"office": "Q18577504"
 		},
 		{
@@ -1206,6 +1449,8 @@
 			"name": "Leontios",
 			"wiki": "Leontius_(usurper)",
 			"importance": 21,
+			"born": "500~c",
+			"died": "488",
 			"office": "Q18577504"
 		},
 		{
@@ -1213,6 +1458,8 @@
 			"name": "Martinus",
 			"wiki": "Martinus_(son_of_Heraclius)",
 			"importance": 8,
+			"born": "700~c",
+			"died": "641",
 			"office": "Q18577504"
 		},
 		{
@@ -1220,6 +1467,8 @@
 			"name": "Matthew Kantakouzenos",
 			"wiki": "Matthew_Asen_Kantakouzenos",
 			"importance": 33,
+			"born": "1325",
+			"died": "1383-06-23",
 			"office": "Q18577504"
 		},
 		{
@@ -1227,6 +1476,8 @@
 			"name": "Mezezius",
 			"wiki": "Mizizios",
 			"importance": 25,
+			"born": "622",
+			"died": "668",
 			"office": "Q18577504"
 		},
 		{
@@ -1234,6 +1485,8 @@
 			"name": "Michael IX Palaiologos",
 			"wiki": "Michael_IX_Palaiologos",
 			"importance": 46,
+			"born": "1277-04-24",
+			"died": "1320-10-20",
 			"office": "Q18577504"
 		},
 		{
@@ -1241,6 +1494,7 @@
 			"name": "Muqawqis",
 			"wiki": "Al-Muqawqis",
 			"importance": 15,
+			"died": "642-03-23",
 			"office": "Q18577504"
 		},
 		{
@@ -1248,6 +1502,8 @@
 			"name": "Nicholas Kanabos",
 			"wiki": "Nicholas_Kanabos",
 			"importance": 26,
+			"born": "1200~c",
+			"died": "1204-02-08",
 			"office": "Q18577504"
 		},
 		{
@@ -1255,6 +1511,7 @@
 			"name": "Nikephoros",
 			"wiki": "Nikephoros_(son_of_Artabasdos)",
 			"importance": 10,
+			"born": "750~c",
 			"office": "Q18577504"
 		},
 		{
@@ -1262,6 +1519,8 @@
 			"name": "Nikephoros Diogenes",
 			"wiki": "Nikephoros_Diogenes",
 			"importance": 16,
+			"born": "1070",
+			"died": "1094",
 			"office": "Q18577504"
 		},
 		{
@@ -1269,12 +1528,15 @@
 			"name": "Robert of Courtenay",
 			"wiki": "Robert_of_Courtenay",
 			"importance": 33,
+			"born": "1201",
+			"died": "1228-01",
 			"office": "Q18577504"
 		},
 		{
 			"wd": "Q17418195",
 			"name": "Romanos Lakapenos",
 			"importance": 3,
+			"born": "920",
 			"office": "Q18577504"
 		},
 		{
@@ -1282,6 +1544,8 @@
 			"name": "Stephen Lekapenos",
 			"wiki": "Stephen_Lekapenos",
 			"importance": 25,
+			"born": "901~c",
+			"died": "963-04-23",
 			"office": "Q18577504"
 		},
 		{
@@ -1289,6 +1553,8 @@
 			"name": "Theodosius",
 			"wiki": "Theodosius_(son_of_Maurice)",
 			"importance": 24,
+			"born": "583-08-06",
+			"died": "602-11-30",
 			"office": "Q18577504"
 		},
 		{
@@ -1296,12 +1562,15 @@
 			"name": "Theophylact",
 			"wiki": "Theophylact_(son_of_Michael_I)",
 			"importance": 20,
+			"born": "792",
+			"died": "849-01-15",
 			"office": "Q18577504"
 		},
 		{
 			"wd": "Q17326584",
 			"name": "Tiberios",
 			"importance": 2,
+			"born": "700~m",
 			"office": "Q18577504"
 		},
 		{
@@ -1309,6 +1578,8 @@
 			"name": "Tiberius",
 			"wiki": "Tiberius_(son_of_Maurice)",
 			"importance": 11,
+			"born": "600~c",
+			"died": "602-11-27",
 			"office": "Q18577504"
 		},
 		{
@@ -1316,6 +1587,8 @@
 			"name": "Tiberius",
 			"wiki": "Tiberius_(son_of_Justinian_II)",
 			"importance": 18,
+			"born": "705",
+			"died": "711-12",
 			"office": "Q18577504"
 		},
 		{
@@ -1323,6 +1596,7 @@
 			"name": "Tiberius",
 			"wiki": "Tiberius_(son_of_Constans_II)",
 			"importance": 16,
+			"born": "650~d",
 			"office": "Q18577504"
 		}
 	]

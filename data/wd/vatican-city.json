@@ -29,6 +29,8 @@
 			"name": "Saint Peter",
 			"wiki": "Saint_Peter",
 			"importance": 155,
+			"born": "0",
+			"died": "65",
 			"office": "Q19546",
 			"from": "33?",
 			"to": "67?"
@@ -38,6 +40,8 @@
 			"name": "Linus",
 			"wiki": "Pope_Linus",
 			"importance": 98,
+			"born": "10",
+			"died": "79",
 			"office": "Q19546",
 			"from": "67",
 			"to": "79"
@@ -47,6 +51,8 @@
 			"name": "Anacletus",
 			"wiki": "Pope_Anacletus",
 			"importance": 92,
+			"born": "25",
+			"died": "90~d",
 			"office": "Q19546",
 			"from": "79~d",
 			"to": "92"
@@ -56,6 +62,8 @@
 			"name": "Clement",
 			"wiki": "Clement_of_Rome",
 			"importance": 110,
+			"born": "100~c",
+			"died": "99",
 			"office": "Q19546",
 			"from": "88",
 			"to": "99"
@@ -65,6 +73,8 @@
 			"name": "Evaristus",
 			"wiki": "Pope_Evaristus",
 			"importance": 87,
+			"born": "100~c",
+			"died": "105",
 			"office": "Q19546",
 			"from": "99~d",
 			"to": "105"
@@ -74,6 +84,8 @@
 			"name": "Alexander I",
 			"wiki": "Pope_Alexander_I",
 			"importance": 87,
+			"born": "100~c",
+			"died": "116",
 			"office": "Q19546",
 			"from": "107~d",
 			"to": "110~d"
@@ -83,6 +95,8 @@
 			"name": "Sixtus I",
 			"wiki": "Pope_Sixtus_I",
 			"importance": 86,
+			"born": "42",
+			"died": "126~d",
 			"office": "Q19546",
 			"from": "115~d",
 			"to": "120~d"
@@ -92,6 +106,7 @@
 			"name": "Telesphorus",
 			"wiki": "Pope_Telesphorus",
 			"importance": 83,
+			"died": "130~d",
 			"office": "Q19546",
 			"from": "126~d",
 			"to": "130~d"
@@ -101,6 +116,7 @@
 			"name": "Hyginus",
 			"wiki": "Pope_Hyginus",
 			"importance": 83,
+			"died": "142",
 			"office": "Q19546",
 			"from": "138",
 			"to": "140"
@@ -110,6 +126,8 @@
 			"name": "Pius I",
 			"wiki": "Pope_Pius_I",
 			"importance": 83,
+			"born": "95~c",
+			"died": "150~d",
 			"office": "Q19546",
 			"from": "140",
 			"to": "154"
@@ -119,6 +137,8 @@
 			"name": "Anicetus",
 			"wiki": "Pope_Anicetus",
 			"importance": 81,
+			"born": "100~c",
+			"died": "160~d",
 			"office": "Q19546",
 			"from": "150~d",
 			"to": "160~d"
@@ -128,6 +148,8 @@
 			"name": "Soter",
 			"wiki": "Pope_Soter",
 			"importance": 80,
+			"born": "200~c",
+			"died": "175",
 			"office": "Q19546",
 			"from": "168-04-19",
 			"to": "174"
@@ -137,6 +159,7 @@
 			"name": "Eleuterus",
 			"wiki": "Pope_Eleutherius",
 			"importance": 84,
+			"died": "185",
 			"office": "Q19546",
 			"from": "175",
 			"to": "189"
@@ -146,6 +169,7 @@
 			"name": "Victor I",
 			"wiki": "Pope_Victor_I",
 			"importance": 82,
+			"died": "199-07-27",
 			"office": "Q19546",
 			"from": "189",
 			"to": "199"
@@ -155,6 +179,7 @@
 			"name": "Zephyrinus",
 			"wiki": "Pope_Zephyrinus",
 			"importance": 80,
+			"died": "217-12-20",
 			"office": "Q19546",
 			"from": "199",
 			"to": "217-12-20"
@@ -164,6 +189,7 @@
 			"name": "Callixtus I",
 			"wiki": "Pope_Callixtus_I",
 			"importance": 81,
+			"died": "222-09-18",
 			"office": "Q19546",
 			"from": "218",
 			"to": "222"
@@ -173,6 +199,7 @@
 			"name": "Urban I",
 			"wiki": "Pope_Urban_I",
 			"importance": 84,
+			"died": "230-05-19",
 			"office": "Q19546",
 			"from": "222",
 			"to": "230-05-23"
@@ -182,6 +209,7 @@
 			"name": "Pontian",
 			"wiki": "Pope_Pontian",
 			"importance": 80,
+			"died": "235-10",
 			"office": "Q19546",
 			"from": "230-07-21",
 			"to": "235-09-28"
@@ -191,6 +219,7 @@
 			"name": "Anterus",
 			"wiki": "Pope_Anterus",
 			"importance": 78,
+			"died": "236-01-03",
 			"office": "Q19546",
 			"from": "235-11-21",
 			"to": "236-01-03"
@@ -200,6 +229,8 @@
 			"name": "Fabian",
 			"wiki": "Pope_Fabian",
 			"importance": 80,
+			"born": "200~d",
+			"died": "250-01-20",
 			"office": "Q19546",
 			"from": "236-01-10",
 			"to": "250-01-20"
@@ -209,6 +240,8 @@
 			"name": "Cornelius",
 			"wiki": "Pope_Cornelius",
 			"importance": 80,
+			"born": "180",
+			"died": "253-06",
 			"office": "Q19546",
 			"from": "251-03",
 			"to": "253-06"
@@ -218,6 +251,8 @@
 			"name": "Lucius I",
 			"wiki": "Pope_Lucius_I",
 			"importance": 80,
+			"born": "200~c",
+			"died": "254-03-05",
 			"office": "Q19546",
 			"from": "253-06-25",
 			"to": "254-03-05"
@@ -227,6 +262,8 @@
 			"name": "Stephen I",
 			"wiki": "Pope_Stephen_I",
 			"importance": 79,
+			"born": "300~c",
+			"died": "257-08-02",
 			"office": "Q19546",
 			"from": "254-05-12",
 			"to": "257-08-02"
@@ -236,6 +273,8 @@
 			"name": "Sixtus II",
 			"wiki": "Pope_Sixtus_II",
 			"importance": 83,
+			"born": "215",
+			"died": "258-08-06",
 			"office": "Q19546",
 			"from": "257-08-31",
 			"to": "258-08-06"
@@ -245,6 +284,8 @@
 			"name": "Dionysius",
 			"wiki": "Pope_Dionysius",
 			"importance": 82,
+			"born": "200",
+			"died": "268-12-26",
 			"office": "Q19546",
 			"from": "259-07-22",
 			"to": "268-12-26"
@@ -254,6 +295,8 @@
 			"name": "Felix I",
 			"wiki": "Pope_Felix_I",
 			"importance": 77,
+			"born": "300~c",
+			"died": "274-12-30",
 			"office": "Q19546",
 			"from": "269-01-05",
 			"to": "274-12-30"
@@ -263,6 +306,8 @@
 			"name": "Eutychian",
 			"wiki": "Pope_Eutychian",
 			"importance": 78,
+			"born": "300~c",
+			"died": "283-12-07",
 			"office": "Q19546",
 			"from": "275-01-04",
 			"to": "283-12-07"
@@ -272,6 +317,7 @@
 			"name": "Caius",
 			"wiki": "Pope_Caius",
 			"importance": 75,
+			"died": "296-04-22",
 			"office": "Q19546",
 			"from": "283-12-17",
 			"to": "296-04-22"
@@ -281,6 +327,8 @@
 			"name": "Marcellinus",
 			"wiki": "Pope_Marcellinus",
 			"importance": 78,
+			"born": "250~c",
+			"died": "304",
 			"office": "Q19546",
 			"from": "296-06-30",
 			"to": "304-04-03"
@@ -290,6 +338,8 @@
 			"name": "Marcellus I",
 			"wiki": "Pope_Marcellus_I",
 			"importance": 74,
+			"born": "255-01-06",
+			"died": "309-01-17",
 			"office": "Q19546",
 			"from": "308",
 			"to": "309-01-17"
@@ -299,6 +349,7 @@
 			"name": "Eusebius",
 			"wiki": "Pope_Eusebius",
 			"importance": 74,
+			"died": "310",
 			"office": "Q19546",
 			"from": "309-04-19",
 			"to": "309-08-18"
@@ -308,6 +359,7 @@
 			"name": "Miltiades",
 			"wiki": "Pope_Miltiades",
 			"importance": 73,
+			"died": "314-01-12",
 			"office": "Q19546",
 			"from": "311-07-03",
 			"to": "314-01-11"
@@ -317,6 +369,8 @@
 			"name": "Sylvester I",
 			"wiki": "Pope_Sylvester_I",
 			"importance": 89,
+			"born": "300~c",
+			"died": "336-01-01",
 			"office": "Q19546",
 			"from": "314-02-01",
 			"to": "336-01-01"
@@ -326,6 +380,8 @@
 			"name": "Mark",
 			"wiki": "Pope_Mark",
 			"importance": 79,
+			"born": "300~c",
+			"died": "336-10-09",
 			"office": "Q19546",
 			"from": "336-01-20",
 			"to": "336-10-08"
@@ -335,6 +391,7 @@
 			"name": "Julius I",
 			"wiki": "Pope_Julius_I",
 			"importance": 83,
+			"died": "352-04-14",
 			"office": "Q19546",
 			"from": "337-02-08",
 			"to": "352-04-13"
@@ -344,6 +401,8 @@
 			"name": "Liberius",
 			"wiki": "Pope_Liberius",
 			"importance": 81,
+			"born": "310",
+			"died": "366-09-25",
 			"office": "Q19546",
 			"from": "352-05-18",
 			"to": "366-09-25"
@@ -353,6 +412,8 @@
 			"name": "Damasus I",
 			"wiki": "Pope_Damasus_I",
 			"importance": 84,
+			"born": "305",
+			"died": "384-12-12",
 			"office": "Q19546",
 			"from": "366-10-01",
 			"to": "384-12-12"
@@ -362,6 +423,8 @@
 			"name": "Siricius",
 			"wiki": "Pope_Siricius",
 			"importance": 77,
+			"born": "334",
+			"died": "399-11-28",
 			"office": "Q19546",
 			"from": "384-12",
 			"to": "399-11-26"
@@ -371,6 +434,8 @@
 			"name": "Anastasius I",
 			"wiki": "Pope_Anastasius_I",
 			"importance": 76,
+			"born": "340",
+			"died": "401-12-21",
 			"office": "Q19546",
 			"from": "399-11-28",
 			"to": "401-12-19"
@@ -380,6 +445,8 @@
 			"name": "Innocent I",
 			"wiki": "Pope_Innocent_I",
 			"importance": 79,
+			"born": "400~c",
+			"died": "417-03-13",
 			"office": "Q19546",
 			"from": "402",
 			"to": "417-03-12"
@@ -389,6 +456,8 @@
 			"name": "Zosimus",
 			"wiki": "Pope_Zosimus",
 			"importance": 78,
+			"born": "400~c",
+			"died": "418-12-29",
 			"office": "Q19546",
 			"from": "417-03-20",
 			"to": "418-12-28"
@@ -398,6 +467,8 @@
 			"name": "Boniface I",
 			"wiki": "Pope_Boniface_I",
 			"importance": 77,
+			"born": "370",
+			"died": "422-09-06",
 			"office": "Q19546",
 			"from": "418-12-30",
 			"to": "422-09-04"
@@ -407,6 +478,8 @@
 			"name": "Celestine I",
 			"wiki": "Pope_Celestine_I",
 			"importance": 79,
+			"born": "400~c",
+			"died": "432-07-28",
 			"office": "Q19546",
 			"from": "422-09-12",
 			"to": "432-07-27"
@@ -416,6 +489,8 @@
 			"name": "Sixtus III",
 			"wiki": "Pope_Sixtus_III",
 			"importance": 78,
+			"born": "390",
+			"died": "440-08-20",
 			"office": "Q19546",
 			"from": "432-08-02",
 			"to": "440-08-18"
@@ -425,6 +500,8 @@
 			"name": "Leo I",
 			"wiki": "Pope_Leo_I",
 			"importance": 95,
+			"born": "390",
+			"died": "461-11-11",
 			"office": "Q19546",
 			"from": "440-09-29",
 			"to": "461-11-10"
@@ -434,6 +511,8 @@
 			"name": "Hilarius",
 			"wiki": "Pope_Hilarius",
 			"importance": 72,
+			"born": "415",
+			"died": "468-03-01",
 			"office": "Q19546",
 			"from": "461-11-21",
 			"to": "468-02-28"
@@ -443,6 +522,8 @@
 			"name": "Simplicius",
 			"wiki": "Pope_Simplicius",
 			"importance": 77,
+			"born": "420",
+			"died": "483-03-11",
 			"office": "Q19546",
 			"from": "468-03-03",
 			"to": "483-03-10"
@@ -452,6 +533,8 @@
 			"name": "Felix III",
 			"wiki": "Pope_Felix_III",
 			"importance": 76,
+			"born": "440",
+			"died": "492-03-02",
 			"office": "Q19546",
 			"from": "483-03-15",
 			"to": "492-01-03"
@@ -461,6 +544,8 @@
 			"name": "Gelasius I",
 			"wiki": "Pope_Gelasius_I",
 			"importance": 85,
+			"born": "410",
+			"died": "496-11-20",
 			"office": "Q19546",
 			"from": "492-03-03",
 			"to": "496-11-19"
@@ -470,6 +555,7 @@
 			"name": "Anastasius II",
 			"wiki": "Pope_Anastasius_II",
 			"importance": 78,
+			"died": "498-11-20",
 			"office": "Q19546",
 			"from": "496-11-26",
 			"to": "498-11-16"
@@ -479,6 +565,8 @@
 			"name": "Symmachus",
 			"wiki": "Pope_Symmachus",
 			"importance": 77,
+			"born": "460",
+			"died": "514-07-21",
 			"office": "Q19546",
 			"from": "498-11-24",
 			"to": "514-07-19"
@@ -488,6 +576,8 @@
 			"name": "Hormisdas",
 			"wiki": "Pope_Hormisdas",
 			"importance": 81,
+			"born": "450",
+			"died": "523-08-08",
 			"office": "Q19546",
 			"from": "514-07-24",
 			"to": "523-08-06"
@@ -497,6 +587,8 @@
 			"name": "John I",
 			"wiki": "Pope_John_I",
 			"importance": 80,
+			"born": "470",
+			"died": "526-05-22",
 			"office": "Q19546",
 			"from": "523-08-17",
 			"to": "526-05-18"
@@ -506,6 +598,7 @@
 			"name": "Felix IV",
 			"wiki": "Pope_Felix_IV",
 			"importance": 79,
+			"died": "530-09-24",
 			"office": "Q19546",
 			"from": "526-07-17",
 			"to": "530-09-24"
@@ -515,6 +608,7 @@
 			"name": "Boniface II",
 			"wiki": "Pope_Boniface_II",
 			"importance": 79,
+			"died": "532-10-19",
 			"office": "Q19546",
 			"from": "530-09-24",
 			"to": "532-10-19"
@@ -524,6 +618,8 @@
 			"name": "John II",
 			"wiki": "Pope_John_II",
 			"importance": 79,
+			"born": "470",
+			"died": "535-05-10",
 			"office": "Q19546",
 			"from": "533-01-06",
 			"to": "535-05-08"
@@ -533,6 +629,8 @@
 			"name": "Agapetus I",
 			"wiki": "Pope_Agapetus_I",
 			"importance": 76,
+			"born": "490~d",
+			"died": "536-04-24",
 			"office": "Q19546",
 			"from": "535-05-17",
 			"to": "536-04-22"
@@ -542,6 +640,8 @@
 			"name": "Silverius",
 			"wiki": "Pope_Silverius",
 			"importance": 77,
+			"born": "477",
+			"died": "537-06-22",
 			"office": "Q19546",
 			"from": "536-06-12",
 			"to": "537-03"
@@ -551,6 +651,7 @@
 			"name": "Vigilius",
 			"wiki": "Pope_Vigilius",
 			"importance": 76,
+			"died": "555-06-09",
 			"office": "Q19546",
 			"from": "537-04-02",
 			"to": "555-06-07"
@@ -560,6 +661,8 @@
 			"name": "Pelagius I",
 			"wiki": "Pope_Pelagius_I",
 			"importance": 78,
+			"born": "505",
+			"died": "561-03-06",
 			"office": "Q19546",
 			"from": "556",
 			"to": "561-03-03"
@@ -569,6 +672,7 @@
 			"name": "John III",
 			"wiki": "Pope_John_III",
 			"importance": 79,
+			"died": "574-07-15",
 			"office": "Q19546",
 			"from": "561-07-21",
 			"to": "574-07-13"
@@ -578,6 +682,8 @@
 			"name": "Benedict I",
 			"wiki": "Pope_Benedict_I",
 			"importance": 78,
+			"born": "525",
+			"died": "579-08-01",
 			"office": "Q19546",
 			"from": "575-06-06",
 			"to": "579-07-30"
@@ -587,6 +693,8 @@
 			"name": "Pelagius II",
 			"wiki": "Pope_Pelagius_II",
 			"importance": 80,
+			"born": "520",
+			"died": "590-02-11",
 			"office": "Q19546",
 			"from": "579-11-30",
 			"to": "590-02-07"
@@ -596,6 +704,8 @@
 			"name": "Gregory I",
 			"wiki": "Pope_Gregory_I",
 			"importance": 113,
+			"born": "540",
+			"died": "604-03-15",
 			"office": "Q19546",
 			"from": "590-09-03",
 			"to": "604-03-12"
@@ -605,6 +715,8 @@
 			"name": "Sabinian",
 			"wiki": "Pope_Sabinian",
 			"importance": 72,
+			"born": "530",
+			"died": "606-02-25",
 			"office": "Q19546",
 			"from": "604-09-19",
 			"to": "606-02-22"
@@ -614,6 +726,8 @@
 			"name": "Boniface III",
 			"wiki": "Pope_Boniface_III",
 			"importance": 73,
+			"born": "540",
+			"died": "607-11-15",
 			"office": "Q19546",
 			"from": "607-02-25",
 			"to": "607-11-12"
@@ -623,6 +737,8 @@
 			"name": "Boniface IV",
 			"wiki": "Pope_Boniface_IV",
 			"importance": 74,
+			"born": "550",
+			"died": "615-05-11",
 			"office": "Q19546",
 			"from": "608-10-01",
 			"to": "615-05-08"
@@ -632,6 +748,8 @@
 			"name": "Adeodatus I",
 			"wiki": "Pope_Adeodatus_I",
 			"importance": 76,
+			"born": "570",
+			"died": "618-11-11",
 			"office": "Q19546",
 			"from": "615-11-19",
 			"to": "618-11-08"
@@ -641,6 +759,8 @@
 			"name": "Boniface V",
 			"wiki": "Pope_Boniface_V",
 			"importance": 79,
+			"born": "600~c",
+			"died": "625-10-28",
 			"office": "Q19546",
 			"from": "619-12-29",
 			"to": "625-10-25"
@@ -650,6 +770,8 @@
 			"name": "Honorius I",
 			"wiki": "Pope_Honorius_I",
 			"importance": 83,
+			"born": "585",
+			"died": "638-10-15",
 			"office": "Q19546",
 			"from": "625-11-02",
 			"to": "638-10-12"
@@ -659,6 +781,7 @@
 			"name": "Severinus",
 			"wiki": "Pope_Severinus",
 			"importance": 72,
+			"died": "640-08-05",
 			"office": "Q19546",
 			"from": "640-06-03",
 			"to": "640-08-02"
@@ -668,6 +791,8 @@
 			"name": "John IV",
 			"wiki": "Pope_John_IV",
 			"importance": 77,
+			"born": "600",
+			"died": "642-10-18",
 			"office": "Q19546",
 			"from": "640-12-30",
 			"to": "642-10-12"
@@ -677,6 +802,7 @@
 			"name": "Theodore I",
 			"wiki": "Pope_Theodore_I",
 			"importance": 75,
+			"died": "649-05-20",
 			"office": "Q19546",
 			"from": "642-11-30",
 			"to": "649-05-14"
@@ -686,6 +812,8 @@
 			"name": "Martin I",
 			"wiki": "Pope_Martin_I",
 			"importance": 78,
+			"born": "598-06-23",
+			"died": "655-09-22",
 			"office": "Q19546",
 			"from": "649-07-27",
 			"to": "655-09-16"
@@ -695,6 +823,8 @@
 			"name": "Eugene I",
 			"wiki": "Pope_Eugene_I",
 			"importance": 71,
+			"born": "700~c",
+			"died": "657-06-07",
 			"office": "Q19546",
 			"from": "656",
 			"to": "657-06-01"
@@ -704,6 +834,8 @@
 			"name": "Vitalian",
 			"wiki": "Pope_Vitalian",
 			"importance": 75,
+			"born": "600-01-29",
+			"died": "672-02-02",
 			"office": "Q19546",
 			"from": "657-08-05",
 			"to": "672-01-27"
@@ -713,6 +845,7 @@
 			"name": "Adeodatus II",
 			"wiki": "Pope_Adeodatus_II",
 			"importance": 77,
+			"died": "676-06-20",
 			"office": "Q19546",
 			"from": "672-04-11",
 			"to": "676-06-16"
@@ -722,6 +855,7 @@
 			"name": "Donus",
 			"wiki": "Pope_Donus",
 			"importance": 72,
+			"died": "678-04-17",
 			"office": "Q19546",
 			"from": "676-11-08",
 			"to": "678-04-11"
@@ -731,6 +865,8 @@
 			"name": "Agatho",
 			"wiki": "Pope_Agatho",
 			"importance": 76,
+			"born": "574",
+			"died": "681-01-13",
 			"office": "Q19546",
 			"from": "678-07-03",
 			"to": "681-01-10"
@@ -740,6 +876,8 @@
 			"name": "Leo II",
 			"wiki": "Pope_Leo_II",
 			"importance": 78,
+			"born": "611",
+			"died": "683-07-06",
 			"office": "Q19546",
 			"from": "682-08-23",
 			"to": "683-06-28"
@@ -749,6 +887,8 @@
 			"name": "Benedict II",
 			"wiki": "Pope_Benedict_II",
 			"importance": 81,
+			"born": "635",
+			"died": "685-05-11",
 			"office": "Q19546",
 			"from": "684-07-02",
 			"to": "685-05-08"
@@ -758,6 +898,8 @@
 			"name": "John V",
 			"wiki": "Pope_John_V",
 			"importance": 75,
+			"born": "635",
+			"died": "686-08-05",
 			"office": "Q19546",
 			"from": "685-07-26",
 			"to": "686-08-02"
@@ -767,6 +909,8 @@
 			"name": "Conon",
 			"wiki": "Pope_Conon",
 			"importance": 73,
+			"born": "630",
+			"died": "687-09-27",
 			"office": "Q19546",
 			"from": "686-10-27",
 			"to": "687-09-21"
@@ -776,6 +920,8 @@
 			"name": "Sergius I",
 			"wiki": "Pope_Sergius_I",
 			"importance": 77,
+			"born": "650",
+			"died": "701-09-12",
 			"office": "Q19546",
 			"from": "687-12-21",
 			"to": "701-09-08"
@@ -785,6 +931,8 @@
 			"name": "John VI",
 			"wiki": "Pope_John_VI",
 			"importance": 76,
+			"born": "655",
+			"died": "705-01-15",
 			"office": "Q19546",
 			"from": "701-11-03",
 			"to": "705-01-15"
@@ -794,6 +942,8 @@
 			"name": "John VII",
 			"wiki": "Pope_John_VII",
 			"importance": 77,
+			"born": "650",
+			"died": "707-10-26",
 			"office": "Q19546",
 			"from": "705-03-09",
 			"to": "707-10-18"
@@ -803,6 +953,8 @@
 			"name": "Sisinnius",
 			"wiki": "Pope_Sisinnius",
 			"importance": 74,
+			"born": "650",
+			"died": "708-02-08",
 			"office": "Q19546",
 			"from": "708-01-23",
 			"to": "708-02-04"
@@ -812,6 +964,8 @@
 			"name": "Constantine",
 			"wiki": "Pope_Constantine",
 			"importance": 72,
+			"born": "700~c",
+			"died": "715-04-13",
 			"office": "Q19546",
 			"from": "708-03-29",
 			"to": "715-04-13"
@@ -821,6 +975,8 @@
 			"name": "Gregory II",
 			"wiki": "Pope_Gregory_II",
 			"importance": 86,
+			"born": "669",
+			"died": "731-02-15",
 			"office": "Q19546",
 			"from": "715-05-27",
 			"to": "731-02-11"
@@ -830,6 +986,8 @@
 			"name": "Gregory III",
 			"wiki": "Pope_Gregory_III",
 			"importance": 84,
+			"born": "700~c",
+			"died": "741-12-02",
 			"office": "Q19546",
 			"from": "731-02-19",
 			"to": "741-11-28"
@@ -839,6 +997,8 @@
 			"name": "Zachary",
 			"wiki": "Pope_Zachary",
 			"importance": 76,
+			"born": "679",
+			"died": "752-03-19",
 			"office": "Q19546",
 			"from": "741-12-18",
 			"to": "752-03-19"
@@ -848,6 +1008,8 @@
 			"name": "Pope-elect Stephen",
 			"wiki": "Pope-elect_Stephen",
 			"importance": 59,
+			"born": "700~c",
+			"died": "752-03-30",
 			"office": "Q19546",
 			"from": "752-03-23",
 			"to": "752-03-26"
@@ -857,6 +1019,8 @@
 			"name": "Stephen II",
 			"wiki": "Pope_Stephen_II",
 			"importance": 76,
+			"born": "714",
+			"died": "757-04-30",
 			"office": "Q19546",
 			"from": "752-04-03",
 			"to": "757-04-26"
@@ -866,6 +1030,8 @@
 			"name": "Paul I",
 			"wiki": "Pope_Paul_I",
 			"importance": 81,
+			"born": "700",
+			"died": "767-07-02",
 			"office": "Q19546",
 			"from": "757-06-06",
 			"to": "767-06-28"
@@ -875,6 +1041,8 @@
 			"name": "Stephen III",
 			"wiki": "Pope_Stephen_III",
 			"importance": 77,
+			"born": "720",
+			"died": "772-01-28",
 			"office": "Q19546",
 			"from": "768-08-15",
 			"to": "772-02-01"
@@ -884,6 +1052,8 @@
 			"name": "Adrian I",
 			"wiki": "Pope_Adrian_I",
 			"importance": 83,
+			"born": "700",
+			"died": "795-12-29",
 			"office": "Q19546",
 			"from": "772-02-09",
 			"to": "795-12-29"
@@ -893,6 +1063,8 @@
 			"name": "Leo III",
 			"wiki": "Pope_Leo_III",
 			"importance": 86,
+			"born": "750",
+			"died": "816-06-16",
 			"office": "Q19546",
 			"from": "796-01-04",
 			"to": "816-06-12"
@@ -902,6 +1074,8 @@
 			"name": "Stephen IV",
 			"wiki": "Pope_Stephen_IV",
 			"importance": 76,
+			"born": "770",
+			"died": "817-01-28",
 			"office": "Q19546",
 			"from": "816-06-30",
 			"to": "817-01-28"
@@ -911,6 +1085,8 @@
 			"name": "Paschal I",
 			"wiki": "Pope_Paschal_I",
 			"importance": 79,
+			"born": "775",
+			"died": "824-02-15",
 			"office": "Q19546",
 			"from": "817-02-02",
 			"to": "824-02-11"
@@ -920,6 +1096,8 @@
 			"name": "Eugene II",
 			"wiki": "Pope_Eugene_II",
 			"importance": 78,
+			"born": "780",
+			"died": "827-08-31",
 			"office": "Q19546",
 			"from": "824-05-19",
 			"to": "827-08-27"
@@ -929,6 +1107,8 @@
 			"name": "Valentine",
 			"wiki": "Pope_Valentine",
 			"importance": 75,
+			"born": "780",
+			"died": "827-10-14",
 			"office": "Q19546",
 			"from": "827-09-08",
 			"to": "827-10-10"
@@ -938,6 +1118,8 @@
 			"name": "Gregory IV",
 			"wiki": "Pope_Gregory_IV",
 			"importance": 83,
+			"born": "795",
+			"died": "844-01-29",
 			"office": "Q19546",
 			"from": "827-10",
 			"to": "844-01-25"
@@ -947,6 +1129,8 @@
 			"name": "Sergius II",
 			"wiki": "Pope_Sergius_II",
 			"importance": 76,
+			"born": "790",
+			"died": "847-01-31",
 			"office": "Q19546",
 			"from": "844-01",
 			"to": "847-01-24"
@@ -956,6 +1140,8 @@
 			"name": "Leo IV",
 			"wiki": "Pope_Leo_IV",
 			"importance": 80,
+			"born": "790",
+			"died": "855-07-21",
 			"office": "Q19546",
 			"from": "847-01-31",
 			"to": "855-07-17"
@@ -965,6 +1151,8 @@
 			"name": "Benedict III",
 			"wiki": "Pope_Benedict_III",
 			"importance": 78,
+			"born": "810",
+			"died": "858-04-11",
 			"office": "Q19546",
 			"from": "855-10-07",
 			"to": "858-04-17"
@@ -974,6 +1162,8 @@
 			"name": "Nicholas I",
 			"wiki": "Pope_Nicholas_I",
 			"importance": 77,
+			"born": "820",
+			"died": "867-11-17",
 			"office": "Q19546",
 			"from": "858-05-02",
 			"to": "867-11-13"
@@ -983,6 +1173,8 @@
 			"name": "Adrian II",
 			"wiki": "Pope_Adrian_II",
 			"importance": 81,
+			"born": "792",
+			"died": "872-12-18",
 			"office": "Q19546",
 			"from": "867-12-22",
 			"to": "872-12-14"
@@ -992,6 +1184,8 @@
 			"name": "John VIII",
 			"wiki": "Pope_John_VIII",
 			"importance": 82,
+			"born": "820",
+			"died": "882-12-20",
 			"office": "Q19546",
 			"from": "872-12-21",
 			"to": "882-12-16"
@@ -1001,6 +1195,8 @@
 			"name": "Marinus I",
 			"wiki": "Pope_Marinus_I",
 			"importance": 78,
+			"born": "830",
+			"died": "884-05-19",
 			"office": "Q19546",
 			"from": "882-12-24",
 			"to": "884-05-19"
@@ -1010,6 +1206,7 @@
 			"name": "Adrian III",
 			"wiki": "Pope_Adrian_III",
 			"importance": 80,
+			"died": "885",
 			"office": "Q19546",
 			"from": "884-05-25",
 			"to": "885-07-12"
@@ -1019,6 +1216,7 @@
 			"name": "Stephen V",
 			"wiki": "Pope_Stephen_V",
 			"importance": 78,
+			"died": "891-09-18",
 			"office": "Q19546",
 			"from": "885-09",
 			"to": "891-09-18"
@@ -1028,6 +1226,8 @@
 			"name": "Formosus",
 			"wiki": "Pope_Formosus",
 			"importance": 79,
+			"born": "816",
+			"died": "896-04-08",
 			"office": "Q19546",
 			"from": "891-10-14",
 			"to": "896-04-08"
@@ -1037,6 +1237,7 @@
 			"name": "Boniface VI",
 			"wiki": "Pope_Boniface_VI",
 			"importance": 77,
+			"died": "896-04-30",
 			"office": "Q19546",
 			"from": "896-04-15",
 			"to": "896-04-30"
@@ -1046,6 +1247,7 @@
 			"name": "Stephen VI",
 			"wiki": "Pope_Stephen_VI",
 			"importance": 78,
+			"died": "897-08",
 			"office": "Q19546",
 			"from": "896-05-30",
 			"to": "897-08-18"
@@ -1055,6 +1257,7 @@
 			"name": "Romanus",
 			"wiki": "Pope_Romanus",
 			"importance": 75,
+			"died": "897-11",
 			"office": "Q19546",
 			"from": "897-08",
 			"to": "897-11"
@@ -1064,6 +1267,8 @@
 			"name": "Theodore II",
 			"wiki": "Pope_Theodore_II",
 			"importance": 73,
+			"born": "840",
+			"died": "897-12-24",
 			"office": "Q19546",
 			"from": "897-12",
 			"to": "897-12-24"
@@ -1073,6 +1278,8 @@
 			"name": "John IX",
 			"wiki": "Pope_John_IX",
 			"importance": 77,
+			"born": "840",
+			"died": "900-01-09",
 			"office": "Q19546",
 			"from": "898-01-22",
 			"to": "900-01-09"
@@ -1082,6 +1289,8 @@
 			"name": "Benedict IV",
 			"wiki": "Pope_Benedict_IV",
 			"importance": 76,
+			"born": "900~c",
+			"died": "903-07",
 			"office": "Q19546",
 			"from": "900-02-09",
 			"to": "903-07"
@@ -1091,6 +1300,7 @@
 			"name": "Leo V",
 			"wiki": "Pope_Leo_V",
 			"importance": 78,
+			"died": "905",
 			"office": "Q19546",
 			"from": "903-07",
 			"to": "904-02"
@@ -1100,6 +1310,8 @@
 			"name": "Sergius III",
 			"wiki": "Pope_Sergius_III",
 			"importance": 78,
+			"born": "860",
+			"died": "911-04-19",
 			"office": "Q19546",
 			"from": "904-02-08",
 			"to": "911-04-19"
@@ -1109,6 +1321,8 @@
 			"name": "Anastasius III",
 			"wiki": "Pope_Anastasius_III",
 			"importance": 75,
+			"born": "801~c",
+			"died": "913",
 			"office": "Q19546",
 			"from": "911-04",
 			"to": "913-06"
@@ -1118,6 +1332,8 @@
 			"name": "Lando",
 			"wiki": "Pope_Lando",
 			"importance": 77,
+			"born": "900~c",
+			"died": "914-03",
 			"office": "Q19546",
 			"from": "913-07",
 			"to": "914-01"
@@ -1127,6 +1343,8 @@
 			"name": "John X",
 			"wiki": "Pope_John_X",
 			"importance": 77,
+			"born": "860",
+			"died": "929",
 			"office": "Q19546",
 			"from": "914-03",
 			"to": "928-05"
@@ -1136,6 +1354,8 @@
 			"name": "Leo VI",
 			"wiki": "Pope_Leo_VI",
 			"importance": 78,
+			"born": "880",
+			"died": "928-12",
 			"office": "Q19546",
 			"from": "928-06",
 			"to": "928-12"
@@ -1145,6 +1365,7 @@
 			"name": "Stephen VII",
 			"wiki": "Pope_Stephen_VII",
 			"importance": 73,
+			"died": "931-02",
 			"office": "Q19546",
 			"from": "929-02",
 			"to": "931-03-15"
@@ -1154,6 +1375,8 @@
 			"name": "John XI",
 			"wiki": "Pope_John_XI",
 			"importance": 74,
+			"born": "910",
+			"died": "936-01",
 			"office": "Q19546",
 			"from": "931-03",
 			"to": "935-12"
@@ -1163,6 +1386,7 @@
 			"name": "Leo VII",
 			"wiki": "Pope_Leo_VII",
 			"importance": 77,
+			"died": "939-07-18",
 			"office": "Q19546",
 			"from": "936-01-13",
 			"to": "939-07-13"
@@ -1172,6 +1396,8 @@
 			"name": "Stephen VIII",
 			"wiki": "Pope_Stephen_VIII",
 			"importance": 69,
+			"born": "1000~c",
+			"died": "942-10",
 			"office": "Q19546",
 			"from": "939-07-24",
 			"to": "942-10"
@@ -1181,6 +1407,8 @@
 			"name": "Marinus II",
 			"wiki": "Pope_Marinus_II",
 			"importance": 72,
+			"born": "900~c",
+			"died": "946-05",
 			"office": "Q19546",
 			"from": "942-11-09",
 			"to": "946-05"
@@ -1190,6 +1418,8 @@
 			"name": "Agapetus II",
 			"wiki": "Pope_Agapetus_II",
 			"importance": 70,
+			"born": "900~c",
+			"died": "955-12",
 			"office": "Q19546",
 			"from": "946-05-20",
 			"to": "955-11-08"
@@ -1199,6 +1429,8 @@
 			"name": "John XII",
 			"wiki": "Pope_John_XII",
 			"importance": 83,
+			"born": "937",
+			"died": "964-05-19",
 			"office": "Q19546",
 			"from": "955-12-21",
 			"to": "964-05-14"
@@ -1208,6 +1440,8 @@
 			"name": "Benedict V",
 			"wiki": "Pope_Benedict_V",
 			"importance": 81,
+			"born": "900",
+			"died": "965-07-09",
 			"office": "Q19546",
 			"from": "964-06-01",
 			"to": "964-06-28"
@@ -1217,6 +1451,8 @@
 			"name": "Leo VIII",
 			"wiki": "Pope_Leo_VIII",
 			"importance": 78,
+			"born": "915",
+			"died": "965-03",
 			"office": "Q19546",
 			"from": "964-06-28",
 			"to": "965-03-06"
@@ -1226,6 +1462,7 @@
 			"name": "John XIII",
 			"wiki": "Pope_John_XIII",
 			"importance": 73,
+			"died": "972-09-11",
 			"office": "Q19546",
 			"from": "965-10-11",
 			"to": "972-09-06"
@@ -1235,6 +1472,7 @@
 			"name": "Benedict VI",
 			"wiki": "Pope_Benedict_VI",
 			"importance": 74,
+			"died": "974-07",
 			"office": "Q19546",
 			"from": "973-01-29",
 			"to": "974-06"
@@ -1244,6 +1482,7 @@
 			"name": "Benedict VII",
 			"wiki": "Pope_Benedict_VII",
 			"importance": 72,
+			"died": "983-07-15",
 			"office": "Q19546",
 			"from": "974-10",
 			"to": "983-07-10"
@@ -1253,6 +1492,8 @@
 			"name": "John XIV",
 			"wiki": "Pope_John_XIV",
 			"importance": 75,
+			"born": "1000~c",
+			"died": "984-08-25",
 			"office": "Q19546",
 			"from": "983-11",
 			"to": "984-08-20"
@@ -1262,6 +1503,8 @@
 			"name": "John XV",
 			"wiki": "Pope_John_XV",
 			"importance": 73,
+			"born": "1000~c",
+			"died": "996-03",
 			"office": "Q19546",
 			"from": "985-08",
 			"to": "996-03"
@@ -1271,6 +1514,8 @@
 			"name": "Gregory V",
 			"wiki": "Pope_Gregory_V",
 			"importance": 79,
+			"born": "972",
+			"died": "999-02-28",
 			"office": "Q19546",
 			"from": "996-05-13",
 			"to": "999-02-18"
@@ -1280,6 +1525,8 @@
 			"name": "Sylvester II",
 			"wiki": "Pope_Sylvester_II",
 			"importance": 83,
+			"born": "940~d",
+			"died": "1003-05-18",
 			"office": "Q19546",
 			"from": "999-04-12",
 			"to": "1003-05-12"
@@ -1289,6 +1536,7 @@
 			"name": "John XVII",
 			"wiki": "Pope_John_XVII",
 			"importance": 71,
+			"died": "1003-12-18",
 			"office": "Q19546",
 			"from": "1003-05-28",
 			"to": "1003-12-06"
@@ -1298,6 +1546,7 @@
 			"name": "John XVIII",
 			"wiki": "Pope_John_XVIII",
 			"importance": 71,
+			"died": "1009-07-24",
 			"office": "Q19546",
 			"from": "1003-12-31",
 			"to": "1009-07-24"
@@ -1307,6 +1556,8 @@
 			"name": "Sergius IV",
 			"wiki": "Pope_Sergius_IV",
 			"importance": 71,
+			"born": "970",
+			"died": "1012-05-18",
 			"office": "Q19546",
 			"from": "1009-08-12",
 			"to": "1012-05-12"
@@ -1316,6 +1567,8 @@
 			"name": "Benedict VIII",
 			"wiki": "Pope_Benedict_VIII",
 			"importance": 75,
+			"born": "980",
+			"died": "1024-04-21",
 			"office": "Q19546",
 			"from": "1012-05-30",
 			"to": "1024-04-09"
@@ -1325,6 +1578,8 @@
 			"name": "John XIX",
 			"wiki": "Pope_John_XIX",
 			"importance": 72,
+			"born": "975",
+			"died": "1032-10",
 			"office": "Q19546",
 			"from": "1024-04-25",
 			"to": "1032-10-15"
@@ -1334,6 +1589,7 @@
 			"name": "Benedict IX",
 			"wiki": "Pope_Benedict_IX",
 			"importance": 77,
+			"died": "1055",
 			"office": "Q19546",
 			"from": "1032-10",
 			"to": "1044-09"
@@ -1343,6 +1599,8 @@
 			"name": "Sylvester III",
 			"wiki": "Pope_Sylvester_III",
 			"importance": 68,
+			"born": "1000",
+			"died": "1063-10",
 			"office": "Q19546",
 			"from": "1045-01-26",
 			"to": "1045-03-16"
@@ -1352,6 +1610,7 @@
 			"name": "Benedict IX",
 			"wiki": "Pope_Benedict_IX",
 			"importance": 77,
+			"died": "1055",
 			"office": "Q19546",
 			"from": "1045-04",
 			"to": "1045-05"
@@ -1361,6 +1620,8 @@
 			"name": "Gregory VI",
 			"wiki": "Pope_Gregory_VI",
 			"importance": 74,
+			"born": "1000",
+			"died": "1048",
 			"office": "Q19546",
 			"from": "1045-05-17",
 			"to": "1047-01-01"
@@ -1370,6 +1631,8 @@
 			"name": "Clement II",
 			"wiki": "Pope_Clement_II",
 			"importance": 74,
+			"born": "1005-10",
+			"died": "1047-10-15",
 			"office": "Q19546",
 			"from": "1047-01-06",
 			"to": "1047-10"
@@ -1379,6 +1642,7 @@
 			"name": "Benedict IX",
 			"wiki": "Pope_Benedict_IX",
 			"importance": 77,
+			"died": "1055",
 			"office": "Q19546",
 			"from": "1047-11",
 			"to": "1048-07"
@@ -1388,6 +1652,8 @@
 			"name": "Damasus II",
 			"wiki": "Pope_Damasus_II",
 			"importance": 72,
+			"born": "1000",
+			"died": "1048-08-15",
 			"office": "Q19546",
 			"from": "1048-07-29",
 			"to": "1048-08-09"
@@ -1397,6 +1663,8 @@
 			"name": "Leo IX",
 			"wiki": "Pope_Leo_IX",
 			"importance": 77,
+			"born": "1002-06-27",
+			"died": "1054-04-25",
 			"office": "Q19546",
 			"from": "1049-02-24",
 			"to": "1054-04-25"
@@ -1406,6 +1674,8 @@
 			"name": "Victor II",
 			"wiki": "Pope_Victor_II",
 			"importance": 71,
+			"born": "1018",
+			"died": "1057-08-03",
 			"office": "Q19546",
 			"from": "1055-04-25",
 			"to": "1057-07-28"
@@ -1415,6 +1685,8 @@
 			"name": "Stephen IX",
 			"wiki": "Pope_Stephen_IX",
 			"importance": 70,
+			"born": "1000",
+			"died": "1058-04-04",
 			"office": "Q19546",
 			"from": "1057-08-15",
 			"to": "1058-03-29"
@@ -1424,6 +1696,7 @@
 			"name": "Benedict X",
 			"wiki": "Antipope_Benedict_X",
 			"importance": 32,
+			"died": "1074",
 			"office": "Q19546",
 			"from": "1058-04-05",
 			"to": "1059-01-24"
@@ -1433,6 +1706,8 @@
 			"name": "Nicholas II",
 			"wiki": "Pope_Nicholas_II",
 			"importance": 73,
+			"born": "990~d",
+			"died": "1061-08-02",
 			"office": "Q19546",
 			"from": "1059-02-05",
 			"to": "1061-07-27"
@@ -1442,6 +1717,8 @@
 			"name": "Alexander II",
 			"wiki": "Pope_Alexander_II",
 			"importance": 77,
+			"born": "1010~d",
+			"died": "1073-04-27",
 			"office": "Q19546",
 			"from": "1061-10-12",
 			"to": "1073-04-21"
@@ -1451,6 +1728,8 @@
 			"name": "Gregory VII",
 			"wiki": "Pope_Gregory_VII",
 			"importance": 92,
+			"born": "1020~c",
+			"died": "1085-05-31",
 			"office": "Q19546",
 			"from": "1073-04-22",
 			"to": "1085-05-25"
@@ -1460,6 +1739,8 @@
 			"name": "Victor III",
 			"wiki": "Pope_Victor_III",
 			"importance": 70,
+			"born": "1027",
+			"died": "1087-09-22",
 			"office": "Q19546",
 			"from": "1086-06-05",
 			"to": "1087-09-16"
@@ -1469,6 +1750,8 @@
 			"name": "Urban II",
 			"wiki": "Pope_Urban_II",
 			"importance": 97,
+			"born": "1035",
+			"died": "1099-08-04",
 			"office": "Q19546",
 			"from": "1088-03-24",
 			"to": "1099-08-04"
@@ -1478,6 +1761,8 @@
 			"name": "Paschal II",
 			"wiki": "Pope_Paschal_II",
 			"importance": 74,
+			"born": "1050~d",
+			"died": "1118-01-28",
 			"office": "Q19546",
 			"from": "1099-08-19",
 			"to": "1118-01-28"
@@ -1487,6 +1772,8 @@
 			"name": "Gelasius II",
 			"wiki": "Pope_Gelasius_II",
 			"importance": 70,
+			"born": "1060",
+			"died": "1119-02-05",
 			"office": "Q19546",
 			"from": "1118-02-07",
 			"to": "1119-01-29"
@@ -1496,6 +1783,8 @@
 			"name": "Callixtus II",
 			"wiki": "Pope_Callixtus_II",
 			"importance": 77,
+			"born": "1065",
+			"died": "1124-12-20",
 			"office": "Q19546",
 			"from": "1119-02-15",
 			"to": "1124-12-20"
@@ -1505,6 +1794,8 @@
 			"name": "Honorius II",
 			"wiki": "Pope_Honorius_II",
 			"importance": 70,
+			"born": "1100~c",
+			"died": "1130-02-27",
 			"office": "Q19546",
 			"from": "1125-01-04",
 			"to": "1130-02-13"
@@ -1514,6 +1805,8 @@
 			"name": "Innocent II",
 			"wiki": "Pope_Innocent_II",
 			"importance": 73,
+			"born": "1100~c",
+			"died": "1143-10-01",
 			"office": "Q19546",
 			"from": "1130-02-28",
 			"to": "1143-09-24"
@@ -1523,6 +1816,7 @@
 			"name": "Celestine II",
 			"wiki": "Pope_Celestine_II",
 			"importance": 71,
+			"died": "1144-03-15",
 			"office": "Q19546",
 			"from": "1143-10-09",
 			"to": "1144-03-15"
@@ -1532,6 +1826,8 @@
 			"name": "Lucius II",
 			"wiki": "Pope_Lucius_II",
 			"importance": 72,
+			"born": "1050~c",
+			"died": "1145-02-22",
 			"office": "Q19546",
 			"from": "1144-03-23",
 			"to": "1145-02-22"
@@ -1541,6 +1837,8 @@
 			"name": "Eugene III",
 			"wiki": "Pope_Eugene_III",
 			"importance": 77,
+			"born": "1200~c",
+			"died": "1153-07-15",
 			"office": "Q19546",
 			"from": "1145-03-01",
 			"to": "1153-07-08"
@@ -1550,6 +1848,8 @@
 			"name": "Anastasius IV",
 			"wiki": "Pope_Anastasius_IV",
 			"importance": 72,
+			"born": "1073",
+			"died": "1154-12-10",
 			"office": "Q19546",
 			"from": "1153-07-23",
 			"to": "1154-12-10"
@@ -1559,6 +1859,8 @@
 			"name": "Adrian IV",
 			"wiki": "Pope_Adrian_IV",
 			"importance": 83,
+			"born": "1100",
+			"died": "1159-09-08",
 			"office": "Q19546",
 			"from": "1154-12-18",
 			"to": "1159-09-08"
@@ -1568,6 +1870,8 @@
 			"name": "Alexander III",
 			"wiki": "Pope_Alexander_III",
 			"importance": 87,
+			"born": "1100",
+			"died": "1181-09-06",
 			"office": "Q19546",
 			"from": "1159-09-21",
 			"to": "1181-08-30"
@@ -1577,6 +1881,8 @@
 			"name": "Lucius III",
 			"wiki": "Pope_Lucius_III",
 			"importance": 74,
+			"born": "1110",
+			"died": "1185-12-02",
 			"office": "Q19546",
 			"from": "1181-09-15",
 			"to": "1185-12-02"
@@ -1586,6 +1892,8 @@
 			"name": "Urban III",
 			"wiki": "Pope_Urban_III",
 			"importance": 79,
+			"born": "1200~c",
+			"died": "1187-10-27",
 			"office": "Q19546",
 			"from": "1185-12-09",
 			"to": "1187-10-20"
@@ -1595,6 +1903,8 @@
 			"name": "Gregory VIII",
 			"wiki": "Pope_Gregory_VIII",
 			"importance": 80,
+			"born": "1100~d",
+			"died": "1187-12-24",
 			"office": "Q19546",
 			"from": "1187-11-08",
 			"to": "1187-12-17"
@@ -1604,6 +1914,8 @@
 			"name": "Clement III",
 			"wiki": "Pope_Clement_III",
 			"importance": 74,
+			"born": "1124",
+			"died": "1191-03-27",
 			"office": "Q19546",
 			"from": "1188-01-07",
 			"to": "1191-03-27"
@@ -1613,6 +1925,8 @@
 			"name": "Celestine III",
 			"wiki": "Pope_Celestine_III",
 			"importance": 76,
+			"born": "1106",
+			"died": "1198-01-15",
 			"office": "Q19546",
 			"from": "1191-04-04",
 			"to": "1198-01-15"
@@ -1622,6 +1936,8 @@
 			"name": "Innocent III",
 			"wiki": "Pope_Innocent_III",
 			"importance": 96,
+			"born": "1160~d",
+			"died": "1216-07-23",
 			"office": "Q19546",
 			"from": "1198-01-22",
 			"to": "1216-07-23"
@@ -1631,6 +1947,8 @@
 			"name": "Honorius III",
 			"wiki": "Pope_Honorius_III",
 			"importance": 78,
+			"born": "1148",
+			"died": "1227-03-25",
 			"office": "Q19546",
 			"from": "1216-08-01",
 			"to": "1227-03-18"
@@ -1640,6 +1958,8 @@
 			"name": "Gregory IX",
 			"wiki": "Pope_Gregory_IX",
 			"importance": 86,
+			"born": "1145",
+			"died": "1241-08-29",
 			"office": "Q19546",
 			"from": "1227-04-02",
 			"to": "1241-08-22"
@@ -1649,6 +1969,7 @@
 			"name": "Celestine IV",
 			"wiki": "Pope_Celestine_IV",
 			"importance": 73,
+			"died": "1241-11-24",
 			"office": "Q19546",
 			"from": "1241-11-08",
 			"to": "1241-11-17"
@@ -1658,6 +1979,8 @@
 			"name": "Innocent IV",
 			"wiki": "Pope_Innocent_IV",
 			"importance": 82,
+			"born": "1190~c",
+			"died": "1254-12-14",
 			"office": "Q19546",
 			"from": "1243-07-02",
 			"to": "1254-12-14"
@@ -1667,6 +1990,8 @@
 			"name": "Alexander IV",
 			"wiki": "Pope_Alexander_IV",
 			"importance": 75,
+			"born": "1199",
+			"died": "1261-06-01",
 			"office": "Q19546",
 			"from": "1254-12-26",
 			"to": "1261-05-25"
@@ -1676,6 +2001,8 @@
 			"name": "Urban IV",
 			"wiki": "Pope_Urban_IV",
 			"importance": 76,
+			"born": "1185",
+			"died": "1264-10-09",
 			"office": "Q19546",
 			"from": "1261-09-12",
 			"to": "1264-10-02"
@@ -1685,6 +2012,8 @@
 			"name": "Clement IV",
 			"wiki": "Pope_Clement_IV",
 			"importance": 73,
+			"born": "1190-11-30",
+			"died": "1268-12-06",
 			"office": "Q19546",
 			"from": "1265-02-12",
 			"to": "1268-11-29"
@@ -1694,6 +2023,8 @@
 			"name": "Gregory X",
 			"wiki": "Pope_Gregory_X",
 			"importance": 77,
+			"born": "1210",
+			"died": "1276-01-17",
 			"office": "Q19546",
 			"from": "1271-09-15",
 			"to": "1276-01-10"
@@ -1703,6 +2034,8 @@
 			"name": "Innocent V",
 			"wiki": "Pope_Innocent_V",
 			"importance": 73,
+			"born": "1225",
+			"died": "1276-06-29",
 			"office": "Q19546",
 			"from": "1276-02-04",
 			"to": "1276-06-22"
@@ -1712,6 +2045,8 @@
 			"name": "Adrian V",
 			"wiki": "Pope_Adrian_V",
 			"importance": 70,
+			"born": "1205-07-18",
+			"died": "1276-08-25",
 			"office": "Q19546",
 			"from": "1276-07-18",
 			"to": "1276-08-18"
@@ -1721,6 +2056,8 @@
 			"name": "John XXI",
 			"wiki": "Pope_John_XXI",
 			"importance": 71,
+			"born": "1210",
+			"died": "1277-05-27",
 			"office": "Q19546",
 			"from": "1276-09-27",
 			"to": "1277-05-27"
@@ -1730,6 +2067,8 @@
 			"name": "Nicholas III",
 			"wiki": "Pope_Nicholas_III",
 			"importance": 73,
+			"born": "1215~d",
+			"died": "1280-08-29",
 			"office": "Q19546",
 			"from": "1277-12-09",
 			"to": "1280-08-22"
@@ -1739,6 +2078,8 @@
 			"name": "Martin IV",
 			"wiki": "Pope_Martin_IV",
 			"importance": 70,
+			"born": "1220-04-03",
+			"died": "1285-04-11",
 			"office": "Q19546",
 			"from": "1281-03-07",
 			"to": "1285-03-28"
@@ -1748,6 +2089,8 @@
 			"name": "Honorius IV",
 			"wiki": "Pope_Honorius_IV",
 			"importance": 68,
+			"born": "1210",
+			"died": "1287-04-10",
 			"office": "Q19546",
 			"from": "1285-04-16",
 			"to": "1287-04-10"
@@ -1757,6 +2100,8 @@
 			"name": "Nicholas IV",
 			"wiki": "Pope_Nicholas_IV",
 			"importance": 72,
+			"born": "1227-10-07",
+			"died": "1292-04-11",
 			"office": "Q19546",
 			"from": "1288-03-07",
 			"to": "1292-04-18"
@@ -1766,6 +2111,8 @@
 			"name": "Celestine V",
 			"wiki": "Pope_Celestine_V",
 			"importance": 81,
+			"born": "1215",
+			"died": "1296-05-26",
 			"office": "Q19546",
 			"from": "1294-07-19",
 			"to": "1294-12-27"
@@ -1775,6 +2122,8 @@
 			"name": "Boniface VIII",
 			"wiki": "Pope_Boniface_VIII",
 			"importance": 87,
+			"born": "1235-01-30",
+			"died": "1303-10-19",
 			"office": "Q19546",
 			"from": "1295-01-07",
 			"to": "1303-10-11"
@@ -1784,6 +2133,8 @@
 			"name": "Benedict XI",
 			"wiki": "Pope_Benedict_XI",
 			"importance": 74,
+			"born": "1240",
+			"died": "1304-07-15",
 			"office": "Q19546",
 			"from": "1303-11-07",
 			"to": "1304-07-07"
@@ -1793,6 +2144,8 @@
 			"name": "Clement V",
 			"wiki": "Pope_Clement_V",
 			"importance": 78,
+			"born": "1264",
+			"died": "1314-04-28",
 			"office": "Q19546",
 			"from": "1305-06-21",
 			"to": "1314-04-28"
@@ -1802,6 +2155,8 @@
 			"name": "John XXII",
 			"wiki": "Pope_John_XXII",
 			"importance": 79,
+			"born": "1244",
+			"died": "1334-12-12",
 			"office": "Q19546",
 			"from": "1316-08-23",
 			"to": "1334-12-04"
@@ -1811,6 +2166,8 @@
 			"name": "Benedict XII",
 			"wiki": "Pope_Benedict_XII",
 			"importance": 77,
+			"born": "1280",
+			"died": "1342-05-03",
 			"office": "Q19546",
 			"from": "1335-01-05",
 			"to": "1342-05-03"
@@ -1820,6 +2177,8 @@
 			"name": "Clement VI",
 			"wiki": "Pope_Clement_VI",
 			"importance": 76,
+			"born": "1291",
+			"died": "1352-12-14",
 			"office": "Q19546",
 			"from": "1342-05-23",
 			"to": "1352-12-06"
@@ -1829,6 +2188,8 @@
 			"name": "Innocent VI",
 			"wiki": "Pope_Innocent_VI",
 			"importance": 77,
+			"born": "1282",
+			"died": "1362-09-20",
 			"office": "Q19546",
 			"from": "1353-01-03",
 			"to": "1362-09-12"
@@ -1838,6 +2199,8 @@
 			"name": "Urban V",
 			"wiki": "Pope_Urban_V",
 			"importance": 79,
+			"born": "1310",
+			"died": "1370-12-27",
 			"office": "Q19546",
 			"from": "1362-10-14",
 			"to": "1370-12-19"
@@ -1847,6 +2210,8 @@
 			"name": "Gregory XI",
 			"wiki": "Pope_Gregory_XI",
 			"importance": 78,
+			"born": "1329",
+			"died": "1378-04-04",
 			"office": "Q19546",
 			"from": "1371-01-15",
 			"to": "1378-03-27"
@@ -1856,6 +2221,8 @@
 			"name": "Urban VI",
 			"wiki": "Pope_Urban_VI",
 			"importance": 76,
+			"born": "1318",
+			"died": "1389-10-23",
 			"office": "Q19546",
 			"from": "1378-04-16",
 			"to": "1389-10-23"
@@ -1865,6 +2232,8 @@
 			"name": "Boniface IX",
 			"wiki": "Pope_Boniface_IX",
 			"importance": 73,
+			"born": "1356",
+			"died": "1404-10-10",
 			"office": "Q19546",
 			"from": "1389-11-18",
 			"to": "1404-10-01"
@@ -1874,6 +2243,8 @@
 			"name": "Innocent VII",
 			"wiki": "Pope_Innocent_VII",
 			"importance": 74,
+			"born": "1339",
+			"died": "1406-11-15",
 			"office": "Q19546",
 			"from": "1404-11-04",
 			"to": "1406-11-15"
@@ -1883,6 +2254,8 @@
 			"name": "Gregory XII",
 			"wiki": "Pope_Gregory_XII",
 			"importance": 76,
+			"born": "1335-05-21",
+			"died": "1417-10-27",
 			"office": "Q19546",
 			"from": "1406-12-18",
 			"to": "1415-07-22"
@@ -1892,6 +2265,8 @@
 			"name": "Martin V",
 			"wiki": "Pope_Martin_V",
 			"importance": 81,
+			"born": "1368",
+			"died": "1431-03-01",
 			"office": "Q19546",
 			"from": "1417-12-02",
 			"to": "1431-02-20"
@@ -1901,6 +2276,8 @@
 			"name": "Eugene IV",
 			"wiki": "Pope_Eugene_IV",
 			"importance": 85,
+			"born": "1383",
+			"died": "1447-03-04",
 			"office": "Q19546",
 			"from": "1431-03-21",
 			"to": "1447-02-23"
@@ -1910,6 +2287,8 @@
 			"name": "Nicholas V",
 			"wiki": "Pope_Nicholas_V",
 			"importance": 85,
+			"born": "1397-11-23",
+			"died": "1455-04-02",
 			"office": "Q19546",
 			"from": "1447-03-15",
 			"to": "1455-04-02"
@@ -1919,6 +2298,8 @@
 			"name": "Callixtus III",
 			"wiki": "Pope_Callixtus_III",
 			"importance": 86,
+			"born": "1379-01-16",
+			"died": "1458-08-24",
 			"office": "Q19546",
 			"from": "1455-04-26",
 			"to": "1458-08-15"
@@ -1928,6 +2309,8 @@
 			"name": "Pius II",
 			"wiki": "Pope_Pius_II",
 			"importance": 90,
+			"born": "1405-10-27",
+			"died": "1464-08-23",
 			"office": "Q19546",
 			"from": "1458-08-19",
 			"to": "1464-08-14"
@@ -1937,6 +2320,8 @@
 			"name": "Paul II",
 			"wiki": "Pope_Paul_II",
 			"importance": 82,
+			"born": "1417-03-04",
+			"died": "1471-08-04",
 			"office": "Q19546",
 			"from": "1464-08-30",
 			"to": "1471-07-26"
@@ -1946,6 +2331,8 @@
 			"name": "Sixtus IV",
 			"wiki": "Pope_Sixtus_IV",
 			"importance": 84,
+			"born": "1414-07-30",
+			"died": "1484-08-21",
 			"office": "Q19546",
 			"from": "1471-08-18",
 			"to": "1484-08-12"
@@ -1955,6 +2342,8 @@
 			"name": "Innocent VIII",
 			"wiki": "Pope_Innocent_VIII",
 			"importance": 83,
+			"born": "1432",
+			"died": "1492-08-03",
 			"office": "Q19546",
 			"from": "1484-09-16",
 			"to": "1492-07-25"
@@ -1964,6 +2353,8 @@
 			"name": "Alexander VI",
 			"wiki": "Pope_Alexander_VI",
 			"importance": 104,
+			"born": "1431-01-10",
+			"died": "1503-08-28",
 			"office": "Q19546",
 			"from": "1492-08-29",
 			"to": "1503-08-28"
@@ -1973,6 +2364,8 @@
 			"name": "Pius III",
 			"wiki": "Pope_Pius_III",
 			"importance": 81,
+			"born": "1439-05-18",
+			"died": "1503-10-28",
 			"office": "Q19546",
 			"from": "1503-10-12",
 			"to": "1503-10-18"
@@ -1982,6 +2375,8 @@
 			"name": "Julius II",
 			"wiki": "Pope_Julius_II",
 			"importance": 97,
+			"born": "1443-12-14",
+			"died": "1513-03-03",
 			"office": "Q19546",
 			"from": "1503-11-21",
 			"to": "1513-02-21"
@@ -1991,6 +2386,8 @@
 			"name": "Leo X",
 			"wiki": "Pope_Leo_X",
 			"importance": 93,
+			"born": "1475-12-20",
+			"died": "1521-12-11",
 			"office": "Q19546",
 			"from": "1513-03-29",
 			"to": "1521-12-11"
@@ -2000,6 +2397,8 @@
 			"name": "Adrian VI",
 			"wiki": "Pope_Adrian_VI",
 			"importance": 87,
+			"born": "1459-03-11",
+			"died": "1523-09-24",
 			"office": "Q19546",
 			"from": "1522-01-29",
 			"to": "1523-09-24"
@@ -2009,6 +2408,8 @@
 			"name": "Clement VII",
 			"wiki": "Pope_Clement_VII",
 			"importance": 84,
+			"born": "1478-06-04",
+			"died": "1534-10-05",
 			"office": "Q19546",
 			"from": "1523-12-09",
 			"to": "1534-10-05"
@@ -2018,6 +2419,8 @@
 			"name": "Paul III",
 			"wiki": "Pope_Paul_III",
 			"importance": 93,
+			"born": "1468-03-09",
+			"died": "1549-11-20",
 			"office": "Q19546",
 			"from": "1534-10-23",
 			"to": "1549-11-10"
@@ -2027,6 +2430,8 @@
 			"name": "Julius III",
 			"wiki": "Pope_Julius_III",
 			"importance": 83,
+			"born": "1487-09-19",
+			"died": "1555-04-02",
 			"office": "Q19546",
 			"from": "1550-02-27",
 			"to": "1555-03-23"
@@ -2036,6 +2441,8 @@
 			"name": "Marcellus II",
 			"wiki": "Pope_Marcellus_II",
 			"importance": 76,
+			"born": "1501-05-16",
+			"died": "1555-05-11",
 			"office": "Q19546",
 			"from": "1555-04-29",
 			"to": "1555-05-11"
@@ -2045,6 +2452,8 @@
 			"name": "Paul IV",
 			"wiki": "Pope_Paul_IV",
 			"importance": 82,
+			"born": "1476-07-07",
+			"died": "1559-08-28",
 			"office": "Q19546",
 			"from": "1555-05-23",
 			"to": "1559-08-18"
@@ -2054,6 +2463,8 @@
 			"name": "Pius IV",
 			"wiki": "Pope_Pius_IV",
 			"importance": 86,
+			"born": "1499-04-09",
+			"died": "1565-12-19",
 			"office": "Q19546",
 			"from": "1560-01-14",
 			"to": "1565-12-09"
@@ -2063,6 +2474,8 @@
 			"name": "Pius V",
 			"wiki": "Pope_Pius_V",
 			"importance": 91,
+			"born": "1504-01-27",
+			"died": "1572-05-11",
 			"office": "Q19546",
 			"from": "1566-01-27",
 			"to": "1572-05-11"
@@ -2072,6 +2485,8 @@
 			"name": "Gregory XIII",
 			"wiki": "Pope_Gregory_XIII",
 			"importance": 98,
+			"born": "1502-01-11",
+			"died": "1585-04-10",
 			"office": "Q19546",
 			"from": "1572-06-02",
 			"to": "1585-04-10"
@@ -2081,6 +2496,8 @@
 			"name": "Sixtus V",
 			"wiki": "Pope_Sixtus_V",
 			"importance": 83,
+			"born": "1521-12-23",
+			"died": "1590-08-27",
 			"office": "Q19546",
 			"from": "1585-04-24",
 			"to": "1590-08-27"
@@ -2090,6 +2507,8 @@
 			"name": "Urban VII",
 			"wiki": "Pope_Urban_VII",
 			"importance": 82,
+			"born": "1521-08-14",
+			"died": "1590-09-27",
 			"office": "Q19546",
 			"from": "1590-09-15",
 			"to": "1590-09-27"
@@ -2099,6 +2518,8 @@
 			"name": "Gregory XIV",
 			"wiki": "Pope_Gregory_XIV",
 			"importance": 80,
+			"born": "1535-02-21",
+			"died": "1591-10-15",
 			"office": "Q19546",
 			"from": "1590-12-05",
 			"to": "1591-10-16"
@@ -2108,6 +2529,8 @@
 			"name": "Innocent IX",
 			"wiki": "Pope_Innocent_IX",
 			"importance": 75,
+			"born": "1519-07-30",
+			"died": "1591-12-30",
 			"office": "Q19546",
 			"from": "1591-10-29",
 			"to": "1591-12-30"
@@ -2117,6 +2540,8 @@
 			"name": "Clement VIII",
 			"wiki": "Pope_Clement_VIII",
 			"importance": 84,
+			"born": "1536-03-05",
+			"died": "1605-03-03",
 			"office": "Q19546",
 			"from": "1592-01-30",
 			"to": "1605-03-03"
@@ -2126,6 +2551,8 @@
 			"name": "Leo XI",
 			"wiki": "Pope_Leo_XI",
 			"importance": 85,
+			"born": "1535-06-12",
+			"died": "1605-04-27",
 			"office": "Q19546",
 			"from": "1605-04-01",
 			"to": "1605-04-27"
@@ -2135,6 +2562,8 @@
 			"name": "Paul V",
 			"wiki": "Pope_Paul_V",
 			"importance": 88,
+			"born": "1552-09-27",
+			"died": "1621-01-28",
 			"office": "Q19546",
 			"from": "1605-05-16",
 			"to": "1621-01-28"
@@ -2144,6 +2573,8 @@
 			"name": "Gregory XV",
 			"wiki": "Pope_Gregory_XV",
 			"importance": 85,
+			"born": "1554-01-19",
+			"died": "1623-07-08",
 			"office": "Q19546",
 			"from": "1621-02-09",
 			"to": "1623-07-08"
@@ -2153,6 +2584,8 @@
 			"name": "Urban VIII",
 			"wiki": "Pope_Urban_VIII",
 			"importance": 90,
+			"born": "1568-04-15",
+			"died": "1644-07-29",
 			"office": "Q19546",
 			"from": "1623-08-06",
 			"to": "1644-07-29"
@@ -2162,6 +2595,8 @@
 			"name": "Innocent X",
 			"wiki": "Pope_Innocent_X",
 			"importance": 82,
+			"born": "1574-05-16",
+			"died": "1655-01-07",
 			"office": "Q19546",
 			"from": "1644-09-15",
 			"to": "1655-01-07"
@@ -2171,6 +2606,8 @@
 			"name": "Alexander VII",
 			"wiki": "Pope_Alexander_VII",
 			"importance": 80,
+			"born": "1599-02-13",
+			"died": "1667-05-22",
 			"office": "Q19546",
 			"from": "1655-04-07",
 			"to": "1667-05-22"
@@ -2180,6 +2617,8 @@
 			"name": "Clement IX",
 			"wiki": "Pope_Clement_IX",
 			"importance": 80,
+			"born": "1600-01-28",
+			"died": "1669-12-09",
 			"office": "Q19546",
 			"from": "1667-06-20",
 			"to": "1669-12-09"
@@ -2189,6 +2628,8 @@
 			"name": "Clement X",
 			"wiki": "Pope_Clement_X",
 			"importance": 80,
+			"born": "1590-07-13",
+			"died": "1676-07-22",
 			"office": "Q19546",
 			"from": "1670-04-29",
 			"to": "1676-07-22"
@@ -2198,6 +2639,8 @@
 			"name": "Innocent XI",
 			"wiki": "Pope_Innocent_XI",
 			"importance": 85,
+			"born": "1611-05-19",
+			"died": "1689-08-12",
 			"office": "Q19546",
 			"from": "1676-09-21",
 			"to": "1689-08-12"
@@ -2207,6 +2650,8 @@
 			"name": "Alexander VIII",
 			"wiki": "Pope_Alexander_VIII",
 			"importance": 80,
+			"born": "1610-04-22",
+			"died": "1691-02-01",
 			"office": "Q19546",
 			"from": "1689-10-06",
 			"to": "1691-02-01"
@@ -2216,6 +2661,8 @@
 			"name": "Innocent XII",
 			"wiki": "Pope_Innocent_XII",
 			"importance": 80,
+			"born": "1615-03-13",
+			"died": "1700-09-27",
 			"office": "Q19546",
 			"from": "1691-07-12",
 			"to": "1700-09-27"
@@ -2225,6 +2672,8 @@
 			"name": "Clement XI",
 			"wiki": "Pope_Clement_XI",
 			"importance": 80,
+			"born": "1649-07-22",
+			"died": "1721-03-19",
 			"office": "Q19546",
 			"from": "1700-11-23",
 			"to": "1721-03-19"
@@ -2234,6 +2683,8 @@
 			"name": "Innocent XIII",
 			"wiki": "Pope_Innocent_XIII",
 			"importance": 81,
+			"born": "1655-05-13",
+			"died": "1724-03-07",
 			"office": "Q19546",
 			"from": "1721-05-08",
 			"to": "1724-03-07"
@@ -2243,6 +2694,8 @@
 			"name": "Benedict XIII",
 			"wiki": "Pope_Benedict_XIII",
 			"importance": 81,
+			"born": "1649-02-02",
+			"died": "1730-02-21",
 			"office": "Q19546",
 			"from": "1724-05-29",
 			"to": "1730-02-23"
@@ -2252,6 +2705,8 @@
 			"name": "Clement XII",
 			"wiki": "Pope_Clement_XII",
 			"importance": 86,
+			"born": "1652-04-07",
+			"died": "1740-02-06",
 			"office": "Q19546",
 			"from": "1730-07-12",
 			"to": "1740-02-06"
@@ -2261,6 +2716,8 @@
 			"name": "Benedict XIV",
 			"wiki": "Pope_Benedict_XIV",
 			"importance": 91,
+			"born": "1675-03-31",
+			"died": "1758-05-03",
 			"office": "Q19546",
 			"from": "1740-08-17",
 			"to": "1758-05-03"
@@ -2270,6 +2727,8 @@
 			"name": "Clement XIII",
 			"wiki": "Pope_Clement_XIII",
 			"importance": 82,
+			"born": "1693-03-07",
+			"died": "1769-02-02",
 			"office": "Q19546",
 			"from": "1758-07-06",
 			"to": "1769-02-02"
@@ -2279,6 +2738,8 @@
 			"name": "Clement XIV",
 			"wiki": "Pope_Clement_XIV",
 			"importance": 79,
+			"born": "1705-10-31",
+			"died": "1774-09-22",
 			"office": "Q19546",
 			"from": "1769-05-19",
 			"to": "1774-09-22"
@@ -2288,6 +2749,8 @@
 			"name": "Pius VI",
 			"wiki": "Pope_Pius_VI",
 			"importance": 90,
+			"born": "1717-12-25",
+			"died": "1799-08-29",
 			"office": "Q19546",
 			"from": "1775-02-15",
 			"to": "1799-08-29"
@@ -2297,6 +2760,8 @@
 			"name": "Pius VII",
 			"wiki": "Pope_Pius_VII",
 			"importance": 97,
+			"born": "1742-08-14",
+			"died": "1823-08-20",
 			"office": "Q19546",
 			"from": "1800-03-14",
 			"to": "1823-08-20"
@@ -2306,6 +2771,8 @@
 			"name": "Leo XII",
 			"wiki": "Pope_Leo_XII",
 			"importance": 93,
+			"born": "1760-08-02",
+			"died": "1829-02-10",
 			"office": "Q19546",
 			"from": "1823-09-28",
 			"to": "1829-02-10"
@@ -2315,6 +2782,8 @@
 			"name": "Pius VIII",
 			"wiki": "Pope_Pius_VIII",
 			"importance": 91,
+			"born": "1761-11-20",
+			"died": "1830-11-30",
 			"office": "Q19546",
 			"from": "1829-03-31",
 			"to": "1830-11-30"
@@ -2324,6 +2793,8 @@
 			"name": "Gregory XVI",
 			"wiki": "Pope_Gregory_XVI",
 			"importance": 99,
+			"born": "1765-09-18",
+			"died": "1846-06-01",
 			"office": "Q19546",
 			"from": "1831-02-02",
 			"to": "1846-06-01"
@@ -2333,6 +2804,8 @@
 			"name": "Pius IX",
 			"wiki": "Pope_Pius_IX",
 			"importance": 110,
+			"born": "1792-05-13",
+			"died": "1878-02-07",
 			"office": "Q19546",
 			"from": "1846-06-16",
 			"to": "1878-02-07"
@@ -2342,6 +2815,8 @@
 			"name": "Leo XIII",
 			"wiki": "Pope_Leo_XIII",
 			"importance": 116,
+			"born": "1810-03-02",
+			"died": "1903-07-20",
 			"office": "Q19546",
 			"from": "1878-02-20",
 			"to": "1903-07-20"
@@ -2351,6 +2826,8 @@
 			"name": "Pius X",
 			"wiki": "Pope_Pius_X",
 			"importance": 118,
+			"born": "1835-06-02",
+			"died": "1914-08-20",
 			"office": "Q19546",
 			"from": "1903-08-04",
 			"to": "1914-08-20"
@@ -2360,6 +2837,8 @@
 			"name": "Benedict XV",
 			"wiki": "Pope_Benedict_XV",
 			"importance": 114,
+			"born": "1854-11-21",
+			"died": "1922-01-22",
 			"office": "Q19546",
 			"from": "1914-09-03",
 			"to": "1922-01-22"
@@ -2369,6 +2848,8 @@
 			"name": "Pius XI",
 			"wiki": "Pope_Pius_XI",
 			"importance": 121,
+			"born": "1857-05-31",
+			"died": "1939-02-10",
 			"office": "Q19546",
 			"from": "1922-02-06",
 			"to": "1939-02-10"
@@ -2378,6 +2859,8 @@
 			"name": "Pius XII",
 			"wiki": "Pope_Pius_XII",
 			"importance": 122,
+			"born": "1876-03-02",
+			"died": "1958-10-09",
 			"office": "Q19546",
 			"from": "1939-03-02",
 			"to": "1958-10-09"
@@ -2387,6 +2870,8 @@
 			"name": "John XXIII",
 			"wiki": "Pope_John_XXIII",
 			"importance": 137,
+			"born": "1881-11-25",
+			"died": "1963-06-03",
 			"office": "Q19546",
 			"from": "1958-10-28",
 			"to": "1963-06-03"
@@ -2396,6 +2881,8 @@
 			"name": "Paul VI",
 			"wiki": "Pope_Paul_VI",
 			"importance": 125,
+			"born": "1897-09-26",
+			"died": "1978-08-06",
 			"office": "Q19546",
 			"from": "1963-06-21",
 			"to": "1978-08-06"
@@ -2405,6 +2892,8 @@
 			"name": "John Paul I",
 			"wiki": "Pope_John_Paul_I",
 			"importance": 127,
+			"born": "1912-10-17",
+			"died": "1978-09-28",
 			"office": "Q19546",
 			"from": "1978-08-26",
 			"to": "1978-09-28"
@@ -2414,6 +2903,8 @@
 			"name": "John Paul II",
 			"wiki": "Pope_John_Paul_II",
 			"importance": 210,
+			"born": "1920-05-18",
+			"died": "2005-04-02",
 			"office": "Q19546",
 			"from": "1978-10-16",
 			"to": "2005-04-02"
@@ -2423,6 +2914,8 @@
 			"name": "Benedict XVI",
 			"wiki": "Pope_Benedict_XVI",
 			"importance": 200,
+			"born": "1927-04-16",
+			"died": "2022-12-31",
 			"office": "Q19546",
 			"from": "2005-04-19",
 			"to": "2013-02-28"
@@ -2432,6 +2925,8 @@
 			"name": "Pope Francis",
 			"wiki": "Pope_Francis",
 			"importance": 240,
+			"born": "1936-12-17",
+			"died": "2025-04-21",
 			"office": "Q19546",
 			"from": "2013-03-13",
 			"to": "2025-04-21"
@@ -2441,6 +2936,7 @@
 			"name": "Leo XIV",
 			"wiki": "Pope_Leo_XIV",
 			"importance": 177,
+			"born": "1955-09-14",
 			"office": "Q19546",
 			"from": "2025-05-08"
 		},
@@ -2449,6 +2945,8 @@
 			"name": "Boniface VII",
 			"wiki": "Antipope_Boniface_VII",
 			"importance": 33,
+			"born": "1000~c",
+			"died": "985-07-20",
 			"office": "Q19546"
 		},
 		{
@@ -2463,6 +2961,8 @@
 			"name": "Christopher",
 			"wiki": "Antipope_Christopher",
 			"importance": 36,
+			"born": "900~c",
+			"died": "904",
 			"office": "Q19546"
 		},
 		{
@@ -2470,6 +2970,8 @@
 			"name": "Honorius II",
 			"wiki": "Antipope_Honorius_II",
 			"importance": 27,
+			"born": "1010",
+			"died": "1072",
 			"office": "Q19546"
 		},
 		{

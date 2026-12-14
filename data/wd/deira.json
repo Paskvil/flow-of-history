@@ -29,6 +29,8 @@
 			"name": "Ælla of Deira",
 			"wiki": "Ælla_of_Deira",
 			"importance": 21,
+			"born": "600~c",
+			"died": "588",
 			"office": "Q26728106",
 			"from": "560",
 			"to": "588"
@@ -38,6 +40,8 @@
 			"name": "Æthelric",
 			"wiki": "Æthelric_of_Deira",
 			"importance": 16,
+			"born": "600~c",
+			"died": "604",
 			"office": "Q26728106",
 			"from": "588",
 			"to": "616"
@@ -47,6 +51,8 @@
 			"name": "Æthelfrith of Northumbria",
 			"wiki": "Æthelfrith",
 			"importance": 28,
+			"born": "600~c",
+			"died": "616",
 			"office": "Q26728106",
 			"from": "604",
 			"to": "616"
@@ -56,6 +62,8 @@
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
 			"importance": 29,
+			"born": "586",
+			"died": "633-10-15",
 			"office": "Q26728106",
 			"from": "616",
 			"to": "633-10-15"
@@ -65,6 +73,8 @@
 			"name": "Edwin of Northumbria",
 			"wiki": "Edwin_of_Northumbria",
 			"importance": 29,
+			"born": "586",
+			"died": "633-10-15",
 			"office": "Q26728106",
 			"from": "616",
 			"to": "632"
@@ -74,6 +84,8 @@
 			"name": "Osric of Deira",
 			"wiki": "Osric_of_Deira",
 			"importance": 18,
+			"born": "600~m",
+			"died": "634",
 			"office": "Q26728106",
 			"from": "633",
 			"to": "644"
@@ -83,6 +95,8 @@
 			"name": "Oswald of Northumbria",
 			"wiki": "Oswald_of_Northumbria",
 			"importance": 31,
+			"born": "604",
+			"died": "642-08-08",
 			"office": "Q26728106",
 			"from": "634",
 			"to": "642-08-08"
@@ -92,6 +106,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q26728106",
 			"from": "642",
 			"to": "644"
@@ -101,6 +117,8 @@
 			"name": "Oswine of Deira",
 			"wiki": "Oswine_of_Deira",
 			"importance": 15,
+			"born": "650~c",
+			"died": "651-08-23",
 			"office": "Q26728106",
 			"from": "644",
 			"to": "651"
@@ -110,6 +128,8 @@
 			"name": "Œthelwald of Deira",
 			"wiki": "Œthelwald_of_Deira",
 			"importance": 15,
+			"born": "625",
+			"died": "655~c",
 			"office": "Q26728106",
 			"from": "651",
 			"to": "655"
@@ -119,6 +139,8 @@
 			"name": "Œthelwald of Deira",
 			"wiki": "Œthelwald_of_Deira",
 			"importance": 15,
+			"born": "625",
+			"died": "655~c",
 			"office": "Q26728106",
 			"from": "651",
 			"to": "654"
@@ -128,6 +150,7 @@
 			"name": "Alhfrith of Deira",
 			"wiki": "Alhfrith",
 			"importance": 13,
+			"born": "630~d",
 			"office": "Q26728106",
 			"from": "654",
 			"to": "664"
@@ -137,6 +160,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q26728106",
 			"from": "654",
 			"to": "670"
@@ -146,6 +171,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q26728106",
 			"from": "655",
 			"to": "655"
@@ -155,6 +182,7 @@
 			"name": "Alhfrith of Deira",
 			"wiki": "Alhfrith",
 			"importance": 13,
+			"born": "630~d",
 			"office": "Q26728106",
 			"from": "656",
 			"to": "664"
@@ -164,6 +192,8 @@
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
 			"importance": 25,
+			"born": "646",
+			"died": "685-05-23",
 			"office": "Q26728106",
 			"from": "664",
 			"to": "670"
@@ -173,6 +203,8 @@
 			"name": "Ecgfrith of Northumbria",
 			"wiki": "Ecgfrith_of_Northumbria",
 			"importance": 25,
+			"born": "646",
+			"died": "685-05-23",
 			"office": "Q26728106",
 			"from": "665",
 			"to": "670"
@@ -182,6 +214,8 @@
 			"name": "Ælfwine of Deira",
 			"wiki": "Ælfwine_of_Deira",
 			"importance": 13,
+			"born": "661",
+			"died": "679",
 			"office": "Q26728106",
 			"from": "670",
 			"to": "679"

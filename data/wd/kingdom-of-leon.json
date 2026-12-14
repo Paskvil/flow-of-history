@@ -45,6 +45,8 @@
 			"name": "García I of León",
 			"wiki": "García_I_of_León",
 			"importance": 35,
+			"born": "870",
+			"died": "914-03-24",
 			"office": "Q55502624",
 			"from": "910",
 			"to": "914"
@@ -54,6 +56,8 @@
 			"name": "Elvira Menendez",
 			"wiki": "Elvira_Menéndez_(died_921)",
 			"importance": 12,
+			"born": "870",
+			"died": "921",
 			"office": "Q55502624",
 			"from": "914",
 			"to": "924"
@@ -63,6 +67,8 @@
 			"name": "Ordoño II of León",
 			"wiki": "Ordoño_II_of_León",
 			"importance": 37,
+			"born": "871",
+			"died": "924-06",
 			"office": "Q55502624",
 			"from": "914",
 			"to": "924"
@@ -72,6 +78,8 @@
 			"name": "Fruela II of Asturias",
 			"wiki": "Fruela_II_of_Asturias",
 			"importance": 34,
+			"born": "874",
+			"died": "925",
 			"office": "Q55502624",
 			"from": "924",
 			"to": "925"
@@ -81,6 +89,8 @@
 			"name": "Alfonso Fróilaz",
 			"wiki": "Alfonso_Fróilaz",
 			"importance": 22,
+			"born": "911",
+			"died": "933",
 			"office": "Q55502624",
 			"from": "925",
 			"to": "926"
@@ -90,6 +100,8 @@
 			"name": "Alfonso IV of León",
 			"wiki": "Alfonso_IV_of_León",
 			"importance": 34,
+			"born": "899",
+			"died": "931",
 			"office": "Q55502624",
 			"from": "926",
 			"to": "931"
@@ -99,6 +111,8 @@
 			"name": "Ramiro II of León",
 			"wiki": "Ramiro_II_of_León",
 			"importance": 34,
+			"born": "898",
+			"died": "951-01-10",
 			"office": "Q55502624",
 			"from": "931",
 			"to": "951"
@@ -108,6 +122,8 @@
 			"name": "Ordoño III of León",
 			"wiki": "Ordoño_III_of_León",
 			"importance": 32,
+			"born": "925",
+			"died": "956-11",
 			"office": "Q55502624",
 			"from": "951",
 			"to": "956"
@@ -117,6 +133,8 @@
 			"name": "Bermudo II of León",
 			"wiki": "Bermudo_II_of_León",
 			"importance": 31,
+			"born": "948",
+			"died": "999-09-09",
 			"office": "Q55502624",
 			"from": "985",
 			"to": "999"
@@ -126,6 +144,8 @@
 			"name": "Alfonso V of León",
 			"wiki": "Alfonso_V_of_León",
 			"importance": 37,
+			"born": "994",
+			"died": "1028-08-07",
 			"office": "Q55502624",
 			"from": "999",
 			"to": "1028"
@@ -135,6 +155,8 @@
 			"name": "Bermudo III of León",
 			"wiki": "Bermudo_III_of_León",
 			"importance": 32,
+			"born": "1017",
+			"died": "1037-09-05",
 			"office": "Q55502624",
 			"from": "1028",
 			"to": "1037"
@@ -144,6 +166,8 @@
 			"name": "Sancha of León",
 			"wiki": "Sancha_of_León",
 			"importance": 30,
+			"born": "1018",
+			"died": "1067-11-13",
 			"office": "Q55502624",
 			"from": "1037",
 			"to": "1065"
@@ -153,6 +177,8 @@
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
 			"importance": 50,
+			"born": "1040-06",
+			"died": "1109-07-08",
 			"office": "Q55502624",
 			"from": "1065",
 			"to": "1071"
@@ -162,6 +188,8 @@
 			"name": "Sancho II of León and Castile",
 			"wiki": "Sancho_II_of_Castile_and_León",
 			"importance": 43,
+			"born": "1036",
+			"died": "1072-10-13",
 			"office": "Q55502624",
 			"from": "1071",
 			"to": "1072-10-13"
@@ -171,6 +199,8 @@
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
 			"importance": 50,
+			"born": "1040-06",
+			"died": "1109-07-08",
 			"office": "Q55502624",
 			"from": "1072-10-19",
 			"to": "1109-07-08"
@@ -180,6 +210,8 @@
 			"name": "Urraca of León",
 			"wiki": "Urraca_of_León_and_Castile",
 			"importance": 43,
+			"born": "1081",
+			"died": "1126-03-15",
 			"office": "Q55502624",
 			"from": "1109",
 			"to": "1126-03-15"
@@ -189,6 +221,8 @@
 			"name": "Alfonso VII of Castile",
 			"wiki": "Alfonso_VII_of_León_and_Castile",
 			"importance": 45,
+			"born": "1105-03-08",
+			"died": "1157-08-28",
 			"office": "Q55502624",
 			"from": "1126",
 			"to": "1157"
@@ -198,6 +232,8 @@
 			"name": "Ferdinand II of León",
 			"wiki": "Ferdinand_II_of_León",
 			"importance": 37,
+			"born": "1137",
+			"died": "1188-01-29",
 			"office": "Q55502624",
 			"from": "1157",
 			"to": "1188"

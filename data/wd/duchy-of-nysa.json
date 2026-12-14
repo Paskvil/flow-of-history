@@ -23,6 +23,8 @@
 			"name": "Wenceslaus II, Duke of Legnica",
 			"wiki": "Wenceslaus_II_of_Legnica",
 			"importance": 10,
+			"born": "1348",
+			"died": "1420-01-08",
 			"office": "Q106878163",
 			"from": "1342-02-05",
 			"to": "1376-04-13"
@@ -32,12 +34,16 @@
 			"name": "Conrad IV, duke of Oels",
 			"wiki": "Konrad_IV_the_Elder",
 			"importance": 11,
+			"born": "1380",
+			"died": "1447-08-18",
 			"office": "Q106878163"
 		},
 		{
 			"wd": "Q1679470",
 			"name": "Jacob von Salza",
 			"importance": 4,
+			"born": "1481-08",
+			"died": "1539-09-04",
 			"office": "Q106878163"
 		},
 		{
@@ -45,6 +51,8 @@
 			"name": "Johannes Noviforensis",
 			"wiki": "John_of_Neumarkt",
 			"importance": 10,
+			"born": "1310",
+			"died": "1381-01-01",
 			"office": "Q106878163"
 		}
 	]

@@ -37,6 +37,8 @@
 			"name": "Valamir",
 			"wiki": "Valamir",
 			"importance": 30,
+			"born": "420",
+			"died": "465",
 			"office": "Q22953196",
 			"from": "447",
 			"to": "465"
@@ -46,6 +48,7 @@
 			"name": "Theodemir",
 			"wiki": "Theodemir_(Ostrogothic_king)",
 			"importance": 33,
+			"died": "474",
 			"office": "Q22953196",
 			"from": "470",
 			"to": "475"
@@ -55,6 +58,8 @@
 			"name": "Theodoric the Great",
 			"wiki": "Theodoric_the_Great",
 			"importance": 86,
+			"born": "454-05-12",
+			"died": "526-08-30",
 			"office": "Q22953196",
 			"from": "475",
 			"to": "526-09-01"
@@ -64,6 +69,8 @@
 			"name": "Athalaric",
 			"wiki": "Athalaric",
 			"importance": 45,
+			"born": "516",
+			"died": "534-10-02",
 			"office": "Q22953196",
 			"from": "526",
 			"to": "534"
@@ -73,6 +80,8 @@
 			"name": "Theodahad",
 			"wiki": "Theodahad",
 			"importance": 39,
+			"born": "480",
+			"died": "536-12",
 			"office": "Q22953196",
 			"from": "534",
 			"to": "536"
@@ -82,6 +91,8 @@
 			"name": "Vitiges",
 			"wiki": "Vitiges",
 			"importance": 39,
+			"born": "475~d",
+			"died": "542",
 			"office": "Q22953196",
 			"from": "536",
 			"to": "540"
@@ -91,6 +102,8 @@
 			"name": "Totila",
 			"wiki": "Totila",
 			"importance": 50,
+			"born": "510",
+			"died": "552",
 			"office": "Q22953196",
 			"from": "541-11",
 			"to": "552-07-03"
@@ -100,6 +113,8 @@
 			"name": "Teia",
 			"wiki": "Teia",
 			"importance": 34,
+			"born": "550~c",
+			"died": "552-11-01",
 			"office": "Q22953196",
 			"from": "551",
 			"to": "552-09"
@@ -115,6 +130,8 @@
 			"name": "Ermanaric",
 			"wiki": "Ermanaric",
 			"importance": 39,
+			"born": "291",
+			"died": "376",
 			"office": "Q22953196"
 		},
 		{
@@ -128,6 +145,8 @@
 			"wd": "Q3293815",
 			"name": "Vandalarius",
 			"importance": 8,
+			"born": "450~c",
+			"died": "459",
 			"office": "Q22953196"
 		},
 		{
@@ -141,6 +160,8 @@
 			"name": "Vinitharius",
 			"wiki": "Vinithar",
 			"importance": 9,
+			"born": "333",
+			"died": "404",
 			"office": "Q22953196"
 		},
 		{
@@ -148,6 +169,8 @@
 			"name": "Vithimiris",
 			"wiki": "Vithimir",
 			"importance": 20,
+			"born": "350~c",
+			"died": "376",
 			"office": "Q22953196"
 		}
 	]

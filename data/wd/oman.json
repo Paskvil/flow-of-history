@@ -28,6 +28,8 @@
 			"wd": "Q107970099",
 			"name": "Muhammed al-Fallah",
 			"importance": 2,
+			"born": "1378",
+			"died": "1435",
 			"office": "Q28478447",
 			"from": "1406",
 			"to": "1435"
@@ -35,6 +37,8 @@
 		{
 			"wd": "Q114528647",
 			"name": "Muhammad bin Ismail",
+			"born": "1481",
+			"died": "1548",
 			"office": "Q28478447",
 			"from": "1500",
 			"to": "1501"
@@ -42,6 +46,8 @@
 		{
 			"wd": "Q114529580",
 			"name": "Taamir al Barakat",
+			"born": "1558",
+			"died": "1615",
 			"office": "Q28478447",
 			"from": "1596",
 			"to": "1615"
@@ -51,6 +57,8 @@
 			"name": "Faisal bin Turki Al Busaidi",
 			"wiki": "Faisal_bin_Turki_Al_Busaidi",
 			"importance": 22,
+			"born": "1864-06-08",
+			"died": "1913-10-04",
 			"office": "Q28478447",
 			"from": "1888-06-04",
 			"to": "1913-10-09"
@@ -60,6 +68,8 @@
 			"name": "Taimur bin Faisal Al Said",
 			"wiki": "Taimur_bin_Feisal",
 			"importance": 25,
+			"born": "1886-01-01",
+			"died": "1965-01-28",
 			"office": "Q28478447",
 			"from": "1913-10-09",
 			"to": "1932-02-10"
@@ -69,6 +79,8 @@
 			"name": "Said bin Taimur Al Said",
 			"wiki": "Said_bin_Taimur",
 			"importance": 37,
+			"born": "1910-08-13",
+			"died": "1972-10-19",
 			"office": "Q28478447",
 			"from": "1932-02-10",
 			"to": "1970-07-23"
@@ -78,6 +90,8 @@
 			"name": "Qaboos bin Said Al Said",
 			"wiki": "Qaboos_bin_Said",
 			"importance": 91,
+			"born": "1940-11-18",
+			"died": "2020-01-10",
 			"office": "Q28478447",
 			"from": "1970-07-23",
 			"to": "2020-01-10"
@@ -87,6 +101,7 @@
 			"name": "Haitham bin Tarik Al Said",
 			"wiki": "Haitham_bin_Tariq",
 			"importance": 58,
+			"born": "1954-10-13",
 			"office": "Q28478447",
 			"from": "2020-01-11"
 		},
@@ -95,6 +110,8 @@
 			"name": "Ahmad bin Said Al Busaidi",
 			"wiki": "Ahmad_bin_Said_al-Busaidi",
 			"importance": 15,
+			"born": "1693",
+			"died": "1783-12-15",
 			"office": "Q28478447"
 		},
 		{
@@ -102,6 +119,8 @@
 			"name": "Azzan bin Qais Al Busaidi",
 			"wiki": "Azzan_bin_Qais",
 			"importance": 15,
+			"born": "1900~c",
+			"died": "1870",
 			"office": "Q28478447"
 		},
 		{
@@ -109,6 +128,7 @@
 			"name": "Bal'arab bin Himyar",
 			"wiki": "Bal'arab_bin_Himyar",
 			"importance": 9,
+			"died": "1749",
 			"office": "Q28478447"
 		},
 		{
@@ -116,6 +136,8 @@
 			"name": "Bil'arab bin Sultan",
 			"wiki": "Bil'arab_bin_Sultan",
 			"importance": 7,
+			"born": "1700~c",
+			"died": "1692",
 			"office": "Q28478447"
 		},
 		{
@@ -123,6 +145,8 @@
 			"name": "Ghalib Bin Ali",
 			"wiki": "Ghalib_bin_Ali",
 			"importance": 6,
+			"born": "1912",
+			"died": "2009-11-29",
 			"office": "Q28478447"
 		},
 		{
@@ -130,6 +154,8 @@
 			"name": "Hamad bin Said Al Busaidi",
 			"wiki": "Hamad_bin_Said",
 			"importance": 15,
+			"born": "1800~c",
+			"died": "1792-03-02",
 			"office": "Q28478447"
 		},
 		{
@@ -137,6 +163,7 @@
 			"name": "Muhammad bin Nasir",
 			"wiki": "Muhammad_bin_Nasir",
 			"importance": 9,
+			"died": "1728-03",
 			"office": "Q28478447"
 		},
 		{
@@ -144,11 +171,13 @@
 			"name": "Muhanna bin Sultan",
 			"wiki": "Muhanna_bin_Sultan",
 			"importance": 9,
+			"died": "1720",
 			"office": "Q28478447"
 		},
 		{
 			"wd": "Q125854169",
 			"name": "Q125854169",
+			"died": "1743",
 			"office": "Q28478447"
 		},
 		{
@@ -168,6 +197,8 @@
 			"name": "Said bin Ahmad Al Busaidi",
 			"wiki": "Said_bin_Ahmad_Al_Busaidi",
 			"importance": 17,
+			"born": "1800~c",
+			"died": "1810",
 			"office": "Q28478447"
 		},
 		{
@@ -175,6 +206,8 @@
 			"name": "Said bin Sultan Al Busaidi",
 			"wiki": "Said_bin_Sultan",
 			"importance": 26,
+			"born": "1791-06-05",
+			"died": "1856-10-19",
 			"office": "Q28478447"
 		},
 		{
@@ -182,6 +215,8 @@
 			"name": "Saif bin Sultan",
 			"wiki": "Saif_bin_Sultan",
 			"importance": 13,
+			"born": "1700~c",
+			"died": "1711-10-15",
 			"office": "Q28478447"
 		},
 		{
@@ -189,6 +224,8 @@
 			"name": "Saif bin Sultan II",
 			"wiki": "Saif_bin_Sultan_II",
 			"importance": 11,
+			"born": "1715~d",
+			"died": "1742",
 			"office": "Q28478447"
 		},
 		{
@@ -196,6 +233,8 @@
 			"name": "Salim bin Sultan Al Busaidi",
 			"wiki": "Salim_bin_Sultan",
 			"importance": 9,
+			"born": "1790-09-11",
+			"died": "1821-04-04",
 			"office": "Q28478447"
 		},
 		{
@@ -203,6 +242,8 @@
 			"name": "Salim bin Thuwaini Al Busaidi",
 			"wiki": "Salim_bin_Thuwaini",
 			"importance": 17,
+			"born": "1845",
+			"died": "1873",
 			"office": "Q28478447"
 		},
 		{
@@ -210,6 +251,8 @@
 			"name": "Sultan bin Ahmad Al Busaidi",
 			"wiki": "Sultan_bin_Ahmad",
 			"importance": 17,
+			"born": "1755",
+			"died": "1804-11-20",
 			"office": "Q28478447"
 		},
 		{
@@ -217,6 +260,7 @@
 			"name": "Sultan bin Murshid",
 			"wiki": "Sultan_bin_Murshid",
 			"importance": 7,
+			"died": "1743",
 			"office": "Q28478447"
 		},
 		{
@@ -224,6 +268,8 @@
 			"name": "Sultan bin Saif",
 			"wiki": "Sultan_bin_Saif",
 			"importance": 10,
+			"born": "1600~m",
+			"died": "1679",
 			"office": "Q28478447"
 		},
 		{
@@ -231,6 +277,8 @@
 			"name": "Sultan bin Saif II",
 			"wiki": "Sultan_bin_Saif_II",
 			"importance": 7,
+			"born": "1700~c",
+			"died": "1711",
 			"office": "Q28478447"
 		},
 		{
@@ -238,6 +286,8 @@
 			"name": "Thuwaini bin Said Al Busaidi",
 			"wiki": "Thuwaini_bin_Said",
 			"importance": 18,
+			"born": "1820-10-19",
+			"died": "1866-02-14",
 			"office": "Q28478447"
 		},
 		{
@@ -245,6 +295,8 @@
 			"name": "Turki bin Said Al Busaidi",
 			"wiki": "Turki_bin_Said",
 			"importance": 23,
+			"born": "1832-06-04",
+			"died": "1888-06-04",
 			"office": "Q28478447"
 		},
 		{
@@ -252,6 +304,7 @@
 			"name": "Ya'arab bin Bel'arab",
 			"wiki": "Ya'arab_bin_Bel'arab",
 			"importance": 9,
+			"died": "1723-03-16",
 			"office": "Q28478447"
 		}
 	]

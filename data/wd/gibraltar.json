@@ -28,6 +28,8 @@
 			"name": "George V",
 			"wiki": "George_V",
 			"importance": 109,
+			"born": "1865-06-03",
+			"died": "1936-01-20",
 			"office": "Q9134365",
 			"from": "1927-04-12",
 			"to": "1936-01-20"
@@ -37,6 +39,8 @@
 			"name": "Edward VIII",
 			"wiki": "Edward_VIII",
 			"importance": 109,
+			"born": "1894-06-23",
+			"died": "1972-05-28",
 			"office": "Q9134365",
 			"from": "1936-01-20",
 			"to": "1936-12-11"
@@ -46,6 +50,8 @@
 			"name": "George VI",
 			"wiki": "George_VI",
 			"importance": 121,
+			"born": "1895-12-14",
+			"died": "1952-02-06",
 			"office": "Q9134365",
 			"from": "1936-12-11",
 			"to": "1952-02-06"
@@ -55,6 +61,8 @@
 			"name": "Elizabeth II",
 			"wiki": "Elizabeth_II",
 			"importance": 256,
+			"born": "1926-04-21",
+			"died": "2022-09-08",
 			"office": "Q9134365",
 			"from": "1952-02-06",
 			"to": "2022-09-08"
@@ -64,6 +72,7 @@
 			"name": "Charles III",
 			"wiki": "Charles_III",
 			"importance": 177,
+			"born": "1948-11-14",
 			"office": "Q9134365",
 			"from": "2022-09-08"
 		}

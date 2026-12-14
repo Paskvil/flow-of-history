@@ -23,6 +23,7 @@
 			"name": "Arnold I of Astarac",
 			"wiki": "Arnold_I_of_Astarac",
 			"importance": 4,
+			"died": "960",
 			"office": "Q58356105",
 			"from": "926",
 			"to": "960"
@@ -39,6 +40,7 @@
 			"wd": "Q14325435",
 			"name": "Arnaud II d'Astarac",
 			"importance": 2,
+			"died": "1023",
 			"office": "Q58356105",
 			"from": "975",
 			"to": "1023"
@@ -48,6 +50,7 @@
 			"name": "William I of Astarac",
 			"wiki": "William_I_of_Astarac",
 			"importance": 4,
+			"died": "1075",
 			"office": "Q58356105",
 			"from": "1023",
 			"to": "1075"
@@ -57,6 +60,7 @@
 			"name": "Sancho I of Astarac",
 			"wiki": "Sancho_I_of_Astarac",
 			"importance": 2,
+			"born": "1001~c",
 			"office": "Q58356105",
 			"from": "1075",
 			"to": "1119"
@@ -65,6 +69,7 @@
 			"wd": "Q28665586",
 			"name": "Bernard I",
 			"importance": 1,
+			"died": "1145",
 			"office": "Q58356105",
 			"from": "1119",
 			"to": "1145"
@@ -73,6 +78,7 @@
 			"wd": "Q28665600",
 			"name": "Sancho II",
 			"importance": 1,
+			"died": "1168",
 			"office": "Q58356105",
 			"from": "1145",
 			"to": "1153"
@@ -98,6 +104,8 @@
 			"name": "Centule I of Astarac",
 			"wiki": "Centule_I_of_Astarac",
 			"importance": 3,
+			"born": "1200~c",
+			"died": "1230",
 			"office": "Q58356105",
 			"from": "1200",
 			"to": "1230"
@@ -106,6 +114,7 @@
 			"wd": "Q28664641",
 			"name": "Centule II, Count of Astarac",
 			"importance": 1,
+			"died": "1249-08-30",
 			"office": "Q58356105",
 			"from": "1230",
 			"to": "1249-08-30"

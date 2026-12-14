@@ -57,6 +57,8 @@
 			"name": "Alfred the Great",
 			"wiki": "Alfred_the_Great",
 			"importance": 102,
+			"born": "849",
+			"died": "899-10-30",
 			"office": "Q18810062",
 			"from": "871-04-27",
 			"to": "899-10-30"
@@ -66,6 +68,8 @@
 			"name": "Edward the Elder",
 			"wiki": "Edward_the_Elder",
 			"importance": 60,
+			"born": "874-06",
+			"died": "924-07-22",
 			"office": "Q18810062",
 			"from": "899-10-30",
 			"to": "924-07-22"
@@ -75,6 +79,8 @@
 			"name": "Æthelstan",
 			"wiki": "Æthelstan",
 			"importance": 74,
+			"born": "895",
+			"died": "939-11-01",
 			"office": "Q18810062",
 			"from": "927",
 			"to": "939-11-01"
@@ -84,6 +90,8 @@
 			"name": "Edmund I",
 			"wiki": "Edmund_I",
 			"importance": 61,
+			"born": "920",
+			"died": "946-05-26",
 			"office": "Q18810062",
 			"from": "939-11-06",
 			"to": "946-05-31"
@@ -93,6 +101,8 @@
 			"name": "Edred of England",
 			"wiki": "Eadred",
 			"importance": 58,
+			"born": "923",
+			"died": "955-11-28",
 			"office": "Q18810062",
 			"from": "946",
 			"to": "955-11-28"
@@ -102,6 +112,8 @@
 			"name": "Eadwig",
 			"wiki": "Eadwig",
 			"importance": 58,
+			"born": "940",
+			"died": "959-10-01",
 			"office": "Q18810062",
 			"from": "955",
 			"to": "959-10-06"
@@ -111,6 +123,8 @@
 			"name": "Edgar of England",
 			"wiki": "Edgar,_King_of_England",
 			"importance": 59,
+			"born": "943",
+			"died": "975-07-13",
 			"office": "Q18810062",
 			"from": "959-10-06",
 			"to": "975-07-13"
@@ -120,6 +134,8 @@
 			"name": "Edward the Martyr",
 			"wiki": "Edward_the_Martyr",
 			"importance": 54,
+			"born": "963",
+			"died": "978-03-23",
 			"office": "Q18810062",
 			"from": "975-07-13",
 			"to": "978-03-23"
@@ -129,6 +145,8 @@
 			"name": "Æthelred the Unready",
 			"wiki": "Æthelred_the_Unready",
 			"importance": 60,
+			"born": "967",
+			"died": "1016-04-29",
 			"office": "Q18810062",
 			"from": "978",
 			"to": "1013"
@@ -138,6 +156,8 @@
 			"name": "Swein Forkbeard",
 			"wiki": "Swein_Forkbeard",
 			"importance": 60,
+			"born": "963-04-22",
+			"died": "1014-02-09",
 			"office": "Q18810062",
 			"from": "1013",
 			"to": "1014-02-09"
@@ -147,6 +167,8 @@
 			"name": "Æthelred the Unready",
 			"wiki": "Æthelred_the_Unready",
 			"importance": 60,
+			"born": "967",
+			"died": "1016-04-29",
 			"office": "Q18810062",
 			"from": "1014",
 			"to": "1016-04-29"
@@ -156,6 +178,8 @@
 			"name": "Cnut the Great",
 			"wiki": "Cnut",
 			"importance": 78,
+			"born": "994",
+			"died": "1035-11-12",
 			"office": "Q18810062",
 			"from": "1016",
 			"to": "1035-11-18"
@@ -165,6 +189,8 @@
 			"name": "Edmund II of England",
 			"wiki": "Edmund_Ironside",
 			"importance": 59,
+			"born": "988",
+			"died": "1016-11-30",
 			"office": "Q18810062",
 			"from": "1016",
 			"to": "1016-12-06"
@@ -174,6 +200,8 @@
 			"name": "Harold Harefoot",
 			"wiki": "Harold_Harefoot",
 			"importance": 57,
+			"born": "1016",
+			"died": "1040-03-23",
 			"office": "Q18810062",
 			"from": "1037",
 			"to": "1040-03-23"
@@ -183,6 +211,8 @@
 			"name": "Harthacanute",
 			"wiki": "Harthacnut",
 			"importance": 55,
+			"born": "1018",
+			"died": "1042-06-14",
 			"office": "Q18810062",
 			"from": "1040-03-29",
 			"to": "1042-06-14"
@@ -192,6 +222,7 @@
 			"name": "Edward the Confessor",
 			"wiki": "Edward_the_Confessor",
 			"importance": 70,
+			"died": "1066-01-11",
 			"office": "Q18810062",
 			"from": "1042",
 			"to": "1066-01-11"
@@ -201,6 +232,8 @@
 			"name": "Harold Godwinson",
 			"wiki": "Harold_Godwinson",
 			"importance": 76,
+			"born": "1026",
+			"died": "1066-10-20",
 			"office": "Q18810062",
 			"from": "1066-01-11",
 			"to": "1066-10-20"
@@ -210,6 +243,8 @@
 			"name": "William the Conqueror",
 			"wiki": "William_the_Conqueror",
 			"importance": 113,
+			"born": "1028-11-14",
+			"died": "1087-09-15",
 			"office": "Q18810062",
 			"from": "1066-12-31",
 			"to": "1087-09-15"
@@ -219,6 +254,8 @@
 			"name": "William II of England",
 			"wiki": "William_II_of_England",
 			"importance": 73,
+			"born": "1057",
+			"died": "1100-08-02",
 			"office": "Q18810062",
 			"from": "1087-10-02",
 			"to": "1100-08-09"
@@ -228,6 +265,8 @@
 			"name": "Henry I of England",
 			"wiki": "Henry_I_of_England",
 			"importance": 81,
+			"born": "1068",
+			"died": "1135-12-08",
 			"office": "Q18810062",
 			"from": "1100-08-09",
 			"to": "1135-12-08"
@@ -237,6 +276,8 @@
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
 			"importance": 68,
+			"born": "1095",
+			"died": "1154-11-01",
 			"office": "Q18810062",
 			"from": "1135-12-29",
 			"to": "1141-04"
@@ -246,6 +287,8 @@
 			"name": "Stephen, King of England",
 			"wiki": "Stephen,_King_of_England",
 			"importance": 68,
+			"born": "1095",
+			"died": "1154-11-01",
 			"office": "Q18810062",
 			"from": "1141-11",
 			"to": "1154-11-01"
@@ -255,6 +298,8 @@
 			"name": "Henry II of England",
 			"wiki": "Henry_II_of_England",
 			"importance": 85,
+			"born": "1133-03-12",
+			"died": "1189-07-13",
 			"office": "Q18810062",
 			"from": "1154-12-26",
 			"to": "1189-07-13"
@@ -264,6 +309,8 @@
 			"name": "Richard I of England",
 			"wiki": "Richard_I_of_England",
 			"importance": 113,
+			"born": "1157-09-15",
+			"died": "1199-04-13",
 			"office": "Q18810062",
 			"from": "1189-09-10",
 			"to": "1199-04-13"
@@ -273,6 +320,8 @@
 			"name": "John, King of England",
 			"wiki": "John,_King_of_England",
 			"importance": 93,
+			"born": "1166-12-31",
+			"died": "1216-10-26",
 			"office": "Q18810062",
 			"from": "1199-04-13",
 			"to": "1216-10-26"
@@ -282,6 +331,8 @@
 			"name": "Henry III of England",
 			"wiki": "Henry_III_of_England",
 			"importance": 76,
+			"born": "1207-10-08",
+			"died": "1272-11-23",
 			"office": "Q18810062",
 			"from": "1216-11-04",
 			"to": "1272-11-23"
@@ -291,6 +342,8 @@
 			"name": "Edward I of England",
 			"wiki": "Edward_I",
 			"importance": 88,
+			"born": "1239-06-24",
+			"died": "1307-07-15",
 			"office": "Q18810062",
 			"from": "1272-11-23",
 			"to": "1307-07-15"
@@ -300,6 +353,8 @@
 			"name": "Edward II of England",
 			"wiki": "Edward_II",
 			"importance": 77,
+			"born": "1284-05-02",
+			"died": "1327-09-29",
 			"office": "Q18810062",
 			"from": "1307-07-15",
 			"to": "1327-02-02"
@@ -309,6 +364,8 @@
 			"name": "Edward III of England",
 			"wiki": "Edward_III",
 			"importance": 84,
+			"born": "1312-11-21",
+			"died": "1377-06-29",
 			"office": "Q18810062",
 			"from": "1327-02-02",
 			"to": "1377-06-29"
@@ -318,6 +375,8 @@
 			"name": "Richard II of England",
 			"wiki": "Richard_II_of_England",
 			"importance": 75,
+			"born": "1367-01-14",
+			"died": "1400-02-14",
 			"office": "Q18810062",
 			"from": "1377-06-29",
 			"to": "1399-10-08"
@@ -327,6 +386,8 @@
 			"name": "Henry IV of England",
 			"wiki": "Henry_IV_of_England",
 			"importance": 75,
+			"born": "1367-04-23",
+			"died": "1413-03-29",
 			"office": "Q18810062",
 			"from": "1399-10-08",
 			"to": "1413-03-29"
@@ -336,6 +397,8 @@
 			"name": "Henry V of England",
 			"wiki": "Henry_V_of_England",
 			"importance": 87,
+			"born": "1386-09-24",
+			"died": "1422-09-09",
 			"office": "Q18810062",
 			"from": "1413-03-29",
 			"to": "1422-09-09"
@@ -345,6 +408,8 @@
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
 			"importance": 76,
+			"born": "1421-12-15",
+			"died": "1471-05-30",
 			"office": "Q18810062",
 			"from": "1422-09-09",
 			"to": "1461-03-13"
@@ -354,6 +419,8 @@
 			"name": "Edward IV of England",
 			"wiki": "Edward_IV",
 			"importance": 77,
+			"born": "1442-05-07",
+			"died": "1483-04-18",
 			"office": "Q18810062",
 			"from": "1461-03-13",
 			"to": "1470-10-12"
@@ -363,6 +430,8 @@
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
 			"importance": 76,
+			"born": "1421-12-15",
+			"died": "1471-05-30",
 			"office": "Q18810062",
 			"from": "1470-10-12",
 			"to": "1471-04-13"
@@ -372,6 +441,8 @@
 			"name": "Edward IV of England",
 			"wiki": "Edward_IV",
 			"importance": 77,
+			"born": "1442-05-07",
+			"died": "1483-04-18",
 			"office": "Q18810062",
 			"from": "1471-04-20",
 			"to": "1483-04-18"
@@ -381,6 +452,8 @@
 			"name": "Edward V of England",
 			"wiki": "Edward_V",
 			"importance": 69,
+			"born": "1470-11-11",
+			"died": "1483-07",
 			"office": "Q18810062",
 			"from": "1483-04-18",
 			"to": "1483-07-05"
@@ -390,6 +463,8 @@
 			"name": "Richard III of England",
 			"wiki": "Richard_III_of_England",
 			"importance": 88,
+			"born": "1452-10-11",
+			"died": "1485-08-31",
 			"office": "Q18810062",
 			"from": "1483-07-05",
 			"to": "1485-08-31"
@@ -399,6 +474,8 @@
 			"name": "Henry VII of England",
 			"wiki": "Henry_VII_of_England",
 			"importance": 85,
+			"born": "1457-02-06",
+			"died": "1509-05-01",
 			"office": "Q18810062",
 			"from": "1485-08-31",
 			"to": "1509-05-01"
@@ -408,6 +485,8 @@
 			"name": "Henry VIII of England",
 			"wiki": "Henry_VIII",
 			"importance": 120,
+			"born": "1491-07-07",
+			"died": "1547-02-07",
 			"office": "Q18810062",
 			"from": "1509-05-01",
 			"to": "1547-02-07"
@@ -417,6 +496,8 @@
 			"name": "Edward VI of England",
 			"wiki": "Edward_VI",
 			"importance": 95,
+			"born": "1537-10-12",
+			"died": "1553-07-16",
 			"office": "Q18810062",
 			"from": "1547-02-07",
 			"to": "1553-07-16"
@@ -426,6 +507,8 @@
 			"name": "Lady Jane Grey",
 			"wiki": "Lady_Jane_Grey",
 			"importance": 81,
+			"born": "1537-10",
+			"died": "1554-02-22",
 			"office": "Q18810062",
 			"from": "1553-07-20",
 			"to": "1553-07-29"
@@ -435,6 +518,8 @@
 			"name": "Mary I",
 			"wiki": "Mary_I",
 			"importance": 103,
+			"born": "1516-02-28",
+			"died": "1558-11-27",
 			"office": "Q18810062",
 			"from": "1553-08-08",
 			"to": "1558-11-27"
@@ -444,6 +529,8 @@
 			"name": "Elizabeth I of England",
 			"wiki": "Elizabeth_I",
 			"importance": 194,
+			"born": "1533-09-17",
+			"died": "1603-04-03",
 			"office": "Q18810062",
 			"from": "1558-11-27",
 			"to": "1603-03-24"
@@ -453,6 +540,8 @@
 			"name": "James VI and I",
 			"wiki": "James_VI_and_I",
 			"importance": 97,
+			"born": "1566-06-29",
+			"died": "1625-04-06",
 			"office": "Q18810062",
 			"from": "1603-04-03",
 			"to": "1625-03-27"
@@ -462,6 +551,8 @@
 			"name": "Charles I of England",
 			"wiki": "Charles_I_of_England",
 			"importance": 112,
+			"born": "1600-11-29",
+			"died": "1649-02-09",
 			"office": "Q18810062",
 			"from": "1625-03-27",
 			"to": "1649-01-30"
@@ -471,6 +562,8 @@
 			"name": "Charles II of England",
 			"wiki": "Charles_II_of_England",
 			"importance": 98,
+			"born": "1630-06-08",
+			"died": "1685-02-16",
 			"office": "Q18810062",
 			"from": "1660-06-08",
 			"to": "1685-02-16"
@@ -480,6 +573,8 @@
 			"name": "James II of England",
 			"wiki": "James_II_of_England",
 			"importance": 89,
+			"born": "1633-10-24",
+			"died": "1701-09-16",
 			"office": "Q18810062",
 			"from": "1685-02-06",
 			"to": "1688-12-11"
@@ -489,6 +584,8 @@
 			"name": "Mary II of England",
 			"wiki": "Mary_II",
 			"importance": 79,
+			"born": "1662-05-10",
+			"died": "1695-01-07",
 			"office": "Q18810062",
 			"from": "1689-02-13",
 			"to": "1694-12-28"
@@ -498,6 +595,8 @@
 			"name": "William III of England",
 			"wiki": "William_III_of_England",
 			"importance": 90,
+			"born": "1650-11-14",
+			"died": "1702-03-19",
 			"office": "Q18810062",
 			"from": "1694-12-28",
 			"to": "1702-03-19"
@@ -507,6 +606,8 @@
 			"name": "Anne of Great Britain",
 			"wiki": "Anne,_Queen_of_Great_Britain",
 			"importance": 94,
+			"born": "1665-02-06",
+			"died": "1714-08-01",
 			"office": "Q18810062",
 			"from": "1702-03-19",
 			"to": "1707-05-12"

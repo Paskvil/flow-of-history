@@ -29,6 +29,8 @@
 			"name": "Francesco III Gonzaga, Duke of Mantua",
 			"wiki": "Francesco_III_Gonzaga",
 			"importance": 24,
+			"born": "1533-03-10",
+			"died": "1550-02-22",
 			"office": "Q137688315",
 			"from": "1540-07-08",
 			"to": "1550-03-03"
@@ -38,6 +40,8 @@
 			"name": "Francesco IV Gonzaga, Duke of Mantua",
 			"wiki": "Francesco_IV_Gonzaga",
 			"importance": 22,
+			"born": "1586-05-07",
+			"died": "1612-12-22",
 			"office": "Q137688315",
 			"from": "1612-06-10",
 			"to": "1612-12-22"
@@ -47,6 +51,8 @@
 			"name": "Vincenzo II Gonzaga, Duke of Mantua",
 			"wiki": "Vincenzo_II_Gonzaga",
 			"importance": 20,
+			"born": "1594-01-07",
+			"died": "1627-12-26",
 			"office": "Q137688315",
 			"from": "1626",
 			"to": "1627"
@@ -56,6 +62,8 @@
 			"name": "Charles II Gonzaga, Duke of Mantua and Montferrat",
 			"wiki": "Charles_II_Gonzaga_of_Mantua_and_Montferrat",
 			"importance": 22,
+			"born": "1629-10-31",
+			"died": "1665-08-14",
 			"office": "Q137688315",
 			"from": "1637",
 			"to": "1665"
@@ -65,6 +73,8 @@
 			"name": "Ferdinando Carlo Gonzaga, Duke of Mantua and Montferrat",
 			"wiki": "Ferdinando_Carlo_Gonzaga",
 			"importance": 19,
+			"born": "1652-08-31",
+			"died": "1708-07-05",
 			"office": "Q137688315",
 			"from": "1665-08-14",
 			"to": "1708-07-05"

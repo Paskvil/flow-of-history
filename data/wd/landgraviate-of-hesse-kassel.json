@@ -42,6 +42,8 @@
 			"name": "Arnold II of Isenburg",
 			"wiki": "Arnold_II_of_Isenburg",
 			"importance": 4,
+			"born": "1190",
+			"died": "1259-11-11",
 			"office": "Q22722",
 			"from": "1242",
 			"to": "1259"
@@ -50,6 +52,8 @@
 			"wd": "Q1597768",
 			"name": "Hendrik II van Finstingen",
 			"importance": 4,
+			"born": "1250~c",
+			"died": "1286-05-03",
 			"office": "Q22722",
 			"from": "1260-08",
 			"to": "1286-05-03"
@@ -59,6 +63,8 @@
 			"name": "Albert II, Duke of Austria",
 			"wiki": "Albert_II_of_Austria",
 			"importance": 37,
+			"born": "1298-12-19",
+			"died": "1358-07-20",
 			"office": "Q841633",
 			"from": "1326",
 			"to": "1357"
@@ -68,6 +74,8 @@
 			"name": "Bohemond II",
 			"wiki": "Bohemond_II_(archbishop_of_Trier)",
 			"importance": 7,
+			"born": "1290",
+			"died": "1367-02-18",
 			"office": "Q22722",
 			"from": "1356-01-18",
 			"to": "1362-05"
@@ -77,6 +85,8 @@
 			"name": "Otto V, Duke of Bavaria",
 			"wiki": "Otto_V_of_Bavaria",
 			"importance": 23,
+			"born": "1346",
+			"died": "1379-11-23",
 			"office": "Q22722",
 			"from": "1356",
 			"to": "1373-11-23"
@@ -86,6 +96,8 @@
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1368-02-22",
+			"died": "1437-12-18",
 			"office": "Q22722",
 			"from": "1378",
 			"to": "1388"
@@ -95,6 +107,8 @@
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1368-02-22",
+			"died": "1437-12-18",
 			"office": "Q22722",
 			"from": "1411",
 			"to": "1415"
@@ -104,6 +118,8 @@
 			"name": "Adolf of Nassau-Wiesbaden-Idstein",
 			"wiki": "Adolf_II_(archbishop_of_Mainz)",
 			"importance": 13,
+			"born": "1423",
+			"died": "1475-09-15",
 			"office": "Q22722",
 			"from": "1461-08-30",
 			"to": "1475-09-15"
@@ -113,6 +129,8 @@
 			"name": "Bertold von Henneberg-Römhild",
 			"wiki": "Berthold_von_Henneberg",
 			"importance": 11,
+			"born": "1441",
+			"died": "1504-12-31",
 			"office": "Q22722",
 			"from": "1484"
 		},
@@ -121,6 +139,8 @@
 			"name": "Albert of Mainz",
 			"wiki": "Albert_of_Brandenburg",
 			"importance": 34,
+			"born": "1490-07-07",
+			"died": "1545-10-04",
 			"office": "Q22722",
 			"from": "1514"
 		},
@@ -128,6 +148,8 @@
 			"wd": "Q78132",
 			"name": "Johann II. von Blankenfeld",
 			"importance": 8,
+			"born": "1471",
+			"died": "1527-09-19",
 			"office": "Q22722",
 			"from": "1514",
 			"to": "1527"
@@ -136,6 +158,8 @@
 			"wd": "Q78132",
 			"name": "Johann II. von Blankenfeld",
 			"importance": 8,
+			"born": "1471",
+			"died": "1527-09-19",
 			"office": "Q22722",
 			"from": "1514",
 			"to": "1525"
@@ -145,6 +169,8 @@
 			"name": "Hermann of Wied",
 			"wiki": "Hermann_of_Wied",
 			"importance": 12,
+			"born": "1477-01-23",
+			"died": "1552-08-25",
 			"office": "Q22722",
 			"from": "1515",
 			"to": "1547"
@@ -153,6 +179,8 @@
 			"wd": "Q78132",
 			"name": "Johann II. von Blankenfeld",
 			"importance": 8,
+			"born": "1471",
+			"died": "1527-09-19",
 			"office": "Q22722",
 			"from": "1518",
 			"to": "1527"
@@ -161,6 +189,8 @@
 			"wd": "Q78132",
 			"name": "Johann II. von Blankenfeld",
 			"importance": 8,
+			"born": "1471",
+			"died": "1527-09-19",
 			"office": "Q22722",
 			"from": "1518",
 			"to": "1525"
@@ -170,6 +200,8 @@
 			"name": "Frederick IV, Elector Palatine",
 			"wiki": "Frederick_IV,_Elector_Palatine",
 			"importance": 29,
+			"born": "1574-03-05",
+			"died": "1610-09-09",
 			"office": "Q22722",
 			"from": "1583",
 			"to": "1610"
@@ -179,6 +211,8 @@
 			"name": "Ferdinand of Bavaria",
 			"wiki": "Ferdinand_of_Bavaria_(bishop)",
 			"importance": 15,
+			"born": "1577-10-16",
+			"died": "1650-09-13",
 			"office": "Q22722",
 			"from": "1612"
 		},
@@ -187,6 +221,8 @@
 			"name": "Frederick William of Brandenburg",
 			"wiki": "Frederick_William,_the_Great_Elector",
 			"importance": 51,
+			"born": "1620-02-16",
+			"died": "1688-04-29",
 			"office": "Q22722",
 			"from": "1640-12-01",
 			"to": "1688-05-09"
@@ -196,6 +232,8 @@
 			"name": "Frederick I of Prussia",
 			"wiki": "Frederick_I_of_Prussia",
 			"importance": 64,
+			"born": "1657-07-11",
+			"died": "1713-02-25",
 			"office": "Q22722",
 			"from": "1688",
 			"to": "1713"
@@ -205,6 +243,8 @@
 			"name": "Ernest Augustus, Elector of Brunswick-Lüneburg",
 			"wiki": "Ernest_Augustus,_Elector_of_Hanover",
 			"importance": 36,
+			"born": "1629-11-30",
+			"died": "1698-02-02",
 			"office": "Q22722",
 			"from": "1692"
 		},
@@ -213,6 +253,8 @@
 			"name": "George I of Great Britain",
 			"wiki": "George_I_of_Great_Britain",
 			"importance": 85,
+			"born": "1660-06-07",
+			"died": "1727-06-22",
 			"office": "Q22722",
 			"from": "1708",
 			"to": "1727-06-22"
@@ -222,6 +264,8 @@
 			"name": "Clemens August of Bavaria",
 			"wiki": "Clemens_August_of_Bavaria",
 			"importance": 22,
+			"born": "1700-08-17",
+			"died": "1761-02-06",
 			"office": "Q22722",
 			"from": "1723",
 			"to": "1761"
@@ -231,6 +275,8 @@
 			"name": "George II of Great Britain",
 			"wiki": "George_II_of_Great_Britain",
 			"importance": 89,
+			"born": "1683-11-10",
+			"died": "1760-10-25",
 			"office": "Q22722",
 			"from": "1727-06-22",
 			"to": "1760-10-25"
@@ -240,6 +286,8 @@
 			"name": "Charles Theodore, Elector of Bavaria",
 			"wiki": "Charles_Theodore,_Elector_of_Bavaria",
 			"importance": 41,
+			"born": "1724-12-11",
+			"died": "1799-02-16",
 			"office": "Q22722",
 			"from": "1742-12-31",
 			"to": "1777"
@@ -249,6 +297,8 @@
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
 			"importance": 108,
+			"born": "1738-06-04",
+			"died": "1820-01-29",
 			"office": "Q22722",
 			"from": "1760-10-25",
 			"to": "1806-08-06"
@@ -258,6 +308,8 @@
 			"name": "Friedrich Christian I, Elector of Saxony",
 			"wiki": "Frederick_Christian,_Elector_of_Saxony",
 			"importance": 35,
+			"born": "1722-09-05",
+			"died": "1763-12-17",
 			"office": "Q22722",
 			"from": "1763",
 			"to": "1763"
@@ -267,6 +319,8 @@
 			"name": "Charles Theodore, Elector of Bavaria",
 			"wiki": "Charles_Theodore,_Elector_of_Bavaria",
 			"importance": 41,
+			"born": "1724-12-11",
+			"died": "1799-02-16",
 			"office": "Q22722",
 			"from": "1777-12-30",
 			"to": "1799"
@@ -276,6 +330,8 @@
 			"name": "Maximilian I Joseph of Bavaria",
 			"wiki": "Maximilian_I_Joseph_of_Bavaria",
 			"importance": 53,
+			"born": "1756-05-27",
+			"died": "1825-10-13",
 			"office": "Q22722",
 			"from": "1799",
 			"to": "1806"
@@ -285,6 +341,8 @@
 			"name": "Maximilian I Joseph of Bavaria",
 			"wiki": "Maximilian_I_Joseph_of_Bavaria",
 			"importance": 53,
+			"born": "1756-05-27",
+			"died": "1825-10-13",
 			"office": "Q22722",
 			"from": "1799",
 			"to": "1806"
@@ -294,6 +352,8 @@
 			"name": "Adolf III of the Marck",
 			"wiki": "Adolf_III_of_Mark",
 			"importance": 19,
+			"born": "1334",
+			"died": "1394-09-15",
 			"office": "Q22722"
 		},
 		{
@@ -301,6 +361,8 @@
 			"name": "Adolphus XIII of Holstein",
 			"wiki": "Adolf_III_of_Schauenburg",
 			"importance": 7,
+			"born": "1511-01-29",
+			"died": "1556-09-30",
 			"office": "Q22722"
 		},
 		{
@@ -308,6 +370,8 @@
 			"name": "Albert I, Duke of Saxony",
 			"wiki": "Albert_I,_Duke_of_Saxony",
 			"importance": 24,
+			"born": "1175",
+			"died": "1260-10-07",
 			"office": "Q22722"
 		},
 		{
@@ -315,12 +379,16 @@
 			"name": "Albrecht III Achilles, Elector of Brandenburg",
 			"wiki": "Albrecht_III_Achilles",
 			"importance": 26,
+			"born": "1414-11-18",
+			"died": "1486-03-20",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q449750",
 			"name": "Alwig von Sulz",
 			"importance": 2,
+			"born": "1586-12-12",
+			"died": "1632-03-09",
 			"office": "Q841633"
 		},
 		{
@@ -328,6 +396,8 @@
 			"name": "Anselm Franz von Ingelheim",
 			"wiki": "Anselm_Franz_von_Ingelheim_(archbishop_of_Mainz)",
 			"importance": 10,
+			"born": "1634-09-16",
+			"died": "1695-03-30",
 			"office": "Q22722"
 		},
 		{
@@ -335,6 +405,8 @@
 			"name": "Anton of Schauenburg",
 			"wiki": "Anton_of_Schauenburg",
 			"importance": 11,
+			"born": "1600~c",
+			"died": "1558-06-28",
 			"office": "Q22722"
 		},
 		{
@@ -342,6 +414,8 @@
 			"name": "Archduke Maximilian Francis of Austria",
 			"wiki": "Archduke_Maximilian_Francis_of_Austria",
 			"importance": 33,
+			"born": "1756-12-08",
+			"died": "1801-07-27",
 			"office": "Q22722"
 		},
 		{
@@ -349,6 +423,8 @@
 			"name": "Baldwin of Luxembourg",
 			"wiki": "Baldwin_of_Luxembourg",
 			"importance": 18,
+			"born": "1285",
+			"died": "1354-01-29",
 			"office": "Q22722"
 		},
 		{
@@ -356,6 +432,8 @@
 			"name": "Bohemond I",
 			"wiki": "Bohemond_I_(archbishop_of_Trier)",
 			"importance": 5,
+			"born": "1300~c",
+			"died": "1299-12-16",
 			"office": "Q22722"
 		},
 		{
@@ -363,6 +441,8 @@
 			"name": "Charles Frederick, Grand Duke of Baden",
 			"wiki": "Charles_Frederick,_Grand_Duke_of_Baden",
 			"importance": 34,
+			"born": "1728-11-22",
+			"died": "1811-06-10",
 			"office": "Q22722"
 		},
 		{
@@ -370,6 +450,8 @@
 			"name": "Charles II, Elector Palatine",
 			"wiki": "Charles_II,_Elector_Palatine",
 			"importance": 27,
+			"born": "1651-03-31",
+			"died": "1685-05-26",
 			"office": "Q22722"
 		},
 		{
@@ -377,6 +459,8 @@
 			"name": "Charles III Philip, Elector Palatine",
 			"wiki": "Charles_III_Philip",
 			"importance": 27,
+			"born": "1661-11-04",
+			"died": "1742-12-31",
 			"office": "Q22722"
 		},
 		{
@@ -384,6 +468,8 @@
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
 			"importance": 83,
+			"born": "1316-05-14",
+			"died": "1378-11-29",
 			"office": "Q22722"
 		},
 		{
@@ -391,6 +477,8 @@
 			"name": "Charles Joseph of Lorraine",
 			"wiki": "Charles_Joseph_of_Lorraine",
 			"importance": 14,
+			"born": "1680-11-24",
+			"died": "1715-12-04",
 			"office": "Q22722"
 		},
 		{
@@ -398,6 +486,8 @@
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
 			"importance": 80,
+			"born": "1685-10-01",
+			"died": "1740-10-20",
 			"office": "Q22722"
 		},
 		{
@@ -405,6 +495,8 @@
 			"name": "Christian I, Elector of Saxony",
 			"wiki": "Christian_I_of_Saxony",
 			"importance": 25,
+			"born": "1560-11-08",
+			"died": "1591-09-25",
 			"office": "Q22722"
 		},
 		{
@@ -412,6 +504,8 @@
 			"name": "Christian II of Saxony",
 			"wiki": "Christian_II_of_Saxony",
 			"importance": 22,
+			"born": "1583-09-23",
+			"died": "1611-06-23",
 			"office": "Q22722"
 		},
 		{
@@ -419,6 +513,8 @@
 			"name": "Christian II. von Bolanden",
 			"wiki": "Christian_II_(archbishop_of_Mainz)",
 			"importance": 2,
+			"born": "1179",
+			"died": "1253-11-28",
 			"office": "Q22722"
 		},
 		{
@@ -426,6 +522,8 @@
 			"name": "Christian, Landgrave of Hesse-Wanfried-Rheinfels",
 			"wiki": "Christian,_Landgrave_of_Hesse-Wanfried-Rheinfels",
 			"importance": 9,
+			"born": "1689-07-17",
+			"died": "1755-10-21",
 			"office": "Q841633"
 		},
 		{
@@ -433,12 +531,16 @@
 			"name": "Clemens Wenceslaus of Saxony",
 			"wiki": "Clemens_Wenceslaus_of_Saxony",
 			"importance": 14,
+			"born": "1739-09-28",
+			"died": "1812-07-27",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q1723786",
 			"name": "Conrad II of Weinsberg",
 			"importance": 3,
+			"born": "1340~d",
+			"died": "1396-10-27",
 			"office": "Q22722"
 		},
 		{
@@ -446,6 +548,8 @@
 			"name": "Count Palatine Francis Louis of Neuburg",
 			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
 			"importance": 17,
+			"born": "1664-07-24",
+			"died": "1732-04-06",
 			"office": "Q22722"
 		},
 		{
@@ -453,6 +557,8 @@
 			"name": "Damian Hartard von der Leyen-Hohengeroldseck",
 			"wiki": "Damian_Hartard_von_der_Leyen-Hohengeroldseck",
 			"importance": 6,
+			"born": "1624-03-12",
+			"died": "1678-12-06",
 			"office": "Q22722"
 		},
 		{
@@ -460,6 +566,8 @@
 			"name": "Daniel Brendel von Homburg",
 			"wiki": "Daniel_Brendel_von_Homburg",
 			"importance": 8,
+			"born": "1522",
+			"died": "1582-04-01",
 			"office": "Q22722"
 		},
 		{
@@ -467,6 +575,8 @@
 			"name": "Diether von Isenburg",
 			"wiki": "Diether_von_Isenburg",
 			"importance": 11,
+			"born": "1412",
+			"died": "1482",
 			"office": "Q22722"
 		},
 		{
@@ -474,6 +584,8 @@
 			"name": "Emmerich Joseph von Breidbach zu Bürresheim",
 			"wiki": "Emmerich_Joseph_von_Breidbach_zu_Bürresheim",
 			"importance": 6,
+			"born": "1707-11-12",
+			"died": "1774-06-11",
 			"office": "Q22722"
 		},
 		{
@@ -481,6 +593,8 @@
 			"name": "Emperor Rudolf II",
 			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1552-07-28",
+			"died": "1612-01-20",
 			"office": "Q22722"
 		},
 		{
@@ -488,6 +602,8 @@
 			"name": "Engelbert III of the Marck, Archbishop of Cologne",
 			"wiki": "Engelbert_III_(archbishop_of_Cologne)",
 			"importance": 12,
+			"born": "1304",
+			"died": "1368-09-02",
 			"office": "Q22722"
 		},
 		{
@@ -495,6 +611,8 @@
 			"name": "Ernest of Bavaria",
 			"wiki": "Ernest_of_Bavaria",
 			"importance": 21,
+			"born": "1554-12-27",
+			"died": "1612-02-17",
 			"office": "Q22722"
 		},
 		{
@@ -502,6 +620,8 @@
 			"name": "Ferdinand I, Holy Roman Emperor",
 			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
 			"importance": 78,
+			"born": "1503-03-20",
+			"died": "1564-07-25",
 			"office": "Q22722"
 		},
 		{
@@ -509,6 +629,8 @@
 			"name": "Ferdinand II, Holy Roman Emperor",
 			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1578-07-09",
+			"died": "1637-02-15",
 			"office": "Q22722"
 		},
 		{
@@ -516,6 +638,8 @@
 			"name": "Ferdinand III, Grand Duke of Tuscany",
 			"wiki": "Ferdinand_III_of_Tuscany",
 			"importance": 38,
+			"born": "1769-05-06",
+			"died": "1824-06-18",
 			"office": "Q22722"
 		},
 		{
@@ -523,6 +647,8 @@
 			"name": "Ferdinand III, Holy Roman Emperor",
 			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1608-07-13",
+			"died": "1657-04-02",
 			"office": "Q22722"
 		},
 		{
@@ -530,6 +656,8 @@
 			"name": "Ferdinand IV, King of the Romans",
 			"wiki": "Ferdinand_IV,_King_of_the_Romans",
 			"importance": 46,
+			"born": "1633-09-08",
+			"died": "1654-07-09",
 			"office": "Q22722"
 		},
 		{
@@ -537,6 +665,8 @@
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
 			"importance": 90,
+			"born": "1768-02-12",
+			"died": "1835-03-02",
 			"office": "Q22722"
 		},
 		{
@@ -544,6 +674,8 @@
 			"name": "Franz Georg von Schönborn",
 			"wiki": "Franz_Georg_von_Schönborn",
 			"importance": 10,
+			"born": "1682-06-15",
+			"died": "1756-01-18",
 			"office": "Q22722"
 		},
 		{
@@ -551,6 +683,8 @@
 			"name": "Frederick I",
 			"wiki": "Frederick_I,_Elector_Palatine",
 			"importance": 26,
+			"born": "1425-08-01",
+			"died": "1476-12-12",
 			"office": "Q22722"
 		},
 		{
@@ -558,6 +692,8 @@
 			"name": "Frederick I of Württemberg",
 			"wiki": "Frederick_I_of_Württemberg",
 			"importance": 39,
+			"born": "1754-11-06",
+			"died": "1816-10-30",
 			"office": "Q22722"
 		},
 		{
@@ -565,6 +701,8 @@
 			"name": "Frederick I, Elector of Brandenburg",
 			"wiki": "Frederick_I_of_Brandenburg",
 			"importance": 32,
+			"born": "1371-09-29",
+			"died": "1440-09-29",
 			"office": "Q22722"
 		},
 		{
@@ -572,6 +710,8 @@
 			"name": "Frederick II of Prussia",
 			"wiki": "Frederick_the_Great",
 			"importance": 124,
+			"born": "1712-01-24",
+			"died": "1786-08-17",
 			"office": "Q22722"
 		},
 		{
@@ -579,6 +719,8 @@
 			"name": "Frederick II, Elector of Brandenburg",
 			"wiki": "Frederick_II_of_Brandenburg",
 			"importance": 26,
+			"born": "1413-11-28",
+			"died": "1471-02-19",
 			"office": "Q22722"
 		},
 		{
@@ -586,6 +728,8 @@
 			"name": "Frederick II, Elector Palatine",
 			"wiki": "Frederick_II,_Elector_Palatine",
 			"importance": 25,
+			"born": "1482-12-18",
+			"died": "1556-03-07",
 			"office": "Q22722"
 		},
 		{
@@ -593,6 +737,8 @@
 			"name": "Frederick III of the Palatinate",
 			"wiki": "Frederick_III,_Elector_Palatine",
 			"importance": 26,
+			"born": "1515-02-24",
+			"died": "1576-11-05",
 			"office": "Q22722"
 		},
 		{
@@ -600,6 +746,8 @@
 			"name": "Frederick IV of Wied",
 			"wiki": "Friedrich_IV_of_Wied",
 			"importance": 7,
+			"born": "1518",
+			"died": "1569-01-02",
 			"office": "Q22722"
 		},
 		{
@@ -607,6 +755,8 @@
 			"name": "Frederick VI, Landgrave of Hesse-Homburg",
 			"wiki": "Frederick_VI_of_Hesse-Homburg",
 			"importance": 20,
+			"born": "1769-07-30",
+			"died": "1829-04-02",
 			"office": "Q841633"
 		},
 		{
@@ -614,6 +764,8 @@
 			"name": "Frederick William III of Prussia",
 			"wiki": "Frederick_William_III",
 			"importance": 61,
+			"born": "1770-08-03",
+			"died": "1840-06-07",
 			"office": "Q22722"
 		},
 		{
@@ -621,6 +773,8 @@
 			"name": "Frederick William, Elector of Hesse",
 			"wiki": "Frederick_William,_Elector_of_Hesse",
 			"importance": 25,
+			"born": "1802-08-20",
+			"died": "1875-01-06",
 			"office": "Q22722"
 		},
 		{
@@ -628,6 +782,8 @@
 			"name": "Friedrich Karl Joseph von Erthal",
 			"wiki": "Friedrich_Karl_Joseph_von_Erthal",
 			"importance": 9,
+			"born": "1719-01-03",
+			"died": "1802-07-25",
 			"office": "Q22722"
 		},
 		{
@@ -635,6 +791,8 @@
 			"name": "Friedrich Wilhelm I of Prussia",
 			"wiki": "Frederick_William_I_of_Prussia",
 			"importance": 61,
+			"born": "1688-08-14",
+			"died": "1740-05-31",
 			"office": "Q22722"
 		},
 		{
@@ -642,6 +800,8 @@
 			"name": "Friedrich Wilhelm II of Prussia",
 			"wiki": "Frederick_William_II_of_Prussia",
 			"importance": 55,
+			"born": "1744-09-25",
+			"died": "1797-11-16",
 			"office": "Q22722"
 		},
 		{
@@ -649,6 +809,8 @@
 			"name": "Gebhard I von Mansfeld-Vorderort",
 			"wiki": "Gebhard_I_von_Mansfeld-Vorderort",
 			"importance": 9,
+			"born": "1524",
+			"died": "1562-11-12",
 			"office": "Q22722"
 		},
 		{
@@ -656,6 +818,8 @@
 			"name": "Gebhard Truchsess of Waldburg",
 			"wiki": "Gebhard_Truchsess_von_Waldburg",
 			"importance": 17,
+			"born": "1547-11-10",
+			"died": "1601-05-21",
 			"office": "Q22722"
 		},
 		{
@@ -663,6 +827,8 @@
 			"name": "Georg Friedrich von Greiffenklau",
 			"wiki": "Georg_Friedrich_von_Greiffenklau",
 			"importance": 7,
+			"born": "1573-09-18",
+			"died": "1629-07-06",
 			"office": "Q22722"
 		},
 		{
@@ -670,6 +836,8 @@
 			"name": "George of Poděbrady",
 			"wiki": "George_of_Poděbrady",
 			"importance": 40,
+			"born": "1420-04-23",
+			"died": "1471-03-22",
 			"office": "Q22722"
 		},
 		{
@@ -677,12 +845,16 @@
 			"name": "George William, Elector of Brandenburg",
 			"wiki": "George_William,_Elector_of_Brandenburg",
 			"importance": 34,
+			"born": "1595-11-13",
+			"died": "1640-12-01",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q1511833",
 			"name": "Gerhard II. von Eppstein",
 			"importance": 4,
+			"born": "1230",
+			"died": "1305-03-05",
 			"office": "Q22722"
 		},
 		{
@@ -690,6 +862,8 @@
 			"name": "Henry III of Virneburg",
 			"wiki": "Heinrich_von_Virneburg",
 			"importance": 7,
+			"born": "1295",
+			"died": "1353-12-29",
 			"office": "Q22722"
 		},
 		{
@@ -697,6 +871,8 @@
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
 			"importance": 34,
+			"born": "1265",
+			"died": "1335-04-02",
 			"office": "Q22722"
 		},
 		{
@@ -704,12 +880,16 @@
 			"name": "Hermann IV of Hesse",
 			"wiki": "Hermann_IV_of_Hesse",
 			"importance": 12,
+			"born": "1442",
+			"died": "1508-10-29",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q101682",
 			"name": "Jakob I. von Sierck",
 			"importance": 3,
+			"born": "1398",
+			"died": "1456-06-06",
 			"office": "Q22722"
 		},
 		{
@@ -717,6 +897,8 @@
 			"name": "Jakob II of Baden",
 			"wiki": "Jakob_II_von_Baden",
 			"importance": 13,
+			"born": "1471-06-15",
+			"died": "1511-05-07",
 			"office": "Q22722"
 		},
 		{
@@ -724,6 +906,8 @@
 			"name": "Jakob von Eltz-Rübenach",
 			"wiki": "Jakob_von_Eltz-Rübenach",
 			"importance": 4,
+			"born": "1510",
+			"died": "1581-06-14",
 			"office": "Q22722"
 		},
 		{
@@ -731,6 +915,8 @@
 			"name": "Jan I van Trier",
 			"wiki": "John_I_(archbishop_of_Trier)",
 			"importance": 5,
+			"born": "1140",
+			"died": "1212-07-22",
 			"office": "Q22722"
 		},
 		{
@@ -738,6 +924,8 @@
 			"name": "Joachim Frederick, Elector of Brandenburg",
 			"wiki": "Joachim_Frederick,_Elector_of_Brandenburg",
 			"importance": 30,
+			"born": "1546-01-27",
+			"died": "1608-07-28",
 			"office": "Q22722"
 		},
 		{
@@ -745,6 +933,8 @@
 			"name": "Joachim I Nestor, Elector of Brandenburg",
 			"wiki": "Joachim_I_Nestor_of_Brandenburg",
 			"importance": 26,
+			"born": "1484-03-04",
+			"died": "1535-07-11",
 			"office": "Q22722"
 		},
 		{
@@ -752,6 +942,8 @@
 			"name": "Joachim II Hector, Elector of Brandenburg",
 			"wiki": "Joachim_II_Hector",
 			"importance": 29,
+			"born": "1505-01-23",
+			"died": "1571-01-13",
 			"office": "Q22722"
 		},
 		{
@@ -759,6 +951,8 @@
 			"name": "Johann Adam von Bicken",
 			"wiki": "Johann_Adam_von_Bicken",
 			"importance": 5,
+			"born": "1564-06-06",
+			"died": "1604-01-10",
 			"office": "Q22722"
 		},
 		{
@@ -766,6 +960,8 @@
 			"name": "Johann Friedrich Karl von Ostein",
 			"wiki": "Johann_Friedrich_Karl_von_Ostein",
 			"importance": 9,
+			"born": "1689-07-06",
+			"died": "1763-06-04",
 			"office": "Q22722"
 		},
 		{
@@ -773,12 +969,16 @@
 			"name": "Johann Georg I, Elector of Saxony",
 			"wiki": "John_George_I_of_Saxony",
 			"importance": 38,
+			"born": "1585-03-05",
+			"died": "1656-10-08",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q1458520",
 			"name": "Johann Ludwig II. von Sulz",
 			"importance": 2,
+			"born": "1626-10-23",
+			"died": "1687-08-21",
 			"office": "Q841633"
 		},
 		{
@@ -786,6 +986,8 @@
 			"name": "Johann Ludwig von Hagen",
 			"wiki": "Johann_Ludwig_von_Hagen",
 			"importance": 6,
+			"born": "1492",
+			"died": "1547-04-02",
 			"office": "Q22722"
 		},
 		{
@@ -793,6 +995,8 @@
 			"name": "Johann Philipp von Schönborn",
 			"wiki": "Johann_Philipp_von_Schönborn",
 			"importance": 14,
+			"born": "1605-08-06",
+			"died": "1673-02-12",
 			"office": "Q22722"
 		},
 		{
@@ -800,6 +1004,8 @@
 			"name": "Johann Philipp von Walderdorf",
 			"wiki": "Johann_IX_Philipp_von_Walderdorff",
 			"importance": 6,
+			"born": "1701-05-24",
+			"died": "1768-01-12",
 			"office": "Q22722"
 		},
 		{
@@ -807,6 +1013,8 @@
 			"name": "Johann Schweikhard von Kronberg",
 			"wiki": "Johann_Schweikhard_von_Kronberg",
 			"importance": 8,
+			"born": "1553-07-25",
+			"died": "1626-09-17",
 			"office": "Q22722"
 		},
 		{
@@ -814,6 +1022,8 @@
 			"name": "Johann von der Leyen",
 			"wiki": "Johann_von_der_Leyen",
 			"importance": 4,
+			"born": "1510",
+			"died": "1567",
 			"office": "Q22722"
 		},
 		{
@@ -821,6 +1031,8 @@
 			"name": "Johann von Metzenhausen",
 			"wiki": "Johann_von_Metzenhausen",
 			"importance": 4,
+			"born": "1492",
+			"died": "1540-08-01",
 			"office": "Q22722"
 		},
 		{
@@ -828,6 +1040,8 @@
 			"name": "Johann Wilhelm, Elector Palatine",
 			"wiki": "Johann_Wilhelm,_Elector_Palatine",
 			"importance": 30,
+			"born": "1658-04-19",
+			"died": "1716-06-08",
 			"office": "Q22722"
 		},
 		{
@@ -835,6 +1049,8 @@
 			"name": "John Cicero, Elector of Brandenburg",
 			"wiki": "John_Cicero,_Elector_of_Brandenburg",
 			"importance": 25,
+			"born": "1455-08-02",
+			"died": "1499-01-09",
 			"office": "Q22722"
 		},
 		{
@@ -842,6 +1058,8 @@
 			"name": "John George II, Elector of Saxony",
 			"wiki": "John_George_II_of_Saxony",
 			"importance": 28,
+			"born": "1613-05-31",
+			"died": "1680-08-22",
 			"office": "Q22722"
 		},
 		{
@@ -849,6 +1067,8 @@
 			"name": "John George III of Saxony",
 			"wiki": "John_George_III_of_Saxony",
 			"importance": 34,
+			"born": "1647-06-20",
+			"died": "1691-09-12",
 			"office": "Q22722"
 		},
 		{
@@ -856,6 +1076,8 @@
 			"name": "John George IV, Elector of Saxony",
 			"wiki": "John_George_IV",
 			"importance": 25,
+			"born": "1668-10-18",
+			"died": "1694-04-27",
 			"office": "Q22722"
 		},
 		{
@@ -863,6 +1085,8 @@
 			"name": "John George, Elector of Brandenburg",
 			"wiki": "John_George,_Elector_of_Brandenburg",
 			"importance": 27,
+			"born": "1525-09-21",
+			"died": "1598-01-18",
 			"office": "Q22722"
 		},
 		{
@@ -870,6 +1094,8 @@
 			"name": "John Hugh of Orsbeck",
 			"wiki": "Johann_Hugo_von_Orsbeck",
 			"importance": 6,
+			"born": "1634-01-13",
+			"died": "1711-01-06",
 			"office": "Q22722"
 		},
 		{
@@ -877,6 +1103,8 @@
 			"name": "John II of Baden",
 			"wiki": "John_II_of_Baden",
 			"importance": 9,
+			"born": "1434",
+			"died": "1503-02-19",
 			"office": "Q22722"
 		},
 		{
@@ -884,6 +1112,8 @@
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
 			"importance": 52,
+			"born": "1296-08-17",
+			"died": "1346-09-03",
 			"office": "Q22722"
 		},
 		{
@@ -891,6 +1121,8 @@
 			"name": "John of Isenburg-Grenzau",
 			"wiki": "John_of_Isenburg-Grenzau",
 			"importance": 5,
+			"born": "1507",
+			"died": "1556-02-28",
 			"office": "Q22722"
 		},
 		{
@@ -898,6 +1130,8 @@
 			"name": "John Sigismund, Elector of Brandenburg",
 			"wiki": "John_Sigismund,_Elector_of_Brandenburg",
 			"importance": 34,
+			"born": "1572-11-08",
+			"died": "1619-12-23",
 			"office": "Q22722"
 		},
 		{
@@ -905,6 +1139,8 @@
 			"name": "John VII of Schönenberg",
 			"wiki": "Johann_von_Schönenberg",
 			"importance": 5,
+			"born": "1525",
+			"died": "1599-05-01",
 			"office": "Q22722"
 		},
 		{
@@ -912,6 +1148,8 @@
 			"name": "Joseph Clemens of Bavaria",
 			"wiki": "Joseph_Clemens_of_Bavaria",
 			"importance": 20,
+			"born": "1671-12-05",
+			"died": "1723-11-12",
 			"office": "Q22722"
 		},
 		{
@@ -919,6 +1157,8 @@
 			"name": "Joseph I, Holy Roman Emperor",
 			"wiki": "Joseph_I,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1678-07-26",
+			"died": "1711-04-17",
 			"office": "Q22722"
 		},
 		{
@@ -926,6 +1166,8 @@
 			"name": "Joseph II, Holy Roman Emperor",
 			"wiki": "Joseph_II",
 			"importance": 83,
+			"born": "1741-03-13",
+			"died": "1790-02-20",
 			"office": "Q22722"
 		},
 		{
@@ -933,6 +1175,8 @@
 			"name": "Karl Kaspar von der Leyen",
 			"wiki": "Karl_Kaspar_von_der_Leyen",
 			"importance": 7,
+			"born": "1618-12-18",
+			"died": "1676-06-01",
 			"office": "Q22722"
 		},
 		{
@@ -940,6 +1184,8 @@
 			"name": "Karl Theodor von Dalberg",
 			"wiki": "Karl_Theodor_Anton_Maria_von_Dalberg",
 			"importance": 30,
+			"born": "1744-02-08",
+			"died": "1817-02-10",
 			"office": "Q22722"
 		},
 		{
@@ -947,6 +1193,8 @@
 			"name": "Kuno II of Falkenstein",
 			"wiki": "Kuno_II_von_Falkenstein",
 			"importance": 10,
+			"born": "1320",
+			"died": "1388-05-29",
 			"office": "Q22722"
 		},
 		{
@@ -954,6 +1202,8 @@
 			"name": "Ladislaus the Posthumous",
 			"wiki": "Ladislaus_the_Posthumous",
 			"importance": 45,
+			"born": "1440-02-22",
+			"died": "1457-11-23",
 			"office": "Q22722"
 		},
 		{
@@ -961,6 +1211,8 @@
 			"name": "Leopold I, Holy Roman Emperor",
 			"wiki": "Leopold_I,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1640-06-09",
+			"died": "1705-05-05",
 			"office": "Q22722"
 		},
 		{
@@ -968,6 +1220,8 @@
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1747-05-05",
+			"died": "1792-03-01",
 			"office": "Q22722"
 		},
 		{
@@ -975,6 +1229,8 @@
 			"name": "Lothair Francis of Schönborn",
 			"wiki": "Lothar_Franz_von_Schönborn",
 			"importance": 14,
+			"born": "1655-10-04",
+			"died": "1729-01-30",
 			"office": "Q22722"
 		},
 		{
@@ -982,6 +1238,8 @@
 			"name": "Lothar Friedrich von Metternich-Burscheid",
 			"wiki": "Lothar_Friedrich_von_Metternich-Burscheid",
 			"importance": 8,
+			"born": "1617-09-29",
+			"died": "1675-06-03",
 			"office": "Q22722"
 		},
 		{
@@ -989,6 +1247,8 @@
 			"name": "Lothar von Metternich",
 			"wiki": "Lothar_von_Metternich",
 			"importance": 9,
+			"born": "1551-09-10",
+			"died": "1623-09-17",
 			"office": "Q22722"
 		},
 		{
@@ -996,6 +1256,8 @@
 			"name": "Louis II of Hungary",
 			"wiki": "Louis_II_of_Hungary",
 			"importance": 52,
+			"born": "1506-07-11",
+			"died": "1526-08-29",
 			"office": "Q22722"
 		},
 		{
@@ -1003,6 +1265,8 @@
 			"name": "Louis II, Elector of Brandenburg",
 			"wiki": "Louis_II_of_Brandenburg",
 			"importance": 23,
+			"born": "1328-05-15",
+			"died": "1365-05-25",
 			"office": "Q22722"
 		},
 		{
@@ -1010,6 +1274,8 @@
 			"name": "Louis III, Elector Palatine",
 			"wiki": "Louis_III,_Elector_Palatine",
 			"importance": 25,
+			"born": "1378-01-31",
+			"died": "1437-01-08",
 			"office": "Q22722"
 		},
 		{
@@ -1017,6 +1283,8 @@
 			"name": "Louis IV, Elector Palatine",
 			"wiki": "Louis_IV,_Elector_Palatine",
 			"importance": 22,
+			"born": "1424-01-10",
+			"died": "1449-08-22",
 			"office": "Q22722"
 		},
 		{
@@ -1024,6 +1292,8 @@
 			"name": "Louis V, Elector Palatine",
 			"wiki": "Louis_V,_Elector_Palatine",
 			"importance": 21,
+			"born": "1478-07-02",
+			"died": "1544-03-16",
 			"office": "Q22722"
 		},
 		{
@@ -1031,6 +1301,8 @@
 			"name": "Louis VI of the Palatinate",
 			"wiki": "Louis_VI,_Elector_Palatine",
 			"importance": 26,
+			"born": "1539-07-14",
+			"died": "1583-10-22",
 			"office": "Q22722"
 		},
 		{
@@ -1038,6 +1310,8 @@
 			"name": "Maria Antonia of Austria",
 			"wiki": "Maria_Antonia_of_Austria",
 			"importance": 33,
+			"born": "1669-01-18",
+			"died": "1692-12-24",
 			"office": "Q22722"
 		},
 		{
@@ -1045,6 +1319,8 @@
 			"name": "Maria Theresa of Austria",
 			"wiki": "Maria_Theresa",
 			"importance": 107,
+			"born": "1717-05-13",
+			"died": "1780-11-29",
 			"office": "Q22722"
 		},
 		{
@@ -1052,6 +1328,8 @@
 			"name": "Matthias von Buchegg",
 			"wiki": "Matthias_von_Buchegg",
 			"importance": 3,
+			"born": "1300~c",
+			"died": "1328-09-18",
 			"office": "Q22722"
 		},
 		{
@@ -1059,6 +1337,8 @@
 			"name": "Matthias, Holy Roman Emperor",
 			"wiki": "Matthias,_Holy_Roman_Emperor",
 			"importance": 60,
+			"born": "1557-03-06",
+			"died": "1619-03-20",
 			"office": "Q22722"
 		},
 		{
@@ -1066,6 +1346,8 @@
 			"name": "Maximilian Frederick of  Königsegg-Rothenfels",
 			"wiki": "Maximilian_Friedrich_von_Königsegg-Rothenfels",
 			"importance": 11,
+			"born": "1708-05-13",
+			"died": "1784-04-15",
 			"office": "Q22722"
 		},
 		{
@@ -1073,6 +1355,8 @@
 			"name": "Maximilian Henry of Bavaria",
 			"wiki": "Maximilian_Henry_of_Bavaria",
 			"importance": 21,
+			"born": "1621-10-08",
+			"died": "1688-06-03",
 			"office": "Q22722"
 		},
 		{
@@ -1080,6 +1364,8 @@
 			"name": "Maximilian II Emanuel, Elector of Bavaria",
 			"wiki": "Maximilian_II_Emanuel",
 			"importance": 45,
+			"born": "1662-07-11",
+			"died": "1726-02-26",
 			"office": "Q22722"
 		},
 		{
@@ -1087,6 +1373,8 @@
 			"name": "Maximilian II, Holy Roman Emperor",
 			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "1527-08-10",
+			"died": "1576-10-12",
 			"office": "Q22722"
 		},
 		{
@@ -1094,6 +1382,8 @@
 			"name": "Maximilian III Joseph, Elector of Bavaria",
 			"wiki": "Maximilian_III_Joseph",
 			"importance": 38,
+			"born": "1727-03-28",
+			"died": "1777-12-30",
 			"office": "Q22722"
 		},
 		{
@@ -1101,6 +1391,8 @@
 			"name": "Maximilian Philipp Hieronymus, Duke of Bavaria-Leuchtenberg",
 			"wiki": "Maximilian_Philipp_Hieronymus,_Duke_of_Bavaria-Leuchtenberg",
 			"importance": 10,
+			"born": "1638-09-30",
+			"died": "1705-03-20",
 			"office": "Q841633"
 		},
 		{
@@ -1108,12 +1400,16 @@
 			"name": "Otto Henry, Elector Palatine",
 			"wiki": "Otto_Henry,_Elector_Palatine",
 			"importance": 23,
+			"born": "1502-04-20",
+			"died": "1559-02-12",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q2041339",
 			"name": "Otto von Ziegenhain",
 			"importance": 4,
+			"born": "1380",
+			"died": "1430-11-22",
 			"office": "Q22722"
 		},
 		{
@@ -1121,6 +1417,8 @@
 			"name": "Ottokar II of Bohemia",
 			"wiki": "Ottokar_II_of_Bohemia",
 			"importance": 49,
+			"born": "1233",
+			"died": "1278-09-02",
 			"office": "Q22722"
 		},
 		{
@@ -1128,6 +1426,8 @@
 			"name": "Philip II of Daun-Oberstein",
 			"wiki": "Philip_II_of_Daun-Oberstein",
 			"importance": 6,
+			"born": "1463",
+			"died": "1515-08-13",
 			"office": "Q22722"
 		},
 		{
@@ -1135,6 +1435,8 @@
 			"name": "Philip William, Elector Palatine",
 			"wiki": "Philip_William,_Elector_Palatine",
 			"importance": 32,
+			"born": "1615-11-24",
+			"died": "1690-09-02",
 			"office": "Q22722"
 		},
 		{
@@ -1142,6 +1444,8 @@
 			"name": "Philip, Elector Palatine",
 			"wiki": "Philip,_Elector_Palatine",
 			"importance": 24,
+			"born": "1448-07-14",
+			"died": "1508-03-09",
 			"office": "Q22722"
 		},
 		{
@@ -1149,6 +1453,8 @@
 			"name": "Philip, Landgrave of Hesse-Homburg",
 			"wiki": "Philip,_Landgrave_of_Hesse-Homburg",
 			"importance": 13,
+			"born": "1779-03-11",
+			"died": "1846-12-15",
 			"office": "Q841633"
 		},
 		{
@@ -1156,6 +1462,8 @@
 			"name": "Philipp Christoph von Sötern",
 			"wiki": "Philipp_Christoph_von_Sötern",
 			"importance": 8,
+			"born": "1567-12-21",
+			"died": "1652-02-07",
 			"office": "Q22722"
 		},
 		{
@@ -1163,6 +1471,8 @@
 			"name": "Philipp Karl von Eltz-Kempenich",
 			"wiki": "Philipp_Karl_von_Eltz-Kempenich",
 			"importance": 5,
+			"born": "1665-10-26",
+			"died": "1743-03-21",
 			"office": "Q22722"
 		},
 		{
@@ -1170,6 +1480,8 @@
 			"name": "Prince Christian of Hesse and by Rhine",
 			"wiki": "Prince_Christian_of_Hesse-Darmstadt",
 			"importance": 11,
+			"born": "1763-11-25",
+			"died": "1830-04-17",
 			"office": "Q841633"
 		},
 		{
@@ -1177,11 +1489,14 @@
 			"name": "Prince Franz Ernst of Hesse-Darmstadt",
 			"wiki": "Prince_Francis_Ernest_of_Hesse-Darmstadt",
 			"importance": 8,
+			"born": "1695-01-25",
+			"died": "1716-01-08",
 			"office": "Q841633"
 		},
 		{
 			"wd": "Q141692028",
 			"name": "Q141692028",
+			"born": "1256-03-28",
 			"office": "Q841633"
 		},
 		{
@@ -1189,6 +1504,8 @@
 			"name": "Raban de Helmstatt",
 			"wiki": "Raban_von_Helmstatt",
 			"importance": 5,
+			"born": "1362",
+			"died": "1439-11-13",
 			"office": "Q22722"
 		},
 		{
@@ -1196,6 +1513,8 @@
 			"name": "Richard von Greiffenklau zu Vollrads",
 			"wiki": "Richard_von_Greiffenklau_zu_Vollrads",
 			"importance": 9,
+			"born": "1467",
+			"died": "1531-03-23",
 			"office": "Q22722"
 		},
 		{
@@ -1203,6 +1522,8 @@
 			"name": "Rudolf I of Bohemia",
 			"wiki": "Rudolf_I_of_Bohemia",
 			"importance": 37,
+			"born": "1281",
+			"died": "1307-07-11",
 			"office": "Q22722"
 		},
 		{
@@ -1210,6 +1531,8 @@
 			"name": "Rudolf II, Count Palatine of the Rhine",
 			"wiki": "Rudolf_II,_Count_Palatine_of_the_Rhine",
 			"importance": 17,
+			"born": "1306-08-08",
+			"died": "1353-10-04",
 			"office": "Q22722"
 		},
 		{
@@ -1217,6 +1540,8 @@
 			"name": "Rupert",
 			"wiki": "Rupert,_King_of_the_Romans",
 			"importance": 41,
+			"born": "1352-05-13",
+			"died": "1410-05-18",
 			"office": "Q22722"
 		},
 		{
@@ -1224,6 +1549,8 @@
 			"name": "Rupert I, Elector Palatine",
 			"wiki": "Rupert_I,_Elector_Palatine",
 			"importance": 22,
+			"born": "1309-06-09",
+			"died": "1390-02-16",
 			"office": "Q22722"
 		},
 		{
@@ -1231,6 +1558,8 @@
 			"name": "Rupert II, Elector Palatine",
 			"wiki": "Rupert_II,_Elector_Palatine",
 			"importance": 23,
+			"born": "1325-05-12",
+			"died": "1398-01-06",
 			"office": "Q22722"
 		},
 		{
@@ -1238,6 +1567,8 @@
 			"name": "Ruprecht of the Palatinate",
 			"wiki": "Ruprecht_of_the_Palatinate_(archbishop_of_Cologne)",
 			"importance": 13,
+			"born": "1427-03-08",
+			"died": "1480-08-04",
 			"office": "Q22722"
 		},
 		{
@@ -1245,6 +1576,8 @@
 			"name": "Salentin IX of Isenburg-Grenzau",
 			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
 			"importance": 8,
+			"born": "1532",
+			"died": "1610-03-19",
 			"office": "Q22722"
 		},
 		{
@@ -1252,6 +1585,8 @@
 			"name": "Sebastian von Heusenstamm",
 			"wiki": "Sebastian_von_Heusenstamm",
 			"importance": 6,
+			"born": "1508-03-26",
+			"died": "1555-03-28",
 			"office": "Q22722"
 		},
 		{
@@ -1259,6 +1594,8 @@
 			"name": "Sophie of Brandenburg",
 			"wiki": "Sophie_of_Brandenburg",
 			"importance": 20,
+			"born": "1568-06-16",
+			"died": "1622-12-07",
 			"office": "Q22722"
 		},
 		{
@@ -1266,12 +1603,16 @@
 			"name": "Theoderich von Wied",
 			"wiki": "Theoderich_von_Wied",
 			"importance": 7,
+			"born": "1170",
+			"died": "1242-04-03",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q658788",
 			"name": "Theodoric II of Moers",
 			"importance": 9,
+			"born": "1385",
+			"died": "1463-02-23",
 			"office": "Q22722"
 		},
 		{
@@ -1279,6 +1620,8 @@
 			"name": "Uriel von Gemmingen",
 			"wiki": "Uriel_von_Gemmingen",
 			"importance": 7,
+			"born": "1468-08-05",
+			"died": "1514-02-19",
 			"office": "Q22722"
 		},
 		{
@@ -1286,6 +1629,8 @@
 			"name": "Vladislaus II of Bohemia and Hungary",
 			"wiki": "Vladislaus_II_of_Hungary",
 			"importance": 48,
+			"born": "1456-03-10",
+			"died": "1516-03-23",
 			"office": "Q22722"
 		},
 		{
@@ -1293,6 +1638,8 @@
 			"name": "Wenceslaus II of Bohemia",
 			"wiki": "Wenceslaus_II_of_Bohemia",
 			"importance": 48,
+			"born": "1271-10-04",
+			"died": "1305-06-29",
 			"office": "Q22722"
 		},
 		{
@@ -1300,6 +1647,8 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
+			"born": "1289-10-13",
+			"died": "1306-08-12",
 			"office": "Q22722"
 		},
 		{
@@ -1307,12 +1656,16 @@
 			"name": "Wenceslaus IV of Bohemia",
 			"wiki": "Wenceslaus_IV_of_Bohemia",
 			"importance": 52,
+			"born": "1361-03-06",
+			"died": "1419-08-25",
 			"office": "Q22722"
 		},
 		{
 			"wd": "Q2563012",
 			"name": "Werner von Eppstein",
 			"importance": 3,
+			"born": "1225",
+			"died": "1284-04-09",
 			"office": "Q22722"
 		},
 		{
@@ -1320,6 +1673,8 @@
 			"name": "Werner von Falkenstein",
 			"wiki": "Werner_von_Falkenstein",
 			"importance": 6,
+			"born": "1355",
+			"died": "1418-10-13",
 			"office": "Q22722"
 		},
 		{
@@ -1327,6 +1682,8 @@
 			"name": "Wilhelm von Gennep",
 			"wiki": "Wilhelm_von_Gennep",
 			"importance": 8,
+			"born": "1350~c",
+			"died": "1362-09-23",
 			"office": "Q22722"
 		},
 		{
@@ -1334,6 +1691,8 @@
 			"name": "William I, Elector of Hesse",
 			"wiki": "William_I,_Elector_of_Hesse",
 			"importance": 29,
+			"born": "1743-06-03",
+			"died": "1821-02-27",
 			"office": "Q22722"
 		},
 		{
@@ -1341,6 +1700,8 @@
 			"name": "William II of Hesse-Kassel",
 			"wiki": "William_II,_Elector_of_Hesse",
 			"importance": 25,
+			"born": "1777-07-28",
+			"died": "1847-11-20",
 			"office": "Q22722"
 		},
 		{
@@ -1348,6 +1709,8 @@
 			"name": "William II, Landgrave of Hesse-Wanfried-Rheinfels",
 			"wiki": "William_II_of_Hesse-Wanfried-Rheinfels",
 			"importance": 9,
+			"born": "1671-08-25",
+			"died": "1731-04-01",
 			"office": "Q841633"
 		},
 		{
@@ -1355,6 +1718,8 @@
 			"name": "Wolfgang von Dalberg",
 			"wiki": "Wolfgang_von_Dalberg",
 			"importance": 5,
+			"born": "1537",
+			"died": "1601-04-05",
 			"office": "Q22722"
 		}
 	]

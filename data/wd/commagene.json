@@ -23,6 +23,8 @@
 			"name": "Antiochus I Theos of Commagene",
 			"wiki": "Antiochus_I_of_Commagene",
 			"importance": 29,
+			"born": "-85",
+			"died": "-37",
 			"office": "Q132853115"
 		},
 		{
@@ -30,6 +32,8 @@
 			"name": "Antiochus III of Commagene",
 			"wiki": "Antiochus_III_of_Commagene",
 			"importance": 21,
+			"born": "-100~c",
+			"died": "17",
 			"office": "Q132853115"
 		},
 		{
@@ -37,6 +41,8 @@
 			"name": "Antiochus IV of Commagene",
 			"wiki": "Antiochus_IV_of_Commagene",
 			"importance": 23,
+			"born": "50~c",
+			"died": "100~c",
 			"office": "Q132853115"
 		},
 		{
@@ -44,6 +50,8 @@
 			"name": "Mithridates III of Commagene",
 			"wiki": "Mithridates_III_of_Commagene",
 			"importance": 20,
+			"born": "-100~c",
+			"died": "120",
 			"office": "Q132853115"
 		},
 		{
@@ -51,6 +59,8 @@
 			"name": "Ptolemaeus of Commagene",
 			"wiki": "Ptolemaeus_of_Commagene",
 			"importance": 22,
+			"born": "-250~c",
+			"died": "-129",
 			"office": "Q132853115"
 		},
 		{
@@ -58,6 +68,8 @@
 			"name": "Sames II Theosebes Dikaios",
 			"wiki": "Sames_II_Theosebes_Dikaios",
 			"importance": 21,
+			"born": "-200~c",
+			"died": "-108",
 			"office": "Q132853115"
 		}
 	]

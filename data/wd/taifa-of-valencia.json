@@ -43,6 +43,8 @@
 			"name": "Mujāhid al-‘Āmirī",
 			"wiki": "Mujahid_al-Amiri",
 			"importance": 15,
+			"born": "960",
+			"died": "1040~d",
 			"office": "Q83487309",
 			"from": "1018",
 			"to": "1021"
@@ -61,6 +63,8 @@
 			"name": "Abd-al-Aziz al-Mansur",
 			"wiki": "Abd_al-Aziz_al-Mansur",
 			"importance": 7,
+			"born": "1005",
+			"died": "1061",
 			"office": "Q83487309",
 			"from": "1021",
 			"to": "1061"
@@ -78,6 +82,7 @@
 			"wd": "Q16159772",
 			"name": "Abu-Bakr ibn Abd-al-Aziz",
 			"importance": 3,
+			"died": "1085",
 			"office": "Q83487309",
 			"from": "1075",
 			"to": "1085"
@@ -95,6 +100,8 @@
 			"name": "Yahya II al-Qadir",
 			"wiki": "Yahya_al-Qadir",
 			"importance": 10,
+			"born": "1038",
+			"died": "1092-11-03",
 			"office": "Q83487309",
 			"from": "1086",
 			"to": "1092"
@@ -104,6 +111,7 @@
 			"name": "Ibn Jahaf",
 			"wiki": "Ibn_Jahhaf",
 			"importance": 5,
+			"died": "1095",
 			"office": "Q83487309",
 			"from": "1092",
 			"to": "1094"
@@ -113,6 +121,8 @@
 			"name": "Zayyan ibn Mardanish",
 			"wiki": "Zayyan_ibn_Mardanish",
 			"importance": 8,
+			"born": "1300~c",
+			"died": "1270",
 			"office": "Q83487309",
 			"from": "1229",
 			"to": "1238"

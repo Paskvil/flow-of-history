@@ -46,6 +46,8 @@
 			"name": "Wenceslaus I, Duke of Luxembourg",
 			"wiki": "Wenceslaus_I_of_Luxembourg",
 			"importance": 24,
+			"born": "1337-03-05",
+			"died": "1383-12-16",
 			"office": "Q95976929",
 			"from": "1354",
 			"to": "1383"
@@ -55,6 +57,8 @@
 			"name": "Wenceslaus IV of Bohemia",
 			"wiki": "Wenceslaus_IV_of_Bohemia",
 			"importance": 52,
+			"born": "1361-03-06",
+			"died": "1419-08-25",
 			"office": "Q95976929",
 			"from": "1383",
 			"to": "1388"
@@ -64,6 +68,8 @@
 			"name": "Elisabeth, Duchess of Luxembourg",
 			"wiki": "Elizabeth_of_Görlitz",
 			"importance": 24,
+			"born": "1390",
+			"died": "1451-08-03",
 			"office": "Q95976929",
 			"from": "1411",
 			"to": "1443"
@@ -73,6 +79,8 @@
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1368-02-22",
+			"died": "1437-12-18",
 			"office": "Q95976929",
 			"from": "1419",
 			"to": "1437"
@@ -82,6 +90,8 @@
 			"name": "William II of the Netherlands",
 			"wiki": "William_II_of_the_Netherlands",
 			"importance": 58,
+			"born": "1792-12-06",
+			"died": "1849-03-17",
 			"office": "Q113956811",
 			"from": "1840-10-07",
 			"to": "1849-03-17"
@@ -91,6 +101,8 @@
 			"name": "Adolphe, Grand Duke of Luxembourg",
 			"wiki": "Adolphe,_Grand_Duke_of_Luxembourg",
 			"importance": 42,
+			"born": "1817-07-24",
+			"died": "1905-11-17",
 			"office": "Q113956811",
 			"from": "1890-11-23",
 			"to": "1905-11-17"
@@ -100,6 +112,8 @@
 			"name": "William IV, Grand Duke of Luxembourg",
 			"wiki": "William_IV_of_Luxembourg",
 			"importance": 40,
+			"born": "1852-04-22",
+			"died": "1912-02-25",
 			"office": "Q113956811",
 			"from": "1905-11-17",
 			"to": "1912-02-25"
@@ -109,6 +123,8 @@
 			"name": "Marie-Adélaïde, Grand Duchess of Luxembourg",
 			"wiki": "Marie-Adélaïde,_Grand_Duchess_of_Luxembourg",
 			"importance": 44,
+			"born": "1894-06-14",
+			"died": "1924-01-24",
 			"office": "Q113956811",
 			"from": "1912-02-25",
 			"to": "1919-01-14"
@@ -118,6 +134,8 @@
 			"name": "Charlotte, Grand Duchess of Luxembourg",
 			"wiki": "Charlotte,_Grand_Duchess_of_Luxembourg",
 			"importance": 46,
+			"born": "1896-01-23",
+			"died": "1985-07-09",
 			"office": "Q113956811",
 			"from": "1919-01-14",
 			"to": "1964-11-12"
@@ -127,6 +145,8 @@
 			"name": "Jean, Grand Duke of Luxembourg",
 			"wiki": "Jean,_Grand_Duke_of_Luxembourg",
 			"importance": 47,
+			"born": "1921-01-05",
+			"died": "2019-04-23",
 			"office": "Q113956811",
 			"from": "1964-11-12",
 			"to": "2000-10-07"
@@ -136,6 +156,7 @@
 			"name": "Henri I, Grand Duke of Luxembourg",
 			"wiki": "Henri,_Grand_Duke_of_Luxembourg",
 			"importance": 76,
+			"born": "1955-04-16",
 			"office": "Q113956811",
 			"from": "2000-10-07",
 			"to": "2025-10-03"
@@ -145,6 +166,7 @@
 			"name": "Guillaume V, Grand Duke of Luxembourg",
 			"wiki": "Guillaume_V_of_Luxembourg",
 			"importance": 56,
+			"born": "1981-11-11",
 			"office": "Q113956811",
 			"from": "2025-10-03"
 		},
@@ -153,6 +175,8 @@
 			"name": "Duchess Anna I, Duchess of Luxembourg",
 			"wiki": "Anne_of_Austria,_Landgravine_of_Thuringia",
 			"importance": 24,
+			"born": "1432-04-21",
+			"died": "1462-11-22",
 			"office": "Q113956811"
 		},
 		{
@@ -160,6 +184,8 @@
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1747-05-05",
+			"died": "1792-03-01",
 			"office": "Q95976929"
 		}
 	]

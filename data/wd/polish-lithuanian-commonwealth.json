@@ -39,6 +39,8 @@
 			"name": "Bolesław I the Brave",
 			"wiki": "Bolesław_I_the_Brave",
 			"importance": 68,
+			"born": "967",
+			"died": "1025-06-23",
 			"office": "Q3273712",
 			"from": "1025-04-18",
 			"to": "1025-06-17"
@@ -48,6 +50,8 @@
 			"name": "Mieszko II",
 			"wiki": "Mieszko_II_Lambert",
 			"importance": 45,
+			"born": "990",
+			"died": "1034-05-11",
 			"office": "Q3273712",
 			"from": "1025-12-25",
 			"to": "1031"
@@ -57,6 +61,8 @@
 			"name": "Bolesław II the Generous",
 			"wiki": "Bolesław_II_the_Bold",
 			"importance": 39,
+			"born": "1042",
+			"died": "1081-04-03",
 			"office": "Q3273712",
 			"from": "1076-12-25",
 			"to": "1079"
@@ -66,6 +72,8 @@
 			"name": "Henry I the Bearded",
 			"wiki": "Henry_the_Bearded",
 			"importance": 32,
+			"born": "1165",
+			"died": "1238-03-26",
 			"office": "Q3273712",
 			"from": "1201",
 			"to": "1238"
@@ -75,6 +83,8 @@
 			"name": "Mindaugas",
 			"wiki": "Mindaugas",
 			"importance": 51,
+			"born": "1203",
+			"died": "1263-09-12",
 			"office": "Q2639920",
 			"from": "1236",
 			"to": "1253"
@@ -84,6 +94,8 @@
 			"name": "Treniota",
 			"wiki": "Treniota",
 			"importance": 30,
+			"born": "1210",
+			"died": "1264",
 			"office": "Q2639920",
 			"from": "1263",
 			"to": "1264"
@@ -93,6 +105,8 @@
 			"name": "Wojsiełk",
 			"wiki": "Vaišvilkas",
 			"importance": 28,
+			"born": "1223",
+			"died": "1268-12-23",
 			"office": "Q2639920",
 			"from": "1264",
 			"to": "1267"
@@ -102,6 +116,8 @@
 			"name": "Shvarn",
 			"wiki": "Shvarn",
 			"importance": 29,
+			"born": "1230",
+			"died": "1269",
 			"office": "Q2639920",
 			"from": "1267",
 			"to": "1269"
@@ -111,6 +127,8 @@
 			"name": "Traidenis",
 			"wiki": "Traidenis",
 			"importance": 24,
+			"born": "1300~c",
+			"died": "1282",
 			"office": "Q2639920",
 			"from": "1269",
 			"to": "1282"
@@ -120,6 +138,8 @@
 			"name": "Butigeidis",
 			"wiki": "Butigeidis",
 			"importance": 19,
+			"born": "1240",
+			"died": "1292",
 			"office": "Q2639920",
 			"from": "1282",
 			"to": "1292"
@@ -129,6 +149,8 @@
 			"name": "Butvydas",
 			"wiki": "Butvydas",
 			"importance": 20,
+			"born": "1261",
+			"died": "1296",
 			"office": "Q2639920",
 			"from": "1292",
 			"to": "1296"
@@ -138,6 +160,8 @@
 			"name": "Przemysł II",
 			"wiki": "Przemysł_II",
 			"importance": 42,
+			"born": "1257-10-21",
+			"died": "1296-02-15",
 			"office": "Q3273712",
 			"from": "1295-06-26",
 			"to": "1296-02-08"
@@ -147,6 +171,8 @@
 			"name": "Vytenis",
 			"wiki": "Vytenis",
 			"importance": 25,
+			"born": "1276",
+			"died": "1316",
 			"office": "Q2639920",
 			"from": "1295",
 			"to": "1316"
@@ -156,6 +182,8 @@
 			"name": "Wenceslaus II of Bohemia",
 			"wiki": "Wenceslaus_II_of_Bohemia",
 			"importance": 48,
+			"born": "1271-10-04",
+			"died": "1305-06-29",
 			"office": "Q3273712",
 			"from": "1300-08",
 			"to": "1305-06-21"
@@ -165,6 +193,8 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
+			"born": "1289-10-13",
+			"died": "1306-08-12",
 			"office": "Q3273712",
 			"from": "1305",
 			"to": "1306-08-04"
@@ -174,6 +204,8 @@
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
 			"importance": 34,
+			"born": "1265",
+			"died": "1335-04-02",
 			"office": "Q3273712",
 			"from": "1306",
 			"to": "1306"
@@ -183,6 +215,8 @@
 			"name": "Rudolf I of Bohemia",
 			"wiki": "Rudolf_I_of_Bohemia",
 			"importance": 37,
+			"born": "1281",
+			"died": "1307-07-11",
 			"office": "Q3273712",
 			"from": "1306",
 			"to": "1307-07-03"
@@ -192,6 +226,8 @@
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
 			"importance": 34,
+			"born": "1265",
+			"died": "1335-04-02",
 			"office": "Q3273712",
 			"from": "1307-07-11",
 			"to": "1310-09-08"
@@ -201,6 +237,8 @@
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
 			"importance": 52,
+			"born": "1296-08-17",
+			"died": "1346-09-03",
 			"office": "Q3273712",
 			"from": "1310",
 			"to": "1333"
@@ -210,6 +248,8 @@
 			"name": "Władysław I the Elbow-high",
 			"wiki": "Władysław_I_Łokietek",
 			"importance": 50,
+			"born": "1260",
+			"died": "1333-03-10",
 			"office": "Q3273712",
 			"from": "1320-01-20",
 			"to": "1333-03-02"
@@ -219,6 +259,8 @@
 			"name": "Casimir III the Great",
 			"wiki": "Casimir_III_the_Great",
 			"importance": 60,
+			"born": "1310-04-30",
+			"died": "1370-11-05",
 			"office": "Q3273712",
 			"from": "1333-04-25",
 			"to": "1370-11-05"
@@ -228,6 +270,7 @@
 			"name": "Jaunutis",
 			"wiki": "Jaunutis",
 			"importance": 26,
+			"born": "1300",
 			"office": "Q2639920",
 			"from": "1341",
 			"to": "1345"
@@ -237,6 +280,8 @@
 			"name": "Algirdas",
 			"wiki": "Algirdas",
 			"importance": 42,
+			"born": "1296",
+			"died": "1377-05-24",
 			"office": "Q2639920",
 			"from": "1345",
 			"to": "1377"
@@ -246,6 +291,8 @@
 			"name": "Louis I of Hungary",
 			"wiki": "Louis_I_of_Hungary",
 			"importance": 58,
+			"born": "1326-03-13",
+			"died": "1382-09-18",
 			"office": "Q3273712",
 			"from": "1370-11-17",
 			"to": "1382-09-10"
@@ -255,6 +302,8 @@
 			"name": "Kęstutis",
 			"wiki": "Kęstutis",
 			"importance": 34,
+			"born": "1297",
+			"died": "1382-08-23",
 			"office": "Q2639920",
 			"from": "1381",
 			"to": "1382"
@@ -264,6 +313,8 @@
 			"name": "Jadwiga I of Poland",
 			"wiki": "Jadwiga_of_Poland",
 			"importance": 60,
+			"born": "1370~d",
+			"died": "1399-07-25",
 			"office": "Q3273712",
 			"from": "1384-10-16",
 			"to": "1399-07-17"
@@ -273,6 +324,8 @@
 			"name": "Władysław II Jagiełło",
 			"wiki": "Władysław_II_Jagiełło",
 			"importance": 76,
+			"born": "1362",
+			"died": "1434-06-10",
 			"office": "Q3273712",
 			"from": "1386-03-04",
 			"to": "1434-06-01"
@@ -282,6 +335,8 @@
 			"name": "Vytautas",
 			"wiki": "Vytautas_the_Great",
 			"importance": 57,
+			"born": "1350",
+			"died": "1430-11-05",
 			"office": "Q2639920",
 			"from": "1392-08-12",
 			"to": "1430-11-05"
@@ -291,6 +346,8 @@
 			"name": "Švitrigaila / Svidrigiello",
 			"wiki": "Švitrigaila",
 			"importance": 26,
+			"born": "1356",
+			"died": "1452-02-19",
 			"office": "Q2639920",
 			"from": "1430",
 			"to": "1432"
@@ -300,6 +357,8 @@
 			"name": "Sigismund Kęstutaitis",
 			"wiki": "Sigismund_Kęstutaitis",
 			"importance": 25,
+			"born": "1365",
+			"died": "1440-03-29",
 			"office": "Q2639920",
 			"from": "1432",
 			"to": "1440"
@@ -309,6 +368,8 @@
 			"name": "Władysław III of Poland",
 			"wiki": "Władysław_III_of_Poland",
 			"importance": 52,
+			"born": "1424-10-31",
+			"died": "1444-11-10",
 			"office": "Q3273712",
 			"from": "1434-07-25",
 			"to": "1444-11-10"
@@ -318,6 +379,8 @@
 			"name": "Casimir IV Jagiellon",
 			"wiki": "Casimir_IV_Jagiellon",
 			"importance": 51,
+			"born": "1427-11-30",
+			"died": "1492-06-07",
 			"office": "Q2639920",
 			"from": "1440",
 			"to": "1492-06-16"
@@ -327,6 +390,8 @@
 			"name": "Casimir IV Jagiellon",
 			"wiki": "Casimir_IV_Jagiellon",
 			"importance": 51,
+			"born": "1427-11-30",
+			"died": "1492-06-07",
 			"office": "Q3273712",
 			"from": "1447-06-25",
 			"to": "1492-06-07"
@@ -336,6 +401,8 @@
 			"name": "John I Albert",
 			"wiki": "John_I_Albert",
 			"importance": 42,
+			"born": "1459-12-27",
+			"died": "1501-06-17",
 			"office": "Q3273712",
 			"from": "1492-09-23",
 			"to": "1501-06-17"
@@ -345,6 +412,8 @@
 			"name": "Alexander Jagiellon",
 			"wiki": "Alexander_Jagiellon",
 			"importance": 46,
+			"born": "1460-08-14",
+			"died": "1506-08-29",
 			"office": "Q3273712",
 			"from": "1501-12-12",
 			"to": "1506-08-19"
@@ -354,6 +423,8 @@
 			"name": "Sigismund I the Old",
 			"wiki": "Sigismund_I_the_Old",
 			"importance": 52,
+			"born": "1467-01-10",
+			"died": "1548-04-11",
 			"office": "Q3273712",
 			"from": "1507-01-24",
 			"to": "1548-04-01"
@@ -363,6 +434,8 @@
 			"name": "Sigismund II Augustus",
 			"wiki": "Sigismund_II_Augustus",
 			"importance": 55,
+			"born": "1520-08-11",
+			"died": "1572-07-17",
 			"office": "Q3273712",
 			"from": "1530-02-20",
 			"to": "1572-07-07"
@@ -372,6 +445,8 @@
 			"name": "Henry III of France",
 			"wiki": "Henry_III_of_France",
 			"importance": 77,
+			"born": "1551-09-29",
+			"died": "1589-08-02",
 			"office": "Q3273712",
 			"from": "1573-05-11",
 			"to": "1574-06-18"
@@ -381,6 +456,8 @@
 			"name": "Anna Jagiellon",
 			"wiki": "Anna_Jagiellon",
 			"importance": 45,
+			"born": "1523-10-28",
+			"died": "1596-09-09",
 			"office": "Q3273712",
 			"from": "1575-12-13",
 			"to": "1596-09-09"
@@ -390,6 +467,8 @@
 			"name": "Stephen Báthory",
 			"wiki": "Stephen_Báthory",
 			"importance": 60,
+			"born": "1533-10-07",
+			"died": "1586-12-12",
 			"office": "Q3273712",
 			"from": "1576-05-01",
 			"to": "1586-12-12"
@@ -399,6 +478,8 @@
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
 			"importance": 71,
+			"born": "1566-06-20",
+			"died": "1632-04-29",
 			"office": "Q3273712",
 			"from": "1587-08-19",
 			"to": "1632-04-19"
@@ -408,6 +489,8 @@
 			"name": "Władysław IV Vasa",
 			"wiki": "Władysław_IV_Vasa",
 			"importance": 55,
+			"born": "1595-06-09",
+			"died": "1648-05-20",
 			"office": "Q3273712",
 			"from": "1632-11-08",
 			"to": "1648-05-20"
@@ -417,6 +500,8 @@
 			"name": "John II Casimir Vasa",
 			"wiki": "John_II_Casimir_Vasa",
 			"importance": 53,
+			"born": "1609-03-22",
+			"died": "1672-12-16",
 			"office": "Q3273712",
 			"from": "1648-11-20",
 			"to": "1668-09-16"
@@ -426,6 +511,8 @@
 			"name": "Michał Korybut Wiśniowiecki",
 			"wiki": "Michał_Korybut_Wiśniowiecki",
 			"importance": 45,
+			"born": "1640-05-31",
+			"died": "1673-11-10",
 			"office": "Q3273712",
 			"from": "1669-06-19",
 			"to": "1673-11-10"
@@ -435,6 +522,8 @@
 			"name": "John III Sobieski",
 			"wiki": "John_III_Sobieski",
 			"importance": 85,
+			"born": "1629-08-17",
+			"died": "1696-06-17",
 			"office": "Q3273712",
 			"from": "1674-05-21",
 			"to": "1696-06-17"
@@ -444,6 +533,8 @@
 			"name": "Augustus II the Strong",
 			"wiki": "Augustus_II_the_Strong",
 			"importance": 62,
+			"born": "1670-05-12",
+			"died": "1733-02-01",
 			"office": "Q3273712",
 			"from": "1697-09-15",
 			"to": "1706-09"
@@ -453,6 +544,8 @@
 			"name": "Stanisław Leszczyński",
 			"wiki": "Stanisław_Leszczyński",
 			"importance": 58,
+			"born": "1677-10-20",
+			"died": "1766-02-23",
 			"office": "Q3273712",
 			"from": "1704-07-12",
 			"to": "1709-07-08"
@@ -462,6 +555,8 @@
 			"name": "Augustus II the Strong",
 			"wiki": "Augustus_II_the_Strong",
 			"importance": 62,
+			"born": "1670-05-12",
+			"died": "1733-02-01",
 			"office": "Q3273712",
 			"from": "1709-10-20",
 			"to": "1733-02-01"
@@ -471,6 +566,8 @@
 			"name": "Stanisław Leszczyński",
 			"wiki": "Stanisław_Leszczyński",
 			"importance": 58,
+			"born": "1677-10-20",
+			"died": "1766-02-23",
 			"office": "Q3273712",
 			"from": "1733-09-12",
 			"to": "1736-01-26"
@@ -480,6 +577,8 @@
 			"name": "Augustus III of Poland",
 			"wiki": "Augustus_III_of_Poland",
 			"importance": 55,
+			"born": "1696-10-17",
+			"died": "1763-10-05",
 			"office": "Q3273712",
 			"from": "1733-10-05",
 			"to": "1763-10-05"
@@ -489,6 +588,8 @@
 			"name": "Augustus III of Poland",
 			"wiki": "Augustus_III_of_Poland",
 			"importance": 55,
+			"born": "1696-10-17",
+			"died": "1763-10-05",
 			"office": "Q2639920",
 			"from": "1734-06-30",
 			"to": "1763-10-05"
@@ -498,6 +599,8 @@
 			"name": "Stanisław August Poniatowski",
 			"wiki": "Stanisław_August_Poniatowski",
 			"importance": 63,
+			"born": "1732-01-17",
+			"died": "1798-02-12",
 			"office": "Q3273712",
 			"from": "1764-09-07",
 			"to": "1795-11-25"
@@ -507,6 +610,8 @@
 			"name": "Nicholas II of Russia",
 			"wiki": "Nicholas_II",
 			"importance": 137,
+			"born": "1868-05-18",
+			"died": "1918-07-17",
 			"office": "Q3273712",
 			"from": "1894-11-01",
 			"to": "1916-11-05"
@@ -516,6 +621,8 @@
 			"name": "Alexander III of Russia",
 			"wiki": "Alexander_III_of_Russia",
 			"importance": 99,
+			"born": "1845-03-10",
+			"died": "1894-11-01",
 			"office": "Q3273712"
 		},
 		{
@@ -523,6 +630,8 @@
 			"name": "Bolesław IV the Curly",
 			"wiki": "Bolesław_IV_the_Curly",
 			"importance": 31,
+			"born": "1120",
+			"died": "1173-01-12",
 			"office": "Q3273712"
 		},
 		{
@@ -530,6 +639,8 @@
 			"name": "Bolesław V the Chaste",
 			"wiki": "Bolesław_V_the_Chaste",
 			"importance": 26,
+			"born": "1226-06-28",
+			"died": "1279-12-14",
 			"office": "Q3273712"
 		},
 		{
@@ -537,6 +648,8 @@
 			"name": "Casimir II the Just",
 			"wiki": "Casimir_II_the_Just",
 			"importance": 34,
+			"born": "1138",
+			"died": "1194-05-12",
 			"office": "Q3273712"
 		},
 		{
@@ -544,6 +657,8 @@
 			"name": "François Louis, Prince of Conti",
 			"wiki": "François_Louis,_Prince_of_Conti",
 			"importance": 24,
+			"born": "1664-04-30",
+			"died": "1709-02-22",
 			"office": "Q3273712"
 		},
 		{
@@ -551,6 +666,7 @@
 			"name": "Helen of Znojmo",
 			"wiki": "Helena_of_Znojmo",
 			"importance": 16,
+			"born": "1141",
 			"office": "Q3273712"
 		},
 		{
@@ -558,6 +674,8 @@
 			"name": "Konrad I of Masovia",
 			"wiki": "Konrad_I_of_Masovia",
 			"importance": 34,
+			"born": "1187",
+			"died": "1247-09-07",
 			"office": "Q3273712"
 		},
 		{
@@ -565,6 +683,8 @@
 			"name": "Leszek II the Black",
 			"wiki": "Leszek_II_the_Black",
 			"importance": 28,
+			"born": "1241",
+			"died": "1288",
 			"office": "Q3273712"
 		},
 		{
@@ -572,6 +692,8 @@
 			"name": "Maria Dobroniega of Kiev",
 			"wiki": "Maria_Dobroniega_of_Kiev",
 			"importance": 22,
+			"born": "1012",
+			"died": "1087-12-19",
 			"office": "Q3273712"
 		},
 		{
@@ -579,6 +701,8 @@
 			"name": "Maria Karolina Sobieska",
 			"wiki": "Maria_Karolina_Sobieska",
 			"importance": 13,
+			"born": "1697-11-25",
+			"died": "1740-05-08",
 			"office": "Q3273712"
 		},
 		{
@@ -586,6 +710,8 @@
 			"name": "Siemomysl",
 			"wiki": "Siemomysł",
 			"importance": 30,
+			"born": "922",
+			"died": "950~d",
 			"office": "Q3273712"
 		},
 		{
@@ -593,6 +719,8 @@
 			"name": "Sigismund III Vasa",
 			"wiki": "Sigismund_III_Vasa",
 			"importance": 71,
+			"born": "1566-06-20",
+			"died": "1632-04-29",
 			"office": "Q2639920"
 		},
 		{
@@ -600,6 +728,8 @@
 			"name": "Vladislaus II of Bohemia",
 			"wiki": "Vladislaus_II,_Duke_and_King_of_Bohemia",
 			"importance": 32,
+			"born": "1110",
+			"died": "1174-01-18",
 			"office": "Q3273712"
 		},
 		{
@@ -607,6 +737,8 @@
 			"name": "Władysław I Herman",
 			"wiki": "Władysław_I_Herman",
 			"importance": 37,
+			"born": "1043",
+			"died": "1102-06-11",
 			"office": "Q3273712"
 		},
 		{
@@ -614,6 +746,8 @@
 			"name": "Władysław III Spindleshanks",
 			"wiki": "Władysław_III_Spindleshanks",
 			"importance": 25,
+			"born": "1165",
+			"died": "1231-11-10",
 			"office": "Q3273712"
 		},
 		{
@@ -621,6 +755,8 @@
 			"name": "Zbigniew of Poland",
 			"wiki": "Zbigniew_(duke_of_Poland)",
 			"importance": 27,
+			"born": "1070",
+			"died": "1112",
 			"office": "Q3273712"
 		}
 	]

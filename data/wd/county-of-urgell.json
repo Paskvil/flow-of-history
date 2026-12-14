@@ -33,6 +33,8 @@
 			"name": "Borrell, Count of Ausona",
 			"wiki": "Borrell,_Count_of_Osona",
 			"importance": 12,
+			"born": "800~c",
+			"died": "820",
 			"office": "Q60732050",
 			"from": "798",
 			"to": "820"
@@ -42,6 +44,8 @@
 			"name": "Bello of Carcassonne",
 			"wiki": "Bello_of_Carcassonne",
 			"importance": 12,
+			"born": "770",
+			"died": "812",
 			"office": "Q60732050",
 			"from": "800",
 			"to": "812"
@@ -51,6 +55,8 @@
 			"name": "Aznar Galíndez I",
 			"wiki": "Aznar_Galíndez_I",
 			"importance": 23,
+			"born": "780",
+			"died": "839",
 			"office": "Q60732050",
 			"from": "820",
 			"to": "824"
@@ -60,6 +66,8 @@
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
 			"importance": 19,
+			"born": "900~c",
+			"died": "867",
 			"office": "Q60732050",
 			"from": "824",
 			"to": "838"
@@ -69,6 +77,8 @@
 			"name": "Sunifred, Count of Barcelona",
 			"wiki": "Sunifred_of_Barcelona",
 			"importance": 17,
+			"born": "810",
+			"died": "848",
 			"office": "Q60732050",
 			"from": "838",
 			"to": "848"
@@ -78,6 +88,8 @@
 			"name": "Solomon, Count of Cerdanya and Urgell",
 			"wiki": "Solomon_of_Urgell",
 			"importance": 9,
+			"born": "900~c",
+			"died": "873",
 			"office": "Q60732050",
 			"from": "848",
 			"to": "869"
@@ -87,6 +99,7 @@
 			"name": "Guifré el Pilós",
 			"wiki": "Wilfred_the_Hairy",
 			"importance": 31,
+			"died": "897-08-15",
 			"office": "Q60732050",
 			"from": "870",
 			"to": "897-08-15"
@@ -96,6 +109,8 @@
 			"name": "Sunifred II, Count of Urgell",
 			"wiki": "Sunifred_II_of_Urgell",
 			"importance": 12,
+			"born": "890",
+			"died": "948",
 			"office": "Q60732050",
 			"from": "897-08-15",
 			"to": "948"
@@ -105,6 +120,8 @@
 			"name": "Borrell II, Count of Barcelona",
 			"wiki": "Borrell_II",
 			"importance": 23,
+			"born": "927",
+			"died": "993-10-05",
 			"office": "Q60732050",
 			"from": "948",
 			"to": "992-10-05"
@@ -114,6 +131,8 @@
 			"name": "Ermengol I",
 			"wiki": "Ermengol_I",
 			"importance": 16,
+			"born": "974",
+			"died": "1010-09-07",
 			"office": "Q60732050",
 			"from": "992-10-05",
 			"to": "1010-09-07"
@@ -123,6 +142,8 @@
 			"name": "Ermengol II, Count of Urgell",
 			"wiki": "Ermengol_II",
 			"importance": 12,
+			"born": "1009",
+			"died": "1039",
 			"office": "Q60732050",
 			"from": "1011",
 			"to": "1038"
@@ -132,6 +153,8 @@
 			"name": "Ermengol III, Count of Urgell",
 			"wiki": "Ermengol_III",
 			"importance": 13,
+			"born": "1032-06",
+			"died": "1065",
 			"office": "Q60732050",
 			"from": "1038",
 			"to": "1066"
@@ -141,6 +164,7 @@
 			"name": "Ermengol IV",
 			"wiki": "Ermengol_IV",
 			"importance": 13,
+			"died": "1092",
 			"office": "Q60732050",
 			"from": "1066",
 			"to": "1092"
@@ -150,6 +174,8 @@
 			"name": "Ermengol V, Count of Urgell",
 			"wiki": "Ermengol_V",
 			"importance": 11,
+			"born": "1070~d",
+			"died": "1102-09-21",
 			"office": "Q60732050",
 			"from": "1092",
 			"to": "1102"
@@ -159,6 +185,8 @@
 			"name": "Ermengol VI, Count of Urgell",
 			"wiki": "Ermengol_VI",
 			"importance": 13,
+			"born": "1096",
+			"died": "1154-06-28",
 			"office": "Q60732050",
 			"from": "1102",
 			"to": "1154"
@@ -168,6 +196,8 @@
 			"name": "Ermengol VII, Count of Urgell",
 			"wiki": "Ermengol_VII",
 			"importance": 11,
+			"born": "1200~c",
+			"died": "1184-08-11",
 			"office": "Q60732050",
 			"from": "1154",
 			"to": "1184"
@@ -177,6 +207,8 @@
 			"name": "Ermengol VIII, Count of Urgell",
 			"wiki": "Ermengol_VIII",
 			"importance": 8,
+			"born": "1158",
+			"died": "1208",
 			"office": "Q60732050",
 			"from": "1184",
 			"to": "1209"
@@ -186,6 +218,8 @@
 			"name": "Aurembiaix",
 			"wiki": "Aurembiaix",
 			"importance": 9,
+			"born": "1196",
+			"died": "1231",
 			"office": "Q60732050",
 			"from": "1209",
 			"to": "1231"
@@ -195,6 +229,8 @@
 			"name": "Guerau IV de Cabrera",
 			"wiki": "Guerau_IV_de_Cabrera",
 			"importance": 6,
+			"born": "1200~c",
+			"died": "1228",
 			"office": "Q60732050",
 			"from": "1209",
 			"to": "1228"
@@ -204,6 +240,8 @@
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
 			"importance": 56,
+			"born": "1208-02-09",
+			"died": "1276-08-03",
 			"office": "Q60732050",
 			"from": "1234",
 			"to": "1236"
@@ -213,6 +251,8 @@
 			"name": "Ponce I of Urgell",
 			"wiki": "Ponce_I_of_Urgell",
 			"importance": 7,
+			"born": "1216",
+			"died": "1243",
 			"office": "Q60732050",
 			"from": "1236",
 			"to": "1243"
@@ -222,6 +262,8 @@
 			"name": "Álvaro, Count of Urgell",
 			"wiki": "Álvaro,_Count_of_Urgell",
 			"importance": 8,
+			"born": "1239-03",
+			"died": "1267",
 			"office": "Q60732050",
 			"from": "1243",
 			"to": "1268"
@@ -231,6 +273,8 @@
 			"name": "Ermengol IX, Count of Urgell",
 			"wiki": "Ermengol_IX",
 			"importance": 6,
+			"born": "1300~c",
+			"died": "1243",
 			"office": "Q60732050",
 			"from": "1243",
 			"to": "1243"
@@ -240,6 +284,8 @@
 			"name": "Ermengol X, Count of Urgell",
 			"wiki": "Ermengol_X",
 			"importance": 10,
+			"born": "1261",
+			"died": "1314",
 			"office": "Q60732050",
 			"from": "1268",
 			"to": "1314"
@@ -249,6 +295,8 @@
 			"name": "Alfonso IV of Aragon",
 			"wiki": "Alfonso_IV_of_Aragon",
 			"importance": 36,
+			"born": "1299-01",
+			"died": "1336-01-24",
 			"office": "Q60732050",
 			"from": "1314",
 			"to": "1328"
@@ -258,6 +306,8 @@
 			"name": "Teresa d'Entença",
 			"wiki": "Teresa_d'Entença",
 			"importance": 16,
+			"born": "1300",
+			"died": "1327-10-28",
 			"office": "Q60732050",
 			"from": "1314",
 			"to": "1327"
@@ -267,6 +317,8 @@
 			"name": "James I, Count of Urgell",
 			"wiki": "James_I_of_Urgell",
 			"importance": 14,
+			"born": "1321",
+			"died": "1347-11-23",
 			"office": "Q60732050",
 			"from": "1328",
 			"to": "1347"
@@ -276,6 +328,8 @@
 			"name": "Peter II, Count of Urgell",
 			"wiki": "Peter_II_of_Urgell",
 			"importance": 13,
+			"born": "1340",
+			"died": "1408",
 			"office": "Q60732050",
 			"from": "1348",
 			"to": "1408"
@@ -285,6 +339,8 @@
 			"name": "James II, Count of Urgell",
 			"wiki": "James_II_of_Urgell",
 			"importance": 19,
+			"born": "1388",
+			"died": "1433-06-01",
 			"office": "Q60732050",
 			"from": "1408",
 			"to": "1413"

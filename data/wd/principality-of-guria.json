@@ -23,6 +23,7 @@
 			"name": "Giorgi II Gurieli",
 			"wiki": "George_II_Gurieli",
 			"importance": 6,
+			"died": "1600",
 			"office": "Q3111723"
 		},
 		{
@@ -30,6 +31,7 @@
 			"name": "Mamia II Gurieli",
 			"wiki": "Mamia_II_Gurieli",
 			"importance": 6,
+			"died": "1625",
 			"office": "Q3111723"
 		},
 		{
@@ -37,6 +39,8 @@
 			"name": "Mamia V Gurieli",
 			"wiki": "Mamia_V_Gurieli",
 			"importance": 6,
+			"born": "1789",
+			"died": "1826-11-21",
 			"office": "Q3111723"
 		},
 		{
@@ -44,6 +48,7 @@
 			"name": "Rostom Gurieli",
 			"wiki": "Rostom_Gurieli",
 			"importance": 6,
+			"died": "1564",
 			"office": "Q3111723"
 		}
 	]

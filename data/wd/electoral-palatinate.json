@@ -23,6 +23,8 @@
 			"name": "Henry V, Count Palatine of the Rhine",
 			"wiki": "Henry_V,_Count_Palatine_of_the_Rhine",
 			"importance": 22,
+			"born": "1173",
+			"died": "1227-05-05",
 			"office": "Q19827831",
 			"from": "1195",
 			"to": "1214"
@@ -32,6 +34,8 @@
 			"name": "Frederick V of the Palatinate",
 			"wiki": "Frederick_V_of_the_Palatinate",
 			"importance": 46,
+			"born": "1596-08-26",
+			"died": "1632-11-29",
 			"office": "Q19827831",
 			"from": "1610-09-19",
 			"to": "1623"
@@ -41,6 +45,8 @@
 			"name": "Maximilian I, Elector of Bavaria",
 			"wiki": "Maximilian_I,_Elector_of_Bavaria",
 			"importance": 47,
+			"born": "1573-04-27",
+			"died": "1651-09-27",
 			"office": "Q19827831",
 			"from": "1623-02-23",
 			"to": "1648-10-24"
@@ -50,6 +56,8 @@
 			"name": "Beatrix of Julich-Berg",
 			"wiki": "Beatrix_of_Berg",
 			"importance": 8,
+			"born": "1360",
+			"died": "1395",
 			"office": "Q19827831"
 		},
 		{
@@ -57,6 +65,8 @@
 			"name": "Charles I Louis, Elector Palatine",
 			"wiki": "Charles_I_Louis",
 			"importance": 30,
+			"born": "1617-12-22",
+			"died": "1680-08-28",
 			"office": "Q19827831"
 		},
 		{
@@ -64,6 +74,8 @@
 			"name": "Henry of Laach",
 			"wiki": "Henry_of_Laach",
 			"importance": 13,
+			"born": "1050",
+			"died": "1095-10-23",
 			"office": "Q19827831"
 		}
 	]

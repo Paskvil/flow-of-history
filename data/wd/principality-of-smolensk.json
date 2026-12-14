@@ -22,6 +22,8 @@
 			"wd": "Q4439380",
 			"name": "Stanislav Vladimirovich of Kyiv, Prince of Smolensk",
 			"importance": 7,
+			"born": "984~d",
+			"died": "1015",
 			"office": "Q112152621",
 			"from": "1010",
 			"to": "1015"
@@ -31,6 +33,8 @@
 			"name": "Vyacheslav Yaroslavich",
 			"wiki": "Vyacheslav_Yaroslavich",
 			"importance": 11,
+			"born": "1036",
+			"died": "1057",
 			"office": "Q112152621",
 			"from": "1054",
 			"to": "1057"
@@ -40,6 +44,8 @@
 			"name": "Igor Yaroslavich",
 			"wiki": "Igor_Yaroslavich",
 			"importance": 13,
+			"born": "1036",
+			"died": "1060",
 			"office": "Q112152621",
 			"from": "1057",
 			"to": "1060"

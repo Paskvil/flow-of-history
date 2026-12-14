@@ -37,6 +37,8 @@
 			"name": "Vratislaus II of Bohemia",
 			"wiki": "Vratislaus_II_of_Bohemia",
 			"importance": 33,
+			"born": "1031",
+			"died": "1092-01-20",
 			"office": "Q45341328",
 			"from": "1085-06-21",
 			"to": "1092-01-20"
@@ -46,6 +48,8 @@
 			"name": "Vladislaus II of Bohemia",
 			"wiki": "Vladislaus_II,_Duke_and_King_of_Bohemia",
 			"importance": 32,
+			"born": "1110",
+			"died": "1174-01-18",
 			"office": "Q45341328",
 			"from": "1158",
 			"to": "1172"
@@ -55,6 +59,8 @@
 			"name": "Ottokar I of Bohemia",
 			"wiki": "Ottokar_I_of_Bohemia",
 			"importance": 40,
+			"born": "1155",
+			"died": "1230-12-22",
 			"office": "Q45341328",
 			"from": "1198",
 			"to": "1230"
@@ -64,6 +70,8 @@
 			"name": "Wenceslaus I of Bohemia",
 			"wiki": "Wenceslaus_I_of_Bohemia",
 			"importance": 39,
+			"born": "1205",
+			"died": "1253-09-23",
 			"office": "Q45341328",
 			"from": "1230",
 			"to": "1253"
@@ -73,6 +81,8 @@
 			"name": "Ottokar II of Bohemia",
 			"wiki": "Ottokar_II_of_Bohemia",
 			"importance": 49,
+			"born": "1233",
+			"died": "1278-09-02",
 			"office": "Q45341328",
 			"from": "1253",
 			"to": "1278"
@@ -82,6 +92,8 @@
 			"name": "Wenceslaus II of Bohemia",
 			"wiki": "Wenceslaus_II_of_Bohemia",
 			"importance": 48,
+			"born": "1271-10-04",
+			"died": "1305-06-29",
 			"office": "Q45341328",
 			"from": "1278",
 			"to": "1305"
@@ -91,6 +103,8 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
+			"born": "1289-10-13",
+			"died": "1306-08-12",
 			"office": "Q45341328",
 			"from": "1305",
 			"to": "1306"
@@ -100,6 +114,8 @@
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
 			"importance": 34,
+			"born": "1265",
+			"died": "1335-04-02",
 			"office": "Q45341328",
 			"from": "1306",
 			"to": "1306"
@@ -109,6 +125,8 @@
 			"name": "Rudolf I of Bohemia",
 			"wiki": "Rudolf_I_of_Bohemia",
 			"importance": 37,
+			"born": "1281",
+			"died": "1307-07-11",
 			"office": "Q45341328",
 			"from": "1306",
 			"to": "1307"
@@ -118,6 +136,8 @@
 			"name": "Henry of Bohemia",
 			"wiki": "Henry_of_Bohemia",
 			"importance": 34,
+			"born": "1265",
+			"died": "1335-04-02",
 			"office": "Q45341328",
 			"from": "1307",
 			"to": "1310"
@@ -127,6 +147,8 @@
 			"name": "John of Bohemia",
 			"wiki": "John_of_Bohemia",
 			"importance": 52,
+			"born": "1296-08-17",
+			"died": "1346-09-03",
 			"office": "Q45341328",
 			"from": "1310",
 			"to": "1346"
@@ -136,6 +158,8 @@
 			"name": "Charles IV",
 			"wiki": "Charles_IV,_Holy_Roman_Emperor",
 			"importance": 83,
+			"born": "1316-05-14",
+			"died": "1378-11-29",
 			"office": "Q45341328",
 			"from": "1346",
 			"to": "1378"
@@ -145,6 +169,8 @@
 			"name": "Wenceslaus IV of Bohemia",
 			"wiki": "Wenceslaus_IV_of_Bohemia",
 			"importance": 52,
+			"born": "1361-03-06",
+			"died": "1419-08-25",
 			"office": "Q45341328",
 			"from": "1378",
 			"to": "1419"
@@ -154,6 +180,8 @@
 			"name": "Sigismund",
 			"wiki": "Sigismund,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1368-02-22",
+			"died": "1437-12-18",
 			"office": "Q45341328",
 			"from": "1419",
 			"to": "1437"
@@ -163,6 +191,8 @@
 			"name": "Albert II of Germany",
 			"wiki": "Albert_II_of_Germany",
 			"importance": 52,
+			"born": "1397-08-16",
+			"died": "1439-11-05",
 			"office": "Q45341328",
 			"from": "1438",
 			"to": "1439"
@@ -172,6 +202,8 @@
 			"name": "Ladislaus the Posthumous",
 			"wiki": "Ladislaus_the_Posthumous",
 			"importance": 45,
+			"born": "1440-02-22",
+			"died": "1457-11-23",
 			"office": "Q45341328",
 			"from": "1453",
 			"to": "1457"
@@ -181,6 +213,8 @@
 			"name": "George of Poděbrady",
 			"wiki": "George_of_Poděbrady",
 			"importance": 40,
+			"born": "1420-04-23",
+			"died": "1471-03-22",
 			"office": "Q45341328",
 			"from": "1458",
 			"to": "1471"
@@ -190,6 +224,8 @@
 			"name": "Vladislaus II of Bohemia and Hungary",
 			"wiki": "Vladislaus_II_of_Hungary",
 			"importance": 48,
+			"born": "1456-03-10",
+			"died": "1516-03-23",
 			"office": "Q45341328",
 			"from": "1471",
 			"to": "1516"
@@ -199,6 +235,8 @@
 			"name": "Matthias Corvinus",
 			"wiki": "Matthias_Corvinus",
 			"importance": 73,
+			"born": "1443-03-04",
+			"died": "1490-04-15",
 			"office": "Q45341328",
 			"from": "1478",
 			"to": "1490"
@@ -208,6 +246,8 @@
 			"name": "Louis II of Hungary",
 			"wiki": "Louis_II_of_Hungary",
 			"importance": 52,
+			"born": "1506-07-11",
+			"died": "1526-08-29",
 			"office": "Q45341328",
 			"from": "1516-03-23",
 			"to": "1526-09-08"
@@ -217,6 +257,8 @@
 			"name": "Ferdinand I, Holy Roman Emperor",
 			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
 			"importance": 78,
+			"born": "1503-03-20",
+			"died": "1564-07-25",
 			"office": "Q45341328",
 			"from": "1526",
 			"to": "1564"
@@ -226,6 +268,8 @@
 			"name": "Maximilian II, Holy Roman Emperor",
 			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
 			"importance": 66,
+			"born": "1527-08-10",
+			"died": "1576-10-12",
 			"office": "Q45341328",
 			"from": "1564",
 			"to": "1576"
@@ -235,6 +279,8 @@
 			"name": "Emperor Rudolf II",
 			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1552-07-28",
+			"died": "1612-01-20",
 			"office": "Q45341328",
 			"from": "1576",
 			"to": "1611"
@@ -244,6 +290,8 @@
 			"name": "Matthias, Holy Roman Emperor",
 			"wiki": "Matthias,_Holy_Roman_Emperor",
 			"importance": 60,
+			"born": "1557-03-06",
+			"died": "1619-03-20",
 			"office": "Q45341328",
 			"from": "1611",
 			"to": "1619"
@@ -253,6 +301,8 @@
 			"name": "Ferdinand II, Holy Roman Emperor",
 			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1578-07-09",
+			"died": "1637-02-15",
 			"office": "Q45341328",
 			"from": "1619",
 			"to": "1637"
@@ -262,6 +312,8 @@
 			"name": "Frederick V of the Palatinate",
 			"wiki": "Frederick_V_of_the_Palatinate",
 			"importance": 46,
+			"born": "1596-08-26",
+			"died": "1632-11-29",
 			"office": "Q45341328",
 			"from": "1619-11-04",
 			"to": "1620-11-13"
@@ -271,6 +323,8 @@
 			"name": "Ferdinand III, Holy Roman Emperor",
 			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1608-07-13",
+			"died": "1657-04-02",
 			"office": "Q45341328",
 			"from": "1637",
 			"to": "1657"
@@ -280,6 +334,8 @@
 			"name": "Leopold I, Holy Roman Emperor",
 			"wiki": "Leopold_I,_Holy_Roman_Emperor",
 			"importance": 73,
+			"born": "1640-06-09",
+			"died": "1705-05-05",
 			"office": "Q45341328",
 			"from": "1657",
 			"to": "1705"
@@ -289,6 +345,8 @@
 			"name": "Joseph I, Holy Roman Emperor",
 			"wiki": "Joseph_I,_Holy_Roman_Emperor",
 			"importance": 65,
+			"born": "1678-07-26",
+			"died": "1711-04-17",
 			"office": "Q45341328",
 			"from": "1705",
 			"to": "1711"
@@ -298,6 +356,8 @@
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
 			"importance": 80,
+			"born": "1685-10-01",
+			"died": "1740-10-20",
 			"office": "Q45341328",
 			"from": "1711",
 			"to": "1740"
@@ -307,6 +367,8 @@
 			"name": "Maria Theresa of Austria",
 			"wiki": "Maria_Theresa",
 			"importance": 107,
+			"born": "1717-05-13",
+			"died": "1780-11-29",
 			"office": "Q45341328",
 			"from": "1740",
 			"to": "1780"
@@ -316,6 +378,8 @@
 			"name": "Joseph II, Holy Roman Emperor",
 			"wiki": "Joseph_II",
 			"importance": 83,
+			"born": "1741-03-13",
+			"died": "1790-02-20",
 			"office": "Q45341328",
 			"from": "1780",
 			"to": "1790"
@@ -325,6 +389,8 @@
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1747-05-05",
+			"died": "1792-03-01",
 			"office": "Q45341328",
 			"from": "1790",
 			"to": "1792"
@@ -334,6 +400,8 @@
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
 			"importance": 90,
+			"born": "1768-02-12",
+			"died": "1835-03-02",
 			"office": "Q45341328",
 			"from": "1792",
 			"to": "1835"
@@ -343,6 +411,8 @@
 			"name": "Ferdinand I of Austria",
 			"wiki": "Ferdinand_I_of_Austria",
 			"importance": 67,
+			"born": "1793-04-19",
+			"died": "1875-06-29",
 			"office": "Q45341328",
 			"from": "1835",
 			"to": "1848"
@@ -352,6 +422,8 @@
 			"name": "Franz Joseph I of Austria",
 			"wiki": "Franz_Joseph_I",
 			"importance": 100,
+			"born": "1830-08-18",
+			"died": "1916-11-21",
 			"office": "Q45341328",
 			"from": "1848",
 			"to": "1916"
@@ -361,6 +433,8 @@
 			"name": "Charles I of Austria",
 			"wiki": "Charles_I_of_Austria",
 			"importance": 72,
+			"born": "1887-08-17",
+			"died": "1922-04-01",
 			"office": "Q45341328",
 			"from": "1916",
 			"to": "1918"

@@ -37,6 +37,7 @@
 			"name": "Kutik-Inshushinak",
 			"wiki": "Puzur-Inshushinak",
 			"importance": 17,
+			"born": "-2300~c",
 			"office": "Q59155756",
 			"from": "-2239",
 			"to": "-2219"
@@ -45,6 +46,8 @@
 			"wd": "Q1290550",
 			"name": "Q1290550",
 			"importance": 8,
+			"born": "-800~c",
+			"died": "-688",
 			"office": "Q59155756",
 			"from": "-691",
 			"to": "-688"
@@ -53,6 +56,8 @@
 			"wd": "Q889638",
 			"name": "Humban-Haltash I",
 			"importance": 7,
+			"born": "-700~m",
+			"died": "-680",
 			"office": "Q59155756",
 			"from": "-688",
 			"to": "-680"
@@ -61,6 +66,8 @@
 			"wd": "Q378980",
 			"name": "Humban-Haltash II",
 			"importance": 10,
+			"born": "-700~m",
+			"died": "-674-08-31",
 			"office": "Q59155756",
 			"from": "-680",
 			"to": "-674"
@@ -70,6 +77,8 @@
 			"name": "Urtak",
 			"wiki": "Urtak_(king_of_Elam)",
 			"importance": 12,
+			"born": "-700~m",
+			"died": "-663",
 			"office": "Q59155756",
 			"from": "-673",
 			"to": "-662"
@@ -79,6 +88,8 @@
 			"name": "Tempti-Huban-Inšušinak",
 			"wiki": "Teumman",
 			"importance": 12,
+			"born": "-700~m",
+			"died": "-652",
 			"office": "Q59155756",
 			"from": "-663",
 			"to": "-652"
@@ -88,6 +99,8 @@
 			"name": "Humban-haltash III",
 			"wiki": "Humban-haltash_III",
 			"importance": 10,
+			"born": "-700~m",
+			"died": "-700~c",
 			"office": "Q59155756",
 			"from": "-647",
 			"to": "-643"
@@ -103,6 +116,8 @@
 			"wd": "Q612444",
 			"name": "Anum-muttabil",
 			"importance": 1,
+			"born": "-1900~c",
+			"died": "-1900~c",
 			"office": "Q59155756"
 		},
 		{
@@ -116,12 +131,15 @@
 			"wd": "Q3503771",
 			"name": "Atamaita",
 			"importance": 6,
+			"born": "-600~c",
+			"died": "-600~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757913",
 			"name": "Atta-hushu",
 			"importance": 1,
+			"born": "-1500~m",
 			"office": "Q59155756"
 		},
 		{
@@ -142,12 +160,16 @@
 			"wd": "Q1346694",
 			"name": "Eparti II",
 			"importance": 7,
+			"born": "-2000~c",
+			"died": "-1900~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q425400",
 			"name": "Hallutush-Inshushinak II",
 			"importance": 7,
+			"born": "-800~c",
+			"died": "-700~c",
 			"office": "Q59155756"
 		},
 		{
@@ -161,6 +183,8 @@
 			"name": "Hishep-Ratep",
 			"wiki": "Hishep-ratep",
 			"importance": 7,
+			"born": "-2400~c",
+			"died": "-2400~c",
 			"office": "Q59155756"
 		},
 		{
@@ -168,6 +192,8 @@
 			"name": "Hishep-Ratep",
 			"wiki": "Hishep-ratep",
 			"importance": 7,
+			"born": "-2400~c",
+			"died": "-2400~c",
 			"office": "Q59155756"
 		},
 		{
@@ -175,6 +201,8 @@
 			"name": "Hita",
 			"wiki": "Khita",
 			"importance": 9,
+			"born": "-2300~c",
+			"died": "-2300~c",
 			"office": "Q59155756"
 		},
 		{
@@ -182,12 +210,16 @@
 			"name": "Humban-haltash III",
 			"wiki": "Humban-haltash_III",
 			"importance": 10,
+			"born": "-700~m",
+			"died": "-700~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1556640",
 			"name": "Humban-nikaš II",
 			"importance": 7,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q59155756"
 		},
 		{
@@ -201,18 +233,24 @@
 			"name": "Humban-Numena",
 			"wiki": "Humban-Numena",
 			"importance": 8,
+			"born": "-1400~c",
+			"died": "-1400~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q780767",
 			"name": "Humban-tahrah",
 			"importance": 5,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q9295028",
 			"name": "Hurbatila",
 			"importance": 2,
+			"born": "-1400~c",
+			"died": "-1400~c",
 			"office": "Q59155756"
 		},
 		{
@@ -220,6 +258,8 @@
 			"name": "Hutelutush-Inshushinak",
 			"wiki": "Hutelutush-Inshushinak",
 			"importance": 8,
+			"born": "-1119",
+			"died": "-1109",
 			"office": "Q59155756"
 		},
 		{
@@ -232,18 +272,22 @@
 			"wd": "Q15858754",
 			"name": "Hutran-Tepti",
 			"importance": 1,
+			"born": "-2100~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4197840",
 			"name": "Idaddu I",
 			"importance": 5,
+			"died": "-1900~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4197841",
 			"name": "Idaddu II",
 			"importance": 5,
+			"born": "-2000~c",
+			"died": "-1900~c",
 			"office": "Q59155756"
 		},
 		{
@@ -251,6 +295,8 @@
 			"name": "Igi-Halki",
 			"wiki": "Igi-Halki",
 			"importance": 9,
+			"born": "-1450~c",
+			"died": "-1500~c",
 			"office": "Q59155756"
 		},
 		{
@@ -258,6 +304,8 @@
 			"name": "Indabibi",
 			"wiki": "Indabibi",
 			"importance": 8,
+			"born": "-700~m",
+			"died": "-648-07",
 			"office": "Q59155756"
 		},
 		{
@@ -277,6 +325,8 @@
 			"name": "Inshushinak-shar-ili",
 			"wiki": "Inshushinak-shar-ili",
 			"importance": 3,
+			"born": "-1500~c",
+			"died": "-1500~c",
 			"office": "Q59155756"
 		},
 		{
@@ -284,6 +334,8 @@
 			"name": "Kidin-Hutran I",
 			"wiki": "Kidin-Hutran",
 			"importance": 9,
+			"born": "-1400~c",
+			"died": "-1300~c",
 			"office": "Q59155756"
 		},
 		{
@@ -296,6 +348,8 @@
 			"wd": "Q1740870",
 			"name": "Kidinu",
 			"importance": 2,
+			"born": "-1500~c",
+			"died": "-1500~c",
 			"office": "Q59155756"
 		},
 		{
@@ -309,24 +363,31 @@
 			"wd": "Q1492457",
 			"name": "Kuduzulush I",
 			"importance": 3,
+			"born": "-1800~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q972284",
 			"name": "Kutir-Nahhunte I",
 			"importance": 5,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q323908",
 			"name": "Kutir-Nahhunte III",
 			"importance": 11,
+			"born": "-1200~c",
+			"died": "-1200~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q885591",
 			"name": "Kutir-Nahhunte IV",
 			"importance": 6,
+			"born": "-800~c",
+			"died": "-691-07",
 			"office": "Q59155756"
 		},
 		{
@@ -346,18 +407,23 @@
 			"wd": "Q3503760",
 			"name": "Martiya",
 			"importance": 6,
+			"born": "-550~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1964911",
 			"name": "Napiriša-untaš",
 			"importance": 2,
+			"born": "-1300~c",
+			"died": "-1300~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1396257",
 			"name": "Pahir-Ishshan",
 			"importance": 4,
+			"born": "-1500~c",
+			"died": "-1400~c",
 			"office": "Q59155756"
 		},
 		{
@@ -370,30 +436,39 @@
 			"wd": "Q1571972",
 			"name": "Q1571972",
 			"importance": 2,
+			"born": "-600~m",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1740868",
 			"name": "Q1740868",
 			"importance": 2,
+			"born": "-1300~c",
+			"died": "-1300~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2496664",
 			"name": "Q2496664",
 			"importance": 3,
+			"born": "-1400~c",
+			"died": "-1400~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q391574",
 			"name": "Q391574",
 			"importance": 3,
+			"born": "-600~c",
+			"died": "-600~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q4072274",
 			"name": "Q4072274",
 			"importance": 1,
+			"born": "-1834",
+			"died": "-1804",
 			"office": "Q59155756"
 		},
 		{
@@ -406,36 +481,46 @@
 			"wd": "Q58835644",
 			"name": "Q58835644",
 			"importance": 1,
+			"born": "-1250~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q613170",
 			"name": "Q613170",
 			"importance": 4,
+			"born": "-1300~c",
+			"died": "-1200~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757818",
 			"name": "Q757818",
 			"importance": 1,
+			"born": "-600~m",
+			"died": "-600~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q757906",
 			"name": "Q757906",
 			"importance": 5,
+			"born": "-1500~c",
+			"died": "-1400~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q885379",
 			"name": "Q885379",
 			"importance": 5,
+			"born": "-2100~c",
+			"died": "-2100~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q2230417",
 			"name": "Schalla",
 			"importance": 2,
+			"born": "-1400~m",
 			"office": "Q59155756"
 		},
 		{
@@ -443,6 +528,8 @@
 			"name": "Shilhaha",
 			"wiki": "Shilhaha",
 			"importance": 7,
+			"born": "-2000~c",
+			"died": "-1900~c",
 			"office": "Q59155756"
 		},
 		{
@@ -450,6 +537,8 @@
 			"name": "Shilhak-Inshushinak",
 			"wiki": "Shilhak-Inshushinak",
 			"importance": 12,
+			"born": "-1150~d",
+			"died": "-1119",
 			"office": "Q59155756"
 		},
 		{
@@ -457,6 +546,7 @@
 			"name": "Shilhina-hamru-Lagamar",
 			"wiki": "Shilhina-hamru-Lagamar",
 			"importance": 4,
+			"born": "-1200~c",
 			"office": "Q59155756"
 		},
 		{
@@ -471,6 +561,8 @@
 			"name": "Shirukduh",
 			"wiki": "Shirukduh",
 			"importance": 5,
+			"born": "-1799",
+			"died": "-1771",
 			"office": "Q59155756"
 		},
 		{
@@ -478,18 +570,24 @@
 			"name": "Siwepalarhuhpak",
 			"wiki": "Siwe-Palar-Khuppak",
 			"importance": 9,
+			"born": "-1800~m",
+			"died": "-1800~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q392714",
 			"name": "Šutruk-Nahhunte III",
 			"importance": 9,
+			"born": "-800~c",
+			"died": "-700~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q392723",
 			"name": "Šutur-Nahhunte",
 			"importance": 2,
+			"born": "-600~m",
+			"died": "-600~c",
 			"office": "Q59155756"
 		},
 		{
@@ -497,6 +595,8 @@
 			"name": "Tammaritu",
 			"wiki": "Tammaritu_II",
 			"importance": 10,
+			"born": "-700~m",
+			"died": "-639",
 			"office": "Q59155756"
 		},
 		{
@@ -504,12 +604,15 @@
 			"name": "Tammaritu (son of Urtak)",
 			"wiki": "Tammaritu_I",
 			"importance": 5,
+			"born": "-700~c",
+			"died": "-700~c",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1525323",
 			"name": "Tan-Ruhurater II.",
 			"importance": 2,
+			"born": "-1500~m",
 			"office": "Q59155756"
 		},
 		{
@@ -522,6 +625,7 @@
 			"wd": "Q2403108",
 			"name": "Temti-Agun",
 			"importance": 2,
+			"born": "-1800~c",
 			"office": "Q59155756"
 		},
 		{
@@ -529,6 +633,8 @@
 			"name": "Tepti-Ahar",
 			"wiki": "Tepti-Ahar",
 			"importance": 8,
+			"born": "-1500~c",
+			"died": "-1500~c",
 			"office": "Q59155756"
 		},
 		{
@@ -536,12 +642,15 @@
 			"name": "Ummanigash (son of Urtak)",
 			"wiki": "Ummanigash_(son_of_Urtak)",
 			"importance": 10,
+			"born": "-700~m",
+			"died": "-651",
 			"office": "Q59155756"
 		},
 		{
 			"wd": "Q1268414",
 			"name": "Ummanunu",
 			"importance": 2,
+			"born": "-600~m",
 			"office": "Q59155756"
 		},
 		{
@@ -549,6 +658,8 @@
 			"name": "Untash-Napirisha",
 			"wiki": "Untash-Napirisha",
 			"importance": 14,
+			"born": "-1400~c",
+			"died": "-1300~c",
 			"office": "Q59155756"
 		}
 	]

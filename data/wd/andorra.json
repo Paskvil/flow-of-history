@@ -38,6 +38,8 @@
 			"name": "Pere d'Urtx",
 			"wiki": "Pere_d'Urtx",
 			"importance": 7,
+			"born": "1300~c",
+			"died": "1293-01-19",
 			"office": "Q19808790",
 			"from": "1278",
 			"to": "1293-01-19"
@@ -47,6 +49,8 @@
 			"name": "Roger-Bernard III, Count of Foix",
 			"wiki": "Roger-Bernard_III_of_Foix",
 			"importance": 13,
+			"born": "1243",
+			"died": "1302-03-11",
 			"office": "Q19808845",
 			"from": "1278",
 			"to": "1302-03-11"
@@ -56,6 +60,7 @@
 			"name": "Guillem de Montcada",
 			"wiki": "Guillem_de_Montcada",
 			"importance": 2,
+			"died": "1308-11-11",
 			"office": "Q19808790",
 			"from": "1295-12-26",
 			"to": "1308-11-11"
@@ -65,6 +70,8 @@
 			"name": "Gaston I, Count of Foix",
 			"wiki": "Gaston_I_of_Foix",
 			"importance": 14,
+			"born": "1287",
+			"died": "1315-12-21",
 			"office": "Q19808845",
 			"from": "1302",
 			"to": "1315-12-21"
@@ -74,6 +81,7 @@
 			"name": "Ramon Trebaylla",
 			"wiki": "Ramon_Trebaylla",
 			"importance": 2,
+			"died": "1326",
 			"office": "Q19808790",
 			"from": "1308-08-06",
 			"to": "1326-05-20"
@@ -83,6 +91,8 @@
 			"name": "Gaston II, Count of Foix",
 			"wiki": "Gaston_II_of_Foix",
 			"importance": 15,
+			"born": "1305",
+			"died": "1343-10-04",
 			"office": "Q19808845",
 			"from": "1315",
 			"to": "1343-10-04"
@@ -92,6 +102,7 @@
 			"name": "Arnau de Llordà",
 			"wiki": "Arnau_de_Llordà",
 			"importance": 2,
+			"died": "1346-05-11",
 			"office": "Q19808790",
 			"from": "1326",
 			"to": "1341"
@@ -101,6 +112,7 @@
 			"name": "Peter of Narbonne",
 			"wiki": "Peter_of_Narbonne_(bishop_of_Urgell)",
 			"importance": 3,
+			"died": "1347",
 			"office": "Q19808790",
 			"from": "1341-12-25",
 			"to": "1347"
@@ -110,6 +122,8 @@
 			"name": "Gaston III, Count of Foix",
 			"wiki": "Gaston_III_of_Foix",
 			"importance": 21,
+			"born": "1331-05-08",
+			"died": "1391-08-09",
 			"office": "Q19808845",
 			"from": "1343-10-04",
 			"to": "1391-08-09"
@@ -119,6 +133,8 @@
 			"name": "Niccolò Capocci",
 			"wiki": "Niccolò_Capocci",
 			"importance": 12,
+			"born": "1300~m",
+			"died": "1368-08-03",
 			"office": "Q19808790",
 			"from": "1348-06-21",
 			"to": "1350-12-25"
@@ -127,6 +143,7 @@
 			"wd": "Q64763202",
 			"name": "Hugo Desbach",
 			"importance": 1,
+			"died": "1361-02-28",
 			"office": "Q19808790",
 			"from": "1351-11-02",
 			"to": "1361-02-28"
@@ -135,6 +152,7 @@
 			"wd": "Q61740881",
 			"name": "Guillem Arnau i Patau",
 			"importance": 1,
+			"died": "1364-07-07",
 			"office": "Q19808790",
 			"from": "1361",
 			"to": "1364"
@@ -150,6 +168,7 @@
 			"wd": "Q61442877",
 			"name": "Berenguer de Eril",
 			"importance": 1,
+			"died": "1387-05-11",
 			"office": "Q19808790",
 			"from": "1370-09-28",
 			"to": "1387-05-11"
@@ -159,6 +178,8 @@
 			"name": "Galcerand de Vilanova",
 			"wiki": "Galcerand_de_Vilanova",
 			"importance": 1,
+			"born": "1400~c",
+			"died": "1415",
 			"office": "Q19808790",
 			"from": "1388-03-19",
 			"to": "1396"
@@ -168,6 +189,8 @@
 			"name": "Matthew, Count of Foix",
 			"wiki": "Matthew,_Count_of_Foix",
 			"importance": 16,
+			"born": "1363",
+			"died": "1398-08",
 			"office": "Q19808845",
 			"from": "1391-08-09",
 			"to": "1396"
@@ -177,6 +200,8 @@
 			"name": "Galcerand de Vilanova",
 			"wiki": "Galcerand_de_Vilanova",
 			"importance": 1,
+			"born": "1400~c",
+			"died": "1415",
 			"office": "Q19808790",
 			"from": "1396",
 			"to": "1415-04-24"
@@ -186,6 +211,8 @@
 			"name": "Matthew, Count of Foix",
 			"wiki": "Matthew,_Count_of_Foix",
 			"importance": 16,
+			"born": "1363",
+			"died": "1398-08",
 			"office": "Q19808845",
 			"from": "1396",
 			"to": "1398-08"
@@ -195,6 +222,8 @@
 			"name": "Archambaud",
 			"wiki": "Archambaud_of_Grailly",
 			"importance": 12,
+			"born": "1330",
+			"died": "1412",
 			"office": "Q19808845",
 			"from": "1398",
 			"to": "1412"
@@ -204,6 +233,8 @@
 			"name": "Isabella, Countess of Foix",
 			"wiki": "Isabella_of_Foix",
 			"importance": 14,
+			"born": "1361",
+			"died": "1412",
 			"office": "Q19808845",
 			"from": "1398-08",
 			"to": "1413"
@@ -213,6 +244,8 @@
 			"name": "John I, Count of Foix",
 			"wiki": "John_I_of_Foix",
 			"importance": 15,
+			"born": "1382",
+			"died": "1436-05-13",
 			"office": "Q19808845",
 			"from": "1413",
 			"to": "1436-05-13"
@@ -222,6 +255,7 @@
 			"name": "Francesc de Tovia",
 			"wiki": "Francesc_de_Tovia",
 			"importance": 2,
+			"died": "1436",
 			"office": "Q19808790",
 			"from": "1416",
 			"to": "1436"
@@ -231,6 +265,8 @@
 			"name": "Gaston IV of Foix",
 			"wiki": "Gaston_IV_of_Foix",
 			"importance": 21,
+			"born": "1423-03-07",
+			"died": "1472-07-19",
 			"office": "Q19808845",
 			"from": "1436-05-13",
 			"to": "1472-08-03"
@@ -240,6 +276,8 @@
 			"name": "Arnau Roger de Pallars",
 			"wiki": "Arnau_Roger_de_Pallars",
 			"importance": 3,
+			"born": "1408",
+			"died": "1461-08-25",
 			"office": "Q19808790",
 			"from": "1436-07-28",
 			"to": "1461-08-25"
@@ -249,6 +287,8 @@
 			"name": "Jaime Cardona",
 			"wiki": "Jaume_Cardona",
 			"importance": 9,
+			"born": "1405",
+			"died": "1466-12-10",
 			"office": "Q19808790",
 			"from": "1461-10-02",
 			"to": "1466-12-10"
@@ -258,6 +298,7 @@
 			"name": "Roderic de Borja i Escrivà",
 			"wiki": "Roderic_de_Borja_i_Escrivà",
 			"importance": 3,
+			"died": "1478",
 			"office": "Q19808790",
 			"from": "1467-12-06",
 			"to": "1472-12-20"
@@ -267,6 +308,8 @@
 			"name": "Francis Phoebus of Navarre",
 			"wiki": "Francis_Phoebus",
 			"importance": 31,
+			"born": "1467-04-27",
+			"died": "1483-02-08",
 			"office": "Q19808845",
 			"from": "1472",
 			"to": "1483"
@@ -276,6 +319,8 @@
 			"name": "Pere Folc de Cardona",
 			"wiki": "Pedro_Folc_de_Cardona",
 			"importance": 7,
+			"born": "1445",
+			"died": "1530-04-21",
 			"office": "Q19808790",
 			"from": "1472-12-20",
 			"to": "1512"
@@ -285,6 +330,8 @@
 			"name": "Catherine of Navarre",
 			"wiki": "Catherine_of_Navarre",
 			"importance": 37,
+			"born": "1470-04-18",
+			"died": "1517-02-12",
 			"office": "Q19808845",
 			"from": "1483-02-08",
 			"to": "1512"
@@ -294,6 +341,8 @@
 			"name": "Catherine of Navarre",
 			"wiki": "Catherine_of_Navarre",
 			"importance": 37,
+			"born": "1470-04-18",
+			"died": "1517-02-12",
 			"office": "Q19808845",
 			"from": "1513",
 			"to": "1517-02-22"
@@ -303,6 +352,8 @@
 			"name": "Pere Folc de Cardona",
 			"wiki": "Pedro_Folc_de_Cardona",
 			"importance": 7,
+			"born": "1445",
+			"died": "1530-04-21",
 			"office": "Q19808790",
 			"from": "1513",
 			"to": "1515-01-18"
@@ -311,6 +362,7 @@
 			"wd": "Q20003480",
 			"name": "Joan d'Espés",
 			"importance": 3,
+			"died": "1530-11-03",
 			"office": "Q19808790",
 			"from": "1515-04-28",
 			"to": "1530-11-03"
@@ -320,6 +372,8 @@
 			"name": "Henri II of Navarre",
 			"wiki": "Henry_II_of_Navarre",
 			"importance": 41,
+			"born": "1503-04-18",
+			"died": "1555-05-24",
 			"office": "Q19808845",
 			"from": "1517-02-22",
 			"to": "1555-06-04"
@@ -328,6 +382,7 @@
 			"wd": "Q61898689",
 			"name": "Pedro Jordán de Urríes",
 			"importance": 1,
+			"died": "1533-01-20",
 			"office": "Q19808790",
 			"from": "1532-05-25",
 			"to": "1533-01-20"
@@ -337,6 +392,7 @@
 			"name": "Francisco de Urries",
 			"wiki": "Francisco_de_Urríes",
 			"importance": 3,
+			"died": "1551-11-05",
 			"office": "Q19808790",
 			"from": "1534-06-18",
 			"to": "1551-11-05"
@@ -345,6 +401,8 @@
 			"wd": "Q11936956",
 			"name": "Miquel Despuig",
 			"importance": 3,
+			"born": "1600~c",
+			"died": "1559-12-01",
 			"office": "Q19808790",
 			"from": "1552-11-01",
 			"to": "1556-04-23"
@@ -354,6 +412,8 @@
 			"name": "Jeanne d'Albret",
 			"wiki": "Jeanne_d'Albret",
 			"importance": 50,
+			"born": "1528-01-07",
+			"died": "1572-06-09",
 			"office": "Q19808845",
 			"from": "1555-06-04",
 			"to": "1572-06-19"
@@ -363,6 +423,8 @@
 			"name": "Juan García Pérez y Oliván",
 			"wiki": "Joan_Perez_Garcia_de_Olivan",
 			"importance": 2,
+			"born": "1500",
+			"died": "1560-10-03",
 			"office": "Q19808790",
 			"from": "1556-05-04",
 			"to": "1560-10-03"
@@ -371,6 +433,8 @@
 			"wd": "Q61748795",
 			"name": "Pere de Castellet d'Icard",
 			"importance": 1,
+			"born": "1550~c",
+			"died": "1571-02-11",
 			"office": "Q19808790",
 			"from": "1561-08-18",
 			"to": "1571-02-11"
@@ -380,6 +444,8 @@
 			"name": "Henry IV of France",
 			"wiki": "Henry_IV_of_France",
 			"importance": 105,
+			"born": "1553-12-23",
+			"died": "1610-05-14",
 			"office": "Q19808845",
 			"from": "1572-06-19",
 			"to": "1610-05-14"
@@ -388,6 +454,8 @@
 			"wd": "Q5931395",
 			"name": "Joan Dimas Lloris",
 			"importance": 2,
+			"born": "1600~c",
+			"died": "1598-08-08",
 			"office": "Q19808790",
 			"from": "1572-06-19",
 			"to": "1576-07-14"
@@ -396,6 +464,8 @@
 			"wd": "Q11936920",
 			"name": "Miquel Jeroni Morell",
 			"importance": 1,
+			"born": "1531",
+			"died": "1579-09-02",
 			"office": "Q19808790",
 			"from": "1578-03-03",
 			"to": "1579-09-02"
@@ -404,6 +474,7 @@
 			"wd": "Q61982478",
 			"name": "Hug Ambròs de Montcada",
 			"importance": 1,
+			"died": "1586-12-08",
 			"office": "Q19808790",
 			"from": "1580-05-19",
 			"to": "1586-12-08"
@@ -412,6 +483,8 @@
 			"wd": "Q4212873",
 			"name": "Andrés Capella",
 			"importance": 3,
+			"born": "1529",
+			"died": "1610-09-22",
 			"office": "Q19808790",
 			"from": "1588-01-29",
 			"to": "1609-09-22"
@@ -421,6 +494,8 @@
 			"name": "Louis XIII of France",
 			"wiki": "Louis_XIII",
 			"importance": 96,
+			"born": "1601-09-27",
+			"died": "1643-05-14",
 			"office": "Q19808845",
 			"from": "1610-05-14",
 			"to": "1643-05-14"
@@ -429,6 +504,8 @@
 			"wd": "Q62522762",
 			"name": "Bernat de Salbà i de Salbà",
 			"importance": 1,
+			"born": "1553",
+			"died": "1620",
 			"office": "Q19808790",
 			"from": "1610-05-26",
 			"to": "1620-02-24"
@@ -438,6 +515,8 @@
 			"name": "Luis Díez de Aux y Armendáriz",
 			"wiki": "Luis_Díez_de_Aux_y_Armendáriz",
 			"importance": 4,
+			"born": "1562",
+			"died": "1627-01-03",
 			"office": "Q19808790",
 			"from": "1622-08-08",
 			"to": "1627-01-03"
@@ -447,6 +526,8 @@
 			"name": "Antonio Pérez",
 			"wiki": "Antonio_Pérez_(bishop)",
 			"importance": 4,
+			"born": "1562-05-12",
+			"died": "1637-05-11",
 			"office": "Q19808790",
 			"from": "1627-05-17",
 			"to": "1633-02-21"
@@ -456,6 +537,8 @@
 			"name": "Pau Duran",
 			"wiki": "Pau_Duran",
 			"importance": 2,
+			"born": "1582-12-31",
+			"died": "1651-02-18",
 			"office": "Q19808790",
 			"from": "1634-01-09",
 			"to": "1651-02"
@@ -465,6 +548,8 @@
 			"name": "Louis XIV of France",
 			"wiki": "Louis_XIV",
 			"importance": 185,
+			"born": "1638-09-05",
+			"died": "1715-09-01",
 			"office": "Q19808845",
 			"from": "1643-05-14",
 			"to": "1715-09-01"
@@ -473,6 +558,8 @@
 			"wd": "Q60582704",
 			"name": "Llorenç Barutell i Puigmarí",
 			"importance": 1,
+			"born": "1595",
+			"died": "1658",
 			"office": "Q19808790",
 			"from": "1651-02",
 			"to": "1659"
@@ -482,6 +569,8 @@
 			"name": "Juan Manuel de Espinosa",
 			"wiki": "Juan_Manuel_de_Espinosa",
 			"importance": 3,
+			"born": "1597",
+			"died": "1679-02-12",
 			"office": "Q19808790",
 			"from": "1653-05-25",
 			"to": "1663-11-26"
@@ -490,6 +579,8 @@
 			"wd": "Q17301516",
 			"name": "Melcior de Palau i Boscà",
 			"importance": 2,
+			"born": "1600",
+			"died": "1670-04-29",
 			"office": "Q19808790",
 			"from": "1664-04-04",
 			"to": "1670-04-29"
@@ -498,6 +589,8 @@
 			"wd": "Q61439140",
 			"name": "Pedro de Copons i de Teixidor",
 			"importance": 1,
+			"born": "1620",
+			"died": "1681-03-16",
 			"office": "Q19808790",
 			"from": "1670-12-22",
 			"to": "1681-03-16"
@@ -506,6 +599,8 @@
 			"wd": "Q21402392",
 			"name": "Joan Baptista Desbach i Martorell",
 			"importance": 1,
+			"born": "1617-04-06",
+			"died": "1688-08-16",
 			"office": "Q19808790",
 			"from": "1682-02-16",
 			"to": "1688-08-16"
@@ -514,6 +609,8 @@
 			"wd": "Q19301354",
 			"name": "Oleguer de Montserrat i Rufet",
 			"importance": 1,
+			"born": "1618",
+			"died": "1694-10-19",
 			"office": "Q19808790",
 			"from": "1689-05-23",
 			"to": "1694-10-19"
@@ -522,6 +619,8 @@
 			"wd": "Q36033725",
 			"name": "Francesc Julià Cano i Thebar",
 			"importance": 1,
+			"born": "1645",
+			"died": "1719-04-20",
 			"office": "Q19808790",
 			"from": "1695-07-04",
 			"to": "1714-01-17"
@@ -530,6 +629,8 @@
 			"wd": "Q35946084",
 			"name": "Simeó de Guinda i Apeztegui",
 			"importance": 3,
+			"born": "1660",
+			"died": "1737-08-27",
 			"office": "Q19808790",
 			"from": "1714-09-17",
 			"to": "1737-08-27"
@@ -538,6 +639,8 @@
 			"wd": "Q36208465",
 			"name": "Jorge Curado y Torreblanca",
 			"importance": 3,
+			"born": "1682-04-23",
+			"died": "1749-07-05",
 			"office": "Q19808790",
 			"from": "1738-05-05",
 			"to": "1747-05-12"
@@ -547,6 +650,8 @@
 			"name": "Sebastián de Emparan",
 			"wiki": "Sebastià_de_Victoria_Emparán_y_Loyola",
 			"importance": 5,
+			"born": "1683-01-21",
+			"died": "1756-10-02",
 			"office": "Q19808790",
 			"from": "1747-05-15",
 			"to": "1756-10-02"
@@ -556,6 +661,8 @@
 			"name": "Francisco José Catalán de Ocón",
 			"wiki": "Francesc_Josep_Catalán_de_Ocón",
 			"importance": 3,
+			"born": "1701-05-02",
+			"died": "1762-09-08",
 			"office": "Q19808790",
 			"from": "1757-03-28",
 			"to": "1762-09-08"
@@ -565,6 +672,8 @@
 			"name": "Francesc Fernández de Xátiva y Contreras",
 			"wiki": "Francisco_Fernández_de_Xátiva",
 			"importance": 3,
+			"born": "1704-08-13",
+			"died": "1771-04-22",
 			"office": "Q19808790",
 			"from": "1763-03-21",
 			"to": "1771-04-22"
@@ -574,6 +683,8 @@
 			"name": "Joaquín de Santiyán y Valdivielso",
 			"wiki": "Joaquín_de_Santiyán_y_Valdivieso",
 			"importance": 4,
+			"born": "1733",
+			"died": "1783-07-05",
 			"office": "Q19808790",
 			"from": "1771-10-03",
 			"to": "1779-03-01"
@@ -583,6 +694,8 @@
 			"name": "Louis XVI of France",
 			"wiki": "Louis_XVI",
 			"importance": 126,
+			"born": "1754-08-23",
+			"died": "1793-01-21",
 			"office": "Q19808845",
 			"from": "1774-05-10",
 			"to": "1792-08-10"
@@ -592,6 +705,8 @@
 			"name": "Juan de García y Montenegro",
 			"wiki": "Juan_de_García_y_Montenegro",
 			"importance": 4,
+			"born": "1716-07-21",
+			"died": "1783-05-23",
 			"office": "Q19808790",
 			"from": "1780-09-18",
 			"to": "1783-05-23"
@@ -601,6 +716,8 @@
 			"name": "Josep de Boltas",
 			"wiki": "Josep_de_Boltas",
 			"importance": 5,
+			"born": "1738-10-11",
+			"died": "1795-12-08",
 			"office": "Q19808790",
 			"from": "1785-02-14",
 			"to": "1795-12-08"
@@ -610,6 +727,8 @@
 			"name": "Francesc Antoni de la Dueña y Cisneros",
 			"wiki": "Francesc_Antoni_de_la_Dueña_y_Cisneros",
 			"importance": 6,
+			"born": "1753-11-17",
+			"died": "1821-11-08",
 			"office": "Q19808790",
 			"from": "1797-07-24",
 			"to": "1812-01-26"
@@ -619,6 +738,8 @@
 			"name": "Napoleon",
 			"wiki": "Napoleon",
 			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
 			"office": "Q19808845",
 			"from": "1806",
 			"to": "1812-01-26"
@@ -628,6 +749,8 @@
 			"name": "Francesc Antoni de la Dueña y Cisneros",
 			"wiki": "Francesc_Antoni_de_la_Dueña_y_Cisneros",
 			"importance": 6,
+			"born": "1753-11-17",
+			"died": "1821-11-08",
 			"office": "Q19808790",
 			"from": "1814-05-30",
 			"to": "1816-09-23"
@@ -637,6 +760,8 @@
 			"name": "Louis XVIII of France",
 			"wiki": "Louis_XVIII",
 			"importance": 90,
+			"born": "1755-11-17",
+			"died": "1824-09-16",
 			"office": "Q19808845",
 			"from": "1814-05-30",
 			"to": "1815-03-20"
@@ -646,6 +771,8 @@
 			"name": "Napoleon",
 			"wiki": "Napoleon",
 			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
 			"office": "Q19808845",
 			"from": "1815-03-20",
 			"to": "1815-06-22"
@@ -655,6 +782,8 @@
 			"name": "Napoleon II",
 			"wiki": "Napoleon_II",
 			"importance": 78,
+			"born": "1811-03-20",
+			"died": "1832-07-22",
 			"office": "Q19808845",
 			"from": "1815-06-22",
 			"to": "1815-07-07"
@@ -664,6 +793,8 @@
 			"name": "Louis XVIII of France",
 			"wiki": "Louis_XVIII",
 			"importance": 90,
+			"born": "1755-11-17",
+			"died": "1824-09-16",
 			"office": "Q19808845",
 			"from": "1815-07-08",
 			"to": "1824-09-16"
@@ -673,6 +804,8 @@
 			"name": "Bernardo Francés y Caballero",
 			"wiki": "Bernat_Francés_Caballero_i_Mathet",
 			"importance": 6,
+			"born": "1774",
+			"died": "1843",
 			"office": "Q19808790",
 			"from": "1817-05-26",
 			"to": "1824-08-23"
@@ -682,6 +815,8 @@
 			"name": "Charles X of France",
 			"wiki": "Charles_X_of_France",
 			"importance": 86,
+			"born": "1757-10-09",
+			"died": "1836-11-06",
 			"office": "Q19808845",
 			"from": "1824-09-16",
 			"to": "1830-08-02"
@@ -691,6 +826,8 @@
 			"name": "Bonifaci López y Pulido",
 			"wiki": "Bonifacio_López_Pulido",
 			"importance": 4,
+			"born": "1774-05-14",
+			"died": "1827-12-03",
 			"office": "Q19808790",
 			"from": "1824-10-28",
 			"to": "1827-05-21"
@@ -700,6 +837,8 @@
 			"name": "Simó de Guardiola y Hortoneda",
 			"wiki": "Simó_de_Guardiola_i_Hortoneda",
 			"importance": 7,
+			"born": "1773-06-06",
+			"died": "1851-08-22",
 			"office": "Q19808790",
 			"from": "1827-06-25",
 			"to": "1851-08-22"
@@ -709,6 +848,8 @@
 			"name": "Louis-Philippe I",
 			"wiki": "Louis_Philippe_I",
 			"importance": 84,
+			"born": "1773-10-06",
+			"died": "1850-08-26",
 			"office": "Q19808845",
 			"from": "1830-08-09",
 			"to": "1848-02-24"
@@ -718,6 +859,8 @@
 			"name": "Napoleon III",
 			"wiki": "Napoleon_III",
 			"importance": 128,
+			"born": "1808-04-20",
+			"died": "1873-01-09",
 			"office": "Q19808845",
 			"from": "1848-12-20",
 			"to": "1870-09-04"
@@ -727,6 +870,8 @@
 			"name": "Josep Caixal i Estradé",
 			"wiki": "Josep_Caixal_i_Estradé",
 			"importance": 8,
+			"born": "1803-07-09",
+			"died": "1879-08-26",
 			"office": "Q19808790",
 			"from": "1852-11-30",
 			"to": "1879-08-26"
@@ -736,6 +881,8 @@
 			"name": "Adolphe Thiers",
 			"wiki": "Adolphe_Thiers",
 			"importance": 85,
+			"born": "1797-04-15",
+			"died": "1877-09-03",
 			"office": "Q19808845",
 			"from": "1871-08-31",
 			"to": "1873-05-24"
@@ -745,6 +892,8 @@
 			"name": "Patrice de MacMahon",
 			"wiki": "Patrice_de_MacMahon",
 			"importance": 78,
+			"born": "1808-06-13",
+			"died": "1893-10-17",
 			"office": "Q19808845",
 			"from": "1873-05-24",
 			"to": "1879-01-30"
@@ -754,6 +903,8 @@
 			"name": "Jules Grévy",
 			"wiki": "Jules_Grévy",
 			"importance": 60,
+			"born": "1807-08-15",
+			"died": "1891-09-09",
 			"office": "Q19808845",
 			"from": "1879-01-30",
 			"to": "1887-12-02"
@@ -763,6 +914,8 @@
 			"name": "Salvador Casañas y Pagés",
 			"wiki": "Salvador_Casañas_y_Pagés",
 			"importance": 12,
+			"born": "1834-09-05",
+			"died": "1908-10-27",
 			"office": "Q19808790",
 			"from": "1879-02-07",
 			"to": "1901-04-18"
@@ -772,6 +925,8 @@
 			"name": "Sadi Carnot",
 			"wiki": "Sadi_Carnot_(statesman)",
 			"importance": 60,
+			"born": "1837-08-11",
+			"died": "1894-06-24",
 			"office": "Q19808845",
 			"from": "1887-12-03",
 			"to": "1894-06-25"
@@ -781,6 +936,8 @@
 			"name": "Jean Casimir-Perier",
 			"wiki": "Jean_Casimir-Perier",
 			"importance": 55,
+			"born": "1847-11-08",
+			"died": "1907-03-11",
 			"office": "Q19808845",
 			"from": "1894-06-27",
 			"to": "1895-01-16"
@@ -790,6 +947,8 @@
 			"name": "Félix Faure",
 			"wiki": "Félix_Faure",
 			"importance": 57,
+			"born": "1841-01-30",
+			"died": "1899-02-16",
 			"office": "Q19808845",
 			"from": "1895-01-17",
 			"to": "1899-02-16"
@@ -799,6 +958,8 @@
 			"name": "Émile Loubet",
 			"wiki": "Émile_Loubet",
 			"importance": 56,
+			"born": "1838-12-31",
+			"died": "1929-12-20",
 			"office": "Q19808845",
 			"from": "1899-02-18",
 			"to": "1906-02-18"
@@ -808,6 +969,8 @@
 			"name": "Ramon Riu i Cabanes",
 			"wiki": "Ramon_Riu_i_Cabanes",
 			"importance": 7,
+			"born": "1852-06-17",
+			"died": "1901-12-27",
 			"office": "Q19808790",
 			"from": "1901-04-18",
 			"to": "1901-12-27"
@@ -816,6 +979,8 @@
 			"wd": "Q9360166",
 			"name": "Toribio Martín",
 			"importance": 1,
+			"born": "1874",
+			"died": "2000~c",
 			"office": "Q19808790",
 			"from": "1902-01-02",
 			"to": "1902-06-09"
@@ -825,6 +990,8 @@
 			"name": "Joan Josep Laguarda i Fenollera",
 			"wiki": "Joan_Josep_Laguarda_i_Fenollera",
 			"importance": 9,
+			"born": "1866-04-22",
+			"died": "1913-12-04",
 			"office": "Q19808790",
 			"from": "1902-06-09",
 			"to": "1906-12-06"
@@ -834,6 +1001,8 @@
 			"name": "Armand Fallières",
 			"wiki": "Armand_Fallières",
 			"importance": 61,
+			"born": "1841-11-06",
+			"died": "1931-06-22",
 			"office": "Q19808845",
 			"from": "1906-02-18",
 			"to": "1913-02-18"
@@ -851,6 +1020,8 @@
 			"name": "Juan Benlloch i Vivó",
 			"wiki": "Juan_Benlloch_i_Vivó",
 			"importance": 18,
+			"born": "1864-12-29",
+			"died": "1926-02-14",
 			"office": "Q19808790",
 			"from": "1907-06",
 			"to": "1919-01-07"
@@ -860,6 +1031,8 @@
 			"name": "Raymond Poincaré",
 			"wiki": "Raymond_Poincaré",
 			"importance": 79,
+			"born": "1860-08-20",
+			"died": "1934-10-15",
 			"office": "Q19808845",
 			"from": "1913-02-18",
 			"to": "1920-02-18"
@@ -868,6 +1041,8 @@
 			"wd": "Q11723353",
 			"name": "Jaume Viladrich i Gaspar",
 			"importance": 4,
+			"born": "1865-01-14",
+			"died": "1926-09-20",
 			"office": "Q19808790",
 			"from": "1919-07-02",
 			"to": "1920-05-23"
@@ -877,6 +1052,8 @@
 			"name": "Justí Guitart i Vilardebó",
 			"wiki": "Justí_Guitart_i_Vilardebó",
 			"importance": 10,
+			"born": "1875-12-16",
+			"died": "1940-01-30",
 			"office": "Q19808790",
 			"from": "1920-01-09",
 			"to": "1940-01-31"
@@ -886,6 +1063,8 @@
 			"name": "Paul Deschanel",
 			"wiki": "Paul_Deschanel",
 			"importance": 54,
+			"born": "1855-02-13",
+			"died": "1922-04-28",
 			"office": "Q19808845",
 			"from": "1920-02-18",
 			"to": "1920-09-21"
@@ -895,6 +1074,8 @@
 			"name": "Alexandre Millerand",
 			"wiki": "Alexandre_Millerand",
 			"importance": 63,
+			"born": "1859-02-10",
+			"died": "1943-04-07",
 			"office": "Q19808845",
 			"from": "1920-09-23",
 			"to": "1924-06-11"
@@ -904,6 +1085,8 @@
 			"name": "Gaston Doumergue",
 			"wiki": "Gaston_Doumergue",
 			"importance": 60,
+			"born": "1863-08-01",
+			"died": "1937-06-18",
 			"office": "Q19808845",
 			"from": "1924-06-13",
 			"to": "1931-06-13"
@@ -913,6 +1096,8 @@
 			"name": "Paul Doumer",
 			"wiki": "Paul_Doumer",
 			"importance": 61,
+			"born": "1857-03-22",
+			"died": "1932-05-07",
 			"office": "Q19808845",
 			"from": "1931-06-13",
 			"to": "1932-05-07"
@@ -922,6 +1107,8 @@
 			"name": "Albert Lebrun",
 			"wiki": "Albert_Lebrun",
 			"importance": 66,
+			"born": "1871-08-29",
+			"died": "1950-03-06",
 			"office": "Q19808845",
 			"from": "1932-05-10",
 			"to": "1940-07-11"
@@ -930,6 +1117,8 @@
 			"wd": "Q3430238",
 			"name": "Ricard Fornesa i Puigdemasa",
 			"importance": 3,
+			"born": "1883",
+			"died": "1943",
 			"office": "Q19808790",
 			"from": "1940-02-02",
 			"to": "1943-04-15"
@@ -939,6 +1128,8 @@
 			"name": "Philippe Pétain",
 			"wiki": "Philippe_Pétain",
 			"importance": 97,
+			"born": "1856-04-24",
+			"died": "1951-07-23",
 			"office": "Q19808845",
 			"from": "1940-07-11",
 			"to": "1944-08-20"
@@ -948,6 +1139,8 @@
 			"name": "Ramon Iglesias i Navarri",
 			"wiki": "Ramón_Iglesias_i_Navarri",
 			"importance": 10,
+			"born": "1889-01-28",
+			"died": "1972-03-31",
 			"office": "Q19808790",
 			"from": "1942-12-29",
 			"to": "1969-04-29"
@@ -957,6 +1150,8 @@
 			"name": "Charles de Gaulle",
 			"wiki": "Charles_de_Gaulle",
 			"importance": 224,
+			"born": "1890-11-22",
+			"died": "1970-11-09",
 			"office": "Q19808845",
 			"from": "1944-08-20",
 			"to": "1946-01-20"
@@ -966,6 +1161,8 @@
 			"name": "Félix Gouin",
 			"wiki": "Félix_Gouin",
 			"importance": 38,
+			"born": "1884-10-04",
+			"died": "1977-10-25",
 			"office": "Q19808845",
 			"from": "1946-01-26",
 			"to": "1946-06-24"
@@ -975,6 +1172,8 @@
 			"name": "Georges Bidault",
 			"wiki": "Georges_Bidault",
 			"importance": 44,
+			"born": "1899-10-05",
+			"died": "1983-01-27",
 			"office": "Q19808845",
 			"from": "1946-06-24",
 			"to": "1947"
@@ -984,6 +1183,8 @@
 			"name": "Vincent Auriol",
 			"wiki": "Vincent_Auriol",
 			"importance": 63,
+			"born": "1884-08-27",
+			"died": "1966-01-01",
 			"office": "Q19808845",
 			"from": "1947-01-16",
 			"to": "1954-01-16"
@@ -993,6 +1194,8 @@
 			"name": "René Coty",
 			"wiki": "René_Coty",
 			"importance": 59,
+			"born": "1882-03-20",
+			"died": "1962-11-22",
 			"office": "Q19808845",
 			"from": "1954-01-16",
 			"to": "1959-01-08"
@@ -1002,6 +1205,8 @@
 			"name": "Charles de Gaulle",
 			"wiki": "Charles_de_Gaulle",
 			"importance": 224,
+			"born": "1890-11-22",
+			"died": "1970-11-09",
 			"office": "Q19808845",
 			"from": "1959-01-08",
 			"to": "1969-04-28"
@@ -1011,6 +1216,8 @@
 			"name": "Alain Poher",
 			"wiki": "Alain_Poher",
 			"importance": 50,
+			"born": "1909-04-17",
+			"died": "1996-12-09",
 			"office": "Q19808845",
 			"from": "1969-04-28",
 			"to": "1969-06-20"
@@ -1020,6 +1227,8 @@
 			"name": "Ramon Malla Call",
 			"wiki": "Ramón_Malla_Call",
 			"importance": 13,
+			"born": "1922-09-04",
+			"died": "2014-04-18",
 			"office": "Q19808790",
 			"from": "1969-04-29",
 			"to": "1971-01-31"
@@ -1029,6 +1238,8 @@
 			"name": "Georges Pompidou",
 			"wiki": "Georges_Pompidou",
 			"importance": 143,
+			"born": "1911-07-05",
+			"died": "1974-04-02",
 			"office": "Q19808845",
 			"from": "1969-06-20",
 			"to": "1974-04-02"
@@ -1038,6 +1249,8 @@
 			"name": "Joan Martí i Alanis",
 			"wiki": "Joan_Martí_i_Alanis",
 			"importance": 17,
+			"born": "1928-11-29",
+			"died": "2009-10-11",
 			"office": "Q19808790",
 			"from": "1971-01-31",
 			"to": "2003-05-12"
@@ -1047,6 +1260,8 @@
 			"name": "Alain Poher",
 			"wiki": "Alain_Poher",
 			"importance": 50,
+			"born": "1909-04-17",
+			"died": "1996-12-09",
 			"office": "Q19808845",
 			"from": "1974-04-03",
 			"to": "1974-05-27"
@@ -1056,6 +1271,8 @@
 			"name": "Valéry Giscard d'Estaing",
 			"wiki": "Valéry_Giscard_d'Estaing",
 			"importance": 116,
+			"born": "1926-02-02",
+			"died": "2020-12-02",
 			"office": "Q19808845",
 			"from": "1974-05-27",
 			"to": "1981-05-21"
@@ -1065,6 +1282,8 @@
 			"name": "François Mitterrand",
 			"wiki": "François_Mitterrand",
 			"importance": 135,
+			"born": "1916-10-26",
+			"died": "1996-01-08",
 			"office": "Q19808845",
 			"from": "1981-05-21",
 			"to": "1995-05-17"
@@ -1074,6 +1293,8 @@
 			"name": "Jacques Chirac",
 			"wiki": "Jacques_Chirac",
 			"importance": 160,
+			"born": "1932-11-29",
+			"died": "2019-09-26",
 			"office": "Q19808845",
 			"from": "1995-05-17",
 			"to": "2007-05-16"
@@ -1083,6 +1304,7 @@
 			"name": "Joan Enric Vives Sicília",
 			"wiki": "Joan_Enric_Vives_i_Sicília",
 			"importance": 60,
+			"born": "1949-07-24",
 			"office": "Q19808790",
 			"from": "2003-05-12",
 			"to": "2025-05-31"
@@ -1092,6 +1314,7 @@
 			"name": "Nicolas Sarkozy",
 			"wiki": "Nicolas_Sarkozy",
 			"importance": 193,
+			"born": "1955-01-28",
 			"office": "Q19808845",
 			"from": "2007",
 			"to": "2012"
@@ -1101,6 +1324,7 @@
 			"name": "François Hollande",
 			"wiki": "François_Hollande",
 			"importance": 217,
+			"born": "1954-08-12",
 			"office": "Q19808845",
 			"from": "2012-05-15",
 			"to": "2017-05-14"
@@ -1110,6 +1334,7 @@
 			"name": "Emmanuel Macron",
 			"wiki": "Emmanuel_Macron",
 			"importance": 205,
+			"born": "1977-12-21",
 			"office": "Q19808845",
 			"from": "2017-05-14"
 		},
@@ -1118,6 +1343,7 @@
 			"name": "Josep-Lluís Serrano Pentinat",
 			"wiki": "Josep-Lluís_Serrano_Pentinat",
 			"importance": 34,
+			"born": "1977-03-19",
 			"office": "Q19808790",
 			"from": "2025-05-31"
 		}

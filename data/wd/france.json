@@ -45,6 +45,8 @@
 			"name": "Louis-Eugène Cavaignac",
 			"wiki": "Louis-Eugène_Cavaignac",
 			"importance": 42,
+			"born": "1802-10-15",
+			"died": "1857-10-28",
 			"office": "Q191954",
 			"from": "1848-06-28",
 			"to": "1848-12-20"
@@ -54,6 +56,8 @@
 			"name": "Napoleon III",
 			"wiki": "Napoleon_III",
 			"importance": 128,
+			"born": "1808-04-20",
+			"died": "1873-01-09",
 			"office": "Q191954",
 			"from": "1848-12-20",
 			"to": "1852-12-02"
@@ -63,6 +67,8 @@
 			"name": "Louis Jules Trochu",
 			"wiki": "Louis-Jules_Trochu",
 			"importance": 39,
+			"born": "1815-03-12",
+			"died": "1896-10-07",
 			"office": "Q191954",
 			"from": "1870-09-04",
 			"to": "1871-01-22"
@@ -72,6 +78,8 @@
 			"name": "Adolphe Thiers",
 			"wiki": "Adolphe_Thiers",
 			"importance": 85,
+			"born": "1797-04-15",
+			"died": "1877-09-03",
 			"office": "Q191954",
 			"from": "1871-08-31",
 			"to": "1873-05-24"
@@ -81,6 +89,8 @@
 			"name": "Patrice de MacMahon",
 			"wiki": "Patrice_de_MacMahon",
 			"importance": 78,
+			"born": "1808-06-13",
+			"died": "1893-10-17",
 			"office": "Q191954",
 			"from": "1873-05-24",
 			"to": "1879-01-30"
@@ -90,6 +100,8 @@
 			"name": "Jules Grévy",
 			"wiki": "Jules_Grévy",
 			"importance": 60,
+			"born": "1807-08-15",
+			"died": "1891-09-09",
 			"office": "Q191954",
 			"from": "1879-01-30",
 			"to": "1887-12-02"
@@ -99,6 +111,8 @@
 			"name": "Sadi Carnot",
 			"wiki": "Sadi_Carnot_(statesman)",
 			"importance": 60,
+			"born": "1837-08-11",
+			"died": "1894-06-24",
 			"office": "Q191954",
 			"from": "1887-12-03",
 			"to": "1894-06-25"
@@ -108,6 +122,8 @@
 			"name": "Charles Dupuy",
 			"wiki": "Charles_Dupuy",
 			"importance": 33,
+			"born": "1851-11-05",
+			"died": "1923-07-23",
 			"office": "Q191954",
 			"from": "1894-06-25",
 			"to": "1894-06-27"
@@ -117,6 +133,8 @@
 			"name": "Jean Casimir-Perier",
 			"wiki": "Jean_Casimir-Perier",
 			"importance": 55,
+			"born": "1847-11-08",
+			"died": "1907-03-11",
 			"office": "Q191954",
 			"from": "1894-06-27",
 			"to": "1895-01-16"
@@ -126,6 +144,8 @@
 			"name": "Félix Faure",
 			"wiki": "Félix_Faure",
 			"importance": 57,
+			"born": "1841-01-30",
+			"died": "1899-02-16",
 			"office": "Q191954",
 			"from": "1895-01-17",
 			"to": "1899-02-16"
@@ -135,6 +155,8 @@
 			"name": "Émile Loubet",
 			"wiki": "Émile_Loubet",
 			"importance": 56,
+			"born": "1838-12-31",
+			"died": "1929-12-20",
 			"office": "Q191954",
 			"from": "1899-02-18",
 			"to": "1906-02-18"
@@ -144,6 +166,8 @@
 			"name": "Armand Fallières",
 			"wiki": "Armand_Fallières",
 			"importance": 61,
+			"born": "1841-11-06",
+			"died": "1931-06-22",
 			"office": "Q191954",
 			"from": "1906-02-18",
 			"to": "1913-02-18"
@@ -153,6 +177,8 @@
 			"name": "Raymond Poincaré",
 			"wiki": "Raymond_Poincaré",
 			"importance": 79,
+			"born": "1860-08-20",
+			"died": "1934-10-15",
 			"office": "Q191954",
 			"from": "1913-02-18",
 			"to": "1920-02-18"
@@ -162,6 +188,8 @@
 			"name": "Paul Deschanel",
 			"wiki": "Paul_Deschanel",
 			"importance": 54,
+			"born": "1855-02-13",
+			"died": "1922-04-28",
 			"office": "Q191954",
 			"from": "1920-02-18",
 			"to": "1920-09-21"
@@ -171,6 +199,8 @@
 			"name": "Alexandre Millerand",
 			"wiki": "Alexandre_Millerand",
 			"importance": 63,
+			"born": "1859-02-10",
+			"died": "1943-04-07",
 			"office": "Q191954",
 			"from": "1920-09-23",
 			"to": "1924-06-11"
@@ -180,6 +210,8 @@
 			"name": "Frédéric François-Marsal",
 			"wiki": "Frédéric_François-Marsal",
 			"importance": 25,
+			"born": "1874-03-16",
+			"died": "1958-05-20",
 			"office": "Q191954",
 			"from": "1924-06-11",
 			"to": "1924-06-13"
@@ -189,6 +221,8 @@
 			"name": "Gaston Doumergue",
 			"wiki": "Gaston_Doumergue",
 			"importance": 60,
+			"born": "1863-08-01",
+			"died": "1937-06-18",
 			"office": "Q191954",
 			"from": "1924-06-13",
 			"to": "1931-06-13"
@@ -198,6 +232,8 @@
 			"name": "Paul Doumer",
 			"wiki": "Paul_Doumer",
 			"importance": 61,
+			"born": "1857-03-22",
+			"died": "1932-05-07",
 			"office": "Q191954",
 			"from": "1931-06-13",
 			"to": "1932-05-07"
@@ -207,6 +243,8 @@
 			"name": "Albert Lebrun",
 			"wiki": "Albert_Lebrun",
 			"importance": 66,
+			"born": "1871-08-29",
+			"died": "1950-03-06",
 			"office": "Q191954",
 			"from": "1932-05-10",
 			"to": "1940-07-11"
@@ -216,6 +254,8 @@
 			"name": "Georges Bidault",
 			"wiki": "Georges_Bidault",
 			"importance": 44,
+			"born": "1899-10-05",
+			"died": "1983-01-27",
 			"office": "Q191954",
 			"from": "1946-06-24",
 			"to": "1946-10-14"
@@ -225,6 +265,8 @@
 			"name": "Vincent Auriol",
 			"wiki": "Vincent_Auriol",
 			"importance": 63,
+			"born": "1884-08-27",
+			"died": "1966-01-01",
 			"office": "Q191954",
 			"from": "1947-01-16",
 			"to": "1954-01-16"
@@ -234,6 +276,8 @@
 			"name": "René Coty",
 			"wiki": "René_Coty",
 			"importance": 59,
+			"born": "1882-03-20",
+			"died": "1962-11-22",
 			"office": "Q191954",
 			"from": "1954-01-16",
 			"to": "1959-01-08"
@@ -243,6 +287,8 @@
 			"name": "Charles de Gaulle",
 			"wiki": "Charles_de_Gaulle",
 			"importance": 224,
+			"born": "1890-11-22",
+			"died": "1970-11-09",
 			"office": "Q191954",
 			"from": "1959-01-08",
 			"to": "1969-04-28"
@@ -252,6 +298,8 @@
 			"name": "Alain Poher",
 			"wiki": "Alain_Poher",
 			"importance": 50,
+			"born": "1909-04-17",
+			"died": "1996-12-09",
 			"office": "Q191954",
 			"from": "1969-04-28",
 			"to": "1969-06-20"
@@ -261,6 +309,8 @@
 			"name": "Georges Pompidou",
 			"wiki": "Georges_Pompidou",
 			"importance": 143,
+			"born": "1911-07-05",
+			"died": "1974-04-02",
 			"office": "Q191954",
 			"from": "1969-06-20",
 			"to": "1974-04-02"
@@ -270,6 +320,8 @@
 			"name": "Alain Poher",
 			"wiki": "Alain_Poher",
 			"importance": 50,
+			"born": "1909-04-17",
+			"died": "1996-12-09",
 			"office": "Q191954",
 			"from": "1974-04-03",
 			"to": "1974-05-27"
@@ -279,6 +331,8 @@
 			"name": "Valéry Giscard d'Estaing",
 			"wiki": "Valéry_Giscard_d'Estaing",
 			"importance": 116,
+			"born": "1926-02-02",
+			"died": "2020-12-02",
 			"office": "Q191954",
 			"from": "1974-05-27",
 			"to": "1981-05-21"
@@ -288,6 +342,8 @@
 			"name": "François Mitterrand",
 			"wiki": "François_Mitterrand",
 			"importance": 135,
+			"born": "1916-10-26",
+			"died": "1996-01-08",
 			"office": "Q191954",
 			"from": "1981-05-21",
 			"to": "1995-05-17"
@@ -297,6 +353,8 @@
 			"name": "Jacques Chirac",
 			"wiki": "Jacques_Chirac",
 			"importance": 160,
+			"born": "1932-11-29",
+			"died": "2019-09-26",
 			"office": "Q191954",
 			"from": "1995-05-17",
 			"to": "2007-05-16"
@@ -306,6 +364,7 @@
 			"name": "Nicolas Sarkozy",
 			"wiki": "Nicolas_Sarkozy",
 			"importance": 193,
+			"born": "1955-01-28",
 			"office": "Q191954",
 			"from": "2007-05-16",
 			"to": "2012-05-15"
@@ -315,6 +374,7 @@
 			"name": "François Hollande",
 			"wiki": "François_Hollande",
 			"importance": 217,
+			"born": "1954-08-12",
 			"office": "Q191954",
 			"from": "2012-05-15",
 			"to": "2017-05-14"
@@ -324,6 +384,7 @@
 			"name": "Emmanuel Macron",
 			"wiki": "Emmanuel_Macron",
 			"importance": 205,
+			"born": "1977-12-21",
 			"office": "Q191954",
 			"from": "2017-05-14"
 		},
@@ -340,6 +401,7 @@
 		{
 			"wd": "Q142117172",
 			"name": "Philippe Rickwaert",
+			"born": "1964-03-27",
 			"office": "Q191954"
 		},
 		{

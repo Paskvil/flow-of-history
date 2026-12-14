@@ -33,6 +33,8 @@
 			"name": "Elizabeth II",
 			"wiki": "Elizabeth_II",
 			"importance": 256,
+			"born": "1926-04-21",
+			"died": "2022-09-08",
 			"office": "Q34519859",
 			"from": "1964",
 			"to": "1974"

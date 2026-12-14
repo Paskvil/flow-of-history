@@ -37,6 +37,8 @@
 			"name": "Josip Vidmar",
 			"wiki": "Josip_Vidmar",
 			"importance": 20,
+			"born": "1895-10-14",
+			"died": "1992-04-11",
 			"office": "Q495877",
 			"from": "1943-10-03",
 			"to": "1953-01-30"
@@ -46,6 +48,8 @@
 			"name": "Miha Marinko",
 			"wiki": "Miha_Marinko",
 			"importance": 9,
+			"born": "1900-09-08",
+			"died": "1983-08-19",
 			"office": "Q495877",
 			"from": "1946-06",
 			"to": "1953"
@@ -54,6 +58,8 @@
 			"wd": "Q12059383",
 			"name": "Tone Kropušek",
 			"importance": 4,
+			"born": "1928-11-02",
+			"died": "2017-06",
 			"office": "Q495877",
 			"from": "1973",
 			"to": "1974"
@@ -63,6 +69,8 @@
 			"name": "Sergej Kraigher",
 			"wiki": "Sergej_Kraigher",
 			"importance": 18,
+			"born": "1914-05-30",
+			"died": "2001-01-17",
 			"office": "Q495877",
 			"from": "1974-05",
 			"to": "1979-05"
@@ -71,6 +79,8 @@
 			"wd": "Q30579",
 			"name": "Marijan Brecelj",
 			"importance": 4,
+			"born": "1910-04-23",
+			"died": "1989-01-07",
 			"office": "Q495877",
 			"from": "1974",
 			"to": "1974"
@@ -80,6 +90,8 @@
 			"name": "Viktor Avbelj",
 			"wiki": "Viktor_Avbelj",
 			"importance": 14,
+			"born": "1914-02-26",
+			"died": "1993-04-06",
 			"office": "Q495877",
 			"from": "1979",
 			"to": "1984"
@@ -88,6 +100,8 @@
 			"wd": "Q3504027",
 			"name": "France Popit",
 			"importance": 7,
+			"born": "1921-08-03",
+			"died": "2013-01-25",
 			"office": "Q495877",
 			"from": "1984",
 			"to": "1988"
@@ -97,6 +111,8 @@
 			"name": "Janez Stanovnik",
 			"wiki": "Janez_Stanovnik",
 			"importance": 12,
+			"born": "1922-08-04",
+			"died": "2020-01-31",
 			"office": "Q495877",
 			"from": "1988",
 			"to": "1990"
@@ -106,6 +122,7 @@
 			"name": "Milan Kučan",
 			"wiki": "Milan_Kučan",
 			"importance": 50,
+			"born": "1941-01-14",
 			"office": "Q495877",
 			"from": "1991-10-08",
 			"to": "2002-12-22"
@@ -115,6 +132,8 @@
 			"name": "Janez Drnovšek",
 			"wiki": "Janez_Drnovšek",
 			"importance": 64,
+			"born": "1950-05-17",
+			"died": "2008-02-23",
 			"office": "Q495877",
 			"from": "2002-12-22",
 			"to": "2007-12-23"
@@ -124,6 +143,7 @@
 			"name": "Danilo Türk",
 			"wiki": "Danilo_Türk",
 			"importance": 59,
+			"born": "1952-02-19",
 			"office": "Q495877",
 			"from": "2007-12-23",
 			"to": "2012-12-22"
@@ -133,6 +153,7 @@
 			"name": "Borut Pahor",
 			"wiki": "Borut_Pahor",
 			"importance": 80,
+			"born": "1963-11-02",
 			"office": "Q495877",
 			"from": "2012-12-23",
 			"to": "2022-12-22"
@@ -142,6 +163,7 @@
 			"name": "Nataša Pirc Musar",
 			"wiki": "Nataša_Pirc_Musar",
 			"importance": 55,
+			"born": "1968-05-09",
 			"office": "Q495877",
 			"from": "2022-12-22"
 		}

@@ -41,6 +41,8 @@
 			"name": "Sancho II of León and Castile",
 			"wiki": "Sancho_II_of_Castile_and_León",
 			"importance": 43,
+			"born": "1036",
+			"died": "1072-10-13",
 			"office": "Q58005513",
 			"from": "1065",
 			"to": "1072-10-13"
@@ -50,6 +52,8 @@
 			"name": "Alfonso VI of León and Castile",
 			"wiki": "Alfonso_VI_of_León_and_Castile",
 			"importance": 50,
+			"born": "1040-06",
+			"died": "1109-07-08",
 			"office": "Q58005513",
 			"from": "1072-10-19",
 			"to": "1109-07-08"
@@ -59,6 +63,8 @@
 			"name": "Urraca of León",
 			"wiki": "Urraca_of_León_and_Castile",
 			"importance": 43,
+			"born": "1081",
+			"died": "1126-03-15",
 			"office": "Q58005513",
 			"from": "1109",
 			"to": "1111"
@@ -68,6 +74,8 @@
 			"name": "Alfonso VII of Castile",
 			"wiki": "Alfonso_VII_of_León_and_Castile",
 			"importance": 45,
+			"born": "1105-03-08",
+			"died": "1157-08-28",
 			"office": "Q58005513",
 			"from": "1126",
 			"to": "1157"
@@ -77,6 +85,8 @@
 			"name": "Alfonso VIII of Castile",
 			"wiki": "Alfonso_VIII_of_Castile",
 			"importance": 50,
+			"born": "1155-11-18",
+			"died": "1214-10-12",
 			"office": "Q58005513",
 			"from": "1158",
 			"to": "1214"
@@ -86,6 +96,8 @@
 			"name": "Henry I of Castile",
 			"wiki": "Henry_I_of_Castile",
 			"importance": 35,
+			"born": "1204-04-21",
+			"died": "1217-06-13",
 			"office": "Q58005513",
 			"from": "1214",
 			"to": "1217"
@@ -95,6 +107,8 @@
 			"name": "Berengaria of Castile",
 			"wiki": "Berengaria_of_Castile",
 			"importance": 35,
+			"born": "1180-06-08",
+			"died": "1246-11-15",
 			"office": "Q58005513",
 			"from": "1217-06-13",
 			"to": "1217-07-08"
@@ -104,6 +118,8 @@
 			"name": "Ferdinand III of Castille",
 			"wiki": "Ferdinand_III_of_Castile",
 			"importance": 53,
+			"born": "1199-08-05",
+			"died": "1252-06-06",
 			"office": "Q58005513",
 			"from": "1217-07-08",
 			"to": "1230"

@@ -29,6 +29,8 @@
 			"name": "Abdullah I of Jordan",
 			"wiki": "Abdullah_I_of_Jordan",
 			"importance": 71,
+			"born": "1882-02-02",
+			"died": "1951",
 			"office": "Q14625123",
 			"from": "1946-05-25",
 			"to": "1951-07-20"
@@ -38,6 +40,8 @@
 			"name": "Talal I of Jordan",
 			"wiki": "Talal_of_Jordan",
 			"importance": 52,
+			"born": "1909-02-26",
+			"died": "1972-07-07",
 			"office": "Q14625123",
 			"from": "1951-07-20",
 			"to": "1952-08-11"
@@ -47,6 +51,8 @@
 			"name": "Hussein I of Jordan",
 			"wiki": "Hussein_of_Jordan",
 			"importance": 80,
+			"born": "1935-11-14",
+			"died": "1999-02-07",
 			"office": "Q14625123",
 			"from": "1952-08-11",
 			"to": "1999-02-07"
@@ -56,6 +62,7 @@
 			"name": "Abdullah II of Jordan",
 			"wiki": "Abdullah_II",
 			"importance": 112,
+			"born": "1962-01-30",
 			"office": "Q14625123",
 			"from": "1999-02-07"
 		}

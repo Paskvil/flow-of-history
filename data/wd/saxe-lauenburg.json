@@ -33,6 +33,8 @@
 			"name": "Christian VIII of Denmark",
 			"wiki": "Christian_VIII",
 			"importance": 56,
+			"born": "1786-09-18",
+			"died": "1848-01-20",
 			"office": "Q5313049",
 			"from": "1839-12-03",
 			"to": "1848-01-20"
@@ -42,6 +44,8 @@
 			"name": "Frederick VII of Denmark",
 			"wiki": "Frederick_VII_of_Denmark",
 			"importance": 55,
+			"born": "1808-10-06",
+			"died": "1863-11-15",
 			"office": "Q5313049",
 			"from": "1848-01-20",
 			"to": "1863-11-15"
@@ -51,6 +55,8 @@
 			"name": "Christian IX of Denmark",
 			"wiki": "Christian_IX",
 			"importance": 65,
+			"born": "1818-04-08",
+			"died": "1906-01-29",
 			"office": "Q5313049",
 			"from": "1863-11-15",
 			"to": "1864"
@@ -60,6 +66,8 @@
 			"name": "Frederick VI of Denmark",
 			"wiki": "Frederick_VI_of_Denmark",
 			"importance": 54,
+			"born": "1768-01-28",
+			"died": "1839-12-03",
 			"office": "Q5313049"
 		}
 	]

@@ -37,6 +37,8 @@
 			"name": "Aureolus of Aragon",
 			"wiki": "Aureolus_of_Aragon",
 			"importance": 21,
+			"born": "800~c",
+			"died": "809",
 			"office": "Q58001724",
 			"from": "802",
 			"to": "809"
@@ -46,6 +48,8 @@
 			"name": "Aznar Galíndez I",
 			"wiki": "Aznar_Galíndez_I",
 			"importance": 23,
+			"born": "780",
+			"died": "839",
 			"office": "Q58001724",
 			"from": "809",
 			"to": "820"
@@ -55,6 +59,8 @@
 			"name": "García Galíndez",
 			"wiki": "García_Galíndez",
 			"importance": 18,
+			"born": "780~d",
+			"died": "833",
 			"office": "Q58001724",
 			"from": "820",
 			"to": "833"
@@ -64,6 +70,8 @@
 			"name": "Galindo Garcés",
 			"wiki": "Galindo_Garcés",
 			"importance": 18,
+			"born": "900~c",
+			"died": "844",
 			"office": "Q58001724",
 			"from": "833",
 			"to": "844"
@@ -73,6 +81,8 @@
 			"name": "Galindo Aznárez I",
 			"wiki": "Galindo_Aznárez_I",
 			"importance": 19,
+			"born": "900~c",
+			"died": "867",
 			"office": "Q58001724",
 			"from": "844",
 			"to": "867"
@@ -82,6 +92,8 @@
 			"name": "Aznar Galíndez II",
 			"wiki": "Aznar_Galíndez_II",
 			"importance": 19,
+			"born": "801~c",
+			"died": "893",
 			"office": "Q58001724",
 			"from": "867",
 			"to": "893"
@@ -91,6 +103,8 @@
 			"name": "Galindo Aznárez II",
 			"wiki": "Galindo_Aznárez_II",
 			"importance": 23,
+			"born": "850~c",
+			"died": "922",
 			"office": "Q58001724",
 			"from": "893",
 			"to": "922"
@@ -100,6 +114,8 @@
 			"name": "Andregoto Galíndez",
 			"wiki": "Andregoto_Galíndez",
 			"importance": 22,
+			"born": "910~d",
+			"died": "972",
 			"office": "Q58001724",
 			"from": "922",
 			"to": "942"
@@ -109,6 +125,8 @@
 			"name": "Sancho II of Pamplona",
 			"wiki": "Sancho_II_of_Pamplona",
 			"importance": 31,
+			"born": "936",
+			"died": "994-12",
 			"office": "Q58001724",
 			"from": "970",
 			"to": "994"
@@ -118,6 +136,8 @@
 			"name": "García Sánchez II of Pamplona",
 			"wiki": "García_Sánchez_II_of_Pamplona",
 			"importance": 31,
+			"born": "960~d",
+			"died": "1000-08-04",
 			"office": "Q58001724",
 			"from": "994",
 			"to": "1000"
@@ -127,6 +147,8 @@
 			"name": "Sancho III of Navarre",
 			"wiki": "Sancho_III_of_Pamplona",
 			"importance": 40,
+			"born": "985",
+			"died": "1035-10-24",
 			"office": "Q58001724",
 			"from": "1000",
 			"to": "1035"

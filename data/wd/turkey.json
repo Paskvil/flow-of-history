@@ -29,6 +29,8 @@
 			"name": "Mustafa Kemal Atatürk",
 			"wiki": "Mustafa_Kemal_Atatürk",
 			"importance": 253,
+			"born": "1881",
+			"died": "1938-11-10",
 			"office": "Q1922067",
 			"from": "1923-10-29",
 			"to": "1938-11-10"
@@ -38,6 +40,8 @@
 			"name": "İsmet İnönü",
 			"wiki": "İsmet_İnönü",
 			"importance": 86,
+			"born": "1884-09-24",
+			"died": "1973-12-25",
 			"office": "Q1922067",
 			"from": "1938-11-11",
 			"to": "1950-05-22"
@@ -47,6 +51,8 @@
 			"name": "Celâl Bayar",
 			"wiki": "Celâl_Bayar",
 			"importance": 77,
+			"born": "1883-05-15",
+			"died": "1986-08-22",
 			"office": "Q1922067",
 			"from": "1950-05-27",
 			"to": "1960-05-27"
@@ -56,6 +62,8 @@
 			"name": "Cemal Gürsel",
 			"wiki": "Cemal_Gürsel",
 			"importance": 75,
+			"born": "1895-06-10",
+			"died": "1966-09-14",
 			"office": "Q1922067",
 			"from": "1961-11-10",
 			"to": "1966-02-02"
@@ -65,6 +73,8 @@
 			"name": "Cevdet Sunay",
 			"wiki": "Cevdet_Sunay",
 			"importance": 63,
+			"born": "1899-02-10",
+			"died": "1982-05-22",
 			"office": "Q1922067",
 			"from": "1966-02-02",
 			"to": "1973-03-28"
@@ -74,6 +84,8 @@
 			"name": "İbrahim Şevki Atasagun",
 			"wiki": "İbrahim_Şevki_Atasagun",
 			"importance": 10,
+			"born": "1899",
+			"died": "1984-05-28",
 			"office": "Q1922067",
 			"from": "1966-02-02",
 			"to": "1966-03-28"
@@ -83,6 +95,8 @@
 			"name": "Tekin Arıburun",
 			"wiki": "Tekin_Arıburun",
 			"importance": 9,
+			"born": "1905-10-03",
+			"died": "1993-10-13",
 			"office": "Q1922067",
 			"from": "1973-03-28",
 			"to": "1973-04-06"
@@ -92,6 +106,8 @@
 			"name": "Fahri Korutürk",
 			"wiki": "Fahri_Korutürk",
 			"importance": 66,
+			"born": "1903-08-03",
+			"died": "1987-10-12",
 			"office": "Q1922067",
 			"from": "1973-04-06",
 			"to": "1980-04-06"
@@ -101,6 +117,8 @@
 			"name": "İhsan Sabri Çağlayangil",
 			"wiki": "İhsan_Sabri_Çağlayangil",
 			"importance": 15,
+			"born": "1908-01-01",
+			"died": "1993-12-30",
 			"office": "Q1922067",
 			"from": "1980-04-06",
 			"to": "1980-09-12"
@@ -110,6 +128,8 @@
 			"name": "Kenan Evren",
 			"wiki": "Kenan_Evren",
 			"importance": 73,
+			"born": "1917-06-17",
+			"died": "2015-05-09",
 			"office": "Q1922067",
 			"from": "1980-09-12",
 			"to": "1989-11-09"
@@ -119,6 +139,8 @@
 			"name": "Turgut Özal",
 			"wiki": "Turgut_Özal",
 			"importance": 83,
+			"born": "1927-10-13",
+			"died": "1993-04-17",
 			"office": "Q1922067",
 			"from": "1989-11-09",
 			"to": "1993-04-17"
@@ -128,6 +150,8 @@
 			"name": "Süleyman Demirel",
 			"wiki": "Süleyman_Demirel",
 			"importance": 89,
+			"born": "1924-11-01",
+			"died": "2015-06-17",
 			"office": "Q1922067",
 			"from": "1993-05-16",
 			"to": "2000-05-16"
@@ -137,6 +161,7 @@
 			"name": "Ahmet Necdet Sezer",
 			"wiki": "Ahmet_Necdet_Sezer",
 			"importance": 74,
+			"born": "1941-09-13",
 			"office": "Q1922067",
 			"from": "2000-05-16",
 			"to": "2007-08-28"
@@ -146,6 +171,7 @@
 			"name": "Abdullah Gül",
 			"wiki": "Abdullah_Gül",
 			"importance": 115,
+			"born": "1950-10-29",
 			"office": "Q1922067",
 			"from": "2007-08-28",
 			"to": "2014-08-28"
@@ -155,6 +181,7 @@
 			"name": "Recep Tayyip Erdoğan",
 			"wiki": "Recep_Tayyip_Erdoğan",
 			"importance": 186,
+			"born": "1954-02-26",
 			"office": "Q1922067",
 			"from": "2014-08-28"
 		}

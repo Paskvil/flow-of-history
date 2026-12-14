@@ -41,6 +41,8 @@
 			"name": "Carol I of Romania",
 			"wiki": "Carol_I_of_Romania",
 			"importance": 58,
+			"born": "1839-04-20",
+			"died": "1914-10-10",
 			"office": "Q1788734",
 			"from": "1881-03-15",
 			"to": "1914-10-10"
@@ -50,6 +52,8 @@
 			"name": "Ferdinand I of Romania",
 			"wiki": "Ferdinand_I_of_Romania",
 			"importance": 58,
+			"born": "1865-08-24",
+			"died": "1927-07-20",
 			"office": "Q1788734",
 			"from": "1914-10-10",
 			"to": "1927-07-20"
@@ -59,6 +63,8 @@
 			"name": "Michael I of Romania",
 			"wiki": "Michael_I_of_Romania",
 			"importance": 66,
+			"born": "1921-10-25",
+			"died": "2017-12-05",
 			"office": "Q1788734",
 			"from": "1927-07-20",
 			"to": "1930-06-08"
@@ -68,6 +74,8 @@
 			"name": "Carol II of Romania",
 			"wiki": "Carol_II_of_Romania",
 			"importance": 50,
+			"born": "1893-10-15",
+			"died": "1953-04-04",
 			"office": "Q1788734",
 			"from": "1930-06-08",
 			"to": "1940-09-06"
@@ -77,6 +85,8 @@
 			"name": "Michael I of Romania",
 			"wiki": "Michael_I_of_Romania",
 			"importance": 66,
+			"born": "1921-10-25",
+			"died": "2017-12-05",
 			"office": "Q1788734",
 			"from": "1940-09-06",
 			"to": "1947-12-30"

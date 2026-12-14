@@ -53,6 +53,8 @@
 			"name": "Dragoș, Voivode of Moldavia",
 			"wiki": "Dragoș,_Voivode_of_Moldavia",
 			"importance": 19,
+			"born": "1400~c",
+			"died": "1354",
 			"office": "Q27569220",
 			"from": "1347",
 			"to": "1353"
@@ -62,6 +64,8 @@
 			"name": "Balc of Moldavia",
 			"wiki": "Balc_of_Moldavia",
 			"importance": 11,
+			"born": "1400~c",
+			"died": "1399",
 			"office": "Q27569220",
 			"from": "1359",
 			"to": "1359"
@@ -71,6 +75,8 @@
 			"name": "Bogdan I of Moldavia",
 			"wiki": "Bogdan_the_Founder",
 			"importance": 19,
+			"born": "1306",
+			"died": "1367",
 			"office": "Q27569220",
 			"from": "1363",
 			"to": "1367"
@@ -80,6 +86,7 @@
 			"name": "Petru I of Moldavia",
 			"wiki": "Peter_I_of_Moldavia",
 			"importance": 9,
+			"died": "1368",
 			"office": "Q27569220",
 			"from": "1367",
 			"to": "1368"
@@ -89,6 +96,8 @@
 			"name": "Lațcu of Moldavia",
 			"wiki": "Lațcu_of_Moldavia",
 			"importance": 13,
+			"born": "1345",
+			"died": "1373",
 			"office": "Q27569220",
 			"from": "1368",
 			"to": "1375"
@@ -98,6 +107,8 @@
 			"name": "Costea of Moldavia",
 			"wiki": "Costea_of_Moldavia",
 			"importance": 11,
+			"born": "1328",
+			"died": "1374",
 			"office": "Q27569220",
 			"from": "1373",
 			"to": "1375"
@@ -107,6 +118,8 @@
 			"name": "Iuga of Moldavia",
 			"wiki": "Iuga_of_Moldavia",
 			"importance": 9,
+			"born": "1350~c",
+			"died": "1400-07-28",
 			"office": "Q27569220",
 			"from": "1374",
 			"to": "1377"
@@ -116,6 +129,8 @@
 			"name": "Petru II of Moldavia",
 			"wiki": "Peter_II_of_Moldavia",
 			"importance": 16,
+			"born": "1350~c",
+			"died": "1391-12",
 			"office": "Q27569220",
 			"from": "1375",
 			"to": "1391"
@@ -125,6 +140,8 @@
 			"name": "Roman I of Moldavia",
 			"wiki": "Roman_I_of_Moldavia",
 			"importance": 12,
+			"born": "1350~c",
+			"died": "1394-03",
 			"office": "Q27569220",
 			"from": "1392",
 			"to": "1394-12"
@@ -134,6 +151,8 @@
 			"name": "Stephen I of Moldavia",
 			"wiki": "Stephen_I_of_Moldavia",
 			"importance": 12,
+			"born": "1364",
+			"died": "1399-08-29",
 			"office": "Q27569220",
 			"from": "1394-12",
 			"to": "1399-12-06"
@@ -143,6 +162,8 @@
 			"name": "Iuga of Moldavia",
 			"wiki": "Iuga_of_Moldavia",
 			"importance": 9,
+			"born": "1350~c",
+			"died": "1400-07-28",
 			"office": "Q27569220",
 			"from": "1399",
 			"to": "1400-07-08"
@@ -152,6 +173,8 @@
 			"name": "Alexander I of Moldavia",
 			"wiki": "Alexander_the_Good",
 			"importance": 27,
+			"born": "1375~d",
+			"died": "1432-01-10",
 			"office": "Q27569220",
 			"from": "1400-06",
 			"to": "1432-01-10"
@@ -161,6 +184,8 @@
 			"name": "Iliaș I of Moldavia",
 			"wiki": "Iliaș_of_Moldavia",
 			"importance": 13,
+			"born": "1409-07-29",
+			"died": "1448-05-02",
 			"office": "Q27569220",
 			"from": "1432-01",
 			"to": "1433-10"
@@ -170,6 +195,8 @@
 			"name": "Stephen II of Moldavia",
 			"wiki": "Stephen_II_of_Moldavia",
 			"importance": 11,
+			"born": "1410~d",
+			"died": "1447-07-22",
 			"office": "Q27569220",
 			"from": "1433",
 			"to": "1435"
@@ -179,6 +206,8 @@
 			"name": "Stephen II of Moldavia",
 			"wiki": "Stephen_II_of_Moldavia",
 			"importance": 11,
+			"born": "1410~d",
+			"died": "1447-07-22",
 			"office": "Q27569220",
 			"from": "1434-09",
 			"to": "1447-07"
@@ -188,6 +217,8 @@
 			"name": "Iliaș I of Moldavia",
 			"wiki": "Iliaș_of_Moldavia",
 			"importance": 13,
+			"born": "1409-07-29",
+			"died": "1448-05-02",
 			"office": "Q27569220",
 			"from": "1435-08",
 			"to": "1443-05"
@@ -197,6 +228,8 @@
 			"name": "Petru III of Moldavia",
 			"wiki": "Peter_III_of_Moldavia",
 			"importance": 11,
+			"born": "1422",
+			"died": "1449",
 			"office": "Q27569220",
 			"from": "1443-03",
 			"to": "1445-04"
@@ -206,6 +239,8 @@
 			"name": "Roman II of Moldavia",
 			"wiki": "Roman_II_of_Moldavia",
 			"importance": 9,
+			"born": "1426",
+			"died": "1448-07-11",
 			"office": "Q27569220",
 			"from": "1447-07-22",
 			"to": "1448-03-03"
@@ -215,6 +250,8 @@
 			"name": "Petru III of Moldavia",
 			"wiki": "Peter_III_of_Moldavia",
 			"importance": 11,
+			"born": "1422",
+			"died": "1449",
 			"office": "Q27569220",
 			"from": "1447-08",
 			"to": "1447-12"
@@ -224,6 +261,8 @@
 			"name": "Petru III of Moldavia",
 			"wiki": "Peter_III_of_Moldavia",
 			"importance": 11,
+			"born": "1422",
+			"died": "1449",
 			"office": "Q27569220",
 			"from": "1448-02",
 			"to": "1448-10"
@@ -242,6 +281,8 @@
 			"name": "Alexăndrel of Moldavia",
 			"wiki": "Alexăndrel_of_Moldavia",
 			"importance": 10,
+			"born": "1438",
+			"died": "1455-06-03",
 			"office": "Q27569220",
 			"from": "1449-02",
 			"to": "1449-10-21"
@@ -251,6 +292,8 @@
 			"name": "Bogdan II of Moldavia",
 			"wiki": "Bogdan_II_of_Moldavia",
 			"importance": 13,
+			"born": "1409",
+			"died": "1451-10-24",
 			"office": "Q27569220",
 			"from": "1449",
 			"to": "1451"
@@ -260,6 +303,8 @@
 			"name": "Peter Aaron",
 			"wiki": "Peter_Aaron",
 			"importance": 13,
+			"born": "1234",
+			"died": "1469",
 			"office": "Q27569220",
 			"from": "1451-10",
 			"to": "1452-02"
@@ -269,6 +314,8 @@
 			"name": "Alexăndrel of Moldavia",
 			"wiki": "Alexăndrel_of_Moldavia",
 			"importance": 10,
+			"born": "1438",
+			"died": "1455-06-03",
 			"office": "Q27569220",
 			"from": "1452-03-04",
 			"to": "1454-08-31"
@@ -278,6 +325,8 @@
 			"name": "Peter Aaron",
 			"wiki": "Peter_Aaron",
 			"importance": 13,
+			"born": "1234",
+			"died": "1469",
 			"office": "Q27569220",
 			"from": "1454-09-03",
 			"to": "1455-02"
@@ -287,6 +336,8 @@
 			"name": "Alexăndrel of Moldavia",
 			"wiki": "Alexăndrel_of_Moldavia",
 			"importance": 10,
+			"born": "1438",
+			"died": "1455-06-03",
 			"office": "Q27569220",
 			"from": "1455-02",
 			"to": "1455-04-03"
@@ -296,6 +347,8 @@
 			"name": "Peter Aaron",
 			"wiki": "Peter_Aaron",
 			"importance": 13,
+			"born": "1234",
+			"died": "1469",
 			"office": "Q27569220",
 			"from": "1455-05",
 			"to": "1457-04"
@@ -305,6 +358,8 @@
 			"name": "Stephen III of Moldavia",
 			"wiki": "Stephen_the_Great",
 			"importance": 53,
+			"born": "1433",
+			"died": "1504-07-12",
 			"office": "Q27569220",
 			"from": "1457-04",
 			"to": "1504-07-12"
@@ -314,6 +369,8 @@
 			"name": "Bogdan III the One-Eyed",
 			"wiki": "Bogdan_III_the_One-Eyed",
 			"importance": 15,
+			"born": "1479-03-18",
+			"died": "1517-04-30",
 			"office": "Q27569220",
 			"from": "1504-07-12",
 			"to": "1517-04-30"
@@ -323,6 +380,8 @@
 			"name": "Stephen IV of Moldavia",
 			"wiki": "Stephen_IV_of_Moldavia",
 			"importance": 11,
+			"born": "1506",
+			"died": "1527-01-22",
 			"office": "Q27569220",
 			"from": "1517-04-30",
 			"to": "1527-01-24"
@@ -332,6 +391,8 @@
 			"name": "Petru Rareș",
 			"wiki": "Petru_Rareș",
 			"importance": 26,
+			"born": "1487",
+			"died": "1546-09-13",
 			"office": "Q27569220",
 			"from": "1527-01-30",
 			"to": "1538-09-28"
@@ -341,6 +402,8 @@
 			"name": "Stephen V of Moldavia",
 			"wiki": "Stephen_V_of_Moldavia",
 			"importance": 11,
+			"born": "1496",
+			"died": "1540-12-30",
 			"office": "Q27569220",
 			"from": "1538-09-28",
 			"to": "1540-12"
@@ -350,6 +413,8 @@
 			"name": "Alexandru Cornea",
 			"wiki": "Alexandru_Cornea",
 			"importance": 9,
+			"born": "1490",
+			"died": "1541-03-15",
 			"office": "Q27569220",
 			"from": "1540-12",
 			"to": "1541-03-15"
@@ -359,6 +424,8 @@
 			"name": "Petru Rareș",
 			"wiki": "Petru_Rareș",
 			"importance": 26,
+			"born": "1487",
+			"died": "1546-09-13",
 			"office": "Q27569220",
 			"from": "1541-03-01",
 			"to": "1546-09-13"
@@ -368,6 +435,8 @@
 			"name": "Ilie II Rareș",
 			"wiki": "Ilie_II_Rareș",
 			"importance": 11,
+			"born": "1531",
+			"died": "1562-01",
 			"office": "Q27569220",
 			"from": "1546-09-13",
 			"to": "1551-06-21"
@@ -377,6 +446,8 @@
 			"name": "Ștefan VI Rareș",
 			"wiki": "Ștefan_VI_Rareș",
 			"importance": 11,
+			"born": "1531",
+			"died": "1552-09-11",
 			"office": "Q27569220",
 			"from": "1551-06-21",
 			"to": "1552-09-11"
@@ -386,6 +457,8 @@
 			"name": "Alexandru Lăpușneanu",
 			"wiki": "Alexandru_Lăpușneanu",
 			"importance": 15,
+			"born": "1499",
+			"died": "1568-05-15",
 			"office": "Q27569220",
 			"from": "1552-09",
 			"to": "1561-11-28"
@@ -395,6 +468,7 @@
 			"name": "Ioan Joldea",
 			"wiki": "Ioan_Joldea",
 			"importance": 9,
+			"born": "1600~c",
 			"office": "Q27569220",
 			"from": "1552-09",
 			"to": "1552-09"
@@ -404,6 +478,8 @@
 			"name": "Iacob Heraclid",
 			"wiki": "Iacob_Heraclid",
 			"importance": 14,
+			"born": "1511-11-28",
+			"died": "1563-11-25",
 			"office": "Q27569220",
 			"from": "1561-11-28",
 			"to": "1563-11-15"
@@ -413,6 +489,7 @@
 			"name": "Ștefan Tomșa",
 			"wiki": "Ștefan_Tomșa",
 			"importance": 9,
+			"died": "1564-05-15",
 			"office": "Q27569220",
 			"from": "1563-08",
 			"to": "1564-03"
@@ -422,6 +499,8 @@
 			"name": "Alexandru Lăpușneanu",
 			"wiki": "Alexandru_Lăpușneanu",
 			"importance": 15,
+			"born": "1499",
+			"died": "1568-05-15",
 			"office": "Q27569220",
 			"from": "1564-10",
 			"to": "1568-03-19"
@@ -431,6 +510,8 @@
 			"name": "Bogdan IV of Moldavia",
 			"wiki": "Bogdan_IV_of_Moldavia",
 			"importance": 11,
+			"born": "1555-05-29",
+			"died": "1574-07",
 			"office": "Q27569220",
 			"from": "1568-03",
 			"to": "1572-02"
@@ -440,6 +521,8 @@
 			"name": "John III the Terrible",
 			"wiki": "John_III_the_Terrible",
 			"importance": 12,
+			"born": "1521~d",
+			"died": "1574-06-24",
 			"office": "Q27569220",
 			"from": "1572-02",
 			"to": "1574-06"
@@ -449,6 +532,8 @@
 			"name": "Peter the Limp",
 			"wiki": "Peter_the_Lame",
 			"importance": 16,
+			"born": "1537",
+			"died": "1594-07-01",
 			"office": "Q27569220",
 			"from": "1574-06-21",
 			"to": "1577-11-28"
@@ -458,6 +543,7 @@
 			"name": "Ivan Pidkova",
 			"wiki": "Ivan_Pidkova",
 			"importance": 12,
+			"died": "1578-06-26",
 			"office": "Q27569220",
 			"from": "1577-11-28",
 			"to": "1578-01-10"
@@ -467,6 +553,8 @@
 			"name": "Peter the Limp",
 			"wiki": "Peter_the_Lame",
 			"importance": 16,
+			"born": "1537",
+			"died": "1594-07-01",
 			"office": "Q27569220",
 			"from": "1578-01-10",
 			"to": "1578-02-19"
@@ -475,6 +563,7 @@
 			"wd": "Q18547030",
 			"name": "Alexandru Potcoavă",
 			"importance": 1,
+			"died": "1578",
 			"office": "Q27569220",
 			"from": "1578-02-19",
 			"to": "1578-03-23"
@@ -484,6 +573,8 @@
 			"name": "Peter the Limp",
 			"wiki": "Peter_the_Lame",
 			"importance": 16,
+			"born": "1537",
+			"died": "1594-07-01",
 			"office": "Q27569220",
 			"from": "1578-03-23",
 			"to": "1579-12-12"
@@ -493,6 +584,7 @@
 			"name": "Iancu Sasul",
 			"wiki": "Iancu_Sasul",
 			"importance": 9,
+			"died": "1582-10-08",
 			"office": "Q27569220",
 			"from": "1579-12-01",
 			"to": "1582-08"
@@ -502,6 +594,8 @@
 			"name": "Peter the Limp",
 			"wiki": "Peter_the_Lame",
 			"importance": 16,
+			"born": "1537",
+			"died": "1594-07-01",
 			"office": "Q27569220",
 			"from": "1582-10-27",
 			"to": "1591-08-19"
@@ -511,6 +605,8 @@
 			"name": "Aaron the Tyrant",
 			"wiki": "Aaron_the_Tyrant",
 			"importance": 14,
+			"born": "1560",
+			"died": "1597-06",
 			"office": "Q27569220",
 			"from": "1591-12-26",
 			"to": "1592-06-25"
@@ -520,6 +616,7 @@
 			"name": "Alexander III the Bad",
 			"wiki": "Alexander_III_the_Bad",
 			"importance": 12,
+			"died": "1597-03-20",
 			"office": "Q27569220",
 			"from": "1592-06",
 			"to": "1592-06"
@@ -529,6 +626,8 @@
 			"name": "Peter the Cossack",
 			"wiki": "Peter_the_Cossack",
 			"importance": 8,
+			"born": "1600~c",
+			"died": "1592-11-15",
 			"office": "Q27569220",
 			"from": "1592-08",
 			"to": "1592-10-25"
@@ -538,6 +637,8 @@
 			"name": "Aaron the Tyrant",
 			"wiki": "Aaron_the_Tyrant",
 			"importance": 14,
+			"born": "1560",
+			"died": "1597-06",
 			"office": "Q27569220",
 			"from": "1592-09-18",
 			"to": "1595-04-24"
@@ -547,6 +648,7 @@
 			"name": "Ștefan Răzvan",
 			"wiki": "Ștefan_Răzvan",
 			"importance": 15,
+			"died": "1595-12",
 			"office": "Q27569220",
 			"from": "1595-04",
 			"to": "1595-12"
@@ -556,6 +658,8 @@
 			"name": "Ieremia Movilă",
 			"wiki": "Ieremia_Movilă",
 			"importance": 13,
+			"born": "1555",
+			"died": "1606-07-10",
 			"office": "Q27569220",
 			"from": "1595-08",
 			"to": "1600-05"
@@ -565,6 +669,8 @@
 			"name": "Michael the Brave",
 			"wiki": "Michael_the_Brave",
 			"importance": 42,
+			"born": "1558",
+			"died": "1601-08-19",
 			"office": "Q27569220",
 			"from": "1600-05",
 			"to": "1600-09"
@@ -574,6 +680,8 @@
 			"name": "Ieremia Movilă",
 			"wiki": "Ieremia_Movilă",
 			"importance": 13,
+			"born": "1555",
+			"died": "1606-07-10",
 			"office": "Q27569220",
 			"from": "1600-09",
 			"to": "1606-07-10"
@@ -583,6 +691,7 @@
 			"name": "Simion Movilă",
 			"wiki": "Simion_Movilă",
 			"importance": 14,
+			"died": "1607-09-14",
 			"office": "Q27569220",
 			"from": "1606-07-10",
 			"to": "1607-09-24"
@@ -592,6 +701,8 @@
 			"name": "Mihail Movilă",
 			"wiki": "Mihail_Movilă",
 			"importance": 10,
+			"born": "1590~d",
+			"died": "1608",
 			"office": "Q27569220",
 			"from": "1607-09-24",
 			"to": "1607-10"
@@ -601,6 +712,8 @@
 			"name": "Constantin Movilă",
 			"wiki": "Constantin_Movilă",
 			"importance": 10,
+			"born": "1594",
+			"died": "1612-07",
 			"office": "Q27569220",
 			"from": "1607-10",
 			"to": "1607-11"
@@ -610,6 +723,8 @@
 			"name": "Mihail Movilă",
 			"wiki": "Mihail_Movilă",
 			"importance": 10,
+			"born": "1590~d",
+			"died": "1608",
 			"office": "Q27569220",
 			"from": "1607-11",
 			"to": "1607-12"
@@ -619,6 +734,8 @@
 			"name": "Constantin Movilă",
 			"wiki": "Constantin_Movilă",
 			"importance": 10,
+			"born": "1594",
+			"died": "1612-07",
 			"office": "Q27569220",
 			"from": "1607-12",
 			"to": "1611-11"
@@ -637,6 +754,8 @@
 			"name": "Alexandru Movilă",
 			"wiki": "Alexandru_Movilă",
 			"importance": 12,
+			"born": "1601",
+			"died": "1620",
 			"office": "Q27569220",
 			"from": "1615-11-22",
 			"to": "1616-08-02"
@@ -646,6 +765,8 @@
 			"name": "Radu Mihnea",
 			"wiki": "Radu_Mihnea",
 			"importance": 16,
+			"born": "1586",
+			"died": "1626-01-13",
 			"office": "Q27569220",
 			"from": "1616-08-03",
 			"to": "1619-02-19"
@@ -655,6 +776,8 @@
 			"name": "Gaspar Graziani",
 			"wiki": "Gaspar_Graziani",
 			"importance": 13,
+			"born": "1575",
+			"died": "1620-09-29",
 			"office": "Q27569220",
 			"from": "1619-02-14",
 			"to": "1620-09-20"
@@ -664,6 +787,8 @@
 			"name": "Alexandre Iliaș",
 			"wiki": "Alexandru_Iliaș",
 			"importance": 11,
+			"born": "1587",
+			"died": "1666-05-09",
 			"office": "Q27569220",
 			"from": "1620-09-20",
 			"to": "1621-10"
@@ -682,6 +807,8 @@
 			"name": "Radu Mihnea",
 			"wiki": "Radu_Mihnea",
 			"importance": 16,
+			"born": "1586",
+			"died": "1626-01-13",
 			"office": "Q27569220",
 			"from": "1623-08-14",
 			"to": "1626-01-30"
@@ -691,6 +818,8 @@
 			"name": "Miron Barnovschi-Movilă",
 			"wiki": "Miron_Barnovschi-Movilă",
 			"importance": 11,
+			"born": "1590",
+			"died": "1633-07-02",
 			"office": "Q27569220",
 			"from": "1626-01-13",
 			"to": "1629-06"
@@ -700,6 +829,8 @@
 			"name": "Alexandru Coconul",
 			"wiki": "Alexandru_Coconul",
 			"importance": 14,
+			"born": "1611",
+			"died": "1632-06-26",
 			"office": "Q27569220",
 			"from": "1629-06",
 			"to": "1630-04"
@@ -709,6 +840,8 @@
 			"name": "Moise Movilă",
 			"wiki": "Moise_Movilă",
 			"importance": 8,
+			"born": "1596",
+			"died": "1661",
 			"office": "Q27569220",
 			"from": "1630-05-08",
 			"to": "1631-11"
@@ -718,6 +851,8 @@
 			"name": "Alexandre Iliaș",
 			"wiki": "Alexandru_Iliaș",
 			"importance": 11,
+			"born": "1587",
+			"died": "1666-05-09",
 			"office": "Q27569220",
 			"from": "1631-12-15",
 			"to": "1633-04"
@@ -727,6 +862,8 @@
 			"name": "Miron Barnovschi-Movilă",
 			"wiki": "Miron_Barnovschi-Movilă",
 			"importance": 11,
+			"born": "1590",
+			"died": "1633-07-02",
 			"office": "Q27569220",
 			"from": "1633-05-13",
 			"to": "1633-07-12"
@@ -736,6 +873,8 @@
 			"name": "Moise Movilă",
 			"wiki": "Moise_Movilă",
 			"importance": 8,
+			"born": "1596",
+			"died": "1661",
 			"office": "Q27569220",
 			"from": "1633-07-12",
 			"to": "1634-04"
@@ -745,6 +884,8 @@
 			"name": "Vasile Lupu",
 			"wiki": "Vasile_Lupu",
 			"importance": 26,
+			"born": "1595",
+			"died": "1661-04",
 			"office": "Q27569220",
 			"from": "1634-04",
 			"to": "1653-04-13"
@@ -754,6 +895,7 @@
 			"name": "Gheorghe Ștefan",
 			"wiki": "Gheorghe_Ștefan",
 			"importance": 12,
+			"died": "1668",
 			"office": "Q27569220",
 			"from": "1653-04-23",
 			"to": "1653-05-08"
@@ -763,6 +905,8 @@
 			"name": "Vasile Lupu",
 			"wiki": "Vasile_Lupu",
 			"importance": 26,
+			"born": "1595",
+			"died": "1661-04",
 			"office": "Q27569220",
 			"from": "1653-05-08",
 			"to": "1653-07-16"
@@ -772,6 +916,7 @@
 			"name": "Gheorghe Ștefan",
 			"wiki": "Gheorghe_Ștefan",
 			"importance": 12,
+			"died": "1668",
 			"office": "Q27569220",
 			"from": "1653-07-16",
 			"to": "1658-03-13"
@@ -781,6 +926,8 @@
 			"name": "George Ghica",
 			"wiki": "George_Ghica",
 			"importance": 16,
+			"born": "1600-03-03",
+			"died": "1664-11-02",
 			"office": "Q27569220",
 			"from": "1658-03-13",
 			"to": "1659-11-02"
@@ -790,6 +937,8 @@
 			"name": "Ștefăniță Lupu",
 			"wiki": "Ștefăniță_Lupu",
 			"importance": 11,
+			"born": "1641",
+			"died": "1661-09-29",
 			"office": "Q27569220",
 			"from": "1659",
 			"to": "1661"
@@ -799,6 +948,7 @@
 			"name": "Eustratie Dabija",
 			"wiki": "Eustratie_Dabija",
 			"importance": 9,
+			"died": "1665-09-11",
 			"office": "Q27569220",
 			"from": "1661",
 			"to": "1665"
@@ -808,6 +958,8 @@
 			"name": "George Ducas",
 			"wiki": "George_Ducas",
 			"importance": 14,
+			"born": "1620",
+			"died": "1685-03-31",
 			"office": "Q27569220",
 			"from": "1665-09-11",
 			"to": "1666-05-21"
@@ -817,6 +969,8 @@
 			"name": "Iliaș Alexandru",
 			"wiki": "Iliaș_Alexandru",
 			"importance": 10,
+			"born": "1635",
+			"died": "1675",
 			"office": "Q27569220",
 			"from": "1666",
 			"to": "1668"
@@ -826,6 +980,8 @@
 			"name": "George Ducas",
 			"wiki": "George_Ducas",
 			"importance": 14,
+			"born": "1620",
+			"died": "1685-03-31",
 			"office": "Q27569220",
 			"from": "1668-11-08",
 			"to": "1672-08-10"
@@ -835,6 +991,8 @@
 			"name": "Ștefan Petriceicu",
 			"wiki": "Ștefan_Petriceicu",
 			"importance": 10,
+			"born": "1700~c",
+			"died": "1690",
 			"office": "Q27569220",
 			"from": "1672-08",
 			"to": "1673-11"
@@ -844,6 +1002,7 @@
 			"name": "Dumitrașcu Cantacuzino",
 			"wiki": "Dumitrașcu_Cantacuzino",
 			"importance": 9,
+			"born": "1620",
 			"office": "Q27569220",
 			"from": "1673-11",
 			"to": "1673-11"
@@ -853,6 +1012,8 @@
 			"name": "Ștefan Petriceicu",
 			"wiki": "Ștefan_Petriceicu",
 			"importance": 10,
+			"born": "1700~c",
+			"died": "1690",
 			"office": "Q27569220",
 			"from": "1673-12",
 			"to": "1674-02"
@@ -862,6 +1023,7 @@
 			"name": "Dumitrașcu Cantacuzino",
 			"wiki": "Dumitrașcu_Cantacuzino",
 			"importance": 9,
+			"born": "1620",
 			"office": "Q27569220",
 			"from": "1674-02",
 			"to": "1675-11-10"
@@ -871,6 +1033,8 @@
 			"name": "Antonie Ruset",
 			"wiki": "Antonie_Ruset",
 			"importance": 10,
+			"born": "1615",
+			"died": "1686",
 			"office": "Q27569220",
 			"from": "1675-11-10",
 			"to": "1678-11"
@@ -880,6 +1044,8 @@
 			"name": "George Ducas",
 			"wiki": "George_Ducas",
 			"importance": 14,
+			"born": "1620",
+			"died": "1685-03-31",
 			"office": "Q27569220",
 			"from": "1678-11-28",
 			"to": "1683-12-25"
@@ -889,6 +1055,8 @@
 			"name": "Ștefan Petriceicu",
 			"wiki": "Ștefan_Petriceicu",
 			"importance": 10,
+			"born": "1700~c",
+			"died": "1690",
 			"office": "Q27569220",
 			"from": "1683-12",
 			"to": "1684-03"
@@ -898,6 +1066,7 @@
 			"name": "Dumitrașcu Cantacuzino",
 			"wiki": "Dumitrașcu_Cantacuzino",
 			"importance": 9,
+			"born": "1620",
 			"office": "Q27569220",
 			"from": "1684-02-08",
 			"to": "1685-06-25"
@@ -907,6 +1076,8 @@
 			"name": "Dimitrie Cantemir",
 			"wiki": "Dimitrie_Cantemir",
 			"importance": 49,
+			"born": "1673-10-26",
+			"died": "1723-09-01",
 			"office": "Q27569220",
 			"from": "1693-03",
 			"to": "1693-04"
@@ -916,6 +1087,8 @@
 			"name": "Constantine Ducas",
 			"wiki": "Constantine_Ducas_(Moldavian_ruler)",
 			"importance": 10,
+			"born": "1676",
+			"died": "1704",
 			"office": "Q27569220",
 			"from": "1693-04-23",
 			"to": "1695-12-18"
@@ -925,6 +1098,8 @@
 			"name": "Antioh Cantemir",
 			"wiki": "Antioh_Cantemir",
 			"importance": 12,
+			"born": "1671-12-04",
+			"died": "1726",
 			"office": "Q27569220",
 			"from": "1695-12-18",
 			"to": "1700-09-12"
@@ -934,6 +1109,8 @@
 			"name": "Constantine Ducas",
 			"wiki": "Constantine_Ducas_(Moldavian_ruler)",
 			"importance": 10,
+			"born": "1676",
+			"died": "1704",
 			"office": "Q27569220",
 			"from": "1700-09-12",
 			"to": "1703-07-26"
@@ -943,6 +1120,8 @@
 			"name": "Mihai Racoviță",
 			"wiki": "Mihai_Racoviță",
 			"importance": 12,
+			"born": "1660",
+			"died": "1744",
 			"office": "Q27569220",
 			"from": "1703",
 			"to": "1705"
@@ -952,6 +1131,8 @@
 			"name": "Antioh Cantemir",
 			"wiki": "Antioh_Cantemir",
 			"importance": 12,
+			"born": "1671-12-04",
+			"died": "1726",
 			"office": "Q27569220",
 			"from": "1705-02-23",
 			"to": "1707-07-31"
@@ -961,6 +1142,8 @@
 			"name": "Mihai Racoviță",
 			"wiki": "Mihai_Racoviță",
 			"importance": 12,
+			"born": "1660",
+			"died": "1744",
 			"office": "Q27569220",
 			"from": "1707",
 			"to": "1709"
@@ -970,6 +1153,8 @@
 			"name": "Nicholas Mavrocordatos",
 			"wiki": "Nicholas_Mavrocordatos",
 			"importance": 13,
+			"born": "1680-05-03",
+			"died": "1730-09-03",
 			"office": "Q27569220",
 			"from": "1709",
 			"to": "1710"
@@ -979,6 +1164,8 @@
 			"name": "Dimitrie Cantemir",
 			"wiki": "Dimitrie_Cantemir",
 			"importance": 49,
+			"born": "1673-10-26",
+			"died": "1723-09-01",
 			"office": "Q27569220",
 			"from": "1710",
 			"to": "1711"
@@ -988,6 +1175,8 @@
 			"name": "Nicholas Mavrocordatos",
 			"wiki": "Nicholas_Mavrocordatos",
 			"importance": 13,
+			"born": "1680-05-03",
+			"died": "1730-09-03",
 			"office": "Q27569220",
 			"from": "1711",
 			"to": "1715"
@@ -997,6 +1186,8 @@
 			"name": "Mihai Racoviță",
 			"wiki": "Mihai_Racoviță",
 			"importance": 12,
+			"born": "1660",
+			"died": "1744",
 			"office": "Q27569220",
 			"from": "1716",
 			"to": "1726"
@@ -1006,6 +1197,8 @@
 			"name": "Grigore II Ghica",
 			"wiki": "Grigore_II_Ghica",
 			"importance": 15,
+			"born": "1695",
+			"died": "1752-08-23",
 			"office": "Q27569220",
 			"from": "1726",
 			"to": "1733"
@@ -1015,6 +1208,8 @@
 			"name": "Constantine Mavrocordatos",
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
+			"born": "1711-02-27",
+			"died": "1769-11-23",
 			"office": "Q27569220",
 			"from": "1733",
 			"to": "1735"
@@ -1024,6 +1219,8 @@
 			"name": "Grigore II Ghica",
 			"wiki": "Grigore_II_Ghica",
 			"importance": 15,
+			"born": "1695",
+			"died": "1752-08-23",
 			"office": "Q27569220",
 			"from": "1735",
 			"to": "1741"
@@ -1033,6 +1230,8 @@
 			"name": "Constantine Mavrocordatos",
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
+			"born": "1711-02-27",
+			"died": "1769-11-23",
 			"office": "Q27569220",
 			"from": "1741",
 			"to": "1743"
@@ -1042,6 +1241,8 @@
 			"name": "John II Mavrocordato",
 			"wiki": "John_II_Mavrocordatos",
 			"importance": 8,
+			"born": "1712-03-12",
+			"died": "1750~d",
 			"office": "Q27569220",
 			"from": "1743",
 			"to": "1747"
@@ -1051,6 +1252,8 @@
 			"name": "Grigore II Ghica",
 			"wiki": "Grigore_II_Ghica",
 			"importance": 15,
+			"born": "1695",
+			"died": "1752-08-23",
 			"office": "Q27569220",
 			"from": "1747",
 			"to": "1748"
@@ -1060,6 +1263,8 @@
 			"name": "Constantine Mavrocordatos",
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
+			"born": "1711-02-27",
+			"died": "1769-11-23",
 			"office": "Q27569220",
 			"from": "1748",
 			"to": "1749"
@@ -1069,6 +1274,8 @@
 			"name": "Constantin Racoviță",
 			"wiki": "Constantin_Racoviță",
 			"importance": 11,
+			"born": "1699",
+			"died": "1764-01-28",
 			"office": "Q27569220",
 			"from": "1749",
 			"to": "1753"
@@ -1078,6 +1285,7 @@
 			"name": "Matei Ghica",
 			"wiki": "Matei_Ghica",
 			"importance": 13,
+			"born": "1728",
 			"office": "Q27569220",
 			"from": "1753-07-03",
 			"to": "1756-02-19"
@@ -1087,6 +1295,8 @@
 			"name": "Constantin Racoviță",
 			"wiki": "Constantin_Racoviță",
 			"importance": 11,
+			"born": "1699",
+			"died": "1764-01-28",
 			"office": "Q27569220",
 			"from": "1756",
 			"to": "1757"
@@ -1096,6 +1306,8 @@
 			"name": "Scarlat Ghica",
 			"wiki": "Scarlat_Ghica",
 			"importance": 12,
+			"born": "1715",
+			"died": "1766-12-02",
 			"office": "Q27569220",
 			"from": "1757",
 			"to": "1758"
@@ -1105,6 +1317,8 @@
 			"name": "Ioan Teodor Callimachi",
 			"wiki": "John_Theodore_Callimachi",
 			"importance": 13,
+			"born": "1690",
+			"died": "1780",
 			"office": "Q27569220",
 			"from": "1758",
 			"to": "1761"
@@ -1114,6 +1328,8 @@
 			"name": "Gregory Callimachi",
 			"wiki": "Gregory_Callimachi",
 			"importance": 9,
+			"born": "1735",
+			"died": "1769-09-09",
 			"office": "Q27569220",
 			"from": "1761",
 			"to": "1764"
@@ -1123,6 +1339,8 @@
 			"name": "Grigore III Ghica",
 			"wiki": "Grigore_III_Ghica",
 			"importance": 12,
+			"born": "1724",
+			"died": "1777-10-12",
 			"office": "Q27569220",
 			"from": "1764",
 			"to": "1767"
@@ -1132,6 +1350,8 @@
 			"name": "Gregory Callimachi",
 			"wiki": "Gregory_Callimachi",
 			"importance": 9,
+			"born": "1735",
+			"died": "1769-09-09",
 			"office": "Q27569220",
 			"from": "1767",
 			"to": "1769"
@@ -1141,6 +1361,8 @@
 			"name": "Constantine Mavrocordatos",
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
+			"born": "1711-02-27",
+			"died": "1769-11-23",
 			"office": "Q27569220",
 			"from": "1769",
 			"to": "1769"
@@ -1150,6 +1372,8 @@
 			"name": "Grigore III Ghica",
 			"wiki": "Grigore_III_Ghica",
 			"importance": 12,
+			"born": "1724",
+			"died": "1777-10-12",
 			"office": "Q27569220",
 			"from": "1774",
 			"to": "1777"
@@ -1159,6 +1383,8 @@
 			"name": "Constantine Mourousis",
 			"wiki": "Constantine_Mourouzis",
 			"importance": 13,
+			"born": "1730",
+			"died": "1787-05-01",
 			"office": "Q27569220",
 			"from": "1777-10-12",
 			"to": "1782-06-09"
@@ -1168,6 +1394,8 @@
 			"name": "Alexandre I Mavrocordato",
 			"wiki": "Alexander_Mavrocordatos_Delibey",
 			"importance": 9,
+			"born": "1742",
+			"died": "1812-03-27",
 			"office": "Q27569220",
 			"from": "1782",
 			"to": "1785"
@@ -1177,6 +1405,8 @@
 			"name": "Alexandros II Mavrocordato",
 			"wiki": "Alexander_Mavrocordatos_Firaris",
 			"importance": 12,
+			"born": "1754-07-01",
+			"died": "1819-02-08",
 			"office": "Q27569220",
 			"from": "1785",
 			"to": "1786"
@@ -1186,6 +1416,8 @@
 			"name": "Alexander Ypsilantis",
 			"wiki": "Alexander_Ypsilantis_(1725–1805)",
 			"importance": 20,
+			"born": "1725",
+			"died": "1807-01-13",
 			"office": "Q27569220",
 			"from": "1786",
 			"to": "1788"
@@ -1195,6 +1427,8 @@
 			"name": "Emanuel Giani Ruset",
 			"wiki": "Emanuel_Giani_Ruset",
 			"importance": 10,
+			"born": "1715",
+			"died": "1794-03-08",
 			"office": "Q27569220",
 			"from": "1788",
 			"to": "1789"
@@ -1204,6 +1438,8 @@
 			"name": "Alexander Mourousis",
 			"wiki": "Alexander_Mourouzis",
 			"importance": 13,
+			"born": "1750",
+			"died": "1816",
 			"office": "Q27569220",
 			"from": "1792-03",
 			"to": "1793-01-10"
@@ -1213,6 +1449,8 @@
 			"name": "Michael Drakos Soutzos",
 			"wiki": "Michael_Drakos_Soutzos",
 			"importance": 11,
+			"born": "1729",
+			"died": "1803",
 			"office": "Q27569220",
 			"from": "1793",
 			"to": "1795"
@@ -1222,6 +1460,8 @@
 			"name": "Alexander Callimachis",
 			"wiki": "Alexander_Callimachi",
 			"importance": 14,
+			"born": "1737",
+			"died": "1821-12-24",
 			"office": "Q27569220",
 			"from": "1795",
 			"to": "1799"
@@ -1231,6 +1471,8 @@
 			"name": "Konstantinos Ypsilantis",
 			"wiki": "Constantine_Ypsilantis",
 			"importance": 20,
+			"born": "1760",
+			"died": "1816-06-24",
 			"office": "Q27569220",
 			"from": "1799",
 			"to": "1801"
@@ -1240,6 +1482,8 @@
 			"name": "Alexandros Soutzos",
 			"wiki": "Alexandros_Soutzos",
 			"importance": 12,
+			"born": "1758",
+			"died": "1821-01-18",
 			"office": "Q27569220",
 			"from": "1801-07-28",
 			"to": "1802-09-19"
@@ -1248,6 +1492,8 @@
 			"wd": "Q14821790",
 			"name": "boier Iordache Cantacuzino, Lord of Pascani, Chancellor of Moldavia",
 			"importance": 3,
+			"born": "1740",
+			"died": "1826",
 			"office": "Q27569220",
 			"from": "1802",
 			"to": "1802"
@@ -1257,6 +1503,8 @@
 			"name": "Alexander Mourousis",
 			"wiki": "Alexander_Mourouzis",
 			"importance": 13,
+			"born": "1750",
+			"died": "1816",
 			"office": "Q27569220",
 			"from": "1802-10-28",
 			"to": "1806-08-12"
@@ -1265,6 +1513,8 @@
 			"wd": "Q15056489",
 			"name": "Iordache Ruset-Roznovanu",
 			"importance": 3,
+			"born": "1764",
+			"died": "1836-02-16",
 			"office": "Q27569220",
 			"from": "1806",
 			"to": "1806"
@@ -1274,6 +1524,8 @@
 			"name": "Scarlat Callimachi",
 			"wiki": "Scarlat_Callimachi_(hospodar)",
 			"importance": 16,
+			"born": "1773",
+			"died": "1821-12-24",
 			"office": "Q27569220",
 			"from": "1806-08-24",
 			"to": "1806-10-26"
@@ -1283,6 +1535,8 @@
 			"name": "Alexander Mourousis",
 			"wiki": "Alexander_Mourouzis",
 			"importance": 13,
+			"born": "1750",
+			"died": "1816",
 			"office": "Q27569220",
 			"from": "1806-10-05",
 			"to": "1807-03-07"
@@ -1292,6 +1546,8 @@
 			"name": "Alexander Hangerli",
 			"wiki": "Alexander_Hangerli",
 			"importance": 12,
+			"born": "1759",
+			"died": "1854-06-12",
 			"office": "Q27569220",
 			"from": "1807-03-07",
 			"to": "1807-07-24"
@@ -1300,6 +1556,8 @@
 			"wd": "Q640117",
 			"name": "Veniamin Costache",
 			"importance": 6,
+			"born": "1768-12-20",
+			"died": "1846-12-18",
 			"office": "Q27569220",
 			"from": "1807",
 			"to": "1812-07-26"
@@ -1309,6 +1567,8 @@
 			"name": "Scarlat Callimachi",
 			"wiki": "Scarlat_Callimachi_(hospodar)",
 			"importance": 16,
+			"born": "1773",
+			"died": "1821-12-24",
 			"office": "Q27569220",
 			"from": "1807-08-04",
 			"to": "1810-06-13"
@@ -1318,6 +1578,8 @@
 			"name": "Scarlat Callimachi",
 			"wiki": "Scarlat_Callimachi_(hospodar)",
 			"importance": 16,
+			"born": "1773",
+			"died": "1821-12-24",
 			"office": "Q27569220",
 			"from": "1812-09-17",
 			"to": "1819-06-20"
@@ -1327,6 +1589,8 @@
 			"name": "Michael Soutzos",
 			"wiki": "Michael_Soutzos",
 			"importance": 15,
+			"born": "1778",
+			"died": "1864-06-12",
 			"office": "Q27569220",
 			"from": "1819-06-24",
 			"to": "1821-04-10"
@@ -1336,6 +1600,8 @@
 			"name": "Alexander Ypsilantis",
 			"wiki": "Alexander_Ypsilantis",
 			"importance": 42,
+			"born": "1792-12-12",
+			"died": "1828-01-31",
 			"office": "Q27569220",
 			"from": "1821-04",
 			"to": "1821"
@@ -1345,6 +1611,8 @@
 			"name": "Stefan Bogoridi",
 			"wiki": "Stefan_Bogoridi",
 			"importance": 17,
+			"born": "1775",
+			"died": "1859-08-01",
 			"office": "Q27569220",
 			"from": "1821",
 			"to": "1822"
@@ -1354,6 +1622,8 @@
 			"name": "Ioan Sturdza",
 			"wiki": "Ioan_Sturdza",
 			"importance": 12,
+			"born": "1760~d",
+			"died": "1842-02-02",
 			"office": "Q27569220",
 			"from": "1822-09",
 			"to": "1828-04"
@@ -1363,6 +1633,8 @@
 			"name": "Mihail Sturdza",
 			"wiki": "Mihail_Sturdza",
 			"importance": 17,
+			"born": "1794-04-24",
+			"died": "1884-05-08",
 			"office": "Q27569220",
 			"from": "1834-04-03",
 			"to": "1849-06"
@@ -1372,6 +1644,8 @@
 			"name": "Grigore Alexandru Ghica",
 			"wiki": "Grigore_Alexandru_Ghica",
 			"importance": 14,
+			"born": "1804-08-27",
+			"died": "1857-08-24",
 			"office": "Q27569220",
 			"from": "1849-10-14",
 			"to": "1853-06"
@@ -1381,6 +1655,8 @@
 			"name": "Grigore Alexandru Ghica",
 			"wiki": "Grigore_Alexandru_Ghica",
 			"importance": 14,
+			"born": "1804-08-27",
+			"died": "1857-08-24",
 			"office": "Q27569220",
 			"from": "1854-10-30",
 			"to": "1856-06-03"
@@ -1390,6 +1666,8 @@
 			"name": "Teodor Balș",
 			"wiki": "Teodor_Balș",
 			"importance": 9,
+			"born": "1805-08",
+			"died": "1857-03-01",
 			"office": "Q27569220",
 			"from": "1856",
 			"to": "1857"
@@ -1399,6 +1677,8 @@
 			"name": "Nicolae Vogoride",
 			"wiki": "Nicolae_Vogoride",
 			"importance": 12,
+			"born": "1820",
+			"died": "1863-04-23",
 			"office": "Q27569220",
 			"from": "1857",
 			"to": "1858"
@@ -1408,6 +1688,8 @@
 			"name": "Alexandru Ioan Cuza",
 			"wiki": "Alexandru_Ioan_Cuza",
 			"importance": 51,
+			"born": "1820-04-01",
+			"died": "1873-05-15",
 			"office": "Q27569220",
 			"from": "1859-01-05",
 			"to": "1862-02-05"

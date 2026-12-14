@@ -45,6 +45,8 @@
 			"name": "Konstantin Päts",
 			"wiki": "Konstantin_Päts",
 			"importance": 57,
+			"born": "1874-02-22",
+			"died": "1956-01-18",
 			"office": "Q890005",
 			"from": "1938-04-24",
 			"to": "1940-07-23"
@@ -54,6 +56,8 @@
 			"name": "Lennart Meri",
 			"wiki": "Lennart_Meri",
 			"importance": 55,
+			"born": "1929-03-29",
+			"died": "2006-03-14",
 			"office": "Q890005",
 			"from": "1992-10-06",
 			"to": "2001-10-08"
@@ -63,6 +67,8 @@
 			"name": "Arnold Rüütel",
 			"wiki": "Arnold_Rüütel",
 			"importance": 61,
+			"born": "1928-05-10",
+			"died": "2024-12-31",
 			"office": "Q890005",
 			"from": "2001-10-08",
 			"to": "2006-10-09"
@@ -72,6 +78,7 @@
 			"name": "Toomas Hendrik Ilves",
 			"wiki": "Toomas_Hendrik_Ilves",
 			"importance": 75,
+			"born": "1953-12-26",
 			"office": "Q890005",
 			"from": "2006-10-09",
 			"to": "2016-10-10"
@@ -81,6 +88,7 @@
 			"name": "Kersti Kaljulaid",
 			"wiki": "Kersti_Kaljulaid",
 			"importance": 97,
+			"born": "1969-12-30",
 			"office": "Q890005",
 			"from": "2016-10-10",
 			"to": "2021-10-11"
@@ -90,6 +98,7 @@
 			"name": "Alar Karis",
 			"wiki": "Alar_Karis",
 			"importance": 63,
+			"born": "1958-03-26",
 			"office": "Q890005",
 			"from": "2021-10-11",
 			"to": "2026-10-12"
@@ -99,6 +108,7 @@
 			"name": "Ülle Madise",
 			"wiki": "Ülle_Madise",
 			"importance": 42,
+			"born": "1974-12-11",
 			"office": "Q890005",
 			"from": "2026-10-12"
 		}

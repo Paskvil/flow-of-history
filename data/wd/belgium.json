@@ -29,6 +29,8 @@
 			"name": "Leopold I of Belgium",
 			"wiki": "Leopold_I_of_Belgium",
 			"importance": 80,
+			"born": "1790-12-16",
+			"died": "1865-12-10",
 			"office": "Q13592862",
 			"from": "1831-07-21",
 			"to": "1865-12-10"
@@ -38,6 +40,8 @@
 			"name": "Leopold II of Belgium",
 			"wiki": "Leopold_II_of_Belgium",
 			"importance": 96,
+			"born": "1835-04-09",
+			"died": "1909-12-17",
 			"office": "Q13592862",
 			"from": "1865-12-17",
 			"to": "1909-12-17"
@@ -47,6 +51,8 @@
 			"name": "Albert I of Belgium",
 			"wiki": "Albert_I_of_Belgium",
 			"importance": 71,
+			"born": "1875-04-08",
+			"died": "1934-02-17",
 			"office": "Q13592862",
 			"from": "1909-12-23",
 			"to": "1934-02-17"
@@ -56,6 +62,8 @@
 			"name": "Leopold III of Belgium",
 			"wiki": "Leopold_III_of_Belgium",
 			"importance": 71,
+			"born": "1901-11-03",
+			"died": "1983-09-25",
 			"office": "Q13592862",
 			"from": "1934-02-23",
 			"to": "1951-07-16"
@@ -65,6 +73,8 @@
 			"name": "Baudouin I of Belgium",
 			"wiki": "Baudouin_of_Belgium",
 			"importance": 69,
+			"born": "1930-09-07",
+			"died": "1993-07-31",
 			"office": "Q13592862",
 			"from": "1951-07-17",
 			"to": "1993-07-31"
@@ -74,6 +84,7 @@
 			"name": "Albert II of Belgium",
 			"wiki": "Albert_II_of_Belgium",
 			"importance": 84,
+			"born": "1934-06-06",
 			"office": "Q13592862",
 			"from": "1993-08-09",
 			"to": "2013-07-21"
@@ -83,6 +94,7 @@
 			"name": "Philippe of Belgium",
 			"wiki": "Philippe_of_Belgium",
 			"importance": 95,
+			"born": "1960-04-15",
 			"office": "Q13592862",
 			"from": "2013-07-21"
 		}

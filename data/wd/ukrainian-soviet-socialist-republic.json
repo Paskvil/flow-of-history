@@ -88,6 +88,8 @@
 			"name": "Fyodor Sergeyev",
 			"wiki": "Fyodor_Sergeyev",
 			"importance": 22,
+			"born": "1883-03-19",
+			"died": "1921-07-24",
 			"office": "Q62113252",
 			"from": "1919-01-06",
 			"to": "1919-03-10"
@@ -97,6 +99,8 @@
 			"name": "Grigory Petrovsky",
 			"wiki": "Grigory_Petrovsky",
 			"importance": 23,
+			"born": "1878-02-04",
+			"died": "1958-01-09",
 			"office": "Q62113252",
 			"from": "1919-03-10",
 			"to": "1938-03-10"
@@ -106,6 +110,8 @@
 			"name": "Leonid Korniyets",
 			"wiki": "Leonid_Korniyets",
 			"importance": 9,
+			"born": "1901-08-21",
+			"died": "1969-05-29",
 			"office": "Q62113252",
 			"from": "1938-03",
 			"to": "1938-07-25"
@@ -115,6 +121,8 @@
 			"name": "Leonid Korniyets",
 			"wiki": "Leonid_Korniyets",
 			"importance": 9,
+			"born": "1901-08-21",
+			"died": "1969-05-29",
 			"office": "Q62113417",
 			"from": "1938-07-27",
 			"to": "1939-07-28"
@@ -124,6 +132,8 @@
 			"name": "Mykhailo Hrechukha",
 			"wiki": "Mykhailo_Hrechukha",
 			"importance": 7,
+			"born": "1902-09-19",
+			"died": "1976-05-15",
 			"office": "Q62113417",
 			"from": "1939-07-28",
 			"to": "1954-01-15"
@@ -133,6 +143,8 @@
 			"name": "Demyan Korotchenko",
 			"wiki": "Demyan_Korotchenko",
 			"importance": 12,
+			"born": "1894-11-29",
+			"died": "1969-04-07",
 			"office": "Q62113417",
 			"from": "1954-01-15",
 			"to": "1969-04-07"
@@ -142,6 +154,8 @@
 			"name": "Olexander Liashko",
 			"wiki": "Oleksandr_Liashko",
 			"importance": 12,
+			"born": "1915-12-30",
+			"died": "2002-10-09",
 			"office": "Q62113417",
 			"from": "1969-06-19",
 			"to": "1972-06-09"
@@ -151,6 +165,8 @@
 			"name": "Ivan Hrushetsky",
 			"wiki": "Ivan_Hrushetsky",
 			"importance": 7,
+			"born": "1904-08-22",
+			"died": "1982-11-26",
 			"office": "Q62113417",
 			"from": "1972-07-28",
 			"to": "1976-06-24"
@@ -160,6 +176,8 @@
 			"name": "Oleksiy Vatchenko",
 			"wiki": "Oleksiy_Vatchenko",
 			"importance": 9,
+			"born": "1914-02-25",
+			"died": "1984-11-22",
 			"office": "Q62113417",
 			"from": "1976-06-24",
 			"to": "1984-11-22"
@@ -169,6 +187,8 @@
 			"name": "Valentyna Shevchenko",
 			"wiki": "Valentyna_Shevchenko_(politician)",
 			"importance": 12,
+			"born": "1935-03-12",
+			"died": "2020-02-03",
 			"office": "Q62113417",
 			"from": "1984-11-22",
 			"to": "1990-06-04"
@@ -178,6 +198,8 @@
 			"name": "Leonid Kravchuk",
 			"wiki": "Leonid_Kravchuk",
 			"importance": 88,
+			"born": "1934-01-10",
+			"died": "2022-05-10",
 			"office": "Q62113341",
 			"from": "1990-07-23",
 			"to": "1991-12-05"

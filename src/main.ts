@@ -147,7 +147,7 @@ const polityLink = (p: Polity) =>
 	});
 
 function onClick(hit: Hit | null, year: number, e: MouseEvent) {
-	if (!hit && timeline.onBandHeader(e.offsetX, e.offsetY)) {
+	if (!hit && timeline.onPinnedLabel(e.offsetX, e.offsetY)) {
 		pins = [];
 		relayout();
 		return;
@@ -158,7 +158,8 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 		return;
 	}
 	if (hit && e.shiftKey) togglePin(hit.polity);
-	else if (hit) showPolity(hit.polity, hit.ruler);
+	else if (hit?.ruler) ensureIndex().then(() => showPolity(hit.polity, hit.ruler)); // a ruler's reigns can be in any chunk
+	else if (hit) showPolity(hit.polity);
 	else showYear(year);
 }
 
@@ -169,23 +170,14 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	const succ = polities.filter((q) => q.after?.includes(p.id));
 	const pred = (p.after ?? []).map((id) => byId.get(id)!).filter(Boolean);
 	const parts: (Node | string)[] = [];
-	if (ruler)
-		parts.push(
-			el(
-				"section",
-				{ className: "ruler" },
-				el("h3", { textContent: ruler.name }),
-				el("p", { className: "dates", textContent: dateRange(ruler) }),
-				el("p", { className: "links" }, wikiLink(ruler.wiki), action(`who else in ${formatYear(Math.floor(ruler.f))} →`, () => showYear(ruler.f))),
-			),
-		);
+	if (ruler) parts.push(rulerSection(ruler));
 	parts.push(
 		el("h2", { textContent: p.name }),
 		el("p", { className: "dates", textContent: dateRange(p) }),
 		el("p", { className: "links" }, wikiLink(p.wiki), action(isPinned(p) ? "unpin lineage" : "pin lineage", () => togglePin(p))),
 	);
-	if (pred.length) parts.push(el("p", { className: "rel" }, "after: ", ...join(pred.map(polityLink))));
-	if (succ.length) parts.push(el("p", { className: "rel" }, "before: ", ...join(succ.map(polityLink))));
+	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
+	if (succ.length) parts.push(el("p", { className: "rel" }, "succeeded by: ", ...join(succ.map(polityLink))));
 	if (p.rulers?.length) {
 		const list = el("ol", { className: "rulers" });
 		for (const r of p.rulers) {
@@ -197,6 +189,28 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		requestAnimationFrame(() => list.querySelector(".current")?.scrollIntoView({ block: "center" }));
 	}
 	openPanel(parts);
+}
+
+/** a ruler: life dates, every polity they ruled (from all loaded chunks) with the years */
+function rulerSection(ruler: Ruler) {
+	const life = ruler.born || ruler.died ? `${ruler.born ? formatDate(ruler.born) : "?"} – ${ruler.died ? formatDate(ruler.died) : "?"}` : "";
+	const reigns = el("ul", { className: "reigns" });
+	for (const p of polities)
+		for (const r of p.rulers ?? [])
+			if (r.wd === ruler.wd) {
+				const li = el("li", {}, polityLink(p), el("small", { textContent: `${formatDate(r.from)} – ${formatDate(r.to)}` }));
+				if (r === ruler) li.className = "current";
+				reigns.append(li);
+			}
+	return el(
+		"section",
+		{ className: "ruler" },
+		el("h3", { textContent: ruler.name }),
+		life && el("p", { className: "dates", textContent: life }),
+		el("h4", { textContent: "reigned" }),
+		reigns,
+		el("p", { className: "links" }, wikiLink(ruler.wiki), action(`who else in ${formatYear(Math.floor(ruler.f))} →`, () => showYear(ruler.f))),
+	);
 }
 
 function showYear(year: number) {

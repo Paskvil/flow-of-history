@@ -23,6 +23,7 @@
 			"name": "Izyaslav of Polotsk",
 			"wiki": "Iziaslav_of_Polotsk",
 			"importance": 18,
+			"died": "1001",
 			"office": "Q2498120",
 			"from": "988",
 			"to": "1001"
@@ -31,6 +32,8 @@
 			"wd": "Q2625711",
 			"name": "Vseslav Izyaslavich",
 			"importance": 8,
+			"born": "990~d",
+			"died": "1003",
 			"office": "Q2498120",
 			"from": "1001",
 			"to": "1003"
@@ -40,6 +43,8 @@
 			"name": "Bryachislav of Polotsk",
 			"wiki": "Bryachislav_of_Polotsk",
 			"importance": 17,
+			"born": "997",
+			"died": "1044",
 			"office": "Q2498120",
 			"from": "1003",
 			"to": "1044"
@@ -49,6 +54,8 @@
 			"name": "Rogvolod Vseslavich",
 			"wiki": "Rogvolod_Vseslavich",
 			"importance": 12,
+			"born": "1054",
+			"died": "1128",
 			"office": "Q2498120",
 			"from": "1101",
 			"to": "1128"
@@ -57,6 +64,8 @@
 			"wd": "Q2502306",
 			"name": "Vasilko Sviatoslavich",
 			"importance": 8,
+			"born": "1080~d",
+			"died": "1144",
 			"office": "Q2498120",
 			"from": "1132",
 			"to": "1144"
@@ -65,6 +74,8 @@
 			"wd": "Q2502278",
 			"name": "Ragnvald III Borisovich",
 			"importance": 10,
+			"born": "1110~d",
+			"died": "1171",
 			"office": "Q2498120",
 			"from": "1144",
 			"to": "1151"
@@ -74,6 +85,8 @@
 			"name": "Rostislav Glebovich",
 			"wiki": "Rostislav_Glebovich",
 			"importance": 11,
+			"born": "1090~d",
+			"died": "1165",
 			"office": "Q2498120",
 			"from": "1151",
 			"to": "1159"
@@ -82,6 +95,8 @@
 			"wd": "Q2502278",
 			"name": "Ragnvald III Borisovich",
 			"importance": 10,
+			"born": "1110~d",
+			"died": "1171",
 			"office": "Q2498120",
 			"from": "1158",
 			"to": "1162"
@@ -91,6 +106,7 @@
 			"name": "Tautvilas",
 			"wiki": "Tautvilas",
 			"importance": 13,
+			"died": "1263",
 			"office": "Q2498120",
 			"from": "1262",
 			"to": "1263"
@@ -99,6 +115,8 @@
 			"wd": "Q11138464",
 			"name": "Q11138464",
 			"importance": 2,
+			"born": "1250",
+			"died": "1265",
 			"office": "Q2498120",
 			"from": "1265"
 		},
@@ -107,12 +125,16 @@
 			"name": "Andrei of Polotsk",
 			"wiki": "Andrei_of_Polotsk",
 			"importance": 14,
+			"born": "1325",
+			"died": "1399-08-20",
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2512380",
 			"name": "Barys Davydavich",
 			"importance": 6,
+			"born": "1130",
+			"died": "1186~c",
 			"office": "Q2498120"
 		},
 		{
@@ -126,6 +148,8 @@
 			"name": "Iziaslav II of Kiev",
 			"wiki": "Iziaslav_II_of_Kiev",
 			"importance": 29,
+			"born": "1097",
+			"died": "1154-11-20",
 			"office": "Q2498120"
 		},
 		{
@@ -133,12 +157,15 @@
 			"name": "Lengvenis",
 			"wiki": "Lengvenis",
 			"importance": 16,
+			"born": "1356",
+			"died": "1431-06-28",
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q2394287",
 			"name": "Q2394287",
 			"importance": 10,
+			"died": "1239",
 			"office": "Q2498120"
 		},
 		{
@@ -146,6 +173,8 @@
 			"name": "Rogvolod",
 			"wiki": "Rogvolod",
 			"importance": 22,
+			"born": "901~c",
+			"died": "978",
 			"office": "Q2498120"
 		},
 		{
@@ -153,6 +182,8 @@
 			"name": "Skirgaila",
 			"wiki": "Skirgaila",
 			"importance": 25,
+			"born": "1354",
+			"died": "1395-01-18",
 			"office": "Q2498120"
 		},
 		{
@@ -160,12 +191,16 @@
 			"name": "Sviatopolk II of Kiev",
 			"wiki": "Sviatopolk_II_of_Kiev",
 			"importance": 35,
+			"born": "1050-11-14",
+			"died": "1113-04-23",
 			"office": "Q2498120"
 		},
 		{
 			"wd": "Q15615597",
 			"name": "Svyatopolk Mstislavich",
 			"importance": 6,
+			"born": "1115~d",
+			"died": "1154-02-27",
 			"office": "Q2498120"
 		},
 		{
@@ -173,6 +208,8 @@
 			"name": "Volodar Glebovich",
 			"wiki": "Volodar_Glebovich,_Prince_of_Minsk",
 			"importance": 14,
+			"born": "1090",
+			"died": "1176",
 			"office": "Q2498120"
 		},
 		{
@@ -180,6 +217,8 @@
 			"name": "Vseslav of Polotsk",
 			"wiki": "Vseslav_of_Polotsk",
 			"importance": 28,
+			"born": "1044",
+			"died": "1101-04-21",
 			"office": "Q2498120"
 		},
 		{

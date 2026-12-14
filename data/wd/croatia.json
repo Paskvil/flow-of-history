@@ -37,6 +37,8 @@
 			"name": "Vladimir Nazor",
 			"wiki": "Vladimir_Nazor",
 			"importance": 31,
+			"born": "1876-05-30",
+			"died": "1949-06-19",
 			"office": "Q268984",
 			"from": "1946-02-26",
 			"to": "1949-06-19"
@@ -46,6 +48,7 @@
 			"name": "Ivo Sanader",
 			"wiki": "Ivo_Sanader",
 			"importance": 61,
+			"born": "1953-06-08",
 			"office": "Q268984",
 			"from": "1995-11-24",
 			"to": "1996-11-05"
@@ -55,6 +58,8 @@
 			"name": "Vlatko Pavletić",
 			"wiki": "Vlatko_Pavletić",
 			"importance": 24,
+			"born": "1930-12-02",
+			"died": "2007-09-19",
 			"office": "Q268984",
 			"from": "1999-12-10",
 			"to": "2000-02-02"
@@ -64,6 +69,7 @@
 			"name": "Zlatko Tomčić",
 			"wiki": "Zlatko_Tomčić",
 			"importance": 16,
+			"born": "1945-07-10",
 			"office": "Q268984",
 			"from": "2000-02-02",
 			"to": "2000-02-18"
@@ -73,6 +79,7 @@
 			"name": "Stjepan Mesić",
 			"wiki": "Stjepan_Mesić",
 			"importance": 72,
+			"born": "1934-12-24",
 			"office": "Q268984",
 			"from": "2000-02-18",
 			"to": "2010-02-18"
@@ -82,6 +89,7 @@
 			"name": "Ivo Josipović",
 			"wiki": "Ivo_Josipović",
 			"importance": 71,
+			"born": "1957-08-28",
 			"office": "Q268984",
 			"from": "2010-02-19",
 			"to": "2015-02-18"
@@ -91,6 +99,7 @@
 			"name": "Kolinda Grabar-Kitarović",
 			"wiki": "Kolinda_Grabar-Kitarović",
 			"importance": 109,
+			"born": "1968-04-29",
 			"office": "Q268984",
 			"from": "2015-02-18",
 			"to": "2020-02-18"
@@ -100,6 +109,7 @@
 			"name": "Zoran Milanović",
 			"wiki": "Zoran_Milanović",
 			"importance": 73,
+			"born": "1966-10-30",
 			"office": "Q268984",
 			"from": "2020-02-19"
 		},
@@ -108,12 +118,16 @@
 			"name": "Ema Derossi-Bjelajac",
 			"wiki": "Ema_Derossi-Bjelajac",
 			"importance": 11,
+			"born": "1926-05-03",
+			"died": "2020-06-20",
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q1277948",
 			"name": "Ivo Latin",
 			"importance": 7,
+			"born": "1929",
+			"died": "2002-03-02",
 			"office": "Q268984"
 		},
 		{
@@ -121,18 +135,24 @@
 			"name": "Jakov Blažević",
 			"wiki": "Jakov_Blažević",
 			"importance": 11,
+			"born": "1912-03-24",
+			"died": "1996-12-10",
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q3512801",
 			"name": "Pero Car",
 			"importance": 5,
+			"born": "1920-04-02",
+			"died": "1985-11-15",
 			"office": "Q268984"
 		},
 		{
 			"wd": "Q15910784",
 			"name": "Q15910784",
 			"importance": 1,
+			"born": "1911",
+			"died": "1980-01",
 			"office": "Q268984"
 		}
 	]

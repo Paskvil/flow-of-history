@@ -37,6 +37,8 @@
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
 			"importance": 79,
+			"born": "1683-12-19",
+			"died": "1746-07-09",
 			"office": "Q3847454",
 			"from": "1714-09-07",
 			"to": "1724-01-15"
@@ -46,6 +48,8 @@
 			"name": "Louis I of Spain",
 			"wiki": "Louis_I_of_Spain",
 			"importance": 61,
+			"born": "1707-08-25",
+			"died": "1724-08-31",
 			"office": "Q3847454",
 			"from": "1724-01-15",
 			"to": "1724-08-31"
@@ -55,6 +59,8 @@
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
 			"importance": 79,
+			"born": "1683-12-19",
+			"died": "1746-07-09",
 			"office": "Q3847454",
 			"from": "1724-09-06",
 			"to": "1746-07-09"
@@ -64,6 +70,8 @@
 			"name": "Ferdinand VI of Spain",
 			"wiki": "Ferdinand_VI",
 			"importance": 63,
+			"born": "1713-09-23",
+			"died": "1759-08-10",
 			"office": "Q3847454",
 			"from": "1746-07-09",
 			"to": "1759-08-10"
@@ -73,6 +81,8 @@
 			"name": "Charles III of Spain",
 			"wiki": "Charles_III_of_Spain",
 			"importance": 75,
+			"born": "1716-01-20",
+			"died": "1788-12-14",
 			"office": "Q3847454",
 			"from": "1759-08-10",
 			"to": "1788-12-14"
@@ -82,6 +92,8 @@
 			"name": "Charles IV of Spain",
 			"wiki": "Charles_IV_of_Spain",
 			"importance": 66,
+			"born": "1748-11-11",
+			"died": "1819-01-20",
 			"office": "Q3847454",
 			"from": "1788-12-14",
 			"to": "1808-03-19"
@@ -91,6 +103,8 @@
 			"name": "Ferdinand VII of Spain",
 			"wiki": "Ferdinand_VII",
 			"importance": 77,
+			"born": "1784-10-14",
+			"died": "1833-09-29",
 			"office": "Q3847454",
 			"from": "1808-03-19",
 			"to": "1808-05-04"
@@ -100,6 +114,8 @@
 			"name": "Charles IV of Spain",
 			"wiki": "Charles_IV_of_Spain",
 			"importance": 66,
+			"born": "1748-11-11",
+			"died": "1819-01-20",
 			"office": "Q3847454",
 			"from": "1808-05-05",
 			"to": "1808-05-06"
@@ -109,6 +125,8 @@
 			"name": "Joseph Bonaparte",
 			"wiki": "Joseph_Bonaparte",
 			"importance": 70,
+			"born": "1768-01-07",
+			"died": "1844-07-28",
 			"office": "Q3847454",
 			"from": "1808-06-06",
 			"to": "1813-12-11"
@@ -118,6 +136,8 @@
 			"name": "Ferdinand VII of Spain",
 			"wiki": "Ferdinand_VII",
 			"importance": 77,
+			"born": "1784-10-14",
+			"died": "1833-09-29",
 			"office": "Q3847454",
 			"from": "1814-05-04",
 			"to": "1833-09-29"
@@ -127,6 +147,8 @@
 			"name": "Isabella II of Spain",
 			"wiki": "Isabella_II",
 			"importance": 78,
+			"born": "1830-10-10",
+			"died": "1904-04-09",
 			"office": "Q3847454",
 			"from": "1833",
 			"to": "1868-09-30"
@@ -136,6 +158,8 @@
 			"name": "Amadeo I of Spain",
 			"wiki": "Amadeo_I_of_Spain",
 			"importance": 63,
+			"born": "1845-05-30",
+			"died": "1890-01-18",
 			"office": "Q3847454",
 			"from": "1870-11-16",
 			"to": "1873-02-11"
@@ -145,6 +169,8 @@
 			"name": "Alfonso XII of Spain",
 			"wiki": "Alfonso_XII",
 			"importance": 65,
+			"born": "1857-11-28",
+			"died": "1885-11-25",
 			"office": "Q3847454",
 			"from": "1874-12-29",
 			"to": "1885-11-25"
@@ -154,6 +180,8 @@
 			"name": "Alfonso XIII",
 			"wiki": "Alfonso_XIII",
 			"importance": 82,
+			"born": "1886-05-17",
+			"died": "1941-02-28",
 			"office": "Q3847454",
 			"from": "1886-05-17",
 			"to": "1931-04-14"
@@ -163,6 +191,7 @@
 			"name": "Juan Carlos I of Spain",
 			"wiki": "Juan_Carlos_I",
 			"importance": 126,
+			"born": "1938-01-05",
 			"office": "Q3847454",
 			"from": "1975-11-22",
 			"to": "2014-06-17"
@@ -172,6 +201,7 @@
 			"name": "Felipe VI of Spain",
 			"wiki": "Felipe_VI",
 			"importance": 120,
+			"born": "1968-01-30",
 			"office": "Q3847454",
 			"from": "2014-06-19"
 		}

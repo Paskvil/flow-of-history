@@ -23,6 +23,8 @@
 			"name": "Oluğ Möxämmät",
 			"wiki": "Ulugh_Muhammad",
 			"importance": 24,
+			"born": "1405",
+			"died": "1445",
 			"office": "Q28488145",
 			"from": "1438",
 			"to": "1445"
@@ -32,6 +34,8 @@
 			"name": "Mäxmüd of Kazan",
 			"wiki": "Mäxmüd_of_Kazan",
 			"importance": 12,
+			"born": "1425~d",
+			"died": "1465",
 			"office": "Q28488145",
 			"from": "1445",
 			"to": "1466"
@@ -41,6 +45,8 @@
 			"name": "Xälil",
 			"wiki": "Xälil_of_Kazan",
 			"importance": 10,
+			"born": "1450~c",
+			"died": "1467",
 			"office": "Q28488145",
 			"from": "1466",
 			"to": "1467"
@@ -50,6 +56,8 @@
 			"name": "Ibrahim of Kazan",
 			"wiki": "Ibrahim_of_Kazan",
 			"importance": 8,
+			"born": "1450~c",
+			"died": "1479",
 			"office": "Q28488145",
 			"from": "1467",
 			"to": "1479"
@@ -59,6 +67,8 @@
 			"name": "Ilham Ghali of Kazan",
 			"wiki": "Ilham_Ghali_of_Kazan",
 			"importance": 7,
+			"born": "1449",
+			"died": "1490~d",
 			"office": "Q28488145",
 			"from": "1479",
 			"to": "1484"
@@ -68,6 +78,8 @@
 			"name": "Möxämmädämin of Kazan",
 			"wiki": "Möxämmät-Ämin",
 			"importance": 11,
+			"born": "1469",
+			"died": "1518",
 			"office": "Q28488145",
 			"from": "1484",
 			"to": "1485"
@@ -77,6 +89,8 @@
 			"name": "Ilham Ghali of Kazan",
 			"wiki": "Ilham_Ghali_of_Kazan",
 			"importance": 7,
+			"born": "1449",
+			"died": "1490~d",
 			"office": "Q28488145",
 			"from": "1485",
 			"to": "1487"
@@ -86,6 +100,8 @@
 			"name": "Möxämmädämin of Kazan",
 			"wiki": "Möxämmät-Ämin",
 			"importance": 11,
+			"born": "1469",
+			"died": "1518",
 			"office": "Q28488145",
 			"from": "1487",
 			"to": "1495"
@@ -95,6 +111,8 @@
 			"name": "Mamuq of Kazan",
 			"wiki": "Mamuq_of_Kazan",
 			"importance": 8,
+			"born": "1450~c",
+			"died": "1498",
 			"office": "Q28488145",
 			"from": "1495",
 			"to": "1496"
@@ -104,6 +122,8 @@
 			"name": "Ghabdellatif of Kazan",
 			"wiki": "Ghabdellatif_of_Kazan",
 			"importance": 7,
+			"born": "1475",
+			"died": "1517-11-29",
 			"office": "Q28488145",
 			"from": "1496",
 			"to": "1502"
@@ -113,6 +133,8 @@
 			"name": "Möxämmädämin of Kazan",
 			"wiki": "Möxämmät-Ämin",
 			"importance": 11,
+			"born": "1469",
+			"died": "1518",
 			"office": "Q28488145",
 			"from": "1502",
 			"to": "1518"
@@ -122,6 +144,8 @@
 			"name": "Shahghali",
 			"wiki": "Shah-Ali",
 			"importance": 12,
+			"born": "1505",
+			"died": "1566-05-02",
 			"office": "Q28488145",
 			"from": "1518",
 			"to": "1521"
@@ -131,6 +155,8 @@
 			"name": "Sahib I Giray",
 			"wiki": "Sahib_I_Giray",
 			"importance": 27,
+			"born": "1500",
+			"died": "1550",
 			"office": "Q28488145",
 			"from": "1521",
 			"to": "1525"
@@ -140,6 +166,8 @@
 			"name": "Shahghali",
 			"wiki": "Shah-Ali",
 			"importance": 12,
+			"born": "1505",
+			"died": "1566-05-02",
 			"office": "Q28488145",
 			"from": "1546",
 			"to": "1546"
@@ -149,6 +177,8 @@
 			"name": "Shahghali",
 			"wiki": "Shah-Ali",
 			"importance": 12,
+			"born": "1505",
+			"died": "1566-05-02",
 			"office": "Q28488145",
 			"from": "1551",
 			"to": "1552"
@@ -164,6 +194,8 @@
 			"name": "Canghali of Kazan",
 			"wiki": "Dzhan-Ali_of_Kazan",
 			"importance": 9,
+			"born": "1516",
+			"died": "1535",
 			"office": "Q28488145"
 		},
 		{
@@ -171,6 +203,8 @@
 			"name": "Qasim Khan",
 			"wiki": "Qasim_Khan",
 			"importance": 12,
+			"born": "1420~d",
+			"died": "1469",
 			"office": "Q28488145"
 		},
 		{
@@ -178,6 +212,8 @@
 			"name": "Safa Giray of Kazan",
 			"wiki": "Safa_Giray_of_Kazan",
 			"importance": 11,
+			"born": "1510",
+			"died": "1549",
 			"office": "Q28488145"
 		},
 		{
@@ -185,6 +221,8 @@
 			"name": "Utameshgaray of Kazan",
 			"wiki": "Utameshgaray_of_Kazan",
 			"importance": 9,
+			"born": "1546",
+			"died": "1566-07-01",
 			"office": "Q28488145"
 		},
 		{
@@ -192,6 +230,8 @@
 			"name": "Yadegar Mokhammad of Kazan",
 			"wiki": "Yadegar_Mokhammad_of_Kazan",
 			"importance": 14,
+			"born": "1522",
+			"died": "1565",
 			"office": "Q28488145"
 		}
 	]

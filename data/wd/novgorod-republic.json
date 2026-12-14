@@ -29,6 +29,8 @@
 			"name": "Rurik",
 			"wiki": "Rurik",
 			"importance": 70,
+			"born": "830",
+			"died": "879",
 			"office": "Q110950777",
 			"from": "862",
 			"to": "879"
@@ -38,6 +40,8 @@
 			"name": "Igor of Kiev",
 			"wiki": "Igor_of_Kiev",
 			"importance": 58,
+			"born": "878",
+			"died": "945",
 			"office": "Q110950777",
 			"from": "879",
 			"to": "945"
@@ -47,6 +51,8 @@
 			"name": "Sviatoslav I of Kiev",
 			"wiki": "Sviatoslav_I",
 			"importance": 75,
+			"born": "942",
+			"died": "972",
 			"office": "Q110950777",
 			"from": "945",
 			"to": "969"
@@ -56,6 +62,8 @@
 			"name": "Vladimir the Great",
 			"wiki": "Vladimir_the_Great",
 			"importance": 82,
+			"born": "956",
+			"died": "1015-07-21",
 			"office": "Q110950777",
 			"from": "970",
 			"to": "988"
@@ -65,6 +73,7 @@
 			"name": "Vysheslav Vladimirovich",
 			"wiki": "Vysheslav_Vladimirovich",
 			"importance": 11,
+			"died": "1010",
 			"office": "Q110950777",
 			"from": "988",
 			"to": "1010"
@@ -74,6 +83,8 @@
 			"name": "Yaroslav the Wise",
 			"wiki": "Yaroslav_the_Wise",
 			"importance": 67,
+			"born": "978",
+			"died": "1054-02-26",
 			"office": "Q110950777",
 			"from": "1010",
 			"to": "1034"
@@ -83,6 +94,8 @@
 			"name": "Vladimir of Novgorod",
 			"wiki": "Vladimir_of_Novgorod",
 			"importance": 21,
+			"born": "1020",
+			"died": "1052-10-10",
 			"office": "Q110950777",
 			"from": "1034",
 			"to": "1052"
@@ -92,6 +105,7 @@
 			"name": "Rostislav Yuryevich",
 			"wiki": "Rostislav_Yuryevich",
 			"importance": 6,
+			"died": "1151-04-13",
 			"office": "Q110950777",
 			"from": "1138",
 			"to": "1140"
@@ -101,6 +115,7 @@
 			"name": "Rostislav Yuryevich",
 			"wiki": "Rostislav_Yuryevich",
 			"importance": 6,
+			"died": "1151-04-13",
 			"office": "Q110950777",
 			"from": "1141",
 			"to": "1142"
@@ -110,6 +125,8 @@
 			"name": "Alexander Nevsky",
 			"wiki": "Alexander_Nevsky",
 			"importance": 81,
+			"born": "1220-05-20",
+			"died": "1263-11-21",
 			"office": "Q110950777",
 			"from": "1228",
 			"to": "1229"
@@ -119,6 +136,8 @@
 			"name": "Alexander Nevsky",
 			"wiki": "Alexander_Nevsky",
 			"importance": 81,
+			"born": "1220-05-20",
+			"died": "1263-11-21",
 			"office": "Q110950777",
 			"from": "1236",
 			"to": "1240"
@@ -128,6 +147,8 @@
 			"name": "Alexander Nevsky",
 			"wiki": "Alexander_Nevsky",
 			"importance": 81,
+			"born": "1220-05-20",
+			"died": "1263-11-21",
 			"office": "Q110950777",
 			"from": "1241",
 			"to": "1252"
@@ -137,6 +158,8 @@
 			"name": "Alexander Nevsky",
 			"wiki": "Alexander_Nevsky",
 			"importance": 81,
+			"born": "1220-05-20",
+			"died": "1263-11-21",
 			"office": "Q110950777",
 			"from": "1257",
 			"to": "1259"
@@ -146,6 +169,8 @@
 			"name": "Yury of Moscow",
 			"wiki": "Yury_of_Moscow",
 			"importance": 42,
+			"born": "1281",
+			"died": "1325-11-29",
 			"office": "Q110950777",
 			"from": "1322",
 			"to": "1325"
@@ -155,6 +180,8 @@
 			"name": "Ivan I of Moscow",
 			"wiki": "Ivan_I_of_Moscow",
 			"importance": 58,
+			"born": "1288",
+			"died": "1340-04-08",
 			"office": "Q110950777",
 			"from": "1328",
 			"to": "1337"
@@ -164,6 +191,8 @@
 			"name": "Ivan II of Moscow",
 			"wiki": "Ivan_II_of_Moscow",
 			"importance": 48,
+			"born": "1326-04-07",
+			"died": "1359-11-21",
 			"office": "Q110950777",
 			"from": "1355",
 			"to": "1359"

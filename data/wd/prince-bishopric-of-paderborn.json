@@ -29,6 +29,8 @@
 			"name": "Meinwerk",
 			"wiki": "Meinwerk",
 			"importance": 10,
+			"born": "975~d",
+			"died": "1036-06-11",
 			"office": "Q115204407",
 			"from": "1009"
 		},
@@ -36,6 +38,8 @@
 			"wd": "Q1292173",
 			"name": "Henry I of Assel",
 			"importance": 2,
+			"born": "1100~c",
+			"died": "1107-04-22",
 			"office": "Q115204407",
 			"from": "1084-12",
 			"to": "1090"
@@ -45,6 +49,8 @@
 			"name": "Wilbrand van Oldenburg",
 			"wiki": "Wilbrand_of_Oldenburg",
 			"importance": 11,
+			"born": "1175",
+			"died": "1233-08-03",
 			"office": "Q115204407",
 			"from": "1225-10"
 		},
@@ -52,6 +58,8 @@
 			"wd": "Q2287556",
 			"name": "Simon I of Lippe",
 			"importance": 3,
+			"born": "1190~d",
+			"died": "1277-06-14",
 			"office": "Q115204407",
 			"from": "1247"
 		},
@@ -60,6 +68,8 @@
 			"name": "Günther I of Schwalenberg",
 			"wiki": "Günther_I_of_Schwalenberg",
 			"importance": 5,
+			"born": "1300~c",
+			"died": "1311-06-02",
 			"office": "Q115204407",
 			"from": "1307",
 			"to": "1310-05-23"
@@ -68,6 +78,8 @@
 			"wd": "Q2176704",
 			"name": "Ruprecht von Berg",
 			"importance": 4,
+			"born": "1365",
+			"died": "1394-07-06",
 			"office": "Q115204407",
 			"from": "1389-11-17"
 		},
@@ -76,6 +88,8 @@
 			"name": "Hermann IV of Hesse",
 			"wiki": "Hermann_IV_of_Hesse",
 			"importance": 12,
+			"born": "1442",
+			"died": "1508-10-29",
 			"office": "Q115204407",
 			"from": "1498-03-16"
 		},
@@ -84,6 +98,8 @@
 			"name": "Eric of Brunswick-Grubenhagen",
 			"wiki": "Eric_of_Brunswick-Grubenhagen",
 			"importance": 9,
+			"born": "1478",
+			"died": "1532-05-24",
 			"office": "Q115204407",
 			"from": "1508-11-27"
 		},
@@ -91,6 +107,8 @@
 			"wd": "Q1288151",
 			"name": "Rembert von Kerssenbrock",
 			"importance": 2,
+			"born": "1474",
+			"died": "1568-02-22",
 			"office": "Q115204407",
 			"from": "1547-04-05"
 		},
@@ -99,6 +117,8 @@
 			"name": "Johann IV. von Hoya",
 			"wiki": "Johann_IV_of_Osnabrück",
 			"importance": 5,
+			"born": "1529-04-28",
+			"died": "1574-04-15",
 			"office": "Q115204407",
 			"from": "1568-03-03"
 		},
@@ -107,6 +127,8 @@
 			"name": "Salentin IX of Isenburg-Grenzau",
 			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
 			"importance": 8,
+			"born": "1532",
+			"died": "1610-03-19",
 			"office": "Q115204407",
 			"from": "1574-05-01"
 		},
@@ -115,6 +137,8 @@
 			"name": "Henry of Saxe-Lauenburg",
 			"wiki": "Henry_of_Saxe-Lauenburg",
 			"importance": 8,
+			"born": "1550-11-11",
+			"died": "1585-04-22",
 			"office": "Q115204407",
 			"from": "1577",
 			"to": "1585-05-03"
@@ -124,6 +148,8 @@
 			"name": "Dietrich of Fürstenberg",
 			"wiki": "Dietrich_IV,_Bishop_of_Paderborn",
 			"importance": 7,
+			"born": "1546-10-07",
+			"died": "1618-12-04",
 			"office": "Q115204407",
 			"from": "1585-06-05"
 		},
@@ -132,6 +158,8 @@
 			"name": "Ferdinand of Bavaria",
 			"wiki": "Ferdinand_of_Bavaria_(bishop)",
 			"importance": 15,
+			"born": "1577-10-16",
+			"died": "1650-09-13",
 			"office": "Q115204407",
 			"from": "1618-12-13"
 		},
@@ -139,6 +167,8 @@
 			"wd": "Q1223645",
 			"name": "Dietrich Adolf von der Recke",
 			"importance": 3,
+			"born": "1601-06-18",
+			"died": "1661-01-30",
 			"office": "Q115204407",
 			"from": "1650-11-03"
 		},
@@ -147,6 +177,8 @@
 			"name": "Ferdinand von Fürstenberg",
 			"wiki": "Ferdinand_of_Fürstenberg_(1626–1683)",
 			"importance": 7,
+			"born": "1626-10-21",
+			"died": "1683-06-26",
 			"office": "Q115204407",
 			"from": "1661-04-20"
 		},
@@ -154,6 +186,8 @@
 			"wd": "Q1613052",
 			"name": "Hermann Werner von Wolff-Metternich zur Gracht",
 			"importance": 3,
+			"born": "1625-08-16",
+			"died": "1704-05-21",
 			"office": "Q115204407",
 			"from": "1683-09-15"
 		},
@@ -161,6 +195,8 @@
 			"wd": "Q108305",
 			"name": "Franz Arnold von Wolff-Metternich zur Gracht",
 			"importance": 4,
+			"born": "1658-05-09",
+			"died": "1718-12-25",
 			"office": "Q115204407",
 			"from": "1704-05-21"
 		},
@@ -169,6 +205,8 @@
 			"name": "Clemens August of Bavaria",
 			"wiki": "Clemens_August_of_Bavaria",
 			"importance": 22,
+			"born": "1700-08-17",
+			"died": "1761-02-06",
 			"office": "Q115204407",
 			"from": "1719-03-27"
 		},
@@ -177,6 +215,8 @@
 			"name": "Wilhelm Anton von der Asseburg",
 			"wiki": "William_Anton_of_Asseburg",
 			"importance": 5,
+			"born": "1707-02-16",
+			"died": "1782-12-26",
 			"office": "Q115204407",
 			"from": "1763-01-25"
 		},
@@ -184,6 +224,8 @@
 			"wd": "Q109613",
 			"name": "Frederick William of Westphalia",
 			"importance": 9,
+			"born": "1727-04-05",
+			"died": "1789-01-06",
 			"office": "Q115204407",
 			"from": "1782-12-26",
 			"to": "1789-01-06"
@@ -193,6 +235,8 @@
 			"name": "Franz Egon von Fürstenberg",
 			"wiki": "Franz_Egon_von_Fürstenberg_(1737–1825)",
 			"importance": 5,
+			"born": "1737-05-10",
+			"died": "1825-08-11",
 			"office": "Q115204407",
 			"from": "1789-01-06",
 			"to": "1825"
@@ -201,6 +245,8 @@
 			"wd": "Q1458758",
 			"name": "Friedrich Clemens von Ledebur",
 			"importance": 2,
+			"born": "1770-10-22",
+			"died": "1841-08-30",
 			"office": "Q115204407",
 			"from": "1825-11-10"
 		},
@@ -208,6 +254,8 @@
 			"wd": "Q2149281",
 			"name": "Richard Dammers",
 			"importance": 2,
+			"born": "1762-03-26",
+			"died": "1844-10-11",
 			"office": "Q115204407",
 			"from": "1841-11-27"
 		},
@@ -215,6 +263,8 @@
 			"wd": "Q1446574",
 			"name": "Johann Franz Drepper",
 			"importance": 3,
+			"born": "1787-10-03",
+			"died": "1855-11-05",
 			"office": "Q115204407",
 			"from": "1845-01-11"
 		},
@@ -223,6 +273,8 @@
 			"name": "Konrad Martin",
 			"wiki": "Konrad_Martin",
 			"importance": 9,
+			"born": "1812",
+			"died": "1879-07-16",
 			"office": "Q115204407",
 			"from": "1856-01-29"
 		},
@@ -230,6 +282,8 @@
 			"wd": "Q107257",
 			"name": "Franz Kaspar Drobe",
 			"importance": 2,
+			"born": "1808-02-16",
+			"died": "1891-03-07",
 			"office": "Q115204407",
 			"from": "1882-03-24"
 		},
@@ -237,6 +291,8 @@
 			"wd": "Q90802",
 			"name": "Hubert Theophil Simar",
 			"importance": 7,
+			"born": "1835-12-14",
+			"died": "1902-05-24",
 			"office": "Q115204407",
 			"from": "1891-06-25"
 		},
@@ -244,6 +300,8 @@
 			"wd": "Q2574945",
 			"name": "Wilhelm Schneider",
 			"importance": 3,
+			"born": "1847-09-04",
+			"died": "1909-08-31",
 			"office": "Q115204407",
 			"from": "1900-05-10"
 		},
@@ -252,6 +310,8 @@
 			"name": "Karl Joseph Schulte",
 			"wiki": "Karl_Joseph_Schulte",
 			"importance": 18,
+			"born": "1871-09-14",
+			"died": "1941-03-10",
 			"office": "Q115204407",
 			"from": "1910",
 			"to": "1920"
@@ -261,6 +321,8 @@
 			"name": "Caspar Klein",
 			"wiki": "Caspar_Klein",
 			"importance": 7,
+			"born": "1865-08-28",
+			"died": "1941-01-25",
 			"office": "Q115204407",
 			"from": "1920-04-30"
 		},
@@ -268,6 +330,8 @@
 			"wd": "Q2146142",
 			"name": "Rethar",
 			"importance": 1,
+			"born": "1000~c",
+			"died": "1009-03-12",
 			"office": "Q115204407"
 		}
 	]

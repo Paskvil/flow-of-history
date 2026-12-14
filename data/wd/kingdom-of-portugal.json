@@ -53,6 +53,8 @@
 			"name": "Afonso I of Portugal",
 			"wiki": "Afonso_I_of_Portugal",
 			"importance": 69,
+			"born": "1109",
+			"died": "1185-12-13",
 			"office": "Q58800860",
 			"from": "1139-08-01",
 			"to": "1185-12-13"
@@ -62,6 +64,8 @@
 			"name": "Sancho I of Portugal",
 			"wiki": "Sancho_I_of_Portugal",
 			"importance": 55,
+			"born": "1154-11-18",
+			"died": "1211-04-02",
 			"office": "Q58800860",
 			"from": "1185-12-13",
 			"to": "1211-04-02"
@@ -71,6 +75,8 @@
 			"name": "Afonso II of Portugal",
 			"wiki": "Afonso_II_of_Portugal",
 			"importance": 55,
+			"born": "1185-04-23",
+			"died": "1223-03-25",
 			"office": "Q58800860",
 			"from": "1211-04-02",
 			"to": "1223-04-01"
@@ -80,6 +86,8 @@
 			"name": "Sancho II of Portugal",
 			"wiki": "Sancho_II_of_Portugal",
 			"importance": 47,
+			"born": "1207-09-15",
+			"died": "1248-01-04",
 			"office": "Q58800860",
 			"from": "1223-04-02",
 			"to": "1247-12-11"
@@ -89,6 +97,8 @@
 			"name": "Afonso III of Portugal",
 			"wiki": "Afonso_III_of_Portugal",
 			"importance": 52,
+			"born": "1210-05-05",
+			"died": "1279-02-16",
 			"office": "Q58800860",
 			"from": "1248-01-11",
 			"to": "1279-02-23"
@@ -98,6 +108,8 @@
 			"name": "Denis I of Portugal",
 			"wiki": "Denis_of_Portugal",
 			"importance": 52,
+			"born": "1261-10-09",
+			"died": "1325-01-07",
 			"office": "Q58800860",
 			"from": "1279-02-23",
 			"to": "1325-01-15"
@@ -107,6 +119,8 @@
 			"name": "Afonso IV of Portugal",
 			"wiki": "Afonso_IV_of_Portugal",
 			"importance": 51,
+			"born": "1291-02-08",
+			"died": "1357-05-28",
 			"office": "Q58800860",
 			"from": "1325-01-15",
 			"to": "1357-06-05"
@@ -116,6 +130,8 @@
 			"name": "Peter I of Portugal",
 			"wiki": "Peter_I_of_Portugal",
 			"importance": 50,
+			"born": "1320-04-08",
+			"died": "1367-01-18",
 			"office": "Q58800860",
 			"from": "1357-06-05",
 			"to": "1367-01-26"
@@ -125,6 +141,8 @@
 			"name": "Ferdinand I of Portugal",
 			"wiki": "Ferdinand_I_of_Portugal",
 			"importance": 49,
+			"born": "1345-10-31",
+			"died": "1383-10-22",
 			"office": "Q58800860",
 			"from": "1367-01-26",
 			"to": "1383-10-30"
@@ -134,6 +152,8 @@
 			"name": "John I of Portugal",
 			"wiki": "John_I_of_Portugal",
 			"importance": 59,
+			"born": "1357-04-19",
+			"died": "1433-08-14",
 			"office": "Q58800860",
 			"from": "1385-04-14",
 			"to": "1433-08-23"
@@ -143,6 +163,8 @@
 			"name": "Edward I of Portugal",
 			"wiki": "Edward,_King_of_Portugal",
 			"importance": 53,
+			"born": "1391-11-08",
+			"died": "1438-09-18",
 			"office": "Q58800860",
 			"from": "1433-08-24",
 			"to": "1438-09-18"
@@ -152,6 +174,8 @@
 			"name": "Afonso V of Portugal",
 			"wiki": "Afonso_V_of_Portugal",
 			"importance": 56,
+			"born": "1432-01-24",
+			"died": "1481-09-06",
 			"office": "Q58800860",
 			"from": "1438-09-22",
 			"to": "1481-09-06"
@@ -161,6 +185,8 @@
 			"name": "John II of Portugal",
 			"wiki": "John_II_of_Portugal",
 			"importance": 58,
+			"born": "1455-03-12",
+			"died": "1495-11-03",
 			"office": "Q58800860",
 			"from": "1477-11-19",
 			"to": "1477-11-23"
@@ -170,6 +196,8 @@
 			"name": "John II of Portugal",
 			"wiki": "John_II_of_Portugal",
 			"importance": 58,
+			"born": "1455-03-12",
+			"died": "1495-11-03",
 			"office": "Q58800860",
 			"from": "1481-09-06",
 			"to": "1495-11-03"
@@ -179,6 +207,8 @@
 			"name": "Manuel I of Portugal",
 			"wiki": "Manuel_I_of_Portugal",
 			"importance": 63,
+			"born": "1469-06-09",
+			"died": "1521-12-23",
 			"office": "Q58800860",
 			"from": "1495-11-03",
 			"to": "1521-12-23"
@@ -188,6 +218,8 @@
 			"name": "John III of Portugal",
 			"wiki": "John_III_of_Portugal",
 			"importance": 56,
+			"born": "1502-06-16",
+			"died": "1557-06-21",
 			"office": "Q58800860",
 			"from": "1521-12-23",
 			"to": "1557-06-21"
@@ -197,6 +229,8 @@
 			"name": "Sebastian of Portugal",
 			"wiki": "Sebastian,_King_of_Portugal",
 			"importance": 57,
+			"born": "1554-01-30",
+			"died": "1578-08-04",
 			"office": "Q58800860",
 			"from": "1557-06-21",
 			"to": "1578-08-14"
@@ -206,6 +240,8 @@
 			"name": "Henry I of Portugal",
 			"wiki": "Henry,_King_of_Portugal",
 			"importance": 50,
+			"born": "1512-02-10",
+			"died": "1580-02-10",
 			"office": "Q58800860",
 			"from": "1578-08-14",
 			"to": "1580-02-10"
@@ -215,6 +251,8 @@
 			"name": "António, Prior of Crato",
 			"wiki": "António,_Prior_of_Crato",
 			"importance": 35,
+			"born": "1531",
+			"died": "1595-08-26",
 			"office": "Q58800860",
 			"from": "1580-06-29",
 			"to": "1580-09-04"
@@ -224,6 +262,8 @@
 			"name": "Philip II of Spain",
 			"wiki": "Philip_II_of_Spain",
 			"importance": 111,
+			"born": "1527-05-31",
+			"died": "1598-09-13",
 			"office": "Q58800860",
 			"from": "1580-09-22",
 			"to": "1598-09-13"
@@ -233,6 +273,8 @@
 			"name": "Philip III of Spain",
 			"wiki": "Philip_III_of_Spain",
 			"importance": 80,
+			"born": "1578-04-24",
+			"died": "1621-03-31",
 			"office": "Q58800860",
 			"from": "1598-09-13",
 			"to": "1621-03-31"
@@ -242,6 +284,8 @@
 			"name": "Philip IV of Spain",
 			"wiki": "Philip_IV_of_Spain",
 			"importance": 83,
+			"born": "1605-04-08",
+			"died": "1665-09-17",
 			"office": "Q58800860",
 			"from": "1621-03-31",
 			"to": "1640-12-01"
@@ -251,6 +295,8 @@
 			"name": "John IV of Portugal",
 			"wiki": "John_IV_of_Portugal",
 			"importance": 61,
+			"born": "1604-03-18",
+			"died": "1656-11-06",
 			"office": "Q58800860",
 			"from": "1640-12-01",
 			"to": "1656-11-06"
@@ -260,6 +306,8 @@
 			"name": "Afonso VI of Portugal",
 			"wiki": "Afonso_VI_of_Portugal",
 			"importance": 49,
+			"born": "1643-08-21",
+			"died": "1683-09-12",
 			"office": "Q58800860",
 			"from": "1656-11-06",
 			"to": "1683-09-12"
@@ -269,6 +317,8 @@
 			"name": "Peter II of Portugal",
 			"wiki": "Peter_II_of_Portugal",
 			"importance": 49,
+			"born": "1648-04-26",
+			"died": "1706-12-09",
 			"office": "Q58800860",
 			"from": "1683",
 			"to": "1706"
@@ -278,6 +328,8 @@
 			"name": "John V of Portugal",
 			"wiki": "John_V_of_Portugal",
 			"importance": 47,
+			"born": "1689-10-22",
+			"died": "1750-07-31",
 			"office": "Q58800860",
 			"from": "1706",
 			"to": "1750"
@@ -287,6 +339,8 @@
 			"name": "José I of Portugal",
 			"wiki": "Joseph_I_of_Portugal",
 			"importance": 55,
+			"born": "1714-06-06",
+			"died": "1777-02-24",
 			"office": "Q58800860",
 			"from": "1750",
 			"to": "1777"
@@ -296,6 +350,8 @@
 			"name": "Maria I of Portugal",
 			"wiki": "Maria_I_of_Portugal",
 			"importance": 56,
+			"born": "1734-12-17",
+			"died": "1816-03-20",
 			"office": "Q58800860",
 			"from": "1777-02-24",
 			"to": "1816-03-20"
@@ -305,6 +361,8 @@
 			"name": "John VI of Portugal",
 			"wiki": "John_VI_of_Portugal",
 			"importance": 56,
+			"born": "1767-05-13",
+			"died": "1826-03-10",
 			"office": "Q58800860",
 			"from": "1816",
 			"to": "1826"
@@ -314,6 +372,8 @@
 			"name": "Pedro I of Brazil",
 			"wiki": "Pedro_I_of_Brazil",
 			"importance": 83,
+			"born": "1798-10-12",
+			"died": "1834-09-24",
 			"office": "Q58800860",
 			"from": "1826-03-10",
 			"to": "1826-05-12"
@@ -323,6 +383,8 @@
 			"name": "Maria II of Portugal",
 			"wiki": "Maria_II_of_Portugal",
 			"importance": 51,
+			"born": "1819-04-04",
+			"died": "1853-11-15",
 			"office": "Q58800860",
 			"from": "1826-05-02",
 			"to": "1828-06-23"
@@ -332,6 +394,8 @@
 			"name": "Miguel I of Portugal",
 			"wiki": "Miguel_I_of_Portugal",
 			"importance": 46,
+			"born": "1802-10-26",
+			"died": "1866-11-14",
 			"office": "Q58800860",
 			"from": "1828-06-28",
 			"to": "1834-05-26"
@@ -341,6 +405,8 @@
 			"name": "Maria II of Portugal",
 			"wiki": "Maria_II_of_Portugal",
 			"importance": 51,
+			"born": "1819-04-04",
+			"died": "1853-11-15",
 			"office": "Q58800860",
 			"from": "1834-05-26",
 			"to": "1853-11-15"
@@ -350,6 +416,8 @@
 			"name": "Pedro V of Portugal",
 			"wiki": "Pedro_V_of_Portugal",
 			"importance": 49,
+			"born": "1837-09-16",
+			"died": "1861-11-11",
 			"office": "Q58800860",
 			"from": "1853-11-11",
 			"to": "1861-11-11"
@@ -359,6 +427,8 @@
 			"name": "Luís I of Portugal",
 			"wiki": "Luís_I_of_Portugal",
 			"importance": 52,
+			"born": "1838-11-12",
+			"died": "1889-10-19",
 			"office": "Q58800860",
 			"from": "1861",
 			"to": "1889"
@@ -368,6 +438,8 @@
 			"name": "Carlos I of Portugal",
 			"wiki": "Carlos_I_of_Portugal",
 			"importance": 59,
+			"born": "1863-09-28",
+			"died": "1908-02-01",
 			"office": "Q58800860",
 			"from": "1889-10-19",
 			"to": "1908-02-01"
@@ -377,6 +449,8 @@
 			"name": "Manuel II of Portugal",
 			"wiki": "Manuel_II_of_Portugal",
 			"importance": 56,
+			"born": "1889-11-15",
+			"died": "1932-07-02",
 			"office": "Q58800860",
 			"from": "1908",
 			"to": "1910"

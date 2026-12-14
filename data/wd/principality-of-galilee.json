@@ -23,6 +23,8 @@
 			"name": "Joscelin I, Count of Edessa",
 			"wiki": "Joscelin_I_of_Edessa",
 			"importance": 36,
+			"born": "1072",
+			"died": "1131",
 			"office": "Q51804323",
 			"from": "1112",
 			"to": "1119"
@@ -32,6 +34,7 @@
 			"name": "Eschiva of Saint-Omer",
 			"wiki": "Eschiva_of_Saint-Omer",
 			"importance": 9,
+			"born": "1200~c",
 			"office": "Q51804323"
 		},
 		{
@@ -39,6 +42,8 @@
 			"name": "Hugh of Saint Omer",
 			"wiki": "Hugh_of_Fauquembergues",
 			"importance": 18,
+			"born": "1100~c",
+			"died": "1106-08",
 			"office": "Q51804323"
 		},
 		{
@@ -46,6 +51,8 @@
 			"name": "Ralph of Tiberias",
 			"wiki": "Ralph_of_Saint-Omer",
 			"importance": 7,
+			"born": "1138",
+			"died": "1219",
 			"office": "Q51804323"
 		},
 		{
@@ -53,6 +60,8 @@
 			"name": "Walter of Saint Omer",
 			"wiki": "Walter_of_Saint-Omer",
 			"importance": 9,
+			"born": "1110",
+			"died": "1174",
 			"office": "Q51804323"
 		}
 	]

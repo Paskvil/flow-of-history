@@ -37,6 +37,8 @@
 			"name": "Abd-ar-Rahman III",
 			"wiki": "Abd_al-Rahman_III",
 			"importance": 60,
+			"born": "891-01-11",
+			"died": "961-10-15",
 			"office": "Q15057711",
 			"from": "929-01-21",
 			"to": "961-10-20"
@@ -46,6 +48,8 @@
 			"name": "Al-Hakam II",
 			"wiki": "Al-Hakam_II",
 			"importance": 41,
+			"born": "915-01-18",
+			"died": "976-10-16",
 			"office": "Q15057711",
 			"from": "961",
 			"to": "976"
@@ -55,6 +59,8 @@
 			"name": "Hisham II",
 			"wiki": "Hisham_II_of_Córdoba",
 			"importance": 36,
+			"born": "965-06-16",
+			"died": "1013-05-01",
 			"office": "Q15057711",
 			"from": "976",
 			"to": "1009"
@@ -64,6 +70,8 @@
 			"name": "Muhammad II of Córdoba",
 			"wiki": "Muhammad_II_of_Córdoba",
 			"importance": 29,
+			"born": "980",
+			"died": "1010-07-29",
 			"office": "Q15057711",
 			"from": "1009",
 			"to": "1010"
@@ -73,6 +81,8 @@
 			"name": "Sulayman ibn al-Hakam",
 			"wiki": "Sulayman_ibn_al-Hakam",
 			"importance": 30,
+			"born": "965",
+			"died": "1016-07-07",
 			"office": "Q15057711",
 			"from": "1009",
 			"to": "1010"
@@ -82,6 +92,8 @@
 			"name": "Hisham II",
 			"wiki": "Hisham_II_of_Córdoba",
 			"importance": 36,
+			"born": "965-06-16",
+			"died": "1013-05-01",
 			"office": "Q15057711",
 			"from": "1010",
 			"to": "1013"
@@ -91,6 +103,8 @@
 			"name": "Sulayman ibn al-Hakam",
 			"wiki": "Sulayman_ibn_al-Hakam",
 			"importance": 30,
+			"born": "965",
+			"died": "1016-07-07",
 			"office": "Q15057711",
 			"from": "1013",
 			"to": "1016"
@@ -100,6 +114,8 @@
 			"name": "Ali ibn Hammud al-Nasir",
 			"wiki": "Ali_ibn_Hammud_al-Nasir",
 			"importance": 25,
+			"born": "965",
+			"died": "1018",
 			"office": "Q15057711",
 			"from": "1016",
 			"to": "1018"
@@ -109,6 +125,8 @@
 			"name": "Al-Qasim al-Ma'mun",
 			"wiki": "Al-Qasim_al-Ma'mun",
 			"importance": 22,
+			"born": "962",
+			"died": "1025",
 			"office": "Q15057711",
 			"from": "1018-03-30",
 			"to": "1021-08-10"
@@ -118,6 +136,8 @@
 			"name": "Yahya ibn Ali ibn Hammud al-Mu'tali",
 			"wiki": "Yahya_ibn_Ali_ibn_Hammud_al-Mu'tali",
 			"importance": 19,
+			"born": "995",
+			"died": "1035",
 			"office": "Q15057711",
 			"from": "1021-08-19",
 			"to": "1023-02-12"
@@ -127,6 +147,8 @@
 			"name": "Al-Qasim al-Ma'mun",
 			"wiki": "Al-Qasim_al-Ma'mun",
 			"importance": 22,
+			"born": "962",
+			"died": "1025",
 			"office": "Q15057711",
 			"from": "1023-02-18",
 			"to": "1023-09-15"
@@ -136,6 +158,8 @@
 			"name": "Abd ar-Rahman V",
 			"wiki": "Abd_al-Rahman_V",
 			"importance": 25,
+			"born": "1001",
+			"died": "1024-01-17",
 			"office": "Q15057711",
 			"from": "1023-12-08",
 			"to": "1024-01-23"
@@ -145,6 +169,8 @@
 			"name": "Muhammad III of Córdoba",
 			"wiki": "Muhammad_III_of_Córdoba",
 			"importance": 25,
+			"born": "976",
+			"died": "1025",
 			"office": "Q15057711",
 			"from": "1024-01-23",
 			"to": "1025-06-18"
@@ -154,6 +180,8 @@
 			"name": "Yahya ibn Ali ibn Hammud al-Mu'tali",
 			"wiki": "Yahya_ibn_Ali_ibn_Hammud_al-Mu'tali",
 			"importance": 19,
+			"born": "995",
+			"died": "1035",
 			"office": "Q15057711",
 			"from": "1025-11-15",
 			"to": "1026-06-25"
@@ -163,6 +191,8 @@
 			"name": "Hisham III of Córdoba",
 			"wiki": "Hisham_III_of_Córdoba",
 			"importance": 23,
+			"born": "973",
+			"died": "1036",
 			"office": "Q15057711",
 			"from": "1026",
 			"to": "1031"
@@ -172,6 +202,7 @@
 			"name": "Pseudo-Hisham",
 			"wiki": "Pseudo-Hisham",
 			"importance": 1,
+			"died": "1044",
 			"office": "Q15057711",
 			"from": "1035",
 			"to": "1044"
@@ -181,6 +212,8 @@
 			"name": "Abd ar-Rahman IV",
 			"wiki": "Abd_al-Rahman_IV",
 			"importance": 26,
+			"born": "1000~c",
+			"died": "1018-07-23",
 			"office": "Q15057711"
 		}
 	]

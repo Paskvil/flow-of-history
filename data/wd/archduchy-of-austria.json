@@ -37,6 +37,8 @@
 			"name": "Charles VI, Holy Roman Emperor",
 			"wiki": "Charles_VI,_Holy_Roman_Emperor",
 			"importance": 80,
+			"born": "1685-10-01",
+			"died": "1740-10-20",
 			"office": "Q110636748"
 		},
 		{
@@ -44,6 +46,8 @@
 			"name": "Leopold II, Holy Roman Emperor",
 			"wiki": "Leopold_II,_Holy_Roman_Emperor",
 			"importance": 71,
+			"born": "1747-05-05",
+			"died": "1792-03-01",
 			"office": "Q110636748"
 		}
 	]

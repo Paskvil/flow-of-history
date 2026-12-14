@@ -23,6 +23,7 @@
 			"name": "Croesus",
 			"wiki": "Croesus",
 			"importance": 76,
+			"born": "-595",
 			"office": "Q27926942",
 			"from": "-559",
 			"to": "-545"
@@ -51,6 +52,8 @@
 			"name": "Candaules",
 			"wiki": "Candaules",
 			"importance": 29,
+			"born": "-800~c",
+			"died": "-760~c",
 			"office": "Q27926942"
 		},
 		{
@@ -64,6 +67,7 @@
 			"name": "Gyges of Lydia",
 			"wiki": "Gyges_of_Lydia",
 			"importance": 39,
+			"died": "-651",
 			"office": "Q27926942"
 		},
 		{

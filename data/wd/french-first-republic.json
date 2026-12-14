@@ -90,6 +90,8 @@
 			"name": "Jérôme Pétion de Villeneuve",
 			"wiki": "Jérôme_Pétion_de_Villeneuve",
 			"importance": 24,
+			"born": "1756-01-03",
+			"died": "1794-06-18",
 			"office": "Q3409181",
 			"from": "1792-09-20",
 			"to": "1792-10-04"
@@ -99,6 +101,8 @@
 			"name": "Philippe Rühl",
 			"wiki": "Philippe_Rühl",
 			"importance": 7,
+			"born": "1737-05-03",
+			"died": "1795-05-29",
 			"office": "Q3409181",
 			"from": "1792-09-20",
 			"to": "1792-09-20"
@@ -108,6 +112,8 @@
 			"name": "Jean-François Delacroix",
 			"wiki": "Jean-François_Delacroix",
 			"importance": 11,
+			"born": "1753-04-03",
+			"died": "1794-04-05",
 			"office": "Q3409181",
 			"from": "1792-10-04",
 			"to": "1792-10-18"
@@ -117,6 +123,8 @@
 			"name": "Marguerite-Élie Guadet",
 			"wiki": "Marguerite-Élie_Guadet",
 			"importance": 14,
+			"born": "1758-07-20",
+			"died": "1794-06-19",
 			"office": "Q3409181",
 			"from": "1792-10-18",
 			"to": "1792-11-01"
@@ -126,6 +134,8 @@
 			"name": "Marie-Jean Hérault de Séchelles",
 			"wiki": "Marie-Jean_Hérault_de_Séchelles",
 			"importance": 18,
+			"born": "1759-09-20",
+			"died": "1794-04-05",
 			"office": "Q3409181",
 			"from": "1792-11-01",
 			"to": "1792-11-15"
@@ -135,6 +145,8 @@
 			"name": "Henri Grégoire",
 			"wiki": "Henri_Grégoire",
 			"importance": 31,
+			"born": "1750-12-04",
+			"died": "1831-05-28",
 			"office": "Q3409181",
 			"from": "1792-11-15",
 			"to": "1792-11-29"
@@ -144,6 +156,8 @@
 			"name": "Bertrand Barère",
 			"wiki": "Bertrand_Barère",
 			"importance": 29,
+			"born": "1755-09-10",
+			"died": "1841-01-13",
 			"office": "Q3409181",
 			"from": "1792-11-29",
 			"to": "1792-12-13"
@@ -153,6 +167,8 @@
 			"name": "Jacques Defermon",
 			"wiki": "Jacques_Defermon_des_Chapelières",
 			"importance": 6,
+			"born": "1752-11-15",
+			"died": "1831-07-15",
 			"office": "Q3409181",
 			"from": "1792-12-13",
 			"to": "1792-12-27"
@@ -162,6 +178,8 @@
 			"name": "Jean Baptiste Treilhard",
 			"wiki": "Jean_Baptiste_Treilhard",
 			"importance": 18,
+			"born": "1742-01-03",
+			"died": "1810-12-01",
 			"office": "Q3409181",
 			"from": "1792-12-27",
 			"to": "1793-01-10"
@@ -171,6 +189,8 @@
 			"name": "Jean Baptiste Treilhard",
 			"wiki": "Jean_Baptiste_Treilhard",
 			"importance": 18,
+			"born": "1742-01-03",
+			"died": "1810-12-01",
 			"office": "Q3409181",
 			"from": "1792-12-27",
 			"to": "1793-01-10"
@@ -180,6 +200,8 @@
 			"name": "Pierre Vergniaud",
 			"wiki": "Pierre_Victurnien_Vergniaud",
 			"importance": 28,
+			"born": "1753-05-31",
+			"died": "1793-10-31",
 			"office": "Q3409181",
 			"from": "1793-01-10",
 			"to": "1793-01-24"
@@ -189,6 +211,8 @@
 			"name": "Jean-Paul Rabaut Saint-Étienne",
 			"wiki": "Jean-Paul_Rabaut_Saint-Étienne",
 			"importance": 13,
+			"born": "1743-11-14",
+			"died": "1793-12-05",
 			"office": "Q3409181",
 			"from": "1793-01-24",
 			"to": "1793-02-07"
@@ -198,6 +222,8 @@
 			"name": "Jean-Jacques Bréard",
 			"wiki": "Jean-Jacques_Bréard",
 			"importance": 5,
+			"born": "1751-10-11",
+			"died": "1840-01-02",
 			"office": "Q3409181",
 			"from": "1793-02-07",
 			"to": "1793-02-21"
@@ -207,6 +233,8 @@
 			"name": "Edmond Louis Alexis Dubois-Crancé",
 			"wiki": "Edmond_Louis_Alexis_Dubois-Crancé",
 			"importance": 13,
+			"born": "1747-10-14",
+			"died": "1814-06-28",
 			"office": "Q3409181",
 			"from": "1793-02-21",
 			"to": "1793-03-07"
@@ -216,6 +244,8 @@
 			"name": "Armand Gensonné",
 			"wiki": "Armand_Gensonné",
 			"importance": 12,
+			"born": "1758-08-10",
+			"died": "1793-10-31",
 			"office": "Q3409181",
 			"from": "1793-03-07",
 			"to": "1793-03-21"
@@ -225,6 +255,8 @@
 			"name": "Jean Debry",
 			"wiki": "Jean_Debry",
 			"importance": 7,
+			"born": "1760-11-25",
+			"died": "1834-01-06",
 			"office": "Q3409181",
 			"from": "1793-03-21",
 			"to": "1793-04-04"
@@ -234,6 +266,8 @@
 			"name": "Jean-François-Bertrand Delmas",
 			"wiki": "Jean-François-Bertrand_Delmas",
 			"importance": 4,
+			"born": "1751-01-03",
+			"died": "1798-10-06",
 			"office": "Q3409181",
 			"from": "1793-04-04",
 			"to": "1793-04-18"
@@ -243,6 +277,8 @@
 			"name": "Marc David Alba Lasource",
 			"wiki": "Marc_David_Alba_Lasource",
 			"importance": 4,
+			"born": "1763-01-22",
+			"died": "1793-10-31",
 			"office": "Q3409181",
 			"from": "1793-04-18",
 			"to": "1793-05-02"
@@ -252,6 +288,8 @@
 			"name": "Jean-Baptiste Boyer-Fonfrède",
 			"wiki": "Jean-Baptiste_Boyer-Fonfrède",
 			"importance": 10,
+			"born": "1760-12-05",
+			"died": "1793-10-31",
 			"office": "Q3409181",
 			"from": "1793-05-02",
 			"to": "1793-05-16"
@@ -261,6 +299,8 @@
 			"name": "Maximin Isnard",
 			"wiki": "Maximin_Isnard",
 			"importance": 10,
+			"born": "1755-11-16",
+			"died": "1825-03-12",
 			"office": "Q3409181",
 			"from": "1793-05-16",
 			"to": "1793-05-30"
@@ -270,6 +310,8 @@
 			"name": "François René Mallarmé",
 			"wiki": "François_René_Mallarmé",
 			"importance": 5,
+			"born": "1755-02-25",
+			"died": "1835-07-25",
 			"office": "Q3409181",
 			"from": "1793-05-30",
 			"to": "1793-06-13"
@@ -279,6 +321,8 @@
 			"name": "Jean-Marie Collot d'Herbois",
 			"wiki": "Jean-Marie_Collot_d'Herbois",
 			"importance": 24,
+			"born": "1749-06-19",
+			"died": "1796-06-08",
 			"office": "Q3409181",
 			"from": "1793-06-13",
 			"to": "1793-06-27"
@@ -288,6 +332,8 @@
 			"name": "Jacques-Alexis Thuriot de la Rosière",
 			"wiki": "Jacques-Alexis_Thuriot_de_la_Rosière",
 			"importance": 7,
+			"born": "1753-05-01",
+			"died": "1829-06-30",
 			"office": "Q3409181",
 			"from": "1793-06-27",
 			"to": "1793-07-11"
@@ -297,6 +343,8 @@
 			"name": "Jean Bon Saint-André",
 			"wiki": "Jeanbon_Saint-André",
 			"importance": 9,
+			"born": "1749-02-25",
+			"died": "1813-12-10",
 			"office": "Q3409181",
 			"from": "1793-07-11",
 			"to": "1793-07-25"
@@ -306,6 +354,8 @@
 			"name": "Georges Danton",
 			"wiki": "Georges_Danton",
 			"importance": 92,
+			"born": "1759-10-26",
+			"died": "1794-04-05",
 			"office": "Q3409181",
 			"from": "1793-07-25",
 			"to": "1793-08-08"
@@ -315,6 +365,8 @@
 			"name": "Marie-Jean Hérault de Séchelles",
 			"wiki": "Marie-Jean_Hérault_de_Séchelles",
 			"importance": 18,
+			"born": "1759-09-20",
+			"died": "1794-04-05",
 			"office": "Q3409181",
 			"from": "1793-08-08",
 			"to": "1793-08-22"
@@ -324,6 +376,8 @@
 			"name": "Maximilien Robespierre",
 			"wiki": "Maximilien_Robespierre",
 			"importance": 133,
+			"born": "1758-05-06",
+			"died": "1794-07-28",
 			"office": "Q3409181",
 			"from": "1793-08-22",
 			"to": "1793-09-05"
@@ -333,6 +387,8 @@
 			"name": "Jacques-Nicolas Billaud-Varenne",
 			"wiki": "Jacques-Nicolas_Billaud-Varenne",
 			"importance": 25,
+			"born": "1756-04-23",
+			"died": "1819-06-03",
 			"office": "Q3409181",
 			"from": "1793-09-05",
 			"to": "1793-09-19"
@@ -342,6 +398,8 @@
 			"name": "Jacques-Nicolas Billaud-Varenne",
 			"wiki": "Jacques-Nicolas_Billaud-Varenne",
 			"importance": 25,
+			"born": "1756-04-23",
+			"died": "1819-06-03",
 			"office": "Q3409181",
 			"from": "1793-09-05",
 			"to": "1794-09-01"
@@ -351,6 +409,8 @@
 			"name": "Pierre-Joseph Cambon",
 			"wiki": "Pierre-Joseph_Cambon",
 			"importance": 15,
+			"born": "1756-06-10",
+			"died": "1820-02-15",
 			"office": "Q3409181",
 			"from": "1793-09-19",
 			"to": "1793-10-03"
@@ -360,6 +420,8 @@
 			"name": "Louis-Joseph Charlier",
 			"wiki": "Louis-Joseph_Charlier",
 			"importance": 4,
+			"born": "1754-09-24",
+			"died": "1797-02-23",
 			"office": "Q3409181",
 			"from": "1793-10-03",
 			"to": "1793-10-22"
@@ -369,6 +431,8 @@
 			"name": "Moyse Bayle",
 			"wiki": "Moyse_Bayle",
 			"importance": 3,
+			"born": "1755-07-16",
+			"died": "1815-07-01",
 			"office": "Q3409181",
 			"from": "1793-10-22",
 			"to": "1793-11-06"
@@ -378,6 +442,8 @@
 			"name": "Pierre Antoine Laloy",
 			"wiki": "Pierre_Antoine_Laloy",
 			"importance": 2,
+			"born": "1749-01-16",
+			"died": "1846-03-16",
 			"office": "Q3409181",
 			"from": "1793-11-06",
 			"to": "1793-11-21"
@@ -387,6 +453,8 @@
 			"name": "Gilbert Romme",
 			"wiki": "Gilbert_Romme",
 			"importance": 14,
+			"born": "1750-03-26",
+			"died": "1795-06-17",
 			"office": "Q3409181",
 			"from": "1793-11-21",
 			"to": "1793-12-06"
@@ -396,6 +464,8 @@
 			"name": "Jean-Henri Voulland",
 			"wiki": "Jean-Henri_Voulland",
 			"importance": 6,
+			"born": "1751-10-11",
+			"died": "1801-02-23",
 			"office": "Q3409181",
 			"from": "1793-12-06",
 			"to": "1793-12-21"
@@ -405,6 +475,8 @@
 			"name": "Georges Couthon",
 			"wiki": "Georges_Couthon",
 			"importance": 35,
+			"born": "1756-12-22",
+			"died": "1794-07-28",
 			"office": "Q3409181",
 			"from": "1793-12-21",
 			"to": "1794-01-05"
@@ -414,6 +486,8 @@
 			"name": "Jacques-Louis David",
 			"wiki": "Jacques-Louis_David",
 			"importance": 95,
+			"born": "1748-08-30",
+			"died": "1825-12-29",
 			"office": "Q3409181",
 			"from": "1794-01-05",
 			"to": "1794-01-20"
@@ -423,6 +497,8 @@
 			"name": "Marc-Guillaume Alexis Vadier",
 			"wiki": "Marc-Guillaume_Alexis_Vadier",
 			"importance": 13,
+			"born": "1736-07-17",
+			"died": "1828-12-14",
 			"office": "Q3409181",
 			"from": "1794-01-20",
 			"to": "1794-02-04"
@@ -432,6 +508,8 @@
 			"name": "Joseph-Nicolas Barbeau du Barran",
 			"wiki": "Joseph-Nicolas_Barbeau_du_Barran",
 			"importance": 8,
+			"born": "1761-07-03",
+			"died": "1816-05-16",
 			"office": "Q3409181",
 			"from": "1794-02-04",
 			"to": "1794-02-19"
@@ -441,6 +519,8 @@
 			"name": "Louis Antoine de Saint-Just",
 			"wiki": "Louis_Antoine_de_Saint-Just",
 			"importance": 66,
+			"born": "1767-08-25",
+			"died": "1794-07-28",
 			"office": "Q3409181",
 			"from": "1794-02-19",
 			"to": "1794-03-06"
@@ -450,6 +530,8 @@
 			"name": "Philippe Rühl",
 			"wiki": "Philippe_Rühl",
 			"importance": 7,
+			"born": "1737-05-03",
+			"died": "1795-05-29",
 			"office": "Q3409181",
 			"from": "1794-03-06",
 			"to": "1794-03-21"
@@ -459,6 +541,8 @@
 			"name": "Jean-Lambert Tallien",
 			"wiki": "Jean-Lambert_Tallien",
 			"importance": 24,
+			"born": "1767-01-23",
+			"died": "1820-11-16",
 			"office": "Q3409181",
 			"from": "1794-03-21",
 			"to": "1794-04-05"
@@ -468,6 +552,8 @@
 			"name": "Jean-Pierre-André Amar",
 			"wiki": "Jean-Pierre-André_Amar",
 			"importance": 11,
+			"born": "1755-05-11",
+			"died": "1816-12-21",
 			"office": "Q3409181",
 			"from": "1794-04-05",
 			"to": "1794-04-20"
@@ -477,6 +563,8 @@
 			"name": "Jean-Baptiste Robert Lindet",
 			"wiki": "Jean-Baptiste_Robert_Lindet",
 			"importance": 15,
+			"born": "1746-05-02",
+			"died": "1825-02-17",
 			"office": "Q3409181",
 			"from": "1794-04-20",
 			"to": "1794-05-05"
@@ -486,6 +574,8 @@
 			"name": "Lazare Carnot",
 			"wiki": "Lazare_Carnot",
 			"importance": 61,
+			"born": "1753-05-13",
+			"died": "1823-08-02",
 			"office": "Q3409181",
 			"from": "1794-05-05",
 			"to": "1794-05-20"
@@ -495,6 +585,8 @@
 			"name": "Claude Antoine, comte Prieur-Duvernois",
 			"wiki": "Claude_Antoine,_comte_Prieur-Duvernois",
 			"importance": 15,
+			"born": "1763-12-22",
+			"died": "1832-08-11",
 			"office": "Q3409181",
 			"from": "1794-05-20",
 			"to": "1794-06-04"
@@ -504,6 +596,8 @@
 			"name": "Maximilien Robespierre",
 			"wiki": "Maximilien_Robespierre",
 			"importance": 133,
+			"born": "1758-05-06",
+			"died": "1794-07-28",
 			"office": "Q3409181",
 			"from": "1794-06-04",
 			"to": "1794-06-19"
@@ -513,6 +607,8 @@
 			"name": "Élie Lacoste",
 			"wiki": "Élie_Lacoste",
 			"importance": 5,
+			"born": "1745-09-18",
+			"died": "1806-11-26",
 			"office": "Q3409181",
 			"from": "1794-06-19",
 			"to": "1794-07-05"
@@ -522,6 +618,8 @@
 			"name": "Jean-Antoine Louis",
 			"wiki": "Jean-Antoine_Louis_du_Bas-Rhin",
 			"importance": 2,
+			"born": "1742-03-10",
+			"died": "1796-08-19",
 			"office": "Q3409181",
 			"from": "1794-07-05",
 			"to": "1794-07-19"
@@ -531,6 +629,8 @@
 			"name": "Jean-Marie Collot d'Herbois",
 			"wiki": "Jean-Marie_Collot_d'Herbois",
 			"importance": 24,
+			"born": "1749-06-19",
+			"died": "1796-06-08",
 			"office": "Q3409181",
 			"from": "1794-07-19",
 			"to": "1794-08-03"
@@ -540,6 +640,8 @@
 			"name": "Jacques-Nicolas Billaud-Varenne",
 			"wiki": "Jacques-Nicolas_Billaud-Varenne",
 			"importance": 25,
+			"born": "1756-04-23",
+			"died": "1819-06-03",
 			"office": "Q3409181",
 			"from": "1794-07-31",
 			"to": "1793-09-19"
@@ -549,6 +651,8 @@
 			"name": "Jacques-Nicolas Billaud-Varenne",
 			"wiki": "Jacques-Nicolas_Billaud-Varenne",
 			"importance": 25,
+			"born": "1756-04-23",
+			"died": "1819-06-03",
 			"office": "Q3409181",
 			"from": "1794-07-31",
 			"to": "1794-09-01"
@@ -558,6 +662,8 @@
 			"name": "Philippe-Antoine Merlin de Douai",
 			"wiki": "Philippe-Antoine_Merlin_de_Douai",
 			"importance": 18,
+			"born": "1754-10-30",
+			"died": "1838-12-26",
 			"office": "Q3409181",
 			"from": "1794-08-03",
 			"to": "1794-08-18"
@@ -567,6 +673,8 @@
 			"name": "Antoine Christophe Merlin",
 			"wiki": "Antoine_Christophe_Merlin",
 			"importance": 11,
+			"born": "1762-09-13",
+			"died": "1833-09-14",
 			"office": "Q3409181",
 			"from": "1794-08-18",
 			"to": "1794-09-02"
@@ -576,6 +684,8 @@
 			"name": "André Antoine Bernard",
 			"wiki": "André_Antoine_Bernard",
 			"importance": 7,
+			"born": "1751-06-21",
+			"died": "1818-10-19",
 			"office": "Q3409181",
 			"from": "1794-09-02",
 			"to": "1794-09-22"
@@ -585,6 +695,8 @@
 			"name": "André Dumont",
 			"wiki": "André_Dumont_(politician)",
 			"importance": 6,
+			"born": "1764-05-24",
+			"died": "1838-10-21",
 			"office": "Q3409181",
 			"from": "1794-09-22",
 			"to": "1794-10-07"
@@ -594,6 +706,8 @@
 			"name": "Jean Jacques Régis de Cambacérès",
 			"wiki": "Jean-Jacques-Régis_de_Cambacérès",
 			"importance": 28,
+			"born": "1753-10-18",
+			"died": "1824-03-08",
 			"office": "Q3409181",
 			"from": "1794-10-07",
 			"to": "1794-10-22"
@@ -603,6 +717,8 @@
 			"name": "Pierre Louis Prieur",
 			"wiki": "Pierre_Louis_Prieur",
 			"importance": 14,
+			"born": "1756-08-01",
+			"died": "1827-05-31",
 			"office": "Q3409181",
 			"from": "1794-10-22",
 			"to": "1794-11-06"
@@ -612,6 +728,8 @@
 			"name": "Louis Legendre",
 			"wiki": "Louis_Legendre",
 			"importance": 13,
+			"born": "1752-05-22",
+			"died": "1797-12-13",
 			"office": "Q3409181",
 			"from": "1794-11-06",
 			"to": "1794-11-24"
@@ -621,6 +739,8 @@
 			"name": "Jean-Baptiste Clauzel",
 			"wiki": "Jean-Baptiste_Clauzel",
 			"importance": 2,
+			"born": "1746-09-21",
+			"died": "1803-07-02",
 			"office": "Q3409181",
 			"from": "1794-11-24",
 			"to": "1794-12-06"
@@ -630,6 +750,8 @@
 			"name": "Jean-François Rewbell",
 			"wiki": "Jean-François_Rewbell",
 			"importance": 19,
+			"born": "1747-10-06",
+			"died": "1807-11-24",
 			"office": "Q3409181",
 			"from": "1794-12-06",
 			"to": "1794-12-21"
@@ -639,6 +761,8 @@
 			"name": "Pierre Louis Bentabole",
 			"wiki": "Pierre-Louis_Bentabole",
 			"importance": 3,
+			"born": "1756-06-04",
+			"died": "1798-04-22",
 			"office": "Q3409181",
 			"from": "1794-12-21",
 			"to": "1795-01-06"
@@ -648,6 +772,8 @@
 			"name": "Étienne-François Letourneur",
 			"wiki": "Étienne-François_Letourneur",
 			"importance": 12,
+			"born": "1751-03-15",
+			"died": "1817-10-04",
 			"office": "Q3409181",
 			"from": "1795-01-06",
 			"to": "1795-01-20"
@@ -657,6 +783,8 @@
 			"name": "Stanislas Joseph François Xavier Rovère",
 			"wiki": "Stanislas_Joseph_François_Xavier_Rovère",
 			"importance": 6,
+			"born": "1748-07-16",
+			"died": "1798-11-11",
 			"office": "Q3409181",
 			"from": "1795-01-20",
 			"to": "1795-02-04"
@@ -666,6 +794,8 @@
 			"name": "Paul François Jean Nicolas, vicomte de Barras",
 			"wiki": "Paul_Barras",
 			"importance": 44,
+			"born": "1755-06-30",
+			"died": "1829-01-29",
 			"office": "Q3409181",
 			"from": "1795-02-04",
 			"to": "1795-02-19"
@@ -675,6 +805,8 @@
 			"name": "François Louis Bourdon",
 			"wiki": "François_Louis_Bourdon",
 			"importance": 12,
+			"born": "1758-01-11",
+			"died": "1798-06-22",
 			"office": "Q3409181",
 			"from": "1795-02-19",
 			"to": "1795-03-06"
@@ -684,6 +816,8 @@
 			"name": "Antoine Claire Thibaudeau",
 			"wiki": "Antoine_Claire_Thibaudeau",
 			"importance": 12,
+			"born": "1765-03-23",
+			"died": "1854-03-08",
 			"office": "Q3409181",
 			"from": "1795-03-06",
 			"to": "1795-03-24"
@@ -693,6 +827,8 @@
 			"name": "Jean Pelet",
 			"wiki": "Jean_Pelet",
 			"importance": 5,
+			"born": "1759-02-23",
+			"died": "1842-01-26",
 			"office": "Q3409181",
 			"from": "1795-03-24",
 			"to": "1795-04-05"
@@ -702,6 +838,8 @@
 			"name": "Jean Denis, comte Lanjuinais",
 			"wiki": "Jean-Denis_Lanjuinais",
 			"importance": 13,
+			"born": "1753-03-12",
+			"died": "1827-01-13",
 			"office": "Q3409181",
 			"from": "1795-04-04",
 			"to": "1795-06-19"
@@ -711,6 +849,8 @@
 			"name": "François Antoine de Boissy d'Anglas",
 			"wiki": "François_Antoine_de_Boissy_d'Anglas",
 			"importance": 14,
+			"born": "1756-12-08",
+			"died": "1826-10-20",
 			"office": "Q3409181",
 			"from": "1795-04-05",
 			"to": "1795-04-20"
@@ -720,6 +860,8 @@
 			"name": "Emmanuel Joseph Sieyès",
 			"wiki": "Emmanuel_Joseph_Sieyès",
 			"importance": 65,
+			"born": "1748-05-03",
+			"died": "1836-06-20",
 			"office": "Q3409181",
 			"from": "1795-04-20",
 			"to": "1795-05-05"
@@ -729,6 +871,8 @@
 			"name": "Théodore Vernier",
 			"wiki": "Théodore_Vernier",
 			"importance": 7,
+			"born": "1731-07-28",
+			"died": "1818-02-03",
 			"office": "Q3409181",
 			"from": "1795-05-05",
 			"to": "1795-05-26"
@@ -738,6 +882,8 @@
 			"name": "Jean-Baptiste Charles Matthieu",
 			"wiki": "Jean-Baptiste_Charles_Matthieu",
 			"importance": 3,
+			"born": "1763-10-03",
+			"died": "1833-10-31",
 			"office": "Q3409181",
 			"from": "1795-05-26",
 			"to": "1795-06-04"
@@ -747,6 +893,8 @@
 			"name": "Jean-Baptiste Louvet de Couvrai",
 			"wiki": "Jean-Baptiste_Louvet_de_Couvray",
 			"importance": 19,
+			"born": "1760-06-12",
+			"died": "1797-08-25",
 			"office": "Q3409181",
 			"from": "1795-06-04",
 			"to": "1795-07-04"
@@ -756,6 +904,8 @@
 			"name": "Louis Gustave le Doulcet, comte de Pontécoulant",
 			"wiki": "Louis_Gustave_le_Doulcet,_comte_de_Pontécoulant",
 			"importance": 7,
+			"born": "1764-11-09",
+			"died": "1853-04-03",
 			"office": "Q3409181",
 			"from": "1795-07-04",
 			"to": "1795-07-19"
@@ -765,6 +915,8 @@
 			"name": "Louis Marie de La Révellière-Lépeaux",
 			"wiki": "Louis_Marie_de_La_Révellière-Lépeaux",
 			"importance": 20,
+			"born": "1753-08-24",
+			"died": "1824-03-27",
 			"office": "Q3409181",
 			"from": "1795-07-19",
 			"to": "1795-08-03"
@@ -774,6 +926,8 @@
 			"name": "Pierre Claude François Daunou",
 			"wiki": "Pierre_Daunou",
 			"importance": 17,
+			"born": "1761-08-18",
+			"died": "1840-06-20",
 			"office": "Q3409181",
 			"from": "1795-08-03",
 			"to": "1795-08-19"
@@ -783,6 +937,8 @@
 			"name": "Marie-Joseph Chénier",
 			"wiki": "Marie-Joseph_Chénier",
 			"importance": 25,
+			"born": "1764-02-11",
+			"died": "1811-01-10",
 			"office": "Q3409181",
 			"from": "1795-08-19",
 			"to": "1795-09-02"
@@ -792,6 +948,8 @@
 			"name": "Théophile Berlier",
 			"wiki": "Théophile_Berlier",
 			"importance": 6,
+			"born": "1761-02-01",
+			"died": "1844-09-12",
 			"office": "Q3409181",
 			"from": "1795-09-02",
 			"to": "1795-09-23"
@@ -801,6 +959,8 @@
 			"name": "Pierre Charles Louis Baudin",
 			"wiki": "Pierre_Charles_Louis_Baudin",
 			"importance": 6,
+			"born": "1748-12-18",
+			"died": "1799-10-14",
 			"office": "Q3409181",
 			"from": "1795-09-23",
 			"to": "1795-10-08"
@@ -810,6 +970,8 @@
 			"name": "Jean Joseph Victor Génissieu",
 			"wiki": "Jean_Joseph_Victor_Génissieu",
 			"importance": 5,
+			"born": "1749-10-29",
+			"died": "1804-10-27",
 			"office": "Q3409181",
 			"from": "1795-10-08",
 			"to": "1795-10-26"

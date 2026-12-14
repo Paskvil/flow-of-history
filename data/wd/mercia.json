@@ -33,6 +33,8 @@
 			"name": "Icel",
 			"wiki": "Icel_of_Mercia",
 			"importance": 22,
+			"born": "501",
+			"died": "600~c",
 			"office": "Q21013651",
 			"from": "515",
 			"to": "535"
@@ -42,6 +44,8 @@
 			"name": "Cnebba",
 			"wiki": "Cnebba",
 			"importance": 15,
+			"born": "501~c",
+			"died": "599~c",
 			"office": "Q21013651",
 			"from": "535",
 			"to": "545"
@@ -51,6 +55,7 @@
 			"name": "Cynewald",
 			"wiki": "Cynewald",
 			"importance": 13,
+			"born": "512",
 			"office": "Q21013651",
 			"from": "545",
 			"to": "580"
@@ -60,6 +65,8 @@
 			"name": "Creoda of Mercia",
 			"wiki": "Creoda_of_Mercia",
 			"importance": 26,
+			"born": "540",
+			"died": "593",
 			"office": "Q21013651",
 			"from": "584",
 			"to": "593"
@@ -69,6 +76,8 @@
 			"name": "Pybba of Mercia",
 			"wiki": "Pybba_of_Mercia",
 			"importance": 26,
+			"born": "570",
+			"died": "615",
 			"office": "Q21013651",
 			"from": "593",
 			"to": "606"
@@ -78,6 +87,8 @@
 			"name": "Pybba of Mercia",
 			"wiki": "Pybba_of_Mercia",
 			"importance": 26,
+			"born": "570",
+			"died": "615",
 			"office": "Q21013651",
 			"from": "593",
 			"to": "615"
@@ -87,6 +98,8 @@
 			"name": "Penda of Mercia",
 			"wiki": "Penda_of_Mercia",
 			"importance": 46,
+			"born": "606",
+			"died": "655-11-18",
 			"office": "Q21013651",
 			"from": "632",
 			"to": "655-11-18"
@@ -96,6 +109,8 @@
 			"name": "Peada of Mercia",
 			"wiki": "Peada_of_Mercia",
 			"importance": 25,
+			"born": "601~c",
+			"died": "656",
 			"office": "Q21013651",
 			"from": "655",
 			"to": "656"
@@ -105,6 +120,8 @@
 			"name": "Oswiu",
 			"wiki": "Oswiu",
 			"importance": 28,
+			"born": "612",
+			"died": "670-02-18",
 			"office": "Q21013651",
 			"from": "656",
 			"to": "658"
@@ -114,6 +131,8 @@
 			"name": "Wulfhere of Mercia",
 			"wiki": "Wulfhere_of_Mercia",
 			"importance": 29,
+			"born": "650~c",
+			"died": "675",
 			"office": "Q21013651",
 			"from": "658",
 			"to": "675"
@@ -123,6 +142,8 @@
 			"name": "Æthelred of Mercia",
 			"wiki": "Æthelred_of_Mercia",
 			"importance": 27,
+			"born": "601~c",
+			"died": "716~c",
 			"office": "Q21013651",
 			"from": "675",
 			"to": "704"
@@ -132,6 +153,8 @@
 			"name": "Coenred of Mercia",
 			"wiki": "Coenred_of_Mercia",
 			"importance": 22,
+			"born": "700~c",
+			"died": "716",
 			"office": "Q21013651",
 			"from": "704",
 			"to": "709"
@@ -141,6 +164,8 @@
 			"name": "Ceolred of Mercia",
 			"wiki": "Ceolred_of_Mercia",
 			"importance": 21,
+			"born": "700~c",
+			"died": "716",
 			"office": "Q21013651",
 			"from": "709",
 			"to": "716"
@@ -150,6 +175,8 @@
 			"name": "Æthelbald of Mercia",
 			"wiki": "Æthelbald_of_Mercia",
 			"importance": 30,
+			"born": "700~c",
+			"died": "757",
 			"office": "Q21013651",
 			"from": "716",
 			"to": "757"
@@ -159,6 +186,8 @@
 			"name": "Æthelbald of Mercia",
 			"wiki": "Æthelbald_of_Mercia",
 			"importance": 30,
+			"born": "700~c",
+			"died": "757",
 			"office": "Q21013651",
 			"from": "716",
 			"to": "757"
@@ -168,6 +197,8 @@
 			"name": "Ceolwald of Mercia",
 			"wiki": "Ceolwald_of_Mercia",
 			"importance": 14,
+			"born": "650~c",
+			"died": "800~c",
 			"office": "Q21013651",
 			"from": "716",
 			"to": "716"
@@ -177,6 +208,8 @@
 			"name": "Beornred of Mercia",
 			"wiki": "Beornred_of_Mercia",
 			"importance": 20,
+			"born": "800~c",
+			"died": "769",
 			"office": "Q21013651",
 			"from": "757",
 			"to": "757"
@@ -186,6 +219,8 @@
 			"name": "Offa of Mercia",
 			"wiki": "Offa_of_Mercia",
 			"importance": 50,
+			"born": "800~c",
+			"died": "796-08-02",
 			"office": "Q21013651",
 			"from": "757",
 			"to": "796-08-02"
@@ -195,6 +230,8 @@
 			"name": "Ecgfrith of Mercia",
 			"wiki": "Ecgfrith_of_Mercia",
 			"importance": 26,
+			"born": "800~c",
+			"died": "796-12-21",
 			"office": "Q21013651",
 			"from": "796-08-02",
 			"to": "796-12-21"
@@ -204,6 +241,8 @@
 			"name": "Coenwulf",
 			"wiki": "Coenwulf_of_Mercia",
 			"importance": 27,
+			"born": "800~c",
+			"died": "821",
 			"office": "Q21013651",
 			"from": "796-12",
 			"to": "821"
@@ -213,6 +252,8 @@
 			"name": "Ceolwulf I of Mercia",
 			"wiki": "Ceolwulf_I_of_Mercia",
 			"importance": 20,
+			"born": "800~c",
+			"died": "823",
 			"office": "Q21013651",
 			"from": "821",
 			"to": "823"
@@ -222,6 +263,8 @@
 			"name": "Beornwulf of Mercia",
 			"wiki": "Beornwulf_of_Mercia",
 			"importance": 24,
+			"born": "800~m",
+			"died": "825",
 			"office": "Q21013651",
 			"from": "823",
 			"to": "825"
@@ -231,6 +274,8 @@
 			"name": "Beornwulf of Mercia",
 			"wiki": "Beornwulf_of_Mercia",
 			"importance": 24,
+			"born": "800~m",
+			"died": "825",
 			"office": "Q21013651",
 			"from": "823",
 			"to": "826"
@@ -240,6 +285,8 @@
 			"name": "Ludeca of Mercia",
 			"wiki": "Ludeca_of_Mercia",
 			"importance": 20,
+			"born": "800~m",
+			"died": "827",
 			"office": "Q21013651",
 			"from": "825",
 			"to": "827"
@@ -249,6 +296,8 @@
 			"name": "Ludeca of Mercia",
 			"wiki": "Ludeca_of_Mercia",
 			"importance": 20,
+			"born": "800~m",
+			"died": "827",
 			"office": "Q21013651",
 			"from": "826",
 			"to": "827"
@@ -258,6 +307,8 @@
 			"name": "Wiglaf of Mercia",
 			"wiki": "Wiglaf_of_Mercia",
 			"importance": 22,
+			"born": "800~m",
+			"died": "839",
 			"office": "Q21013651",
 			"from": "827",
 			"to": "829"
@@ -267,6 +318,8 @@
 			"name": "Ecgberht",
 			"wiki": "Ecgberht,_King_of_Wessex",
 			"importance": 57,
+			"born": "771",
+			"died": "839",
 			"office": "Q21013651",
 			"from": "829",
 			"to": "830"
@@ -276,6 +329,8 @@
 			"name": "Wiglaf of Mercia",
 			"wiki": "Wiglaf_of_Mercia",
 			"importance": 22,
+			"born": "800~m",
+			"died": "839",
 			"office": "Q21013651",
 			"from": "830",
 			"to": "839"
@@ -285,6 +340,8 @@
 			"name": "Wigmund of Mercia",
 			"wiki": "Wigmund_of_Mercia",
 			"importance": 16,
+			"born": "900~c",
+			"died": "840",
 			"office": "Q21013651",
 			"from": "839",
 			"to": "840"
@@ -294,6 +351,8 @@
 			"name": "Beorhtwulf of Mercia",
 			"wiki": "Beorhtwulf_of_Mercia",
 			"importance": 20,
+			"born": "900~c",
+			"died": "852",
 			"office": "Q21013651",
 			"from": "840",
 			"to": "852"
@@ -303,6 +362,8 @@
 			"name": "Burgred of Mercia",
 			"wiki": "Burgred_of_Mercia",
 			"importance": 24,
+			"born": "900~c",
+			"died": "888",
 			"office": "Q21013651",
 			"from": "852",
 			"to": "874"
@@ -312,6 +373,8 @@
 			"name": "Edgar of England",
 			"wiki": "Edgar,_King_of_England",
 			"importance": 59,
+			"born": "943",
+			"died": "975-07-13",
 			"office": "Q21013651",
 			"from": "957",
 			"to": "959"
@@ -321,6 +384,8 @@
 			"name": "Cearl of Mercia",
 			"wiki": "Cearl_of_Mercia",
 			"importance": 23,
+			"born": "600~m",
+			"died": "700~c",
 			"office": "Q21013651",
 			"to": "626"
 		},
@@ -329,6 +394,8 @@
 			"name": "Eowa of Mercia",
 			"wiki": "Eowa_of_Mercia",
 			"importance": 18,
+			"born": "650~c",
+			"died": "642-08-05",
 			"office": "Q21013651"
 		}
 	]

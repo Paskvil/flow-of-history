@@ -33,6 +33,8 @@
 			"name": "Ayaz Mutallibov",
 			"wiki": "Ayaz_Mutallibov",
 			"importance": 49,
+			"born": "1938-05-12",
+			"died": "2022-03-27",
 			"office": "Q205602",
 			"from": "1991-02-05",
 			"to": "1992-03-06"
@@ -42,6 +44,7 @@
 			"name": "Yaqub Mammadov",
 			"wiki": "Yagub_Mammadov_(politician)",
 			"importance": 18,
+			"born": "1941-03-03",
 			"office": "Q205602",
 			"from": "1992-03-06",
 			"to": "1992-05-14"
@@ -51,6 +54,8 @@
 			"name": "Ayaz Mutallibov",
 			"wiki": "Ayaz_Mutallibov",
 			"importance": 49,
+			"born": "1938-05-12",
+			"died": "2022-03-27",
 			"office": "Q205602",
 			"from": "1992-05-14",
 			"to": "1992-05-18"
@@ -60,6 +65,7 @@
 			"name": "Isa Gambar",
 			"wiki": "Isa_Gambar",
 			"importance": 24,
+			"born": "1957-02-24",
 			"office": "Q205602",
 			"from": "1992-05-18",
 			"to": "1992-06-17"
@@ -69,6 +75,8 @@
 			"name": "Abulfaz Elchibey",
 			"wiki": "Abulfaz_Elchibey",
 			"importance": 49,
+			"born": "1938-06-24",
+			"died": "2000-08-22",
 			"office": "Q205602",
 			"from": "1992-06-16",
 			"to": "1993-09-01"
@@ -78,6 +86,8 @@
 			"name": "Heydar Aliyev",
 			"wiki": "Heydar_Aliyev",
 			"importance": 92,
+			"born": "1923-05-10",
+			"died": "2003-12-12",
 			"office": "Q205602",
 			"from": "1993-06-24",
 			"to": "1993-10-03"
@@ -87,6 +97,8 @@
 			"name": "Heydar Aliyev",
 			"wiki": "Heydar_Aliyev",
 			"importance": 92,
+			"born": "1923-05-10",
+			"died": "2003-12-12",
 			"office": "Q205602",
 			"from": "1993-10-03",
 			"to": "2003-12-12"
@@ -96,6 +108,7 @@
 			"name": "Ilham Aliyev",
 			"wiki": "Ilham_Aliyev",
 			"importance": 130,
+			"born": "1961-12-24",
 			"office": "Q205602",
 			"from": "2003-10-31"
 		}

@@ -42,6 +42,8 @@
 			"name": "Sancho VI of Navarre",
 			"wiki": "Sancho_VI_of_Navarre",
 			"importance": 37,
+			"born": "1132-04-21",
+			"died": "1194-07-04",
 			"office": "Q29166132",
 			"from": "1162",
 			"to": "1194"
@@ -51,6 +53,8 @@
 			"name": "Sancho VII of Navarre",
 			"wiki": "Sancho_VII_of_Navarre",
 			"importance": 33,
+			"born": "1154",
+			"died": "1234-04-14",
 			"office": "Q29166132",
 			"from": "1194",
 			"to": "1234"
@@ -60,6 +64,8 @@
 			"name": "Theobald I of Navarre",
 			"wiki": "Theobald_I_of_Navarre",
 			"importance": 43,
+			"born": "1201-06-06",
+			"died": "1253-07-15",
 			"office": "Q29166132",
 			"from": "1234",
 			"to": "1253"
@@ -69,6 +75,8 @@
 			"name": "Theobald II of Navarre",
 			"wiki": "Theobald_II_of_Navarre",
 			"importance": 33,
+			"born": "1239-12-14",
+			"died": "1270-12-11",
 			"office": "Q29166132",
 			"from": "1253",
 			"to": "1270"
@@ -78,6 +86,8 @@
 			"name": "Henry I of Navarre",
 			"wiki": "Henry_I_of_Navarre",
 			"importance": 37,
+			"born": "1244",
+			"died": "1274-07-29",
 			"office": "Q29166132",
 			"from": "1271",
 			"to": "1274"
@@ -87,6 +97,8 @@
 			"name": "Joan I of Navarre",
 			"wiki": "Joan_I_of_Navarre",
 			"importance": 55,
+			"born": "1273-01-21",
+			"died": "1305-04-10",
 			"office": "Q29166132",
 			"from": "1284",
 			"to": "1305-04-10"
@@ -96,6 +108,8 @@
 			"name": "Louis X of France",
 			"wiki": "Louis_X_of_France",
 			"importance": 67,
+			"born": "1289-10-11",
+			"died": "1316-06-13",
 			"office": "Q29166132",
 			"from": "1305-04-12",
 			"to": "1316-06-13"
@@ -105,6 +119,8 @@
 			"name": "John I of France",
 			"wiki": "John_I_of_France",
 			"importance": 59,
+			"born": "1316-11-23",
+			"died": "1316-11-28",
 			"office": "Q29166132",
 			"from": "1316-11-22",
 			"to": "1316-11-27"
@@ -114,6 +130,8 @@
 			"name": "Philip V of France",
 			"wiki": "Philip_V_of_France",
 			"importance": 60,
+			"born": "1293",
+			"died": "1322-01-11",
 			"office": "Q29166132",
 			"from": "1316-11-27",
 			"to": "1322-01-11"
@@ -123,6 +141,8 @@
 			"name": "Charles IV of France",
 			"wiki": "Charles_IV_of_France",
 			"importance": 66,
+			"born": "1294-05-25",
+			"died": "1328-02-09",
 			"office": "Q29166132",
 			"from": "1322-01-11",
 			"to": "1328-02-09"
@@ -132,6 +152,8 @@
 			"name": "Joan II of Navarre",
 			"wiki": "Joan_II_of_Navarre",
 			"importance": 42,
+			"born": "1311-02-05",
+			"died": "1349-10-14",
 			"office": "Q29166132",
 			"from": "1328",
 			"to": "1349"
@@ -141,6 +163,8 @@
 			"name": "Charles II of Navarre",
 			"wiki": "Charles_II_of_Navarre",
 			"importance": 40,
+			"born": "1332-10-10",
+			"died": "1387-01-01",
 			"office": "Q29166132",
 			"from": "1349",
 			"to": "1387"
@@ -150,6 +174,8 @@
 			"name": "Charles III of Navarre",
 			"wiki": "Charles_III_of_Navarre",
 			"importance": 35,
+			"born": "1361-07-22",
+			"died": "1425-09-08",
 			"office": "Q29166132",
 			"from": "1387",
 			"to": "1425"
@@ -159,6 +185,8 @@
 			"name": "Blanche I of Navarre",
 			"wiki": "Blanche_I_of_Navarre",
 			"importance": 41,
+			"born": "1387-07-14",
+			"died": "1441-04-10",
 			"office": "Q29166132",
 			"from": "1425-09-17",
 			"to": "1441-04-10"
@@ -168,6 +196,8 @@
 			"name": "Charles, Prince of Viana",
 			"wiki": "Charles,_Prince_of_Viana",
 			"importance": 28,
+			"born": "1421-05-29",
+			"died": "1461-09-23",
 			"office": "Q29166132",
 			"from": "1441",
 			"to": "1461"
@@ -177,6 +207,8 @@
 			"name": "Blanche II of Navarre",
 			"wiki": "Blanche_II_of_Navarre",
 			"importance": 36,
+			"born": "1424-06-09",
+			"died": "1464-12-02",
 			"office": "Q29166132",
 			"from": "1461",
 			"to": "1464"
@@ -186,6 +218,8 @@
 			"name": "John II of Aragon",
 			"wiki": "John_II_of_Aragon",
 			"importance": 46,
+			"born": "1398-07-07",
+			"died": "1479-01-29",
 			"office": "Q29166132",
 			"from": "1464",
 			"to": "1479-01-29"
@@ -195,6 +229,8 @@
 			"name": "Leonor I of Navarre",
 			"wiki": "Eleanor_of_Navarre",
 			"importance": 34,
+			"born": "1426-02-02",
+			"died": "1479-02-12",
 			"office": "Q29166132",
 			"from": "1479-02-06",
 			"to": "1479-02-21"
@@ -204,6 +240,8 @@
 			"name": "Francis Phoebus of Navarre",
 			"wiki": "Francis_Phoebus",
 			"importance": 31,
+			"born": "1467-04-27",
+			"died": "1483-02-08",
 			"office": "Q29166132",
 			"from": "1479-03-04",
 			"to": "1483"
@@ -213,6 +251,8 @@
 			"name": "Catherine of Navarre",
 			"wiki": "Catherine_of_Navarre",
 			"importance": 37,
+			"born": "1470-04-18",
+			"died": "1517-02-12",
 			"office": "Q29166132",
 			"from": "1483-01-30",
 			"to": "1512-02-22"
@@ -222,6 +262,8 @@
 			"name": "Sancho II of Pamplona",
 			"wiki": "Sancho_II_of_Pamplona",
 			"importance": 31,
+			"born": "936",
+			"died": "994-12",
 			"office": "Q12370914"
 		}
 	]

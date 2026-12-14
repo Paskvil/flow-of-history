@@ -37,6 +37,8 @@
 			"name": "Alaric I",
 			"wiki": "Alaric_I",
 			"importance": 81,
+			"born": "370~d",
+			"died": "410-12",
 			"office": "Q22953238",
 			"from": "395",
 			"to": "410-12"
@@ -46,6 +48,8 @@
 			"name": "Ataulf",
 			"wiki": "Athaulf",
 			"importance": 49,
+			"born": "400~c",
+			"died": "415-09-09",
 			"office": "Q22953238",
 			"from": "410",
 			"to": "415-09-09"
@@ -55,6 +59,8 @@
 			"name": "Sigeric",
 			"wiki": "Sigeric",
 			"importance": 41,
+			"born": "370~d",
+			"died": "415-09-09",
 			"office": "Q22953238",
 			"from": "415-08",
 			"to": "415-09"
@@ -64,6 +70,7 @@
 			"name": "Wallia",
 			"wiki": "Wallia",
 			"importance": 49,
+			"died": "419",
 			"office": "Q22953238",
 			"from": "415-09",
 			"to": "418"
@@ -73,6 +80,8 @@
 			"name": "Theodoric I",
 			"wiki": "Theodoric_I",
 			"importance": 57,
+			"born": "393",
+			"died": "451-07-16",
 			"office": "Q22953238",
 			"from": "419",
 			"to": "451"
@@ -82,6 +91,8 @@
 			"name": "Thorismund",
 			"wiki": "Thorismund",
 			"importance": 43,
+			"born": "419",
+			"died": "453",
 			"office": "Q22953238",
 			"from": "451",
 			"to": "453"
@@ -91,6 +102,8 @@
 			"name": "Theodoric II",
 			"wiki": "Theodoric_II",
 			"importance": 45,
+			"born": "426",
+			"died": "466-01",
 			"office": "Q22953238",
 			"from": "453",
 			"to": "466"
@@ -100,6 +113,8 @@
 			"name": "Euric",
 			"wiki": "Euric",
 			"importance": 44,
+			"born": "420",
+			"died": "484-12-29",
 			"office": "Q22953238",
 			"from": "466",
 			"to": "484"
@@ -109,6 +124,8 @@
 			"name": "Alaric II",
 			"wiki": "Alaric_II",
 			"importance": 50,
+			"born": "458",
+			"died": "507-08",
 			"office": "Q22953238",
 			"from": "484",
 			"to": "507-08"
@@ -118,6 +135,8 @@
 			"name": "Amalaric",
 			"wiki": "Amalaric",
 			"importance": 40,
+			"born": "502",
+			"died": "531",
 			"office": "Q22953238",
 			"from": "510",
 			"to": "531"
@@ -127,6 +146,8 @@
 			"name": "Theudis",
 			"wiki": "Theudis",
 			"importance": 37,
+			"born": "480",
+			"died": "548-06",
 			"office": "Q22953238",
 			"from": "531",
 			"to": "548"
@@ -136,6 +157,8 @@
 			"name": "Theudigisel",
 			"wiki": "Theudigisel",
 			"importance": 34,
+			"born": "500",
+			"died": "549-12",
 			"office": "Q22953238",
 			"from": "548",
 			"to": "549"
@@ -145,6 +168,7 @@
 			"name": "Agila I",
 			"wiki": "Agila_I",
 			"importance": 36,
+			"died": "554-03",
 			"office": "Q22953238",
 			"from": "549",
 			"to": "555"
@@ -154,6 +178,7 @@
 			"name": "Athanagild",
 			"wiki": "Athanagild",
 			"importance": 36,
+			"died": "567-06-05",
 			"office": "Q22953238",
 			"from": "555",
 			"to": "567"
@@ -163,6 +188,8 @@
 			"name": "Liuva I",
 			"wiki": "Liuva_I",
 			"importance": 33,
+			"born": "550~c",
+			"died": "573",
 			"office": "Q22953238",
 			"from": "567",
 			"to": "572"
@@ -172,6 +199,8 @@
 			"name": "Liuvigild",
 			"wiki": "Liuvigild",
 			"importance": 39,
+			"born": "519",
+			"died": "586-04-23",
 			"office": "Q22953238",
 			"from": "568",
 			"to": "586"
@@ -181,6 +210,8 @@
 			"name": "Reccared I",
 			"wiki": "Reccared_I",
 			"importance": 40,
+			"born": "560~d",
+			"died": "601-12",
 			"office": "Q22953238",
 			"from": "586",
 			"to": "601"
@@ -190,6 +221,8 @@
 			"name": "Liuva II",
 			"wiki": "Liuva_II",
 			"importance": 30,
+			"born": "583",
+			"died": "603",
 			"office": "Q22953238",
 			"from": "601",
 			"to": "603"
@@ -199,6 +232,8 @@
 			"name": "Witteric",
 			"wiki": "Witteric",
 			"importance": 31,
+			"born": "565",
+			"died": "610-04",
 			"office": "Q22953238",
 			"from": "603",
 			"to": "610"
@@ -208,6 +243,8 @@
 			"name": "Gundemar",
 			"wiki": "Gundemar",
 			"importance": 32,
+			"born": "600~c",
+			"died": "612-03",
 			"office": "Q22953238",
 			"from": "610",
 			"to": "612"
@@ -217,6 +254,8 @@
 			"name": "Sisebut",
 			"wiki": "Sisebut",
 			"importance": 34,
+			"born": "565",
+			"died": "621-02",
 			"office": "Q22953238",
 			"from": "612",
 			"to": "621"
@@ -226,6 +265,8 @@
 			"name": "Reccared II",
 			"wiki": "Reccared_II",
 			"importance": 32,
+			"born": "650~c",
+			"died": "621-04-19",
 			"office": "Q22953238",
 			"from": "621",
 			"to": "621"
@@ -235,6 +276,7 @@
 			"name": "Suintila",
 			"wiki": "Suintila",
 			"importance": 32,
+			"born": "594",
 			"office": "Q22953238",
 			"from": "621",
 			"to": "631"
@@ -244,6 +286,8 @@
 			"name": "Recimir",
 			"wiki": "Reccimer",
 			"importance": 3,
+			"born": "610~d",
+			"died": "631",
 			"office": "Q22953238",
 			"from": "625",
 			"to": "631"
@@ -253,6 +297,8 @@
 			"name": "Sisenand",
 			"wiki": "Sisenand",
 			"importance": 30,
+			"born": "605",
+			"died": "636-03-15",
 			"office": "Q22953238",
 			"from": "631",
 			"to": "636"
@@ -262,6 +308,8 @@
 			"name": "Chintila",
 			"wiki": "Chintila",
 			"importance": 30,
+			"born": "606",
+			"died": "639-12-23",
 			"office": "Q22953238",
 			"from": "636",
 			"to": "639"
@@ -271,6 +319,8 @@
 			"name": "Tulga",
 			"wiki": "Tulga",
 			"importance": 29,
+			"born": "622",
+			"died": "642",
 			"office": "Q22953238",
 			"from": "639",
 			"to": "642"
@@ -280,6 +330,8 @@
 			"name": "Chindasuinth",
 			"wiki": "Chindasuinth",
 			"importance": 33,
+			"born": "563",
+			"died": "653-10-03",
 			"office": "Q22953238",
 			"from": "642",
 			"to": "653"
@@ -289,6 +341,7 @@
 			"name": "Recceswinth",
 			"wiki": "Recceswinth",
 			"importance": 37,
+			"died": "672-09-04",
 			"office": "Q22953238",
 			"from": "653",
 			"to": "672"
@@ -298,6 +351,8 @@
 			"name": "Wamba",
 			"wiki": "Wamba_(king)",
 			"importance": 35,
+			"born": "633",
+			"died": "688",
 			"office": "Q22953238",
 			"from": "672",
 			"to": "680"
@@ -307,6 +362,8 @@
 			"name": "Erwig",
 			"wiki": "Erwig",
 			"importance": 30,
+			"born": "643",
+			"died": "687-11-18",
 			"office": "Q22953238",
 			"from": "680",
 			"to": "687"
@@ -316,6 +373,8 @@
 			"name": "Egica",
 			"wiki": "Egica",
 			"importance": 32,
+			"born": "610",
+			"died": "702-11-19",
 			"office": "Q22953238",
 			"from": "687",
 			"to": "702"
@@ -325,6 +384,8 @@
 			"name": "Wittiza",
 			"wiki": "Wittiza",
 			"importance": 32,
+			"born": "686",
+			"died": "710",
 			"office": "Q22953238",
 			"from": "700",
 			"to": "710"
@@ -334,6 +395,8 @@
 			"name": "Achila II",
 			"wiki": "Achila_II",
 			"importance": 29,
+			"born": "695",
+			"died": "716",
 			"office": "Q22953238",
 			"from": "710",
 			"to": "713"
@@ -343,6 +406,8 @@
 			"name": "Roderic",
 			"wiki": "Roderic",
 			"importance": 48,
+			"born": "688",
+			"died": "711-07",
 			"office": "Q22953238",
 			"from": "710",
 			"to": "711"
@@ -352,6 +417,8 @@
 			"name": "Ardo",
 			"wiki": "Ardo",
 			"importance": 27,
+			"born": "700~c",
+			"died": "721",
 			"office": "Q22953238",
 			"from": "713",
 			"to": "720"

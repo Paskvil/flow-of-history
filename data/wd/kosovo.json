@@ -23,6 +23,8 @@
 			"name": "Ibrahim Rugova",
 			"wiki": "Ibrahim_Rugova",
 			"importance": 62,
+			"born": "1944-12-02",
+			"died": "2006-01-21",
 			"office": "Q886947",
 			"from": "2002-03-04",
 			"to": "2006-01-21"
@@ -32,6 +34,8 @@
 			"name": "Nexhat Daci",
 			"wiki": "Nexhat_Daci",
 			"importance": 23,
+			"born": "1944-07-26",
+			"died": "2026-01-01",
 			"office": "Q886947",
 			"from": "2006-01-21",
 			"to": "2006-02-10"
@@ -41,6 +45,7 @@
 			"name": "Fatmir Sejdiu",
 			"wiki": "Fatmir_Sejdiu",
 			"importance": 51,
+			"born": "1951-10-23",
 			"office": "Q886947",
 			"from": "2008-02-17",
 			"to": "2010-09-27"
@@ -50,6 +55,7 @@
 			"name": "Jakup Krasniqi",
 			"wiki": "Jakup_Krasniqi",
 			"importance": 23,
+			"born": "1951-01-01",
 			"office": "Q886947",
 			"from": "2010-09-27",
 			"to": "2011-02-22"
@@ -59,6 +65,7 @@
 			"name": "Behgjet Pacolli",
 			"wiki": "Behgjet_Pacolli",
 			"importance": 39,
+			"born": "1951-08-30",
 			"office": "Q886947",
 			"from": "2011-02-22",
 			"to": "2011-04-04"
@@ -68,6 +75,7 @@
 			"name": "Jakup Krasniqi",
 			"wiki": "Jakup_Krasniqi",
 			"importance": 23,
+			"born": "1951-01-01",
 			"office": "Q886947",
 			"from": "2011-04-04",
 			"to": "2011-04-07"
@@ -77,6 +85,7 @@
 			"name": "Atifete Jahjaga",
 			"wiki": "Atifete_Jahjaga",
 			"importance": 64,
+			"born": "1975-04-20",
 			"office": "Q886947",
 			"from": "2011-04-07",
 			"to": "2016-04-07"
@@ -86,6 +95,7 @@
 			"name": "Hashim Thaçi",
 			"wiki": "Hashim_Thaçi",
 			"importance": 75,
+			"born": "1968-04-24",
 			"office": "Q886947",
 			"from": "2016-04-07",
 			"to": "2020-11-05"
@@ -95,6 +105,7 @@
 			"name": "Vjosa Osmani",
 			"wiki": "Vjosa_Osmani",
 			"importance": 64,
+			"born": "1982-05-17",
 			"office": "Q886947",
 			"from": "2020-11-05",
 			"to": "2021-03-22"
@@ -104,6 +115,7 @@
 			"name": "Glauk Konjufca",
 			"wiki": "Glauk_Konjufca",
 			"importance": 22,
+			"born": "1981-07-25",
 			"office": "Q886947",
 			"from": "2021-03-22",
 			"to": "2021-04-04"
@@ -113,6 +125,7 @@
 			"name": "Vjosa Osmani",
 			"wiki": "Vjosa_Osmani",
 			"importance": 64,
+			"born": "1982-05-17",
 			"office": "Q886947",
 			"from": "2021-04-04"
 		}

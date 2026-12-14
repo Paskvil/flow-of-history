@@ -137,9 +137,9 @@ function buildRulers(s, sp) {
 			report.rulersMerged++;
 			continue;
 		}
-		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...rs });
+		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...rs });
 	}
-	return out.map(({ wd, ...r }) => r);
+	return out;
 }
 
 // write: hashed immutable chunks + an uncached manifest pointing at them

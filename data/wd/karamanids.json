@@ -33,6 +33,7 @@
 			"name": "Nure Sofi",
 			"wiki": "Nure_Sofi",
 			"importance": 5,
+			"died": "1257",
 			"office": "Q52083500",
 			"from": "1250",
 			"to": "1256"
@@ -42,6 +43,7 @@
 			"name": "Karaman Bey",
 			"wiki": "Karim_al-Din_Karaman",
 			"importance": 8,
+			"died": "1263",
 			"office": "Q52083500",
 			"from": "1255",
 			"to": "1263"
@@ -51,6 +53,8 @@
 			"name": "Mehmet I of Karaman",
 			"wiki": "Mehmed_I_of_Karaman",
 			"importance": 14,
+			"born": "1245",
+			"died": "1277",
 			"office": "Q52083500",
 			"from": "1261",
 			"to": "1277"
@@ -60,6 +64,7 @@
 			"name": "Güneri of Karaman",
 			"wiki": "Güneri_of_Karaman",
 			"importance": 8,
+			"died": "1300-04-19",
 			"office": "Q52083500",
 			"from": "1277",
 			"to": "1300"
@@ -69,6 +74,8 @@
 			"name": "Mahmut of Karaman",
 			"wiki": "Badr_al-Din_Mahmud",
 			"importance": 7,
+			"born": "1201~c",
+			"died": "1312",
 			"office": "Q52083500",
 			"from": "1300",
 			"to": "1311"
@@ -78,6 +85,7 @@
 			"name": "Ahmet of Karaman",
 			"wiki": "Ahmet_of_Karaman",
 			"importance": 7,
+			"died": "1350",
 			"office": "Q52083500"
 		},
 		{
@@ -85,6 +93,8 @@
 			"name": "Alaattin Ali of Karaman",
 			"wiki": "Alaattin_Ali_of_Karaman",
 			"importance": 7,
+			"born": "1342",
+			"died": "1398",
 			"office": "Q52083500"
 		},
 		{
@@ -92,6 +102,7 @@
 			"name": "Bengi Ali of Karaman",
 			"wiki": "Bengi_Ali_of_Karaman",
 			"importance": 9,
+			"born": "1381",
 			"office": "Q52083500"
 		},
 		{
@@ -99,6 +110,7 @@
 			"name": "Halil of Karaman",
 			"wiki": "Halil_of_Karaman",
 			"importance": 9,
+			"died": "1348",
 			"office": "Q52083500"
 		},
 		{
@@ -106,6 +118,8 @@
 			"name": "İbrahim I of Karaman",
 			"wiki": "Ibrahim_I_of_Karaman",
 			"importance": 8,
+			"born": "1297",
+			"died": "1350",
 			"office": "Q52083500"
 		},
 		{
@@ -113,6 +127,7 @@
 			"name": "İbrahim II of Karaman",
 			"wiki": "Ibrahim_II_of_Karaman",
 			"importance": 13,
+			"died": "1464",
 			"office": "Q52083500"
 		},
 		{
@@ -120,6 +135,7 @@
 			"name": "İshak of Karaman",
 			"wiki": "Ishak_of_Karaman",
 			"importance": 8,
+			"died": "1465",
 			"office": "Q52083500"
 		},
 		{
@@ -127,6 +143,7 @@
 			"name": "Kasım Bey",
 			"wiki": "Kasım_of_Karaman",
 			"importance": 9,
+			"died": "1483",
 			"office": "Q52083500"
 		},
 		{
@@ -134,6 +151,8 @@
 			"name": "Mehmet II of Karaman",
 			"wiki": "Mehmed_II_of_Karaman",
 			"importance": 8,
+			"born": "1370",
+			"died": "1423",
 			"office": "Q52083500"
 		},
 		{
@@ -141,6 +160,7 @@
 			"name": "Musa of Karaman",
 			"wiki": "Musa_of_Karaman",
 			"importance": 8,
+			"died": "1356",
 			"office": "Q52083500"
 		},
 		{
@@ -148,6 +168,8 @@
 			"name": "Nefise Hatun",
 			"wiki": "Nefise_Hatun",
 			"importance": 15,
+			"born": "1363",
+			"died": "1400",
 			"office": "Q52083500"
 		},
 		{
@@ -155,6 +177,7 @@
 			"name": "Pir Ahmad of Karaman",
 			"wiki": "Pir_Ahmed",
 			"importance": 8,
+			"died": "1474",
 			"office": "Q52083500"
 		},
 		{
@@ -162,6 +185,8 @@
 			"name": "Sami Sabit Karaman",
 			"wiki": "Sami_Sabit_Karaman",
 			"importance": 5,
+			"born": "1877",
+			"died": "1957",
 			"office": "Q52083500"
 		},
 		{
@@ -169,6 +194,7 @@
 			"name": "Şemseddin of Karaman",
 			"wiki": "Şemseddin_of_Karaman",
 			"importance": 8,
+			"died": "1352",
 			"office": "Q52083500"
 		},
 		{
@@ -182,6 +208,7 @@
 			"name": "Süleyman of Karaman",
 			"wiki": "Süleyman_of_Karaman",
 			"importance": 7,
+			"died": "1356",
 			"office": "Q52083500"
 		},
 		{

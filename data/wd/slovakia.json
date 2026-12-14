@@ -41,6 +41,8 @@
 			"name": "Jozef Tiso",
 			"wiki": "Jozef_Tiso",
 			"importance": 57,
+			"born": "1887-10-13",
+			"died": "1947-04-18",
 			"office": "Q6468838",
 			"from": "1939-10-26",
 			"to": "1945-04-03"
@@ -50,6 +52,8 @@
 			"name": "Michal Kováč",
 			"wiki": "Michal_Kováč",
 			"importance": 40,
+			"born": "1930-08-03",
+			"died": "2016-10-05",
 			"office": "Q6468838",
 			"from": "1993-03-02",
 			"to": "1998-03-02"
@@ -59,6 +63,7 @@
 			"name": "Vladimír Mečiar",
 			"wiki": "Vladimír_Mečiar",
 			"importance": 44,
+			"born": "1942-07-26",
 			"office": "Q6468838",
 			"from": "1998-03-02",
 			"to": "1998-10-30"
@@ -68,6 +73,7 @@
 			"name": "Ivan Gašparovič",
 			"wiki": "Ivan_Gašparovič",
 			"importance": 63,
+			"born": "1941-03-27",
 			"office": "Q6468838",
 			"from": "1998-07-14",
 			"to": "1998-10-30"
@@ -77,6 +83,7 @@
 			"name": "Mikuláš Dzurinda",
 			"wiki": "Mikuláš_Dzurinda",
 			"importance": 41,
+			"born": "1955-02-04",
 			"office": "Q6468838",
 			"from": "1998-10-30",
 			"to": "1999-06-15"
@@ -86,6 +93,7 @@
 			"name": "Rudolf Schuster",
 			"wiki": "Rudolf_Schuster",
 			"importance": 42,
+			"born": "1934-01-04",
 			"office": "Q6468838",
 			"from": "1999-06-15",
 			"to": "2004-06-15"
@@ -95,6 +103,7 @@
 			"name": "Ivan Gašparovič",
 			"wiki": "Ivan_Gašparovič",
 			"importance": 63,
+			"born": "1941-03-27",
 			"office": "Q6468838",
 			"from": "2004-06-15",
 			"to": "2014-06-15"
@@ -104,6 +113,7 @@
 			"name": "Andrej Kiska",
 			"wiki": "Andrej_Kiska",
 			"importance": 66,
+			"born": "1963-02-02",
 			"office": "Q6468838",
 			"from": "2014-06-15",
 			"to": "2019-06-15"
@@ -113,6 +123,7 @@
 			"name": "Zuzana Čaputová",
 			"wiki": "Zuzana_Čaputová",
 			"importance": 103,
+			"born": "1973-06-21",
 			"office": "Q6468838",
 			"from": "2019-06-15",
 			"to": "2024-06-15"
@@ -122,6 +133,7 @@
 			"name": "Peter Pellegrini",
 			"wiki": "Peter_Pellegrini",
 			"importance": 63,
+			"born": "1975-10-06",
 			"office": "Q6468838",
 			"from": "2024-06-15"
 		}

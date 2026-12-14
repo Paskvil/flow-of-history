@@ -53,6 +53,8 @@
 			"name": "As-Saffah",
 			"wiki": "Al-Saffah",
 			"importance": 52,
+			"born": "722",
+			"died": "754-06-13",
 			"office": "Q28541943",
 			"from": "750-01-29",
 			"to": "754-06-14"
@@ -62,6 +64,8 @@
 			"name": "Al-Mansur",
 			"wiki": "Al-Mansur",
 			"importance": 54,
+			"born": "713-11",
+			"died": "775-10-11",
 			"office": "Q28541943",
 			"from": "754-06-14",
 			"to": "775-10-10"
@@ -71,6 +75,8 @@
 			"name": "Al-Mahdi",
 			"wiki": "Al-Mahdi",
 			"importance": 48,
+			"born": "744-08-07",
+			"died": "785-07-28",
 			"office": "Q28541943",
 			"from": "775-10-10",
 			"to": "785-07-28"
@@ -80,6 +86,8 @@
 			"name": "Al-Hadi",
 			"wiki": "Al-Hadi",
 			"importance": 43,
+			"born": "761",
+			"died": "786-09-18",
 			"office": "Q28541943",
 			"from": "785-08-08",
 			"to": "786-09-18"
@@ -89,6 +97,8 @@
 			"name": "Harun al-Rashid",
 			"wiki": "Harun_al-Rashid",
 			"importance": 98,
+			"born": "766-02-23",
+			"died": "809-03-28",
 			"office": "Q28541943",
 			"from": "786-09-18",
 			"to": "809-03-28"
@@ -98,6 +108,8 @@
 			"name": "Al-Amin",
 			"wiki": "Al-Amin",
 			"importance": 43,
+			"born": "787-04",
+			"died": "813",
 			"office": "Q28541943",
 			"from": "809-03-28",
 			"to": "813-09-29"
@@ -107,6 +119,8 @@
 			"name": "al-Maʾmun",
 			"wiki": "Al-Ma'mun",
 			"importance": 60,
+			"born": "786",
+			"died": "833",
 			"office": "Q28541943",
 			"from": "813-10-01",
 			"to": "833-08-11"
@@ -116,6 +130,8 @@
 			"name": "Al-Mu'tasim",
 			"wiki": "Al-Mu'tasim",
 			"importance": 49,
+			"born": "796",
+			"died": "842-01-05",
 			"office": "Q28541943",
 			"from": "833-08-13",
 			"to": "842-01-09"
@@ -125,6 +141,8 @@
 			"name": "Al-Wathiq",
 			"wiki": "Al-Wathiq",
 			"importance": 42,
+			"born": "812-07-17",
+			"died": "847",
 			"office": "Q28541943",
 			"from": "842-01-09",
 			"to": "847-08-14"
@@ -134,6 +152,8 @@
 			"name": "Al-Mutawakkil",
 			"wiki": "Al-Mutawakkil",
 			"importance": 46,
+			"born": "822-03",
+			"died": "861-12-15",
 			"office": "Q28541943",
 			"from": "847-08-14",
 			"to": "861-12-14"
@@ -143,6 +163,8 @@
 			"name": "Al-Muntasir",
 			"wiki": "Al-Muntasir",
 			"importance": 38,
+			"born": "838-03-27",
+			"died": "862-06-11",
 			"office": "Q28541943",
 			"from": "861-12-16",
 			"to": "862-06-11"
@@ -152,6 +174,8 @@
 			"name": "Al-Musta'in",
 			"wiki": "Al-Musta'in",
 			"importance": 35,
+			"born": "834",
+			"died": "866-10-21",
 			"office": "Q28541943",
 			"from": "862-06-12",
 			"to": "865-02-09"
@@ -161,6 +185,8 @@
 			"name": "Al-Mu'tazz",
 			"wiki": "Al-Mu'tazz",
 			"importance": 36,
+			"born": "847",
+			"died": "869-07-20",
 			"office": "Q28541943",
 			"from": "866-10-21",
 			"to": "869-07-13"
@@ -170,6 +196,8 @@
 			"name": "Al-Muhtadi",
 			"wiki": "Al-Muhtadi",
 			"importance": 38,
+			"born": "825",
+			"died": "870-06-23",
 			"office": "Q28541943",
 			"from": "869-07-15",
 			"to": "870-06-23"
@@ -179,6 +207,8 @@
 			"name": "Al-Mu'tamid",
 			"wiki": "Al-Mu'tamid",
 			"importance": 41,
+			"born": "843",
+			"died": "892",
 			"office": "Q28541943",
 			"from": "870-06-20",
 			"to": "892-10-18"
@@ -188,6 +218,8 @@
 			"name": "Al-Mu'tadid",
 			"wiki": "Al-Mu'tadid",
 			"importance": 41,
+			"born": "854",
+			"died": "902",
 			"office": "Q28541943",
 			"from": "892-10-19",
 			"to": "902-04-10"
@@ -197,6 +229,8 @@
 			"name": "Al-Muktafi",
 			"wiki": "Al-Muktafi",
 			"importance": 33,
+			"born": "877",
+			"died": "908-08-26",
 			"office": "Q28541943",
 			"from": "902-04-10",
 			"to": "908-08-18"
@@ -206,6 +240,8 @@
 			"name": "Al-Muqtadir",
 			"wiki": "Al-Muqtadir",
 			"importance": 42,
+			"born": "895-11-17",
+			"died": "932-11-06",
 			"office": "Q28541943",
 			"from": "908-08-18",
 			"to": "932-11-06"
@@ -215,6 +251,8 @@
 			"name": "Al-Qahir",
 			"wiki": "Al-Qahir",
 			"importance": 37,
+			"born": "899",
+			"died": "950-10-23",
 			"office": "Q28541943",
 			"from": "932-11-05",
 			"to": "934-04-24"
@@ -224,6 +262,8 @@
 			"name": "Ar-Radi",
 			"wiki": "Al-Radi",
 			"importance": 36,
+			"born": "909-06-06",
+			"died": "940-12-17",
 			"office": "Q28541943",
 			"from": "934-04-28",
 			"to": "940-12-28"
@@ -233,6 +273,8 @@
 			"name": "Al-Muttaqi",
 			"wiki": "Al-Muttaqi",
 			"importance": 35,
+			"born": "908",
+			"died": "968-07",
 			"office": "Q28541943",
 			"from": "940-12-20",
 			"to": "944-08-31"
@@ -242,6 +284,8 @@
 			"name": "Al-Mustakfi",
 			"wiki": "Al-Mustakfi",
 			"importance": 34,
+			"born": "904",
+			"died": "949-09",
 			"office": "Q28541943",
 			"from": "944-08-31",
 			"to": "946-02-02"
@@ -251,6 +295,8 @@
 			"name": "Al-Muti",
 			"wiki": "Al-Muti'",
 			"importance": 33,
+			"born": "913",
+			"died": "974",
 			"office": "Q28541943",
 			"from": "946-02-02",
 			"to": "974-08-10"
@@ -260,6 +306,8 @@
 			"name": "At-Ta'i",
 			"wiki": "Al-Ta'i'",
 			"importance": 31,
+			"born": "929",
+			"died": "1003",
 			"office": "Q28541943",
 			"from": "974-08-09",
 			"to": "991-11-04"
@@ -269,6 +317,8 @@
 			"name": "Al-Qadir",
 			"wiki": "Al-Qadir",
 			"importance": 30,
+			"born": "947",
+			"died": "1031-12-05",
 			"office": "Q28541943",
 			"from": "991-11-06",
 			"to": "1031-12-05"
@@ -278,6 +328,8 @@
 			"name": "Al-Qa'im",
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Baghdad)",
 			"importance": 33,
+			"born": "1001",
+			"died": "1075",
 			"office": "Q28541943",
 			"from": "1031-12-06",
 			"to": "1075-04-08"
@@ -287,6 +339,8 @@
 			"name": "Al-Muqtadi",
 			"wiki": "Al-Muqtadi",
 			"importance": 30,
+			"born": "1056-07-30",
+			"died": "1094-02-09",
 			"office": "Q28541943",
 			"from": "1075-04-08",
 			"to": "1094-02-09"
@@ -296,6 +350,8 @@
 			"name": "Al-Mustazhir",
 			"wiki": "Al-Mustazhir",
 			"importance": 28,
+			"born": "1077",
+			"died": "1118-08-13",
 			"office": "Q28541943",
 			"from": "1094-02-09",
 			"to": "1118-08-13"
@@ -305,6 +361,8 @@
 			"name": "Al-Mustarshid",
 			"wiki": "Al-Mustarshid",
 			"importance": 33,
+			"born": "1092-04-07",
+			"died": "1135",
 			"office": "Q28541943",
 			"from": "1118-08-13",
 			"to": "1135-09-05"
@@ -314,6 +372,8 @@
 			"name": "Al-Rashid",
 			"wiki": "Al-Rashid_Billah",
 			"importance": 32,
+			"born": "1109",
+			"died": "1138",
 			"office": "Q28541943",
 			"from": "1135-09-05",
 			"to": "1136-08-24"
@@ -323,6 +383,8 @@
 			"name": "Al-Muqtafi",
 			"wiki": "Al-Muqtafi",
 			"importance": 28,
+			"born": "1096-04-15",
+			"died": "1160-03-19",
 			"office": "Q28541943",
 			"from": "1136-09-24",
 			"to": "1160-03-19"
@@ -332,6 +394,8 @@
 			"name": "Al-Mustanjid",
 			"wiki": "Al-Mustanjid",
 			"importance": 29,
+			"born": "1116-08-20",
+			"died": "1170",
 			"office": "Q28541943",
 			"from": "1160-03-19",
 			"to": "1170-12-27"
@@ -341,6 +405,8 @@
 			"name": "Al-Mustadi",
 			"wiki": "Al-Mustadi",
 			"importance": 27,
+			"born": "1142-03-30",
+			"died": "1180-04-06",
 			"office": "Q28541943",
 			"from": "1170-12-25",
 			"to": "1180-04-03"
@@ -350,6 +416,8 @@
 			"name": "Al-Nasir",
 			"wiki": "Al-Nasir",
 			"importance": 35,
+			"born": "1158-08-13",
+			"died": "1225-10-12",
 			"office": "Q28541943",
 			"from": "1180-04-04",
 			"to": "1225-10-12"
@@ -359,6 +427,8 @@
 			"name": "Az-Zahir",
 			"wiki": "Al-Zahir_bi-Amr_Allah",
 			"importance": 31,
+			"born": "1175",
+			"died": "1226",
 			"office": "Q28541943",
 			"from": "1225-10-12",
 			"to": "1226-07-17"
@@ -368,6 +438,8 @@
 			"name": "Al-Mustansir",
 			"wiki": "Al-Mustansir_I",
 			"importance": 34,
+			"born": "1192-02-24",
+			"died": "1242-12-12",
 			"office": "Q28541943",
 			"from": "1226-07-17",
 			"to": "1242-12-12"
@@ -377,6 +449,8 @@
 			"name": "Al-Musta'sim",
 			"wiki": "Al-Musta'sim",
 			"importance": 41,
+			"born": "1212",
+			"died": "1258-02-20",
 			"office": "Q28541943",
 			"from": "1242-12-12",
 			"to": "1258-02-27"
@@ -386,6 +460,8 @@
 			"name": "Al-Mustansir II of Cairo",
 			"wiki": "Al-Mustansir_II",
 			"importance": 31,
+			"born": "1190~d",
+			"died": "1262",
 			"office": "Q28541943",
 			"from": "1261-06-20",
 			"to": "1261-12-05"
@@ -395,6 +471,8 @@
 			"name": "al-Hakim I",
 			"wiki": "Al-Hakim_I",
 			"importance": 24,
+			"born": "1247",
+			"died": "1302-01-27",
 			"office": "Q28541943",
 			"from": "1262",
 			"to": "1302"
@@ -404,6 +482,8 @@
 			"name": "Al-Mustakfi I of Cairo",
 			"wiki": "Al-Mustakfi_I_(Cairo)",
 			"importance": 20,
+			"born": "1285-03-23",
+			"died": "1340-02",
 			"office": "Q28541943",
 			"from": "1302",
 			"to": "1340"
@@ -413,6 +493,7 @@
 			"name": "Al-Wathiq I",
 			"wiki": "Al-Wathiq_I",
 			"importance": 20,
+			"born": "1290",
 			"office": "Q28541943",
 			"from": "1336",
 			"to": "1341"
@@ -422,6 +503,8 @@
 			"name": "Al-Hakim II",
 			"wiki": "Al-Hakim_II",
 			"importance": 19,
+			"born": "1310~d",
+			"died": "1352",
 			"office": "Q28541943",
 			"from": "1341",
 			"to": "1352"
@@ -431,6 +514,8 @@
 			"name": "Al-Mu'tadid I",
 			"wiki": "Al-Mu'tadid_I",
 			"importance": 17,
+			"born": "1310~d",
+			"died": "1362",
 			"office": "Q28541943",
 			"from": "1352",
 			"to": "1362"
@@ -440,6 +525,8 @@
 			"name": "Al-Mutawakkil I",
 			"wiki": "Al-Mutawakkil_I",
 			"importance": 18,
+			"born": "1330~d",
+			"died": "1406-01-18",
 			"office": "Q28541943",
 			"from": "1362",
 			"to": "1383"
@@ -449,6 +536,8 @@
 			"name": "Al-Wathiq II",
 			"wiki": "Al-Wathiq_II",
 			"importance": 17,
+			"born": "1301~c",
+			"died": "1386-11-21",
 			"office": "Q28541943",
 			"from": "1383",
 			"to": "1386"
@@ -458,6 +547,7 @@
 			"name": "Al-Musta'sim",
 			"wiki": "Al-Musta'sim_(Cairo)",
 			"importance": 17,
+			"died": "1389",
 			"office": "Q28541943",
 			"from": "1386",
 			"to": "1389"
@@ -467,6 +557,8 @@
 			"name": "Al-Mutawakkil I",
 			"wiki": "Al-Mutawakkil_I",
 			"importance": 18,
+			"born": "1330~d",
+			"died": "1406-01-18",
 			"office": "Q28541943",
 			"from": "1389",
 			"to": "1406"
@@ -476,6 +568,8 @@
 			"name": "Al-Musta'in",
 			"wiki": "Al-Musta'in_(Egypt)",
 			"importance": 24,
+			"born": "1390",
+			"died": "1430",
 			"office": "Q28541943",
 			"from": "1406",
 			"to": "1414"
@@ -485,6 +579,8 @@
 			"name": "Al-Mu'tadid II",
 			"wiki": "Al-Mu'tadid_II",
 			"importance": 16,
+			"born": "1354",
+			"died": "1441",
 			"office": "Q28541943",
 			"from": "1414",
 			"to": "1441"
@@ -494,6 +590,8 @@
 			"name": "Al-Mustakfi II",
 			"wiki": "Al-Mustakfi_II",
 			"importance": 18,
+			"born": "1388",
+			"died": "1451-02-14",
 			"office": "Q28541943",
 			"from": "1441-08-01",
 			"to": "1451-02-14"
@@ -503,6 +601,8 @@
 			"name": "Al-Qa'im",
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Cairo)",
 			"importance": 16,
+			"born": "1389",
+			"died": "1459",
 			"office": "Q28541943",
 			"from": "1451",
 			"to": "1455"
@@ -512,6 +612,8 @@
 			"name": "Al-Mustanjid",
 			"wiki": "Al-Mustanjid_(Cairo)",
 			"importance": 17,
+			"born": "1396",
+			"died": "1479",
 			"office": "Q28541943",
 			"from": "1455",
 			"to": "1479"
@@ -521,6 +623,8 @@
 			"name": "Al-Mutawakkil II",
 			"wiki": "Al-Mutawakkil_II",
 			"importance": 18,
+			"born": "1416",
+			"died": "1497-10-06",
 			"office": "Q28541943",
 			"from": "1479",
 			"to": "1497"
@@ -530,6 +634,8 @@
 			"name": "Abdullah ibn al-Mu'tazz",
 			"wiki": "Abdallah_ibn_al-Mu'tazz",
 			"importance": 28,
+			"born": "861-11-01",
+			"died": "908",
 			"office": "Q28541943"
 		},
 		{
@@ -537,6 +643,8 @@
 			"name": "Al-Mutawakkil III",
 			"wiki": "Al-Mutawakkil_III",
 			"importance": 24,
+			"born": "1490~d",
+			"died": "1543",
 			"office": "Q28541943"
 		},
 		{
@@ -551,6 +659,8 @@
 			"name": "Ibrahim ibn al-Mahdi",
 			"wiki": "Ibrahim_ibn_al-Mahdi",
 			"importance": 17,
+			"born": "779",
+			"died": "839",
 			"office": "Q28541943"
 		},
 		{
@@ -558,6 +668,8 @@
 			"name": "Muhammad ibn Abdallah ibn Tahir",
 			"wiki": "Muhammad_ibn_Abdallah_ibn_Tahir",
 			"importance": 13,
+			"born": "820~d",
+			"died": "867-11",
 			"office": "Q28541943"
 		},
 		{
@@ -571,6 +683,7 @@
 			"wd": "Q19612052",
 			"name": "Mustekfi",
 			"importance": 1,
+			"born": "905",
 			"office": "Q28541943"
 		}
 	]

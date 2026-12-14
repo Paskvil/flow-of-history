@@ -37,6 +37,8 @@
 			"name": "Abd ar-Rahman I",
 			"wiki": "Abd_al-Rahman_I",
 			"importance": 62,
+			"born": "731",
+			"died": "788-10-04",
 			"office": "Q14565744",
 			"from": "756",
 			"to": "788"
@@ -46,6 +48,8 @@
 			"name": "Hisham I of Córdoba",
 			"wiki": "Hisham_I_of_Córdoba",
 			"importance": 40,
+			"born": "757-04-30",
+			"died": "796-04-21",
 			"office": "Q14565744",
 			"from": "788-10-09",
 			"to": "796-04-20"
@@ -55,6 +59,8 @@
 			"name": "Al-Hakam I",
 			"wiki": "Al-Hakam_I",
 			"importance": 38,
+			"born": "771",
+			"died": "822-05-25",
 			"office": "Q14565744",
 			"from": "796-06-16",
 			"to": "822-05-25"
@@ -64,6 +70,8 @@
 			"name": "Abd ar-Rahman II",
 			"wiki": "Abd_al-Rahman_II",
 			"importance": 50,
+			"born": "792-11",
+			"died": "852-09-22",
 			"office": "Q14565744",
 			"from": "822",
 			"to": "852"
@@ -73,6 +81,8 @@
 			"name": "Muhammad I of Córdoba",
 			"wiki": "Muhammad_I_of_Córdoba",
 			"importance": 37,
+			"born": "823-03",
+			"died": "886-08-08",
 			"office": "Q14565744",
 			"from": "852",
 			"to": "886"
@@ -82,6 +92,8 @@
 			"name": "Al-Mundhir of Córdoba",
 			"wiki": "Al-Mundhir_of_Córdoba",
 			"importance": 31,
+			"born": "844",
+			"died": "888-07-03",
 			"office": "Q14565744",
 			"from": "886",
 			"to": "888"
@@ -91,6 +103,8 @@
 			"name": "Abdullah ibn Muhammad al-Umawi",
 			"wiki": "Abdullah_of_Córdoba",
 			"importance": 35,
+			"born": "844-01-11",
+			"died": "912-10-15",
 			"office": "Q14565744",
 			"from": "888",
 			"to": "912"
@@ -100,6 +114,8 @@
 			"name": "Abd-ar-Rahman III",
 			"wiki": "Abd_al-Rahman_III",
 			"importance": 60,
+			"born": "891-01-11",
+			"died": "961-10-15",
 			"office": "Q14565744",
 			"from": "912-10-26",
 			"to": "929-01-21"
@@ -109,6 +125,7 @@
 			"name": "Abd al-Malik ibn Umar ibn Marwan",
 			"wiki": "Abd_al-Malik_ibn_Umar_ibn_Marwan",
 			"importance": 4,
+			"born": "718",
 			"office": "Q14565744"
 		},
 		{
@@ -116,6 +133,8 @@
 			"name": "Ibn al-Qitt",
 			"wiki": "Ibn_al-Qitt",
 			"importance": 5,
+			"born": "875",
+			"died": "901",
 			"office": "Q14565744"
 		},
 		{
@@ -128,6 +147,7 @@
 			"wd": "Q12216695",
 			"name": "Sulayman ibn Abd al-Rahman al-Dakhil",
 			"importance": 1,
+			"died": "800",
 			"office": "Q14565744"
 		},
 		{
@@ -135,6 +155,7 @@
 			"name": "Ubayd Allah Abu Marwan",
 			"wiki": "Ubayd_Allah_Abu_Marwan",
 			"importance": 4,
+			"died": "823",
 			"office": "Q14565744"
 		}
 	]

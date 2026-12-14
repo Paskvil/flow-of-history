@@ -45,6 +45,8 @@
 			"name": "Daniel of Moscow",
 			"wiki": "Daniel_of_Moscow",
 			"importance": 45,
+			"born": "1261",
+			"died": "1303-03-05",
 			"office": "Q12370487",
 			"from": "1263",
 			"to": "1303-03-13"
@@ -54,6 +56,8 @@
 			"name": "Yury of Moscow",
 			"wiki": "Yury_of_Moscow",
 			"importance": 42,
+			"born": "1281",
+			"died": "1325-11-29",
 			"office": "Q12370487",
 			"from": "1303-03-13",
 			"to": "1325-11-29"
@@ -63,6 +67,8 @@
 			"name": "Ivan I of Moscow",
 			"wiki": "Ivan_I_of_Moscow",
 			"importance": 58,
+			"born": "1288",
+			"died": "1340-04-08",
 			"office": "Q12370487",
 			"from": "1325",
 			"to": "1340-04-08"
@@ -72,6 +78,8 @@
 			"name": "Simeon of Moscow",
 			"wiki": "Simeon_of_Moscow",
 			"importance": 43,
+			"born": "1316-09-15",
+			"died": "1353-05-05",
 			"office": "Q12370487",
 			"from": "1340-04-08",
 			"to": "1353-05-05"
@@ -81,6 +89,8 @@
 			"name": "Ivan II of Moscow",
 			"wiki": "Ivan_II_of_Moscow",
 			"importance": 48,
+			"born": "1326-04-07",
+			"died": "1359-11-21",
 			"office": "Q12370487",
 			"from": "1353-05-05",
 			"to": "1359-11-21"
@@ -90,6 +100,8 @@
 			"name": "Dmitry Donskoy",
 			"wiki": "Dmitry_Donskoy",
 			"importance": 61,
+			"born": "1350-10-20",
+			"died": "1389-05-27",
 			"office": "Q12370487",
 			"from": "1359",
 			"to": "1389"
@@ -99,6 +111,8 @@
 			"name": "Vasily I of Moscow",
 			"wiki": "Vasily_I_of_Moscow",
 			"importance": 49,
+			"born": "1372-01-07",
+			"died": "1425-03-08",
 			"office": "Q12370487",
 			"from": "1389",
 			"to": "1425"
@@ -108,6 +122,8 @@
 			"name": "Vasily II of Moscow",
 			"wiki": "Vasily_II_of_Moscow",
 			"importance": 49,
+			"born": "1415-03-19",
+			"died": "1462-04-05",
 			"office": "Q12370487",
 			"from": "1425-03-08",
 			"to": "1433-05-04"
@@ -117,6 +133,8 @@
 			"name": "Yury of Zvenigorod",
 			"wiki": "Yury_of_Zvenigorod",
 			"importance": 17,
+			"born": "1374-12-04",
+			"died": "1434-06-14",
 			"office": "Q12370487",
 			"from": "1433-05-04",
 			"to": "1433-10-07"
@@ -126,6 +144,8 @@
 			"name": "Vasily II of Moscow",
 			"wiki": "Vasily_II_of_Moscow",
 			"importance": 49,
+			"born": "1415-03-19",
+			"died": "1462-04-05",
 			"office": "Q12370487",
 			"from": "1433-10-07",
 			"to": "1434-04-09"
@@ -135,6 +155,8 @@
 			"name": "Yury of Zvenigorod",
 			"wiki": "Yury_of_Zvenigorod",
 			"importance": 17,
+			"born": "1374-12-04",
+			"died": "1434-06-14",
 			"office": "Q12370487",
 			"from": "1434-04-09",
 			"to": "1434-06-14"
@@ -144,6 +166,8 @@
 			"name": "Vasily Kosoy",
 			"wiki": "Vasily_Kosoy",
 			"importance": 18,
+			"born": "1421",
+			"died": "1448",
 			"office": "Q12370487",
 			"from": "1434-06-14",
 			"to": "1434-07"
@@ -153,6 +177,8 @@
 			"name": "Vasily II of Moscow",
 			"wiki": "Vasily_II_of_Moscow",
 			"importance": 49,
+			"born": "1415-03-19",
+			"died": "1462-04-05",
 			"office": "Q12370487",
 			"from": "1434-07",
 			"to": "1445-07-16"
@@ -162,6 +188,7 @@
 			"name": "Dmitry Shemyaka",
 			"wiki": "Dmitry_Shemyaka",
 			"importance": 21,
+			"died": "1453-07-26",
 			"office": "Q12370487",
 			"from": "1445-07-16",
 			"to": "1445-11-04"
@@ -171,6 +198,8 @@
 			"name": "Vasily II of Moscow",
 			"wiki": "Vasily_II_of_Moscow",
 			"importance": 49,
+			"born": "1415-03-19",
+			"died": "1462-04-05",
 			"office": "Q12370487",
 			"from": "1445-11-04",
 			"to": "1446-02-21"
@@ -180,6 +209,8 @@
 			"name": "Ivan III of Moscow",
 			"wiki": "Ivan_III_of_Russia",
 			"importance": 72,
+			"born": "1440-01-31",
+			"died": "1505-11-06",
 			"office": "Q12370487",
 			"from": "1452-06-13",
 			"to": "1505-11-06"
@@ -189,6 +220,8 @@
 			"name": "Dmitry Ivanovich",
 			"wiki": "Dmitry_Ivanovich_(grandson_of_Ivan_III)",
 			"importance": 13,
+			"born": "1483-10-10",
+			"died": "1509",
 			"office": "Q12370487",
 			"from": "1498",
 			"to": "1502"
@@ -198,6 +231,8 @@
 			"name": "Vasili III of Moscow",
 			"wiki": "Vasili_III_of_Russia",
 			"importance": 61,
+			"born": "1479-04-03",
+			"died": "1533-12-13",
 			"office": "Q12370487",
 			"from": "1502",
 			"to": "1505"
@@ -207,6 +242,8 @@
 			"name": "Alexei I of Russia",
 			"wiki": "Alexis_of_Russia",
 			"importance": 73,
+			"born": "1629-03-29",
+			"died": "1676-02-08",
 			"office": "Q12370487",
 			"from": "1645-07-14",
 			"to": "1676-01-29"

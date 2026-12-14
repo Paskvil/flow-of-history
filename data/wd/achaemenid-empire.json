@@ -73,6 +73,8 @@
 			"name": "Cyrus the Great",
 			"wiki": "Cyrus_the_Great",
 			"importance": 154,
+			"born": "-599",
+			"died": "-529",
 			"office": "Q938153",
 			"from": "-558",
 			"to": "-529"
@@ -82,6 +84,8 @@
 			"name": "Cambyses II",
 			"wiki": "Cambyses_II",
 			"importance": 69,
+			"born": "-558",
+			"died": "-521",
 			"office": "Q938153",
 			"from": "-529",
 			"to": "-521"
@@ -91,6 +95,7 @@
 			"name": "Bardiya",
 			"wiki": "Bardiya",
 			"importance": 45,
+			"died": "-521-09-23",
 			"office": "Q938153",
 			"from": "-521",
 			"to": "-521-09-23"
@@ -100,6 +105,8 @@
 			"name": "Darius I",
 			"wiki": "Darius_the_Great",
 			"importance": 113,
+			"born": "-549",
+			"died": "-485-11",
 			"office": "Q938153",
 			"from": "-521-09-23",
 			"to": "-485-09-26"
@@ -109,6 +116,8 @@
 			"name": "Xerxes I",
 			"wiki": "Xerxes_I",
 			"importance": 94,
+			"born": "-518",
+			"died": "-464-08",
 			"office": "Q938153",
 			"from": "-485-10",
 			"to": "-464-08"
@@ -118,6 +127,8 @@
 			"name": "Sogdianus",
 			"wiki": "Sogdianus",
 			"importance": 45,
+			"born": "-500~c",
+			"died": "-422",
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-422"
@@ -127,6 +138,8 @@
 			"name": "Xerxes II",
 			"wiki": "Xerxes_II",
 			"importance": 49,
+			"born": "-500~c",
+			"died": "-422-01",
 			"office": "Q938153",
 			"from": "-423",
 			"to": "-423"
@@ -136,6 +149,8 @@
 			"name": "Darius II",
 			"wiki": "Darius_II",
 			"importance": 58,
+			"born": "-474",
+			"died": "-403",
 			"office": "Q938153",
 			"from": "-422"
 		},
@@ -144,6 +159,7 @@
 			"name": "Arses",
 			"wiki": "Arses_of_Persia",
 			"importance": 51,
+			"died": "-335-06",
 			"office": "Q938153",
 			"from": "-337",
 			"to": "-335"
@@ -153,6 +169,8 @@
 			"name": "Darius III",
 			"wiki": "Darius_III",
 			"importance": 79,
+			"born": "-379",
+			"died": "-329",
 			"office": "Q938153",
 			"from": "-335",
 			"to": "-329"
@@ -162,6 +180,8 @@
 			"name": "Musa of Parthia",
 			"wiki": "Musa_of_Parthia",
 			"importance": 38,
+			"born": "-45",
+			"died": "100~c",
 			"office": "Q938153",
 			"from": "-1",
 			"to": "4"
@@ -171,6 +191,8 @@
 			"name": "Gondophares",
 			"wiki": "Gondophares",
 			"importance": 26,
+			"born": "-100~c",
+			"died": "49",
 			"office": "Q938153",
 			"from": "19",
 			"to": "49"
@@ -180,6 +202,8 @@
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
 			"importance": 44,
+			"born": "473-03-02",
+			"died": "531-09-13",
 			"office": "Q938153",
 			"from": "488",
 			"to": "496"
@@ -189,6 +213,8 @@
 			"name": "Kavad I",
 			"wiki": "Kavad_I",
 			"importance": 44,
+			"born": "473-03-02",
+			"died": "531-09-13",
 			"office": "Q938153",
 			"from": "498",
 			"to": "531"
@@ -198,6 +224,8 @@
 			"name": "Artaxerxes I",
 			"wiki": "Artaxerxes_I",
 			"importance": 72,
+			"born": "-500~c",
+			"died": "-423-12",
 			"office": "Q938153"
 		},
 		{
@@ -205,6 +233,8 @@
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
 			"importance": 59,
+			"born": "-451",
+			"died": "-357-02",
 			"office": "Q938153"
 		},
 		{
@@ -212,6 +242,8 @@
 			"name": "Artaxerxes III",
 			"wiki": "Artaxerxes_III",
 			"importance": 61,
+			"born": "-424",
+			"died": "-337-09",
 			"office": "Q938153",
 			"to": "-337"
 		},
@@ -220,6 +252,8 @@
 			"name": "Bahram Chobin",
 			"wiki": "Bahram_Chobin",
 			"importance": 43,
+			"born": "600~c",
+			"died": "592",
 			"office": "Q938153"
 		},
 		{
@@ -227,6 +261,8 @@
 			"name": "Gaumata",
 			"wiki": "Gaumata",
 			"importance": 25,
+			"born": "-600~c",
+			"died": "-521",
 			"office": "Q938153"
 		}
 	]

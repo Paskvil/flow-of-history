@@ -29,6 +29,7 @@
 			"name": "Mohammed bin Khalifa Al Khalifa",
 			"wiki": "Mohammed_bin_Khalifa_Al_Khalifa",
 			"importance": 4,
+			"died": "1776",
 			"office": "Q42719346",
 			"from": "1762",
 			"to": "1772"
@@ -37,6 +38,8 @@
 			"wd": "Q6413069",
 			"name": "Khalīfah ibn Muḥammad",
 			"importance": 3,
+			"born": "1708",
+			"died": "1783",
 			"office": "Q42719346",
 			"from": "1772",
 			"to": "1783"
@@ -46,6 +49,8 @@
 			"name": "Ahmed ibn Muhammad ibn Khalifa",
 			"wiki": "Ahmed_bin_Muhammad_bin_Khalifa",
 			"importance": 10,
+			"born": "1725",
+			"died": "1795",
 			"office": "Q42719346",
 			"from": "1783",
 			"to": "1796"
@@ -55,6 +60,7 @@
 			"name": "Salman bin Ahmad Al Khalifa",
 			"wiki": "Salman_bin_Ahmad_Al_Khalifa",
 			"importance": 3,
+			"died": "1825",
 			"office": "Q42719346",
 			"from": "1796",
 			"to": "1825"
@@ -64,6 +70,8 @@
 			"name": "Khalifa bin Salman Al Khalifa",
 			"wiki": "Khalifa_bin_Salman_Al_Khalifa_(joint_ruler)",
 			"importance": 3,
+			"born": "1795",
+			"died": "1834-05-31",
 			"office": "Q42719346",
 			"from": "1825",
 			"to": "1834"
@@ -73,6 +81,8 @@
 			"name": "Muhammad bin Khalifa Al Khalifa",
 			"wiki": "Muhammad_bin_Khalifa_Al_Khalifa",
 			"importance": 7,
+			"born": "1842",
+			"died": "1869-12",
 			"office": "Q42719346",
 			"from": "1843",
 			"to": "1868"
@@ -81,6 +91,7 @@
 			"wd": "Q6406134",
 			"name": "Ali bin Khalifa Al Khalifa",
 			"importance": 2,
+			"died": "1869",
 			"office": "Q42719346",
 			"from": "1868",
 			"to": "1869"
@@ -98,6 +109,8 @@
 			"name": "Isa I of Bahrain",
 			"wiki": "Isa_bin_Ali_Al_Khalifa",
 			"importance": 13,
+			"born": "1848-11-27",
+			"died": "1932-12-09",
 			"office": "Q42719346",
 			"from": "1869-12-01",
 			"to": "1923-05-26"
@@ -107,6 +120,8 @@
 			"name": "Hamad I of Bahrain",
 			"wiki": "Hamad_bin_Isa_Al_Khalifa_(1872–1942)",
 			"importance": 12,
+			"born": "1872-02-06",
+			"died": "1942-02-20",
 			"office": "Q42719346",
 			"from": "1932-12-09",
 			"to": "1942-02-20"
@@ -116,6 +131,8 @@
 			"name": "Salman II of Bahrain",
 			"wiki": "Salman_bin_Hamad_Al_Khalifa_(born_1894)",
 			"importance": 13,
+			"born": "1894-10-10",
+			"died": "1961",
 			"office": "Q42719346",
 			"from": "1942",
 			"to": "1961-11-02"
@@ -125,6 +142,8 @@
 			"name": "Isa II of Bahrain",
 			"wiki": "Isa_bin_Salman_Al_Khalifa",
 			"importance": 36,
+			"born": "1933-06-03",
+			"died": "1999-03-06",
 			"office": "Q42719346",
 			"from": "1961-12-16",
 			"to": "1999-03-06"
@@ -134,6 +153,7 @@
 			"name": "Hamad II of Bahrain",
 			"wiki": "Hamad_bin_Isa_Al_Khalifa",
 			"importance": 78,
+			"born": "1950-01-28",
 			"office": "Q42719346",
 			"from": "1999-03-06"
 		},
@@ -142,6 +162,8 @@
 			"name": "Abdullah ibn Ahmad al Khalifa",
 			"wiki": "Abdullah_bin_Ahmad_Al_Khalifa",
 			"importance": 6,
+			"born": "1849",
+			"died": "1849",
 			"office": "Q42719346"
 		},
 		{
@@ -149,6 +171,7 @@
 			"name": "Al-Mundhir ibn Sawi",
 			"wiki": "Al-Mundhir_ibn_Sawa",
 			"importance": 9,
+			"died": "633",
 			"office": "Q42719346"
 		}
 	]

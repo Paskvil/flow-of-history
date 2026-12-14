@@ -45,6 +45,8 @@
 			"name": "Otto von Kerpen",
 			"wiki": "Otto_von_Kerpen",
 			"importance": 13,
+			"born": "1200~c",
+			"died": "1208",
 			"office": "Q9373006",
 			"from": "1208",
 			"to": "1209"
@@ -54,6 +56,8 @@
 			"name": "Heinrich von Tunna",
 			"wiki": "Heinrich_von_Tunna",
 			"importance": 14,
+			"born": "1200~c",
+			"died": "1209-06-02",
 			"office": "Q9373006",
 			"from": "1209",
 			"to": "1239"
@@ -63,6 +67,8 @@
 			"name": "Hermann von Salza",
 			"wiki": "Hermann_von_Salza",
 			"importance": 31,
+			"born": "1170",
+			"died": "1239-03-20",
 			"office": "Q9373006",
 			"from": "1239",
 			"to": "1240"
@@ -72,6 +78,8 @@
 			"name": "Gerhard von Malberg",
 			"wiki": "Gerhard_von_Malberg",
 			"importance": 13,
+			"born": "1200",
+			"died": "1246-11-26",
 			"office": "Q9373006",
 			"from": "1240",
 			"to": "1244"
@@ -81,6 +89,8 @@
 			"name": "Konrad von Thüringen",
 			"wiki": "Conrad_of_Thuringia",
 			"importance": 20,
+			"born": "1206",
+			"died": "1240-07-31",
 			"office": "Q9373006",
 			"from": "1240",
 			"to": "1244"
@@ -90,6 +100,8 @@
 			"name": "Heinrich von Hohenlohe",
 			"wiki": "Heinrich_von_Hohenlohe",
 			"importance": 14,
+			"born": "1195",
+			"died": "1249-07-15",
 			"office": "Q9373006",
 			"from": "1249",
 			"to": "1252"
@@ -99,6 +111,7 @@
 			"name": "Gunther von Wüllersleben",
 			"wiki": "Günther_von_Wüllersleben",
 			"importance": 12,
+			"died": "1252-05-11",
 			"office": "Q9373006",
 			"from": "1252",
 			"to": "1256"
@@ -108,6 +121,8 @@
 			"name": "Poppo von Osterna",
 			"wiki": "Poppo_von_Osterna",
 			"importance": 16,
+			"born": "1200",
+			"died": "1267-06-09",
 			"office": "Q9373006",
 			"from": "1256",
 			"to": "1273"
@@ -117,6 +132,7 @@
 			"name": "Anno von Sangershausen",
 			"wiki": "Anno_von_Sangershausen",
 			"importance": 15,
+			"died": "1273-07-08",
 			"office": "Q9373006",
 			"from": "1273",
 			"to": "1282"
@@ -126,6 +142,8 @@
 			"name": "Burchard von Schwanden",
 			"wiki": "Burchard_von_Schwanden",
 			"importance": 13,
+			"born": "1245~d",
+			"died": "1310",
 			"office": "Q9373006",
 			"from": "1283",
 			"to": "1290"
@@ -135,6 +153,8 @@
 			"name": "Hartmann von Heldrungen",
 			"wiki": "Hartmann_von_Heldrungen",
 			"importance": 13,
+			"born": "1210",
+			"died": "1282-08-19",
 			"office": "Q9373006",
 			"from": "1283",
 			"to": "1290"
@@ -144,6 +164,8 @@
 			"name": "Konrad von Feuchtwangen",
 			"wiki": "Konrad_von_Feuchtwangen",
 			"importance": 19,
+			"born": "1230",
+			"died": "1296-07-04",
 			"office": "Q9373006",
 			"from": "1297",
 			"to": "1303"
@@ -153,6 +175,8 @@
 			"name": "Gottfried von Hohenlohe",
 			"wiki": "Gottfried_von_Hohenlohe",
 			"importance": 16,
+			"born": "1265",
+			"died": "1310-10-19",
 			"office": "Q9373006",
 			"from": "1303",
 			"to": "1311"
@@ -162,6 +186,8 @@
 			"name": "Siegfried von Feuchtwangen",
 			"wiki": "Siegfried_von_Feuchtwangen",
 			"importance": 16,
+			"born": "1300~c",
+			"died": "1311-03-13",
 			"office": "Q9373006",
 			"from": "1311",
 			"to": "1324"
@@ -171,6 +197,8 @@
 			"name": "Karl von Trier",
 			"wiki": "Karl_von_Trier",
 			"importance": 14,
+			"born": "1265",
+			"died": "1324-02-19",
 			"office": "Q9373006",
 			"from": "1324",
 			"to": "1330"
@@ -180,6 +208,8 @@
 			"name": "Werner von Orseln",
 			"wiki": "Werner_von_Orseln",
 			"importance": 15,
+			"born": "1280",
+			"died": "1330-11-26",
 			"office": "Q9373006",
 			"from": "1331",
 			"to": "1335"
@@ -189,6 +219,8 @@
 			"name": "Luther von Braunschweig",
 			"wiki": "Luther_von_Braunschweig",
 			"importance": 15,
+			"born": "1275",
+			"died": "1335-04-26",
 			"office": "Q9373006",
 			"from": "1335",
 			"to": "1341"
@@ -198,6 +230,8 @@
 			"name": "Dietrich von Altenburg",
 			"wiki": "Dietrich_von_Altenburg",
 			"importance": 16,
+			"born": "1250~c",
+			"died": "1341-10-06",
 			"office": "Q9373006",
 			"from": "1342",
 			"to": "1345"
@@ -207,6 +241,8 @@
 			"name": "Ludolf König",
 			"wiki": "Ludolf_König_von_Wattzau",
 			"importance": 11,
+			"born": "1280",
+			"died": "1347",
 			"office": "Q9373006",
 			"from": "1345",
 			"to": "1351"
@@ -216,6 +252,8 @@
 			"name": "Heinrich Dusemer",
 			"wiki": "Heinrich_Dusemer",
 			"importance": 13,
+			"born": "1280",
+			"died": "1353",
 			"office": "Q9373006",
 			"from": "1351",
 			"to": "1382"
@@ -225,6 +263,8 @@
 			"name": "Winrich von Kniprode",
 			"wiki": "Winrich_von_Kniprode",
 			"importance": 18,
+			"born": "1310",
+			"died": "1382-07-02",
 			"office": "Q9373006",
 			"from": "1351",
 			"to": "1382"
@@ -234,6 +274,8 @@
 			"name": "Conrad Zöllner von Rothenstein",
 			"wiki": "Konrad_Zöllner_von_Rotenstein",
 			"importance": 14,
+			"born": "1325",
+			"died": "1390-08-28",
 			"office": "Q9373006",
 			"from": "1382",
 			"to": "1390"
@@ -243,6 +285,8 @@
 			"name": "Konrad von Wallenrode",
 			"wiki": "Konrad_von_Wallenrode",
 			"importance": 16,
+			"born": "1330",
+			"died": "1393-07-31",
 			"office": "Q9373006",
 			"from": "1393",
 			"to": "1407"
@@ -252,6 +296,8 @@
 			"name": "Konrad von Jungingen",
 			"wiki": "Konrad_von_Jungingen",
 			"importance": 24,
+			"born": "1355",
+			"died": "1407-04-08",
 			"office": "Q9373006",
 			"from": "1407",
 			"to": "1410"
@@ -261,6 +307,8 @@
 			"name": "Ulrich von Jungingen",
 			"wiki": "Ulrich_von_Jungingen",
 			"importance": 28,
+			"born": "1360",
+			"died": "1410-07-24",
 			"office": "Q9373006",
 			"from": "1407",
 			"to": "1410"
@@ -270,6 +318,8 @@
 			"name": "Heinrich von Plauen",
 			"wiki": "Heinrich_von_Plauen",
 			"importance": 19,
+			"born": "1370",
+			"died": "1429",
 			"office": "Q9373006",
 			"from": "1414",
 			"to": "1422"
@@ -279,6 +329,8 @@
 			"name": "Michael Küchmeister von Sternberg",
 			"wiki": "Michael_Küchmeister_von_Sternberg",
 			"importance": 14,
+			"born": "1370",
+			"died": "1423-12-24",
 			"office": "Q9373006",
 			"from": "1422",
 			"to": "1441"
@@ -295,6 +347,8 @@
 			"name": "Paul von Rusdorf",
 			"wiki": "Paul_von_Rusdorf",
 			"importance": 16,
+			"born": "1385",
+			"died": "1441-01-18",
 			"office": "Q9373006",
 			"from": "1441",
 			"to": "1449"
@@ -304,6 +358,8 @@
 			"name": "Konrad von Erlichshausen",
 			"wiki": "Konrad_von_Erlichshausen",
 			"importance": 16,
+			"born": "1390",
+			"died": "1449-11-16",
 			"office": "Q9373006",
 			"from": "1450",
 			"to": "1467"
@@ -313,6 +369,8 @@
 			"name": "Ludwig von Erlichshausen",
 			"wiki": "Ludwig_von_Erlichshausen",
 			"importance": 15,
+			"born": "1410",
+			"died": "1467-04-13",
 			"office": "Q9373006",
 			"from": "1467",
 			"to": "1470"
@@ -322,6 +380,8 @@
 			"name": "Heinrich Reuß von Plauen",
 			"wiki": "Heinrich_Reuß_von_Plauen",
 			"importance": 14,
+			"born": "1400",
+			"died": "1470-01-11",
 			"office": "Q9373006",
 			"from": "1470",
 			"to": "1477"
@@ -331,6 +391,8 @@
 			"name": "Heinrich Reffle von Richtenberg",
 			"wiki": "Heinrich_Reffle_von_Richtenberg",
 			"importance": 14,
+			"born": "1415",
+			"died": "1477-03-01",
 			"office": "Q9373006",
 			"from": "1477",
 			"to": "1489"
@@ -340,6 +402,8 @@
 			"name": "Martin Truchseß von Wetzhausen",
 			"wiki": "Martin_Truchseß_von_Wetzhausen",
 			"importance": 13,
+			"born": "1435",
+			"died": "1489-01-12",
 			"office": "Q9373006",
 			"from": "1489",
 			"to": "1497"
@@ -349,6 +413,8 @@
 			"name": "Johann von Tiefen",
 			"wiki": "Johann_von_Tiefen",
 			"importance": 17,
+			"born": "1440",
+			"died": "1497-09-03",
 			"office": "Q9373006",
 			"from": "1498",
 			"to": "1510"
@@ -358,6 +424,8 @@
 			"name": "Albert, Duke in Prussia",
 			"wiki": "Albert,_Duke_of_Prussia",
 			"importance": 43,
+			"born": "1490-05-26",
+			"died": "1568-03-30",
 			"office": "Q9373006",
 			"from": "1511",
 			"to": "1525"
@@ -367,6 +435,8 @@
 			"name": "Frederick of Saxony",
 			"wiki": "Frederick_of_Saxony_(Teutonic_Knight)",
 			"importance": 20,
+			"born": "1474-11-04",
+			"died": "1510-12-24",
 			"office": "Q9373006",
 			"from": "1511",
 			"to": "1525"
@@ -376,6 +446,8 @@
 			"name": "Walter von Cronberg",
 			"wiki": "Walter_von_Cronberg",
 			"importance": 15,
+			"born": "1479",
+			"died": "1543-04-04",
 			"office": "Q9373006",
 			"from": "1527",
 			"to": "1543"
@@ -385,6 +457,8 @@
 			"name": "Wolfgang Schutzbar",
 			"wiki": "Wolfgang_Schutzbar",
 			"importance": 11,
+			"born": "1483",
+			"died": "1566-02-21",
 			"office": "Q9373006",
 			"from": "1543",
 			"to": "1566"
@@ -394,6 +468,8 @@
 			"name": "Georg Hund von Wenkheim",
 			"wiki": "Georg_Hund_von_Wenkheim",
 			"importance": 10,
+			"born": "1520",
+			"died": "1572-03-17",
 			"office": "Q9373006",
 			"from": "1572",
 			"to": "1590"
@@ -403,6 +479,8 @@
 			"name": "Heinrich von Bobenhausen",
 			"wiki": "Heinrich_von_Bobenhausen",
 			"importance": 10,
+			"born": "1514",
+			"died": "1595-03-21",
 			"office": "Q9373006",
 			"from": "1590",
 			"to": "1618"
@@ -412,6 +490,8 @@
 			"name": "Maximilian III, Archduke of Austria",
 			"wiki": "Maximilian_III_of_Austria",
 			"importance": 34,
+			"born": "1558-10-22",
+			"died": "1618-11-02",
 			"office": "Q9373006",
 			"from": "1590",
 			"to": "1618"
@@ -421,6 +501,8 @@
 			"name": "Charles of Austria, Bishop of Wroclaw",
 			"wiki": "Charles_of_Austria,_Bishop_of_Breslau",
 			"importance": 21,
+			"born": "1590-08-07",
+			"died": "1624-12-28",
 			"office": "Q9373006",
 			"from": "1625",
 			"to": "1627"
@@ -430,6 +512,8 @@
 			"name": "Johann Kaspar von Stadion",
 			"wiki": "Johann_Kaspar_von_Stadion",
 			"importance": 11,
+			"born": "1567-12-21",
+			"died": "1641-11-21",
 			"office": "Q9373006",
 			"from": "1627",
 			"to": "1641"
@@ -439,6 +523,8 @@
 			"name": "John Eustach of Westernach",
 			"wiki": "Johann_Eustach_von_Westernach",
 			"importance": 10,
+			"born": "1545-12-16",
+			"died": "1627-10-25",
 			"office": "Q9373006",
 			"from": "1627",
 			"to": "1641"
@@ -448,6 +534,8 @@
 			"name": "Archduke Leopold Wilhelm of Austria",
 			"wiki": "Archduke_Leopold_Wilhelm_of_Austria",
 			"importance": 27,
+			"born": "1614-01-05",
+			"died": "1662-11-20",
 			"office": "Q9373006",
 			"from": "1641",
 			"to": "1662"
@@ -457,6 +545,8 @@
 			"name": "Archduke Charles Joseph of Austria",
 			"wiki": "Archduke_Charles_Joseph_of_Austria",
 			"importance": 21,
+			"born": "1649-08-06",
+			"died": "1664-01-27",
 			"office": "Q9373006",
 			"from": "1662",
 			"to": "1664"
@@ -466,6 +556,8 @@
 			"name": "John Caspar of Ampringen",
 			"wiki": "Johann_Caspar_von_Ampringen",
 			"importance": 11,
+			"born": "1619-01-19",
+			"died": "1684-09-09",
 			"office": "Q9373006",
 			"from": "1684",
 			"to": "1694"
@@ -475,6 +567,8 @@
 			"name": "Louis Anton of Pfalz-Neuburg",
 			"wiki": "Ludwig_Anton_von_Pfalz-Neuburg",
 			"importance": 12,
+			"born": "1660-06-09",
+			"died": "1694-05-04",
 			"office": "Q9373006",
 			"from": "1685",
 			"to": "1694"
@@ -484,6 +578,8 @@
 			"name": "Count Palatine Francis Louis of Neuburg",
 			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
 			"importance": 17,
+			"born": "1664-07-24",
+			"died": "1732-04-06",
 			"office": "Q9373006",
 			"from": "1694",
 			"to": "1732"
@@ -493,6 +589,8 @@
 			"name": "Clemens August of Bavaria",
 			"wiki": "Clemens_August_of_Bavaria",
 			"importance": 22,
+			"born": "1700-08-17",
+			"died": "1761-02-06",
 			"office": "Q9373006",
 			"from": "1761",
 			"to": "1780"
@@ -502,6 +600,8 @@
 			"name": "Prince Charles Alexander of Lorraine",
 			"wiki": "Prince_Charles_Alexander_of_Lorraine",
 			"importance": 35,
+			"born": "1712-12-12",
+			"died": "1780-07-04",
 			"office": "Q9373006",
 			"from": "1761",
 			"to": "1780"
@@ -511,6 +611,8 @@
 			"name": "Archduke Maximilian Francis of Austria",
 			"wiki": "Archduke_Maximilian_Francis_of_Austria",
 			"importance": 33,
+			"born": "1756-12-08",
+			"died": "1801-07-27",
 			"office": "Q9373006",
 			"from": "1801",
 			"to": "1804"
@@ -520,6 +622,8 @@
 			"name": "Archduke Charles, Duke of Teschen",
 			"wiki": "Archduke_Charles,_Duke_of_Teschen",
 			"importance": 49,
+			"born": "1771-09-05",
+			"died": "1847-04-30",
 			"office": "Q9373006",
 			"from": "1804",
 			"to": "1835"
@@ -529,6 +633,8 @@
 			"name": "Archduke Anton Victor of Austria",
 			"wiki": "Archduke_Anton_Victor_of_Austria",
 			"importance": 17,
+			"born": "1779-08-31",
+			"died": "1835-04-02",
 			"office": "Q9373006",
 			"from": "1835",
 			"to": "1863"
@@ -538,6 +644,8 @@
 			"name": "Archduke Maximilian of Austria-Este",
 			"wiki": "Archduke_Maximilian_of_Austria-Este",
 			"importance": 18,
+			"born": "1782-07-14",
+			"died": "1863-06-01",
 			"office": "Q9373006",
 			"from": "1863",
 			"to": "1894"
@@ -547,6 +655,8 @@
 			"name": "Archduke Wilhelm Franz of Austria",
 			"wiki": "Archduke_Wilhelm_Franz_of_Austria",
 			"importance": 18,
+			"born": "1827-04-21",
+			"died": "1894-07-29",
 			"office": "Q9373006",
 			"from": "1863",
 			"to": "1894"
@@ -556,6 +666,8 @@
 			"name": "Archduke Eugen of Austria",
 			"wiki": "Archduke_Eugen_of_Austria",
 			"importance": 26,
+			"born": "1863-05-21",
+			"died": "1954-12-30",
 			"office": "Q9373006",
 			"from": "1923",
 			"to": "1933"
@@ -565,6 +677,8 @@
 			"name": "Norbert Klein",
 			"wiki": "Norbert_Klein_(bishop)",
 			"importance": 13,
+			"born": "1866-10-25",
+			"died": "1933-03-09",
 			"office": "Q9373006",
 			"from": "1923",
 			"to": "1933"
@@ -574,6 +688,7 @@
 			"name": "Arnold Othmar Wieland",
 			"wiki": "Arnold_Othmar_Wieland",
 			"importance": 13,
+			"born": "1940-08-01",
 			"office": "Q9373006"
 		},
 		{
@@ -581,6 +696,7 @@
 			"name": "Bruno Platter",
 			"wiki": "Bruno_Platter",
 			"importance": 19,
+			"born": "1944-03-21",
 			"office": "Q9373006"
 		},
 		{
@@ -588,6 +704,7 @@
 			"name": "Heinrich Walpot von Bassenheim",
 			"wiki": "Heinrich_Walpot_von_Bassenheim",
 			"importance": 19,
+			"died": "1200",
 			"office": "Q9373006"
 		},
 		{
@@ -595,6 +712,8 @@
 			"name": "Ildefons Pauler",
 			"wiki": "Ildefons_Pauler",
 			"importance": 11,
+			"born": "1903-11-09",
+			"died": "1996-01-09",
 			"office": "Q9373006"
 		},
 		{
@@ -602,6 +721,8 @@
 			"name": "Marian Tumler",
 			"wiki": "Marian_Tumler",
 			"importance": 11,
+			"born": "1887-10-21",
+			"died": "1987-11-18",
 			"office": "Q9373006"
 		},
 		{
@@ -609,6 +730,8 @@
 			"name": "Master Sibrand",
 			"wiki": "Master_Sibrand",
 			"importance": 12,
+			"born": "1200~c",
+			"died": "1191",
 			"office": "Q9373006"
 		},
 		{
@@ -616,6 +739,8 @@
 			"name": "Paul Heider",
 			"wiki": "Paul_Heider",
 			"importance": 10,
+			"born": "1868-06-21",
+			"died": "1936-01-25",
 			"office": "Q9373006"
 		},
 		{
@@ -623,6 +748,8 @@
 			"name": "Robert Schälzky",
 			"wiki": "Robert_Schälzky",
 			"importance": 13,
+			"born": "1882-08-13",
+			"died": "1948-01-27",
 			"office": "Q9373006"
 		},
 		{

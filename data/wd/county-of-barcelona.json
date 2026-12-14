@@ -57,6 +57,8 @@
 			"name": "Bera",
 			"wiki": "Bera,_Count_of_Barcelona",
 			"importance": 20,
+			"born": "770",
+			"died": "844",
 			"office": "Q38673587",
 			"from": "801",
 			"to": "820"
@@ -66,6 +68,8 @@
 			"name": "Rampon, Count of Barcelona",
 			"wiki": "Rampon,_Count_of_Barcelona",
 			"importance": 15,
+			"born": "770~d",
+			"died": "825",
 			"office": "Q38673587",
 			"from": "820",
 			"to": "825"
@@ -75,6 +79,8 @@
 			"name": "Rampon, Count of Barcelona",
 			"wiki": "Rampon,_Count_of_Barcelona",
 			"importance": 15,
+			"born": "770~d",
+			"died": "825",
 			"office": "Q38673587",
 			"from": "820",
 			"to": "826"
@@ -84,6 +90,8 @@
 			"name": "Bernard of Septimania",
 			"wiki": "Bernard_of_Septimania",
 			"importance": 19,
+			"born": "795",
+			"died": "844",
 			"office": "Q38673587",
 			"from": "826",
 			"to": "832"
@@ -93,6 +101,8 @@
 			"name": "Berengar the Wise",
 			"wiki": "Berengar_the_Wise",
 			"importance": 16,
+			"born": "790",
+			"died": "835",
 			"office": "Q38673587",
 			"from": "832",
 			"to": "835"
@@ -102,6 +112,8 @@
 			"name": "Bernard of Septimania",
 			"wiki": "Bernard_of_Septimania",
 			"importance": 19,
+			"born": "795",
+			"died": "844",
 			"office": "Q38673587",
 			"from": "835",
 			"to": "844"
@@ -111,6 +123,8 @@
 			"name": "Sunifred, Count of Barcelona",
 			"wiki": "Sunifred_of_Barcelona",
 			"importance": 17,
+			"born": "810",
+			"died": "848",
 			"office": "Q38673587",
 			"from": "844",
 			"to": "848"
@@ -120,6 +134,8 @@
 			"name": "William of Septimania",
 			"wiki": "William_of_Septimania",
 			"importance": 16,
+			"born": "826-12-03",
+			"died": "850",
 			"office": "Q38673587",
 			"from": "848",
 			"to": "850"
@@ -129,6 +145,8 @@
 			"name": "Aleran",
 			"wiki": "Aleran",
 			"importance": 15,
+			"born": "800",
+			"died": "852",
 			"office": "Q38673587",
 			"from": "850",
 			"to": "852"
@@ -138,6 +156,8 @@
 			"name": "Isembart",
 			"wiki": "Isembard,_Count_of_Autun",
 			"importance": 11,
+			"born": "820",
+			"died": "858",
 			"office": "Q38673587",
 			"from": "850",
 			"to": "852"
@@ -147,6 +167,8 @@
 			"name": "Odalric, Count of Barcelona",
 			"wiki": "Odalric_of_Barcelona",
 			"importance": 13,
+			"born": "900~c",
+			"died": "859",
 			"office": "Q38673587",
 			"from": "852",
 			"to": "858"
@@ -165,6 +187,8 @@
 			"name": "Bernard of Gothia",
 			"wiki": "Bernard_of_Gothia",
 			"importance": 16,
+			"born": "900~c",
+			"died": "880",
 			"office": "Q38673587",
 			"from": "865",
 			"to": "878"
@@ -174,6 +198,7 @@
 			"name": "Guifré el Pilós",
 			"wiki": "Wilfred_the_Hairy",
 			"importance": 31,
+			"died": "897-08-15",
 			"office": "Q38673587",
 			"from": "878-09-15",
 			"to": "897-08-15"
@@ -183,6 +208,8 @@
 			"name": "Wifred II, Count of Barcelona",
 			"wiki": "Wilfred_II_Borell",
 			"importance": 19,
+			"born": "874",
+			"died": "911-05-01",
 			"office": "Q38673587",
 			"from": "897-08-15",
 			"to": "911-05-01"
@@ -192,6 +219,8 @@
 			"name": "Sunyer, Count of Barcelona",
 			"wiki": "Sunyer_of_Barcelona",
 			"importance": 18,
+			"born": "890",
+			"died": "950-10-20",
 			"office": "Q38673587",
 			"from": "911",
 			"to": "947"
@@ -201,6 +230,8 @@
 			"name": "Borrell II, Count of Barcelona",
 			"wiki": "Borrell_II",
 			"importance": 23,
+			"born": "927",
+			"died": "993-10-05",
 			"office": "Q38673587",
 			"from": "947",
 			"to": "966-11-05"
@@ -210,6 +241,8 @@
 			"name": "Miró I",
 			"wiki": "Miro_of_Barcelona",
 			"importance": 16,
+			"born": "926",
+			"died": "966-11-05",
 			"office": "Q38673587",
 			"from": "947",
 			"to": "966-11-05"
@@ -219,6 +252,8 @@
 			"name": "Borrell II, Count of Barcelona",
 			"wiki": "Borrell_II",
 			"importance": 23,
+			"born": "927",
+			"died": "993-10-05",
 			"office": "Q38673587",
 			"from": "966-11-05",
 			"to": "992-10-05"
@@ -228,6 +263,8 @@
 			"name": "Ramon Borrell, Count of Barcelona",
 			"wiki": "Ramon_Borrell",
 			"importance": 22,
+			"born": "972-05-31",
+			"died": "1017-09-14",
 			"office": "Q38673587",
 			"from": "992-10-05",
 			"to": "1017-09-14"
@@ -237,6 +274,8 @@
 			"name": "Berenguer Ramon I, Count of Barcelona",
 			"wiki": "Berenguer_Ramon_I",
 			"importance": 20,
+			"born": "1005",
+			"died": "1035-04-06",
 			"office": "Q38673587",
 			"from": "1021",
 			"to": "1035-04-06"
@@ -246,6 +285,8 @@
 			"name": "Ramon Berenguer I, Count of Barcelona",
 			"wiki": "Ramon_Berenguer_I_of_Barcelona",
 			"importance": 24,
+			"born": "1023",
+			"died": "1076-06-01",
 			"office": "Q38673587",
 			"from": "1035-04-06",
 			"to": "1076-06-01"
@@ -255,6 +296,8 @@
 			"name": "Berenguer Ramon II, Count of Barcelona",
 			"wiki": "Berenguer_Ramon_II",
 			"importance": 21,
+			"born": "1054",
+			"died": "1097-06-26",
 			"office": "Q38673587",
 			"from": "1076-06-01",
 			"to": "1082-12-11"
@@ -264,6 +307,8 @@
 			"name": "Ramon Berenguer II, Count of Barcelona",
 			"wiki": "Ramon_Berenguer_II_of_Barcelona",
 			"importance": 25,
+			"born": "1053",
+			"died": "1082-12-11",
 			"office": "Q38673587",
 			"from": "1076-06-01",
 			"to": "1082-12-11"
@@ -273,6 +318,8 @@
 			"name": "Berenguer Ramon II, Count of Barcelona",
 			"wiki": "Berenguer_Ramon_II",
 			"importance": 21,
+			"born": "1054",
+			"died": "1097-06-26",
 			"office": "Q38673587",
 			"from": "1082-12-11",
 			"to": "1097-06-26"
@@ -282,6 +329,8 @@
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
 			"importance": 33,
+			"born": "1082-11-17",
+			"died": "1131-07-26",
 			"office": "Q38673587",
 			"from": "1082-12-11",
 			"to": "1097-06-26"
@@ -291,6 +340,8 @@
 			"name": "Ramon Berenguer III",
 			"wiki": "Ramon_Berenguer_III_of_Barcelona",
 			"importance": 33,
+			"born": "1082-11-17",
+			"died": "1131-07-26",
 			"office": "Q38673587",
 			"from": "1097-06-26",
 			"to": "1131-07-26"
@@ -300,6 +351,8 @@
 			"name": "Ramon Berenguer IV",
 			"wiki": "Ramon_Berenguer_IV_of_Barcelona",
 			"importance": 31,
+			"born": "1113",
+			"died": "1162-08-06",
 			"office": "Q38673587",
 			"from": "1131-07-26",
 			"to": "1162-08-13"
@@ -309,6 +362,8 @@
 			"name": "Alfonso II of Aragon",
 			"wiki": "Alfonso_II_of_Aragon",
 			"importance": 46,
+			"born": "1157-04-01",
+			"died": "1196-05-02",
 			"office": "Q38673587",
 			"from": "1162-08-13",
 			"to": "1196-05-02"
@@ -318,6 +373,8 @@
 			"name": "Petronilla of Aragon",
 			"wiki": "Petronilla_of_Aragon",
 			"importance": 39,
+			"born": "1136-07-06",
+			"died": "1174-10-22",
 			"office": "Q38673587",
 			"from": "1162-08-13",
 			"to": "1164-07-25"
@@ -327,6 +384,8 @@
 			"name": "Peter II of Aragon",
 			"wiki": "Peter_II_of_Aragon",
 			"importance": 41,
+			"born": "1177",
+			"died": "1213-09-19",
 			"office": "Q38673587",
 			"from": "1196",
 			"to": "1213"
@@ -336,6 +395,8 @@
 			"name": "James I of Aragon",
 			"wiki": "James_I_of_Aragon",
 			"importance": 56,
+			"born": "1208-02-09",
+			"died": "1276-08-03",
 			"office": "Q38673587",
 			"from": "1213",
 			"to": "1276-08-03"
@@ -345,6 +406,8 @@
 			"name": "Peter III of Aragon",
 			"wiki": "Peter_III_of_Aragon",
 			"importance": 52,
+			"born": "1240",
+			"died": "1285-11-18",
 			"office": "Q38673587",
 			"from": "1276",
 			"to": "1285"
@@ -354,6 +417,8 @@
 			"name": "Peter, Constable of Portugal",
 			"wiki": "Peter,_Constable_of_Portugal",
 			"importance": 17,
+			"born": "1429",
+			"died": "1466-07-08",
 			"office": "Q38673587"
 		}
 	]

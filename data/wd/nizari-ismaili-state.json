@@ -49,6 +49,8 @@
 			"name": "Hasan-i Sabbah",
 			"wiki": "Hasan-i_Sabbah",
 			"importance": 49,
+			"born": "1037",
+			"died": "1124-06-19",
 			"office": "Q97012020",
 			"from": "1090-09-10",
 			"to": "1124-06-19"
@@ -58,6 +60,8 @@
 			"name": "Kiya Buzrug-Ummid",
 			"wiki": "Kiya_Buzurg-Ummid",
 			"importance": 16,
+			"born": "1062",
+			"died": "1138-02-16",
 			"office": "Q97012020",
 			"from": "1124-06-19",
 			"to": "1138-02-16"
@@ -67,6 +71,8 @@
 			"name": "Muhammad ibn Buzurg-Ummid",
 			"wiki": "Muhammad_ibn_Buzurg-Ummid",
 			"importance": 10,
+			"born": "1097",
+			"died": "1162-02-20",
 			"office": "Q97012020",
 			"from": "1138-02-16",
 			"to": "1162-02-27"
@@ -76,6 +82,8 @@
 			"name": "Hassan II",
 			"wiki": "Hassan_II_of_Alamut",
 			"importance": 15,
+			"born": "1126",
+			"died": "1166-01-17",
 			"office": "Q97012020",
 			"from": "1162-02-27",
 			"to": "1166-01-17"
@@ -85,6 +93,8 @@
 			"name": "Nur al-Din Muhammad II",
 			"wiki": "Muhammad_II_of_Alamut",
 			"importance": 11,
+			"born": "1148",
+			"died": "1210",
 			"office": "Q97012020",
 			"from": "1166",
 			"to": "1210"
@@ -94,6 +104,8 @@
 			"name": "Jalal al-Din Hassan III",
 			"wiki": "Hassan_III_of_Alamut",
 			"importance": 13,
+			"born": "1187",
+			"died": "1221",
 			"office": "Q97012020",
 			"from": "1210",
 			"to": "1221"
@@ -103,6 +115,8 @@
 			"name": "Ala al-Din Muhammad III",
 			"wiki": "Muhammad_III_of_Alamut",
 			"importance": 14,
+			"born": "1211",
+			"died": "1255-12-08",
 			"office": "Q97012020",
 			"from": "1221",
 			"to": "1255-12-08"
@@ -112,6 +126,8 @@
 			"name": "Rukn al-Din Khurshah",
 			"wiki": "Rukn_al-Din_Khurshah",
 			"importance": 15,
+			"born": "1230",
+			"died": "1257",
 			"office": "Q97012020",
 			"from": "1255-12-08",
 			"to": "1256-11-26"

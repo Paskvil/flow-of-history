@@ -33,6 +33,7 @@
 			"name": "Wash",
 			"wiki": "Wash_(pharaoh)",
 			"importance": 15,
+			"died": "-3150~m",
 			"office": "Q37110",
 			"from": "-4000~m",
 			"to": "-4000~m"
@@ -42,6 +43,7 @@
 			"name": "Iry-Hor",
 			"wiki": "Iry-Hor",
 			"importance": 42,
+			"born": "-3101~c",
 			"office": "Q37110",
 			"from": "-3200~c",
 			"to": "-3200~c"
@@ -51,6 +53,8 @@
 			"name": "Menes",
 			"wiki": "Menes",
 			"importance": 64,
+			"born": "-3200~d",
+			"died": "-3124",
 			"office": "Q37110",
 			"from": "-3199",
 			"to": "-3124"
@@ -60,6 +64,8 @@
 			"name": "Merneith",
 			"wiki": "Merneith",
 			"importance": 49,
+			"born": "-3000~c",
+			"died": "-3000~c",
 			"office": "Q37110",
 			"from": "-2960~d",
 			"to": "-2960~d"
@@ -69,6 +75,7 @@
 			"name": "Anedjib",
 			"wiki": "Anedjib",
 			"importance": 49,
+			"died": "-2919",
 			"office": "Q37110",
 			"from": "-2929?",
 			"to": "-2919?"
@@ -78,6 +85,7 @@
 			"name": "Neferkara I",
 			"wiki": "Neferkare_I",
 			"importance": 31,
+			"died": "-2748~c",
 			"office": "Q37110",
 			"from": "-2749?",
 			"to": "-2747?"
@@ -87,6 +95,7 @@
 			"name": "Neferkara I",
 			"wiki": "Neferkare_I",
 			"importance": 31,
+			"died": "-2748~c",
 			"office": "Q37110",
 			"from": "-2749?",
 			"to": "-2747?"
@@ -96,6 +105,7 @@
 			"name": "Neferkara I",
 			"wiki": "Neferkare_I",
 			"importance": 31,
+			"died": "-2748~c",
 			"office": "Q37110",
 			"from": "-2723",
 			"to": "-2718"
@@ -105,6 +115,8 @@
 			"name": "Djedefre",
 			"wiki": "Djedefre",
 			"importance": 47,
+			"born": "-2610~d",
+			"died": "-2557",
 			"office": "Q37110",
 			"from": "-2579?",
 			"to": "-2569?"
@@ -114,6 +126,8 @@
 			"name": "Khafra",
 			"wiki": "Khafre",
 			"importance": 67,
+			"born": "-2611",
+			"died": "-2529",
 			"office": "Q37110",
 			"from": "-2569?",
 			"to": "-2529?"
@@ -123,6 +137,8 @@
 			"name": "Userkaf",
 			"wiki": "Userkaf",
 			"importance": 43,
+			"born": "-2600~c",
+			"died": "-2489",
 			"office": "Q37110",
 			"from": "-2499?",
 			"to": "-2489?"
@@ -132,6 +148,8 @@
 			"name": "Sahure",
 			"wiki": "Sahure",
 			"importance": 45,
+			"born": "-2600~c",
+			"died": "-2474",
 			"office": "Q37110",
 			"from": "-2489?",
 			"to": "-2474?"
@@ -141,6 +159,7 @@
 			"name": "Neferirkare Kakai",
 			"wiki": "Neferirkare_Kakai",
 			"importance": 41,
+			"died": "-2464",
 			"office": "Q37110",
 			"from": "-2474?",
 			"to": "-2464?"
@@ -150,6 +169,8 @@
 			"name": "Shepseskare Isi",
 			"wiki": "Shepseskare",
 			"importance": 41,
+			"born": "-2450~c",
+			"died": "-2459",
 			"office": "Q37110",
 			"from": "-2464?",
 			"to": "-2459?"
@@ -159,6 +180,8 @@
 			"name": "Neferefre",
 			"wiki": "Neferefre",
 			"importance": 40,
+			"born": "-2479",
+			"died": "-2454",
 			"office": "Q37110",
 			"from": "-2459?",
 			"to": "-2454?"
@@ -168,6 +191,8 @@
 			"name": "Menkauhor Kaiu",
 			"wiki": "Menkauhor_Kaiu",
 			"importance": 41,
+			"born": "-2500~c",
+			"died": "-2419",
 			"office": "Q37110",
 			"from": "-2419?",
 			"to": "-2409?"
@@ -177,6 +202,8 @@
 			"name": "Djedkare Isesi",
 			"wiki": "Djedkare_Isesi",
 			"importance": 40,
+			"born": "-2500~c",
+			"died": "-2379",
 			"office": "Q37110",
 			"from": "-2409?",
 			"to": "-2379?"
@@ -186,6 +213,8 @@
 			"name": "Unas",
 			"wiki": "Unas",
 			"importance": 47,
+			"born": "-2374",
+			"died": "-2349",
 			"office": "Q37110",
 			"from": "-2379?",
 			"to": "-2349?"
@@ -195,6 +224,8 @@
 			"name": "Teti",
 			"wiki": "Teti",
 			"importance": 47,
+			"born": "-2350~c",
+			"died": "-2299",
 			"office": "Q37110",
 			"from": "-2317?",
 			"to": "-2299?"
@@ -204,6 +235,8 @@
 			"name": "Pepi I Meryre",
 			"wiki": "Pepi_I_Meryre",
 			"importance": 45,
+			"born": "-2400~c",
+			"died": "-2249",
 			"office": "Q37110",
 			"from": "-2294?",
 			"to": "-2249?"
@@ -213,6 +246,8 @@
 			"name": "Merenre Nemtyemsaf I",
 			"wiki": "Merenre_Nemtyemsaf_I",
 			"importance": 38,
+			"born": "-2250~c",
+			"died": "-2244",
 			"office": "Q37110",
 			"from": "-2249?",
 			"to": "-2244?"
@@ -222,6 +257,8 @@
 			"name": "Pepi II",
 			"wiki": "Pepi_II_Neferkare",
 			"importance": 53,
+			"born": "-2300~c",
+			"died": "-2180~d",
 			"office": "Q37110",
 			"from": "-2244",
 			"to": "-2179"
@@ -231,6 +268,8 @@
 			"name": "Mentuhotep II",
 			"wiki": "Mentuhotep_II",
 			"importance": 47,
+			"born": "-2100~c",
+			"died": "-2012",
 			"office": "Q37110",
 			"from": "-2054",
 			"to": "-2003"
@@ -240,6 +279,8 @@
 			"name": "Mentuhotep III",
 			"wiki": "Mentuhotep_III",
 			"importance": 39,
+			"born": "-2050~c",
+			"died": "-2004",
 			"office": "Q37110",
 			"from": "-2009",
 			"to": "-2000"
@@ -249,6 +290,7 @@
 			"name": "Amenemhat I",
 			"wiki": "Amenemhat_I",
 			"importance": 49,
+			"died": "-1964-02-17",
 			"office": "Q37110",
 			"from": "-1976-12-13",
 			"to": "-1946-01-16"
@@ -258,6 +300,8 @@
 			"name": "Senusret I",
 			"wiki": "Senusret_I",
 			"importance": 47,
+			"born": "-2000~c",
+			"died": "-1918",
 			"office": "Q37110",
 			"from": "-1946",
 			"to": "-1910"
@@ -267,6 +311,8 @@
 			"name": "Amenemhat II",
 			"wiki": "Amenemhat_II",
 			"importance": 42,
+			"born": "-2000~c",
+			"died": "-1884",
 			"office": "Q37110",
 			"from": "-1910",
 			"to": "-1878"
@@ -276,6 +322,8 @@
 			"name": "Senusret II",
 			"wiki": "Senusret_II",
 			"importance": 40,
+			"born": "-2000~c",
+			"died": "-1900~c",
 			"office": "Q37110",
 			"from": "-1878",
 			"to": "-1871"
@@ -285,6 +333,8 @@
 			"name": "Senusret III",
 			"wiki": "Senusret_III",
 			"importance": 49,
+			"born": "-1950~c",
+			"died": "-1841",
 			"office": "Q37110",
 			"from": "-1871",
 			"to": "-1852"
@@ -294,6 +344,8 @@
 			"name": "Amenemhat III",
 			"wiki": "Amenemhat_III",
 			"importance": 49,
+			"born": "-1900~c",
+			"died": "-1805",
 			"office": "Q37110",
 			"from": "-1852",
 			"to": "-1805"
@@ -303,6 +355,8 @@
 			"name": "Amenemhat IV",
 			"wiki": "Amenemhat_IV",
 			"importance": 36,
+			"born": "-1900~c",
+			"died": "-1789",
 			"office": "Q37110",
 			"from": "-1805",
 			"to": "-1797"
@@ -312,6 +366,8 @@
 			"name": "Sobekneferu",
 			"wiki": "Sobekneferu",
 			"importance": 48,
+			"born": "-1900~c",
+			"died": "-1792",
 			"office": "Q37110",
 			"from": "-1797",
 			"to": "-1792-01-14"
@@ -321,6 +377,8 @@
 			"name": "Amenemhet VI",
 			"wiki": "Amenemhat_VI",
 			"importance": 25,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110",
 			"from": "-1729?",
 			"to": "-1723?"
@@ -330,6 +388,8 @@
 			"name": "Nebiriau II",
 			"wiki": "Nebiryraw_II",
 			"importance": 19,
+			"born": "-1582~c",
+			"died": "-1600~c",
 			"office": "Q37110",
 			"from": "-1581",
 			"to": "-1581"
@@ -339,6 +399,8 @@
 			"name": "Ahmose I",
 			"wiki": "Ahmose_I",
 			"importance": 60,
+			"born": "-1559",
+			"died": "-1524",
 			"office": "Q37110",
 			"from": "-1544",
 			"to": "-1519"
@@ -348,6 +410,8 @@
 			"name": "Thutmose I",
 			"wiki": "Thutmose_I",
 			"importance": 56,
+			"born": "-1600~c",
+			"died": "-1492",
 			"office": "Q37110",
 			"from": "-1498",
 			"to": "-1488"
@@ -357,6 +421,8 @@
 			"name": "Thutmose II",
 			"wiki": "Thutmose_II",
 			"importance": 52,
+			"born": "-1509",
+			"died": "-1478",
 			"office": "Q37110",
 			"from": "-1488",
 			"to": "-1478"
@@ -366,6 +432,8 @@
 			"name": "Hatshepsut",
 			"wiki": "Hatshepsut",
 			"importance": 99,
+			"born": "-1506",
+			"died": "-1457-01-03",
 			"office": "Q37110",
 			"from": "-1478",
 			"to": "-1456"
@@ -375,6 +443,8 @@
 			"name": "Thutmose III",
 			"wiki": "Thutmose_III",
 			"importance": 77,
+			"born": "-1480",
+			"died": "-1424",
 			"office": "Q37110",
 			"from": "-1478",
 			"to": "-1424"
@@ -384,6 +454,8 @@
 			"name": "Amenhotep II",
 			"wiki": "Amenhotep_II",
 			"importance": 50,
+			"born": "-1401~c",
+			"died": "-1400",
 			"office": "Q37110",
 			"from": "-1424",
 			"to": "-1398"
@@ -393,6 +465,8 @@
 			"name": "Thutmose IV",
 			"wiki": "Thutmose_IV",
 			"importance": 50,
+			"born": "-1500~c",
+			"died": "-1389",
 			"office": "Q37110",
 			"from": "-1398",
 			"to": "-1388"
@@ -402,6 +476,8 @@
 			"name": "Amenhotep III",
 			"wiki": "Amenhotep_III",
 			"importance": 65,
+			"born": "-1399",
+			"died": "-1350",
 			"office": "Q37110",
 			"from": "-1388",
 			"to": "-1348"
@@ -411,6 +487,8 @@
 			"name": "Akhenaten",
 			"wiki": "Akhenaten",
 			"importance": 106,
+			"born": "-1400~c",
+			"died": "-1335",
 			"office": "Q37110",
 			"from": "-1348",
 			"to": "-1332"
@@ -420,6 +498,8 @@
 			"name": "Smenkhkare",
 			"wiki": "Smenkhkare",
 			"importance": 48,
+			"born": "-1400~c",
+			"died": "-1333",
 			"office": "Q37110",
 			"from": "-1336",
 			"to": "-1335"
@@ -429,6 +509,8 @@
 			"name": "Neferneferuaten",
 			"wiki": "Neferneferuaten",
 			"importance": 31,
+			"born": "-1400~c",
+			"died": "-1400~c",
 			"office": "Q37110",
 			"from": "-1335",
 			"to": "-1328"
@@ -438,6 +520,8 @@
 			"name": "Tutankhamun",
 			"wiki": "Tutankhamun",
 			"importance": 114,
+			"born": "-1342",
+			"died": "-1323",
 			"office": "Q37110",
 			"from": "-1332?",
 			"to": "-1323?"
@@ -447,6 +531,8 @@
 			"name": "Ay",
 			"wiki": "Ay_(pharaoh)",
 			"importance": 52,
+			"born": "-1400~c",
+			"died": "-1318",
 			"office": "Q37110",
 			"from": "-1323",
 			"to": "-1319"
@@ -456,6 +542,8 @@
 			"name": "Horemheb",
 			"wiki": "Horemheb",
 			"importance": 50,
+			"born": "-1350~c",
+			"died": "-1291",
 			"office": "Q37110",
 			"from": "-1319",
 			"to": "-1290"
@@ -465,6 +553,8 @@
 			"name": "Ramesses I",
 			"wiki": "Ramesses_I",
 			"importance": 55,
+			"born": "-1300~c",
+			"died": "-1289",
 			"office": "Q37110",
 			"from": "-1290",
 			"to": "-1288"
@@ -474,6 +564,8 @@
 			"name": "Seti I",
 			"wiki": "Seti_I",
 			"importance": 66,
+			"born": "-1322",
+			"died": "-1278",
 			"office": "Q37110",
 			"from": "-1288",
 			"to": "-1278"
@@ -483,6 +575,8 @@
 			"name": "Ramesses II",
 			"wiki": "Ramesses_II",
 			"importance": 105,
+			"born": "-1302",
+			"died": "-1212",
 			"office": "Q37110",
 			"from": "-1278-05-20",
 			"to": "-1211"
@@ -492,6 +586,8 @@
 			"name": "Merneptah",
 			"wiki": "Merneptah",
 			"importance": 52,
+			"born": "-1300~c",
+			"died": "-1202-04-21",
 			"office": "Q37110",
 			"from": "-1211",
 			"to": "-1201"
@@ -501,6 +597,8 @@
 			"name": "Amenmesse",
 			"wiki": "Amenmesse",
 			"importance": 34,
+			"born": "-1250~c",
+			"died": "-1199",
 			"office": "Q37110",
 			"from": "-1201",
 			"to": "-1197"
@@ -510,6 +608,8 @@
 			"name": "Seti II",
 			"wiki": "Seti_II",
 			"importance": 39,
+			"born": "-1300~c",
+			"died": "-1193",
 			"office": "Q37110",
 			"from": "-1198",
 			"to": "-1192"
@@ -519,6 +619,8 @@
 			"name": "Siptah",
 			"wiki": "Siptah",
 			"importance": 37,
+			"born": "-1300~c",
+			"died": "-1190-10-23",
 			"office": "Q37110",
 			"from": "-1195",
 			"to": "-1189"
@@ -528,6 +630,8 @@
 			"name": "Setnakhte",
 			"wiki": "Setnakhte",
 			"importance": 38,
+			"born": "-1300~c",
+			"died": "-1185",
 			"office": "Q37110",
 			"from": "-1189",
 			"to": "-1185"
@@ -537,6 +641,8 @@
 			"name": "Twosret",
 			"wiki": "Tausret",
 			"importance": 41,
+			"born": "-1201~c",
+			"died": "-1188",
 			"office": "Q37110",
 			"from": "-1189",
 			"to": "-1187"
@@ -546,6 +652,8 @@
 			"name": "Ramesses III",
 			"wiki": "Ramesses_III",
 			"importance": 58,
+			"born": "-1216",
+			"died": "-1154",
 			"office": "Q37110",
 			"from": "-1185",
 			"to": "-1153"
@@ -555,6 +663,8 @@
 			"name": "Ramesses IV",
 			"wiki": "Ramesses_IV",
 			"importance": 43,
+			"born": "-1200~c",
+			"died": "-1155",
 			"office": "Q37110",
 			"from": "-1153",
 			"to": "-1147"
@@ -564,6 +674,8 @@
 			"name": "Ramesses V",
 			"wiki": "Ramesses_V",
 			"importance": 41,
+			"born": "-1200~c",
+			"died": "-1144",
 			"office": "Q37110",
 			"from": "-1147",
 			"to": "-1142"
@@ -573,6 +685,8 @@
 			"name": "Ramesses VI",
 			"wiki": "Ramesses_VI",
 			"importance": 43,
+			"born": "-1175~c",
+			"died": "-1135",
 			"office": "Q37110",
 			"from": "-1142",
 			"to": "-1134"
@@ -582,6 +696,8 @@
 			"name": "Ramesses VII",
 			"wiki": "Ramesses_VII",
 			"importance": 38,
+			"born": "-1150~c",
+			"died": "-1128",
 			"office": "Q37110",
 			"from": "-1134",
 			"to": "-1127"
@@ -591,6 +707,8 @@
 			"name": "Ramesses VIII",
 			"wiki": "Ramesses_VIII",
 			"importance": 39,
+			"born": "-1200~c",
+			"died": "-1128",
 			"office": "Q37110",
 			"from": "-1127",
 			"to": "-1126"
@@ -600,6 +718,8 @@
 			"name": "Ramesses IX",
 			"wiki": "Ramesses_IX",
 			"importance": 35,
+			"born": "-1150~c",
+			"died": "-1110-01",
 			"office": "Q37110",
 			"from": "-1126",
 			"to": "-1106"
@@ -609,6 +729,8 @@
 			"name": "Ramesses X",
 			"wiki": "Ramesses_X",
 			"importance": 38,
+			"born": "-1150~c",
+			"died": "-1106",
 			"office": "Q37110",
 			"from": "-1106",
 			"to": "-1102"
@@ -618,6 +740,8 @@
 			"name": "Ramesses XI",
 			"wiki": "Ramesses_XI",
 			"importance": 42,
+			"born": "-1200~c",
+			"died": "-1076",
 			"office": "Q37110",
 			"from": "-1102",
 			"to": "-1072"
@@ -627,6 +751,8 @@
 			"name": "Bakenranef",
 			"wiki": "Bakenranef",
 			"importance": 31,
+			"born": "-700~c",
+			"died": "-800~c",
 			"office": "Q37110",
 			"from": "-717",
 			"to": "-711"
@@ -636,6 +762,7 @@
 			"name": "Psamtik I",
 			"wiki": "Psamtik_I",
 			"importance": 48,
+			"died": "-609",
 			"office": "Q37110",
 			"from": "-663",
 			"to": "-609"
@@ -645,6 +772,8 @@
 			"name": "Necho II",
 			"wiki": "Necho_II",
 			"importance": 46,
+			"born": "-700~c",
+			"died": "-594",
 			"office": "Q37110",
 			"from": "-609",
 			"to": "-594"
@@ -654,6 +783,8 @@
 			"name": "Psamtik II",
 			"wiki": "Psamtik_II",
 			"importance": 40,
+			"born": "-700~c",
+			"died": "-588-02-09",
 			"office": "Q37110",
 			"from": "-594",
 			"to": "-588"
@@ -663,6 +794,8 @@
 			"name": "Apries",
 			"wiki": "Apries",
 			"importance": 42,
+			"born": "-650~c",
+			"died": "-566",
 			"office": "Q37110",
 			"from": "-588",
 			"to": "-569"
@@ -672,6 +805,8 @@
 			"name": "Amasis II",
 			"wiki": "Amasis_II",
 			"importance": 47,
+			"born": "-610~d",
+			"died": "-525",
 			"office": "Q37110",
 			"from": "-569",
 			"to": "-525"
@@ -681,6 +816,8 @@
 			"name": "Psamtik III",
 			"wiki": "Psamtik_III",
 			"importance": 43,
+			"born": "-600~c",
+			"died": "-524",
 			"office": "Q37110",
 			"from": "-525",
 			"to": "-524"
@@ -690,6 +827,8 @@
 			"name": "Cambyses II",
 			"wiki": "Cambyses_II",
 			"importance": 69,
+			"born": "-558",
+			"died": "-521",
 			"office": "Q37110",
 			"from": "-524",
 			"to": "-521"
@@ -699,6 +838,7 @@
 			"name": "Bardiya",
 			"wiki": "Bardiya",
 			"importance": 45,
+			"died": "-521-09-23",
 			"office": "Q37110",
 			"from": "-521",
 			"to": "-521-09-23"
@@ -708,6 +848,8 @@
 			"name": "Darius I",
 			"wiki": "Darius_the_Great",
 			"importance": 113,
+			"born": "-549",
+			"died": "-485-11",
 			"office": "Q37110",
 			"from": "-521-09-23",
 			"to": "-485-09-26"
@@ -717,6 +859,8 @@
 			"name": "Amyrtaeus",
 			"wiki": "Amyrtaeus",
 			"importance": 41,
+			"born": "-500~c",
+			"died": "-398-10",
 			"office": "Q37110",
 			"from": "-403",
 			"to": "-398"
@@ -726,6 +870,8 @@
 			"name": "Hakor",
 			"wiki": "Hakor",
 			"importance": 35,
+			"born": "-400~c",
+			"died": "-379",
 			"office": "Q37110",
 			"from": "-390",
 			"to": "-378"
@@ -735,6 +881,8 @@
 			"name": "Teos of Egypt",
 			"wiki": "Teos_of_Egypt",
 			"importance": 38,
+			"born": "-400~c",
+			"died": "-400~c",
 			"office": "Q37110",
 			"from": "-360",
 			"to": "-358"
@@ -744,6 +892,8 @@
 			"name": "Darius III",
 			"wiki": "Darius_III",
 			"importance": 79,
+			"born": "-379",
+			"died": "-329",
 			"office": "Q37110",
 			"from": "-335",
 			"to": "-331"
@@ -753,6 +903,8 @@
 			"name": "Alexander the Great",
 			"wiki": "Alexander_the_Great",
 			"importance": 267,
+			"born": "-355-07-15",
+			"died": "-322-06-05",
 			"office": "Q37110",
 			"from": "-329",
 			"to": "-322"
@@ -762,6 +914,8 @@
 			"name": "Alexander IV of Macedon",
 			"wiki": "Alexander_IV_of_Macedon",
 			"importance": 54,
+			"born": "-322-08",
+			"died": "-308-08",
 			"office": "Q37110",
 			"from": "-321",
 			"to": "-308"
@@ -771,6 +925,8 @@
 			"name": "Ptolemy I Soter",
 			"wiki": "Ptolemy_I_Soter",
 			"importance": 80,
+			"born": "-365~d",
+			"died": "-285~d",
 			"office": "Q37110",
 			"from": "-304",
 			"to": "-282"
@@ -780,6 +936,8 @@
 			"name": "Arsinoe III of Egypt",
 			"wiki": "Arsinoe_III",
 			"importance": 44,
+			"born": "-245",
+			"died": "-203",
 			"office": "Q37110",
 			"from": "-215",
 			"to": "-203"
@@ -789,6 +947,8 @@
 			"name": "Cleopatra",
 			"wiki": "Cleopatra",
 			"importance": 175,
+			"born": "-68-01-11",
+			"died": "-29-08-10",
 			"office": "Q37110",
 			"from": "-50-08-27",
 			"to": "-29-08-10"
@@ -798,6 +958,8 @@
 			"name": "Caesarion",
 			"wiki": "Caesarion",
 			"importance": 60,
+			"born": "-46-06-21",
+			"died": "-29-08",
 			"office": "Q37110",
 			"from": "-43-08-31",
 			"to": "-29-08-10"
@@ -843,6 +1005,7 @@
 			"name": "'Apepi",
 			"wiki": "'Apepi",
 			"importance": 10,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -850,6 +1013,8 @@
 			"name": "Aahotepre",
 			"wiki": "Ammu_Aahotepre",
 			"importance": 18,
+			"born": "-1800~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -862,6 +1027,8 @@
 			"wd": "Q300993",
 			"name": "Aamu",
 			"importance": 1,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -874,12 +1041,15 @@
 			"wd": "Q3577043",
 			"name": "Âaqen",
 			"importance": 2,
+			"died": "-1743",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q97754087",
 			"name": "Abiya",
 			"importance": 1,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -893,6 +1063,8 @@
 			"name": "Ahhotep I",
 			"wiki": "Ahhotep_I",
 			"importance": 38,
+			"born": "-1559",
+			"died": "-1529",
 			"office": "Q37110"
 		},
 		{
@@ -900,6 +1072,7 @@
 			"name": "Ahhotep II",
 			"wiki": "Ahhotep_II",
 			"importance": 24,
+			"born": "-1525~c",
 			"office": "Q37110"
 		},
 		{
@@ -907,6 +1080,8 @@
 			"name": "Ahmose",
 			"wiki": "Ahmose_(queen)",
 			"importance": 31,
+			"born": "-1504",
+			"died": "-1492",
 			"office": "Q37110"
 		},
 		{
@@ -914,6 +1089,8 @@
 			"name": "Ahmose I",
 			"wiki": "Ahmose_I",
 			"importance": 60,
+			"born": "-1559",
+			"died": "-1524",
 			"office": "Q37110"
 		},
 		{
@@ -926,6 +1103,8 @@
 			"name": "Alara of Nubia",
 			"wiki": "Alara_of_Kush",
 			"importance": 22,
+			"born": "-900~c",
+			"died": "-764",
 			"office": "Q37110"
 		},
 		{
@@ -933,6 +1112,7 @@
 			"name": "Amenemhat I",
 			"wiki": "Amenemhat_I",
 			"importance": 49,
+			"died": "-1964-02-17",
 			"office": "Q37110"
 		},
 		{
@@ -940,6 +1120,7 @@
 			"name": "Amenemhat Sénébef",
 			"wiki": "Sekhemkare_Amenemhat_Senebef",
 			"importance": 22,
+			"died": "-1750~m",
 			"office": "Q37110"
 		},
 		{
@@ -947,6 +1128,8 @@
 			"name": "Amenemnisu",
 			"wiki": "Amenemnisu",
 			"importance": 32,
+			"born": "-1100~c",
+			"died": "-1046",
 			"office": "Q37110"
 		},
 		{
@@ -954,6 +1137,8 @@
 			"name": "Amenemope",
 			"wiki": "Amenemope_(pharaoh)",
 			"importance": 30,
+			"born": "-1001~c",
+			"died": "-991",
 			"office": "Q37110"
 		},
 		{
@@ -961,6 +1146,8 @@
 			"name": "Ameny Qemau",
 			"wiki": "Ameny_Qemau",
 			"importance": 24,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -968,6 +1155,8 @@
 			"name": "Ammeris",
 			"wiki": "Ammeris",
 			"importance": 10,
+			"born": "-750~c",
+			"died": "-694",
 			"office": "Q37110"
 		},
 		{
@@ -981,6 +1170,7 @@
 			"name": "Amu",
 			"wiki": "Amu_(pharaoh)",
 			"importance": 4,
+			"died": "-1550~m",
 			"office": "Q37110"
 		},
 		{
@@ -988,6 +1178,7 @@
 			"name": "Anat-her",
 			"wiki": "Anat-her",
 			"importance": 19,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -995,6 +1186,7 @@
 			"name": "Ankhesenpepi II",
 			"wiki": "Ankhesenpepi_II",
 			"importance": 28,
+			"born": "-2400~m",
 			"office": "Q37110"
 		},
 		{
@@ -1008,6 +1200,8 @@
 			"name": "Ankhmakis",
 			"wiki": "Ankhwennefer_(pharaoh)",
 			"importance": 16,
+			"born": "-300~c",
+			"died": "-200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1028,6 +1222,8 @@
 			"wd": "Q617221",
 			"name": "Apachnas",
 			"importance": 4,
+			"born": "-1650~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1035,6 +1231,8 @@
 			"name": "Apepi",
 			"wiki": "Apepi",
 			"importance": 37,
+			"born": "-1600~c",
+			"died": "-1539",
 			"office": "Q37110"
 		},
 		{
@@ -1042,12 +1240,14 @@
 			"name": "Aperanat",
 			"wiki": "Aperanat",
 			"importance": 17,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q324480",
 			"name": "Apophis II",
 			"importance": 9,
+			"born": "-1550~c",
 			"office": "Q37110"
 		},
 		{
@@ -1055,6 +1255,7 @@
 			"name": "Arses",
 			"wiki": "Arses_of_Persia",
 			"importance": 51,
+			"died": "-335-06",
 			"office": "Q37110"
 		},
 		{
@@ -1062,6 +1263,8 @@
 			"name": "Arsinoe I",
 			"wiki": "Arsinoe_I",
 			"importance": 41,
+			"born": "-304",
+			"died": "-247",
 			"office": "Q37110"
 		},
 		{
@@ -1069,6 +1272,8 @@
 			"name": "Arsinoe II",
 			"wiki": "Arsinoe_II",
 			"importance": 45,
+			"born": "-315",
+			"died": "-269-07-21",
 			"office": "Q37110"
 		},
 		{
@@ -1076,6 +1281,8 @@
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
 			"importance": 59,
+			"born": "-451",
+			"died": "-357-02",
 			"office": "Q37110"
 		},
 		{
@@ -1083,6 +1290,8 @@
 			"name": "Artaxerxes III",
 			"wiki": "Artaxerxes_III",
 			"importance": 61,
+			"born": "-424",
+			"died": "-337-09",
 			"office": "Q37110"
 		},
 		{
@@ -1096,6 +1305,8 @@
 			"name": "Ba",
 			"wiki": "Ba_(pharaoh)",
 			"importance": 17,
+			"born": "-2649",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1103,6 +1314,8 @@
 			"name": "Bebiankh",
 			"wiki": "Bebiankh",
 			"importance": 21,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1110,6 +1323,7 @@
 			"name": "Bebnum",
 			"wiki": "Bebnum",
 			"importance": 11,
+			"died": "-1690~m",
 			"office": "Q37110"
 		},
 		{
@@ -1117,6 +1331,7 @@
 			"name": "Berenice I of Egypt",
 			"wiki": "Berenice_I",
 			"importance": 43,
+			"born": "-339",
 			"office": "Q37110"
 		},
 		{
@@ -1124,6 +1339,8 @@
 			"name": "Berenice II",
 			"wiki": "Berenice_II",
 			"importance": 41,
+			"born": "-266-12-25",
+			"died": "-220",
 			"office": "Q37110"
 		},
 		{
@@ -1131,6 +1348,8 @@
 			"name": "Bikheris",
 			"wiki": "Bikheris",
 			"importance": 30,
+			"born": "-2600~c",
+			"died": "-2600~c",
 			"office": "Q37110"
 		},
 		{
@@ -1138,6 +1357,7 @@
 			"name": "Bull",
 			"wiki": "Taurus_(ruler)",
 			"importance": 16,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -1145,12 +1365,15 @@
 			"name": "Chancellor Bay",
 			"wiki": "Bay_(chancellor)",
 			"importance": 16,
+			"born": "-1300~c",
+			"died": "-1200~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q434863",
 			"name": "Chatitre",
 			"importance": 4,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1165,6 +1388,8 @@
 			"name": "Cleopatra III of Egypt",
 			"wiki": "Cleopatra_III",
 			"importance": 47,
+			"born": "-160",
+			"died": "-100-09",
 			"office": "Q37110"
 		},
 		{
@@ -1172,6 +1397,8 @@
 			"name": "Cleopatra V of Egypt",
 			"wiki": "Cleopatra_V",
 			"importance": 35,
+			"born": "-99",
+			"died": "-56",
 			"office": "Q37110"
 		},
 		{
@@ -1179,6 +1406,8 @@
 			"name": "Darius II",
 			"wiki": "Darius_II",
 			"importance": 58,
+			"born": "-474",
+			"died": "-403",
 			"office": "Q37110"
 		},
 		{
@@ -1186,6 +1415,8 @@
 			"name": "Dedumose I",
 			"wiki": "Dedumose_I",
 			"importance": 24,
+			"born": "-1640~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1193,6 +1424,7 @@
 			"name": "Dedumose II",
 			"wiki": "Dedumose_II",
 			"importance": 20,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -1200,6 +1432,8 @@
 			"name": "Den",
 			"wiki": "Den_(pharaoh)",
 			"importance": 54,
+			"born": "-3000~c",
+			"died": "-2919",
 			"office": "Q37110"
 		},
 		{
@@ -1231,6 +1465,8 @@
 			"name": "Djedankhre Montemsaf",
 			"wiki": "Djedankhre_Montemsaf",
 			"importance": 17,
+			"born": "-1700~c",
+			"died": "-1660~c",
 			"office": "Q37110"
 		},
 		{
@@ -1238,6 +1474,8 @@
 			"name": "Djedkare Shemai",
 			"wiki": "Djedkare_Shemai",
 			"importance": 28,
+			"born": "-2150~c",
+			"died": "-2160~d",
 			"office": "Q37110"
 		},
 		{
@@ -1245,6 +1483,7 @@
 			"name": "Djedkheperew",
 			"wiki": "Djedkheperew",
 			"importance": 14,
+			"died": "-1772~m",
 			"office": "Q37110"
 		},
 		{
@@ -1257,6 +1496,8 @@
 			"wd": "Q2116134",
 			"name": "Djedptahiefânkh",
 			"importance": 2,
+			"born": "-800~c",
+			"died": "-900~c",
 			"office": "Q37110"
 		},
 		{
@@ -1264,6 +1505,7 @@
 			"name": "Djehuti",
 			"wiki": "Sekhemre_Sementawy_Djehuty",
 			"importance": 23,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1271,6 +1513,8 @@
 			"name": "Djehutyemhat",
 			"wiki": "Djehutyemhat",
 			"importance": 9,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1278,6 +1522,8 @@
 			"name": "Djer",
 			"wiki": "Djer",
 			"importance": 53,
+			"born": "-3001~c",
+			"died": "-2979",
 			"office": "Q37110"
 		},
 		{
@@ -1285,6 +1531,8 @@
 			"name": "Djet",
 			"wiki": "Djet",
 			"importance": 51,
+			"born": "-3000~c",
+			"died": "-2969",
 			"office": "Q37110"
 		},
 		{
@@ -1292,6 +1540,8 @@
 			"name": "Djoser",
 			"wiki": "Djoser",
 			"importance": 76,
+			"born": "-2800~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1299,6 +1549,7 @@
 			"name": "Double Falcon",
 			"wiki": "Double_Falcon",
 			"importance": 28,
+			"born": "-3099",
 			"office": "Q37110"
 		},
 		{
@@ -1306,6 +1557,8 @@
 			"name": "Eurydice of Egypt",
 			"wiki": "Eurydice_of_Egypt",
 			"importance": 28,
+			"born": "-400~c",
+			"died": "-300~c",
 			"office": "Q37110"
 		},
 		{
@@ -1318,6 +1571,7 @@
 			"name": "Finger Snail",
 			"wiki": "Finger_Snail",
 			"importance": 8,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -1325,12 +1579,16 @@
 			"name": "Gemenefkhonsbak",
 			"wiki": "Gemenefkhonsbak",
 			"importance": 8,
+			"born": "-800~c",
+			"died": "-679",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q537588",
 			"name": "H...",
 			"importance": 3,
+			"born": "-2500~m",
+			"died": "-2160~d",
 			"office": "Q37110"
 		},
 		{
@@ -1355,6 +1613,8 @@
 			"name": "Harsiese A",
 			"wiki": "Harsiese_A",
 			"importance": 20,
+			"born": "-1000~c",
+			"died": "-859",
 			"office": "Q37110"
 		},
 		{
@@ -1362,6 +1622,8 @@
 			"name": "Hat Hor",
 			"wiki": "Hat-Hor",
 			"importance": 20,
+			"born": "-3150~m",
+			"died": "-3095~m",
 			"office": "Q37110"
 		},
 		{
@@ -1369,12 +1631,15 @@
 			"name": "Hedj-Hor",
 			"wiki": "Hedju-Hor",
 			"importance": 24,
+			"born": "-3200~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1169377",
 			"name": "Hemptah I.",
 			"importance": 2,
+			"born": "-900~d",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1395,6 +1660,8 @@
 			"name": "Herihor",
 			"wiki": "Herihor",
 			"importance": 24,
+			"born": "-1200~c",
+			"died": "-1080",
 			"office": "Q37110"
 		},
 		{
@@ -1408,18 +1675,22 @@
 			"name": "Hor",
 			"wiki": "Hor_Awibre",
 			"importance": 29,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q14318621",
 			"name": "Hor II.",
 			"importance": 1,
+			"born": "-1500~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q797256",
 			"name": "Hor III",
 			"importance": 4,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1427,6 +1698,7 @@
 			"name": "Hor-Aha",
 			"wiki": "Hor-Aha",
 			"importance": 61,
+			"died": "-3019",
 			"office": "Q37110"
 		},
 		{
@@ -1445,6 +1717,8 @@
 			"name": "Horus Bird",
 			"wiki": "Horus_Bird_(pharaoh)",
 			"importance": 25,
+			"born": "-2001~m",
+			"died": "-2001~m",
 			"office": "Q37110"
 		},
 		{
@@ -1452,6 +1726,8 @@
 			"name": "Horus Crocodile",
 			"wiki": "Crocodile_(pharaoh)",
 			"importance": 24,
+			"born": "-3099",
+			"died": "-3099~c",
 			"office": "Q37110"
 		},
 		{
@@ -1459,12 +1735,15 @@
 			"name": "Horus Sa",
 			"wiki": "Horus_Sa",
 			"importance": 17,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q5912304",
 			"name": "Hotep",
 			"importance": 5,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -1472,6 +1751,7 @@
 			"name": "Hotepibre",
 			"wiki": "Hotepibre",
 			"importance": 22,
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1479,6 +1759,8 @@
 			"name": "Hotepsekhemwy",
 			"wiki": "Hotepsekhemwy",
 			"importance": 49,
+			"born": "-2900~c",
+			"died": "-2900~c",
 			"office": "Q37110"
 		},
 		{
@@ -1486,6 +1768,7 @@
 			"name": "Hsekiu",
 			"wiki": "Hsekiu",
 			"importance": 36,
+			"died": "-3150~m",
 			"office": "Q37110"
 		},
 		{
@@ -1493,6 +1776,8 @@
 			"name": "Hugronaphor",
 			"wiki": "Horwennefer",
 			"importance": 20,
+			"born": "-300~c",
+			"died": "-200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1500,6 +1785,8 @@
 			"name": "Huni",
 			"wiki": "Huni",
 			"importance": 45,
+			"born": "-2650~c",
+			"died": "-2629",
 			"office": "Q37110"
 		},
 		{
@@ -1518,6 +1805,7 @@
 			"wd": "Q888685",
 			"name": "Ibi II.",
 			"importance": 5,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1525,6 +1813,8 @@
 			"name": "Ijibchentre",
 			"wiki": "Iyibkhentre",
 			"importance": 17,
+			"born": "-2000~c",
+			"died": "-1989",
 			"office": "Q37110"
 		},
 		{
@@ -1532,6 +1822,7 @@
 			"name": "Imhotep",
 			"wiki": "Imhotep_(pharaoh)",
 			"importance": 9,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -1539,6 +1830,8 @@
 			"name": "Imyremeshaw",
 			"wiki": "Imyremeshaw",
 			"importance": 23,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1546,6 +1839,8 @@
 			"name": "Inaros II",
 			"wiki": "Inaros_II",
 			"importance": 19,
+			"born": "-500~m",
+			"died": "-500~c",
 			"office": "Q37110"
 		},
 		{
@@ -1558,6 +1853,7 @@
 			"wd": "Q1662172",
 			"name": "Inek",
 			"importance": 2,
+			"born": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -1565,6 +1861,7 @@
 			"name": "Ineni",
 			"wiki": "Ineni",
 			"importance": 22,
+			"born": "-1550~c",
 			"office": "Q37110"
 		},
 		{
@@ -1572,6 +1869,8 @@
 			"name": "Ini",
 			"wiki": "Ini_(pharaoh)",
 			"importance": 16,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1579,6 +1878,8 @@
 			"name": "Intef I",
 			"wiki": "Intef_I",
 			"importance": 42,
+			"born": "-2200~c",
+			"died": "-2120",
 			"office": "Q37110"
 		},
 		{
@@ -1586,6 +1887,8 @@
 			"name": "Intef II",
 			"wiki": "Intef_II",
 			"importance": 38,
+			"born": "-2150~c",
+			"died": "-2072",
 			"office": "Q37110"
 		},
 		{
@@ -1593,24 +1896,29 @@
 			"name": "Intef III",
 			"wiki": "Intef_III",
 			"importance": 37,
+			"born": "-2050~c",
+			"died": "-2064",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1673306",
 			"name": "Iryke-Piye-qo",
 			"importance": 6,
+			"born": "-300~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q886064",
 			"name": "Isu",
 			"importance": 3,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q886060",
 			"name": "Iti",
 			"importance": 4,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -1618,6 +1926,8 @@
 			"name": "Iufni",
 			"wiki": "Iufni",
 			"importance": 21,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1625,6 +1935,8 @@
 			"name": "Iuput I",
 			"wiki": "Iuput_I",
 			"importance": 15,
+			"born": "-900~c",
+			"died": "-900~c",
 			"office": "Q37110"
 		},
 		{
@@ -1632,6 +1944,8 @@
 			"name": "Iuput II",
 			"wiki": "Iuput_II",
 			"importance": 18,
+			"born": "-900~c",
+			"died": "-719",
 			"office": "Q37110"
 		},
 		{
@@ -1639,6 +1953,7 @@
 			"name": "Iytjenu",
 			"wiki": "Iytjenu",
 			"importance": 8,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -1646,6 +1961,8 @@
 			"name": "Ka",
 			"wiki": "Ka_(pharaoh)",
 			"importance": 41,
+			"born": "-3200~c",
+			"died": "-3099",
 			"office": "Q37110"
 		},
 		{
@@ -1659,6 +1976,8 @@
 			"name": "Kamose",
 			"wiki": "Kamose",
 			"importance": 42,
+			"born": "-1600~c",
+			"died": "-1548",
 			"office": "Q37110",
 			"to": "-1544"
 		},
@@ -1673,6 +1992,8 @@
 			"name": "Kashta",
 			"wiki": "Kashta",
 			"importance": 25,
+			"born": "-800~c",
+			"died": "-744",
 			"office": "Q37110"
 		},
 		{
@@ -1686,6 +2007,8 @@
 			"name": "Khaba",
 			"wiki": "Khaba",
 			"importance": 43,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1693,6 +2016,7 @@
 			"name": "Khababash",
 			"wiki": "Khabash",
 			"importance": 19,
+			"born": "-400~c",
 			"office": "Q37110"
 		},
 		{
@@ -1700,6 +2024,8 @@
 			"name": "Khamudi",
 			"wiki": "Khamudi",
 			"importance": 30,
+			"born": "-1549~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -1707,12 +2033,15 @@
 			"name": "Khamure",
 			"wiki": "Khamure",
 			"importance": 10,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1034292",
 			"name": "Khasekhem",
 			"importance": 7,
+			"born": "-2799~c",
+			"died": "-2701~c",
 			"office": "Q37110"
 		},
 		{
@@ -1720,6 +2049,8 @@
 			"name": "Khasekhemwy",
 			"wiki": "Khasekhemwy",
 			"importance": 50,
+			"born": "-2800~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1733,6 +2064,7 @@
 			"name": "Khayu",
 			"wiki": "Khayu",
 			"importance": 29,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -1740,6 +2072,8 @@
 			"name": "Khendjer",
 			"wiki": "Khendjer",
 			"importance": 32,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -1747,6 +2081,8 @@
 			"name": "Khentkaus I",
 			"wiki": "Khentkaus_I",
 			"importance": 32,
+			"born": "-2600~c",
+			"died": "-2600~c",
 			"office": "Q37110"
 		},
 		{
@@ -1765,12 +2101,16 @@
 			"wd": "Q673027",
 			"name": "Khéty IV",
 			"importance": 11,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q2245441",
 			"name": "Khéty VII",
 			"importance": 4,
+			"born": "-2050~c",
+			"died": "-2160~d",
 			"office": "Q37110"
 		},
 		{
@@ -1778,6 +2118,8 @@
 			"name": "Khufu",
 			"wiki": "Khufu",
 			"importance": 83,
+			"born": "-2700~c",
+			"died": "-2565",
 			"office": "Q37110"
 		},
 		{
@@ -1785,6 +2127,7 @@
 			"name": "Khui",
 			"wiki": "Khui",
 			"importance": 18,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -1792,6 +2135,7 @@
 			"name": "Khuiqer",
 			"wiki": "Khuiqer",
 			"importance": 7,
+			"died": "-2100~m",
 			"office": "Q37110"
 		},
 		{
@@ -1805,6 +2149,8 @@
 			"name": "Khyan",
 			"wiki": "Khyan",
 			"importance": 31,
+			"born": "-1700~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -1818,6 +2164,7 @@
 			"name": "Mekh",
 			"wiki": "Mekh",
 			"importance": 26,
+			"born": "-4000~m",
 			"office": "Q37110"
 		},
 		{
@@ -1843,6 +2190,8 @@
 			"name": "Menkare",
 			"wiki": "Menkare",
 			"importance": 29,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1850,6 +2199,8 @@
 			"name": "Menkheperre (A)",
 			"wiki": "Menkheperre",
 			"importance": 23,
+			"born": "-1100~c",
+			"died": "-991",
 			"office": "Q37110"
 		},
 		{
@@ -1857,6 +2208,8 @@
 			"name": "Mentuhotep I",
 			"wiki": "Mentuhotep_I",
 			"importance": 36,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1864,6 +2217,8 @@
 			"name": "Mentuhotep IV",
 			"wiki": "Mentuhotep_IV",
 			"importance": 37,
+			"born": "-2100~c",
+			"died": "-1990",
 			"office": "Q37110"
 		},
 		{
@@ -1871,6 +2226,7 @@
 			"name": "Mentuhotep VI",
 			"wiki": "Sewadjare_Mentuhotep",
 			"importance": 16,
+			"died": "-1655~m",
 			"office": "Q37110"
 		},
 		{
@@ -1884,6 +2240,7 @@
 			"name": "Merankhre Mentuhotep",
 			"wiki": "Merankhre_Mentuhotep",
 			"importance": 18,
+			"born": "-1500~m",
 			"office": "Q37110"
 		},
 		{
@@ -1891,6 +2248,7 @@
 			"name": "Merdjefare",
 			"wiki": "Merdjefare",
 			"importance": 14,
+			"died": "-1699~m",
 			"office": "Q37110"
 		},
 		{
@@ -1898,6 +2256,8 @@
 			"name": "Merenhor",
 			"wiki": "Merenhor",
 			"importance": 29,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1905,6 +2265,8 @@
 			"name": "Merenre Nemtyemsaf II",
 			"wiki": "Merenre_Nemtyemsaf_II",
 			"importance": 34,
+			"born": "-2300~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -1912,18 +2274,21 @@
 			"name": "Merhotepre Ini",
 			"wiki": "Merhotepre_Ini",
 			"importance": 23,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q3855127",
 			"name": "Meri...",
 			"importance": 3,
+			"died": "-2159",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1921670",
 			"name": "Meribre",
 			"importance": 4,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -1937,6 +2302,8 @@
 			"name": "Merikare",
 			"wiki": "Merikare",
 			"importance": 31,
+			"born": "-2100~c",
+			"died": "-2039",
 			"office": "Q37110"
 		},
 		{
@@ -1944,6 +2311,8 @@
 			"name": "Meritaten",
 			"wiki": "Meritaten",
 			"importance": 39,
+			"born": "-1400~c",
+			"died": "-1400~c",
 			"office": "Q37110"
 		},
 		{
@@ -1951,6 +2320,7 @@
 			"name": "Merkare",
 			"wiki": "Merkare",
 			"importance": 14,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1958,6 +2328,8 @@
 			"name": "Merkawre Sobekhotep",
 			"wiki": "Merkawre_Sobekhotep",
 			"importance": 21,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -1965,6 +2337,7 @@
 			"name": "Merkheperre",
 			"wiki": "Merkheperre",
 			"importance": 16,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1972,6 +2345,7 @@
 			"name": "Merneferre Ay",
 			"wiki": "Merneferre_Ay",
 			"importance": 29,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -1979,6 +2353,7 @@
 			"name": "Mersekhemre Ined",
 			"wiki": "Mersekhemre_Ined",
 			"importance": 13,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -1986,6 +2361,7 @@
 			"name": "Mershepsesre Ini II",
 			"wiki": "Mershepsesre_Ini_II",
 			"importance": 14,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -1999,6 +2375,7 @@
 			"name": "Meryhathor",
 			"wiki": "Meryhathor",
 			"importance": 11,
+			"died": "-2120~m",
 			"office": "Q37110"
 		},
 		{
@@ -2006,12 +2383,15 @@
 			"name": "Meryibre Khety",
 			"wiki": "Meryibre_Khety",
 			"importance": 23,
+			"born": "-2150~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q2779215",
 			"name": "Mesochris",
 			"importance": 5,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2019,6 +2399,8 @@
 			"name": "Muthis",
 			"wiki": "Muthis",
 			"importance": 9,
+			"born": "-500~c",
+			"died": "-392",
 			"office": "Q37110"
 		},
 		{
@@ -2026,6 +2408,8 @@
 			"name": "Narmer",
 			"wiki": "Narmer",
 			"importance": 68,
+			"born": "-3200~c",
+			"died": "-3049",
 			"office": "Q37110"
 		},
 		{
@@ -2033,12 +2417,15 @@
 			"name": "Nebdjefara",
 			"wiki": "Nebdjefare",
 			"importance": 10,
+			"died": "-1693~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q889335",
 			"name": "Nebfaure",
 			"importance": 6,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2046,6 +2433,8 @@
 			"name": "Nebiryraw I",
 			"wiki": "Nebiryraw_I",
 			"importance": 23,
+			"born": "-1700~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2053,12 +2442,15 @@
 			"name": "Nebka",
 			"wiki": "Nebka",
 			"importance": 17,
+			"born": "-2500~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1973501",
 			"name": "Nebkare",
 			"importance": 3,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2066,12 +2458,16 @@
 			"name": "Nebkaure Khety",
 			"wiki": "Nebkaure_Khety",
 			"importance": 23,
+			"born": "-2100~c",
+			"died": "-2100~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q879130",
 			"name": "Nebkaure Khety II",
 			"importance": 11,
+			"born": "-2140~c",
+			"died": "-2159",
 			"office": "Q37110"
 		},
 		{
@@ -2079,6 +2475,8 @@
 			"name": "Nebmaatre",
 			"wiki": "Nebmaatre",
 			"importance": 13,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2086,6 +2484,8 @@
 			"name": "Nebra",
 			"wiki": "Nebra_(pharaoh)",
 			"importance": 47,
+			"born": "-2900~c",
+			"died": "-2889",
 			"office": "Q37110"
 		},
 		{
@@ -2093,6 +2493,7 @@
 			"name": "Nebsenra",
 			"wiki": "Nebsenre",
 			"importance": 14,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -2106,6 +2507,8 @@
 			"name": "Nectanebo I",
 			"wiki": "Nectanebo_I",
 			"importance": 41,
+			"born": "-450~c",
+			"died": "-361",
 			"office": "Q37110"
 		},
 		{
@@ -2113,6 +2516,8 @@
 			"name": "Nectanebo II",
 			"wiki": "Nectanebo_II",
 			"importance": 45,
+			"born": "-400~c",
+			"died": "-342",
 			"office": "Q37110"
 		},
 		{
@@ -2120,12 +2525,15 @@
 			"name": "Nedjemibre",
 			"wiki": "Nedjemibre",
 			"importance": 21,
+			"born": "-1779",
+			"died": "-1735",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1052959",
 			"name": "Nefer",
 			"importance": 5,
+			"born": "-2550~c",
 			"office": "Q37110"
 		},
 		{
@@ -2133,12 +2541,16 @@
 			"name": "Neferhotep I",
 			"wiki": "Neferhotep_I",
 			"importance": 32,
+			"born": "-1800~c",
+			"died": "-1729",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q879200",
 			"name": "Neferhotep II.",
 			"importance": 15,
+			"born": "-1650~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2146,6 +2558,7 @@
 			"name": "Neferhotep III",
 			"wiki": "Neferhotep_III",
 			"importance": 20,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -2159,6 +2572,7 @@
 			"name": "Neferirkare II",
 			"wiki": "Neferirkare",
 			"importance": 28,
+			"born": "-2150~c",
 			"office": "Q37110"
 		},
 		{
@@ -2172,6 +2586,7 @@
 			"name": "Neferka",
 			"wiki": "Neferka",
 			"importance": 8,
+			"died": "-2200~m",
 			"office": "Q37110"
 		},
 		{
@@ -2179,6 +2594,8 @@
 			"name": "Neferkahor",
 			"wiki": "Neferkahor",
 			"importance": 26,
+			"born": "-2150~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2186,6 +2603,8 @@
 			"name": "Neferkamin",
 			"wiki": "Neferkamin",
 			"importance": 26,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2193,6 +2612,8 @@
 			"name": "Neferkamin Anu",
 			"wiki": "Neferkamin_Anu",
 			"importance": 28,
+			"born": "-2150~c",
+			"died": "-2160~c",
 			"office": "Q37110"
 		},
 		{
@@ -2200,18 +2621,23 @@
 			"name": "Neferkare",
 			"wiki": "Neferkare_(Tanis)",
 			"importance": 5,
+			"died": "-656",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q450558",
 			"name": "Neferkare",
 			"importance": 10,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q2750610",
 			"name": "Neferkare Cheti III.",
 			"importance": 11,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2219,6 +2645,7 @@
 			"name": "Neferkare II",
 			"wiki": "Neferkare_II",
 			"importance": 30,
+			"born": "-2150~c",
 			"office": "Q37110"
 		},
 		{
@@ -2226,6 +2653,7 @@
 			"name": "Neferkare IV",
 			"wiki": "Neferkare_VIII",
 			"importance": 12,
+			"born": "-2500~m",
 			"office": "Q37110"
 		},
 		{
@@ -2233,6 +2661,8 @@
 			"name": "Neferkare Khendu",
 			"wiki": "Neferkare_Khendu",
 			"importance": 27,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2240,6 +2670,8 @@
 			"name": "Neferkare Neby",
 			"wiki": "Neferkare_Neby",
 			"importance": 30,
+			"born": "-2300~c",
+			"died": "-2260~c",
 			"office": "Q37110"
 		},
 		{
@@ -2247,6 +2679,8 @@
 			"name": "Neferkare Pepiseneb",
 			"wiki": "Neferkare_Pepiseneb",
 			"importance": 29,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2254,6 +2688,8 @@
 			"name": "Neferkare Tereru",
 			"wiki": "Neferkare_Tereru",
 			"importance": 27,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2261,6 +2697,8 @@
 			"name": "Neferkare, ninth dynasty",
 			"wiki": "Neferkare_VII",
 			"importance": 26,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2268,6 +2706,7 @@
 			"name": "Neferkasokar",
 			"wiki": "Neferkasokar",
 			"importance": 27,
+			"died": "-2800~c",
 			"office": "Q37110"
 		},
 		{
@@ -2275,6 +2714,8 @@
 			"name": "Neferkauhor",
 			"wiki": "Neferkauhor",
 			"importance": 25,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2282,6 +2723,8 @@
 			"name": "Neferkaure II",
 			"wiki": "Neferkaure",
 			"importance": 26,
+			"born": "-2150~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2295,6 +2738,8 @@
 			"name": "Nefertiti",
 			"wiki": "Nefertiti",
 			"importance": 108,
+			"born": "-1369",
+			"died": "-1329",
 			"office": "Q37110"
 		},
 		{
@@ -2302,6 +2747,8 @@
 			"name": "Neferu II",
 			"wiki": "Neferu_II",
 			"importance": 21,
+			"born": "-2100~c",
+			"died": "-2012",
 			"office": "Q37110"
 		},
 		{
@@ -2309,6 +2756,8 @@
 			"name": "Neferu III",
 			"wiki": "Neferu_III",
 			"importance": 23,
+			"born": "-2000~c",
+			"died": "-2000~c",
 			"office": "Q37110"
 		},
 		{
@@ -2316,6 +2765,7 @@
 			"name": "Neheb",
 			"wiki": "Neheb",
 			"importance": 27,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -2323,6 +2773,8 @@
 			"name": "Neheb",
 			"wiki": "Ny-Hor",
 			"importance": 23,
+			"born": "-4000~m",
+			"died": "-4000~m",
 			"office": "Q37110"
 		},
 		{
@@ -2330,6 +2782,8 @@
 			"name": "Nehesy",
 			"wiki": "Nehesy",
 			"importance": 23,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2337,6 +2791,7 @@
 			"name": "Neithotep",
 			"wiki": "Neithhotep",
 			"importance": 36,
+			"died": "-3100~c",
 			"office": "Q37110"
 		},
 		{
@@ -2344,6 +2799,8 @@
 			"name": "Nekauba",
 			"wiki": "Nekauba",
 			"importance": 14,
+			"born": "-800~c",
+			"died": "-671",
 			"office": "Q37110"
 		},
 		{
@@ -2351,6 +2808,7 @@
 			"name": "Nepherites I",
 			"wiki": "Nepherites_I",
 			"importance": 33,
+			"died": "-392",
 			"office": "Q37110"
 		},
 		{
@@ -2358,6 +2816,8 @@
 			"name": "Nepherites II",
 			"wiki": "Nepherites_II",
 			"importance": 29,
+			"born": "-400~c",
+			"died": "-379",
 			"office": "Q37110"
 		},
 		{
@@ -2365,6 +2825,7 @@
 			"name": "Nerikare",
 			"wiki": "Nerikare",
 			"importance": 16,
+			"died": "-1796~m",
 			"office": "Q37110"
 		},
 		{
@@ -2372,6 +2833,7 @@
 			"name": "Netjerkare",
 			"wiki": "Netjerkare_Siptah",
 			"importance": 30,
+			"born": "-2215",
 			"office": "Q37110"
 		},
 		{
@@ -2385,6 +2847,7 @@
 			"name": "Ni-Neith",
 			"wiki": "Ni-Neith",
 			"importance": 13,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -2398,6 +2861,8 @@
 			"name": "Nikare",
 			"wiki": "Nikare",
 			"importance": 27,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2405,6 +2870,8 @@
 			"name": "Nikare II",
 			"wiki": "Nikare_II",
 			"importance": 12,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2412,6 +2879,8 @@
 			"name": "Nimlot of Hermopolis",
 			"wiki": "Nimlot_of_Hermopolis",
 			"importance": 8,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -2419,6 +2888,8 @@
 			"name": "Nitocris",
 			"wiki": "Nitocris",
 			"importance": 40,
+			"born": "-2250~c",
+			"died": "-2191",
 			"office": "Q37110"
 		},
 		{
@@ -2426,6 +2897,7 @@
 			"name": "Nubkheperre Intef",
 			"wiki": "Nubkheperre_Intef",
 			"importance": 28,
+			"born": "-1559",
 			"office": "Q37110"
 		},
 		{
@@ -2433,6 +2905,7 @@
 			"name": "Nubnefer",
 			"wiki": "Nubnefer",
 			"importance": 20,
+			"born": "-2500~m",
 			"office": "Q37110"
 		},
 		{
@@ -2440,6 +2913,7 @@
 			"name": "Nuya",
 			"wiki": "Nuya",
 			"importance": 10,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -2447,6 +2921,8 @@
 			"name": "Nynetjer",
 			"wiki": "Nynetjer",
 			"importance": 50,
+			"born": "-3000~d",
+			"died": "-2844",
 			"office": "Q37110"
 		},
 		{
@@ -2454,6 +2930,8 @@
 			"name": "Nyuserre Ini",
 			"wiki": "Nyuserre_Ini",
 			"importance": 40,
+			"born": "-2500~c",
+			"died": "-2429",
 			"office": "Q37110"
 		},
 		{
@@ -2461,6 +2939,8 @@
 			"name": "Osorkon I",
 			"wiki": "Osorkon_I",
 			"importance": 32,
+			"born": "-1000~c",
+			"died": "-888",
 			"office": "Q37110"
 		},
 		{
@@ -2468,6 +2948,8 @@
 			"name": "Osorkon II",
 			"wiki": "Osorkon_II",
 			"importance": 31,
+			"born": "-1000~c",
+			"died": "-849",
 			"office": "Q37110"
 		},
 		{
@@ -2475,6 +2957,8 @@
 			"name": "Osorkon III",
 			"wiki": "Osorkon_III",
 			"importance": 26,
+			"born": "-900~c",
+			"died": "-757",
 			"office": "Q37110"
 		},
 		{
@@ -2482,6 +2966,8 @@
 			"name": "Osorkon IV",
 			"wiki": "Osorkon_IV",
 			"importance": 25,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -2489,6 +2975,8 @@
 			"name": "Osorkon the Elder",
 			"wiki": "Osorkon_the_Elder",
 			"importance": 27,
+			"born": "-1100~c",
+			"died": "-985",
 			"office": "Q37110"
 		},
 		{
@@ -2502,6 +2990,8 @@
 			"name": "Pami",
 			"wiki": "Pami",
 			"importance": 25,
+			"born": "-900~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -2509,6 +2999,7 @@
 			"name": "Pe-Hor",
 			"wiki": "Elephant_(pharaoh)",
 			"importance": 24,
+			"died": "-3100~m",
 			"office": "Q37110"
 		},
 		{
@@ -2516,6 +3007,8 @@
 			"name": "Pedubast I",
 			"wiki": "Pedubast_I",
 			"importance": 28,
+			"born": "-900~c",
+			"died": "-792",
 			"office": "Q37110"
 		},
 		{
@@ -2523,6 +3016,8 @@
 			"name": "Peftjauawybast",
 			"wiki": "Peftjauawybast",
 			"importance": 11,
+			"born": "-800~c",
+			"died": "-719",
 			"office": "Q37110"
 		},
 		{
@@ -2536,6 +3031,7 @@
 			"name": "Penamun",
 			"wiki": "Penamun",
 			"importance": 5,
+			"died": "-600~m",
 			"office": "Q37110"
 		},
 		{
@@ -2549,6 +3045,7 @@
 			"name": "Pepi III",
 			"wiki": "Seneferankhre",
 			"importance": 15,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -2556,12 +3053,14 @@
 			"name": "Petubastis III",
 			"wiki": "Petubastis_III",
 			"importance": 17,
+			"born": "-600~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q23639338",
 			"name": "Petubastis III.",
 			"importance": 1,
+			"born": "-750~c",
 			"office": "Q37110"
 		},
 		{
@@ -2585,6 +3084,8 @@
 			"name": "Pinedjem I",
 			"wiki": "Pinedjem_I",
 			"importance": 26,
+			"born": "-1200~c",
+			"died": "-1030",
 			"office": "Q37110"
 		},
 		{
@@ -2592,6 +3093,8 @@
 			"name": "Piye",
 			"wiki": "Piye",
 			"importance": 47,
+			"born": "-800~c",
+			"died": "-715",
 			"office": "Q37110"
 		},
 		{
@@ -2599,6 +3102,8 @@
 			"name": "Pothinus",
 			"wiki": "Pothinus",
 			"importance": 23,
+			"born": "-1~c",
+			"died": "-47",
 			"office": "Q37110"
 		},
 		{
@@ -2606,6 +3111,8 @@
 			"name": "Psammetichus IV",
 			"wiki": "Psammetichus_IV",
 			"importance": 11,
+			"born": "-450~c",
+			"died": "-500~c",
 			"office": "Q37110"
 		},
 		{
@@ -2613,6 +3120,8 @@
 			"name": "Psammuthes",
 			"wiki": "Psammuthes",
 			"importance": 29,
+			"born": "-500~c",
+			"died": "-390",
 			"office": "Q37110"
 		},
 		{
@@ -2620,6 +3129,8 @@
 			"name": "Psusennes I",
 			"wiki": "Psusennes_I",
 			"importance": 38,
+			"born": "-1100~c",
+			"died": "-1000",
 			"office": "Q37110"
 		},
 		{
@@ -2627,6 +3138,8 @@
 			"name": "Psusennes II",
 			"wiki": "Psusennes_II",
 			"importance": 33,
+			"born": "-1100~c",
+			"died": "-944",
 			"office": "Q37110"
 		},
 		{
@@ -2634,6 +3147,8 @@
 			"name": "Ptolemy Eupator",
 			"wiki": "Ptolemy_Eupator",
 			"importance": 18,
+			"born": "-165-10-12",
+			"died": "-151",
 			"office": "Q37110"
 		},
 		{
@@ -2641,6 +3156,8 @@
 			"name": "Ptolemy II Philadelphus",
 			"wiki": "Ptolemy_II_Philadelphus",
 			"importance": 69,
+			"born": "-307",
+			"died": "-245-01-24",
 			"office": "Q37110"
 		},
 		{
@@ -2648,6 +3165,8 @@
 			"name": "Ptolemy III Euergetes",
 			"wiki": "Ptolemy_III_Euergetes",
 			"importance": 57,
+			"born": "-283",
+			"died": "-221-12-27",
 			"office": "Q37110"
 		},
 		{
@@ -2655,6 +3174,8 @@
 			"name": "Ptolemy IV Philopator",
 			"wiki": "Ptolemy_IV_Philopator",
 			"importance": 54,
+			"born": "-243-05",
+			"died": "-203-08",
 			"office": "Q37110"
 		},
 		{
@@ -2662,6 +3183,8 @@
 			"name": "Ptolemy IX Lathyros",
 			"wiki": "Ptolemy_IX_Soter",
 			"importance": 49,
+			"born": "-141-02-18",
+			"died": "-80-12",
 			"office": "Q37110"
 		},
 		{
@@ -2669,6 +3192,8 @@
 			"name": "Ptolemy V Epiphanes",
 			"wiki": "Ptolemy_V_Epiphanes",
 			"importance": 57,
+			"born": "-209-10-05",
+			"died": "-179-09",
 			"office": "Q37110"
 		},
 		{
@@ -2676,6 +3201,8 @@
 			"name": "Ptolemy VI",
 			"wiki": "Ptolemy_VI_Philometor",
 			"importance": 50,
+			"born": "-183",
+			"died": "-144-07",
 			"office": "Q37110"
 		},
 		{
@@ -2683,6 +3210,7 @@
 			"name": "Ptolemy VII Neos Philopator",
 			"wiki": "Ptolemy_VII_Neos_Philopator",
 			"importance": 43,
+			"born": "-161",
 			"office": "Q37110"
 		},
 		{
@@ -2690,6 +3218,8 @@
 			"name": "Ptolemy VIII Physcon",
 			"wiki": "Ptolemy_VIII_Physcon",
 			"importance": 47,
+			"born": "-181",
+			"died": "-115",
 			"office": "Q37110"
 		},
 		{
@@ -2697,6 +3227,8 @@
 			"name": "Ptolemy X Alexander I",
 			"wiki": "Ptolemy_X_Alexander_I",
 			"importance": 45,
+			"born": "-138",
+			"died": "-86",
 			"office": "Q37110"
 		},
 		{
@@ -2704,6 +3236,7 @@
 			"name": "Ptolemy XI Alexander II",
 			"wiki": "Ptolemy_XI_Alexander_II",
 			"importance": 46,
+			"died": "-99~c",
 			"office": "Q37110"
 		},
 		{
@@ -2711,6 +3244,8 @@
 			"name": "Ptolemy XII Auletes",
 			"wiki": "Ptolemy_XII_Auletes",
 			"importance": 51,
+			"born": "-116",
+			"died": "-50-02",
 			"office": "Q37110"
 		},
 		{
@@ -2718,6 +3253,8 @@
 			"name": "Ptolemy XIII Theos Philopator",
 			"wiki": "Ptolemy_XIII_Theos_Philopator",
 			"importance": 53,
+			"born": "-60",
+			"died": "-46-01-11",
 			"office": "Q37110"
 		},
 		{
@@ -2725,6 +3262,8 @@
 			"name": "Ptolemy XIV of Egypt",
 			"wiki": "Ptolemy_XIV_Philopator",
 			"importance": 46,
+			"born": "-58",
+			"died": "-43",
 			"office": "Q37110"
 		},
 		{
@@ -2743,12 +3282,16 @@
 			"wd": "Q1349820",
 			"name": "Q1349820",
 			"importance": 2,
+			"born": "-400~m",
+			"died": "-400~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1452894",
 			"name": "Q1452894",
 			"importance": 3,
+			"born": "-100~m",
+			"died": "-100~c",
 			"office": "Q37110"
 		},
 		{
@@ -2780,6 +3323,8 @@
 			"name": "Qa'a",
 			"wiki": "Qa'a",
 			"importance": 52,
+			"born": "-2949",
+			"died": "-2889",
 			"office": "Q37110"
 		},
 		{
@@ -2787,6 +3332,7 @@
 			"name": "Qahedjet",
 			"wiki": "Qahedjet",
 			"importance": 16,
+			"born": "-2650~c",
 			"office": "Q37110"
 		},
 		{
@@ -2794,6 +3340,7 @@
 			"name": "Qakare Ibi",
 			"wiki": "Qakare_Ibi",
 			"importance": 31,
+			"born": "-2150~c",
 			"office": "Q37110"
 		},
 		{
@@ -2801,6 +3348,8 @@
 			"name": "Qakare Ini",
 			"wiki": "Qakare_Ini",
 			"importance": 16,
+			"born": "-2000~c",
+			"died": "-1989",
 			"office": "Q37110"
 		},
 		{
@@ -2808,6 +3357,8 @@
 			"name": "Qareh",
 			"wiki": "Qareh_Khawoserre",
 			"importance": 16,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2820,6 +3371,7 @@
 			"name": "Rahotep",
 			"wiki": "Sekhemre_Wahkhau_Rahotep",
 			"importance": 27,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -2827,6 +3379,8 @@
 			"name": "Renseneb",
 			"wiki": "Renseneb",
 			"importance": 20,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -2834,6 +3388,8 @@
 			"name": "Rudamun",
 			"wiki": "Rudamun",
 			"importance": 26,
+			"born": "-800~c",
+			"died": "-753",
 			"office": "Q37110"
 		},
 		{
@@ -2847,6 +3403,8 @@
 			"name": "Sakir-Har",
 			"wiki": "Sakir-Har",
 			"importance": 23,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2854,6 +3412,8 @@
 			"name": "Salitis",
 			"wiki": "Salitis",
 			"importance": 25,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2861,6 +3421,8 @@
 			"name": "Sanakht",
 			"wiki": "Sanakht",
 			"importance": 38,
+			"born": "-2700~c",
+			"died": "-2667",
 			"office": "Q37110"
 		},
 		{
@@ -2868,18 +3430,22 @@
 			"name": "Sankhenre Sewadjtu",
 			"wiki": "Sankhenre_Sewadjtu",
 			"importance": 20,
+			"born": "-1650~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1722539",
 			"name": "Scharek",
 			"importance": 1,
+			"born": "-1700~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q2233284",
 			"name": "Schenes",
 			"importance": 1,
+			"born": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -2887,6 +3453,7 @@
 			"name": "Scorpion I",
 			"wiki": "Scorpion_I",
 			"importance": 41,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -2894,18 +3461,21 @@
 			"name": "Scorpion II",
 			"wiki": "Scorpion_II",
 			"importance": 51,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q9075296",
 			"name": "Se...kara",
 			"importance": 2,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q3953431",
 			"name": "Se...ra Kheti",
 			"importance": 4,
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -2919,6 +3489,7 @@
 			"name": "Seankhenre Mentuhotepi",
 			"wiki": "Seankhenre_Mentuhotepi",
 			"importance": 19,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -2932,6 +3503,8 @@
 			"name": "Seankhibtawy Seankhibra",
 			"wiki": "Seankhibtawy_Seankhibra",
 			"importance": 11,
+			"born": "-2000~c",
+			"died": "-2000~c",
 			"office": "Q37110"
 		},
 		{
@@ -2945,12 +3518,16 @@
 			"name": "Sebkay",
 			"wiki": "Sebkay",
 			"importance": 15,
+			"born": "-1001~m",
+			"died": "-1001~m",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q2263569",
 			"name": "Sechet",
 			"importance": 3,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2958,6 +3535,7 @@
 			"name": "Sedjefakare",
 			"wiki": "Sedjefakare_Kay_Amenemhat_VII",
 			"importance": 24,
+			"born": "-1750~c",
 			"office": "Q37110"
 		},
 		{
@@ -2965,6 +3543,8 @@
 			"name": "Sedjes",
 			"wiki": "Sedjes",
 			"importance": 10,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2972,6 +3552,8 @@
 			"name": "Segerseni",
 			"wiki": "Segerseni",
 			"importance": 17,
+			"born": "-2000~c",
+			"died": "-1989",
 			"office": "Q37110"
 		},
 		{
@@ -2979,6 +3561,8 @@
 			"name": "Sehebre",
 			"wiki": "Sehebre",
 			"importance": 13,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2986,6 +3570,7 @@
 			"name": "Seheqenre Sankhptahi",
 			"wiki": "Seheqenre_Sankhptahi",
 			"importance": 15,
+			"died": "-1649~m",
 			"office": "Q37110"
 		},
 		{
@@ -2993,6 +3578,8 @@
 			"name": "Sehetepibenre Pedubast",
 			"wiki": "Pedubast_II",
 			"importance": 14,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3000,6 +3587,8 @@
 			"name": "Sehetepibre",
 			"wiki": "Sehetepibre",
 			"importance": 18,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3007,6 +3596,8 @@
 			"name": "Sehetepkare Intef",
 			"wiki": "Sehetepkare_Intef",
 			"importance": 23,
+			"born": "-1800~c",
+			"died": "-1760~c",
 			"office": "Q37110"
 		},
 		{
@@ -3020,12 +3611,15 @@
 			"name": "Sekhemib-Perenmaat",
 			"wiki": "Sekhemib-Perenmaat",
 			"importance": 31,
+			"born": "-2800~c",
+			"died": "-2760~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q886037",
 			"name": "Sekhemkare",
 			"importance": 5,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -3033,6 +3627,8 @@
 			"name": "Sekhemkare",
 			"wiki": "Sekhemkare",
 			"importance": 27,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3040,6 +3636,8 @@
 			"name": "Sekhemkhet",
 			"wiki": "Sekhemkhet",
 			"importance": 43,
+			"born": "-2800~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3047,6 +3645,7 @@
 			"name": "Sekhemrê Khoutaoui",
 			"wiki": "Pantjeny",
 			"importance": 17,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -3061,6 +3660,7 @@
 			"name": "Sekhemre Khutawy Sobekhotep",
 			"wiki": "Sekhemre_Khutawy_Sobekhotep",
 			"importance": 29,
+			"born": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3073,6 +3673,7 @@
 			"name": "Sekhemre Shedwast",
 			"wiki": "Sekhemre_Shedwaset",
 			"importance": 17,
+			"died": "-1550~m",
 			"office": "Q37110"
 		},
 		{
@@ -3080,6 +3681,8 @@
 			"name": "Sekhemre-Heruhirmaat Intef",
 			"wiki": "Sekhemre-Heruhirmaat_Intef",
 			"importance": 25,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3087,6 +3690,8 @@
 			"name": "Sekhemre-Wepmaat Intef",
 			"wiki": "Sekhemre-Wepmaat_Intef",
 			"importance": 25,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3094,12 +3699,15 @@
 			"name": "Sekhemrekhutawy Khabaw",
 			"wiki": "Sekhemrekhutawy_Khabaw",
 			"importance": 20,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q1054629",
 			"name": "Sekhenrê",
 			"importance": 4,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -3107,6 +3715,7 @@
 			"name": "Sekheperenre",
 			"wiki": "Sekheperenre",
 			"importance": 15,
+			"died": "-1649~m",
 			"office": "Q37110"
 		},
 		{
@@ -3114,6 +3723,8 @@
 			"name": "Sekhmakh",
 			"wiki": "Sekhmakh",
 			"importance": 6,
+			"born": "-400~m",
+			"died": "-400~c",
 			"office": "Q37110"
 		},
 		{
@@ -3127,6 +3738,8 @@
 			"name": "Semenkare",
 			"wiki": "Semenkare_Nebnuni",
 			"importance": 22,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3134,6 +3747,8 @@
 			"name": "Semenre",
 			"wiki": "Semenre",
 			"importance": 20,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3141,6 +3756,8 @@
 			"name": "Semerkhet",
 			"wiki": "Semerkhet",
 			"importance": 46,
+			"born": "-3000~c",
+			"died": "-2909",
 			"office": "Q37110"
 		},
 		{
@@ -3148,6 +3765,7 @@
 			"name": "Semqen",
 			"wiki": "Semqen",
 			"importance": 16,
+			"born": "-1600~m",
 			"office": "Q37110"
 		},
 		{
@@ -3155,6 +3773,8 @@
 			"name": "Senakhtenre Ahmose",
 			"wiki": "Senakhtenre_Ahmose",
 			"importance": 33,
+			"born": "-1603",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3162,6 +3782,8 @@
 			"name": "Seneb Kay",
 			"wiki": "Senebkay",
 			"importance": 25,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3169,6 +3791,8 @@
 			"name": "Senedj",
 			"wiki": "Senedj",
 			"importance": 42,
+			"born": "-2800~c",
+			"died": "-2800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3182,6 +3806,8 @@
 			"name": "Senenmut",
 			"wiki": "Senenmut",
 			"importance": 32,
+			"born": "-1600~c",
+			"died": "-1462",
 			"office": "Q37110"
 		},
 		{
@@ -3189,6 +3815,8 @@
 			"name": "Senusret IV",
 			"wiki": "Senusret_IV",
 			"importance": 22,
+			"born": "-2000~m",
+			"died": "-2000~m",
 			"office": "Q37110"
 		},
 		{
@@ -3196,6 +3824,8 @@
 			"name": "Seqenenre Tao",
 			"wiki": "Seqenenre_Tao",
 			"importance": 39,
+			"born": "-1590~d",
+			"died": "-1553",
 			"office": "Q37110"
 		},
 		{
@@ -3203,6 +3833,8 @@
 			"name": "Seth Meribre",
 			"wiki": "Seth_Meribre",
 			"importance": 20,
+			"born": "-1750~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3210,6 +3842,8 @@
 			"name": "Seth-Peribsen",
 			"wiki": "Seth-Peribsen",
 			"importance": 45,
+			"born": "-2774",
+			"died": "-2649",
 			"office": "Q37110"
 		},
 		{
@@ -3229,6 +3863,8 @@
 			"name": "Setut",
 			"wiki": "Setut",
 			"importance": 24,
+			"born": "-2150~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -3236,6 +3872,7 @@
 			"name": "Sewadjkare",
 			"wiki": "Sewadjkare",
 			"importance": 20,
+			"born": "-1750~c",
 			"office": "Q37110"
 		},
 		{
@@ -3243,6 +3880,8 @@
 			"name": "Sewadjkare Hori",
 			"wiki": "Sewadjkare_Hori",
 			"importance": 21,
+			"born": "-1686",
+			"died": "-1646~c",
 			"office": "Q37110"
 		},
 		{
@@ -3250,6 +3889,7 @@
 			"name": "Sewadjkare III",
 			"wiki": "Sewadjkare_III",
 			"importance": 11,
+			"died": "-17000~m",
 			"office": "Q37110"
 		},
 		{
@@ -3257,6 +3897,7 @@
 			"name": "Sewahenre Senebmiu",
 			"wiki": "Sewahenre_Senebmiu",
 			"importance": 17,
+			"born": "-1650~c",
 			"office": "Q37110"
 		},
 		{
@@ -3264,6 +3905,8 @@
 			"name": "Shabaka",
 			"wiki": "Shabaka",
 			"importance": 33,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3271,6 +3914,7 @@
 			"name": "Sharek",
 			"wiki": "Sharek",
 			"importance": 7,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -3278,12 +3922,15 @@
 			"name": "Shebitku",
 			"wiki": "Shebitku",
 			"importance": 30,
+			"born": "-800~c",
+			"died": "-700~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q3959306",
 			"name": "Shed...",
 			"importance": 4,
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -3297,6 +3944,7 @@
 			"name": "Sheneh",
 			"wiki": "Sheneh_(pharaoh)",
 			"importance": 11,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -3304,6 +3952,7 @@
 			"name": "Shenshek",
 			"wiki": "Shenshek",
 			"importance": 9,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -3311,6 +3960,8 @@
 			"name": "Shepseskaf",
 			"wiki": "Shepseskaf",
 			"importance": 44,
+			"born": "-2600~c",
+			"died": "-2498",
 			"office": "Q37110"
 		},
 		{
@@ -3324,12 +3975,16 @@
 			"name": "Sheshi",
 			"wiki": "Sheshi",
 			"importance": 25,
+			"born": "-1700~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q880139",
 			"name": "Sheshi",
 			"importance": 4,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3337,6 +3992,8 @@
 			"name": "Sheshonk II",
 			"wiki": "Shoshenq_II",
 			"importance": 31,
+			"born": "-900~c",
+			"died": "-888",
 			"office": "Q37110"
 		},
 		{
@@ -3344,6 +4001,8 @@
 			"name": "Sheshonk IV",
 			"wiki": "Shoshenq_IV",
 			"importance": 22,
+			"born": "-900~c",
+			"died": "-784",
 			"office": "Q37110"
 		},
 		{
@@ -3358,6 +4017,8 @@
 			"name": "Shoshenq I",
 			"wiki": "Shoshenq_I",
 			"importance": 46,
+			"born": "-1000~c",
+			"died": "-923",
 			"office": "Q37110"
 		},
 		{
@@ -3365,6 +4026,8 @@
 			"name": "Shoshenq III",
 			"wiki": "Shoshenq_III",
 			"importance": 27,
+			"born": "-900~c",
+			"died": "-797",
 			"office": "Q37110"
 		},
 		{
@@ -3372,6 +4035,8 @@
 			"name": "Shoshenq V",
 			"wiki": "Shoshenq_V",
 			"importance": 24,
+			"born": "-850~c",
+			"died": "-730~d",
 			"office": "Q37110"
 		},
 		{
@@ -3379,6 +4044,7 @@
 			"name": "Shoshenq VI",
 			"wiki": "Shoshenq_VI",
 			"importance": 21,
+			"died": "-786",
 			"office": "Q37110"
 		},
 		{
@@ -3386,6 +4052,8 @@
 			"name": "Siamun",
 			"wiki": "Siamun",
 			"importance": 30,
+			"born": "-1050~c",
+			"died": "-958",
 			"office": "Q37110"
 		},
 		{
@@ -3393,6 +4061,8 @@
 			"name": "Sihathor",
 			"wiki": "Sihathor",
 			"importance": 18,
+			"born": "-1800~c",
+			"died": "-1789",
 			"office": "Q37110"
 		},
 		{
@@ -3400,6 +4070,8 @@
 			"name": "Smendes",
 			"wiki": "Smendes",
 			"importance": 40,
+			"born": "-1200~c",
+			"died": "-1051",
 			"office": "Q37110"
 		},
 		{
@@ -3407,6 +4079,7 @@
 			"name": "Snaaib",
 			"wiki": "Snaaib",
 			"importance": 16,
+			"born": "-1500~m",
 			"office": "Q37110"
 		},
 		{
@@ -3414,6 +4087,7 @@
 			"name": "Sneferka",
 			"wiki": "Sneferka",
 			"importance": 26,
+			"born": "-2800~m",
 			"office": "Q37110"
 		},
 		{
@@ -3427,6 +4101,8 @@
 			"name": "Sneferu",
 			"wiki": "Sneferu",
 			"importance": 60,
+			"born": "-2700~c",
+			"died": "-2608",
 			"office": "Q37110"
 		},
 		{
@@ -3440,6 +4116,8 @@
 			"name": "Sobekemsaf I",
 			"wiki": "Sobekemsaf_I",
 			"importance": 26,
+			"born": "-1650~c",
+			"died": "-1602",
 			"office": "Q37110"
 		},
 		{
@@ -3447,6 +4125,8 @@
 			"name": "Sobekemsaf II",
 			"wiki": "Sobekemsaf_II",
 			"importance": 25,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3454,6 +4134,8 @@
 			"name": "Sobekhotep I",
 			"wiki": "Khaankhre_Sobekhotep",
 			"importance": 26,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3461,6 +4143,8 @@
 			"name": "Sobekhotep III",
 			"wiki": "Sobekhotep_III",
 			"importance": 30,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3468,6 +4152,8 @@
 			"name": "Sobekhotep IV",
 			"wiki": "Sobekhotep_IV",
 			"importance": 30,
+			"born": "-1700~m",
+			"died": "-1719",
 			"office": "Q37110"
 		},
 		{
@@ -3475,6 +4161,8 @@
 			"name": "Sobekhotep V",
 			"wiki": "Merhotepre_Sobekhotep",
 			"importance": 25,
+			"born": "-1700~m",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3482,6 +4170,8 @@
 			"name": "Sobekhotep VI",
 			"wiki": "Khahotepre_Sobekhotep_VI",
 			"importance": 23,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3489,6 +4179,8 @@
 			"name": "Sobekhotep VIII",
 			"wiki": "Sobekhotep_VIII",
 			"importance": 23,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -3496,6 +4188,8 @@
 			"name": "Sobekneferu",
 			"wiki": "Sobekneferu",
 			"importance": 48,
+			"born": "-1900~c",
+			"died": "-1792",
 			"office": "Q37110"
 		},
 		{
@@ -3503,6 +4197,8 @@
 			"name": "Sogdianus",
 			"wiki": "Sogdianus",
 			"importance": 45,
+			"born": "-500~c",
+			"died": "-422",
 			"office": "Q37110"
 		},
 		{
@@ -3522,6 +4218,8 @@
 			"name": "Taharqa",
 			"wiki": "Taharqa",
 			"importance": 42,
+			"born": "-720~c",
+			"died": "-663",
 			"office": "Q37110"
 		},
 		{
@@ -3529,6 +4227,8 @@
 			"name": "Takelot I",
 			"wiki": "Takelot_I",
 			"importance": 30,
+			"born": "-1000~c",
+			"died": "-873",
 			"office": "Q37110"
 		},
 		{
@@ -3536,6 +4236,8 @@
 			"name": "Takelot II",
 			"wiki": "Takelot_II",
 			"importance": 31,
+			"born": "-900~c",
+			"died": "-824",
 			"office": "Q37110"
 		},
 		{
@@ -3543,6 +4245,8 @@
 			"name": "Takelot III",
 			"wiki": "Takelot_III",
 			"importance": 25,
+			"born": "-800~m",
+			"died": "-758",
 			"office": "Q37110"
 		},
 		{
@@ -3550,6 +4254,8 @@
 			"name": "Tanutamani",
 			"wiki": "Tantamani",
 			"importance": 40,
+			"born": "-800~c",
+			"died": "-652",
 			"office": "Q37110"
 		},
 		{
@@ -3557,6 +4263,8 @@
 			"name": "Tefnakht II",
 			"wiki": "Tefnakht_II",
 			"importance": 12,
+			"born": "-800~c",
+			"died": "-687",
 			"office": "Q37110"
 		},
 		{
@@ -3564,12 +4272,16 @@
 			"name": "Tefnakhte",
 			"wiki": "Tefnakht",
 			"importance": 31,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q37110"
 		},
 		{
 			"wd": "Q153154",
 			"name": "Teti I.",
 			"importance": 8,
+			"born": "-3000~c",
+			"died": "-3000~c",
 			"office": "Q37110"
 		},
 		{
@@ -3577,6 +4289,8 @@
 			"name": "Tetisheri",
 			"wiki": "Tetisheri",
 			"importance": 35,
+			"born": "-1600~c",
+			"died": "-1540~d",
 			"office": "Q37110"
 		},
 		{
@@ -3584,6 +4298,8 @@
 			"name": "Thamphthis",
 			"wiki": "Thamphthis",
 			"importance": 31,
+			"born": "-2600~c",
+			"died": "-2560~c",
 			"office": "Q37110"
 		},
 		{
@@ -3591,6 +4307,7 @@
 			"name": "Thesh",
 			"wiki": "Thesh",
 			"importance": 36,
+			"born": "-3200~c",
 			"office": "Q37110"
 		},
 		{
@@ -3598,6 +4315,7 @@
 			"name": "Tiu",
 			"wiki": "Tiu_(pharaoh)",
 			"importance": 36,
+			"born": "-4000~m",
 			"office": "Q37110"
 		},
 		{
@@ -3605,6 +4323,8 @@
 			"name": "Tiye",
 			"wiki": "Tiye",
 			"importance": 49,
+			"born": "-1397",
+			"died": "-1337",
 			"office": "Q37110"
 		},
 		{
@@ -3612,6 +4332,7 @@
 			"name": "Tutkheperre Shoshenq",
 			"wiki": "Tutkheperre_Shoshenq",
 			"importance": 6,
+			"died": "-716~m",
 			"office": "Q37110"
 		},
 		{
@@ -3619,6 +4340,8 @@
 			"name": "Userkare",
 			"wiki": "Userkare",
 			"importance": 37,
+			"born": "-2500~c",
+			"died": "-2329",
 			"office": "Q37110"
 		},
 		{
@@ -3631,6 +4354,8 @@
 			"wd": "Q2538806",
 			"name": "Wadjed",
 			"importance": 2,
+			"born": "-1600~c",
+			"died": "-1600~c",
 			"office": "Q37110"
 		},
 		{
@@ -3638,6 +4363,7 @@
 			"name": "Wadjenes",
 			"wiki": "Wadjenes",
 			"importance": 10,
+			"born": "-2750~c",
 			"office": "Q37110"
 		},
 		{
@@ -3645,6 +4371,7 @@
 			"name": "Wadjkare",
 			"wiki": "Wadjkare",
 			"importance": 17,
+			"born": "-2300~m",
 			"office": "Q37110"
 		},
 		{
@@ -3652,6 +4379,8 @@
 			"name": "Wahibre Ibiau",
 			"wiki": "Wahibre_Ibiau",
 			"importance": 24,
+			"born": "-1700~m",
+			"died": "-1789",
 			"office": "Q37110"
 		},
 		{
@@ -3659,6 +4388,8 @@
 			"name": "Wahkare Khety I",
 			"wiki": "Wahkare_Khety",
 			"importance": 24,
+			"born": "-2200~c",
+			"died": "-2200~c",
 			"office": "Q37110"
 		},
 		{
@@ -3666,6 +4397,7 @@
 			"name": "Wazad",
 			"wiki": "Wazad",
 			"importance": 11,
+			"died": "-1700~m",
 			"office": "Q37110"
 		},
 		{
@@ -3673,6 +4405,7 @@
 			"name": "Wazner",
 			"wiki": "Wazner",
 			"importance": 34,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -3687,6 +4420,8 @@
 			"name": "Wegaf",
 			"wiki": "Wegaf",
 			"importance": 33,
+			"born": "-1800~c",
+			"died": "-1800~c",
 			"office": "Q37110"
 		},
 		{
@@ -3694,6 +4429,7 @@
 			"name": "Weneg",
 			"wiki": "Weneg_(pharaoh)",
 			"importance": 41,
+			"born": "-2750~c",
 			"office": "Q37110"
 		},
 		{
@@ -3701,6 +4437,7 @@
 			"name": "Wepwawetemsaf",
 			"wiki": "Wepwawetemsaf",
 			"importance": 16,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -3732,6 +4469,8 @@
 			"name": "Xerxes I",
 			"wiki": "Xerxes_I",
 			"importance": 94,
+			"born": "-518",
+			"died": "-464-08",
 			"office": "Q37110"
 		},
 		{
@@ -3739,6 +4478,8 @@
 			"name": "Xerxes II",
 			"wiki": "Xerxes_II",
 			"importance": 49,
+			"born": "-500~c",
+			"died": "-422-01",
 			"office": "Q37110"
 		},
 		{
@@ -3746,6 +4487,8 @@
 			"name": "Yaammu Nubwoserre",
 			"wiki": "Ya'ammu_Nubwoserre",
 			"importance": 14,
+			"born": "-1600~c",
+			"died": "-1560~c",
 			"office": "Q37110"
 		},
 		{
@@ -3753,6 +4496,7 @@
 			"name": "Yakareb",
 			"wiki": "Yakareb",
 			"importance": 9,
+			"died": "-1650~m",
 			"office": "Q37110"
 		},
 		{
@@ -3760,6 +4504,8 @@
 			"name": "Yakbim Sekhaenre",
 			"wiki": "Yakbim_Sekhaenre",
 			"importance": 17,
+			"born": "-1600~c",
+			"died": "-1560~c",
 			"office": "Q37110"
 		},
 		{
@@ -3767,6 +4513,8 @@
 			"name": "Yaqub-Har",
 			"wiki": "Yaqub-Har",
 			"importance": 23,
+			"born": "-1700~c",
+			"died": "-1660~c",
 			"office": "Q37110"
 		},
 		{
@@ -3774,6 +4522,8 @@
 			"name": "Yuya",
 			"wiki": "Yuya",
 			"importance": 27,
+			"born": "-1500~c",
+			"died": "-1400~c",
 			"office": "Q37110"
 		},
 		{

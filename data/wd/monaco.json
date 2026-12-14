@@ -37,6 +37,8 @@
 			"name": "Lucien, Lord of Monaco",
 			"wiki": "Lucien,_Lord_of_Monaco",
 			"importance": 16,
+			"born": "1481",
+			"died": "1523-08-22",
 			"office": "Q2457774",
 			"from": "1505-10-21",
 			"to": "1523-09-01"
@@ -46,6 +48,8 @@
 			"name": "Charles III, Prince of Monaco",
 			"wiki": "Charles_III_of_Monaco",
 			"importance": 30,
+			"born": "1818-12-08",
+			"died": "1889-09-10",
 			"office": "Q2457774",
 			"from": "1856-06-20",
 			"to": "1889-09-10"
@@ -55,6 +59,8 @@
 			"name": "Albert I, Prince of Monaco",
 			"wiki": "Albert_I_of_Monaco",
 			"importance": 42,
+			"born": "1848-11-13",
+			"died": "1922-06-26",
 			"office": "Q2457774",
 			"from": "1889-09-10",
 			"to": "1922-06-26"
@@ -64,6 +70,8 @@
 			"name": "Louis II, Prince of Monaco",
 			"wiki": "Louis_II_of_Monaco",
 			"importance": 37,
+			"born": "1870-07-12",
+			"died": "1949-05-09",
 			"office": "Q2457774",
 			"from": "1922-06-26",
 			"to": "1949-05-09"
@@ -73,6 +81,8 @@
 			"name": "Rainier III, Prince of Monaco",
 			"wiki": "Rainier_III_of_Monaco",
 			"importance": 62,
+			"born": "1923-05-31",
+			"died": "2005-04-06",
 			"office": "Q2457774",
 			"from": "1949-05-09",
 			"to": "2005-04-06"
@@ -82,6 +92,7 @@
 			"name": "Albert II, Prince of Monaco",
 			"wiki": "Albert_II_of_Monaco",
 			"importance": 90,
+			"born": "1958-03-14",
 			"office": "Q2457774",
 			"from": "2005-04-06"
 		},
@@ -90,12 +101,15 @@
 			"name": "Ambroise, Lord of Monaco",
 			"wiki": "Ambroise,_Lord_of_Monaco",
 			"importance": 7,
+			"born": "1350~c",
+			"died": "1433",
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q20028204",
 			"name": "Antoni Grimaldi",
 			"importance": 1,
+			"born": "1300~c",
 			"office": "Q2457774"
 		},
 		{
@@ -103,6 +117,8 @@
 			"name": "Antonie, Lord of Monaco",
 			"wiki": "Anthony_II_of_Monaco",
 			"importance": 7,
+			"born": "1350~c",
+			"died": "1427",
 			"office": "Q2457774"
 		},
 		{
@@ -110,6 +126,8 @@
 			"name": "Antonio I, Prince of Monaco",
 			"wiki": "Antonio_I_of_Monaco",
 			"importance": 23,
+			"born": "1661-01-25",
+			"died": "1731-02-20",
 			"office": "Q2457774"
 		},
 		{
@@ -117,6 +135,8 @@
 			"name": "Charles II, Lord of Monaco",
 			"wiki": "Charles_II_of_Monaco",
 			"importance": 17,
+			"born": "1555-02-05",
+			"died": "1589-05-17",
 			"office": "Q2457774"
 		},
 		{
@@ -124,6 +144,8 @@
 			"name": "Chevalier de Grimaldi",
 			"wiki": "Chevalier_de_Grimaldi",
 			"importance": 12,
+			"born": "1697-10-02",
+			"died": "1784-11-28",
 			"office": "Q2457774"
 		},
 		{
@@ -131,6 +153,8 @@
 			"name": "Claudine, Lady of Monaco",
 			"wiki": "Claudine_of_Monaco",
 			"importance": 18,
+			"born": "1451",
+			"died": "1515-11-29",
 			"office": "Q2457774"
 		},
 		{
@@ -138,6 +162,8 @@
 			"name": "Ercole, Marquis of Baux",
 			"wiki": "Ercole,_Marquis_of_Baux",
 			"importance": 11,
+			"born": "1623-12-16",
+			"died": "1651-08-02",
 			"office": "Q2457774"
 		},
 		{
@@ -145,6 +171,8 @@
 			"name": "Florestan, Prince of Monaco",
 			"wiki": "Florestan,_Prince_of_Monaco",
 			"importance": 26,
+			"born": "1785-10-10",
+			"died": "1856-06-20",
 			"office": "Q2457774"
 		},
 		{
@@ -152,12 +180,16 @@
 			"name": "François Grimaldi",
 			"wiki": "François_Grimaldi",
 			"importance": 30,
+			"born": "1201~c",
+			"died": "1309",
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q24953725",
 			"name": "Fryderyk Landi",
 			"importance": 1,
+			"born": "1550~c",
+			"died": "1633",
 			"office": "Q2457774"
 		},
 		{
@@ -171,6 +203,7 @@
 			"name": "Gabriel, Lord of Monaco",
 			"wiki": "Gabriel,_Lord_of_Monaco",
 			"importance": 6,
+			"died": "1358",
 			"office": "Q2457774"
 		},
 		{
@@ -178,6 +211,8 @@
 			"name": "Hercule, Lord of Monaco",
 			"wiki": "Ercole,_Lord_of_Monaco",
 			"importance": 18,
+			"born": "1562-10-04",
+			"died": "1604-11-21",
 			"office": "Q2457774"
 		},
 		{
@@ -185,6 +220,8 @@
 			"name": "Honoré I, Lord of Monaco",
 			"wiki": "Honoré_I_of_Monaco",
 			"importance": 17,
+			"born": "1522-12-26",
+			"died": "1581-10-17",
 			"office": "Q2457774"
 		},
 		{
@@ -192,6 +229,8 @@
 			"name": "Honoré II, Prince of Monaco",
 			"wiki": "Honoré_II_of_Monaco",
 			"importance": 20,
+			"born": "1597-12-24",
+			"died": "1662-01-10",
 			"office": "Q2457774"
 		},
 		{
@@ -199,6 +238,8 @@
 			"name": "Honoré III, Prince of Monaco",
 			"wiki": "Honoré_III_of_Monaco",
 			"importance": 26,
+			"born": "1720-11-10",
+			"died": "1795-03-21",
 			"office": "Q2457774"
 		},
 		{
@@ -206,6 +247,8 @@
 			"name": "Honoré V, Prince of Monaco",
 			"wiki": "Honoré_V_of_Monaco",
 			"importance": 23,
+			"born": "1778-05-14",
+			"died": "1841-10-02",
 			"office": "Q2457774"
 		},
 		{
@@ -213,6 +256,8 @@
 			"name": "Jacques, Prince of Monaco",
 			"wiki": "Jacques_I_of_Monaco",
 			"importance": 24,
+			"born": "1689-11-21",
+			"died": "1751-04-23",
 			"office": "Q2457774"
 		},
 		{
@@ -226,6 +271,8 @@
 			"name": "Jean I, Lord of Monaco",
 			"wiki": "Jean_I_of_Monaco",
 			"importance": 14,
+			"born": "1382",
+			"died": "1454-05-08",
 			"office": "Q2457774"
 		},
 		{
@@ -233,6 +280,8 @@
 			"name": "Jean II, Lord of Monaco",
 			"wiki": "Jean_II_of_Monaco",
 			"importance": 14,
+			"born": "1468",
+			"died": "1505-10-11",
 			"office": "Q2457774"
 		},
 		{
@@ -240,6 +289,8 @@
 			"name": "Lamberto, Lord of Monaco",
 			"wiki": "Lamberto,_Lord_of_Monaco",
 			"importance": 16,
+			"born": "1420",
+			"died": "1494-03",
 			"office": "Q2457774"
 		},
 		{
@@ -247,6 +298,8 @@
 			"name": "Louis I, Prince of Monaco",
 			"wiki": "Louis_I_of_Monaco",
 			"importance": 20,
+			"born": "1642-07-25",
+			"died": "1701-01-03",
 			"office": "Q2457774"
 		},
 		{
@@ -254,6 +307,8 @@
 			"name": "Louis, Lord of Monaco",
 			"wiki": "Louis,_Lord_of_Monaco",
 			"importance": 7,
+			"born": "1400~c",
+			"died": "1402",
 			"office": "Q2457774"
 		},
 		{
@@ -261,12 +316,16 @@
 			"name": "Louise Hippolyte I, Princess of Monaco",
 			"wiki": "Louise_Hippolyte,_Princess_of_Monaco",
 			"importance": 26,
+			"born": "1697-11-10",
+			"died": "1731-12-29",
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q19947080",
 			"name": "Ludwik Grimaldi",
 			"importance": 1,
+			"born": "1350~c",
+			"died": "1402-11-05",
 			"office": "Q2457774"
 		},
 		{
@@ -274,6 +333,8 @@
 			"name": "Pomellina Fregoso",
 			"wiki": "Pomellina_Fregoso",
 			"importance": 11,
+			"born": "1387",
+			"died": "1468",
 			"office": "Q2457774"
 		},
 		{
@@ -281,6 +342,8 @@
 			"name": "Prince Charles Maurice, Count of Valentinois",
 			"wiki": "Charles-Maurice_of_Monaco,_Count_of_Valentinois",
 			"importance": 7,
+			"born": "1727",
+			"died": "1790",
 			"office": "Q2457774"
 		},
 		{
@@ -288,6 +351,8 @@
 			"name": "Prince Joseph of Monaco",
 			"wiki": "Prince_Joseph_of_Monaco",
 			"importance": 12,
+			"born": "1767-09-10",
+			"died": "1816-06-28",
 			"office": "Q2457774"
 		},
 		{
@@ -295,6 +360,8 @@
 			"name": "Princess Antoinette, Baroness of Massy",
 			"wiki": "Princess_Antoinette,_Baroness_of_Massy",
 			"importance": 22,
+			"born": "1920-12-28",
+			"died": "2011-03-18",
 			"office": "Q2457774"
 		},
 		{
@@ -308,6 +375,8 @@
 			"name": "Rainier I of Monaco, Lord of Cagnes",
 			"wiki": "Rainier_I_of_Monaco,_Lord_of_Cagnes",
 			"importance": 23,
+			"born": "1267",
+			"died": "1314",
 			"office": "Q2457774"
 		},
 		{
@@ -315,12 +384,15 @@
 			"name": "Rainier II, Lord of Monaco",
 			"wiki": "Rainier_II_of_Monaco",
 			"importance": 18,
+			"born": "1325",
+			"died": "1407-06",
 			"office": "Q2457774"
 		},
 		{
 			"wd": "Q24953728",
 			"name": "Stefan Grimaldi",
 			"importance": 1,
+			"died": "1561",
 			"office": "Q2457774"
 		}
 	]

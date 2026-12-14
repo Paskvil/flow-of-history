@@ -67,6 +67,8 @@
 			"name": "Walter de Lacy, Lord of Meath",
 			"wiki": "Walter_de_Lacy,_Lord_of_Meath",
 			"importance": 4,
+			"born": "1172",
+			"died": "1241",
 			"office": "Q1752225",
 			"from": "1192",
 			"to": "1195"
@@ -76,6 +78,8 @@
 			"name": "William Marshal, 2nd Earl of Pembroke",
 			"wiki": "William_Marshal,_2nd_Earl_of_Pembroke",
 			"importance": 12,
+			"born": "1190",
+			"died": "1231-04-06",
 			"office": "Q1752225",
 			"from": "1224",
 			"to": "1226"
@@ -85,6 +89,7 @@
 			"name": "Thomas FitzGerald, 2nd Baron Desmond",
 			"wiki": "Thomas_FitzGerald,_2nd_Baron_Desmond",
 			"importance": 3,
+			"died": "1296",
 			"office": "Q1752225",
 			"from": "1295"
 		},
@@ -93,6 +98,8 @@
 			"name": "Maurice FitzGerald, 1st Earl of Desmond",
 			"wiki": "Maurice_FitzGerald,_1st_Earl_of_Desmond",
 			"importance": 4,
+			"born": "1293",
+			"died": "1356-01-25",
 			"office": "Q1752225",
 			"from": "1355",
 			"to": "1356"
@@ -102,6 +109,8 @@
 			"name": "James Butler, 2nd Earl of Ormond",
 			"wiki": "James_Butler,_2nd_Earl_of_Ormond",
 			"importance": 4,
+			"born": "1331-10-12",
+			"died": "1382-10-26",
 			"office": "Q1752225",
 			"from": "1359",
 			"to": "1360"
@@ -111,6 +120,8 @@
 			"name": "Lionel of Antwerp, 1st Duke of Clarence",
 			"wiki": "Lionel_of_Antwerp,_Duke_of_Clarence",
 			"importance": 33,
+			"born": "1338-12-07",
+			"died": "1368-10-25",
 			"office": "Q1752225",
 			"from": "1361-07-09",
 			"to": "1364"
@@ -120,6 +131,8 @@
 			"name": "James Butler, 2nd Earl of Ormond",
 			"wiki": "James_Butler,_2nd_Earl_of_Ormond",
 			"importance": 4,
+			"born": "1331-10-12",
+			"died": "1382-10-26",
 			"office": "Q1752225",
 			"from": "1364",
 			"to": "1365"
@@ -129,6 +142,8 @@
 			"name": "Gerald FitzGerald, 3rd Earl of Desmond",
 			"wiki": "Gerald_FitzGerald,_3rd_Earl_of_Desmond",
 			"importance": 6,
+			"born": "1335",
+			"died": "1398-10-20",
 			"office": "Q1752225",
 			"from": "1367",
 			"to": "1369"
@@ -138,6 +153,8 @@
 			"name": "Lionel of Antwerp, 1st Duke of Clarence",
 			"wiki": "Lionel_of_Antwerp,_Duke_of_Clarence",
 			"importance": 33,
+			"born": "1338-12-07",
+			"died": "1368-10-25",
 			"office": "Q1752225",
 			"from": "1367"
 		},
@@ -146,6 +163,8 @@
 			"name": "James Butler, 2nd Earl of Ormond",
 			"wiki": "James_Butler,_2nd_Earl_of_Ormond",
 			"importance": 4,
+			"born": "1331-10-12",
+			"died": "1382-10-26",
 			"office": "Q1752225",
 			"from": "1376",
 			"to": "1378"
@@ -155,6 +174,8 @@
 			"name": "Thomas of Lancaster, 1st Duke of Clarence",
 			"wiki": "Thomas_of_Lancaster,_Duke_of_Clarence",
 			"importance": 21,
+			"born": "1388-10-07",
+			"died": "1421-03-22",
 			"office": "Q1752225",
 			"from": "1402",
 			"to": "1405"
@@ -164,6 +185,8 @@
 			"name": "John Talbot, 1st Earl of Shrewsbury",
 			"wiki": "John_Talbot,_1st_Earl_of_Shrewsbury",
 			"importance": 24,
+			"born": "1384",
+			"died": "1453-07-26",
 			"office": "Q1752225",
 			"from": "1414",
 			"to": "1419"
@@ -173,6 +196,8 @@
 			"name": "Lionel Welles, 6th Baron Welles",
 			"wiki": "Lionel_Welles,_6th_Baron_Welles",
 			"importance": 3,
+			"born": "1406",
+			"died": "1461-04-07",
 			"office": "Q1752225",
 			"from": "1438",
 			"to": "1446"
@@ -182,6 +207,8 @@
 			"name": "Richard of York, 3rd Duke of York",
 			"wiki": "Richard_of_York,_3rd_Duke_of_York",
 			"importance": 41,
+			"born": "1411-09-21",
+			"died": "1461-01-08",
 			"office": "Q1752225",
 			"from": "1447-12-18",
 			"to": "1453-03"
@@ -191,6 +218,8 @@
 			"name": "Richard of York, 3rd Duke of York",
 			"wiki": "Richard_of_York,_3rd_Duke_of_York",
 			"importance": 41,
+			"born": "1411-09-21",
+			"died": "1461-01-08",
 			"office": "Q1752225",
 			"from": "1454-12-10",
 			"to": "1459"
@@ -200,6 +229,8 @@
 			"name": "George Plantagenet, 1st Duke of Clarence",
 			"wiki": "George_Plantagenet,_Duke_of_Clarence",
 			"importance": 34,
+			"born": "1449-10-30",
+			"died": "1478-02-27",
 			"office": "Q1752225",
 			"from": "1462",
 			"to": "1478"
@@ -209,6 +240,8 @@
 			"name": "George Plantagenet, 1st Duke of Bedford",
 			"wiki": "George_Plantagenet,_Duke_of_Bedford",
 			"importance": 13,
+			"born": "1477-03",
+			"died": "1479-03",
 			"office": "Q1752225",
 			"from": "1478"
 		},
@@ -217,6 +250,8 @@
 			"name": "Richard of Shrewsbury, 1st Duke of York",
 			"wiki": "Richard_of_Shrewsbury,_Duke_of_York",
 			"importance": 33,
+			"born": "1473-08-26",
+			"died": "1483",
 			"office": "Q1752225",
 			"from": "1479-05-14"
 		},
@@ -225,6 +260,8 @@
 			"name": "Henry VIII of England",
 			"wiki": "Henry_VIII",
 			"importance": 120,
+			"born": "1491-07-07",
+			"died": "1547-02-07",
 			"office": "Q1752225",
 			"from": "1494"
 		},
@@ -233,6 +270,8 @@
 			"name": "Henry FitzRoy, 1st Duke of Richmond and Somerset",
 			"wiki": "Henry_FitzRoy,_Duke_of_Richmond_and_Somerset",
 			"importance": 28,
+			"born": "1519-06-25",
+			"died": "1536-08-02",
 			"office": "Q1752225",
 			"from": "1529-07-02"
 		},
@@ -241,6 +280,8 @@
 			"name": "Thomas Radclyffe, 3rd Earl of Sussex",
 			"wiki": "Thomas_Radclyffe,_3rd_Earl_of_Sussex",
 			"importance": 7,
+			"born": "1525",
+			"died": "1583-06-09",
 			"office": "Q1752225",
 			"from": "1560",
 			"to": "1564"
@@ -250,6 +291,8 @@
 			"name": "Charles Blount, 8th Baron Mountjoy",
 			"wiki": "Charles_Blount,_8th_Baron_Mountjoy",
 			"importance": 10,
+			"born": "1563",
+			"died": "1606-04-03",
 			"office": "Q1752225",
 			"from": "1603",
 			"to": "1604"
@@ -259,6 +302,8 @@
 			"name": "Henry Sydney, 1st Earl of Romney",
 			"wiki": "Henry_Sydney,_1st_Earl_of_Romney",
 			"importance": 11,
+			"born": "1641-04-08",
+			"died": "1704-04-08",
 			"office": "Q1752225",
 			"from": "1692-03-18",
 			"to": "1693-06-13"
@@ -268,6 +313,8 @@
 			"name": "Henry Capell, 1st Baron Capell of Tewkesbury",
 			"wiki": "Henry_Capell,_Baron_Capell_of_Tewkesbury",
 			"importance": 6,
+			"born": "1637-03-06",
+			"died": "1696-05-30",
 			"office": "Q1752225",
 			"from": "1695-05-09",
 			"to": "1696-05-30"
@@ -277,6 +324,8 @@
 			"name": "Laurence Hyde, 1st Earl of Rochester",
 			"wiki": "Laurence_Hyde,_1st_Earl_of_Rochester",
 			"importance": 12,
+			"born": "1641-03",
+			"died": "1711-05-02",
 			"office": "Q1752225",
 			"from": "1700-12-28",
 			"to": "1703"
@@ -286,6 +335,8 @@
 			"name": "James Butler, 2nd Duke of Ormonde",
 			"wiki": "James_Butler,_2nd_Duke_of_Ormonde",
 			"importance": 18,
+			"born": "1665-04-29",
+			"died": "1745-11-16",
 			"office": "Q1752225",
 			"from": "1703-02-19",
 			"to": "1707-04-30"
@@ -295,6 +346,8 @@
 			"name": "Thomas Herbert, 8th Earl of Pembroke",
 			"wiki": "Thomas_Herbert,_8th_Earl_of_Pembroke",
 			"importance": 11,
+			"born": "1656",
+			"died": "1733-01-22",
 			"office": "Q1752225",
 			"from": "1707",
 			"to": "1708"
@@ -304,6 +357,8 @@
 			"name": "Thomas Wharton, 1st Marquess of Wharton",
 			"wiki": "Thomas_Wharton,_1st_Marquess_of_Wharton",
 			"importance": 7,
+			"born": "1648-10-23",
+			"died": "1715-04-23",
 			"office": "Q1752225",
 			"from": "1708-12-04",
 			"to": "1710"
@@ -313,6 +368,8 @@
 			"name": "James Butler, 2nd Duke of Ormonde",
 			"wiki": "James_Butler,_2nd_Duke_of_Ormonde",
 			"importance": 18,
+			"born": "1665-04-29",
+			"died": "1745-11-16",
 			"office": "Q1752225",
 			"from": "1710-10-26",
 			"to": "1713-09-22"
@@ -322,6 +379,8 @@
 			"name": "Charles Talbot, 1st Duke of Shrewsbury",
 			"wiki": "Charles_Talbot,_1st_Duke_of_Shrewsbury",
 			"importance": 15,
+			"born": "1660-07-24",
+			"died": "1717-02-01",
 			"office": "Q1752225",
 			"from": "1713-09-22",
 			"to": "1714-09-21"
@@ -331,6 +390,8 @@
 			"name": "Charles Paulet, 2nd Duke of Bolton",
 			"wiki": "Charles_Paulet,_2nd_Duke_of_Bolton",
 			"importance": 8,
+			"born": "1661",
+			"died": "1722-01-21",
 			"office": "Q1752225",
 			"from": "1717-04-27",
 			"to": "1720-06-18"
@@ -340,6 +401,8 @@
 			"name": "Charles Townshend, 2nd Viscount Townshend",
 			"wiki": "Charles_Townshend,_2nd_Viscount_Townshend",
 			"importance": 18,
+			"born": "1674-04-18",
+			"died": "1738-06-21",
 			"office": "Q1752225",
 			"from": "1717",
 			"to": "1717"
@@ -349,6 +412,8 @@
 			"name": "Charles FitzRoy, 2nd Duke of Grafton",
 			"wiki": "Charles_FitzRoy,_2nd_Duke_of_Grafton",
 			"importance": 17,
+			"born": "1683-10-25",
+			"died": "1757-05-06",
 			"office": "Q1752225",
 			"from": "1720-06-18",
 			"to": "1724-05-06"
@@ -358,6 +423,8 @@
 			"name": "John Carteret, 2nd Earl Granville",
 			"wiki": "John_Carteret,_2nd_Earl_Granville",
 			"importance": 20,
+			"born": "1690-04-22",
+			"died": "1763-01-02",
 			"office": "Q1752225",
 			"from": "1724-05-06",
 			"to": "1730-06-23"
@@ -367,6 +434,8 @@
 			"name": "Lionel Sackville, 1st Duke of Dorset",
 			"wiki": "Lionel_Sackville,_1st_Duke_of_Dorset",
 			"importance": 12,
+			"born": "1688-01-18",
+			"died": "1765-10-10",
 			"office": "Q1752225",
 			"from": "1730-06-23",
 			"to": "1737"
@@ -376,6 +445,8 @@
 			"name": "William Cavendish, 3rd Duke of Devonshire",
 			"wiki": "William_Cavendish,_3rd_Duke_of_Devonshire",
 			"importance": 17,
+			"born": "1698-09-26",
+			"died": "1755-12-05",
 			"office": "Q1752225",
 			"from": "1737",
 			"to": "1744"
@@ -385,6 +456,8 @@
 			"name": "Philip Stanhope, 4th Earl of Chesterfield",
 			"wiki": "Philip_Stanhope,_4th_Earl_of_Chesterfield",
 			"importance": 54,
+			"born": "1694-09-22",
+			"died": "1773-03-24",
 			"office": "Q1752225",
 			"from": "1745-01",
 			"to": "1746-11"
@@ -394,6 +467,8 @@
 			"name": "William Stanhope, 1st Earl of Harrington",
 			"wiki": "William_Stanhope,_1st_Earl_of_Harrington",
 			"importance": 9,
+			"born": "1683",
+			"died": "1756-12-08",
 			"office": "Q1752225",
 			"from": "1746-11-15",
 			"to": "1750-12-15"
@@ -403,6 +478,8 @@
 			"name": "Lionel Sackville, 1st Duke of Dorset",
 			"wiki": "Lionel_Sackville,_1st_Duke_of_Dorset",
 			"importance": 12,
+			"born": "1688-01-18",
+			"died": "1765-10-10",
 			"office": "Q1752225",
 			"from": "1750-12-15",
 			"to": "1755-04-02"
@@ -412,6 +489,8 @@
 			"name": "William Cavendish, 4th Duke of Devonshire",
 			"wiki": "William_Cavendish,_4th_Duke_of_Devonshire",
 			"importance": 48,
+			"born": "1720-05-08",
+			"died": "1764-10-02",
 			"office": "Q1752225",
 			"from": "1755-04-02",
 			"to": "1757-01-03"
@@ -421,6 +500,8 @@
 			"name": "John Russell, 4th Duke of Bedford",
 			"wiki": "John_Russell,_4th_Duke_of_Bedford",
 			"importance": 17,
+			"born": "1710-09-30",
+			"died": "1771-01-15",
 			"office": "Q1752225",
 			"from": "1757-01-03",
 			"to": "1761-04-03"
@@ -430,6 +511,8 @@
 			"name": "George Montagu-Dunk, 2nd Earl of Halifax",
 			"wiki": "George_Montagu-Dunk,_2nd_Earl_of_Halifax",
 			"importance": 9,
+			"born": "1716-10-06",
+			"died": "1771-06-08",
 			"office": "Q1752225",
 			"from": "1761-04-03",
 			"to": "1763-04-27"
@@ -439,6 +522,8 @@
 			"name": "Hugh Percy, 1st Duke of Northumberland",
 			"wiki": "Hugh_Percy,_1st_Duke_of_Northumberland",
 			"importance": 12,
+			"born": "1715-12-19",
+			"died": "1786-06-06",
 			"office": "Q1752225",
 			"from": "1763-04-27",
 			"to": "1765"
@@ -448,6 +533,8 @@
 			"name": "Thomas Thynne, 1st Marquess of Bath",
 			"wiki": "Thomas_Thynne,_1st_Marquess_of_Bath",
 			"importance": 11,
+			"born": "1734",
+			"died": "1796-11-19",
 			"office": "Q1752225",
 			"from": "1765-06-05",
 			"to": "1765-08-07"
@@ -457,6 +544,8 @@
 			"name": "Francis Seymour-Conway, 1st Marquess of Hertford",
 			"wiki": "Francis_Seymour-Conway,_1st_Marquess_of_Hertford",
 			"importance": 12,
+			"born": "1718-07-05",
+			"died": "1794-06-14",
 			"office": "Q1752225",
 			"from": "1765-08-07",
 			"to": "1766-10"
@@ -466,6 +555,8 @@
 			"name": "George Hervey, 2nd Earl of Bristol",
 			"wiki": "George_Hervey,_2nd_Earl_of_Bristol",
 			"importance": 8,
+			"born": "1721-08-31",
+			"died": "1775-03-18",
 			"office": "Q1752225",
 			"from": "1766-10-16",
 			"to": "1767"
@@ -475,6 +566,8 @@
 			"name": "George Townshend, 1st Marquess Townshend",
 			"wiki": "George_Townshend,_1st_Marquess_Townshend",
 			"importance": 14,
+			"born": "1724-03-10",
+			"died": "1807-09-14",
 			"office": "Q1752225",
 			"from": "1767-08-19",
 			"to": "1772"
@@ -484,6 +577,8 @@
 			"name": "Simon Harcourt, 1st Earl Harcourt",
 			"wiki": "Simon_Harcourt,_1st_Earl_Harcourt",
 			"importance": 10,
+			"born": "1714",
+			"died": "1777-09-16",
 			"office": "Q1752225",
 			"from": "1772-10-29",
 			"to": "1776-12-07"
@@ -493,6 +588,8 @@
 			"name": "John Hobart, 2nd Earl of Buckinghamshire",
 			"wiki": "John_Hobart,_2nd_Earl_of_Buckinghamshire",
 			"importance": 10,
+			"born": "1723-08-17",
+			"died": "1793-08-03",
 			"office": "Q1752225",
 			"from": "1776-12-07",
 			"to": "1780-11-19"
@@ -502,6 +599,8 @@
 			"name": "Frederick Howard, 5th Earl of Carlisle",
 			"wiki": "Frederick_Howard,_5th_Earl_of_Carlisle",
 			"importance": 15,
+			"born": "1748-05-28",
+			"died": "1825-09-04",
 			"office": "Q1752225",
 			"from": "1780",
 			"to": "1782"
@@ -511,6 +610,8 @@
 			"name": "William Cavendish-Bentinck, 3rd Duke of Portland",
 			"wiki": "William_Cavendish-Bentinck,_3rd_Duke_of_Portland",
 			"importance": 47,
+			"born": "1738-04-14",
+			"died": "1809-10-30",
 			"office": "Q1752225",
 			"from": "1782-04-08",
 			"to": "1782-08-15"
@@ -520,6 +621,8 @@
 			"name": "George Nugent-Temple-Grenville, 1st Marquess of Buckingham",
 			"wiki": "George_Nugent-Temple-Grenville,_1st_Marquess_of_Buckingham",
 			"importance": 15,
+			"born": "1753-06-17",
+			"died": "1813-02-11",
 			"office": "Q1752225",
 			"from": "1782-08-15",
 			"to": "1783-05-03"
@@ -529,6 +632,8 @@
 			"name": "Robert Henley, 2nd Earl of Northington",
 			"wiki": "Robert_Henley,_2nd_Earl_of_Northington",
 			"importance": 6,
+			"born": "1747-01-03",
+			"died": "1786-07-05",
 			"office": "Q1752225",
 			"from": "1783-05-03",
 			"to": "1784-02-12"
@@ -538,6 +643,8 @@
 			"name": "Charles Manners, 4th Duke of Rutland",
 			"wiki": "Charles_Manners,_4th_Duke_of_Rutland",
 			"importance": 12,
+			"born": "1754-03-15",
+			"died": "1787-10-24",
 			"office": "Q1752225",
 			"from": "1784-02-12",
 			"to": "1787-10-24"
@@ -547,6 +654,8 @@
 			"name": "George Nugent-Temple-Grenville, 1st Marquess of Buckingham",
 			"wiki": "George_Nugent-Temple-Grenville,_1st_Marquess_of_Buckingham",
 			"importance": 15,
+			"born": "1753-06-17",
+			"died": "1813-02-11",
 			"office": "Q1752225",
 			"from": "1787-10-27",
 			"to": "1789-10-24"
@@ -556,6 +665,8 @@
 			"name": "John Fane, 10th Earl of Westmorland",
 			"wiki": "John_Fane,_10th_Earl_of_Westmorland",
 			"importance": 10,
+			"born": "1759-06-01",
+			"died": "1841-12-15",
 			"office": "Q1752225",
 			"from": "1789",
 			"to": "1794"
@@ -565,6 +676,8 @@
 			"name": "William Wentworth Fitzwilliam, 4th Earl Fitzwilliam",
 			"wiki": "William_Fitzwilliam,_4th_Earl_Fitzwilliam",
 			"importance": 6,
+			"born": "1748-05-30",
+			"died": "1833-02-08",
 			"office": "Q1752225",
 			"from": "1794-12-13",
 			"to": "1795-03-13"
@@ -574,6 +687,8 @@
 			"name": "John Pratt, 1st Marquess Camden",
 			"wiki": "John_Pratt,_1st_Marquess_Camden",
 			"importance": 13,
+			"born": "1759-02-11",
+			"died": "1840-10-08",
 			"office": "Q1752225",
 			"from": "1795-03-13",
 			"to": "1798-06-14"
@@ -583,6 +698,8 @@
 			"name": "Charles Cornwallis, 1st Marquess Cornwallis",
 			"wiki": "Charles_Cornwallis,_1st_Marquess_Cornwallis",
 			"importance": 48,
+			"born": "1738-12-31",
+			"died": "1805-10-05",
 			"office": "Q1752225",
 			"from": "1798-06-14",
 			"to": "1801-04-27"
@@ -592,6 +709,8 @@
 			"name": "Philip Yorke, 3rd Earl of Hardwicke",
 			"wiki": "Philip_Yorke,_3rd_Earl_of_Hardwicke",
 			"importance": 10,
+			"born": "1757-05-31",
+			"died": "1834-11-18",
 			"office": "Q1752225",
 			"from": "1801-04-27",
 			"to": "1805-11-21"
@@ -601,6 +720,8 @@
 			"name": "John Russell, 6th Duke of Bedford",
 			"wiki": "John_Russell,_6th_Duke_of_Bedford",
 			"importance": 14,
+			"born": "1766-07-06",
+			"died": "1839-10-20",
 			"office": "Q1752225",
 			"from": "1806-03-12",
 			"to": "1807-04-11"
@@ -610,6 +731,8 @@
 			"name": "Charles Lennox, 4th Duke of Richmond",
 			"wiki": "Charles_Lennox,_4th_Duke_of_Richmond",
 			"importance": 16,
+			"born": "1764-12-09",
+			"died": "1819-08-28",
 			"office": "Q1752225",
 			"from": "1807-04-11",
 			"to": "1813-06-23"
@@ -619,6 +742,8 @@
 			"name": "Charles Whitworth, 1st Earl Whitworth",
 			"wiki": "Charles_Whitworth,_1st_Earl_Whitworth",
 			"importance": 8,
+			"born": "1752-05-30",
+			"died": "1825-05-13",
 			"office": "Q1752225",
 			"from": "1813-06-23",
 			"to": "1817-10-03"
@@ -628,6 +753,8 @@
 			"name": "Charles Chetwynd-Talbot, 2nd Earl Talbot",
 			"wiki": "Charles_Chetwynd-Talbot,_2nd_Earl_Talbot",
 			"importance": 8,
+			"born": "1777-04-25",
+			"died": "1849-01-10",
 			"office": "Q1752225",
 			"from": "1817-10-03",
 			"to": "1821-12-08"
@@ -637,6 +764,8 @@
 			"name": "Richard Wellesley, 1st Marquess Wellesley",
 			"wiki": "Richard_Wellesley,_1st_Marquess_Wellesley",
 			"importance": 34,
+			"born": "1760-06-20",
+			"died": "1842-09-26",
 			"office": "Q1752225",
 			"from": "1821-12-08",
 			"to": "1828-02-27"
@@ -646,6 +775,8 @@
 			"name": "Henry Paget, 1st Marquess of Anglesey",
 			"wiki": "Henry_Paget,_1st_Marquess_of_Anglesey",
 			"importance": 24,
+			"born": "1768-05-17",
+			"died": "1854-04-29",
 			"office": "Q1752225",
 			"from": "1828-02-27",
 			"to": "1829-01-22"
@@ -655,6 +786,8 @@
 			"name": "Hugh Percy, 3rd Duke of Northumberland",
 			"wiki": "Hugh_Percy,_3rd_Duke_of_Northumberland",
 			"importance": 11,
+			"born": "1785-04-20",
+			"died": "1847-02-11",
 			"office": "Q1752225",
 			"from": "1829-01-22",
 			"to": "1830-12-04"
@@ -664,6 +797,8 @@
 			"name": "Henry Paget, 1st Marquess of Anglesey",
 			"wiki": "Henry_Paget,_1st_Marquess_of_Anglesey",
 			"importance": 24,
+			"born": "1768-05-17",
+			"died": "1854-04-29",
 			"office": "Q1752225",
 			"from": "1830-12-04",
 			"to": "1833-09-12"
@@ -673,6 +808,8 @@
 			"name": "Richard Wellesley, 1st Marquess Wellesley",
 			"wiki": "Richard_Wellesley,_1st_Marquess_Wellesley",
 			"importance": 34,
+			"born": "1760-06-20",
+			"died": "1842-09-26",
 			"office": "Q1752225",
 			"from": "1833-09-12",
 			"to": "1834-11"
@@ -682,6 +819,8 @@
 			"name": "Thomas Hamilton, 9th Earl of Haddington",
 			"wiki": "Thomas_Hamilton,_9th_Earl_of_Haddington",
 			"importance": 8,
+			"born": "1780-06-21",
+			"died": "1858-12-01",
 			"office": "Q1752225",
 			"from": "1835-01-01",
 			"to": "1835-04-08"
@@ -691,6 +830,8 @@
 			"name": "Constantine Phipps, 1st Marquess of Normanby",
 			"wiki": "Constantine_Phipps,_1st_Marquess_of_Normanby",
 			"importance": 13,
+			"born": "1797-05-15",
+			"died": "1863-07-28",
 			"office": "Q1752225",
 			"from": "1835-04-29",
 			"to": "1839-03-13"
@@ -700,6 +841,8 @@
 			"name": "Hugh Fortescue, 2nd Earl Fortescue",
 			"wiki": "Hugh_Fortescue,_2nd_Earl_Fortescue",
 			"importance": 7,
+			"born": "1783-02-13",
+			"died": "1861-09-14",
 			"office": "Q1752225",
 			"from": "1839-03-13",
 			"to": "1841-09-11"
@@ -709,6 +852,8 @@
 			"name": "Thomas de Grey, 2nd Earl de Grey",
 			"wiki": "Thomas_de_Grey,_2nd_Earl_de_Grey",
 			"importance": 11,
+			"born": "1781-12-08",
+			"died": "1859-11-14",
 			"office": "Q1752225",
 			"from": "1841-09-11",
 			"to": "1844-07-17"
@@ -718,6 +863,8 @@
 			"name": "William à Court, 1st Baron Heytesbury",
 			"wiki": "William_à_Court,_1st_Baron_Heytesbury",
 			"importance": 9,
+			"born": "1779-07-11",
+			"died": "1860-05-31",
 			"office": "Q1752225",
 			"from": "1844-07-17",
 			"to": "1846-07-08"
@@ -727,6 +874,8 @@
 			"name": "John Ponsonby, 4th Earl of Bessborough",
 			"wiki": "John_Ponsonby,_4th_Earl_of_Bessborough",
 			"importance": 12,
+			"born": "1781-08-31",
+			"died": "1847-05-16",
 			"office": "Q1752225",
 			"from": "1846-07-08",
 			"to": "1847-05-16"
@@ -736,6 +885,8 @@
 			"name": "George Villiers, 4th Earl of Clarendon",
 			"wiki": "George_Villiers,_4th_Earl_of_Clarendon",
 			"importance": 16,
+			"born": "1800-01-12",
+			"died": "1870-06-27",
 			"office": "Q1752225",
 			"from": "1847-05-22",
 			"to": "1852-03-01"
@@ -745,6 +896,8 @@
 			"name": "Archibald Montgomerie, 13th Earl of Eglinton",
 			"wiki": "Archibald_Montgomerie,_13th_Earl_of_Eglinton",
 			"importance": 7,
+			"born": "1812-09-29",
+			"died": "1861-10-04",
 			"office": "Q1752225",
 			"from": "1852-03-01",
 			"to": "1852-12-17"
@@ -754,6 +907,8 @@
 			"name": "Edward Eliot, 3rd Earl of St Germans",
 			"wiki": "Edward_Eliot,_3rd_Earl_of_St_Germans",
 			"importance": 8,
+			"born": "1798-08-29",
+			"died": "1877-10-07",
 			"office": "Q1752225",
 			"from": "1853-01-05",
 			"to": "1855-01-30"
@@ -763,6 +918,8 @@
 			"name": "George Howard, 7th Earl of Carlisle",
 			"wiki": "George_Howard,_7th_Earl_of_Carlisle",
 			"importance": 12,
+			"born": "1802-04-18",
+			"died": "1864-12-05",
 			"office": "Q1752225",
 			"from": "1855-03-07",
 			"to": "1858"
@@ -772,6 +929,8 @@
 			"name": "Archibald Montgomerie, 13th Earl of Eglinton",
 			"wiki": "Archibald_Montgomerie,_13th_Earl_of_Eglinton",
 			"importance": 7,
+			"born": "1812-09-29",
+			"died": "1861-10-04",
 			"office": "Q1752225",
 			"from": "1858-03-08",
 			"to": "1859-06-11"
@@ -781,6 +940,8 @@
 			"name": "George Howard, 7th Earl of Carlisle",
 			"wiki": "George_Howard,_7th_Earl_of_Carlisle",
 			"importance": 12,
+			"born": "1802-04-18",
+			"died": "1864-12-05",
 			"office": "Q1752225",
 			"from": "1859-06-24",
 			"to": "1864"
@@ -790,6 +951,8 @@
 			"name": "John Wodehouse, 1st Earl of Kimberley",
 			"wiki": "John_Wodehouse,_1st_Earl_of_Kimberley",
 			"importance": 12,
+			"born": "1826-01-07",
+			"died": "1902-04-08",
 			"office": "Q1752225",
 			"from": "1864-11-01",
 			"to": "1866-07-13"
@@ -799,6 +962,8 @@
 			"name": "James Hamilton, 1st Duke of Abercorn",
 			"wiki": "James_Hamilton,_1st_Duke_of_Abercorn",
 			"importance": 14,
+			"born": "1811-01-21",
+			"died": "1885-10-31",
 			"office": "Q1752225",
 			"from": "1866-07-13",
 			"to": "1868-12-01"
@@ -808,6 +973,8 @@
 			"name": "John Spencer, 5th Earl Spencer",
 			"wiki": "John_Spencer,_5th_Earl_Spencer",
 			"importance": 15,
+			"born": "1835-10-27",
+			"died": "1910-08-13",
 			"office": "Q1752225",
 			"from": "1868-12-18",
 			"to": "1874-02-17"
@@ -817,6 +984,8 @@
 			"name": "James Hamilton, 1st Duke of Abercorn",
 			"wiki": "James_Hamilton,_1st_Duke_of_Abercorn",
 			"importance": 14,
+			"born": "1811-01-21",
+			"died": "1885-10-31",
 			"office": "Q1752225",
 			"from": "1874-03-02",
 			"to": "1876-12-11"
@@ -826,6 +995,8 @@
 			"name": "John Spencer-Churchill, 7th Duke of Marlborough",
 			"wiki": "John_Spencer-Churchill,_7th_Duke_of_Marlborough",
 			"importance": 18,
+			"born": "1822-06-02",
+			"died": "1883-07-04",
 			"office": "Q1752225",
 			"from": "1876-12-11",
 			"to": "1880-04-21"
@@ -835,6 +1006,8 @@
 			"name": "Francis Cowper, 7th Earl Cowper",
 			"wiki": "Francis_Cowper,_7th_Earl_Cowper",
 			"importance": 5,
+			"born": "1834-06-11",
+			"died": "1905-07-18",
 			"office": "Q1752225",
 			"from": "1880-05-04",
 			"to": "1882-05-04"
@@ -844,6 +1017,8 @@
 			"name": "John Spencer, 5th Earl Spencer",
 			"wiki": "John_Spencer,_5th_Earl_Spencer",
 			"importance": 15,
+			"born": "1835-10-27",
+			"died": "1910-08-13",
 			"office": "Q1752225",
 			"from": "1882-05-04",
 			"to": "1885-06-09"
@@ -853,6 +1028,8 @@
 			"name": "Henry Herbert, 4th Earl of Carnarvon",
 			"wiki": "Henry_Herbert,_4th_Earl_of_Carnarvon",
 			"importance": 21,
+			"born": "1831-06-24",
+			"died": "1890-06-29",
 			"office": "Q1752225",
 			"from": "1885-06-27",
 			"to": "1886-01-28"
@@ -862,6 +1039,8 @@
 			"name": "John Hamilton-Gordon, 1st Marquess of Aberdeen and Temair",
 			"wiki": "John_Hamilton-Gordon,_1st_Marquess_of_Aberdeen_and_Temair",
 			"importance": 18,
+			"born": "1847-08-03",
+			"died": "1934-03-07",
 			"office": "Q1752225",
 			"from": "1886-02-08",
 			"to": "1886-07-20"
@@ -871,6 +1050,8 @@
 			"name": "Charles Vane-Tempest-Stewart, 6th Marquess of Londonderry",
 			"wiki": "Charles_Vane-Tempest-Stewart,_6th_Marquess_of_Londonderry",
 			"importance": 9,
+			"born": "1852-07-16",
+			"died": "1915-02-08",
 			"office": "Q1752225",
 			"from": "1886-08-03",
 			"to": "1889-07-30"
@@ -880,6 +1061,8 @@
 			"name": "Lawrence Dundas, 1st Marquess of Zetland",
 			"wiki": "Lawrence_Dundas,_1st_Marquess_of_Zetland",
 			"importance": 10,
+			"born": "1844-08-16",
+			"died": "1929-03-11",
 			"office": "Q1752225",
 			"from": "1889-07-30",
 			"to": "1892-08-18"
@@ -889,6 +1072,8 @@
 			"name": "Robert Crewe-Milnes, 1st Marquess of Crewe",
 			"wiki": "Robert_Crewe-Milnes,_1st_Marquess_of_Crewe",
 			"importance": 14,
+			"born": "1858-01-12",
+			"died": "1945-06-20",
 			"office": "Q1752225",
 			"from": "1892-08-18",
 			"to": "1895-06-29"
@@ -898,6 +1083,8 @@
 			"name": "George Cadogan, 5th Earl Cadogan",
 			"wiki": "George_Cadogan,_5th_Earl_Cadogan",
 			"importance": 9,
+			"born": "1840-05-12",
+			"died": "1915-03-06",
 			"office": "Q1752225",
 			"from": "1895-06-29",
 			"to": "1902-08-11"
@@ -907,6 +1094,8 @@
 			"name": "William Ward, 2nd Earl of Dudley",
 			"wiki": "William_Ward,_2nd_Earl_of_Dudley",
 			"importance": 14,
+			"born": "1867-05-25",
+			"died": "1932-06-29",
 			"office": "Q1752225",
 			"from": "1902",
 			"to": "1905"
@@ -916,6 +1105,8 @@
 			"name": "John Hamilton-Gordon, 1st Marquess of Aberdeen and Temair",
 			"wiki": "John_Hamilton-Gordon,_1st_Marquess_of_Aberdeen_and_Temair",
 			"importance": 18,
+			"born": "1847-08-03",
+			"died": "1934-03-07",
 			"office": "Q1752225",
 			"from": "1905-12-11",
 			"to": "1915-02-17"
@@ -925,6 +1116,8 @@
 			"name": "Ivor Guest, 1st Viscount Wimborne",
 			"wiki": "Ivor_Guest,_1st_Viscount_Wimborne",
 			"importance": 12,
+			"born": "1873-01-16",
+			"died": "1939-06-14",
 			"office": "Q1752225",
 			"from": "1915-02-17",
 			"to": "1918-05-09"
@@ -934,6 +1127,8 @@
 			"name": "John French, 1st Earl of Ypres",
 			"wiki": "John_French,_1st_Earl_of_Ypres",
 			"importance": 32,
+			"born": "1852-09-28",
+			"died": "1925-05-22",
 			"office": "Q1752225",
 			"from": "1918-05-09",
 			"to": "1921-04-27"
@@ -943,6 +1138,8 @@
 			"name": "Edmund FitzAlan-Howard, 1st Viscount FitzAlan of Derwent",
 			"wiki": "Edmund_FitzAlan-Howard,_1st_Viscount_FitzAlan_of_Derwent",
 			"importance": 15,
+			"born": "1855-06-01",
+			"died": "1947-05-18",
 			"office": "Q1752225",
 			"from": "1921-04-27",
 			"to": "1922-12-06"
@@ -952,6 +1149,7 @@
 			"name": "Alexander de Balscot",
 			"wiki": "Alexander_de_Balscot",
 			"importance": 2,
+			"died": "1400",
 			"office": "Q1752225"
 		},
 		{
@@ -959,6 +1157,8 @@
 			"name": "Anthony de Luci",
 			"wiki": "Anthony_de_Lucy",
 			"importance": 3,
+			"born": "1283",
+			"died": "1343",
 			"office": "Q1752225"
 		},
 		{
@@ -966,6 +1166,8 @@
 			"name": "Edmund Butler, Earl of Carrick",
 			"wiki": "Edmund_Butler,_Earl_of_Carrick",
 			"importance": 4,
+			"born": "1268",
+			"died": "1321",
 			"office": "Q1752225"
 		},
 		{
@@ -973,6 +1175,8 @@
 			"name": "Edmund Mortimer, 3rd Earl of March",
 			"wiki": "Edmund_Mortimer,_3rd_Earl_of_March",
 			"importance": 13,
+			"born": "1352-02-09",
+			"died": "1382-01-04",
 			"office": "Q1752225"
 		},
 		{
@@ -980,6 +1184,8 @@
 			"name": "Edward of Middleham, Prince of Wales",
 			"wiki": "Edward_of_Middleham,_Prince_of_Wales",
 			"importance": 28,
+			"born": "1473-12",
+			"died": "1484-04-18",
 			"office": "Q1752225"
 		},
 		{
@@ -987,6 +1193,8 @@
 			"name": "Geoffrey of Joinville",
 			"wiki": "Geoffrey_de_Geneville,_1st_Baron_Geneville",
 			"importance": 6,
+			"born": "1226",
+			"died": "1314-10-21",
 			"office": "Q1752225"
 		},
 		{
@@ -994,6 +1202,8 @@
 			"name": "Gerald FitzGerald, 5th Earl of Kildare",
 			"wiki": "Gerald_FitzGerald,_5th_Earl_of_Kildare",
 			"importance": 6,
+			"born": "1301~c",
+			"died": "1432-10-22",
 			"office": "Q1752225"
 		},
 		{
@@ -1001,6 +1211,7 @@
 			"name": "Henry de Loundres",
 			"wiki": "Henry_de_Loundres",
 			"importance": 2,
+			"died": "1228",
 			"office": "Q1752225"
 		},
 		{
@@ -1008,6 +1219,8 @@
 			"name": "Hugh de Lacy, Lord of Meath",
 			"wiki": "Hugh_de_Lacy,_Lord_of_Meath",
 			"importance": 10,
+			"born": "1135",
+			"died": "1186-07-25",
 			"office": "Q1752225"
 		},
 		{
@@ -1015,6 +1228,8 @@
 			"name": "James Audley",
 			"wiki": "James_Audley_(died_1272)",
 			"importance": 2,
+			"born": "1220",
+			"died": "1272",
 			"office": "Q1752225"
 		},
 		{
@@ -1022,6 +1237,8 @@
 			"name": "James Butler, 3rd Earl of Ormond",
 			"wiki": "James_Butler,_3rd_Earl_of_Ormond",
 			"importance": 6,
+			"born": "1359",
+			"died": "1405",
 			"office": "Q1752225"
 		},
 		{
@@ -1029,6 +1246,8 @@
 			"name": "James Butler, 4th Earl of Ormond",
 			"wiki": "James_Butler,_4th_Earl_of_Ormond",
 			"importance": 4,
+			"born": "1393-05-23",
+			"died": "1452-08-31",
 			"office": "Q1752225"
 		},
 		{
@@ -1036,6 +1255,8 @@
 			"name": "James Butler, 5th Earl of Ormond",
 			"wiki": "James_Butler,_5th_Earl_of_Ormond",
 			"importance": 9,
+			"born": "1420-11-24",
+			"died": "1461-05-01",
 			"office": "Q1752225"
 		},
 		{
@@ -1043,6 +1264,8 @@
 			"name": "Jasper Tudor",
 			"wiki": "Jasper_Tudor",
 			"importance": 26,
+			"born": "1431",
+			"died": "1496-01-04",
 			"office": "Q1752225"
 		},
 		{
@@ -1050,6 +1273,8 @@
 			"name": "John Darcy, 1st Baron Darcy de Knayth",
 			"wiki": "John_Darcy,_1st_Baron_Darcy_de_Knayth",
 			"importance": 4,
+			"born": "1290~d",
+			"died": "1347",
 			"office": "Q1752225"
 		},
 		{
@@ -1057,6 +1282,8 @@
 			"name": "John de Bermingham, 1st Earl of Louth",
 			"wiki": "John_de_Bermingham,_1st_Earl_of_Louth",
 			"importance": 5,
+			"born": "1290",
+			"died": "1329-06-18",
 			"office": "Q1752225"
 		},
 		{
@@ -1064,6 +1291,8 @@
 			"name": "John de Sandford",
 			"wiki": "John_de_Sandford",
 			"importance": 2,
+			"born": "1250~c",
+			"died": "1294-10-09",
 			"office": "Q1752225"
 		},
 		{
@@ -1071,6 +1300,8 @@
 			"name": "John fitz Richard",
 			"wiki": "John_fitz_Richard",
 			"importance": 2,
+			"born": "1200~c",
+			"died": "1190-10-18",
 			"office": "Q1752225"
 		},
 		{
@@ -1078,6 +1309,8 @@
 			"name": "John Fitzgeoffrey",
 			"wiki": "John_Fitzgeoffrey",
 			"importance": 4,
+			"born": "1206",
+			"died": "1258-11-30",
 			"office": "Q1752225"
 		},
 		{
@@ -1085,6 +1318,8 @@
 			"name": "John Grey",
 			"wiki": "John_Grey_(knight)",
 			"importance": 4,
+			"born": "1380~d",
+			"died": "1439",
 			"office": "Q1752225"
 		},
 		{
@@ -1092,6 +1327,8 @@
 			"name": "John I Stanley of the Isle of Man",
 			"wiki": "John_Stanley_(KG)",
 			"importance": 4,
+			"born": "1350",
+			"died": "1414",
 			"office": "Q1752225"
 		},
 		{
@@ -1099,6 +1336,7 @@
 			"name": "John L'Archers",
 			"wiki": "John_L'Archers",
 			"importance": 2,
+			"died": "1349",
 			"office": "Q1752225"
 		},
 		{
@@ -1106,6 +1344,8 @@
 			"name": "John Lambert",
 			"wiki": "John_Lambert_(general)",
 			"importance": 14,
+			"born": "1619-09-07",
+			"died": "1684-03-01",
 			"office": "Q1752225"
 		},
 		{
@@ -1113,6 +1353,7 @@
 			"name": "John Morice",
 			"wiki": "John_Morice_(died_1362)",
 			"importance": 3,
+			"died": "1362",
 			"office": "Q1752225"
 		},
 		{
@@ -1120,6 +1361,8 @@
 			"name": "John Wogan",
 			"wiki": "John_Wogan_(Justiciar_of_Ireland)",
 			"importance": 3,
+			"born": "1201~c",
+			"died": "1321",
 			"office": "Q1752225"
 		},
 		{
@@ -1127,6 +1370,8 @@
 			"name": "Maurice FitzGerald, 2nd Lord of Offaly",
 			"wiki": "Maurice_FitzGerald,_2nd_Lord_of_Offaly",
 			"importance": 8,
+			"born": "1194",
+			"died": "1257-06-03",
 			"office": "Q1752225"
 		},
 		{
@@ -1134,6 +1379,8 @@
 			"name": "Maurice FitzGerald, 3rd Lord of Offaly",
 			"wiki": "Maurice_FitzGerald,_3rd_Lord_of_Offaly",
 			"importance": 6,
+			"born": "1238",
+			"died": "1286-11-17",
 			"office": "Q1752225"
 		},
 		{
@@ -1141,6 +1388,8 @@
 			"name": "Maurice FitzGerald, 4th Earl of Kildare",
 			"wiki": "Maurice_FitzGerald,_4th_Earl_of_Kildare",
 			"importance": 6,
+			"born": "1318",
+			"died": "1390-08-25",
 			"office": "Q1752225"
 		},
 		{
@@ -1148,6 +1397,8 @@
 			"name": "Meiler Fitzhenry",
 			"wiki": "Meiler_Fitzhenry",
 			"importance": 4,
+			"born": "1200~c",
+			"died": "1220",
 			"office": "Q1752225"
 		},
 		{
@@ -1155,6 +1406,8 @@
 			"name": "Piers Gaveston, 1st Earl of Cornwall",
 			"wiki": "Piers_Gaveston,_1st_Earl_of_Cornwall",
 			"importance": 28,
+			"born": "1284",
+			"died": "1312-06-27",
 			"office": "Q1752225"
 		},
 		{
@@ -1162,6 +1415,8 @@
 			"name": "Richard de Clare, 2nd Earl of Pembroke",
 			"wiki": "Richard_de_Clare,_2nd_Earl_of_Pembroke",
 			"importance": 25,
+			"born": "1130",
+			"died": "1176-04-05",
 			"office": "Q1752225"
 		},
 		{
@@ -1169,6 +1424,8 @@
 			"name": "Roger Mortimer, 1st Earl of March",
 			"wiki": "Roger_Mortimer,_1st_Earl_of_March",
 			"importance": 31,
+			"born": "1287-05-02",
+			"died": "1330-12-07",
 			"office": "Q1752225"
 		},
 		{
@@ -1176,6 +1433,8 @@
 			"name": "Roger Utlagh",
 			"wiki": "Roger_Utlagh",
 			"importance": 2,
+			"born": "1260",
+			"died": "1341",
 			"office": "Q1752225"
 		},
 		{
@@ -1183,6 +1442,8 @@
 			"name": "Thomas Cranley",
 			"wiki": "Thomas_Cranley",
 			"importance": 2,
+			"born": "1337",
+			"died": "1417-06-03",
 			"office": "Q1752225"
 		},
 		{
@@ -1190,6 +1451,8 @@
 			"name": "Thomas de Rokeby",
 			"wiki": "Thomas_de_Rokeby_(died_1356)",
 			"importance": 2,
+			"born": "1250~c",
+			"died": "1357-05-01",
 			"office": "Q1752225"
 		},
 		{
@@ -1197,6 +1460,8 @@
 			"name": "Thomas FitzGerald, 2nd Earl of Kildare",
 			"wiki": "Thomas_FitzGerald,_2nd_Earl_of_Kildare",
 			"importance": 7,
+			"born": "1201~c",
+			"died": "1328-04-13",
 			"office": "Q1752225"
 		},
 		{
@@ -1204,6 +1469,8 @@
 			"name": "William de Vesci",
 			"wiki": "William_de_Vesci_(d.1297)",
 			"importance": 4,
+			"born": "1245-09-19",
+			"died": "1297-07-19",
 			"office": "Q1752225"
 		}
 	]

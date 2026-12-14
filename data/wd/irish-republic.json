@@ -42,6 +42,8 @@
 			"name": "Cathal Brugha",
 			"wiki": "Cathal_Brugha",
 			"importance": 26,
+			"born": "1874-07-18",
+			"died": "1922-07-07",
 			"office": "Q7241266",
 			"from": "1919-01-22",
 			"to": "1919-04-01"
@@ -51,6 +53,8 @@
 			"name": "Éamon de Valera",
 			"wiki": "Éamon_de_Valera",
 			"importance": 76,
+			"born": "1882-10-14",
+			"died": "1975-08-29",
 			"office": "Q7241266",
 			"from": "1919-04-01",
 			"to": "1922-01-09"
@@ -60,6 +64,8 @@
 			"name": "Éamon de Valera",
 			"wiki": "Éamon_de_Valera",
 			"importance": 76,
+			"born": "1882-10-14",
+			"died": "1975-08-29",
 			"office": "Q7241329",
 			"from": "1921-08-26",
 			"to": "1922-01-09"
@@ -69,6 +75,8 @@
 			"name": "Arthur Griffith",
 			"wiki": "Arthur_Griffith",
 			"importance": 41,
+			"born": "1872-03-31",
+			"died": "1922-08-12",
 			"office": "Q7241266",
 			"from": "1922-01-10",
 			"to": "1922-08-12"
@@ -78,6 +86,8 @@
 			"name": "W. T. Cosgrave",
 			"wiki": "W._T._Cosgrave",
 			"importance": 31,
+			"born": "1880-06-06",
+			"died": "1965-11-16",
 			"office": "Q7241266",
 			"from": "1922-09-09",
 			"to": "1922-12-06"

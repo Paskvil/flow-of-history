@@ -29,6 +29,8 @@
 			"name": "Baldwin V, Count of Hainaut",
 			"wiki": "Baldwin_V_of_Hainaut",
 			"importance": 29,
+			"born": "1150",
+			"died": "1195-12-24",
 			"office": "Q1824016",
 			"from": "1191",
 			"to": "1194"
@@ -38,6 +40,8 @@
 			"name": "Baldwin I of Constantinople",
 			"wiki": "Baldwin_I,_Latin_Emperor",
 			"importance": 44,
+			"born": "1172-07",
+			"died": "1205-07",
 			"office": "Q1824016",
 			"from": "1194",
 			"to": "1205"
@@ -47,6 +51,8 @@
 			"name": "Joan, Countess of Flanders",
 			"wiki": "Joan,_Countess_of_Flanders",
 			"importance": 26,
+			"born": "1200",
+			"died": "1244-12-05",
 			"office": "Q1824016",
 			"from": "1205",
 			"to": "1244"

@@ -37,6 +37,8 @@
 			"name": "Nehemiah",
 			"wiki": "Nehemiah",
 			"importance": 42,
+			"born": "-472",
+			"died": "-402",
 			"office": "Q132050",
 			"from": "-383",
 			"to": "-371"
@@ -46,6 +48,8 @@
 			"name": "Hasdrubal the Fair",
 			"wiki": "Hasdrubal_the_Fair",
 			"importance": 39,
+			"born": "-269",
+			"died": "-220",
 			"office": "Q132050",
 			"from": "-227",
 			"to": "-220"
@@ -55,6 +59,8 @@
 			"name": "Shi Xie",
 			"wiki": "Shi_Xie",
 			"importance": 14,
+			"born": "137",
+			"died": "226",
 			"office": "Q132050",
 			"from": "187",
 			"to": "226"
@@ -64,6 +70,8 @@
 			"name": "Aioulf",
 			"wiki": "Aioulf",
 			"importance": 17,
+			"born": "401~c",
+			"died": "457",
 			"office": "Q132050",
 			"from": "456",
 			"to": "457"
@@ -73,6 +81,7 @@
 			"name": "Harith Gassani",
 			"wiki": "Harith_ibn_Abi_Shamir",
 			"importance": 5,
+			"died": "630",
 			"office": "Q132050",
 			"from": "529",
 			"to": "569"
@@ -82,12 +91,14 @@
 			"name": "Hudhayfah al-Bariqi",
 			"wiki": "Hudhayfah_al-Bariqi",
 			"importance": 12,
+			"died": "632",
 			"office": "Q132050",
 			"from": "632"
 		},
 		{
 			"wd": "Q124773521",
 			"name": "Mughith al-Rumi",
+			"died": "718",
 			"office": "Q132050",
 			"from": "711"
 		},
@@ -96,6 +107,8 @@
 			"name": "Khalid al-Qasri",
 			"wiki": "Khalid_al-Qasri",
 			"importance": 12,
+			"born": "601~c",
+			"died": "743",
 			"office": "Q132050",
 			"from": "724",
 			"to": "738"
@@ -113,6 +126,7 @@
 			"name": "'Umar ibn Ibrahim ibn Waqid al-'Umari",
 			"wiki": "Umar_ibn_Ibrahim_ibn_Waqid_al-Umari",
 			"importance": 4,
+			"born": "701~c",
 			"office": "Q132050",
 			"from": "813",
 			"to": "814"
@@ -130,6 +144,8 @@
 			"wd": "Q110811642",
 			"name": "Saʽid bin Judi",
 			"importance": 2,
+			"born": "852",
+			"died": "897",
 			"office": "Q132050",
 			"from": "890",
 			"to": "898"
@@ -139,6 +155,8 @@
 			"name": "Muhammad ibn Rumahis",
 			"wiki": "Ibn_Rumahis",
 			"importance": 5,
+			"born": "901~c",
+			"died": "971",
 			"office": "Q132050",
 			"from": "939",
 			"to": "971"
@@ -148,6 +166,7 @@
 			"name": "Gonzalo Sánchez of Aragon",
 			"wiki": "Gonzalo_Sánchez_of_Aragon",
 			"importance": 4,
+			"died": "997",
 			"office": "Q132050",
 			"from": "996",
 			"to": "997"
@@ -164,6 +183,8 @@
 			"name": "Artuk Bey",
 			"wiki": "Artuk_Bey",
 			"importance": 15,
+			"born": "1100~c",
+			"died": "1091",
 			"office": "Q132050",
 			"from": "1086",
 			"to": "1091"
@@ -172,6 +193,8 @@
 			"wd": "Q56366026",
 			"name": "Mu'ayyad al-Din Muzaffar",
 			"importance": 2,
+			"born": "1100~c",
+			"died": "1100",
 			"office": "Q132050",
 			"from": "1096",
 			"to": "1100"
@@ -180,6 +203,8 @@
 			"wd": "Q3572297",
 			"name": "Muhàmmad ibn al-Hajj",
 			"importance": 8,
+			"born": "1050~c",
+			"died": "1115",
 			"office": "Q132050",
 			"from": "1110-05",
 			"to": "1115"
@@ -197,6 +222,8 @@
 			"name": "Al-Adil I",
 			"wiki": "Al-Adil_I",
 			"importance": 37,
+			"born": "1145-06",
+			"died": "1218-09-07",
 			"office": "Q132050",
 			"from": "1183",
 			"to": "1186"
@@ -206,6 +233,8 @@
 			"name": "Isaac Komnenos of Cyprus",
 			"wiki": "Isaac_Komnenos_of_Cyprus",
 			"importance": 26,
+			"born": "1155",
+			"died": "1196",
 			"office": "Q132050",
 			"from": "1185",
 			"to": "1191"
@@ -215,6 +244,7 @@
 			"name": "Korguz",
 			"wiki": "Korguz",
 			"importance": 10,
+			"died": "1242",
 			"office": "Q132050",
 			"from": "1235",
 			"to": "1242"
@@ -233,6 +263,7 @@
 			"name": "Nasir al-Din Abu al-Fath Abd al-Rahim ibn Abi Mansur",
 			"wiki": "Nasir_al-Din_Abu_al-Fath_Abd_al-Rahim_ibn_Abi_Mansur",
 			"importance": 2,
+			"died": "1257",
 			"office": "Q132050",
 			"from": "1256-05"
 		},
@@ -241,6 +272,8 @@
 			"name": "Timurtash",
 			"wiki": "Timurtash",
 			"importance": 11,
+			"born": "1298",
+			"died": "1328",
 			"office": "Q132050",
 			"from": "1319",
 			"to": "1327"
@@ -249,6 +282,8 @@
 			"wd": "Q3424904",
 			"name": "Renaud IV de Pons",
 			"importance": 2,
+			"born": "1291",
+			"died": "1356-09-27",
 			"office": "Q132050",
 			"from": "1339",
 			"to": "1342"
@@ -258,6 +293,7 @@
 			"name": "Henri II de Villars",
 			"wiki": "Henri_de_Villars_(died_1354)",
 			"importance": 3,
+			"died": "1354",
 			"office": "Q132050",
 			"from": "1343",
 			"to": "1349"
@@ -266,6 +302,7 @@
 			"wd": "Q25514685",
 			"name": "Hugues de Genève,",
 			"importance": 3,
+			"died": "1365-11-20",
 			"office": "Q132050",
 			"from": "1349",
 			"to": "1355"
@@ -274,6 +311,8 @@
 			"wd": "Q3172611",
 			"name": "Jean III de Bueil",
 			"importance": 1,
+			"born": "1335",
+			"died": "1405-11-15",
 			"office": "Q132050",
 			"from": "1369"
 		},
@@ -295,6 +334,8 @@
 		{
 			"wd": "Q133888225",
 			"name": "Q133888225",
+			"born": "1393",
+			"died": "1466",
 			"office": "Q132050",
 			"from": "1426-09-10",
 			"to": "1427-01-16"
@@ -303,6 +344,8 @@
 			"wd": "Q111235764",
 			"name": "Jan van Uitkerke",
 			"importance": 1,
+			"born": "1400",
+			"died": "1441",
 			"office": "Q132050",
 			"from": "1428",
 			"to": "1440"
@@ -318,6 +361,7 @@
 			"wd": "Q19629211",
 			"name": "Olivier de Feschal",
 			"importance": 1,
+			"died": "1500~c",
 			"office": "Q132050",
 			"from": "1430"
 		},
@@ -331,6 +375,8 @@
 			"wd": "Q16661281",
 			"name": "Louis Bastet de Crussol",
 			"importance": 3,
+			"born": "1420~d",
+			"died": "1473-08-20",
 			"office": "Q132050",
 			"from": "1463",
 			"to": "1472"
@@ -339,6 +385,7 @@
 			"wd": "Q125676769",
 			"name": "Q125676769",
 			"importance": 2,
+			"died": "1470",
 			"office": "Q132050",
 			"from": "1465",
 			"to": "1470"
@@ -348,6 +395,8 @@
 			"name": "Ajwad ibn Zamil",
 			"wiki": "Ajwad_ibn_Zamil",
 			"importance": 6,
+			"born": "1418-10",
+			"died": "1505",
 			"office": "Q132050",
 			"from": "1470",
 			"to": "1497"
@@ -356,6 +405,8 @@
 			"wd": "Q104050436",
 			"name": "Jehan Merichon",
 			"importance": 2,
+			"born": "1410",
+			"died": "1498",
 			"office": "Q132050",
 			"from": "1471"
 		},
@@ -364,6 +415,8 @@
 			"name": "Pedro de Vera",
 			"wiki": "Pedro_de_Vera",
 			"importance": 7,
+			"born": "1430",
+			"died": "1505-07",
 			"office": "Q132050",
 			"from": "1480-02-13",
 			"to": "1491-04-08"
@@ -372,6 +425,8 @@
 			"wd": "Q46573633",
 			"name": "Jean de Doyat",
 			"importance": 2,
+			"born": "1445",
+			"died": "1498",
 			"office": "Q132050",
 			"from": "1480",
 			"to": "1482"
@@ -381,6 +436,8 @@
 			"name": "Jean de Baudricourt",
 			"wiki": "Jean_de_Baudricourt",
 			"importance": 3,
+			"born": "1435",
+			"died": "1499-05-11",
 			"office": "Q132050",
 			"from": "1481",
 			"to": "1499"
@@ -390,6 +447,8 @@
 			"name": "Palamede de Forbin",
 			"wiki": "Palamède_de_Forbin",
 			"importance": 5,
+			"born": "1433",
+			"died": "1508-02-22",
 			"office": "Q132050",
 			"from": "1481-12-28"
 		},
@@ -403,6 +462,7 @@
 			"wd": "Q125604936",
 			"name": "Q125604936",
 			"importance": 2,
+			"died": "1511",
 			"office": "Q132050",
 			"from": "1497",
 			"to": "1511"
@@ -411,6 +471,8 @@
 			"wd": "Q46552109",
 			"name": "Pierre de Saint-André",
 			"importance": 1,
+			"born": "1460",
+			"died": "1524-05-28",
 			"office": "Q132050",
 			"from": "1499",
 			"to": "1509"
@@ -420,6 +482,8 @@
 			"name": "Mohammad Khan Ustajlu",
 			"wiki": "Mohammad_Khan_Ustajlu",
 			"importance": 8,
+			"born": "1401~c",
+			"died": "1514-08-23",
 			"office": "Q132050",
 			"from": "1506",
 			"to": "1524-09-02"
@@ -428,6 +492,7 @@
 			"wd": "Q125604716",
 			"name": "Q125604716",
 			"importance": 2,
+			"died": "1524",
 			"office": "Q132050",
 			"from": "1511",
 			"to": "1516"
@@ -445,6 +510,8 @@
 			"name": "Sayyida al-Hurra",
 			"wiki": "Sayyida_al_Hurra",
 			"importance": 32,
+			"born": "1485",
+			"died": "1561",
 			"office": "Q132050",
 			"from": "1515",
 			"to": "1542"
@@ -454,6 +521,7 @@
 			"name": "Muqrin ibn Zamil",
 			"wiki": "Muqrin_ibn_Zamil",
 			"importance": 4,
+			"died": "1521-07-30",
 			"office": "Q132050",
 			"from": "1516",
 			"to": "1521"
@@ -462,6 +530,8 @@
 			"wd": "Q25430518",
 			"name": "Simão Correia",
 			"importance": 1,
+			"born": "1500~c",
+			"died": "1600~c",
 			"office": "Q132050",
 			"from": "1516",
 			"to": "1517"
@@ -471,6 +541,8 @@
 			"name": "Gonzalo Fernández de Oviedo y Valdés",
 			"wiki": "Gonzalo_Fernández_de_Oviedo_y_Valdés",
 			"importance": 23,
+			"born": "1478",
+			"died": "1557-07-16",
 			"office": "Q132050",
 			"from": "1520"
 		},
@@ -494,6 +566,8 @@
 			"wd": "Q2748963",
 			"name": "Adrien of Croÿ",
 			"importance": 5,
+			"born": "1475",
+			"died": "1553",
 			"office": "Q132050",
 			"from": "1524",
 			"to": "1553"
@@ -502,6 +576,7 @@
 			"wd": "Q125623867",
 			"name": "Q125623867",
 			"importance": 1,
+			"died": "1525",
 			"office": "Q132050",
 			"from": "1524",
 			"to": "1525"
@@ -527,6 +602,8 @@
 			"name": "Marcos de Aguilar",
 			"wiki": "Marcos_de_Aguilar",
 			"importance": 2,
+			"born": "1500~c",
+			"died": "1527-03-11",
 			"office": "Q132050",
 			"from": "1526-07-26",
 			"to": "1527-03-11"
@@ -535,6 +612,8 @@
 			"wd": "Q65127530",
 			"name": "Charles Chabot, Baron de Jarnac",
 			"importance": 2,
+			"born": "1487",
+			"died": "1559",
 			"office": "Q132050",
 			"from": "1527"
 		},
@@ -542,6 +621,8 @@
 			"wd": "Q45889543",
 			"name": "Pedro de Navarra y de la Cueva",
 			"importance": 2,
+			"born": "1499",
+			"died": "1556-03-12",
 			"office": "Q132050",
 			"from": "1530",
 			"to": "1532"
@@ -550,6 +631,8 @@
 			"wd": "Q45889543",
 			"name": "Pedro de Navarra y de la Cueva",
 			"importance": 2,
+			"born": "1499",
+			"died": "1556-03-12",
 			"office": "Q132050",
 			"from": "1532",
 			"to": "1537"
@@ -559,6 +642,8 @@
 			"name": "Pedro de Mendoza",
 			"wiki": "Pedro_de_Mendoza",
 			"importance": 33,
+			"born": "1487",
+			"died": "1537-07-03",
 			"office": "Q132050",
 			"from": "1534",
 			"to": "1537"
@@ -568,6 +653,8 @@
 			"name": "Juan de Ayolas",
 			"wiki": "Juan_de_Ayolas",
 			"importance": 14,
+			"born": "1500",
+			"died": "1537",
 			"office": "Q132050",
 			"from": "1537",
 			"to": "1539"
@@ -585,6 +672,8 @@
 			"name": "Domingo Martínez de Irala",
 			"wiki": "Domingo_Martínez_de_Irala",
 			"importance": 17,
+			"born": "1509",
+			"died": "1556",
 			"office": "Q132050",
 			"from": "1539",
 			"to": "1541"
@@ -593,6 +682,8 @@
 			"wd": "Q2748963",
 			"name": "Adrien of Croÿ",
 			"importance": 5,
+			"born": "1475",
+			"died": "1553",
 			"office": "Q132050",
 			"from": "1540",
 			"to": "1553"
@@ -602,6 +693,8 @@
 			"name": "Álvar Núñez Cabeza de Vaca",
 			"wiki": "Álvar_Núñez_Cabeza_de_Vaca",
 			"importance": 41,
+			"born": "1485~d",
+			"died": "1559",
 			"office": "Q132050",
 			"from": "1541",
 			"to": "1544"
@@ -610,6 +703,8 @@
 			"wd": "Q2856892",
 			"name": "Antoine de Lettes-Desprez de Montpezat",
 			"importance": 4,
+			"born": "1490",
+			"died": "1544",
 			"office": "Q132050",
 			"from": "1541"
 		},
@@ -617,6 +712,8 @@
 			"wd": "Q5700170",
 			"name": "Antonio de Cháves",
 			"importance": 1,
+			"born": "1516",
+			"died": "1599~c",
 			"office": "Q132050",
 			"from": "1541",
 			"to": "1541"
@@ -626,6 +723,8 @@
 			"name": "Domingo Martínez de Irala",
 			"wiki": "Domingo_Martínez_de_Irala",
 			"importance": 17,
+			"born": "1509",
+			"died": "1556",
 			"office": "Q132050",
 			"from": "1544",
 			"to": "1552"
@@ -635,6 +734,8 @@
 			"name": "Ferdinando Sanseverino, Prince of Salerno",
 			"wiki": "Ferdinando_Sanseverino,_Prince_of_Salerno",
 			"importance": 7,
+			"born": "1507-01-18",
+			"died": "1568",
 			"office": "Q132050",
 			"from": "1545"
 		},
@@ -650,6 +751,8 @@
 			"wd": "Q5700170",
 			"name": "Antonio de Cháves",
 			"importance": 1,
+			"born": "1516",
+			"died": "1599~c",
 			"office": "Q132050",
 			"from": "1546",
 			"to": "1550"
@@ -658,6 +761,8 @@
 			"wd": "Q45889543",
 			"name": "Pedro de Navarra y de la Cueva",
 			"importance": 2,
+			"born": "1499",
+			"died": "1556-03-12",
 			"office": "Q132050",
 			"from": "1548"
 		},
@@ -665,6 +770,8 @@
 			"wd": "Q3132201",
 			"name": "Henri d'Apremont",
 			"importance": 1,
+			"born": "1509-11-14",
+			"died": "1578-03-30",
 			"office": "Q132050",
 			"from": "1552",
 			"to": "1573"
@@ -673,6 +780,8 @@
 			"wd": "Q113542045",
 			"name": "Juan de Moncayo",
 			"importance": 1,
+			"born": "1533",
+			"died": "1567",
 			"office": "Q132050",
 			"from": "1553",
 			"to": "1566"
@@ -682,18 +791,22 @@
 			"name": "Charles de Berlaymont",
 			"wiki": "Charles_de_Berlaymont",
 			"importance": 8,
+			"born": "1510",
+			"died": "1578-06-14",
 			"office": "Q132050",
 			"from": "1554"
 		},
 		{
 			"wd": "Q127784226",
 			"name": "Louis Adhémar de Monteil comte de Grignan",
+			"died": "1558-11-19",
 			"office": "Q132050",
 			"from": "1557-09-02"
 		},
 		{
 			"wd": "Q108571078",
 			"name": "Cesare Brancaccio",
+			"born": "1515",
 			"office": "Q132050",
 			"from": "1557-11-01",
 			"to": "1559-03-16"
@@ -703,6 +816,8 @@
 			"name": "Louis Prévost de Sansac",
 			"wiki": "Louis_Prévost_de_Sansac",
 			"importance": 5,
+			"born": "1496",
+			"died": "1576",
 			"office": "Q132050",
 			"from": "1559"
 		},
@@ -718,6 +833,8 @@
 			"wd": "Q55226658",
 			"name": "Camillo Caula",
 			"importance": 1,
+			"born": "1500",
+			"died": "1571-11-11",
 			"office": "Q132050",
 			"from": "1560",
 			"to": "1571"
@@ -726,6 +843,8 @@
 			"wd": "Q31179127",
 			"name": "Namgung Chim",
 			"importance": 1,
+			"born": "1513",
+			"died": "1573",
 			"office": "Q132050",
 			"from": "1564"
 		},
@@ -733,6 +852,7 @@
 			"wd": "Q3086298",
 			"name": "François de Pérusse des Cars",
 			"importance": 1,
+			"died": "1597~d",
 			"office": "Q132050",
 			"from": "1565"
 		},
@@ -741,6 +861,7 @@
 			"name": "Karma Tseten",
 			"wiki": "Karma_Tseten",
 			"importance": 6,
+			"died": "1599",
 			"office": "Q132050",
 			"from": "1565",
 			"to": "1599"
@@ -750,12 +871,16 @@
 			"name": "Troilus de Mesqouez",
 			"wiki": "Troilus_de_Mesqouez",
 			"importance": 4,
+			"born": "1536",
+			"died": "1606",
 			"office": "Q132050",
 			"from": "1565"
 		},
 		{
 			"wd": "Q133457094",
 			"name": "Pedro Ponce de León",
+			"born": "1503",
+			"died": "1569-04-02",
 			"office": "Q132050",
 			"from": "1566-05-18",
 			"to": "1569-04-02"
@@ -765,12 +890,16 @@
 			"name": "Nicolas Durand de Villegaignon",
 			"wiki": "Nicolas_Durand_de_Villegagnon",
 			"importance": 19,
+			"born": "1510",
+			"died": "1571-01-09",
 			"office": "Q132050",
 			"from": "1567"
 		},
 		{
 			"wd": "Q104649270",
 			"name": "Antoine de Lenche",
+			"born": "1540",
+			"died": "1588-08-28",
 			"office": "Q132050",
 			"from": "1568",
 			"to": "1588"
@@ -779,6 +908,7 @@
 			"wd": "Q51881429",
 			"name": "Ortún de Velasco",
 			"importance": 1,
+			"born": "1501~c",
 			"office": "Q132050",
 			"from": "1571",
 			"to": "1571"
@@ -794,6 +924,7 @@
 		{
 			"wd": "Q127776801",
 			"name": "Louis de Castellane Adhémar de Monteil comte de Grignan",
+			"died": "1598",
 			"office": "Q132050",
 			"from": "1574"
 		},
@@ -802,6 +933,8 @@
 			"name": "Juan de Pimentel",
 			"wiki": "Juan_de_Pimentel",
 			"importance": 4,
+			"born": "1600~c",
+			"died": "1586",
 			"office": "Q132050",
 			"from": "1576-05-08",
 			"to": "1583-11-21"
@@ -810,6 +943,7 @@
 			"wd": "Q136464664",
 			"name": "Q136464664",
 			"importance": 1,
+			"died": "1606-05-19",
 			"office": "Q132050",
 			"from": "1576-06-07",
 			"to": "1594-10-06"
@@ -818,6 +952,7 @@
 			"wd": "Q5670315",
 			"name": "Alonso de Espinosa",
 			"importance": 1,
+			"born": "1600~c",
 			"office": "Q132050",
 			"from": "1577"
 		},
@@ -826,6 +961,8 @@
 			"name": "Guy de Saint-Gelais de Lansac",
 			"wiki": "Guy_de_Saint-Gelais",
 			"importance": 3,
+			"born": "1544-12-03",
+			"died": "1622",
 			"office": "Q132050",
 			"from": "1578"
 		},
@@ -834,6 +971,8 @@
 			"name": "Bakht-un-Nissa Begum",
 			"wiki": "Bakht-un-Nissa_Begum",
 			"importance": 8,
+			"born": "1547",
+			"died": "1608-06-02",
 			"office": "Q132050",
 			"from": "1581"
 		},
@@ -841,6 +980,7 @@
 			"wd": "Q10286117",
 			"name": "Frutuoso Barbosa",
 			"importance": 1,
+			"born": "1501~c",
 			"office": "Q132050",
 			"from": "1582",
 			"to": "1585"
@@ -849,6 +989,7 @@
 			"wd": "Q10286117",
 			"name": "Frutuoso Barbosa",
 			"importance": 1,
+			"born": "1501~c",
 			"office": "Q132050",
 			"from": "1586",
 			"to": "1594"
@@ -857,6 +998,7 @@
 			"wd": "Q10312245",
 			"name": "João Tavares",
 			"importance": 1,
+			"born": "1501~c",
 			"office": "Q132050",
 			"from": "1586",
 			"to": "1586"
@@ -866,6 +1008,8 @@
 			"name": "François de Bonne, Duke of Lesdiguières",
 			"wiki": "François_de_Bonne,_Duke_of_Lesdiguières",
 			"importance": 15,
+			"born": "1543-04-11",
+			"died": "1626-09-21",
 			"office": "Q132050",
 			"from": "1591"
 		},
@@ -874,6 +1018,8 @@
 			"name": "Françoise de Cezelli",
 			"wiki": "Françoise_de_Cezelli",
 			"importance": 5,
+			"born": "1558-06-01",
+			"died": "1615-10-16",
 			"office": "Q132050",
 			"from": "1593"
 		},
@@ -882,6 +1028,8 @@
 			"name": "Charles Blount, 8th Baron Mountjoy",
 			"wiki": "Charles_Blount,_8th_Baron_Mountjoy",
 			"importance": 10,
+			"born": "1563",
+			"died": "1606-04-03",
 			"office": "Q132050",
 			"from": "1594"
 		},
@@ -889,6 +1037,8 @@
 			"wd": "Q13425240",
 			"name": "Arvid Henrikinpoika Tavast",
 			"importance": 2,
+			"born": "1540",
+			"died": "1599-09-30",
 			"office": "Q132050",
 			"from": "1598",
 			"to": "1599"
@@ -897,6 +1047,8 @@
 			"wd": "Q15967163",
 			"name": "René de La Tour Gouvernet",
 			"importance": 2,
+			"born": "1543",
+			"died": "1619-09-21",
 			"office": "Q132050",
 			"from": "1600"
 		},
@@ -905,6 +1057,8 @@
 			"name": "Alonso de Ribera",
 			"wiki": "Alonso_de_Ribera",
 			"importance": 8,
+			"born": "1560",
+			"died": "1617-03-09",
 			"office": "Q132050",
 			"from": "1601-02-11",
 			"to": "1605"
@@ -922,6 +1076,8 @@
 			"name": "Edward Blayney, 1st Baron Blayney",
 			"wiki": "Edward_Blayney,_1st_Baron_Blayney",
 			"importance": 2,
+			"born": "1570",
+			"died": "1629-02-11",
 			"office": "Q132050",
 			"from": "1604"
 		},
@@ -930,6 +1086,8 @@
 			"name": "Alonso de Ribera",
 			"wiki": "Alonso_de_Ribera",
 			"importance": 8,
+			"born": "1560",
+			"died": "1617-03-09",
 			"office": "Q132050",
 			"from": "1606-01-21",
 			"to": "1611-01-21"
@@ -939,6 +1097,8 @@
 			"name": "Pierre Dugua, Sieur de Mons",
 			"wiki": "Pierre_Dugua,_Sieur_de_Mons",
 			"importance": 12,
+			"born": "1558",
+			"died": "1628-02-22",
 			"office": "Q132050",
 			"from": "1610",
 			"to": "1618"
@@ -948,6 +1108,8 @@
 			"name": "Alonso de Ribera",
 			"wiki": "Alonso_de_Ribera",
 			"importance": 8,
+			"born": "1560",
+			"died": "1617-03-09",
 			"office": "Q132050",
 			"from": "1612",
 			"to": "1617-03-09"
@@ -957,6 +1119,8 @@
 			"name": "François de Bonne, Duke of Lesdiguières",
 			"wiki": "François_de_Bonne,_Duke_of_Lesdiguières",
 			"importance": 15,
+			"born": "1543-04-11",
+			"died": "1626-09-21",
 			"office": "Q132050",
 			"from": "1612"
 		},
@@ -964,6 +1128,8 @@
 			"wd": "Q113549616",
 			"name": "Aleix de Marimon-Jafre i de Comallonga",
 			"importance": 1,
+			"born": "1570",
+			"died": "1643",
 			"office": "Q132050",
 			"from": "1613",
 			"to": "1639"
@@ -973,6 +1139,8 @@
 			"name": "Laurens Reael",
 			"wiki": "Laurens_Reael",
 			"importance": 14,
+			"born": "1583-10-22",
+			"died": "1637-10-21",
 			"office": "Q132050",
 			"from": "1613"
 		},
@@ -981,6 +1149,8 @@
 			"name": "Bernardino de Ceballos",
 			"wiki": "Bernardino_de_Ceballos",
 			"importance": 2,
+			"born": "1550~c",
+			"died": "1699~c",
 			"office": "Q132050",
 			"from": "1614",
 			"to": "1618"
@@ -990,6 +1160,8 @@
 			"name": "Cristobal Lechuga",
 			"wiki": "Cristobal_Lechuga",
 			"importance": 4,
+			"born": "1557",
+			"died": "1622",
 			"office": "Q132050",
 			"from": "1614",
 			"to": "1622"
@@ -997,6 +1169,7 @@
 		{
 			"wd": "Q116053794",
 			"name": "Henry de Beaumanoir, Marquis de Lavardin",
+			"died": "1633-05",
 			"office": "Q132050",
 			"from": "1614"
 		},
@@ -1012,6 +1185,7 @@
 			"wd": "Q139793877",
 			"name": "Diego Palomeque de Acuña",
 			"importance": 1,
+			"died": "1618-02-12",
 			"office": "Q132050",
 			"from": "1615-11-08"
 		},
@@ -1020,6 +1194,8 @@
 			"name": "Laurens Reael",
 			"wiki": "Laurens_Reael",
 			"importance": 14,
+			"born": "1583-10-22",
+			"died": "1637-10-21",
 			"office": "Q132050",
 			"from": "1616",
 			"to": "1619"
@@ -1027,6 +1203,8 @@
 		{
 			"wd": "Q110493462",
 			"name": "Diego de Escobedo y Gallego",
+			"born": "1562",
+			"died": "1632",
 			"office": "Q132050",
 			"from": "1622",
 			"to": "1626"
@@ -1035,6 +1213,8 @@
 			"wd": "Q3160228",
 			"name": "Jacques d'Estampes de Valençay",
 			"importance": 2,
+			"born": "1579-11",
+			"died": "1639-11-21",
 			"office": "Q132050",
 			"from": "1626",
 			"to": "1632"
@@ -1043,6 +1223,8 @@
 			"wd": "Q5975045",
 			"name": "Nils Assersson Mannersköld",
 			"importance": 4,
+			"born": "1586",
+			"died": "1655-03-30",
 			"office": "Q132050",
 			"from": "1626",
 			"to": "1642"
@@ -1052,6 +1234,8 @@
 			"name": "Pierre Belain d'Esnambuc",
 			"wiki": "Pierre_Belain_d'Esnambuc",
 			"importance": 8,
+			"born": "1585-03-09",
+			"died": "1636-12",
 			"office": "Q132050",
 			"from": "1626",
 			"to": "1635-12"
@@ -1060,6 +1244,8 @@
 			"wd": "Q5952964",
 			"name": "Juan de Agüero",
 			"importance": 1,
+			"born": "1501~c",
+			"died": "1699~c",
 			"office": "Q132050",
 			"from": "1627",
 			"to": "1630"
@@ -1068,12 +1254,15 @@
 			"wd": "Q1696679",
 			"name": "Johan Wolfert van Brederode",
 			"importance": 5,
+			"born": "1599-06-12",
+			"died": "1655-09-03",
 			"office": "Q132050",
 			"from": "1630-01-27"
 		},
 		{
 			"wd": "Q123475474",
 			"name": "Q123475474",
+			"born": "1562",
 			"office": "Q132050",
 			"from": "1630-04-05"
 		},
@@ -1081,6 +1270,8 @@
 			"wd": "Q21707767",
 			"name": "Johan Albert II, Count of Solms-Braunfels",
 			"importance": 3,
+			"born": "1599-06-02",
+			"died": "1648-09-23",
 			"office": "Q132050",
 			"from": "1630",
 			"to": "1641"
@@ -1089,6 +1280,8 @@
 			"wd": "Q5975045",
 			"name": "Nils Assersson Mannersköld",
 			"importance": 4,
+			"born": "1586",
+			"died": "1655-03-30",
 			"office": "Q132050",
 			"from": "1633",
 			"to": "1642"
@@ -1098,6 +1291,8 @@
 			"name": "Jacques Dyel du Parquet",
 			"wiki": "Jacques_Dyel_du_Parquet",
 			"importance": 3,
+			"born": "1606",
+			"died": "1658-01-03",
 			"office": "Q132050",
 			"from": "1636-09",
 			"to": "1646-02"
@@ -1106,6 +1301,8 @@
 			"wd": "Q28939925",
 			"name": "Jean-Baptiste de Labeaume",
 			"importance": 3,
+			"born": "1593",
+			"died": "1641-12-21",
 			"office": "Q132050",
 			"from": "1637-03-20"
 		},
@@ -1113,6 +1310,8 @@
 			"wd": "Q21707767",
 			"name": "Johan Albert II, Count of Solms-Braunfels",
 			"importance": 3,
+			"born": "1599-06-02",
+			"died": "1648-09-23",
 			"office": "Q132050",
 			"from": "1641",
 			"to": "1648"
@@ -1120,6 +1319,7 @@
 		{
 			"wd": "Q95237623",
 			"name": "Michel Sublet d'Heudicourt",
+			"died": "1665",
 			"office": "Q132050",
 			"from": "1641"
 		},
@@ -1128,6 +1328,8 @@
 			"name": "Johan Printz",
 			"wiki": "Johan_Björnsson_Printz",
 			"importance": 8,
+			"born": "1592-07-20",
+			"died": "1663-05-03",
 			"office": "Q132050",
 			"from": "1642",
 			"to": "1653"
@@ -1136,6 +1338,8 @@
 			"wd": "Q3159811",
 			"name": "Jacques Pronis",
 			"importance": 3,
+			"born": "1619-10-06",
+			"died": "1655-05-23",
 			"office": "Q132050",
 			"from": "1642-12-01"
 		},
@@ -1143,6 +1347,8 @@
 			"wd": "Q3525223",
 			"name": "Tomàs de Banyuls i d'Orís",
 			"importance": 2,
+			"born": "1619",
+			"died": "1659-05-05",
 			"office": "Q132050",
 			"from": "1643-01-30",
 			"to": "1654-04-27"
@@ -1150,6 +1356,8 @@
 		{
 			"wd": "Q56182105",
 			"name": "William Owen",
+			"born": "1607",
+			"died": "1670",
 			"office": "Q132050",
 			"from": "1644",
 			"to": "1647"
@@ -1159,6 +1367,8 @@
 			"name": "René de Longueil",
 			"wiki": "René_de_Longueil",
 			"importance": 3,
+			"born": "1596",
+			"died": "1677-09-01",
 			"office": "Q132050",
 			"from": "1645",
 			"to": "1653"
@@ -1177,6 +1387,8 @@
 			"name": "Robert Douglas, Count of Skenninge",
 			"wiki": "Robert_Douglas,_Count_of_Skenninge",
 			"importance": 12,
+			"born": "1611-03-17",
+			"died": "1662-05-28",
 			"office": "Q132050",
 			"from": "1646",
 			"to": "1650"
@@ -1186,6 +1398,8 @@
 			"name": "George Frederick, Prince of Nassau-Siegen",
 			"wiki": "George_Frederick_of_Nassau-Siegen",
 			"importance": 12,
+			"born": "1606-02-23",
+			"died": "1674-10-02",
 			"office": "Q132050",
 			"from": "1648",
 			"to": "1658"
@@ -1195,6 +1409,8 @@
 			"name": "Étienne de Flacourt",
 			"wiki": "Étienne_de_Flacourt",
 			"importance": 15,
+			"born": "1607",
+			"died": "1660-06-10",
 			"office": "Q132050",
 			"from": "1648-12"
 		},
@@ -1203,6 +1419,8 @@
 			"name": "Shang Kexi",
 			"wiki": "Shang_Kexi",
 			"importance": 11,
+			"born": "1604-08-25",
+			"died": "1676-11-12",
 			"office": "Q132050",
 			"from": "1649"
 		},
@@ -1217,12 +1435,16 @@
 		{
 			"wd": "Q110644876",
 			"name": "François Sagarre",
+			"born": "1620",
+			"died": "1688-11",
 			"office": "Q132050",
 			"from": "1654-04-27"
 		},
 		{
 			"wd": "Q110644876",
 			"name": "François Sagarre",
+			"born": "1620",
+			"died": "1688-11",
 			"office": "Q132050",
 			"from": "1654-04-27"
 		},
@@ -1230,12 +1452,15 @@
 			"wd": "Q3159811",
 			"name": "Jacques Pronis",
 			"importance": 3,
+			"born": "1619-10-06",
+			"died": "1655-05-23",
 			"office": "Q132050",
 			"from": "1655"
 		},
 		{
 			"wd": "Q124486497",
 			"name": "Luc de Champmargou",
+			"died": "1672-12-06",
 			"office": "Q132050",
 			"from": "1655"
 		},
@@ -1244,6 +1469,8 @@
 			"name": "George Frederick, Prince of Nassau-Siegen",
 			"wiki": "George_Frederick_of_Nassau-Siegen",
 			"importance": 12,
+			"born": "1606-02-23",
+			"died": "1674-10-02",
 			"office": "Q132050",
 			"from": "1658",
 			"to": "1674"
@@ -1253,6 +1480,8 @@
 			"name": "Charles d'Hovyne",
 			"wiki": "Charles_de_Hovyne",
 			"importance": 4,
+			"born": "1596-08-20",
+			"died": "1671-04-13",
 			"office": "Q132050",
 			"from": "1660"
 		},
@@ -1260,6 +1489,8 @@
 			"wd": "Q3120342",
 			"name": "Guillaume de Guitaut",
 			"importance": 1,
+			"born": "1626-10-05",
+			"died": "1685-12-27",
 			"office": "Q132050",
 			"from": "1661",
 			"to": "1685-12-27"
@@ -1267,6 +1498,8 @@
 		{
 			"wd": "Q118705700",
 			"name": "Jacques de Boisseret de Téméricourt",
+			"born": "1641",
+			"died": "1672",
 			"office": "Q132050",
 			"from": "1665-02-10"
 		},
@@ -1275,6 +1508,8 @@
 			"name": "Henri de Bourbon, Duke of Verneuil",
 			"wiki": "Henri,_Duke_of_Verneuil",
 			"importance": 8,
+			"born": "1601-11-04",
+			"died": "1682-05-28",
 			"office": "Q132050",
 			"from": "1666"
 		},
@@ -1283,6 +1518,8 @@
 			"name": "Diego de Villalba y Toledo",
 			"wiki": "Diego_de_Villalba_y_Toledo",
 			"importance": 6,
+			"born": "1610",
+			"died": "1680",
 			"office": "Q132050",
 			"from": "1667-01-12",
 			"to": "1671-06-02"
@@ -1299,6 +1536,8 @@
 			"name": "François-Michel le Tellier, Marquis de Louvois",
 			"wiki": "François-Michel_le_Tellier,_Marquis_de_Louvois",
 			"importance": 31,
+			"born": "1641-01-18",
+			"died": "1691-07-16",
 			"office": "Q132050",
 			"from": "1668-02-08",
 			"to": "1668-06-09"
@@ -1307,6 +1546,8 @@
 			"wd": "Q49104619",
 			"name": "Lennart Ribbing",
 			"importance": 1,
+			"born": "1631",
+			"died": "1697-08-15",
 			"office": "Q132050",
 			"from": "1668",
 			"to": "1675-10-05"
@@ -1314,18 +1555,23 @@
 		{
 			"wd": "Q61439125",
 			"name": "François de La La Trémoille, Marquis de Royan, Comte d'Olonne",
+			"born": "1637",
+			"died": "1690-06-12",
 			"office": "Q132050",
 			"from": "1670"
 		},
 		{
 			"wd": "Q101113184",
 			"name": "Jean-François de La Baume Le Blanc",
+			"born": "1642-01-03",
+			"died": "1676-10-13",
 			"office": "Q132050",
 			"from": "1670"
 		},
 		{
 			"wd": "Q124486497",
 			"name": "Luc de Champmargou",
+			"died": "1672-12-06",
 			"office": "Q132050",
 			"from": "1670"
 		},
@@ -1334,6 +1580,7 @@
 			"name": "William Stapleton",
 			"wiki": "Sir_William_Stapleton,_1st_Baronet",
 			"importance": 2,
+			"died": "1686-08-03",
 			"office": "Q132050",
 			"from": "1671",
 			"to": "1672"
@@ -1343,6 +1590,8 @@
 			"name": "François-Michel le Tellier, Marquis de Louvois",
 			"wiki": "François-Michel_le_Tellier,_Marquis_de_Louvois",
 			"importance": 31,
+			"born": "1641-01-18",
+			"died": "1691-07-16",
 			"office": "Q132050",
 			"from": "1674-05-15",
 			"to": "1675-07-30"
@@ -1352,6 +1601,8 @@
 			"name": "John Holmes",
 			"wiki": "John_Holmes_(Royal_Navy_officer)",
 			"importance": 1,
+			"born": "1640",
+			"died": "1683-05-28",
 			"office": "Q132050",
 			"from": "1675",
 			"to": "1683"
@@ -1359,6 +1610,8 @@
 		{
 			"wd": "Q106881198",
 			"name": "Jacques Caulier",
+			"born": "1620",
+			"died": "1679-11-05",
 			"office": "Q132050",
 			"from": "1676",
 			"to": "1679"
@@ -1367,6 +1620,8 @@
 			"wd": "Q94842575",
 			"name": "Carel Hartsinck",
 			"importance": 1,
+			"born": "1628-07-12",
+			"died": "1689-06-22",
 			"office": "Q132050",
 			"from": "1679",
 			"to": "1681"
@@ -1375,6 +1630,8 @@
 			"wd": "Q49104619",
 			"name": "Lennart Ribbing",
 			"importance": 1,
+			"born": "1631",
+			"died": "1697-08-15",
 			"office": "Q132050",
 			"from": "1680",
 			"to": "1686-11-10"
@@ -1383,6 +1640,8 @@
 			"wd": "Q109488089",
 			"name": "Alexis-Henri de Châtillon",
 			"importance": 3,
+			"born": "1652-05-05",
+			"died": "1737-03-17",
 			"office": "Q132050",
 			"from": "1683"
 		},
@@ -1391,6 +1650,8 @@
 			"name": "Henry Holmes",
 			"wiki": "Henry_Holmes_(Yarmouth_MP,_died_1738)",
 			"importance": 1,
+			"born": "1660",
+			"died": "1738-06-23",
 			"office": "Q132050",
 			"from": "1683",
 			"to": "1695"
@@ -1399,6 +1660,7 @@
 			"wd": "Q20479783",
 			"name": "János Giczy",
 			"importance": 1,
+			"died": "1589-01-07",
 			"office": "Q132050",
 			"from": "1685",
 			"to": "1688"
@@ -1408,6 +1670,7 @@
 			"name": "Robert Lundy",
 			"wiki": "Robert_Lundy",
 			"importance": 3,
+			"died": "1717",
 			"office": "Q132050",
 			"from": "1689-03-21",
 			"to": "1689-04-19"
@@ -1416,6 +1679,8 @@
 			"wd": "Q47495011",
 			"name": "Juan Beltrán y Pantoja",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1690-06-08",
 			"office": "Q132050",
 			"from": "1689-08-10",
 			"to": "1690-06-08"
@@ -1425,6 +1690,7 @@
 			"name": "André Cusaco",
 			"wiki": "André_Cusaco",
 			"importance": 2,
+			"born": "1601~c",
 			"office": "Q132050",
 			"from": "1694-08-29"
 		},
@@ -1432,6 +1698,8 @@
 			"wd": "Q5700183",
 			"name": "Antonio de Escobar y Gutiérrez",
 			"importance": 1,
+			"born": "1600~c",
+			"died": "1700~c",
 			"office": "Q132050",
 			"from": "1702",
 			"to": "1705"
@@ -1441,6 +1709,8 @@
 			"name": "Henry Holmes",
 			"wiki": "Henry_Holmes_(Yarmouth_MP,_died_1738)",
 			"importance": 1,
+			"born": "1660",
+			"died": "1738-06-23",
 			"office": "Q132050",
 			"from": "1702",
 			"to": "1714"
@@ -1449,6 +1719,8 @@
 			"wd": "Q28662900",
 			"name": "José de la Torre Vela",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1702",
 			"to": "1702"
@@ -1458,6 +1730,8 @@
 			"name": "George XI of Kartli",
 			"wiki": "George_XI",
 			"importance": 18,
+			"born": "1651",
+			"died": "1709-04-21",
 			"office": "Q132050",
 			"from": "1703",
 			"to": "1709-04-21"
@@ -1466,6 +1740,8 @@
 			"wd": "Q9014985",
 			"name": "José Ávalos de Mendoza",
 			"importance": 2,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1705",
 			"to": "1705"
@@ -1474,6 +1750,7 @@
 			"wd": "Q116652342",
 			"name": "Rodrigo de Peralta y Cascales",
 			"importance": 1,
+			"died": "1730-02-01",
 			"office": "Q132050",
 			"from": "1706"
 		},
@@ -1481,6 +1758,8 @@
 			"wd": "Q30901811",
 			"name": "Esteban de Urizar y Arespacochaga",
 			"importance": 2,
+			"born": "1700~c",
+			"died": "1724-05-04",
 			"office": "Q132050",
 			"from": "1707-06-12",
 			"to": "1724-05-04"
@@ -1489,6 +1768,8 @@
 			"wd": "Q4106921",
 			"name": "Mauritz Vellingk",
 			"importance": 6,
+			"born": "1651-10-31",
+			"died": "1727-07-10",
 			"office": "Q132050",
 			"from": "1710"
 		},
@@ -1497,6 +1778,8 @@
 			"name": "Michael Burke, 10th Earl of Clanricarde",
 			"wiki": "Michael_Burke,_10th_Earl_of_Clanricarde",
 			"importance": 3,
+			"born": "1686",
+			"died": "1736-11-28",
 			"office": "Q132050",
 			"from": "1712",
 			"to": "1714"
@@ -1506,6 +1789,8 @@
 			"name": "Éléonor Marie du Maine du Bourg",
 			"wiki": "Éléonore_Marie_du_Maine_du_Bourg",
 			"importance": 6,
+			"born": "1655-09-14",
+			"died": "1739-01-15",
 			"office": "Q132050",
 			"from": "1713"
 		},
@@ -1513,6 +1798,8 @@
 			"wd": "Q12357015",
 			"name": "Zsigmond Kornis",
 			"importance": 4,
+			"born": "1677-08-10",
+			"died": "1731-12-15",
 			"office": "Q132050",
 			"from": "1713"
 		},
@@ -1521,6 +1808,8 @@
 			"name": "Philippe Pastour de Costebelle",
 			"wiki": "Philippe_Pastour_de_Costebelle",
 			"importance": 3,
+			"born": "1661-11",
+			"died": "1717-10",
 			"office": "Q132050",
 			"from": "1714",
 			"to": "1717"
@@ -1529,6 +1818,8 @@
 			"wd": "Q136344988",
 			"name": "Jonathan van Beuningen",
 			"importance": 1,
+			"born": "1678-10-09",
+			"died": "1724-05-02",
 			"office": "Q132050",
 			"from": "1715",
 			"to": "1719"
@@ -1536,6 +1827,8 @@
 		{
 			"wd": "Q136528932",
 			"name": "Q136528932",
+			"born": "1681-09-03",
+			"died": "1779-06-03",
 			"office": "Q132050",
 			"from": "1715"
 		},
@@ -1543,6 +1836,8 @@
 			"wd": "Q40685976",
 			"name": "Diego de la Haya Fernández",
 			"importance": 1,
+			"born": "1674-04-21",
+			"died": "1734-08",
 			"office": "Q132050",
 			"from": "1718-02-15",
 			"to": "1734-08"
@@ -1552,6 +1847,8 @@
 			"name": "Nicolas Roze",
 			"wiki": "Nicolas_Roze_(chevalier)",
 			"importance": 3,
+			"born": "1675-09-25",
+			"died": "1733-09-02",
 			"office": "Q132050",
 			"from": "1723"
 		},
@@ -1559,6 +1856,8 @@
 			"wd": "Q29169728",
 			"name": "Isidoro Ortiz de Haro",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1724",
 			"to": "1725"
@@ -1567,6 +1866,8 @@
 			"wd": "Q30905357",
 			"name": "Alonso de Alfaro",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1726",
 			"office": "Q132050",
 			"from": "1725",
 			"to": "1726"
@@ -1575,6 +1876,8 @@
 			"wd": "Q5717620",
 			"name": "Baltasar de Abarca y Velasco",
 			"importance": 1,
+			"born": "1601~c",
+			"died": "1799~c",
 			"office": "Q132050",
 			"from": "1727",
 			"to": "1730"
@@ -1583,6 +1886,8 @@
 			"wd": "Q35831052",
 			"name": "Baltazar de Abarca y Velasco",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1727",
 			"to": "1730"
@@ -1591,6 +1896,8 @@
 			"wd": "Q3155253",
 			"name": "Isak I Jakeli",
 			"importance": 3,
+			"born": "1650~c",
+			"died": "1750",
 			"office": "Q132050",
 			"from": "1727",
 			"to": "1736"
@@ -1600,6 +1907,8 @@
 			"name": "James Jurin",
 			"wiki": "James_Jurin",
 			"importance": 9,
+			"born": "1684-12-15",
+			"died": "1750-03-29",
 			"office": "Q132050",
 			"from": "1732"
 		},
@@ -1607,6 +1916,7 @@
 			"wd": "Q5791795",
 			"name": "Cristóbal Domínguez de Ovelar",
 			"importance": 1,
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1733",
 			"to": "1735"
@@ -1616,6 +1926,8 @@
 			"name": "John Richardson",
 			"wiki": "John_Richardson_(colonial_administrator)",
 			"importance": 1,
+			"born": "1679-03-16",
+			"died": "1741",
 			"office": "Q132050",
 			"from": "1735",
 			"to": "1741"
@@ -1624,6 +1936,8 @@
 			"wd": "Q20961891",
 			"name": "Louis Quentin de La Vienne",
 			"importance": 1,
+			"born": "1689-08-31",
+			"died": "1760-09-10",
 			"office": "Q132050",
 			"from": "1736",
 			"to": "1757"
@@ -1632,6 +1946,8 @@
 			"wd": "Q20961891",
 			"name": "Louis Quentin de La Vienne",
 			"importance": 1,
+			"born": "1689-08-31",
+			"died": "1760-09-10",
 			"office": "Q132050",
 			"from": "1736",
 			"to": "1757"
@@ -1640,6 +1956,8 @@
 			"wd": "Q20961891",
 			"name": "Louis Quentin de La Vienne",
 			"importance": 1,
+			"born": "1689-08-31",
+			"died": "1760-09-10",
 			"office": "Q132050",
 			"from": "1736"
 		},
@@ -1648,6 +1966,8 @@
 			"name": "Henri François de Ségur",
 			"wiki": "Henri_François,_comte_de_Ségur",
 			"importance": 6,
+			"born": "1689-06-01",
+			"died": "1751-06-18",
 			"office": "Q132050",
 			"from": "1737",
 			"to": "1751"
@@ -1657,6 +1977,8 @@
 			"name": "Louis César de La Baume Le Blanc",
 			"wiki": "Louis_César_de_La_Baume_Le_Blanc",
 			"importance": 8,
+			"born": "1708-10-09",
+			"died": "1780-11-16",
 			"office": "Q132050",
 			"from": "1739",
 			"to": "1754"
@@ -1665,6 +1987,8 @@
 			"wd": "Q4329553",
 			"name": "Aleksey Obolensky-Bely",
 			"importance": 3,
+			"born": "1684-05-30",
+			"died": "1760-01-31",
 			"office": "Q132050",
 			"from": "1740",
 			"to": "1741"
@@ -1673,6 +1997,8 @@
 			"wd": "Q3484548",
 			"name": "Simone Buonaccorsi",
 			"importance": 7,
+			"born": "1708-11-17",
+			"died": "1776-04-27",
 			"office": "Q132050",
 			"from": "1741-01-03",
 			"to": "1742"
@@ -1681,6 +2007,8 @@
 			"wd": "Q20961915",
 			"name": "Alain Magon de La Terlaye",
 			"importance": 1,
+			"born": "1676-02-01",
+			"died": "1748-04-28",
 			"office": "Q132050",
 			"from": "1741"
 		},
@@ -1688,6 +2016,8 @@
 			"wd": "Q4329553",
 			"name": "Aleksey Obolensky-Bely",
 			"importance": 3,
+			"born": "1684-05-30",
+			"died": "1760-01-31",
 			"office": "Q132050",
 			"from": "1741",
 			"to": "1743"
@@ -1696,6 +2026,8 @@
 			"wd": "Q93142548",
 			"name": "Jean-François de Creil",
 			"importance": 1,
+			"born": "1675",
+			"died": "1753-07-27",
 			"office": "Q132050",
 			"from": "1744"
 		},
@@ -1703,6 +2035,8 @@
 			"wd": "Q5693362",
 			"name": "Juan José de Clou",
 			"importance": 1,
+			"born": "1800~c",
+			"died": "1800~c",
 			"office": "Q132050",
 			"from": "1750",
 			"to": "1752"
@@ -1711,6 +2045,8 @@
 			"wd": "Q22248918",
 			"name": "Étienne Guinot de Monconseil",
 			"importance": 1,
+			"born": "1695-09-13",
+			"died": "1782-10-14",
 			"office": "Q132050",
 			"from": "1751",
 			"to": "1763"
@@ -1720,6 +2056,8 @@
 			"name": "Sadiq Khan Zand",
 			"wiki": "Sadeq_Khan_Zand",
 			"importance": 23,
+			"born": "1700",
+			"died": "1782",
 			"office": "Q132050",
 			"from": "1751",
 			"to": "1779"
@@ -1729,6 +2067,8 @@
 			"name": "Mateo Antonio de Mendoza",
 			"wiki": "Mateo_Antonio_de_Mendoza",
 			"importance": 1,
+			"born": "1696",
+			"died": "1773-03-07",
 			"office": "Q132050",
 			"from": "1753",
 			"to": "1761"
@@ -1738,6 +2078,8 @@
 			"name": "Augustin de Boschenry de Drucour",
 			"wiki": "Augustin_de_Boschenry_de_Drucour",
 			"importance": 3,
+			"born": "1703-03-27",
+			"died": "1762-08-28",
 			"office": "Q132050",
 			"from": "1754",
 			"to": "1758"
@@ -1747,6 +2089,8 @@
 			"name": "Jean Louis Quentin de Richebourg",
 			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
 			"importance": 4,
+			"born": "1723-05-26",
+			"died": "1813-12-07",
 			"office": "Q132050",
 			"from": "1755",
 			"to": "1789"
@@ -1755,6 +2099,8 @@
 			"wd": "Q28493881",
 			"name": "Pierre Mathieu Renault de Saint-Germain",
 			"importance": 1,
+			"born": "1697-07-08",
+			"died": "1777-03-25",
 			"office": "Q132050",
 			"from": "1755"
 		},
@@ -1762,6 +2108,8 @@
 			"wd": "Q3010479",
 			"name": "César Marie de Talaru",
 			"importance": 2,
+			"born": "1725-06-08",
+			"died": "1794-07-22",
 			"office": "Q132050",
 			"from": "1756"
 		},
@@ -1770,6 +2118,8 @@
 			"name": "Jean Louis Quentin de Richebourg",
 			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
 			"importance": 4,
+			"born": "1723-05-26",
+			"died": "1813-12-07",
 			"office": "Q132050",
 			"from": "1757",
 			"to": "1760"
@@ -1779,6 +2129,8 @@
 			"name": "Jean Louis Quentin de Richebourg",
 			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
 			"importance": 4,
+			"born": "1723-05-26",
+			"died": "1813-12-07",
 			"office": "Q132050",
 			"from": "1757",
 			"to": "1780"
@@ -1788,6 +2140,8 @@
 			"name": "Jonas Hanway",
 			"wiki": "Jonas_Hanway",
 			"importance": 13,
+			"born": "1712-08-12",
+			"died": "1786-09-05",
 			"office": "Q132050",
 			"from": "1758"
 		},
@@ -1803,6 +2157,8 @@
 			"wd": "Q18159368",
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
+			"born": "1754",
+			"died": "1822",
 			"office": "Q132050",
 			"from": "1760",
 			"to": "1775"
@@ -1812,6 +2168,8 @@
 			"name": "Robert Melville",
 			"wiki": "Robert_Melvill",
 			"importance": 5,
+			"born": "1723-10-23",
+			"died": "1809-08-29",
 			"office": "Q132050",
 			"from": "1760"
 		},
@@ -1819,6 +2177,8 @@
 			"wd": "Q5942498",
 			"name": "José Martínez Fontes",
 			"importance": 1,
+			"born": "1729",
+			"died": "1764-11-30",
 			"office": "Q132050",
 			"from": "1761",
 			"to": "1764"
@@ -1826,6 +2186,8 @@
 		{
 			"wd": "Q107293966",
 			"name": "Marc Antoine François Le Pellerin, Seigneur de Gauville, la Chartre-sur-le-Loir",
+			"born": "1703-09-15",
+			"died": "1772-02-15",
 			"office": "Q132050",
 			"from": "1761"
 		},
@@ -1834,6 +2196,8 @@
 			"name": "Emmanuel-Armand de Richelieu, duc d'Aiguillon",
 			"wiki": "Emmanuel_Armand_de_Vignerot_du_Plessis,_Duke_of_Aiguillon",
 			"importance": 18,
+			"born": "1720-07-31",
+			"died": "1788-09-01",
 			"office": "Q132050",
 			"from": "1762-03-01",
 			"to": "1788-09-01"
@@ -1842,6 +2206,8 @@
 			"wd": "Q28048947",
 			"name": "Carl Fredrik Törnflycht",
 			"importance": 1,
+			"born": "1711-10-21",
+			"died": "1767-04-21",
 			"office": "Q132050",
 			"from": "1762-06-28",
 			"to": "1766-10"
@@ -1851,6 +2217,8 @@
 			"name": "Henry Vane, 2nd Earl of Darlington",
 			"wiki": "Henry_Vane,_2nd_Earl_of_Darlington",
 			"importance": 6,
+			"born": "1726",
+			"died": "1792-09-08",
 			"office": "Q132050",
 			"from": "1763",
 			"to": "1792"
@@ -1859,6 +2227,8 @@
 			"wd": "Q1892568",
 			"name": "Marc Charles Frédéric de Sacconay",
 			"importance": 2,
+			"born": "1714",
+			"died": "1788-03-15",
 			"office": "Q132050",
 			"from": "1763",
 			"to": "1769"
@@ -1867,6 +2237,8 @@
 			"wd": "Q3168202",
 			"name": "Jean-Nicolas Dufort de Cheverny",
 			"importance": 2,
+			"born": "1731-02-03",
+			"died": "1802-02-28",
 			"office": "Q132050",
 			"from": "1764"
 		},
@@ -1874,12 +2246,16 @@
 			"wd": "Q9263526",
 			"name": "François Armand d’Usson",
 			"importance": 3,
+			"born": "1716",
+			"died": "1778",
 			"office": "Q132050",
 			"from": "1765"
 		},
 		{
 			"wd": "Q136419416",
 			"name": "Joseph Guillermin de Corny",
+			"born": "1704",
+			"died": "1769-01-19",
 			"office": "Q132050",
 			"from": "1766",
 			"to": "1768"
@@ -1889,6 +2265,7 @@
 			"name": "Carlos Morphi",
 			"wiki": "Carlos_Morphi",
 			"importance": 2,
+			"born": "1800~c",
 			"office": "Q132050",
 			"from": "1766-09-29",
 			"to": "1772-08-23"
@@ -1896,6 +2273,8 @@
 		{
 			"wd": "Q50328320",
 			"name": "Q50328320",
+			"born": "1738-07-07",
+			"died": "1808",
 			"office": "Q132050",
 			"from": "1767"
 		},
@@ -1904,6 +2283,8 @@
 			"name": "Gaspar de Portolà",
 			"wiki": "Gaspar_de_Portolá",
 			"importance": 28,
+			"born": "1716-01-01",
+			"died": "1786-10-10",
 			"office": "Q132050",
 			"from": "1768",
 			"to": "1770-07-09"
@@ -1912,6 +2293,8 @@
 			"wd": "Q125394380",
 			"name": "Joseph Roch Boyer de Fonscolombe",
 			"importance": 1,
+			"born": "1722",
+			"died": "1799-01",
 			"office": "Q132050",
 			"from": "1768"
 		},
@@ -1920,6 +2303,7 @@
 			"name": "Matías de Armona",
 			"wiki": "Matías_de_Armona",
 			"importance": 1,
+			"born": "1716",
 			"office": "Q132050",
 			"from": "1769-06-12",
 			"to": "1770-11-09"
@@ -1929,6 +2313,8 @@
 			"name": "Jeffery Amherst, 1st Baron Amherst",
 			"wiki": "Jeffery_Amherst,_1st_Baron_Amherst",
 			"importance": 27,
+			"born": "1717-01-29",
+			"died": "1797-08-03",
 			"office": "Q132050",
 			"from": "1770",
 			"to": "1794"
@@ -1937,6 +2323,8 @@
 			"wd": "Q121918036",
 			"name": "Jules-David Cromot du Bourg",
 			"importance": 2,
+			"born": "1725-01-25",
+			"died": "1786-10-13",
 			"office": "Q132050",
 			"from": "1774",
 			"to": "1786"
@@ -1945,6 +2333,8 @@
 			"wd": "Q29342034",
 			"name": "Sten Abraham Piper",
 			"importance": 1,
+			"born": "1738-09-19",
+			"died": "1813-06-12",
 			"office": "Q132050",
 			"from": "1774"
 		},
@@ -1952,6 +2342,8 @@
 			"wd": "Q29342034",
 			"name": "Sten Abraham Piper",
 			"importance": 1,
+			"born": "1738-09-19",
+			"died": "1813-06-12",
 			"office": "Q132050",
 			"from": "1774"
 		},
@@ -1960,6 +2352,8 @@
 			"name": "Guillaume de Bellecombe",
 			"wiki": "Guillaume_de_Bellecombe",
 			"importance": 4,
+			"born": "1728-02-22",
+			"died": "1792-02-28",
 			"office": "Q132050",
 			"from": "1777-01-09",
 			"to": "1779-10-18"
@@ -1969,6 +2363,8 @@
 			"name": "Henry Scott, 3rd Duke of Buccleuch",
 			"wiki": "Henry_Scott,_3rd_Duke_of_Buccleuch",
 			"importance": 13,
+			"born": "1746-09-02",
+			"died": "1812-01-11",
 			"office": "Q132050",
 			"from": "1777",
 			"to": "1812"
@@ -1978,6 +2374,8 @@
 			"name": "Thomas Chittenden",
 			"wiki": "Thomas_Chittenden",
 			"importance": 15,
+			"born": "1730-01-06",
+			"died": "1797-08-24",
 			"office": "Q132050",
 			"from": "1778",
 			"to": "1789"
@@ -1986,6 +2384,8 @@
 			"wd": "Q4172277",
 			"name": "Jean-Baptiste Vigoureux Comte Duplessis",
 			"importance": 3,
+			"born": "1735-05-06",
+			"died": "1825-06-09",
 			"office": "Q132050",
 			"from": "1780-05-21",
 			"to": "1782"
@@ -1995,6 +2395,8 @@
 			"name": "Antonio Maria Lorgna",
 			"wiki": "Antonio_Maria_Lorgna",
 			"importance": 10,
+			"born": "1735-10-18",
+			"died": "1796-06-28",
 			"office": "Q132050",
 			"from": "1784",
 			"to": "1796"
@@ -2003,6 +2405,8 @@
 			"wd": "Q3292532",
 			"name": "Marie François Joseph Maxime Cromot du Bourg",
 			"importance": 1,
+			"born": "1756-04-28",
+			"died": "1836-04-26",
 			"office": "Q132050",
 			"from": "1786",
 			"to": "1791"
@@ -2018,6 +2422,8 @@
 			"wd": "Q16617433",
 			"name": "Pedro Garrido y Durán",
 			"importance": 1,
+			"born": "1800~c",
+			"died": "1810-02-13",
 			"office": "Q132050",
 			"from": "1787-10-30",
 			"to": "1789-06-06"
@@ -2026,6 +2432,8 @@
 			"wd": "Q18159368",
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
+			"born": "1754",
+			"died": "1822",
 			"office": "Q132050",
 			"from": "1789",
 			"to": "1792"
@@ -2035,6 +2443,8 @@
 			"name": "Moses Robinson",
 			"wiki": "Moses_Robinson",
 			"importance": 13,
+			"born": "1741-03-22",
+			"died": "1813-05-26",
 			"office": "Q132050",
 			"from": "1789",
 			"to": "1790"
@@ -2044,6 +2454,8 @@
 			"name": "Eric Ruuth",
 			"wiki": "Eric_Ruuth",
 			"importance": 7,
+			"born": "1746-10-24",
+			"died": "1820-05-25",
 			"office": "Q132050",
 			"from": "1790"
 		},
@@ -2052,6 +2464,8 @@
 			"name": "Thomas Chittenden",
 			"wiki": "Thomas_Chittenden",
 			"importance": 15,
+			"born": "1730-01-06",
+			"died": "1797-08-24",
 			"office": "Q132050",
 			"from": "1790",
 			"to": "1791"
@@ -2061,6 +2475,8 @@
 			"name": "Fay Na",
 			"wiki": "Fay_Na",
 			"importance": 5,
+			"born": "1800~c",
+			"died": "1811",
 			"office": "Q132050",
 			"from": "1791",
 			"to": "1811"
@@ -2070,6 +2486,8 @@
 			"name": "François Thomas Galbaud-Dufort",
 			"wiki": "François-Thomas_Galbaud_du_Fort",
 			"importance": 6,
+			"born": "1743-09-25",
+			"died": "1801-04-21",
 			"office": "Q132050",
 			"from": "1792-06-21",
 			"to": "1792-08-12"
@@ -2079,6 +2497,8 @@
 			"name": "José de Ribas",
 			"wiki": "José_de_Ribas",
 			"importance": 13,
+			"born": "1751-09-24",
+			"died": "1800-12-14",
 			"office": "Q132050",
 			"from": "1794"
 		},
@@ -2086,6 +2506,8 @@
 			"wd": "Q5602672",
 			"name": "Carl Carlheim-Gyllensköld",
 			"importance": 1,
+			"born": "1768",
+			"died": "1819-02-18",
 			"office": "Q132050",
 			"from": "1798",
 			"to": "1800"
@@ -2095,6 +2517,8 @@
 			"name": "John de Burgh, 13th Earl of Clanricarde",
 			"wiki": "John_de_Burgh,_13th_Earl_of_Clanricarde",
 			"importance": 7,
+			"born": "1744-09-22",
+			"died": "1808-07-27",
 			"office": "Q132050",
 			"from": "1798",
 			"to": "1808"
@@ -2103,6 +2527,8 @@
 			"wd": "Q63683432",
 			"name": "Rafael de la Luz",
 			"importance": 1,
+			"born": "1701~c",
+			"died": "1807-05-11",
 			"office": "Q132050",
 			"from": "1798"
 		},
@@ -2111,6 +2537,8 @@
 			"name": "John de Burgh, 13th Earl of Clanricarde",
 			"wiki": "John_de_Burgh,_13th_Earl_of_Clanricarde",
 			"importance": 7,
+			"born": "1744-09-22",
+			"died": "1808-07-27",
 			"office": "Q132050",
 			"from": "1801",
 			"to": "1808"
@@ -2120,6 +2548,8 @@
 			"name": "Louis-Élie Moreau de Saint-Méry",
 			"wiki": "Médéric_Louis_Élie_Moreau_de_Saint-Méry",
 			"importance": 10,
+			"born": "1750-01-13",
+			"died": "1819-01-28",
 			"office": "Q132050",
 			"from": "1801",
 			"to": "1806"
@@ -2129,6 +2559,8 @@
 			"name": "Jan Willem Janssens",
 			"wiki": "Jan_Willem_Janssens",
 			"importance": 12,
+			"born": "1762-10-12",
+			"died": "1838-05-23",
 			"office": "Q132050",
 			"from": "1802",
 			"to": "1806"
@@ -2145,6 +2577,8 @@
 			"name": "Jean-Gérard Lacuée, count of Cessac",
 			"wiki": "Jean-Gérard_Lacuée,_count_of_Cessac",
 			"importance": 8,
+			"born": "1752-11-04",
+			"died": "1841-06-18",
 			"office": "Q132050",
 			"from": "1804",
 			"to": "1814"
@@ -2153,6 +2587,8 @@
 			"wd": "Q1278870",
 			"name": "Friedrich Wilhelm von der Schulenburg-Kehnert",
 			"importance": 4,
+			"born": "1742-11-22",
+			"died": "1815-04-07",
 			"office": "Q132050",
 			"from": "1805",
 			"to": "1807"
@@ -2162,6 +2598,8 @@
 			"name": "Robert Williams",
 			"wiki": "Robert_Williams_(Mississippi_politician)",
 			"importance": 6,
+			"born": "1773-07-12",
+			"died": "1836-01-25",
 			"office": "Q132050",
 			"from": "1805",
 			"to": "1809"
@@ -2178,6 +2616,8 @@
 			"name": "Carlos de Hault de Lassus",
 			"wiki": "Carlos_de_Hault_de_Lassus",
 			"importance": 4,
+			"born": "1767-11-17",
+			"died": "1843-05-01",
 			"office": "Q132050",
 			"from": "1807",
 			"to": "1810"
@@ -2186,6 +2626,8 @@
 			"wd": "Q5993215",
 			"name": "Manuel Gutiérrez Varona",
 			"importance": 1,
+			"born": "1800~c",
+			"died": "1900~c",
 			"office": "Q132050",
 			"from": "1807",
 			"to": "1808"
@@ -2194,6 +2636,8 @@
 			"wd": "Q1237272",
 			"name": "Charles d'Arberg de Valangin",
 			"importance": 5,
+			"born": "1778-05-01",
+			"died": "1814-05-18",
 			"office": "Q132050",
 			"from": "1808",
 			"to": "1810"
@@ -2202,6 +2646,8 @@
 			"wd": "Q63683470",
 			"name": "Q63683470",
 			"importance": 1,
+			"born": "1701~c",
+			"died": "1801~c",
 			"office": "Q132050",
 			"from": "1809",
 			"to": "1809"
@@ -2210,6 +2656,8 @@
 			"wd": "Q63683519",
 			"name": "Joaquín Mestre",
 			"importance": 1,
+			"born": "1701~c",
+			"died": "1899~c",
 			"office": "Q132050",
 			"from": "1810",
 			"to": "1810"
@@ -2218,6 +2666,8 @@
 			"wd": "Q61000446",
 			"name": "Sebastião Martins Mestre",
 			"importance": 1,
+			"born": "1762",
+			"died": "1834",
 			"office": "Q132050",
 			"from": "1810",
 			"to": "1819"
@@ -2226,6 +2676,7 @@
 			"wd": "Q133501501",
 			"name": "Q133501501",
 			"importance": 1,
+			"born": "1770",
 			"office": "Q132050",
 			"from": "1811-10-03",
 			"to": "1821-12-15"
@@ -2235,6 +2686,8 @@
 			"name": "Louis Thomas Villaret de Joyeuse",
 			"wiki": "Louis_Thomas_Villaret_de_Joyeuse",
 			"importance": 12,
+			"born": "1750-05-29",
+			"died": "1812-07-24",
 			"office": "Q132050",
 			"from": "1812",
 			"to": "1812-07-24"
@@ -2244,6 +2697,8 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
+			"born": "1761-10-03",
+			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1813-06-17",
 			"to": "1813-12-19"
@@ -2252,6 +2707,8 @@
 			"wd": "Q21109010",
 			"name": "Q21109010",
 			"importance": 2,
+			"born": "1776",
+			"died": "1848-01-18",
 			"office": "Q132050",
 			"from": "1815-05-29",
 			"to": "1827"
@@ -2261,6 +2718,8 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
+			"born": "1761-10-03",
+			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1815",
 			"to": "1815"
@@ -2269,6 +2728,8 @@
 			"wd": "Q20747949",
 			"name": "François de Mercy-Argenteau",
 			"importance": 2,
+			"born": "1780-04-10",
+			"died": "1869-01-25",
 			"office": "Q132050",
 			"from": "1815",
 			"to": "1818"
@@ -2277,6 +2738,8 @@
 			"wd": "Q55851484",
 			"name": "Franz Freiherr von Hauer",
 			"importance": 1,
+			"born": "1777",
+			"died": "1822",
 			"office": "Q132050",
 			"from": "1815"
 		},
@@ -2284,6 +2747,8 @@
 			"wd": "Q3184063",
 			"name": "Joseph von Werklein",
 			"importance": 4,
+			"born": "1777-03-01",
+			"died": "1829",
 			"office": "Q132050",
 			"from": "1815",
 			"to": "1818"
@@ -2292,6 +2757,7 @@
 			"wd": "Q4208978",
 			"name": "Ivan Kalagheorghe",
 			"importance": 3,
+			"born": "1766",
 			"office": "Q132050",
 			"from": "1816-02-22",
 			"to": "1817-12-30"
@@ -2309,6 +2775,7 @@
 			"wd": "Q4208978",
 			"name": "Ivan Kalagheorghe",
 			"importance": 3,
+			"born": "1766",
 			"office": "Q132050",
 			"from": "1817",
 			"to": "1820"
@@ -2318,6 +2785,8 @@
 			"name": "François-Xavier Donzelot",
 			"wiki": "François-Xavier_Donzelot",
 			"importance": 8,
+			"born": "1764-01-07",
+			"died": "1843-06-11",
 			"office": "Q132050",
 			"from": "1818-01-15",
 			"to": "1826"
@@ -2325,6 +2794,8 @@
 		{
 			"wd": "Q73448992",
 			"name": "William Williams",
+			"born": "1771-04-03",
+			"died": "1837-01-14",
 			"office": "Q132050",
 			"from": "1818-05-20",
 			"to": "1826-09-09"
@@ -2333,6 +2804,8 @@
 			"wd": "Q3094678",
 			"name": "Benedictus Josephus Holvoet",
 			"importance": 3,
+			"born": "1763-02-27",
+			"died": "1838-01-24",
 			"office": "Q132050",
 			"from": "1820",
 			"to": "1822"
@@ -2341,6 +2814,8 @@
 			"wd": "Q135235060",
 			"name": "Q135235060",
 			"importance": 1,
+			"born": "1760~d",
+			"died": "1841",
 			"office": "Q132050",
 			"from": "1820",
 			"to": "1823"
@@ -2349,6 +2824,8 @@
 			"wd": "Q124315817",
 			"name": "Antoine Philippe de Lardenoy",
 			"importance": 1,
+			"born": "1747-12",
+			"died": "1825-09-12",
 			"office": "Q132050",
 			"from": "1823"
 		},
@@ -2356,6 +2833,8 @@
 			"wd": "Q28500706",
 			"name": "Q28500706",
 			"importance": 1,
+			"born": "1764",
+			"died": "1832",
 			"office": "Q132050",
 			"from": "1824",
 			"to": "1826"
@@ -2364,6 +2843,8 @@
 			"wd": "Q61000446",
 			"name": "Sebastião Martins Mestre",
 			"importance": 1,
+			"born": "1762",
+			"died": "1834",
 			"office": "Q132050",
 			"from": "1824",
 			"to": "1834"
@@ -2372,6 +2853,8 @@
 			"wd": "Q2416644",
 			"name": "Willem Hendrik Alexander Carel van Heeckeren van Kell",
 			"importance": 3,
+			"born": "1774-08-12",
+			"died": "1847-07-24",
 			"office": "Q132050",
 			"from": "1825",
 			"to": "1846"
@@ -2380,6 +2863,8 @@
 			"wd": "Q2144946",
 			"name": "Alexandre François Ghislain van der Fosse",
 			"importance": 2,
+			"born": "1769-05-20",
+			"died": "1840-02-28",
 			"office": "Q132050",
 			"from": "1826",
 			"to": "1830"
@@ -2388,6 +2873,8 @@
 			"wd": "Q2629555",
 			"name": "Jan Adriaan van Zuylen van Nijevelt",
 			"importance": 5,
+			"born": "1776-08-25",
+			"died": "1840-03-29",
 			"office": "Q132050",
 			"from": "1826",
 			"to": "1840"
@@ -2397,6 +2884,8 @@
 			"name": "Pavel Kiselyov",
 			"wiki": "Pavel_Kiselyov",
 			"importance": 18,
+			"born": "1788-01-19",
+			"died": "1872-11-26",
 			"office": "Q132050",
 			"from": "1828",
 			"to": "1834"
@@ -2405,6 +2894,8 @@
 			"wd": "Q2351582",
 			"name": "Florent van Ertborn",
 			"importance": 3,
+			"born": "1784-04-04",
+			"died": "1840-08-20",
 			"office": "Q132050",
 			"from": "1828-09-01",
 			"to": "1830-10-25"
@@ -2421,6 +2912,8 @@
 			"wd": "Q23751536",
 			"name": "Аkinfi Sorokunski",
 			"importance": 2,
+			"born": "1781",
+			"died": "1833-04-17",
 			"office": "Q132050",
 			"from": "1829-03-24",
 			"to": "1833-04-17"
@@ -2430,6 +2923,8 @@
 			"name": "John Pearse",
 			"wiki": "John_Pearse_(politician)",
 			"importance": 1,
+			"born": "1760",
+			"died": "1836",
 			"office": "Q132050",
 			"from": "1829",
 			"to": "1836"
@@ -2439,6 +2934,8 @@
 			"name": "Pavel Kiselyov",
 			"wiki": "Pavel_Kiselyov",
 			"importance": 18,
+			"born": "1788-01-19",
+			"died": "1872-11-26",
 			"office": "Q132050",
 			"from": "1829",
 			"to": "1834"
@@ -2448,6 +2945,8 @@
 			"name": "Andreas van den Bogaerde van Terbrugge",
 			"wiki": "Andreas_van_den_Bogaerde_van_Terbrugge",
 			"importance": 3,
+			"born": "1787-07-04",
+			"died": "1855-01-12",
 			"office": "Q132050",
 			"from": "1830",
 			"to": "1842"
@@ -2457,6 +2956,8 @@
 			"name": "Ramón Músquiz",
 			"wiki": "Ramón_Músquiz",
 			"importance": 4,
+			"born": "1797",
+			"died": "1867-11-27",
 			"office": "Q132050",
 			"from": "1830",
 			"to": "1831"
@@ -2465,6 +2966,8 @@
 			"wd": "Q13511515",
 			"name": "Daniël Jacob van Ewijck van Oostbroek van de Bilt",
 			"importance": 3,
+			"born": "1786-11-13",
+			"died": "1858-12-15",
 			"office": "Q132050",
 			"from": "1832",
 			"to": "1840"
@@ -2473,6 +2976,8 @@
 			"wd": "Q9013731",
 			"name": "José Cafranga Costilla",
 			"importance": 4,
+			"born": "1780-08-15",
+			"died": "1854-05-31",
 			"office": "Q132050",
 			"from": "1832-12-18",
 			"to": "1834-06-04"
@@ -2482,6 +2987,8 @@
 			"name": "James Hall",
 			"wiki": "James_Hall_(governor)",
 			"importance": 5,
+			"born": "1802-04-09",
+			"died": "1889-08-31",
 			"office": "Q132050",
 			"from": "1833",
 			"to": "1836"
@@ -2491,6 +2998,8 @@
 			"name": "Vasily Perovsky",
 			"wiki": "Vasily_Perovsky",
 			"importance": 19,
+			"born": "1795-02-20",
+			"died": "1857-12-20",
 			"office": "Q132050",
 			"from": "1833",
 			"to": "1842"
@@ -2499,6 +3008,8 @@
 			"wd": "Q3034822",
 			"name": "Domingo de Cabarrús y Galabert",
 			"importance": 3,
+			"born": "1774-06-22",
+			"died": "1842-02-09",
 			"office": "Q132050",
 			"from": "1834"
 		},
@@ -2506,6 +3017,8 @@
 			"wd": "Q3034822",
 			"name": "Domingo de Cabarrús y Galabert",
 			"importance": 3,
+			"born": "1774-06-22",
+			"died": "1842-02-09",
 			"office": "Q132050",
 			"from": "1834"
 		},
@@ -2514,6 +3027,8 @@
 			"name": "Ramón Músquiz",
 			"wiki": "Ramón_Músquiz",
 			"importance": 4,
+			"born": "1797",
+			"died": "1867-11-27",
 			"office": "Q132050",
 			"from": "1835",
 			"to": "1835-05"
@@ -2523,6 +3038,8 @@
 			"name": "John Brown Russwurm",
 			"wiki": "John_Brown_Russwurm",
 			"importance": 7,
+			"born": "1799-10-01",
+			"died": "1851-06-17",
 			"office": "Q132050",
 			"from": "1836",
 			"to": "1851"
@@ -2531,6 +3048,8 @@
 			"wd": "Q98213036",
 			"name": "Johannes de Veer",
 			"importance": 3,
+			"born": "1789-03-09",
+			"died": "1872-09-02",
 			"office": "Q132050",
 			"from": "1837",
 			"to": "1854"
@@ -2540,6 +3059,8 @@
 			"name": "Juan Bautista Alvarado",
 			"wiki": "Juan_Bautista_Alvarado",
 			"importance": 11,
+			"born": "1809-02-14",
+			"died": "1882-07-13",
 			"office": "Q132050",
 			"from": "1837",
 			"to": "1842"
@@ -2548,6 +3069,8 @@
 			"wd": "Q121066234",
 			"name": "Agustín Zaragoza y Godiner",
 			"importance": 1,
+			"born": "1780",
+			"died": "1899~c",
 			"office": "Q132050",
 			"from": "1838",
 			"to": "1838"
@@ -2556,6 +3079,8 @@
 			"wd": "Q16194881",
 			"name": "Hippolyte Gerbaix de Sonnaz",
 			"importance": 2,
+			"born": "1783-08-31",
+			"died": "1871-08-02",
 			"office": "Q132050",
 			"from": "1839"
 		},
@@ -2563,6 +3088,8 @@
 			"wd": "Q13511515",
 			"name": "Daniël Jacob van Ewijck van Oostbroek van de Bilt",
 			"importance": 3,
+			"born": "1786-11-13",
+			"died": "1858-12-15",
 			"office": "Q132050",
 			"from": "1840",
 			"to": "1850"
@@ -2580,6 +3107,8 @@
 			"name": "Gaspard-Théodore-Ignace de la Fontaine",
 			"wiki": "Gaspard-Théodore-Ignace_de_la_Fontaine",
 			"importance": 17,
+			"born": "1787-01-06",
+			"died": "1871-02-11",
 			"office": "Q132050",
 			"from": "1841",
 			"to": "1848"
@@ -2587,6 +3116,8 @@
 		{
 			"wd": "Q111030917",
 			"name": "Edward Carstensen",
+			"born": "1815-09-07",
+			"died": "1898-09-05",
 			"office": "Q132050",
 			"from": "1842"
 		},
@@ -2594,6 +3125,8 @@
 			"wd": "Q85991118",
 			"name": "Otto Abraham Boije",
 			"importance": 1,
+			"born": "1797-03-07",
+			"died": "1865-10-30",
 			"office": "Q132050",
 			"from": "1842",
 			"to": "1847"
@@ -2602,6 +3135,7 @@
 			"wd": "Q133062500",
 			"name": "Q133062500",
 			"importance": 1,
+			"born": "1793",
 			"office": "Q132050",
 			"from": "1843-12-18",
 			"to": "1856-03-15"
@@ -2610,6 +3144,7 @@
 			"wd": "Q28500544",
 			"name": "Q28500544",
 			"importance": 2,
+			"born": "1797",
 			"office": "Q132050",
 			"from": "1843-12-18",
 			"to": "1851-04-20"
@@ -2618,6 +3153,8 @@
 			"wd": "Q741464",
 			"name": "Sámuel Jósika",
 			"importance": 3,
+			"born": "1805-07-07",
+			"died": "1860-03-28",
 			"office": "Q132050",
 			"from": "1844",
 			"to": "1848-04-10"
@@ -2627,6 +3164,8 @@
 			"name": "Maximilian Karl Lamoral O'Donnell",
 			"wiki": "Maximilian_Karl_Lamoral_O'Donnell",
 			"importance": 7,
+			"born": "1812-10-29",
+			"died": "1895-07-14",
 			"office": "Q132050",
 			"from": "1848-03-18",
 			"to": "1848-03-22"
@@ -2635,6 +3174,8 @@
 			"wd": "Q5939714",
 			"name": "Florencio Jiménez",
 			"importance": 1,
+			"born": "1789",
+			"died": "1851",
 			"office": "Q132050",
 			"from": "1848",
 			"to": "1850"
@@ -2643,6 +3184,7 @@
 			"wd": "Q56377934",
 			"name": "Julián de los Reyes",
 			"importance": 1,
+			"born": "1811",
 			"office": "Q132050",
 			"from": "1848",
 			"to": "1853"
@@ -2652,6 +3194,8 @@
 			"name": "Lajos Kossuth",
 			"wiki": "Lajos_Kossuth",
 			"importance": 65,
+			"born": "1802-09-19",
+			"died": "1894-03-20",
 			"office": "Q132050",
 			"from": "1849-04-14",
 			"to": "1849-08-11"
@@ -2661,6 +3205,8 @@
 			"name": "Vasily Perovsky",
 			"wiki": "Vasily_Perovsky",
 			"importance": 19,
+			"born": "1795-02-20",
+			"died": "1857-12-20",
 			"office": "Q132050",
 			"from": "1851",
 			"to": "1857"
@@ -2670,6 +3216,8 @@
 			"name": "Andrew Wedderburn-Colvile",
 			"wiki": "Andrew_Colvile",
 			"importance": 1,
+			"born": "1779-11-06",
+			"died": "1856-02-03",
 			"office": "Q132050",
 			"from": "1852",
 			"to": "1856"
@@ -2678,6 +3226,8 @@
 			"wd": "Q23956975",
 			"name": "Eugène du Bouzet",
 			"importance": 1,
+			"born": "1805-12-19",
+			"died": "1867-09-22",
 			"office": "Q132050",
 			"from": "1854",
 			"to": "1858"
@@ -2694,6 +3244,8 @@
 			"wd": "Q114037559",
 			"name": "Q114037559",
 			"importance": 1,
+			"born": "1813",
+			"died": "1880",
 			"office": "Q132050",
 			"from": "1856-03-15",
 			"to": "1858-02-26"
@@ -2702,6 +3254,8 @@
 			"wd": "Q12145745",
 			"name": "Q12145745",
 			"importance": 2,
+			"born": "1803",
+			"died": "1885",
 			"office": "Q132050",
 			"from": "1856-03-15",
 			"to": "1856-12-05"
@@ -2710,6 +3264,8 @@
 			"wd": "Q12145745",
 			"name": "Q12145745",
 			"importance": 2,
+			"born": "1803",
+			"died": "1885",
 			"office": "Q132050",
 			"from": "1856-12-05",
 			"to": "1860-04-15"
@@ -2718,6 +3274,8 @@
 			"wd": "Q27243445",
 			"name": "Carlos de Chacón y Michelena",
 			"importance": 3,
+			"born": "1816",
+			"died": "1863-09-17",
 			"office": "Q132050",
 			"from": "1858",
 			"to": "1858"
@@ -2727,6 +3285,8 @@
 			"name": "José de la Gándara y Navarro",
 			"wiki": "José_de_la_Gándara_y_Navarro",
 			"importance": 11,
+			"born": "1820-10-15",
+			"died": "1885-09-01",
 			"office": "Q132050",
 			"from": "1859",
 			"to": "1862"
@@ -2735,6 +3295,8 @@
 			"wd": "Q12145745",
 			"name": "Q12145745",
 			"importance": 2,
+			"born": "1803",
+			"died": "1885",
 			"office": "Q132050",
 			"from": "1860-04-15",
 			"to": "1861-09-13"
@@ -2743,6 +3305,8 @@
 			"wd": "Q15064684",
 			"name": "Rudolf von Braunschweig",
 			"importance": 2,
+			"born": "1820-11-18",
+			"died": "1888-08-24",
 			"office": "Q132050",
 			"from": "1860-08-15",
 			"to": "1864-06-24"
@@ -2752,6 +3316,8 @@
 			"name": "Giuseppe Pasolini",
 			"wiki": "Giuseppe_Pasolini",
 			"importance": 8,
+			"born": "1815-02-08",
+			"died": "1876-12-04",
 			"office": "Q132050",
 			"from": "1860-09-30",
 			"to": "1861"
@@ -2760,6 +3326,8 @@
 			"wd": "Q124153148",
 			"name": "Q124153148",
 			"importance": 1,
+			"born": "1817-04-04",
+			"died": "1888-01-18",
 			"office": "Q132050",
 			"from": "1866-03-23",
 			"to": "1869-03-26"
@@ -2776,6 +3344,8 @@
 			"wd": "Q23751123",
 			"name": "Egor Gangardt",
 			"importance": 2,
+			"born": "1781",
+			"died": "1833-04-17",
 			"office": "Q132050",
 			"from": "1867-12-05",
 			"to": "1871-06-03"
@@ -2784,6 +3354,8 @@
 			"wd": "Q25932163",
 			"name": "Ludwig von Borcke",
 			"importance": 1,
+			"born": "1804-11-09",
+			"died": "1888-01-22",
 			"office": "Q132050",
 			"from": "1868-12-24"
 		},
@@ -2791,6 +3363,8 @@
 			"wd": "Q12123171",
 			"name": "Mestchersky Ivan Vasilievich",
 			"importance": 2,
+			"born": "1826-07-11",
+			"died": "1906-04-19",
 			"office": "Q132050",
 			"from": "1869",
 			"to": "1873"
@@ -2799,6 +3373,8 @@
 			"wd": "Q11466220",
 			"name": "Yamanaka Seiitsu",
 			"importance": 2,
+			"born": "1822-10-16",
+			"died": "1885-05-25",
 			"office": "Q132050",
 			"from": "1869"
 		},
@@ -2806,6 +3382,8 @@
 			"wd": "Q9621463",
 			"name": "Antônio Cândido da Rocha",
 			"importance": 1,
+			"born": "1821",
+			"died": "1882",
 			"office": "Q132050",
 			"from": "1869-07-30",
 			"to": "1870-11-05"
@@ -2814,6 +3392,8 @@
 			"wd": "Q11466220",
 			"name": "Yamanaka Seiitsu",
 			"importance": 2,
+			"born": "1822-10-16",
+			"died": "1885-05-25",
 			"office": "Q132050",
 			"from": "1870"
 		},
@@ -2822,6 +3402,8 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
+			"born": "1812-09-28",
+			"died": "1899-11-28",
 			"office": "Q132050",
 			"from": "1872-06-11",
 			"to": "1876-12-12"
@@ -2830,6 +3412,8 @@
 			"wd": "Q1337080",
 			"name": "Emil von Berger",
 			"importance": 4,
+			"born": "1813-06-04",
+			"died": "1900-03-23",
 			"office": "Q132050",
 			"from": "1874-03-14",
 			"to": "1876-05-17"
@@ -2838,6 +3422,8 @@
 			"wd": "Q10268060",
 			"name": "Domingos Jaci Monteiro",
 			"importance": 2,
+			"born": "1831-03-13",
+			"died": "1896-11-04",
 			"office": "Q132050",
 			"from": "1876-06-26",
 			"to": "1877-05-26"
@@ -2846,6 +3432,8 @@
 			"wd": "Q56377369",
 			"name": "Antonio Gayón",
 			"importance": 2,
+			"born": "1832",
+			"died": "1903-05-20",
 			"office": "Q132050",
 			"from": "1877",
 			"to": "1880"
@@ -2855,6 +3443,8 @@
 			"name": "Léopold Renouard",
 			"wiki": "Léopold_Renouard",
 			"importance": 4,
+			"born": "1833-01-27",
+			"died": "1910-03-07",
 			"office": "Q132050",
 			"from": "1877",
 			"to": "1878"
@@ -2864,6 +3454,8 @@
 			"name": "Béni Kállay",
 			"wiki": "Béni_Kállay",
 			"importance": 19,
+			"born": "1839-12-22",
+			"died": "1903-07-13",
 			"office": "Q132050",
 			"from": "1878",
 			"to": "1903"
@@ -2872,6 +3464,8 @@
 			"wd": "Q55906551",
 			"name": "Rámon Fernández",
 			"importance": 1,
+			"born": "1833",
+			"died": "1905-02-07",
 			"office": "Q132050",
 			"from": "1881"
 		},
@@ -2879,6 +3473,8 @@
 			"wd": "Q56308241",
 			"name": "Мodest Koniar",
 			"importance": 2,
+			"born": "1827",
+			"died": "1890",
 			"office": "Q132050",
 			"from": "1881-08-16",
 			"to": "1883-06-30"
@@ -2887,6 +3483,8 @@
 			"wd": "Q10268026",
 			"name": "Domingos Antônio Raiol",
 			"importance": 2,
+			"born": "1830-03-04",
+			"died": "1912-10-27",
 			"office": "Q132050",
 			"from": "1882",
 			"to": "1884"
@@ -2895,6 +3493,8 @@
 			"wd": "Q4065720",
 			"name": "Nikolay Andreyevsky",
 			"importance": 2,
+			"born": "1822-11-20",
+			"died": "1889-02-17",
 			"office": "Q132050",
 			"from": "1884",
 			"to": "1889"
@@ -2903,6 +3503,8 @@
 			"wd": "Q5872340",
 			"name": "Félix Mariano Paz",
 			"importance": 2,
+			"born": "1859-07-26",
+			"died": "1904-04-14",
 			"office": "Q132050",
 			"from": "1884-11-25",
 			"to": "1890-06-06"
@@ -2911,6 +3513,7 @@
 			"wd": "Q60725583",
 			"name": "Alejandro Posada",
 			"importance": 1,
+			"born": "1801~c",
 			"office": "Q132050",
 			"from": "1886",
 			"to": "1888"
@@ -2919,6 +3522,8 @@
 			"wd": "Q15711545",
 			"name": "Aristides Augusto Milton",
 			"importance": 3,
+			"born": "1848-05-29",
+			"died": "1904-01-26",
 			"office": "Q132050",
 			"from": "1889-01-06",
 			"to": "1889-06-18"
@@ -2927,6 +3532,8 @@
 			"wd": "Q1037979",
 			"name": "Karl Friedrich Franz Victor von Alten",
 			"importance": 3,
+			"born": "1833-08-01",
+			"died": "1901-09-24",
 			"office": "Q132050",
 			"from": "1889-12-23",
 			"to": "1893-11-24"
@@ -2936,6 +3543,8 @@
 			"name": "Noël Ballay",
 			"wiki": "Noël_Ballay",
 			"importance": 5,
+			"born": "1847-07-14",
+			"died": "1902-01-27",
 			"office": "Q132050",
 			"from": "1891",
 			"to": "1900"
@@ -2944,6 +3553,8 @@
 			"wd": "Q55837695",
 			"name": "Julián González Parrado",
 			"importance": 2,
+			"born": "1841-01-28",
+			"died": "1915-06-23",
 			"office": "Q132050",
 			"from": "1892-02-10",
 			"to": "1896-05-22"
@@ -2953,6 +3564,8 @@
 			"name": "José Marina Vega",
 			"wiki": "José_Marina_Vega",
 			"importance": 8,
+			"born": "1850-04-13",
+			"died": "1926-01-30",
 			"office": "Q132050",
 			"from": "1893-05"
 		},
@@ -2960,6 +3573,8 @@
 			"wd": "Q91776258",
 			"name": "Baldomero Llerena",
 			"importance": 1,
+			"born": "1853-07-27",
+			"died": "1914-07-26",
 			"office": "Q132050",
 			"from": "1893-08-18",
 			"to": "1893-09-25"
@@ -2969,6 +3584,8 @@
 			"name": "Boris Stürmer",
 			"wiki": "Boris_Shturmer",
 			"importance": 25,
+			"born": "1848-07-27",
+			"died": "1917-09-02",
 			"office": "Q132050",
 			"from": "1894-04-14",
 			"to": "1896-07-30"
@@ -2978,6 +3595,8 @@
 			"name": "Alfred Sharpe",
 			"wiki": "Alfred_Sharpe",
 			"importance": 8,
+			"born": "1853-05-19",
+			"died": "1935-12-10",
 			"office": "Q132050",
 			"from": "1896",
 			"to": "1907"
@@ -2986,6 +3605,8 @@
 			"wd": "Q16492248",
 			"name": "Antônio Pinto Nogueira Acioly",
 			"importance": 3,
+			"born": "1840-10-11",
+			"died": "1921-04-14",
 			"office": "Q132050",
 			"from": "1896",
 			"to": "1900"
@@ -2995,6 +3616,8 @@
 			"name": "Joseph Gallieni",
 			"wiki": "Joseph_Gallieni",
 			"importance": 33,
+			"born": "1849-04-24",
+			"died": "1916-05-27",
 			"office": "Q132050",
 			"from": "1896",
 			"to": "1905"
@@ -3003,6 +3626,8 @@
 			"wd": "Q10282189",
 			"name": "Fileto Pires Ferreira",
 			"importance": 2,
+			"born": "1866-03-16",
+			"died": "1917-08-11",
 			"office": "Q132050",
 			"from": "1896-07-23",
 			"to": "1898-04-04"
@@ -3012,6 +3637,8 @@
 			"name": "Boris Stürmer",
 			"wiki": "Boris_Shturmer",
 			"importance": 25,
+			"born": "1848-07-27",
+			"died": "1917-09-02",
 			"office": "Q132050",
 			"from": "1896-07-30",
 			"to": "1902-08-10"
@@ -3021,6 +3648,8 @@
 			"name": "Uchter Knox, 5th Earl of Ranfurly",
 			"wiki": "Uchter_Knox,_5th_Earl_of_Ranfurly",
 			"importance": 6,
+			"born": "1856-08-14",
+			"died": "1933-10-01",
 			"office": "Q132050",
 			"from": "1897",
 			"to": "1904"
@@ -3030,6 +3659,8 @@
 			"name": "Theodor Leutwein",
 			"wiki": "Theodor_Leutwein",
 			"importance": 14,
+			"born": "1849-05-09",
+			"died": "1921-04-13",
 			"office": "Q132050",
 			"from": "1898-04-18",
 			"to": "1905-08-19"
@@ -3039,6 +3670,8 @@
 			"name": "Percy Alexander MacMahon",
 			"wiki": "Percy_Alexander_MacMahon",
 			"importance": 15,
+			"born": "1854-09-26",
+			"died": "1929-12-25",
 			"office": "Q132050",
 			"from": "1899",
 			"to": "1924"
@@ -3047,6 +3680,8 @@
 			"wd": "Q123122954",
 			"name": "Boris Alexandrovich Ozerov",
 			"importance": 1,
+			"born": "1852-09-07",
+			"died": "1916",
 			"office": "Q132050",
 			"from": "1899-07-13",
 			"to": "1914"
@@ -3055,12 +3690,16 @@
 			"wd": "Q20724470",
 			"name": "Adolphe Cureau",
 			"importance": 2,
+			"born": "1864-06-01",
+			"died": "1913-11-09",
 			"office": "Q132050",
 			"from": "1900"
 		},
 		{
 			"wd": "Q102112414",
 			"name": "Edward Alexander Stanton",
+			"born": "1867",
+			"died": "1947",
 			"office": "Q132050",
 			"from": "1900",
 			"to": "1908"
@@ -3070,6 +3709,8 @@
 			"name": "Ramón González Valencia",
 			"wiki": "Ramón_González_Valencia",
 			"importance": 14,
+			"born": "1851-05-24",
+			"died": "1928-10-03",
 			"office": "Q132050",
 			"from": "1900",
 			"to": "1901"
@@ -3077,6 +3718,8 @@
 		{
 			"wd": "Q75755841",
 			"name": "Jonathan Hogg",
+			"born": "1847",
+			"died": "1930-07-12",
 			"office": "Q132050",
 			"from": "1901",
 			"to": "1902"
@@ -3084,6 +3727,8 @@
 		{
 			"wd": "Q91928016",
 			"name": "Remigio Segundo Carol",
+			"born": "1854-06-01",
+			"died": "1909",
 			"office": "Q132050",
 			"from": "1901-07-01"
 		},
@@ -3092,6 +3737,8 @@
 			"name": "Pyotr Stolypin",
 			"wiki": "Pyotr_Stolypin",
 			"importance": 68,
+			"born": "1862-04-14",
+			"died": "1911-09-05",
 			"office": "Q132050",
 			"from": "1902-05-30",
 			"to": "1903-02-15"
@@ -3101,6 +3748,8 @@
 			"name": "Godfrey Estcourt Matthews",
 			"wiki": "Godfrey_Estcourt_Matthews",
 			"importance": 1,
+			"born": "1866-06-17",
+			"died": "1917-04-13",
 			"office": "Q132050",
 			"from": "1903",
 			"to": "1909"
@@ -3109,6 +3758,7 @@
 			"wd": "Q25662844",
 			"name": "Juan Pimentel",
 			"importance": 1,
+			"born": "1801~c",
 			"office": "Q132050",
 			"from": "1903",
 			"to": "1906"
@@ -3118,6 +3768,8 @@
 			"name": "Ramón González Valencia",
 			"wiki": "Ramón_González_Valencia",
 			"importance": 14,
+			"born": "1851-05-24",
+			"died": "1928-10-03",
 			"office": "Q132050",
 			"from": "1903",
 			"to": "1904"
@@ -3126,6 +3778,8 @@
 			"wd": "Q25652353",
 			"name": "Manuel de Leon",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "2000~c",
 			"office": "Q132050",
 			"from": "1904",
 			"to": "1905"
@@ -3135,6 +3789,8 @@
 			"name": "Sergio Osmeña",
 			"wiki": "Sergio_Osmeña",
 			"importance": 45,
+			"born": "1878-09-09",
+			"died": "1961-10-19",
 			"office": "Q132050",
 			"from": "1904",
 			"to": "1907-10-16"
@@ -3144,6 +3800,8 @@
 			"name": "Mahmud Shevket Pasha",
 			"wiki": "Mahmud_Shevket_Pasha",
 			"importance": 29,
+			"born": "1856",
+			"died": "1913",
 			"office": "Q132050",
 			"from": "1905-04",
 			"to": "1908-08"
@@ -3152,6 +3810,8 @@
 			"wd": "Q6123819",
 			"name": "Segundo Dutari Rodríguez",
 			"importance": 1,
+			"born": "1870-07-03",
+			"died": "1928",
 			"office": "Q132050",
 			"from": "1905",
 			"to": "1907"
@@ -3161,6 +3821,8 @@
 			"name": "Friedrich von Lindequist",
 			"wiki": "Friedrich_von_Lindequist",
 			"importance": 8,
+			"born": "1862-09-15",
+			"died": "1945-06-15",
 			"office": "Q132050",
 			"from": "1905-11",
 			"to": "1907-05-20"
@@ -3169,6 +3831,8 @@
 			"wd": "Q3588659",
 			"name": "Émile Merwart",
 			"importance": 2,
+			"born": "1869-06-04",
+			"died": "1960-09-07",
 			"office": "Q132050",
 			"from": "1906",
 			"to": "1909"
@@ -3178,6 +3842,8 @@
 			"name": "Giuseppe Salvago Raggi",
 			"wiki": "Giuseppe_Salvago_Raggi",
 			"importance": 7,
+			"born": "1866-05-17",
+			"died": "1946-02-28",
 			"office": "Q132050",
 			"from": "1907-03-25",
 			"to": "1915-03-17"
@@ -3187,6 +3853,8 @@
 			"name": "Bruno von Schuckmann",
 			"wiki": "Bruno_von_Schuckmann",
 			"importance": 8,
+			"born": "1857-12-03",
+			"died": "1919-06-06",
 			"office": "Q132050",
 			"from": "1907-05-20",
 			"to": "1910-06-20"
@@ -3196,6 +3864,8 @@
 			"name": "Alfred Sharpe",
 			"wiki": "Alfred_Sharpe",
 			"importance": 8,
+			"born": "1853-05-19",
+			"died": "1935-12-10",
 			"office": "Q132050",
 			"from": "1907",
 			"to": "1910"
@@ -3204,6 +3874,8 @@
 			"wd": "Q16492248",
 			"name": "Antônio Pinto Nogueira Acioly",
 			"importance": 3,
+			"born": "1840-10-11",
+			"died": "1921-04-14",
 			"office": "Q132050",
 			"from": "1908",
 			"to": "1912"
@@ -3211,6 +3883,8 @@
 		{
 			"wd": "Q5865499",
 			"name": "Francisco Cruz",
+			"born": "1900~c",
+			"died": "2000~c",
 			"office": "Q132050",
 			"from": "1909",
 			"to": "1909"
@@ -3220,6 +3894,8 @@
 			"name": "Theodor Seitz",
 			"wiki": "Theodor_Seitz",
 			"importance": 9,
+			"born": "1863-09-12",
+			"died": "1949-03-28",
 			"office": "Q132050",
 			"from": "1910-08-28",
 			"to": "1915-07-09"
@@ -3228,6 +3904,8 @@
 			"wd": "Q5840356",
 			"name": "Espiridión Lara",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "1911-12-25",
 			"office": "Q132050",
 			"from": "1911-06-01",
 			"to": "1911-11-30"
@@ -3237,6 +3915,8 @@
 			"name": "Émile Moreau",
 			"wiki": "Émile_Moreau_(banker)",
 			"importance": 3,
+			"born": "1868-09-29",
+			"died": "1950-11-09",
 			"office": "Q132050",
 			"from": "1911"
 		},
@@ -3245,6 +3925,8 @@
 			"name": "Nikolai Sukhomlinov",
 			"wiki": "Nikolai_Sukhomlinov",
 			"importance": 5,
+			"born": "1850-07-27",
+			"died": "1918-01-02",
 			"office": "Q132050",
 			"from": "1911-09-17",
 			"to": "1915-06-06"
@@ -3253,6 +3935,8 @@
 			"wd": "Q10325439",
 			"name": "Marcos Franco Rabelo",
 			"importance": 3,
+			"born": "1851-04-25",
+			"died": "1940-04-29",
 			"office": "Q132050",
 			"from": "1912",
 			"to": "1914"
@@ -3261,6 +3945,8 @@
 			"wd": "Q5858445",
 			"name": "Felipe Solís Castillo",
 			"importance": 1,
+			"born": "1874-09-13",
+			"died": "1937-01-31",
 			"office": "Q132050",
 			"from": "1913"
 		},
@@ -3269,6 +3955,8 @@
 			"name": "Jean Jadot",
 			"wiki": "Jean_Jadot_(banker)",
 			"importance": 4,
+			"born": "1862-08-02",
+			"died": "1932-03-01",
 			"office": "Q132050",
 			"from": "1913",
 			"to": "1932"
@@ -3278,6 +3966,8 @@
 			"name": "Djevdet Bey",
 			"wiki": "Cevdet_Tahir_Belbez",
 			"importance": 13,
+			"born": "1878",
+			"died": "1955-01-14",
 			"office": "Q132050",
 			"from": "1914"
 		},
@@ -3285,6 +3975,8 @@
 			"wd": "Q5949153",
 			"name": "Juan Dozal",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "1915-01-24",
 			"office": "Q132050",
 			"from": "1914",
 			"to": "1915"
@@ -3294,6 +3986,8 @@
 			"name": "Aram Manukian",
 			"wiki": "Aram_Manukian",
 			"importance": 18,
+			"born": "1879-03-19",
+			"died": "1919-01-29",
 			"office": "Q132050",
 			"from": "1915-04",
 			"to": "1917-12"
@@ -3303,6 +3997,8 @@
 			"name": "Nikolai Sukhomlinov",
 			"wiki": "Nikolai_Sukhomlinov",
 			"importance": 5,
+			"born": "1850-07-27",
+			"died": "1918-01-02",
 			"office": "Q132050",
 			"from": "1915-06-06",
 			"to": "1917-03-16"
@@ -3312,6 +4008,8 @@
 			"name": "Nicolas Obolensky",
 			"wiki": "Nikolai_Leonidovich_Obolensky",
 			"importance": 2,
+			"born": "1878",
+			"died": "1960-03-11",
 			"office": "Q132050",
 			"from": "1915-09-15",
 			"to": "1917-05-11"
@@ -3320,6 +4018,8 @@
 			"wd": "Q5655269",
 			"name": "Abraham Cornejo",
 			"importance": 1,
+			"born": "1874-07-27",
+			"died": "1940-10-14",
 			"office": "Q132050",
 			"from": "1916-02-20",
 			"to": "1918-05-09"
@@ -3328,6 +4028,8 @@
 			"wd": "Q5942913",
 			"name": "José María Ferreira",
 			"importance": 1,
+			"born": "1877",
+			"died": "1947",
 			"office": "Q132050",
 			"from": "1917",
 			"to": "1917"
@@ -3335,6 +4037,8 @@
 		{
 			"wd": "Q102112414",
 			"name": "Edward Alexander Stanton",
+			"born": "1867",
+			"died": "1947",
 			"office": "Q132050",
 			"from": "1918",
 			"to": "1920"
@@ -3344,6 +4048,8 @@
 			"name": "Manuel Roxas",
 			"wiki": "Manuel_Roxas",
 			"importance": 47,
+			"born": "1892-01-01",
+			"died": "1948-04-15",
 			"office": "Q132050",
 			"from": "1919",
 			"to": "1921"
@@ -3351,6 +4057,8 @@
 		{
 			"wd": "Q136366489",
 			"name": "Florentino Saguin",
+			"born": "1891-10-16",
+			"died": "1965",
 			"office": "Q132050",
 			"from": "1920",
 			"to": "1925"
@@ -3359,6 +4067,8 @@
 			"wd": "Q98582008",
 			"name": "Léopold De Koninck",
 			"importance": 3,
+			"born": "1874-01-11",
+			"died": "1957-02-26",
 			"office": "Q132050",
 			"from": "1920",
 			"to": "1921"
@@ -3368,6 +4078,8 @@
 			"name": "Giuseppe Volpi",
 			"wiki": "Giuseppe_Volpi",
 			"importance": 18,
+			"born": "1877-11-19",
+			"died": "1947-11-16",
 			"office": "Q132050",
 			"from": "1922",
 			"to": "1925"
@@ -3376,6 +4088,8 @@
 			"wd": "Q28501962",
 			"name": "Fernando Centeno",
 			"importance": 1,
+			"born": "1801~c",
+			"died": "1999~c",
 			"office": "Q132050",
 			"from": "1923-06-26",
 			"to": "1926-06-26"
@@ -3384,6 +4098,8 @@
 			"wd": "Q6107976",
 			"name": "Ricardo Aldao",
 			"importance": 2,
+			"born": "1860-04-13",
+			"died": "1937-10-20",
 			"office": "Q132050",
 			"from": "1924",
 			"to": "1928"
@@ -3392,6 +4108,8 @@
 			"wd": "Q10395846",
 			"name": "Álvaro Ribeiro",
 			"importance": 3,
+			"born": "1876-02-17",
+			"died": "1929-08-13",
 			"office": "Q132050",
 			"from": "1924-07-10",
 			"to": "1924-07-27"
@@ -3400,6 +4118,8 @@
 			"wd": "Q10270693",
 			"name": "Eduardo Henrique Girão",
 			"importance": 1,
+			"born": "1882-04-12",
+			"died": "1961-12-25",
 			"office": "Q132050",
 			"from": "1928",
 			"to": "1928"
@@ -3408,6 +4128,8 @@
 			"wd": "Q113997545",
 			"name": "James Leclerc",
 			"importance": 1,
+			"born": "1873-10-29",
+			"died": "1953-12-31",
 			"office": "Q132050",
 			"from": "1928",
 			"to": "1936"
@@ -3416,6 +4138,8 @@
 			"wd": "Q10309148",
 			"name": "José Carlos de Matos Peixoto",
 			"importance": 2,
+			"born": "1884-03-12",
+			"died": "1976-01-25",
 			"office": "Q132050",
 			"from": "1928",
 			"to": "1930"
@@ -3424,6 +4148,8 @@
 			"wd": "Q112805371",
 			"name": "José Manuel Baños",
 			"importance": 1,
+			"born": "1889-06-20",
+			"died": "1999~c",
 			"office": "Q132050",
 			"from": "1932",
 			"to": "1941"
@@ -3433,6 +4159,8 @@
 			"name": "Mary Trevelyan",
 			"wiki": "Mary_Trevelyan",
 			"importance": 1,
+			"born": "1897-01-22",
+			"died": "1983-01-10",
 			"office": "Q132050",
 			"from": "1932",
 			"to": "1946"
@@ -3448,6 +4176,7 @@
 			"wd": "Q110045726",
 			"name": "Milan Radosavljević",
 			"importance": 1,
+			"born": "1887-01-17",
 			"office": "Q132050",
 			"from": "1935",
 			"to": "1939"
@@ -3457,6 +4186,8 @@
 			"name": "Arthur Lyon Bowley",
 			"wiki": "Arthur_Lyon_Bowley",
 			"importance": 14,
+			"born": "1869-11-06",
+			"died": "1957-01-21",
 			"office": "Q132050",
 			"from": "1936",
 			"to": "1947"
@@ -3464,6 +4195,8 @@
 		{
 			"wd": "Q116838123",
 			"name": "Karel Johann Alex Orie",
+			"born": "1890-04-23",
+			"died": "1951-10-26",
 			"office": "Q132050",
 			"from": "1937-02-11",
 			"to": "1942"
@@ -3473,6 +4206,8 @@
 			"name": "Félix Éboué",
 			"wiki": "Félix_Éboué",
 			"importance": 21,
+			"born": "1884-12-26",
+			"died": "1944-03-17",
 			"office": "Q132050",
 			"from": "1938-07",
 			"to": "1940-11-12"
@@ -3482,6 +4217,8 @@
 			"name": "Liu Wenhui",
 			"wiki": "Liu_Wenhui",
 			"importance": 12,
+			"born": "1895-01-10",
+			"died": "1976-06-24",
 			"office": "Q132050",
 			"from": "1939"
 		},
@@ -3490,6 +4227,8 @@
 			"name": "Otto Wächter",
 			"wiki": "Otto_Wächter",
 			"importance": 19,
+			"born": "1901-07-08",
+			"died": "1949-07-14",
 			"office": "Q132050",
 			"from": "1939-10-26",
 			"to": "1942-01-22"
@@ -3498,6 +4237,7 @@
 			"wd": "Q110045726",
 			"name": "Milan Radosavljević",
 			"importance": 1,
+			"born": "1887-01-17",
 			"office": "Q132050",
 			"from": "1941"
 		},
@@ -3506,6 +4246,8 @@
 			"name": "Otto Wächter",
 			"wiki": "Otto_Wächter",
 			"importance": 19,
+			"born": "1901-07-08",
+			"died": "1949-07-14",
 			"office": "Q132050",
 			"from": "1942-01-22",
 			"to": "1944-08"
@@ -3514,6 +4256,8 @@
 			"wd": "Q42313224",
 			"name": "Justo Pablo Rojo",
 			"importance": 1,
+			"born": "1872-06-07",
+			"died": "1950-09-22",
 			"office": "Q132050",
 			"from": "1943-07-06",
 			"to": "1943-12-05"
@@ -3522,6 +4266,8 @@
 			"wd": "Q30539180",
 			"name": "Ángel Solari",
 			"importance": 1,
+			"born": "1892",
+			"died": "1975",
 			"office": "Q132050",
 			"from": "1944",
 			"to": "1945"
@@ -3530,6 +4276,8 @@
 			"wd": "Q27441144",
 			"name": "Pedro Arrighi",
 			"importance": 1,
+			"born": "1916-06-30",
+			"died": "1986-12-30",
 			"office": "Q132050",
 			"from": "1944-08-16",
 			"to": "1944-09-28"
@@ -3538,6 +4286,8 @@
 			"wd": "Q3130958",
 			"name": "Henri Deroy",
 			"importance": 1,
+			"born": "1900-06-12",
+			"died": "1979-01-16",
 			"office": "Q132050",
 			"from": "1945",
 			"to": "1955"
@@ -3546,6 +4296,8 @@
 			"wd": "Q11634884",
 			"name": "He Guoguang",
 			"importance": 4,
+			"born": "1885-11-30",
+			"died": "1969-04-21",
 			"office": "Q132050",
 			"from": "1949-12",
 			"to": "1950-03"
@@ -3555,6 +4307,8 @@
 			"name": "Anthony Abell",
 			"wiki": "Anthony_Abell",
 			"importance": 4,
+			"born": "1906-12-11",
+			"died": "1994-10-08",
 			"office": "Q132050",
 			"from": "1950",
 			"to": "1959"
@@ -3562,6 +4316,8 @@
 		{
 			"wd": "Q61749158",
 			"name": "Adéodat Boissard",
+			"born": "1901-11-21",
+			"died": "1976-01-30",
 			"office": "Q132050",
 			"from": "1955",
 			"to": "1976"
@@ -3570,6 +4326,8 @@
 			"wd": "Q10346815",
 			"name": "Paulo Sarasate",
 			"importance": 2,
+			"born": "1908-11-03",
+			"died": "1968-06-23",
 			"office": "Q132050",
 			"from": "1955",
 			"to": "1958"
@@ -3578,6 +4336,7 @@
 			"wd": "Q5943642",
 			"name": "José María Velasco Guerrero",
 			"importance": 1,
+			"born": "1918-05-26",
 			"office": "Q132050",
 			"from": "1956-09-06",
 			"to": "1957-06"
@@ -3587,6 +4346,8 @@
 			"name": "Fox Odendaal",
 			"wiki": "Fox_Odendaal",
 			"importance": 5,
+			"born": "1898-09-18",
+			"died": "1966-02-08",
 			"office": "Q132050",
 			"from": "1958-11-01",
 			"to": "1966-02-08"
@@ -3596,12 +4357,16 @@
 			"name": "Cheikh Hamidou Kane",
 			"wiki": "Cheikh_Hamidou_Kane",
 			"importance": 23,
+			"born": "1928-04-02",
+			"died": "2026-10-04",
 			"office": "Q132050",
 			"from": "1960-03"
 		},
 		{
 			"wd": "Q29406696",
 			"name": "Daniel Doustin",
+			"born": "1920-02-25",
+			"died": "2004-12-24",
 			"office": "Q132050",
 			"from": "1960-06-23",
 			"to": "1961-08-01"
@@ -3609,6 +4374,8 @@
 		{
 			"wd": "Q109684191",
 			"name": "Christian Valantin",
+			"born": "1929-04-13",
+			"died": "2026-01-22",
 			"office": "Q132050",
 			"from": "1961-06",
 			"to": "1962-12"
@@ -3617,6 +4384,7 @@
 			"wd": "Q97573290",
 			"name": "Dário Rizzi",
 			"importance": 1,
+			"born": "1921-10-26",
 			"office": "Q132050",
 			"from": "1961-10-13",
 			"to": "1961-11-06"
@@ -3626,6 +4394,8 @@
 			"name": "Jereton Mariere",
 			"wiki": "Jereton_Mariere",
 			"importance": 6,
+			"born": "1907",
+			"died": "1971-05-09",
 			"office": "Q132050",
 			"from": "1964-02",
 			"to": "1966-01-16"
@@ -3635,6 +4405,8 @@
 			"name": "Hilda Bynoe",
 			"wiki": "Hilda_Bynoe",
 			"importance": 8,
+			"born": "1921-11-18",
+			"died": "2013-04-06",
 			"office": "Q132050",
 			"from": "1968",
 			"to": "1974-01-21"
@@ -3643,6 +4415,8 @@
 			"wd": "Q6097723",
 			"name": "Rafael Murillo Vidal",
 			"importance": 1,
+			"born": "1904-10-26",
+			"died": "1986-11-04",
 			"office": "Q132050",
 			"from": "1968",
 			"to": "1974"
@@ -3652,6 +4426,8 @@
 			"name": "Bernardo Bas",
 			"wiki": "Bernardo_Bas",
 			"importance": 4,
+			"born": "1919-10-22",
+			"died": "1991-03-02",
 			"office": "Q132050",
 			"from": "1970",
 			"to": "1971"
@@ -3661,6 +4437,8 @@
 			"name": "Bruno Siebert",
 			"wiki": "Bruno_Siebert",
 			"importance": 5,
+			"born": "1933-03-13",
+			"died": "2024-05-19",
 			"office": "Q132050",
 			"from": "1974",
 			"to": "1976"
@@ -3670,6 +4448,8 @@
 			"name": "Bernie Galvin",
 			"wiki": "Bernie_Galvin",
 			"importance": 1,
+			"born": "1933-03-15",
+			"died": "2010-06-02",
 			"office": "Q132050",
 			"from": "1975",
 			"to": "1986"
@@ -3679,6 +4459,8 @@
 			"name": "Bernie Galvin",
 			"wiki": "Bernie_Galvin",
 			"importance": 1,
+			"born": "1933-03-15",
+			"died": "2010-06-02",
 			"office": "Q132050",
 			"from": "1975",
 			"to": "1986"
@@ -3688,6 +4470,8 @@
 			"name": "Warwick Oswald Fairfax",
 			"wiki": "Warwick_Oswald_Fairfax",
 			"importance": 3,
+			"born": "1901-12-19",
+			"died": "1987-01-14",
 			"office": "Q132050",
 			"from": "1975",
 			"to": "1985"
@@ -3697,6 +4481,8 @@
 			"name": "Antoine Mboumbou Miyakou",
 			"wiki": "Antoine_Mboumbou_Miyakou",
 			"importance": 2,
+			"born": "1937-03-12",
+			"died": "2024-04-20",
 			"office": "Q132050",
 			"from": "1975-12",
 			"to": "1981-10"
@@ -3706,6 +4492,7 @@
 			"name": "Bounnhang Vorachit",
 			"wiki": "Bounnhang_Vorachit",
 			"importance": 52,
+			"born": "1937-08-15",
 			"office": "Q132050",
 			"from": "1981",
 			"to": "1991"
@@ -3715,6 +4502,7 @@
 			"name": "Lü Peijian",
 			"wiki": "Lü_Peijian",
 			"importance": 5,
+			"born": "1928-08",
 			"office": "Q132050",
 			"from": "1982-04",
 			"to": "1985-03"
@@ -3731,6 +4519,7 @@
 		{
 			"wd": "Q124286708",
 			"name": "Sergio Rapu Haoa",
+			"born": "1949-09-04",
 			"office": "Q132050",
 			"from": "1984",
 			"to": "1990"
@@ -3740,6 +4529,7 @@
 			"name": "Adja Satú Camará",
 			"wiki": "Adja_Satú_Camará",
 			"importance": 3,
+			"born": "1948",
 			"office": "Q132050",
 			"from": "1985",
 			"to": "1990"
@@ -3748,6 +4538,8 @@
 			"wd": "Q5939242",
 			"name": "José Domato",
 			"importance": 1,
+			"born": "1918",
+			"died": "2015-09-25",
 			"office": "Q132050",
 			"from": "1987-12-11",
 			"to": "1991-01-18"
@@ -3757,6 +4549,8 @@
 			"name": "Dingiri Banda Wijetunga",
 			"wiki": "D._B._Wijetunga",
 			"importance": 26,
+			"born": "1916-02-15",
+			"died": "2008-09-21",
 			"office": "Q132050",
 			"from": "1988",
 			"to": "1989"
@@ -3766,6 +4560,8 @@
 			"name": "Guillermo Cosío Vidaurri",
 			"wiki": "Guillermo_Cosío_Vidaurri",
 			"importance": 3,
+			"born": "1929-09-04",
+			"died": "2019-11-13",
 			"office": "Q132050",
 			"from": "1989-03-01",
 			"to": "1992-04-30"
@@ -3775,6 +4571,7 @@
 			"name": "Adja Satú Camará",
 			"wiki": "Adja_Satú_Camará",
 			"importance": 3,
+			"born": "1948",
 			"office": "Q132050",
 			"from": "1990",
 			"to": "1995"
@@ -3782,6 +4579,7 @@
 		{
 			"wd": "Q109465845",
 			"name": "Mohamed Belghith",
+			"born": "1947-03-17",
 			"office": "Q132050",
 			"from": "1991",
 			"to": "1993"
@@ -3790,6 +4588,8 @@
 			"wd": "Q6109701",
 			"name": "Roberto Domínguez",
 			"importance": 2,
+			"born": "1948-03-15",
+			"died": "1998-04-12",
 			"office": "Q132050",
 			"from": "1991-12-10",
 			"to": "1993-05-31"
@@ -3798,6 +4598,8 @@
 			"wd": "Q68290819",
 			"name": "Omari Léa Sisi",
 			"importance": 1,
+			"born": "1951",
+			"died": "2016-02-09",
 			"office": "Q132050",
 			"from": "1992-02",
 			"to": "1997-03"
@@ -3806,6 +4608,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "1993",
 			"to": "1998"
@@ -3815,6 +4618,8 @@
 			"name": "Carlos Campos",
 			"wiki": "Carlos_Campos_(politician)",
 			"importance": 4,
+			"born": "1929-08-30",
+			"died": "2018-06-28",
 			"office": "Q132050",
 			"from": "1993",
 			"to": "1994"
@@ -3822,6 +4627,7 @@
 		{
 			"wd": "Q109465845",
 			"name": "Mohamed Belghith",
+			"born": "1947-03-17",
 			"office": "Q132050",
 			"from": "1993",
 			"to": "1995"
@@ -3838,6 +4644,8 @@
 			"name": "Antonio Domingo Bussi",
 			"wiki": "Antonio_Domingo_Bussi",
 			"importance": 9,
+			"born": "1926-01-17",
+			"died": "2011-11-24",
 			"office": "Q132050",
 			"from": "1995-10-29",
 			"to": "1999-10-29"
@@ -3846,6 +4654,8 @@
 			"wd": "Q16180022",
 			"name": "Jérôme Meyssonnier",
 			"importance": 1,
+			"born": "1941-04-14",
+			"died": "2001-12-22",
 			"office": "Q132050",
 			"from": "1996",
 			"to": "1999"
@@ -3855,6 +4665,7 @@
 			"name": "Saber Abdel Aziz al-Douri",
 			"wiki": "Saber_Abdel_Aziz_al-Douri",
 			"importance": 7,
+			"born": "1949-07-01",
 			"office": "Q132050",
 			"from": "1996",
 			"to": "2001"
@@ -3864,6 +4675,7 @@
 			"name": "Adja Satú Camará",
 			"wiki": "Adja_Satú_Camará",
 			"importance": 3,
+			"born": "1948",
 			"office": "Q132050",
 			"from": "1997",
 			"to": "1999"
@@ -3872,6 +4684,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "1998",
 			"to": "1999"
@@ -3881,6 +4694,7 @@
 			"name": "Yves Mersch",
 			"wiki": "Yves_Mersch",
 			"importance": 10,
+			"born": "1949-10-01",
 			"office": "Q132050",
 			"from": "1998",
 			"to": "2013"
@@ -3889,6 +4703,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "1999",
 			"to": "2003"
@@ -3897,6 +4712,7 @@
 			"wd": "Q5949404",
 			"name": "Juan Fernando Bonilla",
 			"importance": 1,
+			"born": "2000~c",
 			"office": "Q132050",
 			"from": "1999",
 			"to": "2000"
@@ -3904,6 +4720,7 @@
 		{
 			"wd": "Q109465845",
 			"name": "Mohamed Belghith",
+			"born": "1947-03-17",
 			"office": "Q132050",
 			"from": "1999",
 			"to": "2000"
@@ -3911,6 +4728,7 @@
 		{
 			"wd": "Q135917876",
 			"name": "Richard Adeniyi Adebayo",
+			"born": "1958",
 			"office": "Q132050",
 			"from": "1999",
 			"to": "2003"
@@ -3918,6 +4736,7 @@
 		{
 			"wd": "Q105575939",
 			"name": "Wilson Kamit",
+			"born": "1953-11-19",
 			"office": "Q132050",
 			"from": "1999",
 			"to": "2009"
@@ -3932,6 +4751,7 @@
 		{
 			"wd": "Q109465845",
 			"name": "Mohamed Belghith",
+			"born": "1947-03-17",
 			"office": "Q132050",
 			"from": "2000",
 			"to": "2001"
@@ -3941,6 +4761,7 @@
 			"name": "Eugène Serufuli Ngayabaseka",
 			"wiki": "Eugène_Serufuli_Ngayabaseka",
 			"importance": 5,
+			"born": "1962",
 			"office": "Q132050",
 			"from": "2000-07-31",
 			"to": "2007-02-24"
@@ -3948,12 +4769,14 @@
 		{
 			"wd": "Q75328534",
 			"name": "Camilla Jane Gage",
+			"born": "1937-07-12",
 			"office": "Q132050",
 			"from": "2001"
 		},
 		{
 			"wd": "Q109465845",
 			"name": "Mohamed Belghith",
+			"born": "1947-03-17",
 			"office": "Q132050",
 			"from": "2001",
 			"to": "2001"
@@ -3962,6 +4785,8 @@
 			"wd": "Q3318575",
 			"name": "Mohamed Halab",
 			"importance": 3,
+			"born": "1945-10-28",
+			"died": "2022-11-30",
 			"office": "Q132050",
 			"from": "2001-07",
 			"to": "2005-06"
@@ -3970,6 +4795,7 @@
 			"wd": "Q16525088",
 			"name": "Abdesslam Bekrate",
 			"importance": 2,
+			"born": "1957-01-01",
 			"office": "Q132050",
 			"from": "2002-12",
 			"to": "2009-01"
@@ -3979,6 +4805,7 @@
 			"name": "Blairo Maggi",
 			"wiki": "Blairo_Maggi",
 			"importance": 9,
+			"born": "1956-05-29",
 			"office": "Q132050",
 			"from": "2003-01-01",
 			"to": "2010-03-31"
@@ -3987,6 +4814,7 @@
 			"wd": "Q97940954",
 			"name": "Fernando Aguirre Cordero",
 			"importance": 2,
+			"born": "1969-11-05",
 			"office": "Q132050",
 			"from": "2003-01-15",
 			"to": "2005-04-20"
@@ -3996,6 +4824,7 @@
 			"name": "Misha'an al-Juburi",
 			"wiki": "Misha'an_al-Juburi",
 			"importance": 2,
+			"born": "1955",
 			"office": "Q132050",
 			"from": "2003-04-13",
 			"to": "2003-05-28"
@@ -4004,6 +4833,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "2003",
 			"to": "2004"
@@ -4013,6 +4843,7 @@
 			"name": "Abdelouafi Laftit",
 			"wiki": "Abdelouafi_Laftit",
 			"importance": 7,
+			"born": "1967-09-29",
 			"office": "Q132050",
 			"from": "2003-09-13",
 			"to": "2006-10"
@@ -4021,6 +4852,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "2004",
 			"to": "2009"
@@ -4030,6 +4862,7 @@
 			"name": "Francisco Rangel Gómez",
 			"wiki": "Francisco_Rangel_Gómez",
 			"importance": 5,
+			"born": "1953-04-04",
 			"office": "Q132050",
 			"from": "2004",
 			"to": "2017"
@@ -4039,6 +4872,7 @@
 			"name": "Tarek William Saab",
 			"wiki": "Tarek_William_Saab",
 			"importance": 11,
+			"born": "1962-09-10",
 			"office": "Q132050",
 			"from": "2004-10-31",
 			"to": "2012-12-28"
@@ -4048,6 +4882,7 @@
 			"name": "Mohamed Hassad",
 			"wiki": "Mohamed_Hassad",
 			"importance": 6,
+			"born": "1952-11-17",
 			"office": "Q132050",
 			"from": "2005-06",
 			"to": "2012-06"
@@ -4063,6 +4898,7 @@
 			"wd": "Q106622868",
 			"name": "Theoneste Mutsindashyaka",
 			"importance": 1,
+			"born": "1963",
 			"office": "Q132050",
 			"from": "2006"
 		},
@@ -4071,6 +4907,7 @@
 			"name": "Abdelouafi Laftit",
 			"wiki": "Abdelouafi_Laftit",
 			"importance": 7,
+			"born": "1967-09-29",
 			"office": "Q132050",
 			"from": "2006-10",
 			"to": "2010-03"
@@ -4080,6 +4917,7 @@
 			"name": "Richard Ndambu Wolang",
 			"wiki": "Richard_Ndambu_Wolang",
 			"importance": 4,
+			"born": "1952-03-10",
 			"office": "Q132050",
 			"from": "2007-01-27",
 			"to": "2011"
@@ -4089,6 +4927,8 @@
 			"name": "Benno Ndulu",
 			"wiki": "Benno_Ndulu",
 			"importance": 6,
+			"born": "1950-01-23",
+			"died": "2021-02-22",
 			"office": "Q132050",
 			"from": "2008-01-08",
 			"to": "2018-01-07"
@@ -4098,6 +4938,7 @@
 			"name": "Pablo Pérez Álvarez",
 			"wiki": "Pablo_Pérez_Álvarez",
 			"importance": 5,
+			"born": "1969-08-19",
 			"office": "Q132050",
 			"from": "2008"
 		},
@@ -4106,6 +4947,7 @@
 			"name": "Mongkol Surasajja",
 			"wiki": "Mongkol_Surasajja",
 			"importance": 3,
+			"born": "1952-08-09",
 			"office": "Q132050",
 			"from": "2008-10-01",
 			"to": "2009-09-30"
@@ -4114,6 +4956,7 @@
 			"wd": "Q116789099",
 			"name": "Christian Dulansky",
 			"importance": 1,
+			"born": "1970-01-06",
 			"office": "Q132050",
 			"from": "2008-12-10",
 			"to": "2010-03-11"
@@ -4122,6 +4965,8 @@
 			"wd": "Q3318575",
 			"name": "Mohamed Halab",
 			"importance": 3,
+			"born": "1945-10-28",
+			"died": "2022-11-30",
 			"office": "Q132050",
 			"from": "2009-01",
 			"to": "2012-05"
@@ -4130,6 +4975,7 @@
 			"wd": "Q16525088",
 			"name": "Abdesslam Bekrate",
 			"importance": 2,
+			"born": "1957-01-01",
 			"office": "Q132050",
 			"from": "2009-01-22",
 			"to": "2012-05-11"
@@ -4139,6 +4985,7 @@
 			"name": "Abdul Basir Salangi",
 			"wiki": "Abdul_Basir_Salangi",
 			"importance": 6,
+			"born": "1962-08-08",
 			"office": "Q132050",
 			"from": "2009-05-06",
 			"to": "2015-06-08"
@@ -4147,6 +4994,7 @@
 			"wd": "Q16267988",
 			"name": "Alami Zbadi",
 			"importance": 2,
+			"born": "1951",
 			"office": "Q132050",
 			"from": "2009",
 			"to": "2012"
@@ -4156,6 +5004,8 @@
 			"name": "Manuel José Bonett Locarno",
 			"wiki": "Manuel_José_Bonnet",
 			"importance": 4,
+			"born": "1936-06-25",
+			"died": "2018-06-15",
 			"office": "Q132050",
 			"from": "2010",
 			"to": "2012"
@@ -4165,6 +5015,8 @@
 			"name": "Aisa Kirabo Kacyira",
 			"wiki": "Aisa_Kirabo_Kacyira",
 			"importance": 10,
+			"born": "1965",
+			"died": "2025-08-12",
 			"office": "Q132050",
 			"from": "2011-02",
 			"to": "2011-10"
@@ -4173,6 +5025,7 @@
 			"wd": "Q15966124",
 			"name": "Haisen Ribera",
 			"importance": 1,
+			"born": "2000~c",
 			"office": "Q132050",
 			"from": "2011-12-16",
 			"to": "2013-03-01"
@@ -4181,6 +5034,7 @@
 			"wd": "Q16525088",
 			"name": "Abdesslam Bekrate",
 			"importance": 2,
+			"born": "1957-01-01",
 			"office": "Q132050",
 			"from": "2012-05-11",
 			"to": "2014-01-21"
@@ -4189,6 +5043,7 @@
 			"wd": "Q16269372",
 			"name": "El Mostapha El Attar",
 			"importance": 2,
+			"born": "1955",
 			"office": "Q132050",
 			"from": "2012"
 		},
@@ -4206,6 +5061,8 @@
 			"name": "Aristóteles Sandoval",
 			"wiki": "Aristóteles_Sandoval",
 			"importance": 6,
+			"born": "1974-01-22",
+			"died": "2020-12-18",
 			"office": "Q132050",
 			"from": "2013-03-01",
 			"to": "2018-12-05"
@@ -4214,6 +5071,8 @@
 			"wd": "Q16166787",
 			"name": "Anak Agung Gde Agung Bharata",
 			"importance": 2,
+			"born": "1949-06-23",
+			"died": "2026-02-21",
 			"office": "Q132050",
 			"from": "2013",
 			"to": "2018"
@@ -4222,6 +5081,7 @@
 			"wd": "Q16525088",
 			"name": "Abdesslam Bekrate",
 			"importance": 2,
+			"born": "1957-01-01",
 			"office": "Q132050",
 			"from": "2014-01-21",
 			"to": "2015-10-13"
@@ -4230,6 +5090,7 @@
 			"wd": "Q3216750",
 			"name": "Lamine Benomar",
 			"importance": 3,
+			"born": "1953~c",
 			"office": "Q132050",
 			"from": "2014-01-21",
 			"to": "2023-10-19"
@@ -4239,6 +5100,7 @@
 			"name": "Abdelouafi Laftit",
 			"wiki": "Abdelouafi_Laftit",
 			"importance": 7,
+			"born": "1967-09-29",
 			"office": "Q132050",
 			"from": "2014-01-24",
 			"to": "2017-06-25"
@@ -4248,6 +5110,7 @@
 			"name": "José Melo de Oliveira",
 			"wiki": "José_Melo_de_Oliveira",
 			"importance": 7,
+			"born": "1946-09-26",
 			"office": "Q132050",
 			"from": "2014-04-14"
 		},
@@ -4256,6 +5119,7 @@
 			"name": "Johanna Ortiz",
 			"wiki": "Johanna_Ortiz",
 			"importance": 2,
+			"born": "1987",
 			"office": "Q132050",
 			"from": "2014",
 			"to": "2017"
@@ -4265,6 +5129,8 @@
 			"name": "B. M. A. R. Perera",
 			"wiki": "Marshal_Perera",
 			"importance": 1,
+			"born": "1930",
+			"died": "2020-05-30",
 			"office": "Q132050",
 			"from": "2015-01",
 			"to": "2018-04"
@@ -4274,6 +5140,7 @@
 			"name": "Félix Patzi",
 			"wiki": "Félix_Patzi",
 			"importance": 5,
+			"born": "1967-02-21",
 			"office": "Q132050",
 			"from": "2015-05-31"
 		},
@@ -4282,6 +5149,7 @@
 			"name": "Veerathai Santiprabhob",
 			"wiki": "Veerathai_Santiprabhob",
 			"importance": 2,
+			"born": "1969-12-25",
 			"office": "Q132050",
 			"from": "2015-10-01"
 		},
@@ -4297,6 +5165,7 @@
 			"wd": "Q5697816",
 			"name": "Antonio Barreto Sira",
 			"importance": 2,
+			"born": "1955-11-14",
 			"office": "Q132050",
 			"from": "2017",
 			"to": "2021"
@@ -4306,6 +5175,7 @@
 			"name": "Omar Prieto",
 			"wiki": "Omar_Prieto",
 			"importance": 3,
+			"born": "1969-05-25",
 			"office": "Q132050",
 			"from": "2017",
 			"to": "2021"
@@ -4315,6 +5185,7 @@
 			"name": "Rodolfo Marco Torres",
 			"wiki": "Rodolfo_Marco_Torres",
 			"importance": 4,
+			"born": "1966-09-10",
 			"office": "Q132050",
 			"from": "2017",
 			"to": "2021"
@@ -4324,6 +5195,8 @@
 			"name": "Joyce Cherono Laboso",
 			"wiki": "Joyce_Laboso",
 			"importance": 6,
+			"born": "1960-11-25",
+			"died": "2019-07-29",
 			"office": "Q132050",
 			"from": "2017-08-22",
 			"to": "2019-07-29"
@@ -4333,6 +5206,7 @@
 			"name": "Abdul Basir Salangi",
 			"wiki": "Abdul_Basir_Salangi",
 			"importance": 6,
+			"born": "1962-08-08",
 			"office": "Q132050",
 			"from": "2018-01-28"
 		},
@@ -4340,6 +5214,7 @@
 			"wd": "Q61367325",
 			"name": "I Made Agus Mahayastra",
 			"importance": 2,
+			"born": "1971-06-02",
 			"office": "Q132050",
 			"from": "2018"
 		},
@@ -4348,6 +5223,7 @@
 			"name": "Salima Mazari",
 			"wiki": "Salima_Mazari",
 			"importance": 19,
+			"born": "1980",
 			"office": "Q132050",
 			"from": "2018",
 			"to": "2021-08-20"
@@ -4356,6 +5232,7 @@
 			"wd": "Q54634337",
 			"name": "Bakary Sanyang",
 			"importance": 1,
+			"born": "1950~c",
 			"office": "Q132050",
 			"from": "2018-08-01"
 		},
@@ -4364,6 +5241,7 @@
 			"name": "Aleksandr Gusev",
 			"wiki": "Aleksandr_Gusev_(politician)",
 			"importance": 6,
+			"born": "1963-07-27",
 			"office": "Q132050",
 			"from": "2018-09-09"
 		},
@@ -4376,6 +5254,7 @@
 		{
 			"wd": "Q123137686",
 			"name": "Muhammad Al-Sharif",
+			"born": "1961-08-18",
 			"office": "Q132050",
 			"from": "2019-11-27"
 		},
@@ -4413,6 +5292,7 @@
 			"name": "Mojtaba Abdollahi",
 			"wiki": "Mojtaba_Abdollahi",
 			"importance": 3,
+			"born": "1966",
 			"office": "Q132050",
 			"from": "2021-11-07"
 		},
@@ -4421,6 +5301,7 @@
 			"name": "Eduardo Piñate",
 			"wiki": "Eduardo_Piñate",
 			"importance": 4,
+			"born": "1956-09-06",
 			"office": "Q132050",
 			"from": "2021-11-24",
 			"to": "2024"
@@ -4429,6 +5310,7 @@
 			"wd": "Q109720769",
 			"name": "Ernesto Luna",
 			"importance": 1,
+			"born": "1985-06-25",
 			"office": "Q132050",
 			"from": "2021-11-24"
 		},
@@ -4436,6 +5318,7 @@
 			"wd": "Q87450749",
 			"name": "Luis Marcano",
 			"importance": 2,
+			"born": "1984-05-31",
 			"office": "Q132050",
 			"from": "2021-12-03",
 			"to": "2025"
@@ -4445,6 +5328,7 @@
 			"name": "Edgar Wright",
 			"wiki": "Edgar_Wright",
 			"importance": 39,
+			"born": "1974-04-18",
 			"office": "Q132050",
 			"from": "2022-04-08"
 		},
@@ -4453,6 +5337,7 @@
 			"name": "Davut Gül",
 			"wiki": "Davut_Gül",
 			"importance": 6,
+			"born": "1974",
 			"office": "Q132050",
 			"from": "2023-06-05"
 		},
@@ -4466,6 +5351,7 @@
 			"wd": "Q116525596",
 			"name": "Ridwan Rumasukun",
 			"importance": 1,
+			"born": "1964-10-14",
 			"office": "Q132050",
 			"from": "2023"
 		},
@@ -4474,6 +5360,7 @@
 			"name": "Peter Cirimwami",
 			"wiki": "Peter_Cirimwami_Nkuba",
 			"importance": 5,
+			"died": "2025-01-23",
 			"office": "Q132050",
 			"from": "2023-09-18"
 		},
@@ -4481,6 +5368,7 @@
 			"wd": "Q123338989",
 			"name": "Ali Baham Temongmere",
 			"importance": 2,
+			"born": "1967-06-12",
 			"office": "Q132050",
 			"from": "2023-11-01"
 		},
@@ -4496,6 +5384,7 @@
 			"wd": "Q87450749",
 			"name": "Luis Marcano",
 			"importance": 2,
+			"born": "1984-05-31",
 			"office": "Q132050",
 			"from": "2025-05-25",
 			"to": "2025"
@@ -4505,6 +5394,7 @@
 			"name": "Hyun Song Shin",
 			"wiki": "Hyun-Song_Shin",
 			"importance": 8,
+			"born": "1959-08-09",
 			"office": "Q132050",
 			"from": "2026-04"
 		},
@@ -4513,6 +5403,7 @@
 			"name": "Abdikarim Adan Haji Diriye",
 			"wiki": "Abdikarim_Adan_Haji_Diriye",
 			"importance": 3,
+			"born": "1975",
 			"office": "Q132050"
 		},
 		{
@@ -4520,6 +5411,8 @@
 			"name": "Abdollah Mirza",
 			"wiki": "Abdollah_Mirza_Dara",
 			"importance": 6,
+			"born": "1796-11-25",
+			"died": "1846-06-18",
 			"office": "Q132050"
 		},
 		{
@@ -4527,6 +5420,8 @@
 			"name": "Abdul Hakeem Khan",
 			"wiki": "Abdul_Hakeem_Khan",
 			"importance": 4,
+			"born": "1917",
+			"died": "2007-01-04",
 			"office": "Q132050"
 		},
 		{
@@ -4545,6 +5440,7 @@
 			"name": "Abu Zakariya Yahya al-Wattasi",
 			"wiki": "Abu_Zakariya_Yahya_al-Wattasi",
 			"importance": 5,
+			"died": "1448",
 			"office": "Q132050",
 			"to": "1420"
 		},
@@ -4552,6 +5448,8 @@
 			"wd": "Q4070935",
 			"name": "Adam Arcimowicz",
 			"importance": 3,
+			"born": "1829-12-28",
+			"died": "1893-01-15",
 			"office": "Q132050"
 		},
 		{
@@ -4559,6 +5457,8 @@
 			"name": "Adergoudounbades",
 			"wiki": "Adergoudounbades",
 			"importance": 11,
+			"born": "401~c",
+			"died": "541",
 			"office": "Q132050"
 		},
 		{
@@ -4566,11 +5466,15 @@
 			"name": "Adherbal",
 			"wiki": "Adherbal_(governor)",
 			"importance": 5,
+			"born": "-201~c",
+			"died": "-201~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q47091943",
 			"name": "Aegidius van der Dussen",
+			"born": "1714-03-18",
+			"died": "1791-04-06",
 			"office": "Q132050"
 		},
 		{
@@ -4578,6 +5482,8 @@
 			"name": "Ahmad ibn Sahl",
 			"wiki": "Ahmad_ibn_Sahl",
 			"importance": 5,
+			"born": "801~c",
+			"died": "920",
 			"office": "Q132050"
 		},
 		{
@@ -4591,42 +5497,54 @@
 			"wd": "Q22123113",
 			"name": "Akizuki Kitsumon",
 			"importance": 1,
+			"born": "1809",
+			"died": "1880-04-26",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q22123113",
 			"name": "Akizuki Kitsumon",
 			"importance": 1,
+			"born": "1809",
+			"died": "1880-04-26",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17620516",
 			"name": "Alberto D'Uva",
 			"importance": 1,
+			"died": "2000~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q42550948",
 			"name": "Alberto Vázquez",
 			"importance": 1,
+			"born": "1910-09-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q27535980",
 			"name": "Alejandro Gancedo",
 			"importance": 1,
+			"born": "1853",
+			"died": "1926",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4077718",
 			"name": "Aleksandr Baranov",
 			"importance": 2,
+			"born": "1793-04-23",
+			"died": "1821-04-25",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15064401",
 			"name": "Aleksandr Beklemishev",
 			"importance": 3,
+			"born": "1824",
+			"died": "1877-08-14",
 			"office": "Q132050"
 		},
 		{
@@ -4639,6 +5557,8 @@
 			"wd": "Q27970981",
 			"name": "Alexander Paszthory",
 			"importance": 2,
+			"born": "1749",
+			"died": "1798-05-01",
 			"office": "Q132050"
 		},
 		{
@@ -4646,12 +5566,15 @@
 			"name": "Alexandre Galopin",
 			"wiki": "Alexandre_Galopin",
 			"importance": 5,
+			"born": "1879-09-26",
+			"died": "1944-02-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134578357",
 			"name": "Ali Jaberian Hamedani",
 			"importance": 1,
+			"born": "1956",
 			"office": "Q132050"
 		},
 		{
@@ -4659,6 +5582,7 @@
 			"name": "Ali Jan Orakzai",
 			"wiki": "Ali_Jan_Orakzai",
 			"importance": 4,
+			"born": "1947",
 			"office": "Q132050"
 		},
 		{
@@ -4677,6 +5601,8 @@
 			"name": "Alonso de Arce y Soria",
 			"wiki": "Alonso_de_Arce_y_Soria",
 			"importance": 1,
+			"born": "1654",
+			"died": "1714-10-02",
 			"office": "Q132050"
 		},
 		{
@@ -4684,18 +5610,23 @@
 			"name": "Alp Tigin",
 			"wiki": "Alp-Tegin",
 			"importance": 31,
+			"born": "901",
+			"died": "963-09-18",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28517683",
 			"name": "Anacarsis Lanús",
 			"importance": 1,
+			"born": "1850~c",
+			"died": "1999~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28702359",
 			"name": "Anatolii Yepifanov",
 			"importance": 2,
+			"born": "1945-08-12",
 			"office": "Q132050"
 		},
 		{
@@ -4703,6 +5634,8 @@
 			"name": "Anatoliy Frantsuz",
 			"wiki": "Anatolii_Frantsuz",
 			"importance": 3,
+			"born": "1954-03-23",
+			"died": "2025-01-18",
 			"office": "Q132050"
 		},
 		{
@@ -4713,24 +5646,32 @@
 		{
 			"wd": "Q114567791",
 			"name": "André de Porcellet-Maillane",
+			"born": "1515",
+			"died": "1575",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q6384975",
 			"name": "Andrés Girón",
 			"importance": 1,
+			"born": "1757-03-01",
+			"died": "1833",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q8199379",
 			"name": "Andrés Ortiz de Ocampo",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q107406467",
 			"name": "Andrey Vsevolozhsky",
 			"importance": 2,
+			"born": "1840-07-22",
+			"died": "1893-06-27",
 			"office": "Q132050"
 		},
 		{
@@ -4744,6 +5685,8 @@
 			"wd": "Q2851095",
 			"name": "Anne François Mellinet",
 			"importance": 3,
+			"born": "1768-08-29",
+			"died": "1852-07-19",
 			"office": "Q132050"
 		},
 		{
@@ -4757,6 +5700,8 @@
 			"name": "Arbab Sikandar Khan",
 			"wiki": "Arbab_Sikandar_Khan",
 			"importance": 4,
+			"born": "1912-03-21",
+			"died": "1982-03-07",
 			"office": "Q132050"
 		},
 		{
@@ -4764,6 +5709,8 @@
 			"name": "Arif Bangash",
 			"wiki": "Arif_Bangash",
 			"importance": 5,
+			"born": "1935",
+			"died": "2019-11-24",
 			"office": "Q132050"
 		},
 		{
@@ -4775,28 +5722,37 @@
 			"wd": "Q43044632",
 			"name": "Arthur Bailey",
 			"importance": 1,
+			"born": "1819",
+			"died": "1883",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108543726",
 			"name": "Artus Prunier",
+			"born": "1506-09-04",
+			"died": "1586-03-18",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q19289904",
 			"name": "Asbert de Mediona",
 			"importance": 1,
+			"born": "1250~c",
+			"died": "1350~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q107722897",
 			"name": "Awwal Ibrahim",
+			"born": "1941-09-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3974077",
 			"name": "Balthasar Bort",
 			"importance": 2,
+			"born": "1626-12-14",
+			"died": "1684-01-11",
 			"office": "Q132050"
 		},
 		{
@@ -4804,12 +5760,16 @@
 			"name": "Bartol I Frankopan",
 			"wiki": "Bartholomew_of_Krk",
 			"importance": 6,
+			"born": "1150~c",
+			"died": "1198",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5721328",
 			"name": "Bartolomé Aldunate",
 			"importance": 1,
+			"born": "1679",
+			"died": "1732-06",
 			"office": "Q132050"
 		},
 		{
@@ -4817,6 +5777,8 @@
 			"name": "Bertrand d'Ogeron de La Bouëre",
 			"wiki": "Bertrand_d'Ogeron",
 			"importance": 7,
+			"born": "1613-03-19",
+			"died": "1676-01-31",
 			"office": "Q132050"
 		},
 		{
@@ -4824,11 +5786,15 @@
 			"name": "Bertrand-Rambaud V de Simiane",
 			"wiki": "Bertrand-Rambaud_de_Simiane",
 			"importance": 3,
+			"born": "1513-10-18",
+			"died": "1578-03-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q140408522",
 			"name": "Beyram Beyk Afshar",
+			"born": "1500~c",
+			"died": "1600~c",
 			"office": "Q132050"
 		},
 		{
@@ -4839,12 +5805,15 @@
 		{
 			"wd": "Q110182779",
 			"name": "Blas de la Trinxeria",
+			"born": "1663",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q23647491",
 			"name": "Blas de Vera",
 			"importance": 1,
+			"born": "1700~c",
+			"died": "1800~c",
 			"office": "Q132050"
 		},
 		{
@@ -4852,11 +5821,15 @@
 			"name": "Borys Klimchuk",
 			"wiki": "Borys_Klimchuk_(politician)",
 			"importance": 4,
+			"born": "1951-03-18",
+			"died": "2014-09-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q75420950",
 			"name": "Cadwallader Blayney, 7th Lord Blayney, Baron of Monaghan",
+			"born": "1693-04-21",
+			"died": "1733",
 			"office": "Q132050"
 		},
 		{
@@ -4864,6 +5837,8 @@
 			"name": "Caetano Alexandre de Almeida e Albuquerque",
 			"wiki": "Caetano_Alexandre_de_Almeida_e_Albuquerque",
 			"importance": 7,
+			"born": "1824-04-05",
+			"died": "1916-09-07",
 			"office": "Q132050"
 		},
 		{
@@ -4871,6 +5846,8 @@
 			"name": "Camille Janssen",
 			"wiki": "Camille_Janssen",
 			"importance": 8,
+			"born": "1837-12-05",
+			"died": "1926-04-10",
 			"office": "Q132050"
 		},
 		{
@@ -4878,6 +5855,8 @@
 			"name": "Carel van Hien",
 			"wiki": "Carel_van_Hien",
 			"importance": 2,
+			"born": "1833-09-20",
+			"died": "1864-06-30",
 			"office": "Q132050"
 		},
 		{
@@ -4890,6 +5869,8 @@
 			"wd": "Q2946647",
 			"name": "Cerice de Vogüé",
 			"importance": 2,
+			"born": "1732-12-01",
+			"died": "1812-12-16",
 			"office": "Q132050"
 		},
 		{
@@ -4897,6 +5878,8 @@
 			"name": "César Alvarenga",
 			"wiki": "César_Alvarenga",
 			"importance": 2,
+			"born": "1901~c",
+			"died": "2018-06-24",
 			"office": "Q132050"
 		},
 		{
@@ -4904,47 +5887,63 @@
 			"name": "César de Saint-Lary",
 			"wiki": "César_de_Saint-Lary",
 			"importance": 2,
+			"born": "1563",
+			"died": "1587-10-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q128750240",
 			"name": "Chaophraya Yommarat (Kaeo Singhaseni)",
 			"importance": 1,
+			"born": "1804",
+			"died": "1871-07-01",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q95063846",
 			"name": "Charles de Boisot",
 			"importance": 1,
+			"born": "1530",
+			"died": "1575-10-09",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16538602",
 			"name": "Charles de Bryas",
 			"importance": 1,
+			"born": "1650~c",
+			"died": "1655",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2960647",
 			"name": "Charles de Montesson",
 			"importance": 1,
+			"born": "1608",
+			"died": "1672",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q543976",
 			"name": "Charles de Montesson",
 			"importance": 2,
+			"born": "1689",
+			"died": "1758-06-26",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q101113248",
 			"name": "Charles François de La Baume Le Blanc",
+			"born": "1670-01-29",
+			"died": "1739-08-22",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2959170",
 			"name": "Charles Gaspard Dodun",
 			"importance": 1,
+			"born": "1679-07-07",
+			"died": "1736-06-25",
 			"office": "Q132050"
 		},
 		{
@@ -4952,12 +5951,16 @@
 			"name": "Charles I Emmanuel, 1st Prince de Gavre",
 			"wiki": "Charles_I_Emmanuel,_1st_Prince_de_Gavre",
 			"importance": 3,
+			"born": "1695",
+			"died": "1773-11-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2959738",
 			"name": "Charles Marchal",
 			"importance": 1,
+			"born": "1855-10-02",
+			"died": "1917-06-26",
 			"office": "Q132050"
 		},
 		{
@@ -4965,12 +5968,16 @@
 			"name": "Charles Talbot Blayney, 8th Baron Blayney",
 			"wiki": "Charles_Blayney,_8th_Baron_Blayney",
 			"importance": 1,
+			"born": "1714-01-27",
+			"died": "1761-09-29",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2965003",
 			"name": "Christian Anton Gabaléon de Salmour",
 			"importance": 1,
+			"born": "1755-02-22",
+			"died": "1831-04-05",
 			"office": "Q132050",
 			"to": "1830-07-18"
 		},
@@ -4978,23 +5985,29 @@
 			"wd": "Q131666832",
 			"name": "Christian Kitungwa Muteba",
 			"importance": 2,
+			"born": "1987-05-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2966308",
 			"name": "Christophe Juvénal des Ursins",
 			"importance": 3,
+			"died": "1588",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q117573202",
 			"name": "Claude de Neufchâtel-Bourgogne",
 			"importance": 3,
+			"born": "1449",
+			"died": "1505-03-06",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q79253930",
 			"name": "Claude-Marie de Lastic Saint-Jal",
+			"born": "1733",
+			"died": "1807",
 			"office": "Q132050"
 		},
 		{
@@ -5002,12 +6015,15 @@
 			"name": "Cleitinho",
 			"wiki": "Cleitinho",
 			"importance": 6,
+			"born": "1982-04-15",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2991003",
 			"name": "Cola de Montfort",
 			"importance": 3,
+			"born": "1415",
+			"died": "1478-08",
 			"office": "Q132050"
 		},
 		{
@@ -5015,12 +6031,16 @@
 			"name": "Cornelis de Witt",
 			"wiki": "Cornelis_de_Witt",
 			"importance": 13,
+			"born": "1623-06-15",
+			"died": "1672-08-20",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q1133631",
 			"name": "Cornelis van Aerssen",
 			"importance": 5,
+			"born": "1600",
+			"died": "1662-11-19",
 			"office": "Q132050"
 		},
 		{
@@ -5028,6 +6048,8 @@
 			"name": "Cristoforo della Rovere",
 			"wiki": "Cristoforo_della_Rovere",
 			"importance": 11,
+			"born": "1434-06-22",
+			"died": "1478-02-10",
 			"office": "Q132050"
 		},
 		{
@@ -5035,12 +6057,16 @@
 			"name": "Damian of Tarsus",
 			"wiki": "Damian_of_Tarsus",
 			"importance": 12,
+			"born": "900~c",
+			"died": "924",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q51369655",
 			"name": "Daniel Rollin de Saint-André",
 			"importance": 1,
+			"born": "1601",
+			"died": "1661-08-04",
 			"office": "Q132050"
 		},
 		{
@@ -5048,6 +6074,8 @@
 			"name": "Dávid Bélaváry",
 			"wiki": "Dávid_Bélaváry",
 			"importance": 4,
+			"born": "1550~c",
+			"died": "1700~c",
 			"office": "Q132050"
 		},
 		{
@@ -5055,6 +6083,8 @@
 			"name": "Demetrios Palaiologos Metochites",
 			"wiki": "Demetrios_Palaiologos_Metochites",
 			"importance": 6,
+			"born": "1450~c",
+			"died": "1453-06-07",
 			"office": "Q132050"
 		},
 		{
@@ -5062,6 +6092,8 @@
 			"name": "Dermod O'Brien",
 			"wiki": "Dermod_O'Brien",
 			"importance": 3,
+			"born": "1865-06-10",
+			"died": "1945-10-03",
 			"office": "Q132050"
 		},
 		{
@@ -5069,6 +6101,8 @@
 			"name": "Diego de Vargas",
 			"wiki": "Diego_de_Vargas",
 			"importance": 9,
+			"born": "1643-11-08",
+			"died": "1704-04-08",
 			"office": "Q132050"
 		},
 		{
@@ -5076,6 +6110,7 @@
 			"name": "Duarte Lôbo da Gama",
 			"wiki": "Duarte_Lôbo_da_Gama",
 			"importance": 2,
+			"born": "1501~c",
 			"office": "Q132050"
 		},
 		{
@@ -5083,6 +6118,8 @@
 			"name": "Duarte Pacheco Pereira",
 			"wiki": "Duarte_Pacheco_Pereira",
 			"importance": 22,
+			"born": "1460",
+			"died": "1533",
 			"office": "Q132050"
 		},
 		{
@@ -5090,12 +6127,15 @@
 			"name": "Ebba Stenbock",
 			"wiki": "Ebba_Stenbock",
 			"importance": 9,
+			"born": "1550",
+			"died": "1614-03-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q96900623",
 			"name": "Edson Oczachoque",
 			"importance": 1,
+			"born": "1901~c",
 			"office": "Q132050"
 		},
 		{
@@ -5103,6 +6143,8 @@
 			"name": "Edward Poynings",
 			"wiki": "Edward_Poynings",
 			"importance": 9,
+			"born": "1459",
+			"died": "1521-11-11",
 			"office": "Q132050"
 		},
 		{
@@ -5110,18 +6152,24 @@
 			"name": "Edward Poynings",
 			"wiki": "Edward_Poynings",
 			"importance": 9,
+			"born": "1459",
+			"died": "1521-11-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17384904",
 			"name": "Eliel Ilmari Wuorinen",
 			"importance": 1,
+			"born": "1875-01-16",
+			"died": "1961-05-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17384904",
 			"name": "Eliel Ilmari Wuorinen",
 			"importance": 1,
+			"born": "1875-01-16",
+			"died": "1961-05-27",
 			"office": "Q132050"
 		},
 		{
@@ -5129,12 +6177,16 @@
 			"name": "Elizabeth Thompson",
 			"wiki": "Elizabeth_Thompson",
 			"importance": 28,
+			"born": "1846-11-03",
+			"died": "1933-10-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q20794854",
 			"name": "Émile Masson",
 			"importance": 1,
+			"born": "1832-04-21",
+			"died": "1912-04-02",
 			"office": "Q132050"
 		},
 		{
@@ -5142,24 +6194,32 @@
 			"name": "Émile Wangermée",
 			"wiki": "Émile_Wangermée",
 			"importance": 3,
+			"born": "1855-03-14",
+			"died": "1924-04-18",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q113688069",
 			"name": "Emilio Echeverri Mejía",
 			"importance": 1,
+			"born": "1941-12-23",
+			"died": "2018-07-25",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10273006",
 			"name": "Enoque da Silva Reis",
 			"importance": 2,
+			"born": "1907-02-09",
+			"died": "1998-09-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28501959",
 			"name": "Enrique J. Cáceres",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "1921~c",
 			"office": "Q132050"
 		},
 		{
@@ -5167,18 +6227,24 @@
 			"name": "Étienne Pézard de la Tousche Champlain",
 			"wiki": "Étienne_Pézard_de_la_Tousche_Champlain",
 			"importance": 2,
+			"born": "1621-05-31",
+			"died": "1696",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15639609",
 			"name": "Everard de Mérode",
 			"importance": 1,
+			"born": "1535",
+			"died": "1568-12-31",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q138713376",
 			"name": "Fatik as Safi",
 			"importance": 1,
+			"born": "1930",
+			"died": "2012-11-19",
 			"office": "Q132050"
 		},
 		{
@@ -5186,18 +6252,24 @@
 			"name": "Fazle Haq",
 			"wiki": "Fazle_Haq",
 			"importance": 5,
+			"born": "1928-09-10",
+			"died": "1991-10-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5859122",
 			"name": "Fernando Aguirre Colorado",
 			"importance": 1,
+			"born": "1879",
+			"died": "1966",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5860570",
 			"name": "Fernando Ávalos",
 			"importance": 1,
+			"born": "1894",
+			"died": "1970-03-13",
 			"office": "Q132050"
 		},
 		{
@@ -5205,6 +6277,8 @@
 			"name": "Fernando de Castro, senhor do Paul do Boquilobo",
 			"wiki": "Fernando_de_Castro",
 			"importance": 5,
+			"born": "1380",
+			"died": "1441",
 			"office": "Q132050"
 		},
 		{
@@ -5212,18 +6286,23 @@
 			"name": "Fida Mohammad Khan",
 			"wiki": "Fida_Mohammad_Khan",
 			"importance": 6,
+			"born": "1919-11-24",
+			"died": "2007-12-20",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q14850788",
 			"name": "Filips de Zoete",
 			"importance": 1,
+			"died": "1585-05-26",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q11307445",
 			"name": "Florent-Théodore de Berlaymont",
 			"importance": 2,
+			"born": "1755-08-10",
+			"died": "1825-02-17",
 			"office": "Q132050"
 		},
 		{
@@ -5231,12 +6310,16 @@
 			"name": "Florimond Robertet d'Alluye",
 			"wiki": "Florimond_III_Robertet_d'Alluye",
 			"importance": 2,
+			"born": "1540",
+			"died": "1569",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q93578648",
 			"name": "Francesco Martinengo Colleoni",
 			"importance": 1,
+			"born": "1548",
+			"died": "1621-02-08",
 			"office": "Q132050"
 		},
 		{
@@ -5244,12 +6327,15 @@
 			"name": "Francisco Antonio Fernández de Velasco y Tovar",
 			"wiki": "Francisco_de_Velasco_y_Tovar,_Conde_de_Melgar",
 			"importance": 6,
+			"born": "1649-09-05",
+			"died": "1716-03-23",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28678616",
 			"name": "Francisco de Azevedo",
 			"importance": 1,
+			"died": "1637",
 			"office": "Q132050"
 		},
 		{
@@ -5257,6 +6343,8 @@
 			"name": "Francisco de Moncada, 3rd Marquis of Aitona",
 			"wiki": "Francisco_de_Moncada,_3rd_Marquis_of_Aitona",
 			"importance": 12,
+			"born": "1586-12-29",
+			"died": "1635",
 			"office": "Q132050"
 		},
 		{
@@ -5264,12 +6352,15 @@
 			"name": "Francisco Manso de Contreras",
 			"wiki": "Francisco_Manso_de_Contreras",
 			"importance": 1,
+			"born": "1534",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q24072989",
 			"name": "Francisco Medina Ascencio",
 			"importance": 2,
+			"born": "1910-10-22",
+			"died": "1993-09-15",
 			"office": "Q132050"
 		},
 		{
@@ -5277,6 +6368,8 @@
 			"name": "François de Bourbon",
 			"wiki": "François_de_Bourbon,_Prince_of_Conti",
 			"importance": 18,
+			"born": "1558-08-29",
+			"died": "1614-08-03",
 			"office": "Q132050"
 		},
 		{
@@ -5284,34 +6377,45 @@
 			"name": "François de La Rochefoucauld, marquis de Montendre",
 			"wiki": "François_de_La_Rochefoucauld,_Marquis_de_Montandre",
 			"importance": 4,
+			"born": "1672-09",
+			"died": "1739-08-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q50687255",
 			"name": "François de Monestay de Chazeron",
 			"importance": 1,
+			"born": "1612",
+			"died": "1697-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3086262",
 			"name": "François de Montmorin-Saint-Hérem",
 			"importance": 1,
+			"born": "1495",
+			"died": "1557-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q91012921",
 			"name": "François de Roncherolles",
 			"importance": 1,
+			"born": "1551~d",
+			"died": "1589-05-17",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q110614312",
 			"name": "François du Breil, Seigneur de Rays",
+			"died": "1636-03-15",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q102536868",
 			"name": "François Hyacinthe Visdelou, Comte de Bienassis",
+			"born": "1652-07-22",
+			"died": "1714-12-25",
 			"office": "Q132050"
 		},
 		{
@@ -5319,6 +6423,8 @@
 			"name": "Frederick, Prince of Wales",
 			"wiki": "Frederick,_Prince_of_Wales",
 			"importance": 45,
+			"born": "1707-01-31",
+			"died": "1751-03-20",
 			"office": "Q132050",
 			"to": "1751"
 		},
@@ -5327,12 +6433,16 @@
 			"name": "Frederik Oxholm",
 			"wiki": "Frederik_Oxholm",
 			"importance": 2,
+			"born": "1801-04-04",
+			"died": "1871-03-19",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3087725",
 			"name": "Friedrich Johann Peter von Lichtenstein",
 			"importance": 1,
+			"born": "1731-09-22",
+			"died": "1785-03-08",
 			"office": "Q132050"
 		},
 		{
@@ -5340,40 +6450,53 @@
 			"name": "Fritz Feddersen",
 			"wiki": "Hans_Ditmar_Frederik_Feddersen",
 			"importance": 3,
+			"born": "1805-06-22",
+			"died": "1863-05-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3093939",
 			"name": "Gabriel Rousseau de Villejouin",
 			"importance": 1,
+			"born": "1709-04-24",
+			"died": "1781-11-06",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q56692049",
 			"name": "Gaspard de Forbin Janson",
+			"born": "1504",
+			"died": "1563-04-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q85853290",
 			"name": "Gaspard de Forbin Solliès",
 			"importance": 1,
+			"born": "1552",
+			"died": "1637-12-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3098823",
 			"name": "Gaspard de Montmorin-Saint-Hérem",
 			"importance": 1,
+			"born": "1530",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q25991334",
 			"name": "Geoffrey Eden, 7th Baron Auckland",
+			"born": "1891-02-17",
+			"died": "1955-06-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q23039756",
 			"name": "Georg Henrik von Wright",
 			"importance": 1,
+			"born": "1723-05-07",
+			"died": "1797-03-02",
 			"office": "Q132050"
 		},
 		{
@@ -5381,29 +6504,37 @@
 			"name": "George Cunningham",
 			"wiki": "George_Cunningham_(civil_servant)",
 			"importance": 6,
+			"born": "1888-03-23",
+			"died": "1963-12-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q75307777",
 			"name": "George Stewart",
+			"born": "1851",
+			"died": "1928-08-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q61858104",
 			"name": "Gerónimo Luis de Matorras",
 			"importance": 1,
+			"born": "1720",
+			"died": "1775",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15974054",
 			"name": "Ghislain de Bryas",
 			"importance": 2,
+			"died": "1650",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131302994",
 			"name": "Gholamali Heidary",
 			"importance": 1,
+			"born": "1963",
 			"office": "Q132050"
 		},
 		{
@@ -5411,36 +6542,46 @@
 			"name": "Gia Getsadze",
 			"wiki": "Gia_Getsadze",
 			"importance": 7,
+			"born": "1968-12-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5879533",
 			"name": "Gil Ramírez Dávalos",
 			"importance": 3,
+			"born": "1510",
+			"died": "1575",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3105743",
 			"name": "Gilbert I de La Forest",
 			"importance": 1,
+			"born": "1623",
+			"died": "1706-03-31",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3105744",
 			"name": "Gilbert III de Lévis",
 			"importance": 2,
+			"died": "1591-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3106619",
 			"name": "Gillion-Othon Ier de Trazegnies",
 			"importance": 1,
+			"born": "1598-06-02",
+			"died": "1669-09-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5883380",
 			"name": "Gonzalo de Palma",
 			"importance": 1,
+			"born": "1600~c",
+			"died": "1700~c",
 			"office": "Q132050"
 		},
 		{
@@ -5448,6 +6589,8 @@
 			"name": "Gonzalo Martínez Corbalá",
 			"wiki": "Gonzalo_Martínez_Corbalá",
 			"importance": 3,
+			"born": "1928-03-10",
+			"died": "2017-10-15",
 			"office": "Q132050"
 		},
 		{
@@ -5461,6 +6604,7 @@
 			"name": "Grace Padaca",
 			"wiki": "Grace_Padaca",
 			"importance": 8,
+			"born": "1963-10-25",
 			"office": "Q132050"
 		},
 		{
@@ -5474,12 +6618,16 @@
 			"wd": "Q5885458",
 			"name": "Gregorio López",
 			"importance": 1,
+			"born": "1857",
+			"died": "1927-01-01",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5885458",
 			"name": "Gregorio López",
 			"importance": 1,
+			"born": "1857",
+			"died": "1927-01-01",
 			"office": "Q132050"
 		},
 		{
@@ -5487,6 +6635,8 @@
 			"name": "Grigorios Taronites",
 			"wiki": "Gregory_Taronites_(governor_of_Chaldia)",
 			"importance": 6,
+			"born": "1100~c",
+			"died": "1101~c",
 			"office": "Q132050"
 		},
 		{
@@ -5494,6 +6644,8 @@
 			"name": "Guillaume Dufresne d'Arsel",
 			"wiki": "Guillaume_Dufresne_d'Arsel",
 			"importance": 2,
+			"born": "1668",
+			"died": "1738",
 			"office": "Q132050"
 		},
 		{
@@ -5501,12 +6653,16 @@
 			"name": "Gustav Noske",
 			"wiki": "Gustav_Noske",
 			"importance": 37,
+			"born": "1868-07-09",
+			"died": "1946-11-30",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q20015351",
 			"name": "Guy Le Bouteiller",
 			"importance": 2,
+			"born": "1403",
+			"died": "1438",
 			"office": "Q132050"
 		},
 		{
@@ -5514,6 +6670,8 @@
 			"name": "Han Fu",
 			"wiki": "Han_Fu_(warlord)",
 			"importance": 14,
+			"born": "149",
+			"died": "191",
 			"office": "Q132050"
 		},
 		{
@@ -5521,6 +6679,8 @@
 			"name": "Hans Karl von Winterfeldt",
 			"wiki": "Hans_Karl_von_Winterfeldt",
 			"importance": 12,
+			"born": "1707-04-04",
+			"died": "1757-09-08",
 			"office": "Q132050"
 		},
 		{
@@ -5528,6 +6688,8 @@
 			"name": "Hayashi Tadasu",
 			"wiki": "Hayashi_Tadasu",
 			"importance": 14,
+			"born": "1850-04-11",
+			"died": "1913-07-10",
 			"office": "Q132050"
 		},
 		{
@@ -5535,23 +6697,30 @@
 			"name": "Hayashi Tadasu",
 			"wiki": "Hayashi_Tadasu",
 			"importance": 14,
+			"born": "1850-04-11",
+			"died": "1913-07-10",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131782640",
 			"name": "Hecebolus of Tyre",
+			"born": "470",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108738057",
 			"name": "Hector de La Tour du Pin Gouvernet",
 			"importance": 1,
+			"born": "1585",
+			"died": "1630-09-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3132228",
 			"name": "Henri de Bourbon",
 			"importance": 1,
+			"born": "1544",
+			"died": "1611",
 			"office": "Q132050"
 		},
 		{
@@ -5559,6 +6728,8 @@
 			"name": "Henri de La Ferté-Senneterre",
 			"wiki": "Henri_de_La_Ferté-Senneterre",
 			"importance": 7,
+			"born": "1599",
+			"died": "1681-09-27",
 			"office": "Q132050"
 		},
 		{
@@ -5569,6 +6740,8 @@
 		{
 			"wd": "Q108771457",
 			"name": "Henri François de Lambert",
+			"born": "1677-12-13",
+			"died": "1754-04-21",
 			"office": "Q132050"
 		},
 		{
@@ -5576,18 +6749,24 @@
 			"name": "Henri Roussel de Courcy",
 			"wiki": "Henri_Roussel_de_Courcy",
 			"importance": 9,
+			"born": "1827-05-30",
+			"died": "1887-11-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q98749151",
 			"name": "Henri-Camille de Beringhen",
 			"importance": 3,
+			"born": "1693-08-01",
+			"died": "1770-02-01",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15732737",
 			"name": "Henri-François de Saint-Nectaire",
 			"importance": 2,
+			"born": "1657-01-23",
+			"died": "1703-08-01",
 			"office": "Q132050"
 		},
 		{
@@ -5595,11 +6774,15 @@
 			"name": "Herbert Raphael",
 			"wiki": "Herbert_Raphael",
 			"importance": 3,
+			"born": "1859-12-23",
+			"died": "1924-09-24",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q137443782",
 			"name": "Hippolyte Caïmo",
+			"born": "1570-03-06",
+			"died": "1636-06-08",
 			"office": "Q132050"
 		},
 		{
@@ -5607,18 +6790,23 @@
 			"name": "Howard Kilroy",
 			"wiki": "Howard_Kilroy",
 			"importance": 2,
+			"born": "1936-01-30",
+			"died": "2019-05-17",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16713539",
 			"name": "Hryhoriy Pustovit",
 			"importance": 3,
+			"born": "1960-03-29",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q1884776",
 			"name": "Hyacinthe van der Fosse",
 			"importance": 2,
+			"born": "1770-10-02",
+			"died": "1834-09-12",
 			"office": "Q132050"
 		},
 		{
@@ -5626,6 +6814,8 @@
 			"name": "Ibrahim Pasha of Egypt",
 			"wiki": "Ibrahim_Pasha_of_Egypt",
 			"importance": 48,
+			"born": "1789-03-04",
+			"died": "1848-11-22",
 			"office": "Q132050"
 		},
 		{
@@ -5633,6 +6823,7 @@
 			"name": "Iftikhar ad-Daula",
 			"wiki": "Iftikhar_al-Dawla",
 			"importance": 16,
+			"born": "1050~c",
 			"office": "Q132050",
 			"to": "1099-07-21"
 		},
@@ -5640,63 +6831,82 @@
 			"wd": "Q5913539",
 			"name": "Ignacio Rengifo Borrero",
 			"importance": 2,
+			"born": "1876",
+			"died": "1937-01-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q85861871",
 			"name": "Ilu-issija",
 			"importance": 1,
+			"born": "-704~c",
+			"died": "-680~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q56350530",
 			"name": "Ioannes",
 			"importance": 1,
+			"died": "589",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q60323954",
 			"name": "Isidoro de la Peña",
 			"importance": 1,
+			"born": "1800~c",
+			"died": "1899~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4503681",
 			"name": "Ivan Bogdanovich Zeidler",
 			"importance": 1,
+			"born": "1777",
+			"died": "1853-03-10",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q47489870",
 			"name": "Iwan Borschosch",
 			"importance": 1,
+			"born": "1975-01-14",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108525652",
 			"name": "Jacques d'Angennes",
+			"born": "1514",
+			"died": "1562",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3160228",
 			"name": "Jacques d'Estampes de Valençay",
 			"importance": 2,
+			"born": "1579-11",
+			"died": "1639-11-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16011078",
 			"name": "Jacques de Bryas",
 			"importance": 1,
+			"born": "1512",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q123360199",
 			"name": "Jacques de Forbin de La Barben",
+			"born": "1592",
+			"died": "1666",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131731088",
 			"name": "Jacques Hyacinthe, Vicomte de Sarsfield",
+			"born": "1717",
+			"died": "1786-12-06",
 			"office": "Q132050"
 		},
 		{
@@ -5704,6 +6914,8 @@
 			"name": "James Haarlef Haasum",
 			"wiki": "James_Haarlef_Haasum",
 			"importance": 3,
+			"born": "1791-01-02",
+			"died": "1871-06-18",
 			"office": "Q132050"
 		},
 		{
@@ -5711,6 +6923,8 @@
 			"name": "Jan Krukowiecki",
 			"wiki": "Jan_Krukowiecki",
 			"importance": 13,
+			"born": "1770-12-15",
+			"died": "1850-04-17",
 			"office": "Q132050"
 		},
 		{
@@ -5718,11 +6932,15 @@
 			"name": "Jean Charles de la Ferté",
 			"wiki": "Jean_Charles_de_Saint-Nectaire",
 			"importance": 4,
+			"born": "1685-11-11",
+			"died": "1771-01-23",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q123501838",
 			"name": "Jean de Forbin",
+			"born": "1428",
+			"died": "1498-06-15",
 			"office": "Q132050"
 		},
 		{
@@ -5730,81 +6948,109 @@
 			"name": "Jean Louis Quentin de Richebourg",
 			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
 			"importance": 4,
+			"born": "1723-05-26",
+			"died": "1813-12-07",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q21634606",
 			"name": "Jean-Baptiste Amador de Vignerot du Plessis",
 			"importance": 4,
+			"born": "1632-11-08",
+			"died": "1662-04-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28939925",
 			"name": "Jean-Baptiste de Labeaume",
 			"importance": 3,
+			"born": "1593",
+			"died": "1641-12-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q125209521",
 			"name": "Jean-Baptiste Félicité de Coëtlogon",
+			"born": "1773-08-22",
+			"died": "1827-09-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q20961870",
 			"name": "Jean-Baptiste Magon de La Giclais",
 			"importance": 1,
+			"born": "1686-02-06",
+			"died": "1764-07-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4172277",
 			"name": "Jean-Baptiste Vigoureux Comte Duplessis",
 			"importance": 3,
+			"born": "1735-05-06",
+			"died": "1825-06-09",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q79254989",
 			"name": "Jean-Claude de Lastic Saint-Jal",
+			"born": "1690",
+			"died": "1753",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108583184",
 			"name": "Jean-Marie Quentin de Champlost",
+			"born": "1740-10-03",
+			"died": "1792-09",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3168721",
 			"name": "Jean-Paul d'Angosse",
 			"importance": 2,
+			"born": "1732-06-18",
+			"died": "1798-03-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2001400",
 			"name": "Jerome Tseraerts",
 			"importance": 2,
+			"born": "1540",
+			"died": "1573-09-23",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10311197",
 			"name": "João Bonifácio Gomes de Siqueira",
 			"importance": 1,
+			"born": "1816-05-15",
+			"died": "1901-07-07",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10311698",
 			"name": "João José de Melo",
 			"importance": 1,
+			"born": "1700",
+			"died": "1774-01-10",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10307401",
 			"name": "Joaquim Rufino Ramos Jubé",
 			"importance": 1,
+			"born": "1859",
+			"died": "1933-09-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q6188829",
 			"name": "Johan Gabriel Stenbock",
 			"importance": 3,
+			"born": "1640-08-28",
+			"died": "1705-08-15",
 			"office": "Q132050"
 		},
 		{
@@ -5812,11 +7058,14 @@
 			"name": "Johan van der Burg",
 			"wiki": "Johan_van_der_Burg",
 			"importance": 6,
+			"died": "1640-03-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q132472762",
 			"name": "John Ambrose",
+			"born": "1823-09-25",
+			"died": "1898-09-12",
 			"office": "Q132050"
 		},
 		{
@@ -5824,6 +7073,8 @@
 			"name": "John Carver",
 			"wiki": "John_Carver_(governor)",
 			"importance": 13,
+			"born": "1600~c",
+			"died": "1621-04-05",
 			"office": "Q132050"
 		},
 		{
@@ -5831,11 +7082,14 @@
 			"name": "John Hanna Robb",
 			"wiki": "John_Hanna_Robb",
 			"importance": 4,
+			"born": "1873-11-04",
+			"died": "1956-06-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q47153255",
 			"name": "John Kirkpatrick",
+			"died": "1681-05-17",
 			"office": "Q132050"
 		},
 		{
@@ -5843,6 +7097,8 @@
 			"name": "John Petraliphas",
 			"wiki": "John_Petraliphas",
 			"importance": 10,
+			"born": "1101~c",
+			"died": "1227",
 			"office": "Q132050"
 		},
 		{
@@ -5850,6 +7106,8 @@
 			"name": "John Robartes, 1st Earl of Radnor",
 			"wiki": "John_Robartes,_1st_Earl_of_Radnor",
 			"importance": 6,
+			"born": "1606",
+			"died": "1685-07-27",
 			"office": "Q132050"
 		},
 		{
@@ -5857,6 +7115,7 @@
 			"name": "John Taronites",
 			"wiki": "John_Taronites",
 			"importance": 8,
+			"born": "1067",
 			"office": "Q132050"
 		},
 		{
@@ -5864,30 +7123,40 @@
 			"name": "José Bermejo López",
 			"wiki": "José_Bermejo_López",
 			"importance": 5,
+			"born": "1894",
+			"died": "1971",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10310718",
 			"name": "José da Trindade Prado",
 			"importance": 1,
+			"born": "1804",
+			"died": "1875-06-25",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17181186",
 			"name": "José de Funes de Villalpando",
 			"importance": 1,
+			"born": "1623",
+			"died": "1687",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17296591",
 			"name": "José de Urriés",
 			"importance": 1,
+			"born": "1657",
+			"died": "1720",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5940600",
 			"name": "José Ignacio Vernaza",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "2000~c",
 			"office": "Q132050"
 		},
 		{
@@ -5901,47 +7170,63 @@
 			"name": "José López Portillo y Rojas",
 			"wiki": "José_López_Portillo_y_Rojas",
 			"importance": 5,
+			"born": "1850-05-26",
+			"died": "1923-05-22",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5942161",
 			"name": "José Manuel López",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "2000~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q97578570",
 			"name": "José María Carrascón",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "1873",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q96772759",
 			"name": "Josef Ezdorf",
 			"importance": 4,
+			"born": "1879-02-14",
+			"died": "1950-12-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q19300337",
 			"name": "Josep de la Trinxeria",
 			"importance": 2,
+			"born": "1637-07-08",
+			"died": "1694-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q121676394",
 			"name": "Joseph Bordes de Parfondry",
 			"importance": 1,
+			"born": "1811-05-19",
+			"died": "1883-02-06",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q105815712",
 			"name": "Joseph Charles II de Vimeur, Marquis de Rochambeau",
+			"born": "1697",
+			"died": "1779-12-19",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16011508",
 			"name": "Joseph de Montesquiou d'Artagnan",
 			"importance": 1,
+			"born": "1651-03-27",
+			"died": "1729-01-04",
 			"office": "Q132050"
 		},
 		{
@@ -5949,6 +7234,8 @@
 			"name": "Joseph Mubiru",
 			"wiki": "Joseph_Mary_Mubiru",
 			"importance": 2,
+			"born": "1929-01-29",
+			"died": "1991",
 			"office": "Q132050"
 		},
 		{
@@ -5956,24 +7243,32 @@
 			"name": "Juan Bautista Paz",
 			"wiki": "Juan_Bautista_Paz",
 			"importance": 3,
+			"born": "1772",
+			"died": "1844",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28501963",
 			"name": "Juan Carlos Cepeda",
 			"importance": 1,
+			"born": "1801~c",
+			"died": "1999~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5953052",
 			"name": "Juan de Cardona",
 			"importance": 1,
+			"born": "1470",
+			"died": "1512-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q113542045",
 			"name": "Juan de Moncayo",
 			"importance": 1,
+			"born": "1533",
+			"died": "1567",
 			"office": "Q132050",
 			"to": "1553"
 		},
@@ -5981,24 +7276,31 @@
 			"wd": "Q5950585",
 			"name": "Juan José de la Bárcena",
 			"importance": 1,
+			"born": "1601~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5840805",
 			"name": "Juan Montalvo",
 			"importance": 1,
+			"born": "1550~c",
+			"died": "1597",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q5952473",
 			"name": "Juan Salvador Anselmo Daza",
 			"importance": 1,
+			"born": "1770",
+			"died": "1834~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q30914914",
 			"name": "Juan Velázquez Ramiro de Logrosán",
 			"importance": 1,
+			"born": "1501~c",
+			"died": "1601~c",
 			"office": "Q132050"
 		},
 		{
@@ -6006,6 +7308,8 @@
 			"name": "Julián Abitia",
 			"wiki": "Julián_Abitia",
 			"importance": 2,
+			"born": "1857",
+			"died": "1934",
 			"office": "Q132050"
 		},
 		{
@@ -6013,12 +7317,15 @@
 			"name": "Julian, Count of Ceuta",
 			"wiki": "Julian,_Count_of_Ceuta",
 			"importance": 19,
+			"born": "601~c",
+			"died": "800~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17635769",
 			"name": "Julio Amarante",
 			"importance": 1,
+			"died": "1999~c",
 			"office": "Q132050"
 		},
 		{
@@ -6026,6 +7333,8 @@
 			"name": "K. M. Azhar",
 			"wiki": "K._M._Azhar",
 			"importance": 3,
+			"born": "1918",
+			"died": "2006-10-29",
 			"office": "Q132050"
 		},
 		{
@@ -6033,6 +7342,7 @@
 			"name": "Khalilur Rehman",
 			"wiki": "Khalilur_Rehman_(governor)",
 			"importance": 4,
+			"born": "1934-05-05",
 			"office": "Q132050"
 		},
 		{
@@ -6040,6 +7350,8 @@
 			"name": "Khurshid Ali Khan",
 			"wiki": "Khurshid_Ali_Khan",
 			"importance": 3,
+			"born": "1933-05-10",
+			"died": "2021-11-03",
 			"office": "Q132050"
 		},
 		{
@@ -6047,6 +7359,8 @@
 			"name": "Khwaja Shahabuddin",
 			"wiki": "Khwaja_Shahabuddin",
 			"importance": 8,
+			"born": "1898-05-31",
+			"died": "1977-02-09",
 			"office": "Q132050"
 		},
 		{
@@ -6054,12 +7368,15 @@
 			"name": "Klas Hansson Bjelkenstjerna",
 			"wiki": "Klas_Hansson_Bjelkenstjerna",
 			"importance": 4,
+			"born": "1615-04-24",
+			"died": "1662-07-30",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3198757",
 			"name": "Konrád Burchard-Bélaváry",
 			"importance": 1,
+			"born": "1800",
 			"office": "Q132050"
 		},
 		{
@@ -6067,6 +7384,8 @@
 			"name": "Laukpya",
 			"wiki": "Laukpya",
 			"importance": 4,
+			"born": "1320",
+			"died": "1390",
 			"office": "Q132050"
 		},
 		{
@@ -6074,6 +7393,8 @@
 			"name": "Leonard Mayaen",
 			"wiki": "Leonard_Mayaen",
 			"importance": 2,
+			"born": "1953-03-14",
+			"died": "2016-03-31",
 			"office": "Q132050"
 		},
 		{
@@ -6081,6 +7402,7 @@
 			"name": "Lord Leigh of Hurley",
 			"wiki": "Howard_Leigh,_Baron_Leigh_of_Hurley",
 			"importance": 5,
+			"born": "1959-04-03",
 			"office": "Q132050"
 		},
 		{
@@ -6088,41 +7410,55 @@
 			"name": "Lothar von Trotha",
 			"wiki": "Lothar_von_Trotha",
 			"importance": 27,
+			"born": "1848-07-03",
+			"died": "1920-03-31",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q105596853",
 			"name": "Louis d'Orléans, count of Charny",
 			"importance": 2,
+			"born": "1640-01-13",
+			"died": "1692-06-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q63106396",
 			"name": "Louis de Clouet",
 			"importance": 2,
+			"born": "1766-02-06",
+			"died": "1848-06-17",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3263520",
 			"name": "Louis de Madaillan d'Estissac",
 			"importance": 2,
+			"born": "1502",
+			"died": "1565",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q11762845",
 			"name": "Louis de Prie",
 			"importance": 3,
+			"born": "1673-03-09",
+			"died": "1751-05-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15967168",
 			"name": "Louis Gouffier",
 			"importance": 1,
+			"born": "1575-11-25",
+			"died": "1642-12-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q120747763",
 			"name": "Louis Jousseaume de La Bretesche",
+			"born": "1610",
+			"died": "1678-09-01",
 			"office": "Q132050"
 		},
 		{
@@ -6130,18 +7466,24 @@
 			"name": "Louis Victoire Lux de Montmorin-Saint-Hérem",
 			"wiki": "Louis_Victoire_Lux_de_Montmorin-Saint-Hérem",
 			"importance": 2,
+			"born": "1762-12-13",
+			"died": "1792-09-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16798428",
 			"name": "Louis-Alexandre-Céleste d'Aumont",
 			"importance": 4,
+			"born": "1736-08-14",
+			"died": "1814-08-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3260733",
 			"name": "Louis-Marie de Mailly",
 			"importance": 2,
+			"born": "1744-11-23",
+			"died": "1792-04-04",
 			"office": "Q132050"
 		},
 		{
@@ -6149,18 +7491,24 @@
 			"name": "Louis-Marie-Victor d'Aumont",
 			"wiki": "Louis_Marie_Victor_d'Aumont,_2nd_Duke_of_Aumont",
 			"importance": 6,
+			"born": "1632-12-09",
+			"died": "1704-03-19",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3260867",
 			"name": "Louis-Roger Brûlart, marquis de Sillery",
 			"importance": 1,
+			"born": "1619",
+			"died": "1691-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3260867",
 			"name": "Louis-Roger Brûlart, marquis de Sillery",
 			"importance": 1,
+			"born": "1619",
+			"died": "1691-03",
 			"office": "Q132050"
 		},
 		{
@@ -6174,6 +7522,7 @@
 			"name": "Lugal-zage-si",
 			"wiki": "Lugal-zage-si",
 			"importance": 37,
+			"died": "-2334",
 			"office": "Q132050"
 		},
 		{
@@ -6186,23 +7535,30 @@
 			"name": "Luis Colón, 1st Duke of Veragua",
 			"wiki": "Luis_Colón,_1st_Duke_of_Veragua",
 			"importance": 9,
+			"born": "1522",
+			"died": "1572-01-29",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108542678",
 			"name": "Macé Picot",
+			"died": "1481-12-03",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q11655417",
 			"name": "Majima Fuyumichi",
 			"importance": 1,
+			"born": "1827",
+			"died": "1890",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q11655417",
 			"name": "Majima Fuyumichi",
 			"importance": 1,
+			"born": "1827",
+			"died": "1890",
 			"office": "Q132050"
 		},
 		{
@@ -6214,18 +7570,23 @@
 			"wd": "Q23639022",
 			"name": "Manuel de Escandón",
 			"importance": 1,
+			"born": "1740",
+			"died": "1800-05-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q65162526",
 			"name": "Manuel José García",
 			"importance": 1,
+			"born": "1821-05-10",
+			"died": "1899~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q47499594",
 			"name": "Manuel Soler",
 			"importance": 1,
+			"died": "1763",
 			"office": "Q132050"
 		},
 		{
@@ -6233,6 +7594,8 @@
 			"name": "Manuel Taboada",
 			"wiki": "Manuel_Taboada",
 			"importance": 2,
+			"born": "1817-02-27",
+			"died": "1871-09-07",
 			"office": "Q132050"
 		},
 		{
@@ -6240,18 +7603,23 @@
 			"name": "Marco Antonio Bragadin",
 			"wiki": "Marco_Antonio_Bragadin",
 			"importance": 18,
+			"born": "1523-05-01",
+			"died": "1571-08-17",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q12286064",
 			"name": "Marcus Valerius Bradua",
 			"importance": 2,
+			"born": "101~c",
+			"died": "199~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q25662845",
 			"name": "Mariano Abella",
 			"importance": 1,
+			"born": "1860",
 			"office": "Q132050"
 		},
 		{
@@ -6259,6 +7627,8 @@
 			"name": "Mariano Guadalupe Vallejo",
 			"wiki": "Mariano_Guadalupe_Vallejo",
 			"importance": 11,
+			"born": "1807-07-04",
+			"died": "1944-06-06",
 			"office": "Q132050"
 		},
 		{
@@ -6266,6 +7636,8 @@
 			"name": "Mark Berfman",
 			"wiki": "Mark_Berfman",
 			"importance": 2,
+			"born": "1939-07-07",
+			"died": "2019-12-02",
 			"office": "Q132050"
 		},
 		{
@@ -6273,6 +7645,7 @@
 			"name": "Masood Kausar",
 			"wiki": "Masood_Kausar",
 			"importance": 5,
+			"born": "1938-05-02",
 			"office": "Q132050"
 		},
 		{
@@ -6286,6 +7659,8 @@
 			"name": "Maximilian Anton Karl, Count Baillet de Latour",
 			"wiki": "Maximilian_Anton_Karl,_Count_Baillet_de_Latour",
 			"importance": 12,
+			"born": "1737-12-14",
+			"died": "1806-07-22",
 			"office": "Q132050"
 		},
 		{
@@ -6300,12 +7675,15 @@
 			"name": "Mehtab Ahmed Khan",
 			"wiki": "Mehtab_Abbasi",
 			"importance": 7,
+			"born": "1952-12-15",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q6009465",
 			"name": "Melchor Pérez de Baráiz e Ibero",
 			"importance": 1,
+			"born": "1600~c",
+			"died": "1700~c",
 			"office": "Q132050"
 		},
 		{
@@ -6313,6 +7691,8 @@
 			"name": "Miangul Aurangzeb",
 			"wiki": "Miangul_Aurangzeb",
 			"importance": 7,
+			"born": "1928-05-28",
+			"died": "2014-08-03",
 			"office": "Q132050"
 		},
 		{
@@ -6320,6 +7700,8 @@
 			"name": "Michel de Dreux-Brézé",
 			"wiki": "Michel_de_Dreux-Brézé",
 			"importance": 2,
+			"born": "1700-06-15",
+			"died": "1754-02-17",
 			"office": "Q132050"
 		},
 		{
@@ -6327,6 +7709,8 @@
 			"name": "Michel de Dreux-Brézé",
 			"wiki": "Michel_de_Dreux-Brézé",
 			"importance": 2,
+			"born": "1700-06-15",
+			"died": "1754-02-17",
 			"office": "Q132050"
 		},
 		{
@@ -6340,6 +7724,8 @@
 			"name": "Midhat Pasha",
 			"wiki": "Midhat_Pasha",
 			"importance": 36,
+			"born": "1822-10-18",
+			"died": "1884-05-08",
 			"office": "Q132050"
 		},
 		{
@@ -6347,6 +7733,7 @@
 			"name": "Mohamed el Kebir",
 			"wiki": "Mohammed_el_Kebir",
 			"importance": 3,
+			"died": "1796",
 			"office": "Q132050"
 		},
 		{
@@ -6360,12 +7747,14 @@
 			"wd": "Q134700665",
 			"name": "Mohammad Sarvar Sabat",
 			"importance": 1,
+			"born": "1961-06-29",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131531167",
 			"name": "Mohammad Tayeb Sahrai",
 			"importance": 1,
+			"born": "1976",
 			"office": "Q132050"
 		},
 		{
@@ -6373,18 +7762,22 @@
 			"name": "Moïse Katumbi",
 			"wiki": "Moïse_Katumbi",
 			"importance": 18,
+			"born": "1964-12-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q132184514",
 			"name": "Moise Mussa Kabwankubi",
 			"importance": 1,
+			"born": "1972-10-06",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4068878",
 			"name": "Moses Argutinsky-Dolgorukov",
 			"importance": 8,
+			"born": "1798",
+			"died": "1855-03-04",
 			"office": "Q132050"
 		},
 		{
@@ -6392,6 +7785,8 @@
 			"name": "Muhammad bin Qasim",
 			"wiki": "Muhammad_ibn_al-Qasim",
 			"importance": 41,
+			"born": "696-01-03",
+			"died": "715-07-22",
 			"office": "Q132050"
 		},
 		{
@@ -6405,6 +7800,7 @@
 			"name": "Muhammad Inuwa Yahaya",
 			"wiki": "Muhammad_Inuwa_Yahaya",
 			"importance": 7,
+			"born": "1961-10-09",
 			"office": "Q132050"
 		},
 		{
@@ -6417,12 +7813,14 @@
 			"name": "Muzaffaruddin",
 			"wiki": "Muzaffaruddin",
 			"importance": 2,
+			"born": "1928",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16701673",
 			"name": "Mykola Klochko",
 			"importance": 4,
+			"born": "1978-06-25",
 			"office": "Q132050"
 		},
 		{
@@ -6430,6 +7828,8 @@
 			"name": "Mykola Romanyuk",
 			"wiki": "Mykola_Romanyuk",
 			"importance": 5,
+			"born": "1958-08-24",
+			"died": "2017-02-03",
 			"office": "Q132050"
 		},
 		{
@@ -6437,6 +7837,8 @@
 			"name": "Naseerullah Babar",
 			"wiki": "Naseerullah_Babar",
 			"importance": 6,
+			"born": "1928",
+			"died": "2011-01-10",
 			"office": "Q132050"
 		},
 		{
@@ -6444,6 +7846,8 @@
 			"name": "Nawabzada Abdul Ghafoor Khan Hoti",
 			"wiki": "Abdul_Ghafoor_Hoti",
 			"importance": 3,
+			"born": "1923",
+			"died": "1998",
 			"office": "Q132050"
 		},
 		{
@@ -6451,6 +7855,8 @@
 			"name": "Nehemiah",
 			"wiki": "Nehemiah",
 			"importance": 42,
+			"born": "-472",
+			"died": "-402",
 			"office": "Q132050"
 		},
 		{
@@ -6474,6 +7880,7 @@
 		{
 			"wd": "Q124229734",
 			"name": "Nicolas des Ayvelles",
+			"born": "1600~c",
 			"office": "Q132050",
 			"to": "1574-11"
 		},
@@ -6481,6 +7888,8 @@
 			"wd": "Q3340553",
 			"name": "Nicolas Magon de La Gervaisais",
 			"importance": 1,
+			"born": "1679-07-28",
+			"died": "1765-08-06",
 			"office": "Q132050"
 		},
 		{
@@ -6488,6 +7897,7 @@
 			"name": "Nikephoros Proteuon",
 			"wiki": "Nikephoros_Proteuon",
 			"importance": 5,
+			"died": "1100~c",
 			"office": "Q132050"
 		},
 		{
@@ -6495,12 +7905,15 @@
 			"name": "Nils Philip Gyldenstolpe",
 			"wiki": "Nils_Philip_Gyldenstolpe",
 			"importance": 7,
+			"born": "1734-02-19",
+			"died": "1810-02-20",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16696094",
 			"name": "Nina Harkava",
 			"importance": 1,
+			"born": "1951-11-08",
 			"office": "Q132050"
 		},
 		{
@@ -6508,6 +7921,7 @@
 			"name": "Nouria Yamina Zerhouni",
 			"wiki": "Nouria_Yamina_Zerhouni",
 			"importance": 10,
+			"born": "1955",
 			"office": "Q132050"
 		},
 		{
@@ -6515,6 +7929,7 @@
 			"name": "Oleksandr Kyrychuk",
 			"wiki": "Oleksandr_Kyrychuk",
 			"importance": 4,
+			"born": "1973-07-02",
 			"office": "Q132050"
 		},
 		{
@@ -6522,12 +7937,15 @@
 			"name": "Oleksandr Savchenko",
 			"wiki": "Oleksandr_Savchenko",
 			"importance": 5,
+			"born": "1957-08-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4931587",
 			"name": "Oreste Arbo y Blanco",
 			"importance": 1,
+			"born": "1865-12-13",
+			"died": "1922-12-05",
 			"office": "Q132050"
 		},
 		{
@@ -6535,6 +7953,8 @@
 			"name": "Otte Brahe",
 			"wiki": "Otte_Brahe",
 			"importance": 10,
+			"born": "1518-10-12",
+			"died": "1571-05-19",
 			"office": "Q132050"
 		},
 		{
@@ -6542,6 +7962,8 @@
 			"name": "Pablo Abeita",
 			"wiki": "Pablo_Abeita",
 			"importance": 3,
+			"born": "1871",
+			"died": "1940",
 			"office": "Q132050"
 		},
 		{
@@ -6549,17 +7971,21 @@
 			"name": "Paulus Traudenius",
 			"wiki": "Paulus_Traudenius",
 			"importance": 5,
+			"died": "1643-07-09",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q6068256",
 			"name": "Pedro Barrenechea",
 			"importance": 2,
+			"born": "1701~c",
+			"died": "1899~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q123137024",
 			"name": "Perceval de Dortans",
+			"died": "1534~d",
 			"office": "Q132050"
 		},
 		{
@@ -6572,6 +7998,8 @@
 			"name": "Petzeas",
 			"wiki": "Petzeas",
 			"importance": 3,
+			"born": "1001~c",
+			"died": "1101~c",
 			"office": "Q132050"
 		},
 		{
@@ -6579,6 +8007,8 @@
 			"name": "Philippe Emanuel, Prince of Hornes",
 			"wiki": "Philippe_Emmanuel,_Prince_of_Hornes",
 			"importance": 3,
+			"born": "1661-08-31",
+			"died": "1718-10-14",
 			"office": "Q132050"
 		},
 		{
@@ -6586,34 +8016,44 @@
 			"name": "Philippe II de Croÿ",
 			"wiki": "Philippe_II_de_Croÿ",
 			"importance": 9,
+			"born": "1496",
+			"died": "1549-04-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136324744",
 			"name": "Phraya Sakhon Khanaphirak",
 			"importance": 1,
+			"born": "1878-06-07",
+			"died": "1933-03-23",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2094014",
 			"name": "Pierre de Conty d'Argencour",
 			"importance": 3,
+			"born": "1575-10-24",
+			"died": "1655-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3386128",
 			"name": "Pierre Marie Alexis du Plessis d'Argentré",
 			"importance": 1,
+			"born": "1761-08-17",
+			"died": "1843-03-15",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q59460534",
 			"name": "Pierre Sicardin",
+			"died": "1620-10-26",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q61677885",
 			"name": "Pio Pico Koreatown Branch",
+			"born": "1801-05-15",
 			"office": "Q132050"
 		},
 		{
@@ -6621,54 +8061,69 @@
 			"name": "Powes Parkop",
 			"wiki": "Powes_Parkop",
 			"importance": 7,
+			"born": "1962-02-18",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3121082",
 			"name": "Prince Gustav Adolph of Stolberg-Gedern",
 			"importance": 3,
+			"born": "1722-07-06",
+			"died": "1757-12-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q19916254",
 			"name": "Pyotr Saburov",
 			"importance": 2,
+			"born": "1746",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q108760919",
 			"name": "Q108760919",
 			"importance": 1,
+			"born": "1706-05-23",
+			"died": "1779-12-14",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q110280799",
 			"name": "Q110280799",
 			"importance": 1,
+			"born": "-800~c",
+			"died": "-800~c",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q123915650",
 			"name": "Q123915650",
 			"importance": 1,
+			"born": "1530",
+			"died": "1612-12",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q125209650",
 			"name": "Q125209650",
 			"importance": 1,
+			"born": "1716-02-16",
+			"died": "1788-02-13",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q130283141",
 			"name": "Q130283141",
 			"importance": 1,
+			"born": "1871-05-21",
+			"died": "1931-07-19",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q130425443",
 			"name": "Q130425443",
 			"importance": 1,
+			"died": "1902-07-25",
 			"office": "Q132050"
 		},
 		{
@@ -6693,6 +8148,7 @@
 			"wd": "Q131289579",
 			"name": "Q131289579",
 			"importance": 1,
+			"born": "1978",
 			"office": "Q132050"
 		},
 		{
@@ -6720,24 +8176,30 @@
 			"wd": "Q131540165",
 			"name": "Q131540165",
 			"importance": 1,
+			"born": "1940",
+			"died": "2021-04-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131549605",
 			"name": "Q131549605",
 			"importance": 1,
+			"born": "1953",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131745344",
 			"name": "Q131745344",
 			"importance": 1,
+			"born": "1808",
+			"died": "1883-08-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q131749672",
 			"name": "Q131749672",
 			"importance": 1,
+			"died": "1847",
 			"office": "Q132050"
 		},
 		{
@@ -6750,48 +8212,56 @@
 			"wd": "Q132671252",
 			"name": "Q132671252",
 			"importance": 1,
+			"born": "1967-07-23",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q132705830",
 			"name": "Q132705830",
 			"importance": 1,
+			"born": "1974-04-30",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q133282673",
 			"name": "Q133282673",
 			"importance": 1,
+			"died": "1851",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q133288459",
 			"name": "Q133288459",
 			"importance": 1,
+			"died": "1868",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q133443595",
 			"name": "Q133443595",
 			"importance": 1,
+			"died": "1877",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q133541994",
 			"name": "Q133541994",
 			"importance": 1,
+			"died": "1890",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q133819583",
 			"name": "Q133819583",
 			"importance": 1,
+			"died": "2018",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134694206",
 			"name": "Q134694206",
 			"importance": 1,
+			"born": "1984",
 			"office": "Q132050"
 		},
 		{
@@ -6804,65 +8274,77 @@
 			"wd": "Q134717639",
 			"name": "Q134717639",
 			"importance": 1,
+			"born": "1963-03-08",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134717984",
 			"name": "Q134717984",
 			"importance": 1,
+			"born": "1974-09-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134718019",
 			"name": "Q134718019",
 			"importance": 1,
+			"born": "1948-09-28",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134719011",
 			"name": "Q134719011",
+			"born": "1947-12-20",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134719017",
 			"name": "Q134719017",
 			"importance": 1,
+			"born": "1930-09-25",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q134971574",
 			"name": "Q134971574",
 			"importance": 1,
+			"born": "1947",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135010495",
 			"name": "Q135010495",
 			"importance": 1,
+			"born": "1952",
+			"died": "2017",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135218502",
 			"name": "Q135218502",
 			"importance": 1,
+			"born": "1986",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135235595",
 			"name": "Q135235595",
 			"importance": 1,
+			"died": "1881",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135236774",
 			"name": "Q135236774",
 			"importance": 1,
+			"died": "1890",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135396283",
 			"name": "Q135396283",
 			"importance": 1,
+			"born": "1956",
 			"office": "Q132050"
 		},
 		{
@@ -6880,42 +8362,51 @@
 			"wd": "Q135537987",
 			"name": "Q135537987",
 			"importance": 1,
+			"born": "1965",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135550957",
 			"name": "Q135550957",
 			"importance": 1,
+			"born": "1971-07-16",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q135617772",
 			"name": "Q135617772",
 			"importance": 1,
+			"born": "1955",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136031046",
 			"name": "Q136031046",
 			"importance": 1,
+			"born": "1955",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136186066",
 			"name": "Q136186066",
 			"importance": 1,
+			"born": "1887-08-18",
+			"died": "1960-06-13",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136228373",
 			"name": "Q136228373",
 			"importance": 1,
+			"born": "1967-10-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136391078",
 			"name": "Q136391078",
 			"importance": 1,
+			"born": "1858-09-07",
+			"died": "1923-05-16",
 			"office": "Q132050"
 		},
 		{
@@ -6934,6 +8425,7 @@
 			"wd": "Q136513129",
 			"name": "Q136513129",
 			"importance": 1,
+			"born": "1973",
 			"office": "Q132050"
 		},
 		{
@@ -6946,12 +8438,14 @@
 			"wd": "Q136548744",
 			"name": "Q136548744",
 			"importance": 1,
+			"born": "1962",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q136653643",
 			"name": "Q136653643",
 			"importance": 1,
+			"born": "1965",
 			"office": "Q132050"
 		},
 		{
@@ -6964,6 +8458,7 @@
 			"wd": "Q136678218",
 			"name": "Q136678218",
 			"importance": 1,
+			"born": "1975",
 			"office": "Q132050"
 		},
 		{
@@ -6976,30 +8471,35 @@
 			"wd": "Q136934263",
 			"name": "Q136934263",
 			"importance": 1,
+			"born": "1955",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q137212092",
 			"name": "Q137212092",
 			"importance": 1,
+			"born": "1951",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q137882798",
 			"name": "Q137882798",
 			"importance": 1,
+			"born": "1898",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q138329277",
 			"name": "Q138329277",
 			"importance": 1,
+			"born": "1955",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q138842634",
 			"name": "Q138842634",
 			"importance": 1,
+			"born": "1967",
 			"office": "Q132050"
 		},
 		{
@@ -7012,17 +8512,20 @@
 			"wd": "Q140187914",
 			"name": "Q140187914",
 			"importance": 1,
+			"born": "1892",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q140191342",
 			"name": "Q140191342",
 			"importance": 1,
+			"born": "1918",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q141626929",
 			"name": "Q141626929",
+			"born": "1963-05-05",
 			"office": "Q132050"
 		},
 		{
@@ -7034,48 +8537,58 @@
 			"wd": "Q16535849",
 			"name": "Q16535849",
 			"importance": 2,
+			"born": "1961-05-16",
+			"died": "2026-10-13",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16699137",
 			"name": "Q16699137",
 			"importance": 1,
+			"born": "1952-07-18",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28702374",
 			"name": "Q28702374",
 			"importance": 1,
+			"born": "1962-04-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q28702377",
 			"name": "Q28702377",
 			"importance": 2,
+			"born": "1969-01-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q30879752",
 			"name": "Q30879752",
 			"importance": 1,
+			"born": "1681-05-05",
+			"died": "1745-03-01",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q47489602",
 			"name": "Q47489602",
 			"importance": 1,
+			"born": "1941-05-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q65198967",
 			"name": "Q65198967",
 			"importance": 2,
+			"born": "1988-05-20",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q72920741",
 			"name": "Q72920741",
 			"importance": 1,
+			"born": "1968-04-04",
 			"office": "Q132050"
 		},
 		{
@@ -7088,6 +8601,7 @@
 			"wd": "Q3412386",
 			"name": "Qa`id Ramadan",
 			"importance": 1,
+			"died": "1589",
 			"office": "Q132050"
 		},
 		{
@@ -7102,60 +8616,78 @@
 			"name": "Ralph Griffith",
 			"wiki": "Ralph_Griffith_(Indian_Army_officer)",
 			"importance": 4,
+			"born": "1882-03-04",
+			"died": "1963-12-11",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3418514",
 			"name": "Ramon-Xavier de Vial",
 			"importance": 1,
+			"born": "1750-03-05",
+			"died": "1819-02-02",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q112875620",
 			"name": "Raoul Charles Louis Goury des Tuileries",
 			"importance": 1,
+			"born": "1821-12-29",
+			"died": "1919-03-24",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3455864",
 			"name": "Régnault Girard",
 			"importance": 1,
+			"born": "1350~c",
+			"died": "1463",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q18222107",
 			"name": "René de Canaber",
 			"importance": 1,
+			"born": "1645",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q17422956",
 			"name": "René de Cossé",
 			"importance": 2,
+			"born": "1460",
+			"died": "1540-04-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q109012775",
 			"name": "René de La Tour du Pin-Montauban",
 			"importance": 1,
+			"born": "1620",
+			"died": "1687",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15967163",
 			"name": "René de La Tour Gouvernet",
 			"importance": 2,
+			"born": "1543",
+			"died": "1619-09-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q15967163",
 			"name": "René de La Tour Gouvernet",
 			"importance": 2,
+			"born": "1543",
+			"died": "1619-09-21",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q18736516",
 			"name": "René du Bellay",
 			"importance": 1,
+			"died": "1621",
 			"office": "Q132050"
 		},
 		{
@@ -7167,6 +8699,7 @@
 			"wd": "Q101110680",
 			"name": "Richar Nelson Sierra Alquerque",
 			"importance": 1,
+			"born": "1983",
 			"office": "Q132050"
 		},
 		{
@@ -7174,12 +8707,16 @@
 			"name": "Robert Jean Antoine de Franquetot de Coigny",
 			"wiki": "Robert_Jean_Antoine_de_Franquetot_de_Coigny",
 			"importance": 5,
+			"born": "1652",
+			"died": "1704-08-10",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2157707",
 			"name": "Robert John Kennedy",
 			"importance": 2,
+			"born": "1851-12-24",
+			"died": "1936-11-11",
 			"office": "Q132050"
 		},
 		{
@@ -7187,12 +8724,16 @@
 			"name": "Rodolphe de Maistre",
 			"wiki": "Rodolphe_de_Maistre",
 			"importance": 7,
+			"born": "1789-09-22",
+			"died": "1866-02-05",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q30899442",
 			"name": "Rodrigo Enrique de Colmenares",
 			"importance": 1,
+			"born": "1480",
+			"died": "1516",
 			"office": "Q132050"
 		},
 		{
@@ -7200,6 +8741,8 @@
 			"name": "Romée de Villeneuve",
 			"wiki": "Romée_de_Villeneuve",
 			"importance": 6,
+			"born": "1170",
+			"died": "1250",
 			"office": "Q132050"
 		},
 		{
@@ -7207,6 +8750,8 @@
 			"name": "Rufino Eneias Gustavo Galvão",
 			"wiki": "Rufino_Galvão,_Viscount_of_Maracaju",
 			"importance": 3,
+			"born": "1831-07-02",
+			"died": "1909-02-18",
 			"office": "Q132050"
 		},
 		{
@@ -7214,6 +8759,7 @@
 			"name": "Sahibzada Mohammad Khurshid",
 			"wiki": "Sahibzada_Mohammad_Khurshid",
 			"importance": 4,
+			"born": "1901-07-21",
 			"office": "Q132050"
 		},
 		{
@@ -7227,6 +8773,8 @@
 			"wd": "Q6120799",
 			"name": "Santiago Aguilar Duhau",
 			"importance": 1,
+			"born": "1931-12-06",
+			"died": "1973-09-17",
 			"office": "Q132050"
 		},
 		{
@@ -7234,24 +8782,32 @@
 			"name": "Sebastián de Belalcázar",
 			"wiki": "Sebastián_de_Belalcázar",
 			"importance": 28,
+			"born": "1480",
+			"died": "1551-05-10",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q10369095",
 			"name": "Sebastião Gaspar de Almeida Boto",
 			"importance": 1,
+			"born": "1802-09-17",
+			"died": "1884-05-31",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q4176646",
 			"name": "Sergey Nikolayevich Yermolov",
 			"importance": 1,
+			"born": "1798-06-18",
+			"died": "1856-07-09",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q2275280",
 			"name": "Severino Quiñónez",
 			"importance": 1,
+			"born": "1780",
+			"died": "1900~c",
 			"office": "Q132050"
 		},
 		{
@@ -7266,6 +8822,7 @@
 			"name": "Shaukatullah Khan",
 			"wiki": "Shaukatullah_Khan",
 			"importance": 7,
+			"born": "1969-04-02",
 			"office": "Q132050"
 		},
 		{
@@ -7273,17 +8830,23 @@
 			"name": "Sidi Mandri",
 			"wiki": "Ali_al-Mandri",
 			"importance": 6,
+			"born": "1440",
+			"died": "1540",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3484485",
 			"name": "Simon de Bauffe",
 			"importance": 2,
+			"born": "1676-02-09",
+			"died": "1738",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q104649276",
 			"name": "Simon Lablache",
+			"born": "1704-03-07",
+			"died": "1781",
 			"office": "Q132050"
 		},
 		{
@@ -7291,6 +8854,8 @@
 			"name": "Sir Hutcheson Poë, 1st Baronet",
 			"wiki": "Hutcheson_Poë",
 			"importance": 2,
+			"born": "1848-09-20",
+			"died": "1934-11-30",
 			"office": "Q132050"
 		},
 		{
@@ -7298,6 +8863,8 @@
 			"name": "Sir John Mennes",
 			"wiki": "John_Mennes",
 			"importance": 3,
+			"born": "1599-03-01",
+			"died": "1671-02-18",
 			"office": "Q132050"
 		},
 		{
@@ -7309,12 +8876,16 @@
 		{
 			"wd": "Q112606591",
 			"name": "Stefan Vacarescu",
+			"born": "1710",
+			"died": "1763",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q110542444",
 			"name": "Stefano, Marquis of Candia",
 			"importance": 1,
+			"born": "1770-09-27",
+			"died": "1842-11-12",
 			"office": "Q132050"
 		},
 		{
@@ -7327,6 +8898,7 @@
 			"wd": "Q130800512",
 			"name": "Suttipong Juljarern",
 			"importance": 1,
+			"born": "1964-02-03",
 			"office": "Q132050"
 		},
 		{
@@ -7334,6 +8906,8 @@
 			"name": "Syed Ghawas",
 			"wiki": "Sayad_Ghawas",
 			"importance": 3,
+			"born": "1909-11-11",
+			"died": "1995-10-05",
 			"office": "Q132050"
 		},
 		{
@@ -7341,6 +8915,8 @@
 			"name": "Syed Usman Ali Shah",
 			"wiki": "Syed_Usman_Ali_Shah",
 			"importance": 3,
+			"born": "1926",
+			"died": "2020-06-25",
 			"office": "Q132050"
 		},
 		{
@@ -7353,18 +8929,24 @@
 			"name": "Takayoshi Sekiguchi",
 			"wiki": "Takayoshi_Sekiguchi",
 			"importance": 3,
+			"born": "1836-10-26",
+			"died": "1889-05-17",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q16480665",
 			"name": "Thái Lập Thành",
 			"importance": 4,
+			"born": "1897-01-03",
+			"died": "1951-07-31",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3526527",
 			"name": "Théodore de Quatrebarbes",
 			"importance": 2,
+			"born": "1803-07-08",
+			"died": "1871-04-06",
 			"office": "Q132050"
 		},
 		{
@@ -7372,6 +8954,8 @@
 			"name": "Thomas Smith",
 			"wiki": "Thomas_Smith_(Royal_Navy_officer,_died_1762)",
 			"importance": 4,
+			"born": "1707",
+			"died": "1762-08-28",
 			"office": "Q132050"
 		},
 		{
@@ -7379,6 +8963,8 @@
 			"name": "Tomás O'Neill",
 			"wiki": "Tomás_O'Neill",
 			"importance": 2,
+			"born": "1764-10-05",
+			"died": "1899~c",
 			"office": "Q132050"
 		},
 		{
@@ -7386,6 +8972,7 @@
 			"name": "Umaru Fintiri",
 			"wiki": "Ahmadu_Fintiri",
 			"importance": 8,
+			"born": "1967-10-27",
 			"office": "Q132050"
 		},
 		{
@@ -7393,12 +8980,15 @@
 			"name": "Umaru Fintiri",
 			"wiki": "Ahmadu_Fintiri",
 			"importance": 8,
+			"born": "1967-10-27",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q24340772",
 			"name": "Vasily Naryshkin",
 			"importance": 1,
+			"born": "1712-03-30",
+			"died": "1779-01-20",
 			"office": "Q132050"
 		},
 		{
@@ -7411,12 +9001,15 @@
 			"wd": "Q132672148",
 			"name": "Verasak Vichitsangsri",
 			"importance": 1,
+			"born": "1961-12-25",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q6161131",
 			"name": "Vicente García Córdoba",
 			"importance": 1,
+			"born": "1900~c",
+			"died": "2000~c",
 			"office": "Q132050"
 		},
 		{
@@ -7424,12 +9017,16 @@
 			"name": "Vicente Riva Palacio",
 			"wiki": "Vicente_Riva_Palacio",
 			"importance": 11,
+			"born": "1832-10-16",
+			"died": "1896-11-22",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q23658577",
 			"name": "Vladimir Blazhenchuk",
 			"importance": 3,
+			"born": "1945-09-07",
+			"died": "2019-11-02",
 			"office": "Q132050"
 		},
 		{
@@ -7437,6 +9034,7 @@
 			"name": "Volodymyr Hunchyk",
 			"wiki": "Volodymyr_Hunchyk",
 			"importance": 5,
+			"born": "1958-03-09",
 			"office": "Q132050"
 		},
 		{
@@ -7456,6 +9054,8 @@
 			"name": "William de Burgh",
 			"wiki": "William_de_Burgh",
 			"importance": 6,
+			"born": "1160",
+			"died": "1200~d",
 			"office": "Q132050"
 		},
 		{
@@ -7468,18 +9068,24 @@
 			"wd": "Q12610184",
 			"name": "Yun Kwan",
 			"importance": 1,
+			"born": "1490",
+			"died": "1550",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q27952811",
 			"name": "Yunbok",
 			"importance": 1,
+			"born": "1512",
+			"died": "1577",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q3573827",
 			"name": "Yves Marie Desmarets de Maillebois",
 			"importance": 2,
+			"born": "1715-08-13",
+			"died": "1791-12-14",
 			"office": "Q132050"
 		},
 		{
@@ -7499,12 +9105,16 @@
 			"name": "Zerubbabel",
 			"wiki": "Zerubbabel",
 			"importance": 44,
+			"born": "-565",
+			"died": "-509",
 			"office": "Q132050"
 		},
 		{
 			"wd": "Q12357026",
 			"name": "Zsigmond Rákóczi",
 			"importance": 6,
+			"born": "1622-07-14",
+			"died": "1652-02-04",
 			"office": "Q132050"
 		}
 	]

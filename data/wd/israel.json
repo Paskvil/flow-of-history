@@ -29,6 +29,8 @@
 			"name": "Chaim Weizmann",
 			"wiki": "Chaim_Weizmann",
 			"importance": 70,
+			"born": "1874-11-27",
+			"died": "1952-11-09",
 			"office": "Q327948",
 			"from": "1949-02-17",
 			"to": "1952-11-09"
@@ -38,6 +40,8 @@
 			"name": "Yitzhak Ben-Zvi",
 			"wiki": "Yitzhak_Ben-Zvi",
 			"importance": 47,
+			"born": "1884-11-24",
+			"died": "1963-04-23",
 			"office": "Q327948",
 			"from": "1952-12-16",
 			"to": "1963-04-23"
@@ -47,6 +51,8 @@
 			"name": "Zalman Shazar",
 			"wiki": "Zalman_Shazar",
 			"importance": 43,
+			"born": "1889-12-22",
+			"died": "1974-10-05",
 			"office": "Q327948",
 			"from": "1963-05-21",
 			"to": "1973-05-24"
@@ -56,6 +62,8 @@
 			"name": "Ephraim Katzir",
 			"wiki": "Ephraim_Katzir",
 			"importance": 44,
+			"born": "1916-05-16",
+			"died": "2009-05-30",
 			"office": "Q327948",
 			"from": "1973-05-24",
 			"to": "1978-05-24"
@@ -65,6 +73,8 @@
 			"name": "Isaac Navon",
 			"wiki": "Yitzhak_Navon",
 			"importance": 48,
+			"born": "1921-04-09",
+			"died": "2015-11-06",
 			"office": "Q327948",
 			"from": "1978-05-29",
 			"to": "1983-05-05"
@@ -74,6 +84,8 @@
 			"name": "Chaim Herzog",
 			"wiki": "Chaim_Herzog",
 			"importance": 56,
+			"born": "1918-09-17",
+			"died": "1997-04-17",
 			"office": "Q327948",
 			"from": "1983-05-05",
 			"to": "1993-05-13"
@@ -83,6 +95,8 @@
 			"name": "Ezer Weizman",
 			"wiki": "Ezer_Weizman",
 			"importance": 48,
+			"born": "1924-06-15",
+			"died": "2005-04-24",
 			"office": "Q327948",
 			"from": "1993-05-13",
 			"to": "2000-06-13"
@@ -92,6 +106,7 @@
 			"name": "Moshe Katsav",
 			"wiki": "Moshe_Katsav",
 			"importance": 61,
+			"born": "1945-12-05",
 			"office": "Q327948",
 			"from": "2000-08-01",
 			"to": "2007-07-01"
@@ -101,6 +116,8 @@
 			"name": "Shimon Peres",
 			"wiki": "Shimon_Peres",
 			"importance": 129,
+			"born": "1923-08-02",
+			"died": "2016-09-28",
 			"office": "Q327948",
 			"from": "2007-06-13",
 			"to": "2014-07-28"
@@ -110,6 +127,7 @@
 			"name": "Reuven Rivlin",
 			"wiki": "Reuven_Rivlin",
 			"importance": 74,
+			"born": "1939-09-09",
 			"office": "Q327948",
 			"from": "2014-07-24",
 			"to": "2021-07-07"
@@ -119,6 +137,7 @@
 			"name": "Isaac Herzog",
 			"wiki": "Isaac_Herzog",
 			"importance": 78,
+			"born": "1960-09-22",
 			"office": "Q327948",
 			"from": "2021-06-02"
 		}

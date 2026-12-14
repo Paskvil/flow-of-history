@@ -69,6 +69,8 @@
 			"name": "George III of Great Britain",
 			"wiki": "George_III",
 			"importance": 108,
+			"born": "1738-06-04",
+			"died": "1820-01-29",
 			"office": "Q111722535",
 			"from": "1801-01-01",
 			"to": "1820-01-29"
@@ -78,6 +80,8 @@
 			"name": "George IV of the United Kingdom",
 			"wiki": "George_IV",
 			"importance": 94,
+			"born": "1762-08-12",
+			"died": "1830-06-26",
 			"office": "Q111722535",
 			"from": "1820-01-29",
 			"to": "1830-06-26"
@@ -87,6 +91,8 @@
 			"name": "William IV",
 			"wiki": "William_IV",
 			"importance": 97,
+			"born": "1765-08-21",
+			"died": "1837-06-20",
 			"office": "Q111722535",
 			"from": "1830-06-26",
 			"to": "1837-06-20"
@@ -96,6 +102,8 @@
 			"name": "Victoria",
 			"wiki": "Queen_Victoria",
 			"importance": 178,
+			"born": "1819-05-24",
+			"died": "1901-01-22",
 			"office": "Q111722535",
 			"from": "1837-06-20",
 			"to": "1901-01-22"
@@ -105,6 +113,8 @@
 			"name": "Edward VII",
 			"wiki": "Edward_VII",
 			"importance": 108,
+			"born": "1841-11-09",
+			"died": "1910-05-06",
 			"office": "Q111722535",
 			"from": "1901-01-22",
 			"to": "1910-05-06"
@@ -114,6 +124,8 @@
 			"name": "George V",
 			"wiki": "George_V",
 			"importance": 109,
+			"born": "1865-06-03",
+			"died": "1936-01-20",
 			"office": "Q111722535",
 			"from": "1910-05-06",
 			"to": "1927-04-12"

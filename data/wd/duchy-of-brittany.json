@@ -29,6 +29,8 @@
 			"name": "Conan IV, Duke of Brittany",
 			"wiki": "Conan_IV_of_Brittany",
 			"importance": 19,
+			"born": "1138",
+			"died": "1171-02-27",
 			"office": "Q54506275",
 			"from": "1156",
 			"to": "1166-08-07"
@@ -38,6 +40,8 @@
 			"name": "Constance, duchess of Brittany",
 			"wiki": "Constance_of_Brittany",
 			"importance": 25,
+			"born": "1161-06-12",
+			"died": "1201-09-12",
 			"office": "Q54506275",
 			"from": "1166-08-07",
 			"to": "1201-09-12"
@@ -47,6 +51,8 @@
 			"name": "Geoffrey II",
 			"wiki": "Geoffrey_II_of_Brittany",
 			"importance": 34,
+			"born": "1158-09-30",
+			"died": "1186-08-26",
 			"office": "Q54506275",
 			"from": "1181",
 			"to": "1186-08-26"
@@ -56,6 +62,8 @@
 			"name": "Arthur I",
 			"wiki": "Arthur_I_of_Brittany",
 			"importance": 28,
+			"born": "1187-04-05",
+			"died": "1203-04-10",
 			"office": "Q54506275",
 			"from": "1196",
 			"to": "1203-04-10"

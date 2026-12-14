@@ -29,6 +29,8 @@
 			"name": "Petar Mladenov",
 			"wiki": "Petar_Mladenov",
 			"importance": 38,
+			"born": "1936-08-22",
+			"died": "2000-05-31",
 			"office": "Q14946265",
 			"from": "1990-04-03",
 			"to": "1990-07-06"
@@ -38,6 +40,8 @@
 			"name": "Zhelyu Zhelev",
 			"wiki": "Zhelyu_Zhelev",
 			"importance": 49,
+			"born": "1935-03-03",
+			"died": "2015-01-30",
 			"office": "Q14946265",
 			"from": "1992-01-22",
 			"to": "1997-01-22"
@@ -47,6 +51,7 @@
 			"name": "Petar Stoyanov",
 			"wiki": "Petar_Stoyanov",
 			"importance": 46,
+			"born": "1952-05-25",
 			"office": "Q14946265",
 			"from": "1997-01-22",
 			"to": "2002-01-22"
@@ -56,6 +61,7 @@
 			"name": "Georgi Parvanov",
 			"wiki": "Georgi_Parvanov",
 			"importance": 65,
+			"born": "1957-06-28",
 			"office": "Q14946265",
 			"from": "2002-01-22",
 			"to": "2012-01-22"
@@ -65,6 +71,7 @@
 			"name": "Rosen Plevneliev",
 			"wiki": "Rosen_Plevneliev",
 			"importance": 56,
+			"born": "1964-05-14",
 			"office": "Q14946265",
 			"from": "2012-01-22",
 			"to": "2017-01-22"
@@ -74,6 +81,7 @@
 			"name": "Rumen Radev",
 			"wiki": "Rumen_Radev",
 			"importance": 80,
+			"born": "1963-06-18",
 			"office": "Q14946265",
 			"from": "2017-01-22",
 			"to": "2022-01-22"
@@ -83,6 +91,7 @@
 			"name": "Rumen Radev",
 			"wiki": "Rumen_Radev",
 			"importance": 80,
+			"born": "1963-06-18",
 			"office": "Q14946265",
 			"from": "2022-01-22",
 			"to": "2026-01-23"
@@ -92,6 +101,7 @@
 			"name": "Iliana Iotova",
 			"wiki": "Iliana_Iotova",
 			"importance": 59,
+			"born": "1964-10-24",
 			"office": "Q14946265",
 			"from": "2026-01-23"
 		},
@@ -100,6 +110,8 @@
 			"name": "Vasil Kolarov",
 			"wiki": "Vasil_Kolarov",
 			"importance": 34,
+			"born": "1877-07-16",
+			"died": "1950-01-23",
 			"office": "Q14946265"
 		}
 	]

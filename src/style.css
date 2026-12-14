@@ -29,7 +29,7 @@ kbd {
 }
 
 button {
-	font: 0.875rem var(--mono);
+	font: 0.875rem var(--sans);
 	color: var(--text);
 	background: var(--prussian-raised);
 	border: 1px solid var(--rule);
@@ -51,7 +51,7 @@ button:focus-visible {
 	min-height: 0;
 	border-right: 1px solid var(--rule);
 	padding: 1rem 0 0;
-	font: 0.75rem var(--mono);
+	font: 0.8125rem var(--sans);
 }
 
 .wordmark {
@@ -70,7 +70,7 @@ button:focus-visible {
 	margin: 0;
 	padding: 0.5rem 1rem;
 	border-top: 1px solid var(--rule);
-	font: 0.6875rem var(--mono);
+	font: 0.75rem var(--sans);
 	color: var(--text-dim);
 }
 
@@ -233,7 +233,7 @@ button:focus-visible {
 #panel h2,
 #panel h3 {
 	margin: 0 2rem 0.15rem 0;
-	font: 500 1rem var(--mono);
+	font: 600 1.0625rem var(--sans);
 	color: var(--text-strong);
 }
 
@@ -245,7 +245,7 @@ button:focus-visible {
 	margin: 1.25rem 0 0.4rem;
 	padding-top: 0.5rem;
 	border-top: 1px solid var(--rule);
-	font: 0.6875rem var(--mono);
+	font: 0.75rem var(--sans);
 	color: var(--text-dim);
 }
 
@@ -304,7 +304,7 @@ button:focus-visible {
 #q {
 	width: 100%;
 	padding: 0.4rem 1.8rem 0.4rem 0.6rem;
-	font: 0.8125rem var(--mono);
+	font: 0.8125rem var(--sans);
 	color: var(--text-strong);
 	background: var(--prussian-deep);
 	border: 1px solid var(--rule);
@@ -393,4 +393,9 @@ button:focus-visible {
 	display: flex;
 	gap: 1rem;
 	margin: 0.15rem 0 0.25rem;
+}
+
+#panel .reigns li.current a {
+	color: var(--text-strong);
+	text-decoration: none;
 }

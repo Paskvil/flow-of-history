@@ -53,6 +53,8 @@
 			"name": "Abu Bakr",
 			"wiki": "Abu_Bakr",
 			"importance": 130,
+			"born": "573-10-29",
+			"died": "634-08-23",
 			"office": "Q180465",
 			"from": "632-06-11",
 			"to": "634-08-25"
@@ -62,6 +64,8 @@
 			"name": "Umar ibn Al-Khattāb",
 			"wiki": "Umar",
 			"importance": 154,
+			"born": "583",
+			"died": "644-11-06",
 			"office": "Q180465",
 			"from": "634-08-25",
 			"to": "644-11-06"
@@ -71,6 +75,8 @@
 			"name": "Uthman ibn Affan",
 			"wiki": "Uthman",
 			"importance": 109,
+			"born": "574",
+			"died": "656-06-17",
 			"office": "Q180465",
 			"from": "644-11-08",
 			"to": "656-06-17"
@@ -80,6 +86,8 @@
 			"name": "Alī ibn Abī Ṭālib",
 			"wiki": "Ali",
 			"importance": 152,
+			"born": "599-03-19",
+			"died": "661",
 			"office": "Q180465",
 			"from": "656",
 			"to": "661-01-30"
@@ -89,6 +97,8 @@
 			"name": "Hasan ibn Ali",
 			"wiki": "Hasan_ibn_Ali",
 			"importance": 80,
+			"born": "625-03-01",
+			"died": "669",
 			"office": "Q180465",
 			"from": "661",
 			"to": "661-08"

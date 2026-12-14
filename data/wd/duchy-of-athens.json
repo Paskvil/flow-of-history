@@ -29,6 +29,7 @@
 			"name": "Otto de la Roche",
 			"wiki": "Othon_de_la_Roche",
 			"importance": 19,
+			"born": "1200~c",
 			"office": "Q51071208",
 			"from": "1205",
 			"to": "1225"
@@ -38,6 +39,8 @@
 			"name": "Guy I de la Roche",
 			"wiki": "Guy_I_de_la_Roche",
 			"importance": 16,
+			"born": "1205",
+			"died": "1260~d",
 			"office": "Q51071208",
 			"from": "1225",
 			"to": "1263"
@@ -47,6 +50,8 @@
 			"name": "John I de la Roche",
 			"wiki": "John_I_de_la_Roche",
 			"importance": 17,
+			"born": "1300~c",
+			"died": "1280",
 			"office": "Q51071208",
 			"from": "1263",
 			"to": "1280"
@@ -56,6 +61,8 @@
 			"name": "William I de la Roche",
 			"wiki": "William_I_de_la_Roche",
 			"importance": 17,
+			"born": "1300~c",
+			"died": "1287",
 			"office": "Q51071208",
 			"from": "1280",
 			"to": "1287"
@@ -65,6 +72,8 @@
 			"name": "Guy II de la Roche",
 			"wiki": "Guy_II_de_la_Roche",
 			"importance": 17,
+			"born": "1279",
+			"died": "1308-10-13",
 			"office": "Q51071208",
 			"from": "1287",
 			"to": "1308-10-13"
@@ -74,6 +83,8 @@
 			"name": "Walter V, Count of Brienne",
 			"wiki": "Walter_V_of_Brienne",
 			"importance": 18,
+			"born": "1275",
+			"died": "1311-03-23",
 			"office": "Q51071208",
 			"from": "1308",
 			"to": "1311"
@@ -83,6 +94,8 @@
 			"name": "Roger Deslaur",
 			"wiki": "Roger_Deslaur",
 			"importance": 12,
+			"born": "1300~c",
+			"died": "1318",
 			"office": "Q51071208",
 			"from": "1311-03",
 			"to": "1312"
@@ -92,6 +105,8 @@
 			"name": "Manfred of Athens",
 			"wiki": "Manfred_of_Athens",
 			"importance": 15,
+			"born": "1306",
+			"died": "1317-11-09",
 			"office": "Q51071208",
 			"from": "1312",
 			"to": "1317"
@@ -101,6 +116,8 @@
 			"name": "William II of Athens",
 			"wiki": "William_II_of_Athens",
 			"importance": 18,
+			"born": "1312",
+			"died": "1338-08-22",
 			"office": "Q51071208",
 			"from": "1317",
 			"to": "1338"
@@ -110,6 +127,8 @@
 			"name": "John, marquess of Randazzo",
 			"wiki": "John_of_Randazzo",
 			"importance": 17,
+			"born": "1317",
+			"died": "1348-04-03",
 			"office": "Q51071208",
 			"from": "1338",
 			"to": "1348"
@@ -119,6 +138,7 @@
 			"name": "Frederick I, Duke of Athens and Neopatria",
 			"wiki": "Frederick_of_Randazzo",
 			"importance": 13,
+			"died": "1355-07-11",
 			"office": "Q51071208",
 			"from": "1348",
 			"to": "1355"
@@ -128,6 +148,8 @@
 			"name": "Frederick III the Simple",
 			"wiki": "Frederick_the_Simple",
 			"importance": 25,
+			"born": "1341-09-01",
+			"died": "1377-01-27",
 			"office": "Q51071208",
 			"from": "1355",
 			"to": "1377"
@@ -137,6 +159,8 @@
 			"name": "Maria, Queen of Sicily",
 			"wiki": "Maria,_Queen_of_Sicily",
 			"importance": 27,
+			"born": "1363-07-10",
+			"died": "1401-06-03",
 			"office": "Q51071208",
 			"from": "1377",
 			"to": "1381"
@@ -146,6 +170,8 @@
 			"name": "Peter IV of Aragon",
 			"wiki": "Peter_IV_of_Aragon",
 			"importance": 40,
+			"born": "1319-09-13",
+			"died": "1387-01-06",
 			"office": "Q51071208",
 			"from": "1381",
 			"to": "1387-01-13"
@@ -155,6 +181,8 @@
 			"name": "Nerio I Acciaioli",
 			"wiki": "Nerio_I_Acciaioli",
 			"importance": 17,
+			"born": "1400~c",
+			"died": "1394-10-03",
 			"office": "Q51071208",
 			"from": "1388",
 			"to": "1394-10-03"
@@ -164,6 +192,8 @@
 			"name": "Antonio I Acciaioli",
 			"wiki": "Antonio_I_Acciaioli",
 			"importance": 15,
+			"born": "1370",
+			"died": "1435",
 			"office": "Q51071208",
 			"from": "1394",
 			"to": "1395"
@@ -173,6 +203,8 @@
 			"name": "Antonio I Acciaioli",
 			"wiki": "Antonio_I_Acciaioli",
 			"importance": 15,
+			"born": "1370",
+			"died": "1435",
 			"office": "Q51071208",
 			"from": "1403",
 			"to": "1435"
@@ -182,6 +214,8 @@
 			"name": "Nerio II Acciaioli",
 			"wiki": "Nerio_II_Acciaioli",
 			"importance": 15,
+			"born": "1416",
+			"died": "1451",
 			"office": "Q51071208",
 			"from": "1435",
 			"to": "1439"
@@ -191,6 +225,8 @@
 			"name": "Nerio II Acciaioli",
 			"wiki": "Nerio_II_Acciaioli",
 			"importance": 15,
+			"born": "1416",
+			"died": "1451",
 			"office": "Q51071208",
 			"from": "1441",
 			"to": "1451"
@@ -200,6 +236,8 @@
 			"name": "Francesco II Acciaioli",
 			"wiki": "Francesco_II_Acciaioli",
 			"importance": 17,
+			"born": "1430",
+			"died": "1460",
 			"office": "Q51071208",
 			"from": "1455",
 			"to": "1458"

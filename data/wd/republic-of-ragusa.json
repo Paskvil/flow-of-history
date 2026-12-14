@@ -125,6 +125,8 @@
 			"wd": "Q31198595",
 			"name": "Damjan Beneša",
 			"importance": 1,
+			"born": "1477",
+			"died": "1539-12",
 			"office": "Q3721547",
 			"from": "1532"
 		},
@@ -144,6 +146,8 @@
 			"wd": "Q31198595",
 			"name": "Damjan Beneša",
 			"importance": 1,
+			"born": "1477",
+			"died": "1539-12",
 			"office": "Q3721547",
 			"from": "1535"
 		},
@@ -169,6 +173,8 @@
 			"wd": "Q31198595",
 			"name": "Damjan Beneša",
 			"importance": 1,
+			"born": "1477",
+			"died": "1539-12",
 			"office": "Q3721547",
 			"from": "1538"
 		},
@@ -243,6 +249,8 @@
 			"name": "Nikola Vitov Gučetić",
 			"wiki": "Nikola_Vitov_Gučetić",
 			"importance": 7,
+			"born": "1549",
+			"died": "1610",
 			"office": "Q3721547",
 			"from": "1568"
 		},
@@ -263,6 +271,8 @@
 			"name": "Nikola Vitov Gučetić",
 			"wiki": "Nikola_Vitov_Gučetić",
 			"importance": 7,
+			"born": "1549",
+			"died": "1610",
 			"office": "Q3721547",
 			"from": "1570"
 		},
@@ -307,6 +317,8 @@
 			"name": "Nikola Vitov Gučetić",
 			"wiki": "Nikola_Vitov_Gučetić",
 			"importance": 7,
+			"born": "1549",
+			"died": "1610",
 			"office": "Q3721547",
 			"from": "1576"
 		},
@@ -399,6 +411,8 @@
 			"name": "Ivan Bunić Vučić",
 			"wiki": "Ivan_Bunić_Vučić",
 			"importance": 13,
+			"born": "1592",
+			"died": "1658-03-06",
 			"office": "Q3721547",
 			"from": "1658"
 		},
@@ -538,6 +552,8 @@
 			"wd": "Q23889301",
 			"name": "Giunio Resti",
 			"importance": 2,
+			"born": "1669",
+			"died": "1735-09-06",
 			"office": "Q3721547",
 			"from": "1730"
 		},
@@ -670,6 +686,7 @@
 		{
 			"wd": "Q90274592",
 			"name": "Simone de Giorgi",
+			"died": "1821-10-30",
 			"office": "Q3721547",
 			"from": "1808"
 		},
@@ -728,6 +745,8 @@
 			"name": "Nikola Vitov Gučetić",
 			"wiki": "Nikola_Vitov_Gučetić",
 			"importance": 7,
+			"born": "1549",
+			"died": "1610",
 			"office": "Q3721547"
 		},
 		{
