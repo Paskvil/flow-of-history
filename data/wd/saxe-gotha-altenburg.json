@@ -1,0 +1,31 @@
+{
+	"wd": "Q675085",
+	"name": "Duchy of Saxe-Gotha-Altenburg",
+	"wiki": "Saxe-Gotha-Altenburg",
+	"importance": 32,
+	"from": "1680",
+	"to": "1826",
+	"point": [
+		10.701388888,
+		50.949444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q281005"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3462133"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q158151"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q700229"
+		}
+	]
+}

@@ -1,0 +1,38 @@
+{
+	"wd": "Q199389",
+	"name": "Principality of Iberia",
+	"wiki": "Principality_of_Iberia",
+	"importance": 21,
+	"from": "588",
+	"to": "888",
+	"point": [
+		42.0546,
+		41.1267
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q154816"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q24089696"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q66003179",
+			"name": "Prince of Iberia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1092477",
+			"name": "Guaram I of Iberia",
+			"wiki": "Guaram_I",
+			"office": "Q66003179"
+		}
+	]
+}

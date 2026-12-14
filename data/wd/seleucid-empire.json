@@ -1,0 +1,401 @@
+{
+	"wd": "Q93180",
+	"name": "Seleucid Empire",
+	"wiki": "Seleucid_Empire",
+	"importance": 96,
+	"from": "-311",
+	"to": "-62",
+	"point": [
+		44.522222222,
+		33.094444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1986139"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1986139"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28089939",
+			"name": "Seleucid ruler",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q184176",
+			"name": "Seleucus I Nicator",
+			"wiki": "Seleucus_I_Nicator",
+			"office": "Q28089939",
+			"from": "-311",
+			"to": "-280"
+		},
+		{
+			"wd": "Q211488",
+			"name": "Antiochus I Soter",
+			"wiki": "Antiochus_I_Soter",
+			"office": "Q28089939",
+			"from": "-280",
+			"to": "-260"
+		},
+		{
+			"wd": "Q888435",
+			"name": "Seleucus",
+			"office": "Q28089939",
+			"from": "-279",
+			"to": "-265"
+		},
+		{
+			"wd": "Q222930",
+			"name": "Antiochus II Theos",
+			"wiki": "Antiochus_II_Theos",
+			"office": "Q28089939",
+			"from": "-260",
+			"to": "-245"
+		},
+		{
+			"wd": "Q3373",
+			"name": "Seleucus II Callinicus",
+			"wiki": "Seleucus_II_Callinicus",
+			"office": "Q28089939",
+			"from": "-245",
+			"to": "-224"
+		},
+		{
+			"wd": "Q3371",
+			"name": "Seleucus III Ceraunus",
+			"wiki": "Seleucus_III_Ceraunus",
+			"office": "Q28089939",
+			"from": "-224",
+			"to": "-222"
+		},
+		{
+			"wd": "Q3365",
+			"name": "Antiochus III the Great",
+			"wiki": "Antiochus_III_the_Great",
+			"office": "Q28089939",
+			"from": "-223",
+			"to": "-186"
+		},
+		{
+			"wd": "Q3365",
+			"name": "Antiochus III the Great",
+			"wiki": "Antiochus_III_the_Great",
+			"office": "Q28089939",
+			"from": "-222",
+			"to": "-186"
+		},
+		{
+			"wd": "Q2045778",
+			"name": "Antiochus",
+			"wiki": "Antiochus_(son_of_Antiochus_III_the_Great)",
+			"office": "Q28089939",
+			"from": "-209",
+			"to": "-192"
+		},
+		{
+			"wd": "Q3362",
+			"name": "Seleucus IV Philopator",
+			"wiki": "Seleucus_IV_Philopator",
+			"office": "Q28089939",
+			"from": "-186",
+			"to": "-174"
+		},
+		{
+			"wd": "Q3356",
+			"name": "Antiochus IV Epiphanes",
+			"wiki": "Antiochus_IV_Epiphanes",
+			"office": "Q28089939",
+			"from": "-174",
+			"to": "-163"
+		},
+		{
+			"wd": "Q298628",
+			"name": "Antiochus V",
+			"wiki": "Antiochus_V_Eupator",
+			"office": "Q28089939",
+			"from": "-162",
+			"to": "-160"
+		},
+		{
+			"wd": "Q296304",
+			"name": "Demetrius I Soter",
+			"wiki": "Demetrius_I_Soter",
+			"office": "Q28089939",
+			"from": "-160",
+			"to": "-149"
+		},
+		{
+			"wd": "Q297657",
+			"name": "Alexander Balas",
+			"wiki": "Alexander_Balas",
+			"office": "Q28089939",
+			"from": "-149",
+			"to": "-145"
+		},
+		{
+			"wd": "Q311107",
+			"name": "Antiochus XII Dionysus",
+			"wiki": "Antiochus_XII_Dionysus",
+			"office": "Q28089939",
+			"from": "-86",
+			"to": "-81"
+		},
+		{
+			"wd": "Q313733",
+			"name": "Antiochus XIII Asiaticus",
+			"wiki": "Antiochus_XIII_Asiaticus",
+			"office": "Q28089939",
+			"from": "-68",
+			"to": "-63"
+		},
+		{
+			"wd": "Q1897013",
+			"name": "Achaeus",
+			"wiki": "Achaeus_(son_of_Seleucus_I_Nicator)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q315006",
+			"name": "Alexandros II Zabinas",
+			"wiki": "Alexander_II_Zabinas",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q512839",
+			"name": "Andromachus",
+			"wiki": "Andromachus_(son_of_Achaeus)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q2853301",
+			"name": "Antiochis",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q468775",
+			"name": "Antiochis",
+			"wiki": "Antiochis_(sister_of_Antiochus_III)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q2653436",
+			"name": "Antiochus",
+			"wiki": "Antiochus_(son_of_Seleucus_IV)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q355917",
+			"name": "Antiochus Hierax",
+			"wiki": "Antiochus_Hierax",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q296446",
+			"name": "Antiochus IX Cyzicenus",
+			"wiki": "Antiochus_IX_Cyzicenus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q298624",
+			"name": "Antiochus VI Dionysus",
+			"wiki": "Antiochus_VI_Dionysus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q294945",
+			"name": "Antiochus VII Sidetes",
+			"wiki": "Antiochus_VII_Sidetes",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q311112",
+			"name": "Antiochus VIII Grypus",
+			"wiki": "Antiochus_VIII_Grypus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q310808",
+			"name": "Antiochus X Eusebes",
+			"wiki": "Antiochus_X_Eusebes",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q299618",
+			"name": "Antiochus XI Epiphanes",
+			"wiki": "Antiochus_XI_Epiphanes",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q19997979",
+			"name": "Artemon",
+			"wiki": "Artemon_(royal_double)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q40023",
+			"name": "Cleopatra IV of Egypt",
+			"wiki": "Cleopatra_IV",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q40027",
+			"name": "Cleopatra Selene of Egypt and Syria",
+			"wiki": "Cleopatra_Selene_of_Syria",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q231682",
+			"name": "Cleopatra Thea",
+			"wiki": "Cleopatra_Thea",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q309719",
+			"name": "Demetrius II Nicator",
+			"wiki": "Demetrius_II_Nicator",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q312809",
+			"name": "Demetrius III Eucaerus",
+			"wiki": "Demetrius_III_Eucaerus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q5274260",
+			"name": "Didymeia",
+			"wiki": "Didymeia_(sister_of_Seleucus_I_Nicator)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q297651",
+			"name": "Diodotus Tryphon",
+			"wiki": "Diodotus_Tryphon",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q1271627",
+			"name": "Heracleon",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q2183340",
+			"name": "Hermeias",
+			"wiki": "Hermeias",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q237156",
+			"name": "Laodice I",
+			"wiki": "Laodice_I",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q269950",
+			"name": "Laodice II",
+			"wiki": "Laodice_II",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q237642",
+			"name": "Laodice III",
+			"wiki": "Laodice_III",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q448188",
+			"name": "Laodice of Pontus",
+			"wiki": "Laodice_of_Pontus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q288177",
+			"name": "Laodice VII Thea",
+			"wiki": "Laodice_VII_Thea",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q1805703",
+			"name": "Laodike",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q1091124",
+			"name": "Nysa",
+			"wiki": "Nysa_(wife_of_Pharnaces_I_of_Pontus)",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q263489",
+			"name": "Philip I Philadelphus",
+			"wiki": "Philip_I_Philadelphus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q315776",
+			"name": "Philip II Philoromaeus",
+			"wiki": "Philip_II_Philoromaeus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q467918",
+			"name": "Rhodogune of Parthia",
+			"wiki": "Rhodogune_of_Parthia",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q11948119",
+			"name": "Seleucus",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q310805",
+			"name": "Seleucus V",
+			"wiki": "Seleucus_V_Philometor",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q299007",
+			"name": "Seleucus VI Epiphanes",
+			"wiki": "Seleucus_VI_Epiphanes",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q40060",
+			"name": "Seleucus VII Kybiosaktes",
+			"wiki": "Seleucus_VII_Philometor",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q3624248",
+			"name": "Stratonice of Cappadocia",
+			"wiki": "Stratonice_of_Cappadocia",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q2297951",
+			"name": "Stratonice of Macedon",
+			"wiki": "Stratonice_of_Macedon",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q235061",
+			"name": "Stratonice of Syria",
+			"wiki": "Stratonice_of_Syria",
+			"office": "Q28089939"
+		},
+		{
+			"wd": "Q451204",
+			"name": "Tryphaena",
+			"wiki": "Tryphaena",
+			"office": "Q28089939"
+		}
+	]
+}

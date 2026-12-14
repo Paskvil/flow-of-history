@@ -1,0 +1,156 @@
+{
+	"wd": "Q3446210",
+	"name": "Kingdom of Pamplona",
+	"wiki": "Kingdom_of_Pamplona",
+	"importance": 14,
+	"from": "824",
+	"to": "1162",
+	"point": [
+		-1.65,
+		42.816666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q200262"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171740"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q61901679"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58007279",
+			"name": "King of Pamplona",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q291877",
+			"name": "Inigo Arista",
+			"wiki": "Íñigo_Arista",
+			"office": "Q58007279",
+			"from": "816",
+			"to": "852"
+		},
+		{
+			"wd": "Q1231049",
+			"name": "García Íñiguez of Pamplona",
+			"wiki": "García_Íñiguez",
+			"office": "Q58007279",
+			"from": "852",
+			"to": "882"
+		},
+		{
+			"wd": "Q2298503",
+			"name": "Fortún Garcés of Pamplona",
+			"wiki": "Fortún_Garcés_of_Pamplona",
+			"office": "Q58007279",
+			"from": "882",
+			"to": "905"
+		},
+		{
+			"wd": "Q914160",
+			"name": "Sancho I of Pamplona",
+			"wiki": "Sancho_I_of_Pamplona",
+			"office": "Q58007279",
+			"from": "905",
+			"to": "925"
+		},
+		{
+			"wd": "Q528627",
+			"name": "Jimeno Garcés of Pamplona",
+			"wiki": "Jimeno_Garcés",
+			"office": "Q58007279",
+			"from": "925",
+			"to": "931"
+		},
+		{
+			"wd": "Q381250",
+			"name": "Sancho II of Pamplona",
+			"wiki": "Sancho_II_of_Pamplona",
+			"office": "Q58007279",
+			"from": "970",
+			"to": "994"
+		},
+		{
+			"wd": "Q358396",
+			"name": "García Sánchez II of Pamplona",
+			"wiki": "García_Sánchez_II_of_Pamplona",
+			"office": "Q58007279",
+			"from": "994",
+			"to": "1000"
+		},
+		{
+			"wd": "Q296652",
+			"name": "Sancho III of Navarre",
+			"wiki": "Sancho_III_of_Pamplona",
+			"office": "Q58007279",
+			"from": "1000",
+			"to": "1035"
+		},
+		{
+			"wd": "Q359043",
+			"name": "García Sánchez III of Pamplona",
+			"wiki": "García_Sánchez_III_of_Pamplona",
+			"office": "Q58007279",
+			"from": "1035",
+			"to": "1054"
+		},
+		{
+			"wd": "Q457299",
+			"name": "Sancho IV of Navarre",
+			"wiki": "Sancho_IV_of_Pamplona",
+			"office": "Q58007279",
+			"from": "1054",
+			"to": "1076"
+		},
+		{
+			"wd": "Q344802",
+			"name": "Sancho Ramírez",
+			"wiki": "Sancho_Ramírez",
+			"office": "Q58007279",
+			"from": "1076",
+			"to": "1094"
+		},
+		{
+			"wd": "Q379748",
+			"name": "Peter I of Aragon and Pamplona",
+			"wiki": "Peter_I_of_Aragon_and_Pamplona",
+			"office": "Q58007279",
+			"from": "1094",
+			"to": "1104"
+		},
+		{
+			"wd": "Q81833",
+			"name": "Alphonse the Battler",
+			"wiki": "Alfonso_the_Battler",
+			"office": "Q58007279",
+			"from": "1104",
+			"to": "1134"
+		},
+		{
+			"wd": "Q431172",
+			"name": "García Ramírez of Navarre",
+			"wiki": "García_Ramírez_of_Navarre",
+			"office": "Q58007279",
+			"from": "1134",
+			"to": "1150"
+		},
+		{
+			"wd": "Q318258",
+			"name": "Sancho VI of Navarre",
+			"wiki": "Sancho_VI_of_Navarre",
+			"office": "Q58007279",
+			"from": "1150",
+			"to": "1162"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q2084425",
+	"name": "Vingulmark",
+	"wiki": "Vingulmark",
+	"importance": 14,
+	"from": "1000~c",
+	"to": "1100~c",
+	"point": [
+		10.733333,
+		59.916667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2196956"
+		}
+	]
+}

@@ -1,0 +1,24 @@
+{
+	"wd": "Q157734",
+	"name": "Muscat and Oman",
+	"wiki": "Muscat_and_Oman",
+	"importance": 28,
+	"state": true,
+	"from": "1820",
+	"to": "1970",
+	"point": [
+		58.592222222,
+		23.613888888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q157904"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16881283"
+		}
+	]
+}

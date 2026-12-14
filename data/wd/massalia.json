@@ -1,0 +1,18 @@
+{
+	"wd": "Q2566850",
+	"name": "Massalia",
+	"wiki": "Massalia",
+	"importance": 19,
+	"from": "-599?",
+	"point": [
+		5.382499,
+		43.296854
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q23482"
+		}
+	]
+}

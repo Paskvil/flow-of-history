@@ -1,0 +1,846 @@
+{
+	"wd": "Q2277",
+	"name": "Roman Empire",
+	"wiki": "Roman_Empire",
+	"importance": 210,
+	"to": "395-01-18",
+	"point": [
+		12.5,
+		41.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q17167"
+		},
+		{
+			"type": "follows",
+			"wd": "Q428995"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q42834"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17167"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q842606",
+			"name": "Roman emperor",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1405",
+			"name": "Augustus",
+			"wiki": "Augustus",
+			"office": "Q842606",
+			"from": "-26-01",
+			"to": "14-08-17"
+		},
+		{
+			"wd": "Q1407",
+			"name": "Tiberius",
+			"wiki": "Tiberius",
+			"office": "Q842606",
+			"from": "14-09-16",
+			"to": "37-03-14"
+		},
+		{
+			"wd": "Q1409",
+			"name": "Caligula",
+			"wiki": "Caligula",
+			"office": "Q842606",
+			"from": "37-03-16",
+			"to": "41-01-22"
+		},
+		{
+			"wd": "Q1411",
+			"name": "Claudius",
+			"wiki": "Claudius",
+			"office": "Q842606",
+			"from": "41-01-23",
+			"to": "54-10-11"
+		},
+		{
+			"wd": "Q1413",
+			"name": "Nero",
+			"wiki": "Nero",
+			"office": "Q842606",
+			"from": "54-10-11",
+			"to": "68-06-07"
+		},
+		{
+			"wd": "Q1414",
+			"name": "Galba",
+			"wiki": "Galba",
+			"office": "Q842606",
+			"from": "68-06-06",
+			"to": "69-01-13"
+		},
+		{
+			"wd": "Q1416",
+			"name": "Otho",
+			"wiki": "Otho",
+			"office": "Q842606",
+			"from": "69-01-13",
+			"to": "69-04-14"
+		},
+		{
+			"wd": "Q1417",
+			"name": "Vitellius",
+			"wiki": "Vitellius",
+			"office": "Q842606",
+			"from": "69-04-15",
+			"to": "69-12-18"
+		},
+		{
+			"wd": "Q1419",
+			"name": "Vespasian",
+			"wiki": "Vespasian",
+			"office": "Q842606",
+			"from": "69-12-19",
+			"to": "79-06-22"
+		},
+		{
+			"wd": "Q1421",
+			"name": "Titus",
+			"wiki": "Titus",
+			"office": "Q842606",
+			"from": "79-06-22",
+			"to": "81-09-11"
+		},
+		{
+			"wd": "Q1423",
+			"name": "Domitian",
+			"wiki": "Domitian",
+			"office": "Q842606",
+			"from": "81-09-12",
+			"to": "96-09-16"
+		},
+		{
+			"wd": "Q1424",
+			"name": "Nerva",
+			"wiki": "Nerva",
+			"office": "Q842606",
+			"from": "96",
+			"to": "98-01-25"
+		},
+		{
+			"wd": "Q1425",
+			"name": "Trajan",
+			"wiki": "Trajan",
+			"office": "Q842606",
+			"from": "98-01-26",
+			"to": "117-08-06"
+		},
+		{
+			"wd": "Q1427",
+			"name": "Hadrian",
+			"wiki": "Hadrian",
+			"office": "Q842606",
+			"from": "117-08-10",
+			"to": "138-07-09"
+		},
+		{
+			"wd": "Q1429",
+			"name": "Antoninus Pius",
+			"wiki": "Antoninus_Pius",
+			"office": "Q842606",
+			"from": "138-07-09",
+			"to": "161-03-06"
+		},
+		{
+			"wd": "Q1433",
+			"name": "Lucius Verus",
+			"wiki": "Lucius_Verus",
+			"office": "Q842606",
+			"from": "161-03-06",
+			"to": "169-03"
+		},
+		{
+			"wd": "Q1430",
+			"name": "Marcus Aurelius",
+			"wiki": "Marcus_Aurelius",
+			"office": "Q842606",
+			"from": "161-03-06",
+			"to": "180-03-16"
+		},
+		{
+			"wd": "Q1434",
+			"name": "Commodus",
+			"wiki": "Commodus",
+			"office": "Q842606",
+			"from": "177",
+			"to": "192-12-30"
+		},
+		{
+			"wd": "Q1436",
+			"name": "Pertinax",
+			"wiki": "Pertinax",
+			"office": "Q842606",
+			"from": "192-12-31",
+			"to": "193-03-27"
+		},
+		{
+			"wd": "Q1440",
+			"name": "Didius Julianus",
+			"wiki": "Didius_Julianus",
+			"office": "Q842606",
+			"from": "193-03-27",
+			"to": "193-05-31"
+		},
+		{
+			"wd": "Q1442",
+			"name": "Septimius Severus",
+			"wiki": "Septimius_Severus",
+			"office": "Q842606",
+			"from": "193-04-08",
+			"to": "211-02-04"
+		},
+		{
+			"wd": "Q1446",
+			"name": "Caracalla",
+			"wiki": "Caracalla",
+			"office": "Q842606",
+			"from": "198",
+			"to": "217-04-08"
+		},
+		{
+			"wd": "Q183089",
+			"name": "Geta",
+			"wiki": "Geta_(emperor)",
+			"office": "Q842606",
+			"from": "209",
+			"to": "211-12-26"
+		},
+		{
+			"wd": "Q1752",
+			"name": "Macrinus",
+			"wiki": "Macrinus",
+			"office": "Q842606",
+			"from": "217-04-11",
+			"to": "218-06-08"
+		},
+		{
+			"wd": "Q46840",
+			"name": "Diadumenian",
+			"wiki": "Diadumenian",
+			"office": "Q842606",
+			"from": "218-05",
+			"to": "218-06"
+		},
+		{
+			"wd": "Q1762",
+			"name": "Elagabalus",
+			"wiki": "Elagabalus",
+			"office": "Q842606",
+			"from": "218-06-08",
+			"to": "222-03-11"
+		},
+		{
+			"wd": "Q1769",
+			"name": "Severus Alexander",
+			"wiki": "Severus_Alexander",
+			"office": "Q842606",
+			"from": "222-03-13",
+			"to": "235-03-18"
+		},
+		{
+			"wd": "Q1777",
+			"name": "Maximinus Thrax",
+			"wiki": "Maximinus_Thrax",
+			"office": "Q842606",
+			"from": "235-03-20",
+			"to": "238-06-01"
+		},
+		{
+			"wd": "Q1782",
+			"name": "Gordian I",
+			"wiki": "Gordian_I",
+			"office": "Q842606",
+			"from": "238-03-22",
+			"to": "238-04-12"
+		},
+		{
+			"wd": "Q1803",
+			"name": "Gordian II",
+			"wiki": "Gordian_II",
+			"office": "Q842606",
+			"from": "238-03-22",
+			"to": "238-04-12"
+		},
+		{
+			"wd": "Q1805",
+			"name": "Balbinus",
+			"wiki": "Balbinus",
+			"office": "Q842606",
+			"from": "238-04-22",
+			"to": "238-07-29"
+		},
+		{
+			"wd": "Q1812",
+			"name": "Gordian III",
+			"wiki": "Gordian_III",
+			"office": "Q842606",
+			"from": "238-04-22",
+			"to": "244-02-11"
+		},
+		{
+			"wd": "Q1797",
+			"name": "Pupienus",
+			"wiki": "Pupienus",
+			"office": "Q842606",
+			"from": "238-04-22",
+			"to": "238-07-29"
+		},
+		{
+			"wd": "Q1817",
+			"name": "Philip the Arab",
+			"wiki": "Philip_the_Arab",
+			"office": "Q842606",
+			"from": "244-02",
+			"to": "249-09"
+		},
+		{
+			"wd": "Q263444",
+			"name": "Pacatian",
+			"wiki": "Pacatian",
+			"office": "Q842606",
+			"from": "248",
+			"to": "248"
+		},
+		{
+			"wd": "Q442570",
+			"name": "Silbannacus",
+			"wiki": "Silbannacus",
+			"office": "Q842606",
+			"from": "248",
+			"to": "248"
+		},
+		{
+			"wd": "Q1830",
+			"name": "Decius",
+			"wiki": "Decius",
+			"office": "Q842606",
+			"from": "249-09",
+			"to": "251-06"
+		},
+		{
+			"wd": "Q46837",
+			"name": "Hostilian",
+			"wiki": "Hostilian",
+			"office": "Q842606",
+			"from": "251-06",
+			"to": "251-11"
+		},
+		{
+			"wd": "Q171023",
+			"name": "Trebonianus Gallus",
+			"wiki": "Trebonianus_Gallus",
+			"office": "Q842606",
+			"from": "251-06",
+			"to": "253-08"
+		},
+		{
+			"wd": "Q273253",
+			"name": "Herennius Etruscus",
+			"wiki": "Herennius_Etruscus",
+			"office": "Q842606",
+			"from": "251",
+			"to": "251-06"
+		},
+		{
+			"wd": "Q202222",
+			"name": "Volusian",
+			"wiki": "Volusianus",
+			"office": "Q842606",
+			"from": "251",
+			"to": "253"
+		},
+		{
+			"wd": "Q177980",
+			"name": "Aemilian",
+			"wiki": "Aemilianus",
+			"office": "Q842606",
+			"from": "253-08",
+			"to": "253-10"
+		},
+		{
+			"wd": "Q104475",
+			"name": "Gallienus",
+			"wiki": "Gallienus",
+			"office": "Q842606",
+			"from": "253-10",
+			"to": "268-09"
+		},
+		{
+			"wd": "Q46750",
+			"name": "Valerian",
+			"wiki": "Valerian_(emperor)",
+			"office": "Q842606",
+			"from": "253-10",
+			"to": "260"
+		},
+		{
+			"wd": "Q114072",
+			"name": "Ingenuus",
+			"wiki": "Ingenuus",
+			"office": "Q842606",
+			"from": "258",
+			"to": "260"
+		},
+		{
+			"wd": "Q378675",
+			"name": "Macrianus Major",
+			"wiki": "Macrianus_Major",
+			"office": "Q842606",
+			"from": "260",
+			"to": "261"
+		},
+		{
+			"wd": "Q297494",
+			"name": "Saloninus",
+			"wiki": "Saloninus",
+			"office": "Q842606",
+			"from": "260",
+			"to": "260"
+		},
+		{
+			"wd": "Q46762",
+			"name": "Claudius Gothicus",
+			"wiki": "Claudius_Gothicus",
+			"office": "Q842606",
+			"from": "268-09",
+			"to": "270-01"
+		},
+		{
+			"wd": "Q185844",
+			"name": "Quintillus",
+			"wiki": "Quintillus",
+			"office": "Q842606",
+			"from": "270-01",
+			"to": "270-10"
+		},
+		{
+			"wd": "Q185844",
+			"name": "Quintillus",
+			"wiki": "Quintillus",
+			"office": "Q842606",
+			"from": "270-08",
+			"to": "270-10"
+		},
+		{
+			"wd": "Q46780",
+			"name": "Aurelian",
+			"wiki": "Aurelian",
+			"office": "Q842606",
+			"from": "270-09",
+			"to": "275-09-25"
+		},
+		{
+			"wd": "Q177988",
+			"name": "Tacitus",
+			"wiki": "Tacitus_(emperor)",
+			"office": "Q842606",
+			"from": "275-09-25",
+			"to": "276-04"
+		},
+		{
+			"wd": "Q199946",
+			"name": "Florian",
+			"wiki": "Florianus",
+			"office": "Q842606",
+			"from": "276-06",
+			"to": "276-09"
+		},
+		{
+			"wd": "Q187068",
+			"name": "Probus",
+			"wiki": "Probus_(emperor)",
+			"office": "Q842606",
+			"from": "276-09",
+			"to": "282-09"
+		},
+		{
+			"wd": "Q187004",
+			"name": "Carus",
+			"wiki": "Carus",
+			"office": "Q842606",
+			"from": "282-09",
+			"to": "283-07"
+		},
+		{
+			"wd": "Q190097",
+			"name": "Carinus",
+			"wiki": "Carinus",
+			"office": "Q842606",
+			"from": "283-07",
+			"to": "285"
+		},
+		{
+			"wd": "Q46821",
+			"name": "Numerian",
+			"wiki": "Numerian",
+			"office": "Q842606",
+			"from": "283-07",
+			"to": "284"
+		},
+		{
+			"wd": "Q43107",
+			"name": "Diocletian",
+			"wiki": "Diocletian",
+			"office": "Q842606",
+			"from": "284-11-20",
+			"to": "305-05-02"
+		},
+		{
+			"wd": "Q46768",
+			"name": "Maximian",
+			"wiki": "Maximian",
+			"office": "Q842606",
+			"from": "286-04-01",
+			"to": "305-05-02"
+		},
+		{
+			"wd": "Q131195",
+			"name": "Constantius Chlorus",
+			"wiki": "Constantius_Chlorus",
+			"office": "Q842606",
+			"from": "305-05-01",
+			"to": "306-07-25"
+		},
+		{
+			"wd": "Q172168",
+			"name": "Galerius",
+			"wiki": "Galerius",
+			"office": "Q842606",
+			"from": "305-05-01",
+			"to": "311-05"
+		},
+		{
+			"wd": "Q46814",
+			"name": "Severus",
+			"wiki": "Severus_II",
+			"office": "Q842606",
+			"from": "306",
+			"to": "307"
+		},
+		{
+			"wd": "Q8413",
+			"name": "Constantine the Great",
+			"wiki": "Constantine_the_Great",
+			"office": "Q842606",
+			"from": "306-07-25",
+			"to": "337-05-22"
+		},
+		{
+			"wd": "Q182070",
+			"name": "Maxentius",
+			"wiki": "Maxentius",
+			"office": "Q842606",
+			"from": "306-10-28",
+			"to": "312-10-28"
+		},
+		{
+			"wd": "Q184549",
+			"name": "Licinius",
+			"wiki": "Licinius",
+			"office": "Q842606",
+			"from": "308-11-11",
+			"to": "324-09-18"
+		},
+		{
+			"wd": "Q189095",
+			"name": "Maximinus Daza",
+			"wiki": "Maximinus_Daza",
+			"office": "Q842606",
+			"from": "311-05-01",
+			"to": "313"
+		},
+		{
+			"wd": "Q311274",
+			"name": "Valerius Valens",
+			"wiki": "Valerius_Valens",
+			"office": "Q842606",
+			"from": "316",
+			"to": "317-03-02"
+		},
+		{
+			"wd": "Q268744",
+			"name": "Martinianus",
+			"wiki": "Martinian_(emperor)",
+			"office": "Q842606",
+			"from": "324-07",
+			"to": "324-09-19"
+		},
+		{
+			"wd": "Q185538",
+			"name": "Constans",
+			"wiki": "Constans",
+			"office": "Q842606",
+			"from": "337-05-22",
+			"to": "350"
+		},
+		{
+			"wd": "Q46734",
+			"name": "Constantine II",
+			"wiki": "Constantine_II_(emperor)",
+			"office": "Q842606",
+			"from": "337-05-22",
+			"to": "340"
+		},
+		{
+			"wd": "Q46418",
+			"name": "Constantius II",
+			"wiki": "Constantius_II",
+			"office": "Q842606",
+			"from": "337-05-22",
+			"to": "361-11-03"
+		},
+		{
+			"wd": "Q314828",
+			"name": "Vetranio",
+			"wiki": "Vetranio",
+			"office": "Q842606",
+			"from": "350-03-01",
+			"to": "350-12-25"
+		},
+		{
+			"wd": "Q33941",
+			"name": "Julian",
+			"wiki": "Julian_(emperor)",
+			"office": "Q842606",
+			"from": "360-02",
+			"to": "363-06"
+		},
+		{
+			"wd": "Q34074",
+			"name": "Jovian",
+			"wiki": "Jovian_(emperor)",
+			"office": "Q842606",
+			"from": "363-06-26",
+			"to": "364-02-17"
+		},
+		{
+			"wd": "Q46720",
+			"name": "Valentinian I",
+			"wiki": "Valentinian_I",
+			"office": "Q842606",
+			"from": "364-02-27",
+			"to": "375-11-18"
+		},
+		{
+			"wd": "Q172471",
+			"name": "Valens",
+			"wiki": "Valens",
+			"office": "Q842606",
+			"from": "364-03-28",
+			"to": "378-08-09"
+		},
+		{
+			"wd": "Q189108",
+			"name": "Gratian",
+			"wiki": "Gratian",
+			"office": "Q842606",
+			"from": "367-08-04",
+			"to": "383-08-25"
+		},
+		{
+			"wd": "Q46846",
+			"name": "Valentinian II",
+			"wiki": "Valentinian_II",
+			"office": "Q842606",
+			"from": "375-11-17",
+			"to": "392-05-15"
+		},
+		{
+			"wd": "Q46696",
+			"name": "Theodosius I",
+			"wiki": "Theodosius_I",
+			"office": "Q842606",
+			"from": "379-01-20",
+			"to": "395-01-18"
+		},
+		{
+			"wd": "Q507675",
+			"name": "Flavius Victor",
+			"wiki": "Victor_(emperor)",
+			"office": "Q842606",
+			"from": "384",
+			"to": "388"
+		},
+		{
+			"wd": "Q160353",
+			"name": "Theodosius II",
+			"wiki": "Theodosius_II",
+			"office": "Q842606",
+			"from": "402-01",
+			"to": "450-07-28"
+		},
+		{
+			"wd": "Q437760",
+			"name": "Bonosus",
+			"wiki": "Bonosus_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q560559",
+			"name": "Constans II",
+			"wiki": "Constans_II_(son_of_Constantine_III)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q1200638",
+			"name": "Desiderius",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q373846",
+			"name": "Firmus",
+			"wiki": "Firmus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q164087",
+			"name": "Flavius Severianus",
+			"wiki": "Flavius_Severianus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q518890",
+			"name": "Gaius Julius Verus Maximus",
+			"wiki": "Gaius_Julius_Verus_Maximus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q255143",
+			"name": "Gratian",
+			"wiki": "Gratian_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q176536",
+			"name": "Jotapianus",
+			"wiki": "Jotapian",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q437604",
+			"name": "Julius Saturninus",
+			"wiki": "Julius_Saturninus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q211396",
+			"name": "Magnus Maximus",
+			"wiki": "Magnus_Maximus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q1283853",
+			"name": "Marcellus",
+			"wiki": "Marcellus_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q118186",
+			"name": "Marcus",
+			"wiki": "Marcus_(son_of_Basiliscus)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q255453",
+			"name": "Marcus",
+			"wiki": "Marcus_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q181764",
+			"name": "Maurice",
+			"wiki": "Maurice_(emperor)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q550622",
+			"name": "Maximus of Hispania",
+			"wiki": "Maximus_of_Hispania",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q316284",
+			"name": "Procopius",
+			"wiki": "Procopius_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q333799",
+			"name": "Regalianus",
+			"wiki": "Regalian",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q453041",
+			"name": "Sabinian",
+			"wiki": "Sabinian_(proconsul)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q631423",
+			"name": "Sabinus Iulianus",
+			"wiki": "Julian_of_Pannonia",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q562376",
+			"name": "Sebastianus",
+			"wiki": "Sebastianus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q887042",
+			"name": "Septimius",
+			"wiki": "Septimius_(usurper)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q187489",
+			"name": "Silvanus",
+			"wiki": "Silvanus_(magister_peditum)",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q715237",
+			"name": "Sponsianus",
+			"wiki": "Sponsianus",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q259150",
+			"name": "Uranius",
+			"wiki": "Uranius",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q552224",
+			"name": "Valerian II",
+			"wiki": "Valerian_II",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q885870",
+			"name": "Victorinus Junior",
+			"wiki": "Victorinus_Junior",
+			"office": "Q842606"
+		}
+	]
+}

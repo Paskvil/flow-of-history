@@ -1,0 +1,19 @@
+{
+	"wd": "Q1751495",
+	"name": "Slovak Socialist Republic",
+	"wiki": "Slovak_Socialist_Republic",
+	"importance": 34,
+	"from": "1969-01-01",
+	"to": "1992-12-31",
+	"point": [
+		17.1,
+		48.13333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3496420"
+		}
+	]
+}

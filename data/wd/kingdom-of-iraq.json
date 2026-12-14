@@ -1,0 +1,23 @@
+{
+	"wd": "Q149805",
+	"name": "Kingdom of Iraq",
+	"wiki": "Kingdom_of_Iraq",
+	"importance": 48,
+	"from": "1921",
+	"to": "1958-07-14",
+	"point": [
+		44.383333,
+		33.333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q796"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146720"
+		}
+	]
+}

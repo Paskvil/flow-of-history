@@ -1,0 +1,140 @@
+{
+	"wd": "Q398",
+	"name": "Bahrain",
+	"wiki": "Bahrain",
+	"importance": 307,
+	"state": true,
+	"from": "1971-08-14",
+	"point": [
+		50.551111,
+		26.0675
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q16826607"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q42719346",
+			"name": "monarch of Bahrain",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q6402281",
+			"name": "Mohammed bin Khalifa Al Khalifa",
+			"wiki": "Mohammed_bin_Khalifa_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1762",
+			"to": "1772"
+		},
+		{
+			"wd": "Q6413069",
+			"name": "Khalīfah ibn Muḥammad",
+			"office": "Q42719346",
+			"from": "1772",
+			"to": "1783"
+		},
+		{
+			"wd": "Q4115528",
+			"name": "Ahmed ibn Muhammad ibn Khalifa",
+			"wiki": "Ahmed_bin_Muhammad_bin_Khalifa",
+			"office": "Q42719346",
+			"from": "1783",
+			"to": "1796"
+		},
+		{
+			"wd": "Q6409465",
+			"name": "Salman bin Ahmad Al Khalifa",
+			"wiki": "Salman_bin_Ahmad_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1796",
+			"to": "1825"
+		},
+		{
+			"wd": "Q12210774",
+			"name": "Khalifa bin Salman Al Khalifa",
+			"wiki": "Khalifa_bin_Salman_Al_Khalifa_(joint_ruler)",
+			"office": "Q42719346",
+			"from": "1825",
+			"to": "1834"
+		},
+		{
+			"wd": "Q6402269",
+			"name": "Muhammad bin Khalifa Al Khalifa",
+			"wiki": "Muhammad_bin_Khalifa_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1843",
+			"to": "1868"
+		},
+		{
+			"wd": "Q6406134",
+			"name": "Ali bin Khalifa Al Khalifa",
+			"office": "Q42719346",
+			"from": "1868",
+			"to": "1869"
+		},
+		{
+			"wd": "Q6402249",
+			"name": "Isa bin Ali Al Khalifa",
+			"office": "Q42719346",
+			"from": "1869-09",
+			"to": "1869-12-01"
+		},
+		{
+			"wd": "Q343110",
+			"name": "Isa I of Bahrain",
+			"wiki": "Isa_bin_Ali_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1869-12-01",
+			"to": "1923-05-26"
+		},
+		{
+			"wd": "Q2665314",
+			"name": "Hamad I of Bahrain",
+			"wiki": "Hamad_bin_Isa_Al_Khalifa_(1872–1942)",
+			"office": "Q42719346",
+			"from": "1932-12-09",
+			"to": "1942-02-20"
+		},
+		{
+			"wd": "Q2469483",
+			"name": "Salman II of Bahrain",
+			"wiki": "Salman_bin_Hamad_Al_Khalifa_(born_1894)",
+			"office": "Q42719346",
+			"from": "1942",
+			"to": "1961-11-02"
+		},
+		{
+			"wd": "Q309650",
+			"name": "Isa II of Bahrain",
+			"wiki": "Isa_bin_Salman_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1961-12-16",
+			"to": "1999-03-06"
+		},
+		{
+			"wd": "Q57352",
+			"name": "Hamad II of Bahrain",
+			"wiki": "Hamad_bin_Isa_Al_Khalifa",
+			"office": "Q42719346",
+			"from": "1999-03-06"
+		},
+		{
+			"wd": "Q6406526",
+			"name": "Abdullah ibn Ahmad al Khalifa",
+			"wiki": "Abdullah_bin_Ahmad_Al_Khalifa",
+			"office": "Q42719346"
+		},
+		{
+			"wd": "Q6937053",
+			"name": "Al-Mundhir ibn Sawi",
+			"wiki": "Al-Mundhir_ibn_Sawa",
+			"office": "Q42719346"
+		}
+	]
+}

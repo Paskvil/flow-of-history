@@ -1,0 +1,38 @@
+{
+	"wd": "Q1617495",
+	"name": "Kingdom of Jaén",
+	"wiki": "Kingdom_of_Jaén",
+	"importance": 11,
+	"from": "1246",
+	"to": "1833-11-30",
+	"point": [
+		-3.79028,
+		37.76922
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q20895192"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q95025"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2684394"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5783"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q61803243",
+			"name": "King of Jaen",
+			"via": "P1001"
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{
+	"wd": "Q191",
+	"name": "Estonia",
+	"wiki": "Estonia",
+	"importance": 353,
+	"state": true,
+	"from": "1918-02-24",
+	"point": [
+		26,
+		59
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q130280"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1419584"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1458686"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q720496"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q890005",
+			"name": "President of Estonia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q299114",
+			"name": "Konstantin Päts",
+			"wiki": "Konstantin_Päts",
+			"office": "Q890005",
+			"from": "1938-04-24",
+			"to": "1940-07-23"
+		},
+		{
+			"wd": "Q153149",
+			"name": "Lennart Meri",
+			"wiki": "Lennart_Meri",
+			"office": "Q890005",
+			"from": "1992-10-06",
+			"to": "2001-10-08"
+		},
+		{
+			"wd": "Q194000",
+			"name": "Arnold Rüütel",
+			"wiki": "Arnold_Rüütel",
+			"office": "Q890005",
+			"from": "2001-10-08",
+			"to": "2006-10-09"
+		},
+		{
+			"wd": "Q57289",
+			"name": "Toomas Hendrik Ilves",
+			"wiki": "Toomas_Hendrik_Ilves",
+			"office": "Q890005",
+			"from": "2006-10-09",
+			"to": "2016-10-10"
+		},
+		{
+			"wd": "Q12366816",
+			"name": "Kersti Kaljulaid",
+			"wiki": "Kersti_Kaljulaid",
+			"office": "Q890005",
+			"from": "2016-10-10",
+			"to": "2021-10-11"
+		},
+		{
+			"wd": "Q12358575",
+			"name": "Alar Karis",
+			"wiki": "Alar_Karis",
+			"office": "Q890005",
+			"from": "2021-10-11",
+			"to": "2026-10-12"
+		},
+		{
+			"wd": "Q16407395",
+			"name": "Ülle Madise",
+			"wiki": "Ülle_Madise",
+			"office": "Q890005",
+			"from": "2026-10-12"
+		}
+	]
+}

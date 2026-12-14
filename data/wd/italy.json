@@ -1,0 +1,127 @@
+{
+	"wd": "Q38",
+	"name": "Italy",
+	"wiki": "Italy",
+	"importance": 408,
+	"state": true,
+	"from": "1946-06-18",
+	"point": [
+		12.5,
+		42.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q172579"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q172579"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q332711",
+			"name": "President of Italy",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1245",
+			"name": "Enrico de Nicola",
+			"wiki": "Enrico_De_Nicola",
+			"office": "Q332711",
+			"from": "1948-01-01",
+			"to": "1948-05-12"
+		},
+		{
+			"wd": "Q1242",
+			"name": "Luigi Einaudi",
+			"wiki": "Luigi_Einaudi",
+			"office": "Q332711",
+			"from": "1948-05-12",
+			"to": "1955-05-11"
+		},
+		{
+			"wd": "Q1241",
+			"name": "Giovanni Gronchi",
+			"wiki": "Giovanni_Gronchi",
+			"office": "Q332711",
+			"from": "1955-05-11",
+			"to": "1962-05-11"
+		},
+		{
+			"wd": "Q1240",
+			"name": "Antonio Segni",
+			"wiki": "Antonio_Segni",
+			"office": "Q332711",
+			"from": "1962-05-11",
+			"to": "1964-12-06"
+		},
+		{
+			"wd": "Q1238",
+			"name": "Giuseppe Saragat",
+			"wiki": "Giuseppe_Saragat",
+			"office": "Q332711",
+			"from": "1964-12-29",
+			"to": "1971-12-29"
+		},
+		{
+			"wd": "Q1235",
+			"name": "Giovanni Leone",
+			"wiki": "Giovanni_Leone",
+			"office": "Q332711",
+			"from": "1971-12-29",
+			"to": "1978-06-15"
+		},
+		{
+			"wd": "Q1233",
+			"name": "Sandro Pertini",
+			"wiki": "Sandro_Pertini",
+			"office": "Q332711",
+			"from": "1978-07-09",
+			"to": "1985-06-29"
+		},
+		{
+			"wd": "Q1230",
+			"name": "Francesco Cossiga",
+			"wiki": "Francesco_Cossiga",
+			"office": "Q332711",
+			"from": "1985-07-03",
+			"to": "1992-04-28"
+		},
+		{
+			"wd": "Q1228",
+			"name": "Oscar Luigi Scalfaro",
+			"wiki": "Oscar_Luigi_Scalfaro",
+			"office": "Q332711",
+			"from": "1992-05-28",
+			"to": "1999-05-15"
+		},
+		{
+			"wd": "Q1224",
+			"name": "Carlo Azeglio Ciampi",
+			"wiki": "Carlo_Azeglio_Ciampi",
+			"office": "Q332711",
+			"from": "1999-05-18",
+			"to": "2006-05-15"
+		},
+		{
+			"wd": "Q1220",
+			"name": "Giorgio Napolitano",
+			"wiki": "Giorgio_Napolitano",
+			"office": "Q332711",
+			"from": "2006-05-15",
+			"to": "2015-01-14"
+		},
+		{
+			"wd": "Q3956186",
+			"name": "Sergio Mattarella",
+			"wiki": "Sergio_Mattarella",
+			"office": "Q332711",
+			"from": "2015-02-03"
+		}
+	]
+}

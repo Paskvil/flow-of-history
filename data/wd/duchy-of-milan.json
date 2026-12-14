@@ -1,0 +1,122 @@
+{
+	"wd": "Q153529",
+	"name": "Duchy of Milan",
+	"wiki": "Duchy_of_Milan",
+	"importance": 61,
+	"from": "1395-05-19",
+	"to": "1797-10-17",
+	"point": [
+		9.166669444,
+		45.466669444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3924622"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q746443"
+		},
+		{
+			"type": "follows",
+			"wd": "Q746443"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58796672",
+			"name": "Duke of Milan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q357539",
+			"name": "Gian Galeazzo Visconti",
+			"wiki": "Gian_Galeazzo_Visconti",
+			"office": "Q58796672",
+			"from": "1395",
+			"to": "1402"
+		},
+		{
+			"wd": "Q456902",
+			"name": "Gian Maria Visconti",
+			"wiki": "Gian_Maria_Visconti",
+			"office": "Q58796672",
+			"from": "1402-09-12",
+			"to": "1412-05-25"
+		},
+		{
+			"wd": "Q289285",
+			"name": "Filippo Maria Visconti",
+			"wiki": "Filippo_Maria_Visconti",
+			"office": "Q58796672",
+			"from": "1412-05-25",
+			"to": "1447-08-22"
+		},
+		{
+			"wd": "Q310536",
+			"name": "Francesco I Sforza",
+			"wiki": "Francesco_I_Sforza",
+			"office": "Q58796672",
+			"from": "1450-04-03",
+			"to": "1466-03-17"
+		},
+		{
+			"wd": "Q317894",
+			"name": "Galeazzo Maria Sforza",
+			"wiki": "Galeazzo_Maria_Sforza",
+			"office": "Q58796672",
+			"from": "1466-03-17",
+			"to": "1477-01-04"
+		},
+		{
+			"wd": "Q314514",
+			"name": "Gian Galeazzo Sforza",
+			"wiki": "Gian_Galeazzo_Sforza",
+			"office": "Q58796672",
+			"from": "1476",
+			"to": "1494"
+		},
+		{
+			"wd": "Q236853",
+			"name": "Ludovico Sforza",
+			"wiki": "Ludovico_Sforza",
+			"office": "Q58796672",
+			"from": "1494-10-30",
+			"to": "1500-04-20"
+		},
+		{
+			"wd": "Q378739",
+			"name": "Maximilian Sforza",
+			"wiki": "Maximilian_Sforza",
+			"office": "Q58796672",
+			"from": "1512",
+			"to": "1515"
+		},
+		{
+			"wd": "Q378868",
+			"name": "Francesco II Sforza",
+			"wiki": "Francesco_II_Sforza",
+			"office": "Q58796672",
+			"from": "1521-11-29",
+			"to": "1524-10-13"
+		},
+		{
+			"wd": "Q378868",
+			"name": "Francesco II Sforza",
+			"wiki": "Francesco_II_Sforza",
+			"office": "Q58796672",
+			"from": "1525-03-08",
+			"to": "1535-11-12"
+		},
+		{
+			"wd": "Q978952",
+			"name": "Prospero",
+			"wiki": "Prospero",
+			"office": "Q58796672"
+		}
+	]
+}

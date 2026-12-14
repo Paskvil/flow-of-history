@@ -1,0 +1,19 @@
+{
+	"wd": "Q484195",
+	"name": "Timurid Empire",
+	"wiki": "Timurid_Empire",
+	"importance": 83,
+	"from": "1370",
+	"to": "1507",
+	"point": [
+		62.203,
+		34.341
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q577668"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q3271735",
+	"name": "Kingdom of Arles",
+	"wiki": "Kingdom_of_Arles",
+	"importance": 38,
+	"from": "933",
+	"to": "1378",
+	"point": [
+		4.628611,
+		43.676944
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q642314"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33235"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33242"
+		}
+	]
+}

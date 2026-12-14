@@ -1,0 +1,23 @@
+{
+	"wd": "Q834486",
+	"name": "Federation of South Arabia",
+	"wiki": "Federation_of_South_Arabia",
+	"importance": 36,
+	"from": "1962-04-04",
+	"to": "1967-11-30",
+	"point": [
+		48.076,
+		15.33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4105363"
+		}
+	]
+}

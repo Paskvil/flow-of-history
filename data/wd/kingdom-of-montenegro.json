@@ -1,0 +1,19 @@
+{
+	"wd": "Q386496",
+	"name": "Kingdom of Montenegro",
+	"wiki": "Kingdom_of_Montenegro",
+	"importance": 59,
+	"from": "1910-08-28",
+	"to": "1918-11-26",
+	"point": [
+		19.5333,
+		42.6333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15102440"
+		}
+	]
+}

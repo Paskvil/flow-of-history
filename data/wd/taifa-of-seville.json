@@ -1,0 +1,27 @@
+{
+	"wd": "Q276951",
+	"name": "Taifa of Seville",
+	"wiki": "Taifa_of_Seville",
+	"importance": 24,
+	"from": "1023",
+	"to": "1091",
+	"point": [
+		-5.992388888,
+		37.386111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1183407"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2285679"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2436604"
+		}
+	]
+}

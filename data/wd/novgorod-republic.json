@@ -1,0 +1,156 @@
+{
+	"wd": "Q151536",
+	"name": "Novgorod Republic",
+	"wiki": "Novgorod_Republic",
+	"importance": 66,
+	"from": "1136",
+	"to": "1478",
+	"point": [
+		31.275277777,
+		58.521388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q130499974"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q110950777",
+			"name": "Grand Prince of Novgorod",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q7990",
+			"name": "Rurik",
+			"wiki": "Rurik",
+			"office": "Q110950777",
+			"from": "862",
+			"to": "879"
+		},
+		{
+			"wd": "Q203501",
+			"name": "Igor of Kiev",
+			"wiki": "Igor_of_Kiev",
+			"office": "Q110950777",
+			"from": "879",
+			"to": "945"
+		},
+		{
+			"wd": "Q1058572",
+			"name": "Sviatoslav I of Kiev",
+			"wiki": "Sviatoslav_I",
+			"office": "Q110950777",
+			"from": "945",
+			"to": "969"
+		},
+		{
+			"wd": "Q14974",
+			"name": "Vladimir the Great",
+			"wiki": "Vladimir_the_Great",
+			"office": "Q110950777",
+			"from": "970",
+			"to": "988"
+		},
+		{
+			"wd": "Q1961514",
+			"name": "Vysheslav Vladimirovich",
+			"wiki": "Vysheslav_Vladimirovich",
+			"office": "Q110950777",
+			"from": "988",
+			"to": "1010"
+		},
+		{
+			"wd": "Q188943",
+			"name": "Yaroslav the Wise",
+			"wiki": "Yaroslav_the_Wise",
+			"office": "Q110950777",
+			"from": "1010",
+			"to": "1034"
+		},
+		{
+			"wd": "Q58355",
+			"name": "Vladimir of Novgorod",
+			"wiki": "Vladimir_of_Novgorod",
+			"office": "Q110950777",
+			"from": "1034",
+			"to": "1052"
+		},
+		{
+			"wd": "Q3147366",
+			"name": "Rostislav Yuryevich",
+			"wiki": "Rostislav_Yuryevich",
+			"office": "Q110950777",
+			"from": "1138",
+			"to": "1140"
+		},
+		{
+			"wd": "Q3147366",
+			"name": "Rostislav Yuryevich",
+			"wiki": "Rostislav_Yuryevich",
+			"office": "Q110950777",
+			"from": "1141",
+			"to": "1142"
+		},
+		{
+			"wd": "Q174044",
+			"name": "Alexander Nevsky",
+			"wiki": "Alexander_Nevsky",
+			"office": "Q110950777",
+			"from": "1228",
+			"to": "1229"
+		},
+		{
+			"wd": "Q174044",
+			"name": "Alexander Nevsky",
+			"wiki": "Alexander_Nevsky",
+			"office": "Q110950777",
+			"from": "1236",
+			"to": "1240"
+		},
+		{
+			"wd": "Q174044",
+			"name": "Alexander Nevsky",
+			"wiki": "Alexander_Nevsky",
+			"office": "Q110950777",
+			"from": "1241",
+			"to": "1252"
+		},
+		{
+			"wd": "Q174044",
+			"name": "Alexander Nevsky",
+			"wiki": "Alexander_Nevsky",
+			"office": "Q110950777",
+			"from": "1257",
+			"to": "1259"
+		},
+		{
+			"wd": "Q297295",
+			"name": "Yury of Moscow",
+			"wiki": "Yury_of_Moscow",
+			"office": "Q110950777",
+			"from": "1322",
+			"to": "1325"
+		},
+		{
+			"wd": "Q185316",
+			"name": "Ivan I of Moscow",
+			"wiki": "Ivan_I_of_Moscow",
+			"office": "Q110950777",
+			"from": "1328",
+			"to": "1337"
+		},
+		{
+			"wd": "Q210162",
+			"name": "Ivan II of Moscow",
+			"wiki": "Ivan_II_of_Moscow",
+			"office": "Q110950777",
+			"from": "1355",
+			"to": "1359"
+		}
+	]
+}

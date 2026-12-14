@@ -1,0 +1,23 @@
+{
+	"wd": "Q2456191",
+	"name": "Kingdom of Seisyllwg",
+	"wiki": "Seisyllwg",
+	"importance": 18,
+	"from": "680",
+	"to": "920",
+	"point": [
+		-4.016666666,
+		53.233333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q837136"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2578706"
+		}
+	]
+}

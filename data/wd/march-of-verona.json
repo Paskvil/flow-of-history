@@ -1,0 +1,23 @@
+{
+	"wd": "Q701920",
+	"name": "March of Verona",
+	"wiki": "March_of_Verona",
+	"importance": 21,
+	"from": "952",
+	"to": "1167",
+	"point": [
+		10.993611111,
+		45.438055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q23731257"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1360199"
+		}
+	]
+}

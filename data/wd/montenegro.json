@@ -1,0 +1,189 @@
+{
+	"wd": "Q236",
+	"name": "Montenegro",
+	"wiki": "Montenegro",
+	"importance": 322,
+	"state": true,
+	"from": "2006-06-03",
+	"point": [
+		19.216667,
+		42.766667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1150680"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q37024"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1149153",
+			"name": "President of Montenegro",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q4957423",
+			"name": "Branislav Šoškić",
+			"wiki": "Branislav_Šoškić",
+			"office": "Q1149153",
+			"from": "1985",
+			"to": "1986"
+		},
+		{
+			"wd": "Q715893",
+			"name": "Momir Bulatović",
+			"wiki": "Momir_Bulatović",
+			"office": "Q1149153",
+			"from": "1990-12-23",
+			"to": "1992-04-28"
+		},
+		{
+			"wd": "Q715893",
+			"name": "Momir Bulatović",
+			"wiki": "Momir_Bulatović",
+			"office": "Q1149153",
+			"from": "1992-04-28",
+			"to": "1998-01-15"
+		},
+		{
+			"wd": "Q200305",
+			"name": "Milo Đukanović",
+			"wiki": "Milo_Đukanović",
+			"office": "Q1149153",
+			"from": "1998-01-15",
+			"to": "2002-11-25"
+		},
+		{
+			"wd": "Q57542",
+			"name": "Filip Vujanović",
+			"wiki": "Filip_Vujanović",
+			"office": "Q1149153",
+			"from": "2002-11-25",
+			"to": "2003-05-19"
+		},
+		{
+			"wd": "Q1254583",
+			"name": "Dragan Kujović",
+			"wiki": "Dragan_Kujović",
+			"office": "Q1149153",
+			"from": "2003-05-19",
+			"to": "2003-05-22"
+		},
+		{
+			"wd": "Q16085544",
+			"name": "Rifat Rastoder",
+			"wiki": "Rifat_Rastoder",
+			"office": "Q1149153",
+			"from": "2003-05-19",
+			"to": "2003-05-22"
+		},
+		{
+			"wd": "Q57542",
+			"name": "Filip Vujanović",
+			"wiki": "Filip_Vujanović",
+			"office": "Q1149153",
+			"from": "2003-05-22",
+			"to": "2018-05-20"
+		},
+		{
+			"wd": "Q200305",
+			"name": "Milo Đukanović",
+			"wiki": "Milo_Đukanović",
+			"office": "Q1149153",
+			"from": "2018-05-20",
+			"to": "2023-05-20"
+		},
+		{
+			"wd": "Q104417661",
+			"name": "Jakov Milatović",
+			"wiki": "Jakov_Milatović",
+			"office": "Q1149153",
+			"from": "2023-05-20"
+		},
+		{
+			"wd": "Q3491730",
+			"name": "Božina Ivanović",
+			"wiki": "Božina_Ivanović",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q4985108",
+			"name": "Budislav Šoškić",
+			"wiki": "Budislav_Šoškić",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q1254583",
+			"name": "Dragan Kujović",
+			"wiki": "Dragan_Kujović",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q5448463",
+			"name": "Filip Bajković",
+			"wiki": "Filip_Bajković",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q3539814",
+			"name": "Marko Orlandić",
+			"wiki": "Marko_Orlandić",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q27981192",
+			"name": "Miloš Radulović",
+			"wiki": "Miloš_Radulović_(politician)",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q6871381",
+			"name": "Miodrag Vlahović",
+			"wiki": "Miodrag_Vlahović_(politician,_born_1924)",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q3444531",
+			"name": "Niko Miljanić",
+			"wiki": "Niko_Miljanić",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q16380499",
+			"name": "Nikola Kovačević",
+			"wiki": "Nikola_Kovačević_(politician)",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q3446101",
+			"name": "Radivoje Brajović",
+			"wiki": "Radivoje_Brajović",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q6591444",
+			"name": "Veljko Milatović",
+			"wiki": "Veljko_Milatović",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q641395",
+			"name": "Veselin Đuranović",
+			"wiki": "Veselin_Đuranović",
+			"office": "Q1149153"
+		},
+		{
+			"wd": "Q863032",
+			"name": "Vidoje Žarković",
+			"wiki": "Vidoje_Žarković",
+			"office": "Q1149153"
+		}
+	]
+}

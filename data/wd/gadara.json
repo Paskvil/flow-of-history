@@ -1,0 +1,19 @@
+{
+	"wd": "Q56322109",
+	"name": "Gadara",
+	"wiki": "Gadara",
+	"importance": 17,
+	"from": "-300~c",
+	"to": "749",
+	"point": [
+		35.677841,
+		32.655548
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q131955"
+		}
+	]
+}

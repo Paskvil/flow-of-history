@@ -1,0 +1,19 @@
+{
+	"wd": "Q252323",
+	"name": "Taifa of Dénia",
+	"wiki": "Taifa_of_Dénia",
+	"importance": 23,
+	"from": "1010",
+	"to": "1227",
+	"point": [
+		-0.166666666,
+		38.75
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q33061"
+		}
+	]
+}

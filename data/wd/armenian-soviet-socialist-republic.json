@@ -1,0 +1,27 @@
+{
+	"wd": "Q132856",
+	"name": "Armenian Soviet Socialist Republic",
+	"wiki": "Armenian_Soviet_Socialist_Republic",
+	"importance": 89,
+	"from": "1920-11-29",
+	"to": "1991-12-25",
+	"point": [
+		44.5167,
+		40.1833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q399"
+		},
+		{
+			"type": "follows",
+			"wd": "Q90579326"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q399"
+		}
+	]
+}

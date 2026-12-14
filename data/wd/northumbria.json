@@ -1,0 +1,533 @@
+{
+	"wd": "Q107299",
+	"name": "Kingdom of Northumbria",
+	"wiki": "Northumbria",
+	"importance": 61,
+	"from": "653",
+	"to": "954",
+	"point": [
+		-2.5,
+		55
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1345964"
+		},
+		{
+			"type": "follows",
+			"wd": "Q506008"
+		},
+		{
+			"type": "follows",
+			"wd": "Q623751"
+		},
+		{
+			"type": "follows",
+			"wd": "Q633573"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21162517",
+			"name": "King of Northumbria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q272196",
+			"name": "Æthelfrith of Northumbria",
+			"wiki": "Æthelfrith",
+			"office": "Q21162517",
+			"from": "604",
+			"to": "616"
+		},
+		{
+			"wd": "Q348955",
+			"name": "Edwin of Northumbria",
+			"wiki": "Edwin_of_Northumbria",
+			"office": "Q21162517",
+			"from": "616",
+			"to": "633-10-15"
+		},
+		{
+			"wd": "Q336016",
+			"name": "Oswald of Northumbria",
+			"wiki": "Oswald_of_Northumbria",
+			"office": "Q21162517",
+			"from": "634",
+			"to": "642-08-08"
+		},
+		{
+			"wd": "Q468847",
+			"name": "Oswiu",
+			"wiki": "Oswiu",
+			"office": "Q21162517",
+			"from": "655",
+			"to": "670"
+		},
+		{
+			"wd": "Q737618",
+			"name": "Aldfrith",
+			"wiki": "Aldfrith_of_Northumbria",
+			"office": "Q21162517",
+			"from": "665",
+			"to": "670"
+		},
+		{
+			"wd": "Q453676",
+			"name": "Ecgfrith of Northumbria",
+			"wiki": "Ecgfrith_of_Northumbria",
+			"office": "Q21162517",
+			"from": "670-02-18",
+			"to": "685"
+		},
+		{
+			"wd": "Q737618",
+			"name": "Aldfrith",
+			"wiki": "Aldfrith_of_Northumbria",
+			"office": "Q21162517",
+			"from": "685",
+			"to": "704"
+		},
+		{
+			"wd": "Q880205",
+			"name": "Eadwulf I",
+			"wiki": "Eadwulf_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "704-12",
+			"to": "705-03-05"
+		},
+		{
+			"wd": "Q494741",
+			"name": "Osred I",
+			"wiki": "Osred_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "705",
+			"to": "716"
+		},
+		{
+			"wd": "Q889974",
+			"name": "Coenred",
+			"wiki": "Coenred_of_Northumbria",
+			"office": "Q21162517",
+			"from": "716",
+			"to": "718"
+		},
+		{
+			"wd": "Q880242",
+			"name": "Osric",
+			"wiki": "Osric_of_Northumbria",
+			"office": "Q21162517",
+			"from": "718",
+			"to": "729-05-13"
+		},
+		{
+			"wd": "Q729480",
+			"name": "Ceolwulf of Northumbria",
+			"wiki": "Ceolwulf_of_Northumbria",
+			"office": "Q21162517",
+			"from": "729",
+			"to": "737"
+		},
+		{
+			"wd": "Q880235",
+			"name": "Eadberht",
+			"wiki": "Eadberht_of_Northumbria",
+			"office": "Q21162517",
+			"from": "737",
+			"to": "758"
+		},
+		{
+			"wd": "Q667227",
+			"name": "Oswulf",
+			"wiki": "Oswulf_of_Northumbria",
+			"office": "Q21162517",
+			"from": "758",
+			"to": "759-07"
+		},
+		{
+			"wd": "Q272276",
+			"name": "Æthelwald Moll",
+			"wiki": "Æthelwald_Moll_of_Northumbria",
+			"office": "Q21162517",
+			"from": "759-05-12",
+			"to": "765-11-03"
+		},
+		{
+			"wd": "Q879978",
+			"name": "Alhred",
+			"wiki": "Alhred_of_Northumbria",
+			"office": "Q21162517",
+			"from": "765",
+			"to": "774"
+		},
+		{
+			"wd": "Q272227",
+			"name": "Æthelred I",
+			"wiki": "Æthelred_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "774",
+			"to": "779"
+		},
+		{
+			"wd": "Q271379",
+			"name": "Ælfwald I",
+			"wiki": "Ælfwald_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "779",
+			"to": "788"
+		},
+		{
+			"wd": "Q132175",
+			"name": "Osred II",
+			"wiki": "Osred_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "788",
+			"to": "790"
+		},
+		{
+			"wd": "Q132175",
+			"name": "Osred II",
+			"wiki": "Osred_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "789",
+			"to": "790"
+		},
+		{
+			"wd": "Q272227",
+			"name": "Æthelred I",
+			"wiki": "Æthelred_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "790",
+			"to": "796"
+		},
+		{
+			"wd": "Q272227",
+			"name": "Æthelred I",
+			"wiki": "Æthelred_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "788~d",
+			"to": "796-04-22"
+		},
+		{
+			"wd": "Q532979",
+			"name": "Osbald",
+			"wiki": "Osbald_of_Northumbria",
+			"office": "Q21162517",
+			"from": "796-04-22",
+			"to": "796-05-18"
+		},
+		{
+			"wd": "Q879957",
+			"name": "Eardwulf",
+			"wiki": "Eardwulf_of_Northumbria",
+			"office": "Q21162517",
+			"from": "796-05-18",
+			"to": "806"
+		},
+		{
+			"wd": "Q271383",
+			"name": "Ælfwald II of Northumbria",
+			"wiki": "Ælfwald_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "806?",
+			"to": "808?"
+		},
+		{
+			"wd": "Q271383",
+			"name": "Ælfwald II of Northumbria",
+			"wiki": "Ælfwald_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "806?",
+			"to": "808?"
+		},
+		{
+			"wd": "Q368895",
+			"name": "Eanred",
+			"wiki": "Eanred_of_Northumbria",
+			"office": "Q21162517",
+			"from": "808?",
+			"to": "840~d?"
+		},
+		{
+			"wd": "Q879957",
+			"name": "Eardwulf",
+			"wiki": "Eardwulf_of_Northumbria",
+			"office": "Q21162517",
+			"from": "808?",
+			"to": "811~d?"
+		},
+		{
+			"wd": "Q368895",
+			"name": "Eanred",
+			"wiki": "Eanred_of_Northumbria",
+			"office": "Q21162517",
+			"from": "810~d?",
+			"to": "844?"
+		},
+		{
+			"wd": "Q271383",
+			"name": "Ælfwald II of Northumbria",
+			"wiki": "Ælfwald_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "844?",
+			"to": "848~d?"
+		},
+		{
+			"wd": "Q271383",
+			"name": "Ælfwald II of Northumbria",
+			"wiki": "Ælfwald_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "844?",
+			"to": "853?"
+		},
+		{
+			"wd": "Q284909",
+			"name": "Rædwulf",
+			"wiki": "Rædwulf_of_Northumbria",
+			"office": "Q21162517",
+			"from": "844?",
+			"to": "844?"
+		},
+		{
+			"wd": "Q271383",
+			"name": "Ælfwald II of Northumbria",
+			"wiki": "Ælfwald_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "840~d?",
+			"to": "844?"
+		},
+		{
+			"wd": "Q880635",
+			"name": "Osberht",
+			"wiki": "Osberht_of_Northumbria",
+			"office": "Q21162517",
+			"from": "840~d?",
+			"to": "860~d?"
+		},
+		{
+			"wd": "Q272238",
+			"name": "Æthelred II",
+			"wiki": "Æthelred_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "854",
+			"to": "858"
+		},
+		{
+			"wd": "Q880635",
+			"name": "Osberht",
+			"wiki": "Osberht_of_Northumbria",
+			"office": "Q21162517",
+			"from": "850~d?",
+			"to": "860~d?"
+		},
+		{
+			"wd": "Q272238",
+			"name": "Æthelred II",
+			"wiki": "Æthelred_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "858",
+			"to": "862"
+		},
+		{
+			"wd": "Q271398",
+			"name": "Ælla",
+			"wiki": "Ælla_of_Northumbria",
+			"office": "Q21162517",
+			"from": "860~d",
+			"to": "867"
+		},
+		{
+			"wd": "Q353849",
+			"name": "Ecgberht I of Northumbria",
+			"wiki": "Ecgberht_I_of_Northumbria",
+			"office": "Q21162517",
+			"from": "867",
+			"to": "872"
+		},
+		{
+			"wd": "Q353837",
+			"name": "Ricsige of Northumbria",
+			"wiki": "Ricsige_of_Northumbria",
+			"office": "Q21162517",
+			"from": "872",
+			"to": "876"
+		},
+		{
+			"wd": "Q354134",
+			"name": "Ecgberht II of Northumbria",
+			"wiki": "Ecgberht_II_of_Northumbria",
+			"office": "Q21162517",
+			"from": "876",
+			"to": "878"
+		},
+		{
+			"wd": "Q1809664",
+			"name": "Guthred",
+			"wiki": "Guthred",
+			"office": "Q21162517",
+			"from": "883",
+			"to": "895"
+		},
+		{
+			"wd": "Q3046328",
+			"name": "Eadwulf I of Bamburgh",
+			"wiki": "Eadwulf_I_of_Bamburgh",
+			"office": "Q21162517",
+			"from": "890",
+			"to": "913"
+		},
+		{
+			"wd": "Q20128083",
+			"name": "Siefredus of Northumbria",
+			"wiki": "Siefredus_of_Northumbria",
+			"office": "Q21162517",
+			"from": "895",
+			"to": "900"
+		},
+		{
+			"wd": "Q2518450",
+			"name": "Æthelwold of Wessex",
+			"wiki": "Æthelwold_ætheling",
+			"office": "Q21162517",
+			"from": "900",
+			"to": "902"
+		},
+		{
+			"wd": "Q19870616",
+			"name": "Airdeconut",
+			"wiki": "Airdeconut",
+			"office": "Q21162517",
+			"from": "900",
+			"to": "902"
+		},
+		{
+			"wd": "Q3198086",
+			"name": "Cnut of Northumbria",
+			"wiki": "Cnut_of_Northumbria",
+			"office": "Q21162517",
+			"from": "900",
+			"to": "905"
+		},
+		{
+			"wd": "Q3055660",
+			"name": "Eowils and Halfdan",
+			"wiki": "Eowils_and_Halfdan",
+			"office": "Q21162517",
+			"from": "902",
+			"to": "910"
+		},
+		{
+			"wd": "Q213791",
+			"name": "Eric Bloodaxe",
+			"wiki": "Eric_Bloodaxe",
+			"office": "Q21162517",
+			"from": "947",
+			"to": "954"
+		},
+		{
+			"wd": "Q213791",
+			"name": "Eric Bloodaxe",
+			"wiki": "Eric_Bloodaxe",
+			"office": "Q21162517",
+			"from": "947",
+			"to": "949"
+		},
+		{
+			"wd": "Q213791",
+			"name": "Eric Bloodaxe",
+			"wiki": "Eric_Bloodaxe",
+			"office": "Q21162517",
+			"from": "952",
+			"to": "954"
+		},
+		{
+			"wd": "Q213791",
+			"name": "Eric Bloodaxe",
+			"wiki": "Eric_Bloodaxe",
+			"office": "Q21162517",
+			"from": "952",
+			"to": "949"
+		},
+		{
+			"wd": "Q380758",
+			"name": "Ælfflæd of Mercia",
+			"wiki": "Ælfflæd_of_Mercia",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q818586",
+			"name": "Beornhæth",
+			"wiki": "Beornhæth",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q3046324",
+			"name": "Eadwulf Cudel",
+			"wiki": "Eadwulf_Cudel",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q3046318",
+			"name": "Eadwulf III of Bamburgh",
+			"wiki": "Eadwulf_IV_of_Bamburgh",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q582430",
+			"name": "Ealdred of Bamburgh",
+			"wiki": "Ealdred_II_of_Bamburgh",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q931900",
+			"name": "Ealdred of Northumbria",
+			"wiki": "Ealdred_I_of_Bamburgh",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q16559527",
+			"name": "Eirík de Jórvik",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q3111482",
+			"name": "Gofraid ua Ímair",
+			"wiki": "Gofraid_ua_Ímair",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q259114",
+			"name": "Olaf Cuaran",
+			"wiki": "Amlaíb_Cuarán",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q934558",
+			"name": "Olaf III Guthfrithson",
+			"wiki": "Olaf_Guthfrithson",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q3357482",
+			"name": "Osulf I of Bamburgh",
+			"wiki": "Oswulf_I_of_Bamburgh",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q2416063",
+			"name": "Ragnall ua Ímair",
+			"wiki": "Ragnall_ua_Ímair",
+			"office": "Q21162517"
+		},
+		{
+			"wd": "Q3106272",
+			"name": "Sitric Cáech",
+			"wiki": "Sitric_Cáech",
+			"office": "Q21162517"
+		}
+	]
+}

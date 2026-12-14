@@ -1,0 +1,19 @@
+{
+	"wd": "Q326304",
+	"name": "Moab",
+	"wiki": "Moab",
+	"importance": 59,
+	"from": "-1300~c",
+	"to": "-399",
+	"point": [
+		35.776666666,
+		31.501666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q163329"
+		}
+	]
+}

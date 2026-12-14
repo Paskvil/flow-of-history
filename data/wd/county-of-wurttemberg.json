@@ -1,0 +1,19 @@
+{
+	"wd": "Q2991474",
+	"name": "County of Württemberg",
+	"wiki": "County_of_Württemberg",
+	"importance": 20,
+	"from": "1083",
+	"to": "1495",
+	"point": [
+		9.183333333,
+		48.783333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2227570"
+		}
+	]
+}

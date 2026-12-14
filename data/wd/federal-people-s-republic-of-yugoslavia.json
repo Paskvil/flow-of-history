@@ -1,0 +1,27 @@
+{
+	"wd": "Q1290149",
+	"name": "Federal People's Republic of Yugoslavia",
+	"wiki": "Federal_People's_Republic_of_Yugoslavia",
+	"importance": 10,
+	"from": "1945-11-29",
+	"to": "1963-04-07",
+	"point": [
+		20.83333333,
+		45.38333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q83286"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13567232"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q637238",
+	"name": "Electorate of Baden",
+	"wiki": "Electorate_of_Baden",
+	"importance": 25,
+	"from": "1803-04-27",
+	"to": "1806-07-12",
+	"point": [
+		8.4,
+		49.016666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q186320"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q20011161"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q1268859",
+	"name": "Eion",
+	"wiki": "Eion",
+	"importance": 14,
+	"point": [
+		23.890611,
+		40.78875
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16332708"
+		}
+	]
+}

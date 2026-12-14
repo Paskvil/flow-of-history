@@ -1,0 +1,67 @@
+{
+	"wd": "Q42834",
+	"name": "Western Roman Empire",
+	"wiki": "Western_Roman_Empire",
+	"importance": 98,
+	"from": "395-01-18",
+	"to": "476",
+	"point": [
+		12.482777777,
+		41.893055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q10416611"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1048918"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1247508"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q13590051"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q146246"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2208978"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q25080783"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3307686"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3755547"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q641203"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q977566"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2277"
+		}
+	]
+}

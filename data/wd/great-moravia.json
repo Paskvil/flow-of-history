@@ -1,0 +1,60 @@
+{
+	"wd": "Q193152",
+	"name": "Great Moravia",
+	"wiki": "Great_Moravia",
+	"importance": 60,
+	"from": "833",
+	"to": "907",
+	"point": [
+		18.152819609,
+		49.603402691
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12771954"
+		},
+		{
+			"type": "follows",
+			"wd": "Q149427"
+		},
+		{
+			"type": "follows",
+			"wd": "Q837326"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q9381558",
+			"name": "Duke of Moravia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q433975",
+			"name": "Mojmir I",
+			"wiki": "Mojmir_I_of_Moravia",
+			"office": "Q9381558"
+		},
+		{
+			"wd": "Q551716",
+			"name": "Mojmir II",
+			"wiki": "Mojmir_II_of_Moravia",
+			"office": "Q9381558"
+		},
+		{
+			"wd": "Q347148",
+			"name": "Rastislav",
+			"wiki": "Rastislav_of_Moravia",
+			"office": "Q9381558"
+		},
+		{
+			"wd": "Q437589",
+			"name": "Svatopluk I",
+			"wiki": "Svatopluk_I_of_Moravia",
+			"office": "Q9381558"
+		}
+	]
+}

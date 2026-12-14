@@ -1,0 +1,27 @@
+{
+	"wd": "Q686312",
+	"name": "Duchy of Amalfi",
+	"wiki": "Duchy_of_Amalfi",
+	"importance": 36,
+	"from": "839-09-09",
+	"to": "1137",
+	"point": [
+		14.6,
+		40.633333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q188586"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1051600"
+		}
+	]
+}

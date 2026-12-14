@@ -1,0 +1,586 @@
+{
+	"wd": "Q160440",
+	"name": "Crimean Khanate",
+	"wiki": "Crimean_Khanate",
+	"importance": 87,
+	"from": "1441",
+	"to": "1783-04-19",
+	"point": [
+		33.8525,
+		44.755
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q110811870",
+			"name": "Khan of Crimea",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q379718",
+			"name": "Hacı I Giray",
+			"wiki": "Haji_I_Giray",
+			"office": "Q110811870",
+			"from": "1441",
+			"to": "1456"
+		},
+		{
+			"wd": "Q379718",
+			"name": "Hacı I Giray",
+			"wiki": "Haji_I_Giray",
+			"office": "Q110811870",
+			"from": "1456",
+			"to": "1466"
+		},
+		{
+			"wd": "Q2353455",
+			"name": "Hayder of Crimea",
+			"wiki": "Hayder_of_Crimea",
+			"office": "Q110811870",
+			"from": "1456",
+			"to": "1456"
+		},
+		{
+			"wd": "Q2750629",
+			"name": "Nur Devlet",
+			"wiki": "Nur_Devlet",
+			"office": "Q110811870",
+			"from": "1466",
+			"to": "1467"
+		},
+		{
+			"wd": "Q379724",
+			"name": "Meñli I Giray",
+			"wiki": "Meñli_I_Giray",
+			"office": "Q110811870",
+			"from": "1467",
+			"to": "1467"
+		},
+		{
+			"wd": "Q2750629",
+			"name": "Nur Devlet",
+			"wiki": "Nur_Devlet",
+			"office": "Q110811870",
+			"from": "1467",
+			"to": "1469"
+		},
+		{
+			"wd": "Q379724",
+			"name": "Meñli I Giray",
+			"wiki": "Meñli_I_Giray",
+			"office": "Q110811870",
+			"from": "1469",
+			"to": "1475"
+		},
+		{
+			"wd": "Q2750629",
+			"name": "Nur Devlet",
+			"wiki": "Nur_Devlet",
+			"office": "Q110811870",
+			"from": "1475",
+			"to": "1476"
+		},
+		{
+			"wd": "Q379724",
+			"name": "Meñli I Giray",
+			"wiki": "Meñli_I_Giray",
+			"office": "Q110811870",
+			"from": "1478",
+			"to": "1515"
+		},
+		{
+			"wd": "Q551841",
+			"name": "Mehmed I Giray",
+			"wiki": "Mehmed_I_Giray",
+			"office": "Q110811870",
+			"from": "1515",
+			"to": "1523"
+		},
+		{
+			"wd": "Q2992090",
+			"name": "Ğazı I Giray",
+			"wiki": "Ğazı_I_Giray",
+			"office": "Q110811870",
+			"from": "1523",
+			"to": "1524"
+		},
+		{
+			"wd": "Q2628212",
+			"name": "Saadet I Giray",
+			"wiki": "Saadet_I_Giray",
+			"office": "Q110811870",
+			"from": "1524",
+			"to": "1532"
+		},
+		{
+			"wd": "Q2623643",
+			"name": "İslâm I Giray",
+			"wiki": "İslâm_I_Giray",
+			"office": "Q110811870",
+			"from": "1532",
+			"to": "1532"
+		},
+		{
+			"wd": "Q559150",
+			"name": "Sahib I Giray",
+			"wiki": "Sahib_I_Giray",
+			"office": "Q110811870",
+			"from": "1532",
+			"to": "1551"
+		},
+		{
+			"wd": "Q735719",
+			"name": "Devlet I Giray",
+			"wiki": "Devlet_I_Giray",
+			"office": "Q110811870",
+			"from": "1551",
+			"to": "1577"
+		},
+		{
+			"wd": "Q2996427",
+			"name": "Mehmed II Giray",
+			"wiki": "Mehmed_II_Giray",
+			"office": "Q110811870",
+			"from": "1577",
+			"to": "1584"
+		},
+		{
+			"wd": "Q2623661",
+			"name": "İslâm II Giray",
+			"wiki": "İslâm_II_Giray",
+			"office": "Q110811870",
+			"from": "1584",
+			"to": "1588"
+		},
+		{
+			"wd": "Q2386294",
+			"name": "Saadet II Giray",
+			"wiki": "Saadet_II_Giray",
+			"office": "Q110811870",
+			"from": "1584",
+			"to": "1584"
+		},
+		{
+			"wd": "Q2416256",
+			"name": "Ğazı II Giray",
+			"wiki": "Ğazı_II_Giray",
+			"office": "Q110811870",
+			"from": "1588",
+			"to": "1596"
+		},
+		{
+			"wd": "Q2634791",
+			"name": "Fetih I Giray",
+			"wiki": "Fetih_I_Giray",
+			"office": "Q110811870",
+			"from": "1596",
+			"to": "1596"
+		},
+		{
+			"wd": "Q2416256",
+			"name": "Ğazı II Giray",
+			"wiki": "Ğazı_II_Giray",
+			"office": "Q110811870",
+			"from": "1596",
+			"to": "1607"
+		},
+		{
+			"wd": "Q2989557",
+			"name": "Toqtamış Giray",
+			"wiki": "Toqtamış_Giray",
+			"office": "Q110811870",
+			"from": "1607",
+			"to": "1608"
+		},
+		{
+			"wd": "Q933977",
+			"name": "Selâmet I Giray",
+			"wiki": "Selâmet_I_Giray",
+			"office": "Q110811870",
+			"from": "1608",
+			"to": "1610"
+		},
+		{
+			"wd": "Q2989526",
+			"name": "Canibek Giray",
+			"wiki": "Canibek_Giray",
+			"office": "Q110811870",
+			"from": "1610",
+			"to": "1623"
+		},
+		{
+			"wd": "Q2989523",
+			"name": "Mehmed III Giray",
+			"wiki": "Mehmed_III_Giray",
+			"office": "Q110811870",
+			"from": "1610",
+			"to": "1610"
+		},
+		{
+			"wd": "Q2989523",
+			"name": "Mehmed III Giray",
+			"wiki": "Mehmed_III_Giray",
+			"office": "Q110811870",
+			"from": "1623",
+			"to": "1627"
+		},
+		{
+			"wd": "Q12171354",
+			"name": "Shahin Giray",
+			"wiki": "Şahin_Giray_(prince)",
+			"office": "Q110811870",
+			"from": "1623",
+			"to": "1627"
+		},
+		{
+			"wd": "Q2989526",
+			"name": "Canibek Giray",
+			"wiki": "Canibek_Giray",
+			"office": "Q110811870",
+			"from": "1627",
+			"to": "1635"
+		},
+		{
+			"wd": "Q2345032",
+			"name": "İnayet Giray",
+			"wiki": "İnayet_Giray",
+			"office": "Q110811870",
+			"from": "1635",
+			"to": "1637"
+		},
+		{
+			"wd": "Q2616480",
+			"name": "Bahadır I Giray",
+			"wiki": "Bahadır_I_Giray",
+			"office": "Q110811870",
+			"from": "1637",
+			"to": "1641"
+		},
+		{
+			"wd": "Q2469212",
+			"name": "Mehmed IV Giray",
+			"wiki": "Mehmed_IV_Giray",
+			"office": "Q110811870",
+			"from": "1641",
+			"to": "1644"
+		},
+		{
+			"wd": "Q344132",
+			"name": "İslâm III Giray",
+			"wiki": "İslâm_III_Giray",
+			"office": "Q110811870",
+			"from": "1644",
+			"to": "1654"
+		},
+		{
+			"wd": "Q2469212",
+			"name": "Mehmed IV Giray",
+			"wiki": "Mehmed_IV_Giray",
+			"office": "Q110811870",
+			"from": "1654",
+			"to": "1666"
+		},
+		{
+			"wd": "Q2469274",
+			"name": "Adil Giray",
+			"wiki": "Adil_Giray",
+			"office": "Q110811870",
+			"from": "1666",
+			"to": "1671"
+		},
+		{
+			"wd": "Q735711",
+			"name": "Selim I Giray",
+			"wiki": "Selim_I_Giray",
+			"office": "Q110811870",
+			"from": "1671",
+			"to": "1677"
+		},
+		{
+			"wd": "Q2977282",
+			"name": "Murad Giray",
+			"wiki": "Murad_Giray",
+			"office": "Q110811870",
+			"from": "1677",
+			"to": "1683"
+		},
+		{
+			"wd": "Q686381",
+			"name": "Haci II Giray",
+			"wiki": "Haci_II_Giray",
+			"office": "Q110811870",
+			"from": "1683",
+			"to": "1684"
+		},
+		{
+			"wd": "Q735711",
+			"name": "Selim I Giray",
+			"wiki": "Selim_I_Giray",
+			"office": "Q110811870",
+			"from": "1684",
+			"to": "1691"
+		},
+		{
+			"wd": "Q2616069",
+			"name": "Saadet III Giray",
+			"wiki": "Saadet_III_Giray",
+			"office": "Q110811870",
+			"from": "1691",
+			"to": "1691"
+		},
+		{
+			"wd": "Q2618361",
+			"name": "Safa Giray de Crimea",
+			"wiki": "Safa_Giray_of_Crimea",
+			"office": "Q110811870",
+			"from": "1691",
+			"to": "1692"
+		},
+		{
+			"wd": "Q735711",
+			"name": "Selim I Giray",
+			"wiki": "Selim_I_Giray",
+			"office": "Q110811870",
+			"from": "1692",
+			"to": "1699"
+		},
+		{
+			"wd": "Q1206956",
+			"name": "Devlet II Giray",
+			"wiki": "Devlet_II_Giray",
+			"office": "Q110811870",
+			"from": "1699",
+			"to": "1702"
+		},
+		{
+			"wd": "Q735711",
+			"name": "Selim I Giray",
+			"wiki": "Selim_I_Giray",
+			"office": "Q110811870",
+			"from": "1702",
+			"to": "1704"
+		},
+		{
+			"wd": "Q2345695",
+			"name": "Ğazı III Giray",
+			"wiki": "Ğazı_III_Giray",
+			"office": "Q110811870",
+			"from": "1704",
+			"to": "1707"
+		},
+		{
+			"wd": "Q2716322",
+			"name": "Qaplan I Giray",
+			"wiki": "Qaplan_I_Giray",
+			"office": "Q110811870",
+			"from": "1707",
+			"to": "1708"
+		},
+		{
+			"wd": "Q1206956",
+			"name": "Devlet II Giray",
+			"wiki": "Devlet_II_Giray",
+			"office": "Q110811870",
+			"from": "1708",
+			"to": "1713"
+		},
+		{
+			"wd": "Q2716322",
+			"name": "Qaplan I Giray",
+			"wiki": "Qaplan_I_Giray",
+			"office": "Q110811870",
+			"from": "1713",
+			"to": "1716"
+		},
+		{
+			"wd": "Q2345724",
+			"name": "Devlet III Giray",
+			"wiki": "Devlet_III_Giray",
+			"office": "Q110811870",
+			"from": "1717",
+			"to": "1717"
+		},
+		{
+			"wd": "Q2618355",
+			"name": "Saadet IV Giray",
+			"wiki": "Saadet_IV_Giray",
+			"office": "Q110811870",
+			"from": "1717",
+			"to": "1724"
+		},
+		{
+			"wd": "Q2575130",
+			"name": "Meñli II Giray",
+			"wiki": "Meñli_II_Giray",
+			"office": "Q110811870",
+			"from": "1724",
+			"to": "1730"
+		},
+		{
+			"wd": "Q2716322",
+			"name": "Qaplan I Giray",
+			"wiki": "Qaplan_I_Giray",
+			"office": "Q110811870",
+			"from": "1730",
+			"to": "1736"
+		},
+		{
+			"wd": "Q2618369",
+			"name": "Fetih II Giray",
+			"wiki": "Fetih_II_Giray",
+			"office": "Q110811870",
+			"from": "1736",
+			"to": "1737"
+		},
+		{
+			"wd": "Q2575130",
+			"name": "Meñli II Giray",
+			"wiki": "Meñli_II_Giray",
+			"office": "Q110811870",
+			"from": "1737",
+			"to": "1739"
+		},
+		{
+			"wd": "Q2345050",
+			"name": "Selâmet II Giray",
+			"wiki": "Selâmet_II_Giray",
+			"office": "Q110811870",
+			"from": "1740",
+			"to": "1743"
+		},
+		{
+			"wd": "Q3510671",
+			"name": "Selim II Giray",
+			"wiki": "Selim_II_Giray",
+			"office": "Q110811870",
+			"from": "1743",
+			"to": "1748"
+		},
+		{
+			"wd": "Q2618347",
+			"name": "Arslan Giray",
+			"wiki": "Arslan_Giray",
+			"office": "Q110811870",
+			"from": "1748",
+			"to": "1755"
+		},
+		{
+			"wd": "Q609219",
+			"name": "Halim Giray",
+			"wiki": "Halim_Giray",
+			"office": "Q110811870",
+			"from": "1755",
+			"to": "1758"
+		},
+		{
+			"wd": "Q2626542",
+			"name": "Qırım Giray",
+			"wiki": "Qırım_Giray",
+			"office": "Q110811870",
+			"from": "1758",
+			"to": "1764"
+		},
+		{
+			"wd": "Q2618378",
+			"name": "Selim III Giray",
+			"wiki": "Selim_III_Giray",
+			"office": "Q110811870",
+			"from": "1764",
+			"to": "1767"
+		},
+		{
+			"wd": "Q2618347",
+			"name": "Arslan Giray",
+			"wiki": "Arslan_Giray",
+			"office": "Q110811870",
+			"from": "1767",
+			"to": "1767"
+		},
+		{
+			"wd": "Q2345655",
+			"name": "Maqsud Giray",
+			"office": "Q110811870",
+			"from": "1767",
+			"to": "1768"
+		},
+		{
+			"wd": "Q2626542",
+			"name": "Qırım Giray",
+			"wiki": "Qırım_Giray",
+			"office": "Q110811870",
+			"from": "1768",
+			"to": "1769"
+		},
+		{
+			"wd": "Q2989541",
+			"name": "Devlet IV Giray",
+			"office": "Q110811870",
+			"from": "1769",
+			"to": "1770"
+		},
+		{
+			"wd": "Q610759",
+			"name": "Qaplan II Giray",
+			"wiki": "Qaplan_II_Giray",
+			"office": "Q110811870",
+			"from": "1770",
+			"to": "1770"
+		},
+		{
+			"wd": "Q2618378",
+			"name": "Selim III Giray",
+			"wiki": "Selim_III_Giray",
+			"office": "Q110811870",
+			"from": "1770",
+			"to": "1771"
+		},
+		{
+			"wd": "Q2345655",
+			"name": "Maqsud Giray",
+			"office": "Q110811870",
+			"from": "1771",
+			"to": "1773"
+		},
+		{
+			"wd": "Q2345709",
+			"name": "Sahib II Giray",
+			"wiki": "Sahib_II_Giray",
+			"office": "Q110811870",
+			"from": "1771",
+			"to": "1775"
+		},
+		{
+			"wd": "Q2989541",
+			"name": "Devlet IV Giray",
+			"office": "Q110811870",
+			"from": "1775",
+			"to": "1777"
+		},
+		{
+			"wd": "Q2947626",
+			"name": "Şahin Giray",
+			"wiki": "Şahin_Giray",
+			"office": "Q110811870",
+			"from": "1777",
+			"to": "1782"
+		},
+		{
+			"wd": "Q2037436",
+			"name": "Bahadır II Giray",
+			"wiki": "Bahadır_II_Giray",
+			"office": "Q110811870",
+			"from": "1782",
+			"to": "1782"
+		},
+		{
+			"wd": "Q2947626",
+			"name": "Şahin Giray",
+			"wiki": "Şahin_Giray",
+			"office": "Q110811870",
+			"from": "1782-11",
+			"to": "1783-04-25"
+		}
+	]
+}

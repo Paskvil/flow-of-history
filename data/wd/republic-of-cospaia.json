@@ -1,0 +1,27 @@
+{
+	"wd": "Q2393278",
+	"name": "Republic of Cospaia",
+	"wiki": "Republic_of_Cospaia",
+	"importance": 21,
+	"from": "1441-02",
+	"to": "1826-06-26",
+	"point": [
+		12.170833333,
+		43.559444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q170174"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q154849"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q170174"
+		}
+	]
+}

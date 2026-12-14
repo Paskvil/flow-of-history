@@ -1,0 +1,27 @@
+{
+	"wd": "Q641138",
+	"name": "Duchy of Cleves",
+	"wiki": "Duchy_of_Cleves",
+	"importance": 33,
+	"from": "1092",
+	"to": "1795",
+	"point": [
+		6.13333333,
+		51.78333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2175080"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q153402"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q249428"
+		}
+	]
+}

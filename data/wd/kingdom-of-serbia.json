@@ -1,0 +1,30 @@
+{
+	"wd": "Q241748",
+	"name": "Kingdom of Serbia",
+	"wiki": "Kingdom_of_Serbia",
+	"importance": 63,
+	"from": "1882",
+	"to": "1918-12-01",
+	"point": [
+		20.4625,
+		44.810833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15102440"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q684030"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

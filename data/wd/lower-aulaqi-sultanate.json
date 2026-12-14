@@ -1,0 +1,22 @@
+{
+	"wd": "Q2121845",
+	"name": "Lower Aulaqi Sultanate",
+	"wiki": "Lower_Aulaqi_Sultanate",
+	"importance": 11,
+	"to": "1967",
+	"point": [
+		46.42,
+		13.31
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

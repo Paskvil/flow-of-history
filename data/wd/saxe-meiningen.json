@@ -1,0 +1,13 @@
+{
+	"wd": "Q157710",
+	"name": "Duchy of Saxe-Meiningen",
+	"wiki": "Saxe-Meiningen",
+	"importance": 35,
+	"from": "1675",
+	"to": "1918",
+	"point": [
+		10.416666666,
+		50.55
+	],
+	"pointFrom": "capital"
+}

@@ -1,0 +1,72 @@
+{
+	"wd": "Q1232887",
+	"name": "County of Savoy",
+	"wiki": "County_of_Savoy",
+	"importance": 27,
+	"from": "1003",
+	"to": "1416",
+	"point": [
+		5.920833333,
+		45.566388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q426025"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q426488"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21329101",
+			"name": "Count of Savoy",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q980949",
+			"name": "Sybille of Bâgé",
+			"wiki": "Sybille_of_Bâgé",
+			"office": "Q21329101",
+			"from": "1285",
+			"to": "1294"
+		},
+		{
+			"wd": "Q4013809",
+			"name": "Yolande Palaeologina of Montferrat",
+			"wiki": "Yolande_Palaeologina_of_Montferrat",
+			"office": "Q21329101",
+			"from": "1330-05-09",
+			"to": "1343-01-01"
+		},
+		{
+			"wd": "Q275998",
+			"name": "Adelaide of Susa",
+			"wiki": "Adelaide_of_Susa",
+			"office": "Q21329101"
+		},
+		{
+			"wd": "Q2827037",
+			"name": "Agnes of Aquitaine, Countess of Savoy",
+			"wiki": "Agnes_of_Aquitaine,_Countess_of_Savoy",
+			"office": "Q21329101"
+		},
+		{
+			"wd": "Q451998",
+			"name": "Amadeus VII, Count of Savoy",
+			"wiki": "Amadeus_VII_of_Savoy",
+			"office": "Q21329101"
+		},
+		{
+			"wd": "Q739378",
+			"name": "Edward, Count of Savoy",
+			"wiki": "Edward_of_Savoy",
+			"office": "Q21329101"
+		}
+	]
+}

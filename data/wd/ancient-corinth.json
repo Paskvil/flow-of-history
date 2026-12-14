@@ -1,0 +1,155 @@
+{
+	"wd": "Q1363688",
+	"name": "Ancient Corinth",
+	"wiki": "Ancient_Corinth",
+	"importance": 42,
+	"from": "-899",
+	"to": "-145",
+	"point": [
+		22.878741,
+		37.905785
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q56295637"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q106841551"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q27925170",
+			"name": "king of Corinth",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q392395",
+			"name": "Agelas",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q392397",
+			"name": "Agelas",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q392414",
+			"name": "Agemon",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q603937",
+			"name": "Aletes",
+			"wiki": "Aletes_(Heraclid)",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1605643",
+			"name": "Alexander",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1471633",
+			"name": "Aloeus",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q666947",
+			"name": "Aristomedes",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q787455",
+			"name": "Automenes",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q804274",
+			"name": "Bacchis",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q31256",
+			"name": "Corinthos",
+			"wiki": "Corinthus",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q786573",
+			"name": "Creon",
+			"wiki": "Creon_(king_of_Corinth)",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1158737",
+			"name": "Damophon",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1245012",
+			"name": "Doridas",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1347568",
+			"name": "Epopeus",
+			"wiki": "Epopeus_of_Sicyon",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1372230",
+			"name": "Eudaemus",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1232714",
+			"name": "Glaucus",
+			"wiki": "Glaucus_(son_of_Sisyphus)",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q1676086",
+			"name": "Ixion",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q2031315",
+			"name": "Ornytion",
+			"wiki": "Ornytion",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q2113027",
+			"name": "Propodas",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q2114493",
+			"name": "Prymnis",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q102561",
+			"name": "Sisyphus",
+			"wiki": "Sisyphus",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q603537",
+			"name": "Telestes",
+			"office": "Q27925170"
+		},
+		{
+			"wd": "Q2421647",
+			"name": "Thoas",
+			"wiki": "Thoas_(king_of_Corinth)",
+			"office": "Q27925170"
+		}
+	]
+}

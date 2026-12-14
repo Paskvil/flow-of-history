@@ -1,0 +1,27 @@
+{
+	"wd": "Q527527",
+	"name": "Prince-Bishopric of Lübeck",
+	"wiki": "Prince-Bishopric_of_Lübeck",
+	"importance": 17,
+	"from": "1160",
+	"to": "1803",
+	"point": [
+		10.618055555,
+		54.137777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1311767"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q697084"
+		},
+		{
+			"type": "follows",
+			"wd": "Q164092"
+		}
+	]
+}

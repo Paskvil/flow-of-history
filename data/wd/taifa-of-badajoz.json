@@ -1,0 +1,19 @@
+{
+	"wd": "Q276841",
+	"name": "Taifa of Badajoz",
+	"wiki": "Taifa_of_Badajoz",
+	"importance": 20,
+	"from": "1009",
+	"to": "1151",
+	"point": [
+		-6.97167,
+		38.8772
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2436604"
+		}
+	]
+}

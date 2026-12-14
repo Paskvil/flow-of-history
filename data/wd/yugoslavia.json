@@ -1,0 +1,23 @@
+{
+	"wd": "Q36704",
+	"name": "Yugoslavia",
+	"wiki": "Yugoslavia",
+	"importance": 183,
+	"from": "1918-12-01",
+	"to": "1992-04-27",
+	"point": [
+		20.4275,
+		44.82
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q10860602"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q838261"
+		}
+	]
+}

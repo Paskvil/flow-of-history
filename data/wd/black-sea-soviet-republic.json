@@ -1,0 +1,23 @@
+{
+	"wd": "Q1949159",
+	"name": "Black Sea Soviet Republic",
+	"wiki": "Black_Sea_Soviet_Republic",
+	"importance": 21,
+	"from": "1918-03-13",
+	"to": "1918-05-30",
+	"point": [
+		37.766667,
+		44.716667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1761355"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q127887"
+		}
+	]
+}

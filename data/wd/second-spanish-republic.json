@@ -1,0 +1,52 @@
+{
+	"wd": "Q178038",
+	"name": "Second Spanish Republic",
+	"wiki": "Second_Spanish_Republic",
+	"importance": 74,
+	"from": "1931-04-14",
+	"to": "1939-04-01",
+	"point": [
+		-3.5,
+		40.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q13474305"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1044536"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1626826"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q33753220",
+			"name": "president of the Second Republic of Spain",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q313785",
+			"name": "Niceto Alcalá-Zamora",
+			"wiki": "Niceto_Alcalá-Zamora",
+			"office": "Q33753220",
+			"from": "1931-12-10",
+			"to": "1936-04-07"
+		},
+		{
+			"wd": "Q203708",
+			"name": "Manuel Azaña",
+			"wiki": "Manuel_Azaña",
+			"office": "Q33753220",
+			"from": "1936-05-10",
+			"to": "1939-03-03"
+		}
+	]
+}

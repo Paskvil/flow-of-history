@@ -1,0 +1,23 @@
+{
+	"wd": "Q751372",
+	"name": "Maflahi",
+	"wiki": "Maflahi",
+	"importance": 12,
+	"from": "1850",
+	"to": "1967",
+	"point": [
+		44.7167,
+		13.6833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

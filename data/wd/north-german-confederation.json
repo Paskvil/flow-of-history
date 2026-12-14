@@ -1,0 +1,30 @@
+{
+	"wd": "Q150981",
+	"name": "North German Confederation",
+	"wiki": "North_German_Confederation",
+	"importance": 62,
+	"from": "1867-07-01",
+	"to": "1870-12-31",
+	"point": [
+		13.4,
+		52.516666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1206012"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1006529",
+			"name": "Bundespräsidium",
+			"via": "P1906"
+		}
+	]
+}

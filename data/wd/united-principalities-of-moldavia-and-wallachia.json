@@ -1,0 +1,76 @@
+{
+	"wd": "Q958291",
+	"name": "United Principalities of Moldavia and Wallachia",
+	"wiki": "United_Principalities_of_Moldavia_and_Wallachia",
+	"importance": 41,
+	"from": "1859-01-24",
+	"to": "1881-03-14",
+	"point": [
+		27.588888888,
+		47.162222222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1190582"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q10957559"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2673270"
+		},
+		{
+			"type": "follows",
+			"wd": "Q389004"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q10957559"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q389004"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q116730140",
+			"name": "head of state of Romania",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1947-12-30",
+			"to": "1948-04-13"
+		},
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1958-01-07",
+			"to": "1958-01-11"
+		}
+	]
+}

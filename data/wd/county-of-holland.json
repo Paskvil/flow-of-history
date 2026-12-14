@@ -1,0 +1,19 @@
+{
+	"wd": "Q762943",
+	"name": "County of Holland",
+	"wiki": "County_of_Holland",
+	"importance": 39,
+	"from": "880",
+	"to": "1795",
+	"point": [
+		4.536777777,
+		52.16325
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1883050"
+		}
+	]
+}

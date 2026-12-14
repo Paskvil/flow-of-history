@@ -1,0 +1,23 @@
+{
+	"wd": "Q695322",
+	"name": "Landgraviate of Hesse",
+	"wiki": "Landgraviate_of_Hesse",
+	"importance": 29,
+	"from": "1264",
+	"to": "1567",
+	"point": [
+		9.497778,
+		51.319722
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q168651"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q451519"
+		}
+	]
+}

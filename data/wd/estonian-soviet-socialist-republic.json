@@ -1,0 +1,82 @@
+{
+	"wd": "Q130280",
+	"name": "Estonian Soviet Socialist Republic",
+	"wiki": "Estonian_Soviet_Socialist_Republic",
+	"importance": 80,
+	"from": "1940-07-21",
+	"to": "1991-08-20",
+	"point": [
+		24.7375,
+		59.435833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16631950"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2174038"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q191"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q109937335",
+			"name": "Q109937335",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q16408321",
+			"name": "Arnold Koop",
+			"wiki": "Arnold_Koop",
+			"office": "Q109937335",
+			"from": "1967-04-20",
+			"to": "1968-12-18"
+		},
+		{
+			"wd": "Q12365334",
+			"name": "Johannes Lott",
+			"wiki": "Johannes_Lott",
+			"office": "Q109937335",
+			"from": "1975-07-04",
+			"to": "1978-12-13"
+		},
+		{
+			"wd": "Q12365863",
+			"name": "Jüri Suurhans",
+			"office": "Q109937335",
+			"from": "1978-12-13",
+			"to": "1982-07-05"
+		},
+		{
+			"wd": "Q16407101",
+			"name": "Valde Roosmaa",
+			"office": "Q109937335",
+			"from": "1985-03-27",
+			"to": "1989-05-18"
+		},
+		{
+			"wd": "Q12362138",
+			"name": "Enn-Arno Sillari",
+			"wiki": "Enn-Arno_Sillari",
+			"office": "Q109937335",
+			"from": "1989-05-18",
+			"to": "1990-03-28"
+		},
+		{
+			"wd": "Q194000",
+			"name": "Arnold Rüütel",
+			"wiki": "Arnold_Rüütel",
+			"office": "Q109937335",
+			"from": "1990-03-29",
+			"to": "1992-10-06"
+		}
+	]
+}

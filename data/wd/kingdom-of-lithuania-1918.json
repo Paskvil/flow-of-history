@@ -1,0 +1,19 @@
+{
+	"wd": "Q612359",
+	"name": "Kingdom of Lithuania",
+	"wiki": "Kingdom_of_Lithuania_(1918)",
+	"importance": 35,
+	"from": "1918-02-16",
+	"to": "1918-11-02",
+	"point": [
+		25.31666667,
+		54.68333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q8272919"
+		}
+	]
+}

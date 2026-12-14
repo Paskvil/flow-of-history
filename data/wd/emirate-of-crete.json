@@ -1,0 +1,23 @@
+{
+	"wd": "Q603771",
+	"name": "Emirate of Crete",
+	"wiki": "Emirate_of_Crete",
+	"importance": 35,
+	"from": "820~d",
+	"to": "961",
+	"point": [
+		24.893333,
+		35.309722
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q5004694"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5004694"
+		}
+	]
+}

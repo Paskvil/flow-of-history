@@ -1,0 +1,46 @@
+{
+	"wd": "Q186320",
+	"name": "Grand Duchy of Baden",
+	"wiki": "Grand_Duchy_of_Baden",
+	"importance": 49,
+	"from": "1806-07-12",
+	"to": "1918",
+	"point": [
+		8.4,
+		49.01666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q690821"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2674433"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q58856346"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q637238"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q124153862",
+			"name": "Grand Duke of Baden",
+			"via": "P1001"
+		}
+	]
+}

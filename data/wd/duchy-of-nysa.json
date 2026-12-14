@@ -1,0 +1,47 @@
+{
+	"wd": "Q570702",
+	"name": "Duchy of Nysa",
+	"wiki": "Duchy_of_Nysa",
+	"importance": 14,
+	"from": "1290",
+	"to": "1850",
+	"point": [
+		17.333333333,
+		50.466666666
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q106878163",
+			"name": "Duke of Nysa",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q320582",
+			"name": "Wenceslaus II, Duke of Legnica",
+			"wiki": "Wenceslaus_II_of_Legnica",
+			"office": "Q106878163",
+			"from": "1342-02-05",
+			"to": "1376-04-13"
+		},
+		{
+			"wd": "Q320760",
+			"name": "Conrad IV, duke of Oels",
+			"wiki": "Konrad_IV_the_Elder",
+			"office": "Q106878163"
+		},
+		{
+			"wd": "Q1679470",
+			"name": "Jacob von Salza",
+			"office": "Q106878163"
+		},
+		{
+			"wd": "Q71578",
+			"name": "Johannes Noviforensis",
+			"wiki": "John_of_Neumarkt",
+			"office": "Q106878163"
+		}
+	]
+}

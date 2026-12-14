@@ -1,0 +1,30 @@
+{
+	"wd": "Q334731",
+	"name": "Croatian Republic of Herzeg-Bosnia",
+	"wiki": "Croatian_Republic_of_Herzeg-Bosnia",
+	"importance": 47,
+	"from": "1992-09-14",
+	"to": "1994-03-18",
+	"point": [
+		17.8,
+		43.333333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q142437990",
+			"name": "President of the Croatian Republic of Herzeg-Bosnia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3437194",
+			"name": "Krešimir Zubak",
+			"wiki": "Krešimir_Zubak",
+			"office": "Q142437990",
+			"from": "1994-02-08",
+			"to": "1996-08-14"
+		}
+	]
+}

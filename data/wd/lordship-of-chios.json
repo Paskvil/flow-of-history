@@ -1,0 +1,23 @@
+{
+	"wd": "Q6680233",
+	"name": "Lordship of Chios",
+	"wiki": "Lordship_of_Chios",
+	"importance": 13,
+	"from": "1304",
+	"to": "1329",
+	"point": [
+		26.016666666,
+		38.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12544"
+		}
+	]
+}

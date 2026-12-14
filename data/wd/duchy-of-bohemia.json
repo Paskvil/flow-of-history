@@ -1,0 +1,19 @@
+{
+	"wd": "Q2162698",
+	"name": "Duchy of Bohemia",
+	"wiki": "Duchy_of_Bohemia",
+	"importance": 34,
+	"from": "870",
+	"to": "1198",
+	"point": [
+		14.421388888,
+		50.0875
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q42585"
+		}
+	]
+}

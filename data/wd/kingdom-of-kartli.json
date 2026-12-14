@@ -1,0 +1,23 @@
+{
+	"wd": "Q195972",
+	"name": "Kingdom of Kartli",
+	"wiki": "Kingdom_of_Kartli",
+	"importance": 31,
+	"from": "1466",
+	"to": "1762",
+	"point": [
+		44.7925,
+		41.7225
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q154667"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q282475"
+		}
+	]
+}

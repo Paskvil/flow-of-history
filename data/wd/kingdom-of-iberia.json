@@ -1,0 +1,19 @@
+{
+	"wd": "Q19083",
+	"name": "Kingdom of Iberia",
+	"wiki": "Kingdom_of_Iberia",
+	"importance": 64,
+	"from": "-298",
+	"to": "580",
+	"point": [
+		43.24,
+		41.44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q24089696"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q729481",
+	"name": "Transpadane Republic",
+	"wiki": "Transpadane_Republic",
+	"importance": 35,
+	"from": "1796",
+	"to": "1797-07-09",
+	"point": [
+		9.17,
+		45.467
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q213353"
+		},
+		{
+			"type": "follows",
+			"wd": "Q153529"
+		}
+	]
+}

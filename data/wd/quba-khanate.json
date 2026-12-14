@@ -1,0 +1,19 @@
+{
+	"wd": "Q1740542",
+	"name": "Quba Khanate",
+	"wiki": "Quba_Khanate",
+	"importance": 19,
+	"from": "1680",
+	"to": "1810",
+	"point": [
+		48.677222222,
+		41.633888888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1251091"
+		}
+	]
+}

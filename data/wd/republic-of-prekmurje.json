@@ -1,0 +1,19 @@
+{
+	"wd": "Q913828",
+	"name": "Republic of Prekmurje",
+	"wiki": "Republic_of_Prekmurje",
+	"importance": 23,
+	"from": "1919-05-29",
+	"to": "1919-06-06",
+	"point": [
+		16.161944444,
+		46.658611111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15102440"
+		}
+	]
+}

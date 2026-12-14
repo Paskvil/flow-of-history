@@ -1,0 +1,30 @@
+{
+	"wd": "Q1164500",
+	"name": "Kingdom of Murcia",
+	"wiki": "Kingdom_of_Murcia",
+	"importance": 15,
+	"from": "1258",
+	"to": "1833",
+	"point": [
+		-1.329344444,
+		38.188275
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3330258"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104178238"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111670904",
+			"name": "King of Murcia",
+			"via": "P1001"
+		}
+	]
+}

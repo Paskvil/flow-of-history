@@ -1,0 +1,152 @@
+{
+	"wd": "Q186096",
+	"name": "Tsardom of Russia",
+	"wiki": "Tsardom_of_Russia",
+	"importance": 80,
+	"from": "1547",
+	"to": "1721-11-02",
+	"point": [
+		37.6175,
+		55.750555555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "follows",
+			"wd": "Q170770"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151536"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q163268"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16656928"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q170770"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q210163"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q12370489",
+			"name": "Tsar of All Russia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q7996",
+			"name": "Ivan the Terrible",
+			"wiki": "Ivan_the_Terrible",
+			"office": "Q12370489",
+			"from": "1547-01-26",
+			"to": "1584"
+		},
+		{
+			"wd": "Q186321",
+			"name": "Feodor I of Russia",
+			"wiki": "Feodor_I_of_Russia",
+			"office": "Q12370489",
+			"from": "1584-03-18",
+			"to": "1598-01-07"
+		},
+		{
+			"wd": "Q441555",
+			"name": "Irina Godunova",
+			"wiki": "Irina_Godunova",
+			"office": "Q12370489",
+			"from": "1598-01-16",
+			"to": "1598-02-21"
+		},
+		{
+			"wd": "Q170172",
+			"name": "Boris Godunov",
+			"wiki": "Boris_Godunov",
+			"office": "Q12370489",
+			"from": "1598-02-17",
+			"to": "1605-04-13"
+		},
+		{
+			"wd": "Q206459",
+			"name": "Feodor II of Russia",
+			"wiki": "Feodor_II_of_Russia",
+			"office": "Q12370489",
+			"from": "1605-04-13",
+			"to": "1605-06-01"
+		},
+		{
+			"wd": "Q209535",
+			"name": "False Dmitriy I",
+			"wiki": "False_Dmitry_I",
+			"office": "Q12370489",
+			"from": "1605-06-01",
+			"to": "1606-05-17"
+		},
+		{
+			"wd": "Q193232",
+			"name": "Vasili IV of Russia",
+			"wiki": "Vasili_IV_of_Russia",
+			"office": "Q12370489",
+			"from": "1606",
+			"to": "1610"
+		},
+		{
+			"wd": "Q54054",
+			"name": "Władysław IV Vasa",
+			"wiki": "Władysław_IV_Vasa",
+			"office": "Q12370489",
+			"from": "1610",
+			"to": "1613"
+		},
+		{
+			"wd": "Q181915",
+			"name": "Michael I of Russia",
+			"wiki": "Michael_of_Russia",
+			"office": "Q12370489",
+			"from": "1613-03-27",
+			"to": "1645"
+		},
+		{
+			"wd": "Q184868",
+			"name": "Feodor III of Russia",
+			"wiki": "Feodor_III_of_Russia",
+			"office": "Q12370489",
+			"from": "1676",
+			"to": "1682"
+		},
+		{
+			"wd": "Q8479",
+			"name": "Peter the Great",
+			"wiki": "Peter_the_Great",
+			"office": "Q12370489",
+			"from": "1682-05-07",
+			"to": "1721-11-02"
+		},
+		{
+			"wd": "Q183698",
+			"name": "Ivan V of Russia",
+			"wiki": "Ivan_V_of_Russia",
+			"office": "Q12370489",
+			"from": "1682",
+			"to": "1696"
+		}
+	]
+}

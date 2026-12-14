@@ -1,0 +1,23 @@
+{
+	"wd": "Q7242857",
+	"name": "Pridnestrovian Moldavian Soviet Socialist Republic",
+	"wiki": "Pridnestrovian_Moldavian_Soviet_Socialist_Republic",
+	"importance": 11,
+	"from": "1990-09-02",
+	"to": "1991-11-05",
+	"point": [
+		29.63333333,
+		46.85
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q907112"
+		},
+		{
+			"type": "follows",
+			"wd": "Q170895"
+		}
+	]
+}

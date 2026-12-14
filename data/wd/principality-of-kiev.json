@@ -1,0 +1,377 @@
+{
+	"wd": "Q1483430",
+	"name": "Principality of Kyiv",
+	"wiki": "Principality_of_Kiev",
+	"importance": 31,
+	"from": "500~c",
+	"to": "1471",
+	"point": [
+		30.523611111,
+		50.45
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q26943762",
+			"name": "Grand Prince of Kiev",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q6131983",
+			"name": "Oleg the Wise",
+			"wiki": "Oleg_the_Wise",
+			"office": "Q26943762",
+			"from": "882",
+			"to": "912"
+		},
+		{
+			"wd": "Q203501",
+			"name": "Igor of Kiev",
+			"wiki": "Igor_of_Kiev",
+			"office": "Q26943762",
+			"from": "912",
+			"to": "945"
+		},
+		{
+			"wd": "Q1058572",
+			"name": "Sviatoslav I of Kiev",
+			"wiki": "Sviatoslav_I",
+			"office": "Q26943762",
+			"from": "945",
+			"to": "972"
+		},
+		{
+			"wd": "Q311291",
+			"name": "Yaropolk I of Kyiv",
+			"wiki": "Yaropolk_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "972",
+			"to": "978"
+		},
+		{
+			"wd": "Q14974",
+			"name": "Vladimir the Great",
+			"wiki": "Vladimir_the_Great",
+			"office": "Q26943762",
+			"from": "980-06-16",
+			"to": "1015-07-21"
+		},
+		{
+			"wd": "Q311575",
+			"name": "Sviatopolk I of Kiev",
+			"wiki": "Sviatopolk_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1015",
+			"to": "1016"
+		},
+		{
+			"wd": "Q188943",
+			"name": "Yaroslav the Wise",
+			"wiki": "Yaroslav_the_Wise",
+			"office": "Q26943762",
+			"from": "1016",
+			"to": "1018"
+		},
+		{
+			"wd": "Q311575",
+			"name": "Sviatopolk I of Kiev",
+			"wiki": "Sviatopolk_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1018",
+			"to": "1019"
+		},
+		{
+			"wd": "Q188943",
+			"name": "Yaroslav the Wise",
+			"wiki": "Yaroslav_the_Wise",
+			"office": "Q26943762",
+			"from": "1019",
+			"to": "1054-02-26"
+		},
+		{
+			"wd": "Q332516",
+			"name": "Iziaslav I of Kiev",
+			"wiki": "Iziaslav_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1054-02-26",
+			"to": "1068"
+		},
+		{
+			"wd": "Q332516",
+			"name": "Iziaslav I of Kiev",
+			"wiki": "Iziaslav_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1069",
+			"to": "1073"
+		},
+		{
+			"wd": "Q318434",
+			"name": "Vsevolod I of Kiev",
+			"wiki": "Vsevolod_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1076",
+			"to": "1077"
+		},
+		{
+			"wd": "Q332516",
+			"name": "Iziaslav I of Kiev",
+			"wiki": "Iziaslav_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1077",
+			"to": "1078-10-09"
+		},
+		{
+			"wd": "Q318434",
+			"name": "Vsevolod I of Kiev",
+			"wiki": "Vsevolod_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1078",
+			"to": "1093"
+		},
+		{
+			"wd": "Q143099",
+			"name": "Sviatopolk II of Kiev",
+			"wiki": "Sviatopolk_II_of_Kiev",
+			"office": "Q26943762",
+			"from": "1093",
+			"to": "1113"
+		},
+		{
+			"wd": "Q41514",
+			"name": "Mstislav I of Kiev",
+			"wiki": "Mstislav_I_of_Kiev",
+			"office": "Q26943762",
+			"from": "1125",
+			"to": "1132"
+		},
+		{
+			"wd": "Q469742",
+			"name": "Yaropolk II of Kiev",
+			"wiki": "Yaropolk_II_of_Kiev",
+			"office": "Q26943762",
+			"from": "1132",
+			"to": "1139"
+		},
+		{
+			"wd": "Q2090592",
+			"name": "Igor II of Kiev",
+			"wiki": "Igor_II_of_Kiev",
+			"office": "Q26943762",
+			"from": "1146",
+			"to": "1146"
+		},
+		{
+			"wd": "Q496569",
+			"name": "Vladimir III Mstislavich",
+			"wiki": "Vladimir_III_of_Kiev",
+			"office": "Q26943762",
+			"from": "1171",
+			"to": "1171-06-06"
+		},
+		{
+			"wd": "Q348689",
+			"name": "Vsevolod III the Big Nest",
+			"wiki": "Vsevolod_the_Big_Nest",
+			"office": "Q26943762",
+			"from": "1173-02",
+			"to": "1173-03-31"
+		},
+		{
+			"wd": "Q497100",
+			"name": "Sviatoslav III of Kiev",
+			"wiki": "Sviatoslav_III_of_Kiev",
+			"office": "Q26943762",
+			"from": "1173",
+			"to": "1173"
+		},
+		{
+			"wd": "Q497100",
+			"name": "Sviatoslav III of Kiev",
+			"wiki": "Sviatoslav_III_of_Kiev",
+			"office": "Q26943762",
+			"from": "1176",
+			"to": "1181"
+		},
+		{
+			"wd": "Q497100",
+			"name": "Sviatoslav III of Kiev",
+			"wiki": "Sviatoslav_III_of_Kiev",
+			"office": "Q26943762",
+			"from": "1181",
+			"to": "1194"
+		},
+		{
+			"wd": "Q174044",
+			"name": "Alexander Nevsky",
+			"wiki": "Alexander_Nevsky",
+			"office": "Q26943762",
+			"from": "1249",
+			"to": "1263"
+		},
+		{
+			"wd": "Q19118215",
+			"name": "Askold",
+			"wiki": "Askold",
+			"office": "Q26943762",
+			"to": "882"
+		},
+		{
+			"wd": "Q58607",
+			"name": "Daniel of Galicia",
+			"wiki": "Daniel_of_Galicia",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q1958512",
+			"name": "Dir",
+			"wiki": "Prince_Dir",
+			"office": "Q26943762",
+			"to": "882"
+		},
+		{
+			"wd": "Q3271351",
+			"name": "Fiodor of Kyiv",
+			"wiki": "Fyodor_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q496578",
+			"name": "Gleb of Kiev",
+			"wiki": "Gleb_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q428154",
+			"name": "Ingvar of Kiev",
+			"wiki": "Ingvar_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q269085",
+			"name": "Iziaslav II of Kiev",
+			"wiki": "Iziaslav_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q498198",
+			"name": "Iziaslav III of Kiev",
+			"wiki": "Iziaslav_III_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q496285",
+			"name": "Iziaslav IV Vladimirovich",
+			"wiki": "Iziaslav_IV_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497573",
+			"name": "Mstislav II of Kiev",
+			"wiki": "Mstislav_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497107",
+			"name": "Mstislav III of Kyiv",
+			"wiki": "Mstislav_III_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497962",
+			"name": "Mychailo of Chernigiv",
+			"wiki": "Michael_of_Chernigov",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q4439382",
+			"name": "Q4439382",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q496545",
+			"name": "Roman I of Kiev",
+			"wiki": "Roman_I_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497904",
+			"name": "Rostislav I of Kiev",
+			"wiki": "Rostislav_I_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q496295",
+			"name": "Rostislav II of Kyiv",
+			"wiki": "Rostislav_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q717911",
+			"name": "Rurik Rostislavich",
+			"wiki": "Rurik_Rostislavich",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q469731",
+			"name": "Sviatoslav II of Kiev",
+			"wiki": "Sviatoslav_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q2621845",
+			"name": "Viacheslav I of Kiev",
+			"wiki": "Viacheslav_I_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q60928",
+			"name": "Vladimir II Monomakh",
+			"wiki": "Vladimir_II_Monomakh",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q496721",
+			"name": "Vladimir IV Rurikovich",
+			"wiki": "Vladimir_IV_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497915",
+			"name": "Vseslav of Polotsk",
+			"wiki": "Vseslav_of_Polotsk",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q368805",
+			"name": "Vsevolod II of Kiev",
+			"wiki": "Vsevolod_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q585131",
+			"name": "Vsevolod IV of Kyiv",
+			"wiki": "Vsevolod_IV_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q497246",
+			"name": "Yaroslav II of Kiev",
+			"wiki": "Yaroslav_II_of_Kiev",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q359396",
+			"name": "Yaroslav II of Vladimir",
+			"wiki": "Yaroslav_II_of_Vladimir",
+			"office": "Q26943762"
+		},
+		{
+			"wd": "Q275106",
+			"name": "Yuri Dolgorukiy",
+			"wiki": "Yuri_Dolgorukiy",
+			"office": "Q26943762"
+		}
+	]
+}

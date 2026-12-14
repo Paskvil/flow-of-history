@@ -1,0 +1,955 @@
+{
+	"wd": "Q39",
+	"name": "Switzerland",
+	"wiki": "Switzerland",
+	"importance": 386,
+	"state": true,
+	"from": "1848-09-12",
+	"point": [
+		8.231973,
+		46.798562
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q11811941",
+			"name": "Member of the Swiss Federal Council",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q380083",
+			"name": "Jonas Furrer",
+			"wiki": "Jonas_Furrer",
+			"office": "Q11811941",
+			"from": "1848",
+			"to": "1861"
+		},
+		{
+			"wd": "Q55035119",
+			"name": "Friedrich Frey-Herosé",
+			"wiki": "Friedrich_Frey-Herosé",
+			"office": "Q11811941",
+			"from": "1848-11-16",
+			"to": "1866-12-31"
+		},
+		{
+			"wd": "Q117017",
+			"name": "Josef Munzinger",
+			"wiki": "Josef_Munzinger",
+			"office": "Q11811941",
+			"from": "1848-11-16",
+			"to": "1855-02-06"
+		},
+		{
+			"wd": "Q559604",
+			"name": "Stefano Franscini",
+			"wiki": "Stefano_Franscini",
+			"office": "Q11811941",
+			"from": "1848-11-16",
+			"to": "1857-07-19"
+		},
+		{
+			"wd": "Q558011",
+			"name": "Ulrich Ochsenbein",
+			"wiki": "Ulrich_Ochsenbein",
+			"office": "Q11811941",
+			"from": "1848-11-16",
+			"to": "1854-12-31"
+		},
+		{
+			"wd": "Q558064",
+			"name": "Wilhelm Matthias Naeff",
+			"wiki": "Wilhelm_Matthias_Naeff",
+			"office": "Q11811941",
+			"from": "1848-11-16",
+			"to": "1875-12-31"
+		},
+		{
+			"wd": "Q662344",
+			"name": "Jakob Stämpfli",
+			"wiki": "Jakob_Stämpfli",
+			"office": "Q11811941",
+			"from": "1854-12-06",
+			"to": "1863-12-31"
+		},
+		{
+			"wd": "Q116978",
+			"name": "Constant Fornerod",
+			"wiki": "Constant_Fornerod",
+			"office": "Q11811941",
+			"from": "1855-07-12",
+			"to": "1867-12-31"
+		},
+		{
+			"wd": "Q662013",
+			"name": "Josef Martin Knüsel",
+			"wiki": "Josef_Martin_Knüsel",
+			"office": "Q11811941",
+			"from": "1855-07-14",
+			"to": "1875-12-31"
+		},
+		{
+			"wd": "Q116973",
+			"name": "Jakob Dubs",
+			"wiki": "Jakob_Dubs",
+			"office": "Q11811941",
+			"from": "1861-07-30",
+			"to": "1872-05-28"
+		},
+		{
+			"wd": "Q116957",
+			"name": "Emil Welti",
+			"wiki": "Emil_Welti",
+			"office": "Q11811941",
+			"from": "1867",
+			"to": "1891"
+		},
+		{
+			"wd": "Q641957",
+			"name": "Paul Cérésole",
+			"wiki": "Paul_Cérésole",
+			"office": "Q11811941",
+			"from": "1870-02-02",
+			"to": "1875-12-31"
+		},
+		{
+			"wd": "Q545370",
+			"name": "Johann Jakob Scherer",
+			"wiki": "Johann_Jakob_Scherer",
+			"office": "Q11811941",
+			"from": "1872-07-13",
+			"to": "1878-12-23"
+		},
+		{
+			"wd": "Q729017",
+			"name": "Joachim Heer",
+			"wiki": "Joachim_Heer",
+			"office": "Q11811941",
+			"from": "1875",
+			"to": "1878"
+		},
+		{
+			"wd": "Q662039",
+			"name": "Louis Ruchonnet",
+			"wiki": "Louis_Ruchonnet",
+			"office": "Q11811941",
+			"from": "1875-12-10",
+			"to": "1893-09-14"
+		},
+		{
+			"wd": "Q662005",
+			"name": "Bernhard Hammer",
+			"wiki": "Bernhard_Hammer",
+			"office": "Q11811941",
+			"from": "1876-01-01",
+			"to": "1890-12-31"
+		},
+		{
+			"wd": "Q662331",
+			"name": "Simeon Bavier",
+			"wiki": "Simeon_Bavier",
+			"office": "Q11811941",
+			"from": "1878-12-10",
+			"to": "1883-01-05"
+		},
+		{
+			"wd": "Q661989",
+			"name": "Wilhelm Hertenstein",
+			"wiki": "Wilhelm_Hertenstein",
+			"office": "Q11811941",
+			"from": "1879-03-21",
+			"to": "1888-11-27"
+		},
+		{
+			"wd": "Q693588",
+			"name": "Walter Hauser",
+			"wiki": "Walter_Hauser",
+			"office": "Q11811941",
+			"from": "1888",
+			"to": "1902"
+		},
+		{
+			"wd": "Q118257",
+			"name": "Emil Frey",
+			"wiki": "Emil_Frey",
+			"office": "Q11811941",
+			"from": "1891-01-01",
+			"to": "1897-03-31"
+		},
+		{
+			"wd": "Q377118",
+			"name": "Adrien Lachenal",
+			"wiki": "Adrien_Lachenal",
+			"office": "Q11811941",
+			"from": "1892",
+			"to": "1899"
+		},
+		{
+			"wd": "Q115616",
+			"name": "Eduard Müller",
+			"wiki": "Eduard_Müller_(Swiss_politician)",
+			"office": "Q11811941",
+			"from": "1895-08-16",
+			"to": "1919-11-09"
+		},
+		{
+			"wd": "Q124106",
+			"name": "Marc-Emile Ruchet",
+			"wiki": "Marc-Émile_Ruchet",
+			"office": "Q11811941",
+			"from": "1899-12-14",
+			"to": "1912-07-09"
+		},
+		{
+			"wd": "Q869680",
+			"name": "Josef Anton Schobinger",
+			"wiki": "Josef_Anton_Schobinger",
+			"office": "Q11811941",
+			"from": "1908",
+			"to": "1911"
+		},
+		{
+			"wd": "Q118243",
+			"name": "Edmund Schulthess",
+			"wiki": "Edmund_Schulthess",
+			"office": "Q11811941",
+			"from": "1912-07-18",
+			"to": "1935-04-15"
+		},
+		{
+			"wd": "Q664398",
+			"name": "Felix Calonder",
+			"wiki": "Felix_Calonder",
+			"office": "Q11811941",
+			"from": "1913",
+			"to": "1920"
+		},
+		{
+			"wd": "Q115592",
+			"name": "Gustave Ador",
+			"wiki": "Gustave_Ador",
+			"office": "Q11811941",
+			"from": "1917-06-26",
+			"to": "1919-12-31"
+		},
+		{
+			"wd": "Q118239",
+			"name": "Ernest Chuard",
+			"wiki": "Ernest_Chuard",
+			"office": "Q11811941",
+			"from": "1919-12-11",
+			"to": "1928-12-31"
+		},
+		{
+			"wd": "Q118187",
+			"name": "Karl Scheurer",
+			"wiki": "Karl_Scheurer",
+			"office": "Q11811941",
+			"from": "1920-01-01",
+			"to": "1929-11-14"
+		},
+		{
+			"wd": "Q118222",
+			"name": "Heinrich Häberlin",
+			"wiki": "Heinrich_Häberlin",
+			"office": "Q11811941",
+			"from": "1920-02-12",
+			"to": "1934-04-30"
+		},
+		{
+			"wd": "Q115803",
+			"name": "Marcel Pilet-Golaz",
+			"wiki": "Marcel_Pilet-Golaz",
+			"office": "Q11811941",
+			"from": "1928-12-13",
+			"to": "1944-12-31"
+		},
+		{
+			"wd": "Q115808",
+			"name": "Rudolf Minger",
+			"wiki": "Rudolf_Minger",
+			"office": "Q11811941",
+			"from": "1929-12-12",
+			"to": "1940-12-31"
+		},
+		{
+			"wd": "Q115584",
+			"name": "Albert Meyer",
+			"wiki": "Albert_Meyer_(politician)",
+			"office": "Q11811941",
+			"from": "1930-01-01",
+			"to": "1938-12-31"
+		},
+		{
+			"wd": "Q118266",
+			"name": "Johannes Baumann",
+			"wiki": "Johannes_Baumann",
+			"office": "Q11811941",
+			"from": "1934",
+			"to": "1940"
+		},
+		{
+			"wd": "Q532343",
+			"name": "Philipp Etter",
+			"wiki": "Philipp_Etter",
+			"office": "Q11811941",
+			"from": "1934",
+			"to": "1959"
+		},
+		{
+			"wd": "Q205316",
+			"name": "Walther Stampfli",
+			"wiki": "Walther_Stampfli",
+			"office": "Q11811941",
+			"from": "1940-08-01",
+			"to": "1947-12-31"
+		},
+		{
+			"wd": "Q115579",
+			"name": "Karl Kobelt",
+			"wiki": "Karl_Kobelt",
+			"office": "Q11811941",
+			"from": "1940-12-10",
+			"to": "1954-12-31"
+		},
+		{
+			"wd": "Q115561",
+			"name": "Ernst Nobs",
+			"wiki": "Ernst_Nobs",
+			"office": "Q11811941",
+			"from": "1944",
+			"to": "1951"
+		},
+		{
+			"wd": "Q118248",
+			"name": "Josef Escher",
+			"wiki": "Josef_Escher",
+			"office": "Q11811941",
+			"from": "1950-09-14",
+			"to": "1954-12-09"
+		},
+		{
+			"wd": "Q550199",
+			"name": "Markus Feldmann",
+			"wiki": "Markus_Feldmann",
+			"office": "Q11811941",
+			"from": "1951-12-13",
+			"to": "1958-11-03"
+		},
+		{
+			"wd": "Q664369",
+			"name": "Hans Streuli",
+			"wiki": "Hans_Streuli",
+			"office": "Q11811941",
+			"from": "1954-01-01",
+			"to": "1959-12-31"
+		},
+		{
+			"wd": "Q663178",
+			"name": "Friedrich Traugott Wahlen",
+			"wiki": "Friedrich_Traugott_Wahlen",
+			"office": "Q11811941",
+			"from": "1958-12-11",
+			"to": "1965-12-31"
+		},
+		{
+			"wd": "Q115548",
+			"name": "Hans-Peter Tschudi",
+			"wiki": "Hans-Peter_Tschudi",
+			"office": "Q11811941",
+			"from": "1959-12-17",
+			"to": "1973-12-31"
+		},
+		{
+			"wd": "Q115622",
+			"name": "Willy Spühler",
+			"wiki": "Willy_Spühler",
+			"office": "Q11811941",
+			"from": "1959-12-17",
+			"to": "1970-01-31"
+		},
+		{
+			"wd": "Q116107",
+			"name": "Jean Bourgknecht",
+			"wiki": "Jean_Bourgknecht",
+			"office": "Q11811941",
+			"from": "1960-01-01",
+			"to": "1962-09-30"
+		},
+		{
+			"wd": "Q115533",
+			"name": "Rudolf Gnägi",
+			"wiki": "Rudolf_Gnägi",
+			"office": "Q11811941",
+			"from": "1965-12-08",
+			"to": "1979-12-31"
+		},
+		{
+			"wd": "Q120363",
+			"name": "Pierre Graber",
+			"wiki": "Pierre_Graber",
+			"office": "Q11811941",
+			"from": "1969-12-10",
+			"to": "1978-01-31"
+		},
+		{
+			"wd": "Q115600",
+			"name": "Kurt Furgler",
+			"wiki": "Kurt_Furgler",
+			"office": "Q11811941",
+			"from": "1971-12-08",
+			"to": "1986-12-31"
+		},
+		{
+			"wd": "Q118201",
+			"name": "Georges-André Chevallaz",
+			"wiki": "Georges-André_Chevallaz",
+			"office": "Q11811941",
+			"from": "1973",
+			"to": "1983"
+		},
+		{
+			"wd": "Q115546",
+			"name": "Willi Ritschard",
+			"wiki": "Willi_Ritschard",
+			"office": "Q11811941",
+			"from": "1973-12-05",
+			"to": "1983-10-16"
+		},
+		{
+			"wd": "Q118178",
+			"name": "Hans Hürlimann",
+			"wiki": "Hans_Hürlimann",
+			"office": "Q11811941",
+			"from": "1974",
+			"to": "1982"
+		},
+		{
+			"wd": "Q115581",
+			"name": "Pierre Aubert",
+			"wiki": "Pierre_Aubert",
+			"office": "Q11811941",
+			"from": "1977-12-07",
+			"to": "1987-12-31"
+		},
+		{
+			"wd": "Q558027",
+			"name": "Leon Schlumpf",
+			"wiki": "Leon_Schlumpf",
+			"office": "Q11811941",
+			"from": "1979-12-05",
+			"to": "1987-12-31"
+		},
+		{
+			"wd": "Q118250",
+			"name": "Alphons Egli",
+			"wiki": "Alphons_Egli",
+			"office": "Q11811941",
+			"from": "1982-12-08",
+			"to": "1986-12-31"
+		},
+		{
+			"wd": "Q118282",
+			"name": "Rudolf Friedrich",
+			"wiki": "Rudolf_Friedrich",
+			"office": "Q11811941",
+			"from": "1982-12-08",
+			"to": "1984-10-20"
+		},
+		{
+			"wd": "Q115540",
+			"name": "Jean-Pascal Delamuraz",
+			"wiki": "Jean-Pascal_Delamuraz",
+			"office": "Q11811941",
+			"from": "1983-12-07",
+			"to": "1998-03-31"
+		},
+		{
+			"wd": "Q122063",
+			"name": "Elisabeth Kopp",
+			"wiki": "Elisabeth_Kopp",
+			"office": "Q11811941",
+			"from": "1984-10-02",
+			"to": "1989-01-12"
+		},
+		{
+			"wd": "Q118199",
+			"name": "Flavio Cotti",
+			"wiki": "Flavio_Cotti",
+			"office": "Q11811941",
+			"from": "1987-01-01",
+			"to": "1999-04-30"
+		},
+		{
+			"wd": "Q115611",
+			"name": "René Felber",
+			"wiki": "René_Felber",
+			"office": "Q11811941",
+			"from": "1987",
+			"to": "1993"
+		},
+		{
+			"wd": "Q115531",
+			"name": "Adolf Ogi",
+			"wiki": "Adolf_Ogi",
+			"office": "Q11811941",
+			"from": "1988-01-01",
+			"to": "2000-12-31"
+		},
+		{
+			"wd": "Q605874",
+			"name": "Kaspar Villiger",
+			"wiki": "Kaspar_Villiger",
+			"office": "Q11811941",
+			"from": "1989-02-01",
+			"to": "2003-12-31"
+		},
+		{
+			"wd": "Q123902",
+			"name": "Ruth Dreifuss",
+			"wiki": "Ruth_Dreifuss",
+			"office": "Q11811941",
+			"from": "1993-04-01",
+			"to": "2002-12-31"
+		},
+		{
+			"wd": "Q115520",
+			"name": "Moritz Leuenberger",
+			"wiki": "Moritz_Leuenberger",
+			"office": "Q11811941",
+			"from": "1995-10-01",
+			"to": "2010-10-31"
+		},
+		{
+			"wd": "Q115513",
+			"name": "Pascal Couchepin",
+			"wiki": "Pascal_Couchepin",
+			"office": "Q11811941",
+			"from": "1998-04-01",
+			"to": "2009-10-31"
+		},
+		{
+			"wd": "Q123823",
+			"name": "Joseph Deiss",
+			"wiki": "Joseph_Deiss",
+			"office": "Q11811941",
+			"from": "1999-04-01",
+			"to": "2006-07-31"
+		},
+		{
+			"wd": "Q464007",
+			"name": "Ruth Metzler",
+			"wiki": "Ruth_Metzler",
+			"office": "Q11811941",
+			"from": "1999-04-01",
+			"to": "2003-12-31"
+		},
+		{
+			"wd": "Q115841",
+			"name": "Samuel Schmid",
+			"wiki": "Samuel_Schmid",
+			"office": "Q11811941",
+			"from": "2001-01-01",
+			"to": "2008-12-31"
+		},
+		{
+			"wd": "Q122377",
+			"name": "Micheline Calmy-Rey",
+			"wiki": "Micheline_Calmy-Rey",
+			"office": "Q11811941",
+			"from": "2003-01-01",
+			"to": "2011-12-31"
+		},
+		{
+			"wd": "Q123857",
+			"name": "Christoph Blocher",
+			"wiki": "Christoph_Blocher",
+			"office": "Q11811941",
+			"from": "2003-12-10",
+			"to": "2007-12-31"
+		},
+		{
+			"wd": "Q122275",
+			"name": "Hans-Rudolf Merz",
+			"wiki": "Hans-Rudolf_Merz",
+			"office": "Q11811941",
+			"from": "2003-12-10",
+			"to": "2010-11-01"
+		},
+		{
+			"wd": "Q122275",
+			"name": "Hans-Rudolf Merz",
+			"wiki": "Hans-Rudolf_Merz",
+			"office": "Q11811941",
+			"from": "2003-12-10",
+			"to": "2010-10-31"
+		},
+		{
+			"wd": "Q123857",
+			"name": "Christoph Blocher",
+			"wiki": "Christoph_Blocher",
+			"office": "Q11811941",
+			"from": "2004-01-01",
+			"to": "2007-12-31"
+		},
+		{
+			"wd": "Q122275",
+			"name": "Hans-Rudolf Merz",
+			"wiki": "Hans-Rudolf_Merz",
+			"office": "Q11811941",
+			"from": "2004-01-01",
+			"to": "2010-11-01"
+		},
+		{
+			"wd": "Q122275",
+			"name": "Hans-Rudolf Merz",
+			"wiki": "Hans-Rudolf_Merz",
+			"office": "Q11811941",
+			"from": "2004-01-01",
+			"to": "2010-10-31"
+		},
+		{
+			"wd": "Q115442",
+			"name": "Doris Leuthard",
+			"wiki": "Doris_Leuthard",
+			"office": "Q11811941",
+			"from": "2006-08-01",
+			"to": "2018-12-31"
+		},
+		{
+			"wd": "Q162767",
+			"name": "Eveline Widmer-Schlumpf",
+			"wiki": "Eveline_Widmer-Schlumpf",
+			"office": "Q11811941",
+			"from": "2008-01-01",
+			"to": "2015-12-31"
+		},
+		{
+			"wd": "Q123979",
+			"name": "Ueli Maurer",
+			"wiki": "Ueli_Maurer",
+			"office": "Q11811941",
+			"from": "2009-01-01",
+			"to": "2022-12-31"
+		},
+		{
+			"wd": "Q58280",
+			"name": "Didier Burkhalter",
+			"wiki": "Didier_Burkhalter",
+			"office": "Q11811941",
+			"from": "2009-11-01",
+			"to": "2017-11-01"
+		},
+		{
+			"wd": "Q380063",
+			"name": "Johann Schneider-Ammann",
+			"wiki": "Johann_Schneider-Ammann",
+			"office": "Q11811941",
+			"from": "2010-11-01",
+			"to": "2018-12-31"
+		},
+		{
+			"wd": "Q122991",
+			"name": "Simonetta Sommaruga",
+			"wiki": "Simonetta_Sommaruga",
+			"office": "Q11811941",
+			"from": "2010-11-01",
+			"to": "2022-12-31"
+		},
+		{
+			"wd": "Q123939",
+			"name": "Alain Berset",
+			"wiki": "Alain_Berset",
+			"office": "Q11811941",
+			"from": "2012-01-01",
+			"to": "2023-12-31"
+		},
+		{
+			"wd": "Q121160",
+			"name": "Guy Parmelin",
+			"wiki": "Guy_Parmelin",
+			"office": "Q11811941",
+			"from": "2016-01-01"
+		},
+		{
+			"wd": "Q117254",
+			"name": "Ignazio Cassis",
+			"wiki": "Ignazio_Cassis",
+			"office": "Q11811941",
+			"from": "2017-11-01"
+		},
+		{
+			"wd": "Q115881",
+			"name": "Karin Keller-Sutter",
+			"wiki": "Karin_Keller-Sutter",
+			"office": "Q11811941",
+			"from": "2019-01-01"
+		},
+		{
+			"wd": "Q120917",
+			"name": "Viola Amherd",
+			"wiki": "Viola_Amherd",
+			"office": "Q11811941",
+			"from": "2019-01-01",
+			"to": "2025-03-31"
+		},
+		{
+			"wd": "Q119388",
+			"name": "Albert Rösti",
+			"wiki": "Albert_Rösti",
+			"office": "Q11811941",
+			"from": "2023-01-01"
+		},
+		{
+			"wd": "Q121285",
+			"name": "Elisabeth Baume-Schneider",
+			"wiki": "Élisabeth_Baume-Schneider",
+			"office": "Q11811941",
+			"from": "2023-01-01"
+		},
+		{
+			"wd": "Q813067",
+			"name": "Beat Jans",
+			"wiki": "Beat_Jans",
+			"office": "Q11811941",
+			"from": "2024-01-01"
+		},
+		{
+			"wd": "Q47551476",
+			"name": "Martin Pfister",
+			"wiki": "Martin_Pfister",
+			"office": "Q11811941",
+			"from": "2025-04-01"
+		},
+		{
+			"wd": "Q361258",
+			"name": "Adolf Deucher",
+			"wiki": "Adolf_Deucher",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q115559",
+			"name": "Arnold Koller",
+			"wiki": "Arnold_Koller",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q667758",
+			"name": "Arthur Hoffmann",
+			"wiki": "Arthur_Hoffmann_(politician)",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q205255",
+			"name": "Camille Decoppet",
+			"wiki": "Camille_Decoppet",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q546965",
+			"name": "Eduard von Steiger",
+			"wiki": "Eduard_von_Steiger",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q167080",
+			"name": "Enrico Celio",
+			"wiki": "Enrico_Celio",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q546077",
+			"name": "Ernst Brenner",
+			"wiki": "Ernst_Brenner",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118227",
+			"name": "Ernst Brugger",
+			"wiki": "Ernst_Brugger",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q115566",
+			"name": "Ernst Wetter",
+			"wiki": "Ernst_Wetter",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q667709",
+			"name": "Eugène Borel",
+			"wiki": "Eugène_Borel",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118215",
+			"name": "Eugène Ruffy",
+			"wiki": "Eugène_Ruffy",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118276",
+			"name": "Fridolin Anderwert",
+			"wiki": "Fridolin_Anderwert",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118218",
+			"name": "Fritz Honegger",
+			"wiki": "Fritz_Honegger",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q678681",
+			"name": "Giovanni Battista Pioda",
+			"wiki": "Giovanni_Battista_Pioda",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q123596",
+			"name": "Giuseppe Lepori",
+			"wiki": "Giuseppe_Lepori",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q559892",
+			"name": "Giuseppe Motta",
+			"wiki": "Giuseppe_Motta",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q115618",
+			"name": "Hans Schaffner",
+			"wiki": "Hans_Schaffner",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q558071",
+			"name": "Henri Druey",
+			"wiki": "Henri_Druey",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118279",
+			"name": "Hermann Obrecht",
+			"wiki": "Hermann_Obrecht",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q167340",
+			"name": "Jean-Jacques Challet-Venel",
+			"wiki": "Jean-Jacques_Challet-Venel",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q674180",
+			"name": "Jean-Marie Musy",
+			"wiki": "Jean-Marie_Musy",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q546091",
+			"name": "Josef Zemp",
+			"wiki": "Josef_Zemp",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q116992",
+			"name": "Karl Schenk",
+			"wiki": "Karl_Schenk",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118209",
+			"name": "Louis Perrier",
+			"wiki": "Louis_Perrier",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118183",
+			"name": "Ludwig Forrer",
+			"wiki": "Ludwig_Forrer",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118260",
+			"name": "Ludwig von Moos",
+			"wiki": "Ludwig_von_Moos",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q664453",
+			"name": "Max Petitpierre",
+			"wiki": "Max_Petitpierre",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q367391",
+			"name": "Max Weber",
+			"wiki": "Max_Weber_(Swiss_politician)",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118196",
+			"name": "Nello Celio",
+			"wiki": "Nello_Celio",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q117001",
+			"name": "Numa Droz",
+			"wiki": "Numa_Droz",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q115538",
+			"name": "Otto Stich",
+			"wiki": "Otto_Stich",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118284",
+			"name": "Paul Chaudet",
+			"wiki": "Paul_Chaudet",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118264",
+			"name": "Robert Comtesse",
+			"wiki": "Robert_Comtesse",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q118229",
+			"name": "Robert Haab",
+			"wiki": "Robert_Haab",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q661957",
+			"name": "Rodolphe Rubattel",
+			"wiki": "Rodolphe_Rubattel",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q115536",
+			"name": "Roger Bonvin",
+			"wiki": "Roger_Bonvin",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q667770",
+			"name": "Thomas Holenstein",
+			"wiki": "Thomas_Holenstein",
+			"office": "Q11811941"
+		},
+		{
+			"wd": "Q678568",
+			"name": "Victor Ruffy",
+			"wiki": "Victor_Ruffy",
+			"office": "Q11811941"
+		}
+	]
+}

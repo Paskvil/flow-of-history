@@ -1,0 +1,76 @@
+{
+	"wd": "Q69323",
+	"name": "French constitutional monarchy",
+	"wiki": "Kingdom_of_the_French_(1791–92)",
+	"importance": 41,
+	"from": "1791-09-04",
+	"to": "1792-09-21",
+	"point": [
+		2.351388888,
+		48.856944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "follows",
+			"wd": "Q70972"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1122980"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q70972"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3439814",
+			"name": "King of the French",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q7732",
+			"name": "Louis XVI of France",
+			"wiki": "Louis_XVI",
+			"office": "Q3439814",
+			"from": "1791-09-04",
+			"to": "1792-08-10"
+		},
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII of France",
+			"wiki": "Louis_XVIII",
+			"office": "Q3439814",
+			"from": "1814-04-06",
+			"to": "1815-03-20"
+		},
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII of France",
+			"wiki": "Louis_XVIII",
+			"office": "Q3439814",
+			"from": "1815-07-08",
+			"to": "1824-09-16"
+		},
+		{
+			"wd": "Q7771",
+			"name": "Louis-Philippe I",
+			"wiki": "Louis_Philippe_I",
+			"office": "Q3439814",
+			"from": "1830-08-09",
+			"to": "1848-02-24"
+		}
+	]
+}

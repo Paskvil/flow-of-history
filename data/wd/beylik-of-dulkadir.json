@@ -1,0 +1,19 @@
+{
+	"wd": "Q1264808",
+	"name": "Beylik of Dulkadir",
+	"wiki": "Beylik_of_Dulkadir",
+	"importance": 24,
+	"from": "1337",
+	"to": "1522",
+	"point": [
+		37.188333333,
+		38.201388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3808910"
+		}
+	]
+}

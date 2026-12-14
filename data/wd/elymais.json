@@ -1,0 +1,19 @@
+{
+	"wd": "Q1275158",
+	"name": "Elymais",
+	"wiki": "Elymais",
+	"importance": 18,
+	"from": "-146",
+	"to": "224",
+	"point": [
+		48.4333,
+		32.3167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q83891"
+		}
+	]
+}

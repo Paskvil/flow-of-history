@@ -1,0 +1,22 @@
+{
+	"wd": "Q1172593",
+	"name": "Dathina",
+	"wiki": "Dathina",
+	"importance": 13,
+	"to": "1967",
+	"point": [
+		46.0833,
+		13.9333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

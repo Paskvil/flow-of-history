@@ -1,0 +1,23 @@
+{
+	"wd": "Q16550783",
+	"name": "Duchy of Anhalt",
+	"wiki": "Duchy_of_Anhalt",
+	"importance": 22,
+	"from": "1863",
+	"to": "1918",
+	"point": [
+		12.246111111,
+		51.834166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q705438"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16155815"
+		}
+	]
+}

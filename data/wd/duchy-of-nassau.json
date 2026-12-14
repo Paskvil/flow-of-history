@@ -1,0 +1,34 @@
+{
+	"wd": "Q836680",
+	"name": "Duchy of Nassau",
+	"wiki": "Duchy_of_Nassau",
+	"importance": 41,
+	"from": "1806",
+	"to": "1866",
+	"point": [
+		8.25,
+		50.483333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q314243"
+		},
+		{
+			"type": "follows",
+			"wd": "Q19364170"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q61050147",
+			"name": "Prince of Nassau",
+			"via": "P1001"
+		}
+	]
+}

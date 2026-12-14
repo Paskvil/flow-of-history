@@ -1,0 +1,19 @@
+{
+	"wd": "Q2723760",
+	"name": "Giudicato of Gallura",
+	"wiki": "Judicate_of_Gallura",
+	"importance": 15,
+	"from": "800~c",
+	"to": "1296",
+	"point": [
+		9.5,
+		40.916666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q55599391"
+		}
+	]
+}

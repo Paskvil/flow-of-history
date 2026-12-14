@@ -1,0 +1,19 @@
+{
+	"wd": "Q1280122",
+	"name": "Principality of Capua",
+	"wiki": "Principality_of_Capua",
+	"importance": 27,
+	"from": "900",
+	"to": "1156",
+	"point": [
+		14.2833,
+		41.1667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q17176539"
+		}
+	]
+}

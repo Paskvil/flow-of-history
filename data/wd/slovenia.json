@@ -1,0 +1,136 @@
+{
+	"wd": "Q215",
+	"name": "Slovenia",
+	"wiki": "Slovenia",
+	"importance": 331,
+	"state": true,
+	"from": "1991-06-25",
+	"point": [
+		15,
+		46
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q211092"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q211092"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83286"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q495877",
+			"name": "President of Slovenia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1968767",
+			"name": "Josip Vidmar",
+			"wiki": "Josip_Vidmar",
+			"office": "Q495877",
+			"from": "1943-10-03",
+			"to": "1953-01-30"
+		},
+		{
+			"wd": "Q3503904",
+			"name": "Miha Marinko",
+			"wiki": "Miha_Marinko",
+			"office": "Q495877",
+			"from": "1946-06",
+			"to": "1953"
+		},
+		{
+			"wd": "Q12059383",
+			"name": "Tone Kropušek",
+			"office": "Q495877",
+			"from": "1973",
+			"to": "1974"
+		},
+		{
+			"wd": "Q984291",
+			"name": "Sergej Kraigher",
+			"wiki": "Sergej_Kraigher",
+			"office": "Q495877",
+			"from": "1974-05",
+			"to": "1979-05"
+		},
+		{
+			"wd": "Q30579",
+			"name": "Marijan Brecelj",
+			"office": "Q495877",
+			"from": "1974",
+			"to": "1974"
+		},
+		{
+			"wd": "Q2380540",
+			"name": "Viktor Avbelj",
+			"wiki": "Viktor_Avbelj",
+			"office": "Q495877",
+			"from": "1979",
+			"to": "1984"
+		},
+		{
+			"wd": "Q3504027",
+			"name": "France Popit",
+			"office": "Q495877",
+			"from": "1984",
+			"to": "1988"
+		},
+		{
+			"wd": "Q3489389",
+			"name": "Janez Stanovnik",
+			"wiki": "Janez_Stanovnik",
+			"office": "Q495877",
+			"from": "1988",
+			"to": "1990"
+		},
+		{
+			"wd": "Q194443",
+			"name": "Milan Kučan",
+			"wiki": "Milan_Kučan",
+			"office": "Q495877",
+			"from": "1991-10-08",
+			"to": "2002-12-22"
+		},
+		{
+			"wd": "Q171228",
+			"name": "Janez Drnovšek",
+			"wiki": "Janez_Drnovšek",
+			"office": "Q495877",
+			"from": "2002-12-22",
+			"to": "2007-12-23"
+		},
+		{
+			"wd": "Q57329",
+			"name": "Danilo Türk",
+			"wiki": "Danilo_Türk",
+			"office": "Q495877",
+			"from": "2007-12-23",
+			"to": "2012-12-22"
+		},
+		{
+			"wd": "Q206471",
+			"name": "Borut Pahor",
+			"wiki": "Borut_Pahor",
+			"office": "Q495877",
+			"from": "2012-12-23",
+			"to": "2022-12-22"
+		},
+		{
+			"wd": "Q12797332",
+			"name": "Nataša Pirc Musar",
+			"wiki": "Nataša_Pirc_Musar",
+			"office": "Q495877",
+			"from": "2022-12-22"
+		}
+	]
+}

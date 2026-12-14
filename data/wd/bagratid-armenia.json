@@ -1,0 +1,23 @@
+{
+	"wd": "Q2622868",
+	"name": "Bagratid Armenia",
+	"wiki": "Bagratid_Armenia",
+	"importance": 39,
+	"from": "884",
+	"to": "1045",
+	"point": [
+		43.65,
+		40.2
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2571688"
+		}
+	]
+}

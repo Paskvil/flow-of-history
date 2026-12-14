@@ -1,0 +1,26 @@
+{
+	"wd": "Q209857",
+	"name": "Kingdom of Lombardy–Venetia",
+	"wiki": "Kingdom_of_Lombardy–Venetia",
+	"importance": 54,
+	"from": "1815-04-07",
+	"to": "1866-08-23",
+	"point": [
+		9.19,
+		45.466944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100983365",
+			"name": "King of Lombardy–Venetia",
+			"via": "P1001"
+		}
+	]
+}

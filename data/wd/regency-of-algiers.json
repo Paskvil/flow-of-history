@@ -1,0 +1,23 @@
+{
+	"wd": "Q3045696",
+	"name": "Regency of Algiers",
+	"wiki": "Regency_of_Algiers",
+	"importance": 33,
+	"from": "1516",
+	"to": "1830-07-05",
+	"point": [
+		3.0625,
+		36.785
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q17030701"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q91394308"
+		}
+	]
+}

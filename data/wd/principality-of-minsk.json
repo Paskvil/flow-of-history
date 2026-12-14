@@ -1,0 +1,19 @@
+{
+	"wd": "Q2662372",
+	"name": "Principality of Minsk",
+	"wiki": "Principality_of_Minsk",
+	"importance": 16,
+	"from": "1101",
+	"to": "1413",
+	"point": [
+		27.5,
+		54
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q782119"
+		}
+	]
+}

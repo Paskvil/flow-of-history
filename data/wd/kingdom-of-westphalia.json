@@ -1,0 +1,19 @@
+{
+	"wd": "Q153943",
+	"name": "Kingdom of Westphalia",
+	"wiki": "Kingdom_of_Westphalia",
+	"importance": 50,
+	"from": "1807",
+	"to": "1813",
+	"point": [
+		9.5,
+		51.31
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q100594799"
+		}
+	]
+}

@@ -1,2 +1,25 @@
 # flow-of-history
-history as a river
+
+history as a river - polities as lanes over a time axis, with their rulers, so you can see who existed (and who ruled) at the same time as whom
+
+## running it
+
+```sh
+npm install
+npm run data:build   # data/ -> public/data/ (manifest + hashed chunks)
+npm run dev
+```
+
+## data
+
+- `pipeline/fetch.mjs` (`npm run data:fetch`) pulls polities, their succession links and their heads of state from [Wikidata](https://www.wikidata.org/) into `data/wd/`, one file per polity. queries are cached in `.cache/wdqs/`, delete it to refetch
+- `data/overrides/<id>.json` fixes a polity by hand: its top-level keys replace the fetched ones, `"exclude": true` drops it, `"keep": true` keeps it below the importance cut
+- `data/regions.json` holds the regions and their boxes, a polity gets every region whose box holds its coordinates (or its capital's)
+- `pipeline/build.mjs` (`npm run data:build`, `--min-importance N`) writes the app's data: `manifest.json` plus content-hashed chunks, so they can be cached forever
+- dates are astronomical years (1 BC = year 0) in the Gregorian calendar, with their precision: `1792-09-21`, `1792-09`, `1792`, `1790~d` (decade), `1700~c` (century), `1000~m` (millennium), a trailing `?` for circa
+
+## licence
+
+- code: BSD 2-Clause, see `LICENSE`
+- data in `data/`: [CC0](https://creativecommons.org/publicdomain/zero/1.0/), like the Wikidata it comes from
+- fonts (Martian Mono, Schibsted Grotesk, via `paskvil-design`): SIL Open Font License

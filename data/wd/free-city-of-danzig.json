@@ -1,0 +1,31 @@
+{
+	"wd": "Q216173",
+	"name": "Free City of Danzig",
+	"wiki": "Free_City_of_Danzig",
+	"importance": 58,
+	"from": "1920-11-15",
+	"to": "1939-09-01",
+	"point": [
+		18.66,
+		54.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q510368"
+		},
+		{
+			"type": "follows",
+			"wd": "Q161947"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7318"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q41304"
+		}
+	]
+}

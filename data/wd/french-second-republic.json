@@ -1,0 +1,34 @@
+{
+	"wd": "Q58326",
+	"name": "French Second Republic",
+	"wiki": "French_Second_Republic",
+	"importance": 64,
+	"from": "1848-02-24",
+	"to": "1852-12-02",
+	"point": [
+		2.483333333,
+		48.816666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q58202"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q71092"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q58202"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100711807",
+			"name": "President of the Executive Commission of France",
+			"via": "P1001"
+		}
+	]
+}

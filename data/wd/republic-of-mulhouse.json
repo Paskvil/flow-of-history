@@ -1,0 +1,27 @@
+{
+	"wd": "Q3456410",
+	"name": "Republic of Mulhouse",
+	"wiki": "Republic_of_Mulhouse",
+	"importance": 12,
+	"from": "1308-12-06",
+	"to": "1798-03-15",
+	"point": [
+		7.339166666,
+		47.748611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "follows",
+			"wd": "Q693980"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	]
+}

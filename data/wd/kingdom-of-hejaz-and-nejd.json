@@ -1,0 +1,23 @@
+{
+	"wd": "Q1756546",
+	"name": "Kingdom of Nejd and Hejaz",
+	"wiki": "Kingdom_of_Hejaz_and_Nejd",
+	"importance": 33,
+	"from": "1926-01-08",
+	"to": "1932-09-23",
+	"point": [
+		46.71,
+		24.65
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q851"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q956357"
+		}
+	]
+}

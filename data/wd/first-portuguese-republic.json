@@ -1,0 +1,23 @@
+{
+	"wd": "Q167360",
+	"name": "First Portuguese Republic",
+	"wiki": "First_Portuguese_Republic",
+	"importance": 35,
+	"from": "1910-10-05",
+	"to": "1926-05-28",
+	"point": [
+		-9.18333333,
+		38.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2729197"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q45670"
+		}
+	]
+}

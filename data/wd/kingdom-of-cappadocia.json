@@ -1,0 +1,44 @@
+{
+	"wd": "Q29654286",
+	"name": "Kingdom of Cappadocia",
+	"wiki": "Kingdom_of_Cappadocia",
+	"importance": 14,
+	"from": "-320~d",
+	"to": "17",
+	"point": [
+		35.4875,
+		38.7225
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q33490"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3657298"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100767188",
+			"name": "king of Cappadocia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q359573",
+			"name": "Ariarathes VI of Cappadocia",
+			"wiki": "Ariarathes_VI_of_Cappadocia",
+			"office": "Q100767188"
+		},
+		{
+			"wd": "Q359570",
+			"name": "Ariarathes VII of Cappadocia",
+			"wiki": "Ariarathes_VII_of_Cappadocia",
+			"office": "Q100767188"
+		}
+	]
+}

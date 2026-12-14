@@ -1,0 +1,52 @@
+{
+	"wd": "Q199841",
+	"name": "South Yemen",
+	"wiki": "South_Yemen",
+	"importance": 69,
+	"from": "1967-11-30",
+	"to": "1990-05-22",
+	"point": [
+		45.03,
+		12.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q805"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1517772"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q834486"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q137412161",
+			"name": "Q137412161",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q307211",
+			"name": "Abdul Fattah Ismail",
+			"wiki": "Abdul_Fattah_Ismail",
+			"office": "Q137412161",
+			"from": "1971-04-15",
+			"to": "1980-04-21"
+		},
+		{
+			"wd": "Q1322893",
+			"name": "Haidar Abu Bakr al-Attas",
+			"wiki": "Haidar_Abu_Bakr_al-Attas",
+			"office": "Q137412161",
+			"from": "1986-01-24",
+			"to": "1990-05-22"
+		}
+	]
+}

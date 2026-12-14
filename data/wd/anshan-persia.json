@@ -1,0 +1,19 @@
+{
+	"wd": "Q569107",
+	"name": "Anshan Persia",
+	"wiki": "Anshan_(Persia)",
+	"importance": 40,
+	"from": "-3999",
+	"to": "675?",
+	"point": [
+		52.407777777,
+		30.011666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q477900"
+		}
+	]
+}

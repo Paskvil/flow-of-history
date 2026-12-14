@@ -1,0 +1,19 @@
+{
+	"name": "flow-of-history",
+	"private": true,
+	"version": "0.1.0",
+	"type": "module",
+	"license": "BSD-2-Clause",
+	"scripts": {
+		"dev": "vite",
+		"build": "tsc --noEmit && vite build",
+		"preview": "vite preview",
+		"data:fetch": "node pipeline/fetch.mjs",
+		"data:build": "node pipeline/build.mjs"
+	},
+	"devDependencies": {
+		"paskvil-design": "github:Paskvil/paskvil-design#semver:^1.2.0",
+		"typescript": "^7.0.2",
+		"vite": "^8.4.2"
+	}
+}

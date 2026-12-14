@@ -1,0 +1,23 @@
+{
+	"wd": "Q3456469",
+	"name": "Republic of Liège",
+	"wiki": "Republic_of_Liège",
+	"importance": 15,
+	"from": "1789-08-18",
+	"to": "1791-01-12",
+	"point": [
+		5.570555555,
+		50.639722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q158835"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q158835"
+		}
+	]
+}

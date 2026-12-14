@@ -1,0 +1,55 @@
+{
+	"wd": "Q325493",
+	"name": "Kingdom of Abkhazia",
+	"wiki": "Kingdom_of_Abkhazia",
+	"importance": 37,
+	"from": "778",
+	"to": "1008",
+	"point": [
+		42.705555555,
+		42.271666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "follows",
+			"wd": "Q136884"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199389"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3652371"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3652371"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111367040",
+			"name": "Tsar of Abkhazia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q16370051",
+			"name": "Teodos I",
+			"office": "Q111367040",
+			"from": "610",
+			"to": "630"
+		}
+	]
+}

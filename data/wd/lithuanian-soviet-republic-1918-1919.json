@@ -1,0 +1,19 @@
+{
+	"wd": "Q80211",
+	"name": "Lithuanian Soviet Socialist Republic",
+	"wiki": "Lithuanian_Soviet_Republic_(1918–1919)",
+	"importance": 25,
+	"from": "1918-12-16",
+	"to": "1919-02-27",
+	"point": [
+		24,
+		56
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q76236"
+		}
+	]
+}

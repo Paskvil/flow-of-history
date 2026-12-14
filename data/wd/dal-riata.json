@@ -1,0 +1,19 @@
+{
+	"wd": "Q111471",
+	"name": "Dál Riata",
+	"wiki": "Dál_Riata",
+	"importance": 49,
+	"from": "498",
+	"to": "843",
+	"point": [
+		-5.478313,
+		56.086135
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1991742"
+		}
+	]
+}

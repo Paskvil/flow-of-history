@@ -1,0 +1,31 @@
+{
+	"wd": "Q548114",
+	"name": "Free State of Fiume",
+	"wiki": "Free_State_of_Fiume",
+	"importance": 42,
+	"from": "1920-12-30",
+	"to": "1924-02-22",
+	"point": [
+		14.4429,
+		45.3531
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16541571"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q15102440"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1423581"
+		}
+	]
+}

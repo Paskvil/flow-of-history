@@ -1,0 +1,87 @@
+{
+	"wd": "Q620765",
+	"name": "Lydia",
+	"wiki": "Lydia",
+	"importance": 86,
+	"from": "-1199?",
+	"to": "-545",
+	"point": [
+		30,
+		40
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q27926942",
+			"name": "king of Lydia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q184462",
+			"name": "Croesus",
+			"wiki": "Croesus",
+			"office": "Q27926942",
+			"from": "-559",
+			"to": "-545"
+		},
+		{
+			"wd": "Q2647366",
+			"name": "Alcaeus",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q3628093",
+			"name": "Atys",
+			"wiki": "Atys_of_Lydia",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q2934675",
+			"name": "Cambles",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q434217",
+			"name": "Candaules",
+			"wiki": "Candaules",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q6029215",
+			"name": "Cotys",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q312537",
+			"name": "Gyges of Lydia",
+			"wiki": "Gyges_of_Lydia",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q486698",
+			"name": "Omphale",
+			"wiki": "Omphale",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q182101",
+			"name": "Tantalus",
+			"wiki": "Tantalus",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q25074",
+			"name": "Tantalus",
+			"wiki": "Tantalus_(son_of_Broteas)",
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q17996944",
+			"name": "Tmolus",
+			"wiki": "Tmolus_(mythology)",
+			"office": "Q27926942"
+		}
+	]
+}

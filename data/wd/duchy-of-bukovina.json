@@ -1,0 +1,23 @@
+{
+	"wd": "Q4137588",
+	"name": "Duchy of Bukovina",
+	"wiki": "Duchy_of_Bukovina",
+	"importance": 24,
+	"from": "1849-03-04",
+	"to": "1918",
+	"point": [
+		25.934444444,
+		48.290833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q16693403"
+		}
+	]
+}

@@ -1,0 +1,206 @@
+{
+	"wd": "Q1048918",
+	"name": "Kingdom of the Suebi",
+	"wiki": "Kingdom_of_the_Suebi",
+	"importance": 36,
+	"from": "409",
+	"to": "585",
+	"point": [
+		-8.428333,
+		41.551111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12389905"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2940142"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q186513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q369692"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q65028901",
+			"name": "king of the Suebi",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q364200",
+			"name": "Hermeric",
+			"wiki": "Hermeric",
+			"office": "Q65028901",
+			"from": "409",
+			"to": "438"
+		},
+		{
+			"wd": "Q364161",
+			"name": "Rechila",
+			"wiki": "Rechila",
+			"office": "Q65028901",
+			"from": "438",
+			"to": "448"
+		},
+		{
+			"wd": "Q364260",
+			"name": "Rechiar",
+			"wiki": "Rechiar",
+			"office": "Q65028901",
+			"from": "448",
+			"to": "456"
+		},
+		{
+			"wd": "Q2089874",
+			"name": "Framta",
+			"wiki": "Framta",
+			"office": "Q65028901",
+			"from": "456",
+			"to": "457"
+		},
+		{
+			"wd": "Q2292792",
+			"name": "Maldras",
+			"wiki": "Maldras",
+			"office": "Q65028901",
+			"from": "456",
+			"to": "459"
+		},
+		{
+			"wd": "Q2291939",
+			"name": "Frumar",
+			"wiki": "Frumar",
+			"office": "Q65028901",
+			"from": "459",
+			"to": "463"
+		},
+		{
+			"wd": "Q2466231",
+			"name": "Richimund",
+			"wiki": "Richimund",
+			"office": "Q65028901",
+			"from": "459",
+			"to": "463"
+		},
+		{
+			"wd": "Q887957",
+			"name": "Remismund",
+			"wiki": "Remismund",
+			"office": "Q65028901",
+			"from": "463"
+		},
+		{
+			"wd": "Q2732741",
+			"name": "Veremund",
+			"wiki": "Veremund",
+			"office": "Q65028901",
+			"from": "469",
+			"to": "508"
+		},
+		{
+			"wd": "Q2575972",
+			"name": "Hermeneric",
+			"wiki": "Hermeneric",
+			"office": "Q65028901",
+			"from": "500~c",
+			"to": "500~c"
+		},
+		{
+			"wd": "Q2212101",
+			"name": "Theodemund",
+			"wiki": "Theodemund",
+			"office": "Q65028901",
+			"from": "500~c",
+			"to": "550"
+		},
+		{
+			"wd": "Q2602296",
+			"name": "Chararic",
+			"wiki": "Chararic_(Suebian_king)",
+			"office": "Q65028901",
+			"from": "550",
+			"to": "559"
+		},
+		{
+			"wd": "Q511273",
+			"name": "Theodemar",
+			"wiki": "Theodemir_(Suebian_king)",
+			"office": "Q65028901",
+			"from": "559",
+			"to": "570"
+		},
+		{
+			"wd": "Q887358",
+			"name": "Miro",
+			"wiki": "Miro_(Suebian_king)",
+			"office": "Q65028901",
+			"from": "570",
+			"to": "583"
+		},
+		{
+			"wd": "Q768276",
+			"name": "Eboric",
+			"wiki": "Eboric",
+			"office": "Q65028901",
+			"from": "583",
+			"to": "584"
+		},
+		{
+			"wd": "Q2347552",
+			"name": "Andeca",
+			"wiki": "Audeca",
+			"office": "Q65028901",
+			"from": "584",
+			"to": "585"
+		},
+		{
+			"wd": "Q313065",
+			"name": "Liuvigild",
+			"wiki": "Liuvigild",
+			"office": "Q65028901",
+			"from": "585",
+			"to": "586"
+		},
+		{
+			"wd": "Q2097689",
+			"name": "Malaric",
+			"wiki": "Malaric",
+			"office": "Q65028901",
+			"from": "585",
+			"to": "586"
+		},
+		{
+			"wd": "Q350672",
+			"name": "Wittiza",
+			"wiki": "Wittiza",
+			"office": "Q65028901",
+			"from": "694",
+			"to": "710"
+		},
+		{
+			"wd": "Q2732545",
+			"name": "Heremigarius",
+			"wiki": "Heremigar",
+			"office": "Q65028901"
+		},
+		{
+			"wd": "Q11926996",
+			"name": "Italicus",
+			"office": "Q65028901"
+		}
+	]
+}

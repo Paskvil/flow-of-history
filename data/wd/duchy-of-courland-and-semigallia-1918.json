@@ -1,0 +1,23 @@
+{
+	"wd": "Q1991540",
+	"name": "Duchy of Courland and Semigallia (1918)",
+	"wiki": "Duchy_of_Courland_and_Semigallia_(1918)",
+	"importance": 26,
+	"from": "1918-03-08",
+	"to": "1918-11-18",
+	"point": [
+		24.08583333,
+		56.94833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q34336695"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q376778"
+		}
+	]
+}

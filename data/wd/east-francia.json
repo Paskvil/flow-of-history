@@ -1,0 +1,104 @@
+{
+	"wd": "Q153080",
+	"name": "East Francia",
+	"wiki": "East_Francia",
+	"importance": 57,
+	"from": "843",
+	"to": "962",
+	"point": [
+		8.682222222,
+		50.110555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12548"
+		},
+		{
+			"type": "follows",
+			"wd": "Q146246"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12548"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q31929"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q125664067",
+			"name": "King of East Francia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q152463",
+			"name": "Louis the German",
+			"wiki": "Louis_the_German",
+			"office": "Q125664067",
+			"from": "843",
+			"to": "876"
+		},
+		{
+			"wd": "Q160190",
+			"name": "Louis III the Younger",
+			"wiki": "Louis_the_Younger",
+			"office": "Q125664067",
+			"from": "876",
+			"to": "882"
+		},
+		{
+			"wd": "Q150712",
+			"name": "Charles the Fat",
+			"wiki": "Charles_the_Fat",
+			"office": "Q125664067",
+			"from": "882",
+			"to": "887"
+		},
+		{
+			"wd": "Q154936",
+			"name": "Arnulf of Carinthia",
+			"wiki": "Arnulf_of_Carinthia",
+			"office": "Q125664067",
+			"from": "887",
+			"to": "899"
+		},
+		{
+			"wd": "Q157099",
+			"name": "Louis the Child",
+			"wiki": "Louis_the_Child",
+			"office": "Q125664067",
+			"from": "900",
+			"to": "911"
+		},
+		{
+			"wd": "Q157121",
+			"name": "Conrad I of Germany",
+			"wiki": "Conrad_I_of_Germany",
+			"office": "Q125664067",
+			"from": "911",
+			"to": "918"
+		},
+		{
+			"wd": "Q150620",
+			"name": "Henry I the Fowler",
+			"wiki": "Henry_the_Fowler",
+			"office": "Q125664067",
+			"from": "919",
+			"to": "936"
+		},
+		{
+			"wd": "Q43915",
+			"name": "Otto I the Great",
+			"wiki": "Otto_the_Great",
+			"office": "Q125664067",
+			"from": "936",
+			"to": "973"
+		}
+	]
+}

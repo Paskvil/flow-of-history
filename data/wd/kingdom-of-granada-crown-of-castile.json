@@ -1,0 +1,42 @@
+{
+	"wd": "Q1796202",
+	"name": "Kingdom of Granada",
+	"wiki": "Kingdom_of_Granada_(Crown_of_Castile)",
+	"importance": 15,
+	"from": "1492-01-11",
+	"to": "1833-09-29",
+	"point": [
+		-3.25,
+		37.23333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q82142"
+		},
+		{
+			"type": "follows",
+			"wd": "Q238445"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5748522"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5783"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q123559"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q61793480",
+			"name": "King of Granada",
+			"via": "P1001"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"wd": "Q127861",
+	"name": "Khedivate of Egypt",
+	"wiki": "Khedivate_of_Egypt",
+	"importance": 44,
+	"from": "1867-06-08",
+	"to": "1914-12-19",
+	"point": [
+		31.216666666,
+		30.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q284568"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q3125368"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q370173"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q370173"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q491507"
+		}
+	]
+}

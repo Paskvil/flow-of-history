@@ -1,0 +1,19 @@
+{
+	"wd": "Q179023",
+	"name": "French colonial empire",
+	"wiki": "French_colonial_empire",
+	"importance": 81,
+	"from": "1534",
+	"to": "1980",
+	"point": [
+		-2.35,
+		48.85
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q25392189"
+		}
+	]
+}

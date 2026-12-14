@@ -1,0 +1,19 @@
+{
+	"wd": "Q1515009",
+	"name": "Duchy of Greater Poland",
+	"wiki": "Duchy_of_Greater_Poland",
+	"importance": 14,
+	"from": "1138",
+	"to": "1320",
+	"point": [
+		16.933611111,
+		52.408333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q13403542"
+		}
+	]
+}

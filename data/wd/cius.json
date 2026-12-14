@@ -1,0 +1,17 @@
+{
+	"wd": "Q377863",
+	"name": "Cius",
+	"wiki": "Cius",
+	"importance": 16,
+	"point": [
+		29.15639,
+		40.432469
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q753752"
+		}
+	]
+}

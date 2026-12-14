@@ -1,0 +1,541 @@
+{
+	"wd": "Q20",
+	"name": "Norway",
+	"wiki": "Norway",
+	"importance": 394,
+	"state": true,
+	"from": "900~c",
+	"point": [
+		10.683333333,
+		59.933333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q1294765",
+			"name": "Monarch of Norway",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q206123",
+			"name": "Harald Fairhair",
+			"wiki": "Harald_Fairhair",
+			"office": "Q1294765",
+			"from": "924",
+			"to": "930"
+		},
+		{
+			"wd": "Q213791",
+			"name": "Eric Bloodaxe",
+			"wiki": "Eric_Bloodaxe",
+			"office": "Q1294765",
+			"from": "931",
+			"to": "933"
+		},
+		{
+			"wd": "Q314477",
+			"name": "Haakon the Good",
+			"wiki": "Haakon_the_Good",
+			"office": "Q1294765",
+			"from": "933",
+			"to": "961"
+		},
+		{
+			"wd": "Q182680",
+			"name": "Harald Greycloak",
+			"wiki": "Harald_Greycloak",
+			"office": "Q1294765",
+			"from": "961",
+			"to": "970"
+		},
+		{
+			"wd": "Q181896",
+			"name": "Swein Forkbeard",
+			"wiki": "Swein_Forkbeard",
+			"office": "Q1294765",
+			"from": "986",
+			"to": "995"
+		},
+		{
+			"wd": "Q181896",
+			"name": "Swein Forkbeard",
+			"wiki": "Swein_Forkbeard",
+			"office": "Q1294765",
+			"from": "1000",
+			"to": "1014-02-09"
+		},
+		{
+			"wd": "Q208331",
+			"name": "Olaf II of Norway",
+			"wiki": "Olaf_Haraldsson",
+			"office": "Q1294765",
+			"from": "1015",
+			"to": "1028"
+		},
+		{
+			"wd": "Q134128",
+			"name": "Cnut the Great",
+			"wiki": "Cnut",
+			"office": "Q1294765",
+			"from": "1028",
+			"to": "1035"
+		},
+		{
+			"wd": "Q310999",
+			"name": "Magnus the Good",
+			"wiki": "Magnus_the_Good",
+			"office": "Q1294765",
+			"from": "1035",
+			"to": "1047"
+		},
+		{
+			"wd": "Q343088",
+			"name": "Magnus II of Norway",
+			"wiki": "Magnus_II_of_Norway",
+			"office": "Q1294765",
+			"from": "1066",
+			"to": "1069"
+		},
+		{
+			"wd": "Q316042",
+			"name": "Olaf III of Norway",
+			"wiki": "Olaf_III_of_Norway",
+			"office": "Q1294765",
+			"from": "1067",
+			"to": "1093"
+		},
+		{
+			"wd": "Q1752172",
+			"name": "Haakon Magnusson of Norway",
+			"wiki": "Haakon_Toresfostre",
+			"office": "Q1294765",
+			"from": "1093",
+			"to": "1095"
+		},
+		{
+			"wd": "Q311996",
+			"name": "Magnus Barefoot",
+			"wiki": "Magnus_Barefoot",
+			"office": "Q1294765",
+			"from": "1093",
+			"to": "1103"
+		},
+		{
+			"wd": "Q314595",
+			"name": "Eystein I of Norway",
+			"wiki": "Eystein_Magnusson",
+			"office": "Q1294765",
+			"from": "1103",
+			"to": "1123"
+		},
+		{
+			"wd": "Q350385",
+			"name": "Olav Magnusson of Norway",
+			"wiki": "Olav_Magnusson",
+			"office": "Q1294765",
+			"from": "1103",
+			"to": "1115"
+		},
+		{
+			"wd": "Q313005",
+			"name": "Sigurd the Crusader",
+			"wiki": "Sigurd_the_Crusader",
+			"office": "Q1294765",
+			"from": "1103",
+			"to": "1130"
+		},
+		{
+			"wd": "Q260543",
+			"name": "Harald IV of Norway",
+			"wiki": "Harald_Gille",
+			"office": "Q1294765",
+			"from": "1130",
+			"to": "1136-12-21"
+		},
+		{
+			"wd": "Q343101",
+			"name": "Magnus IV of Norway",
+			"wiki": "Magnus_Sigurdsson",
+			"office": "Q1294765",
+			"from": "1130",
+			"to": "1135"
+		},
+		{
+			"wd": "Q138684",
+			"name": "Inge I of Norway",
+			"wiki": "Inge_Haraldsson",
+			"office": "Q1294765",
+			"from": "1136",
+			"to": "1161"
+		},
+		{
+			"wd": "Q329826",
+			"name": "Eystein II",
+			"wiki": "Eystein_Haraldsson",
+			"office": "Q1294765",
+			"from": "1142",
+			"to": "1157"
+		},
+		{
+			"wd": "Q316398",
+			"name": "Haakon II of Norway",
+			"wiki": "Haakon_II",
+			"office": "Q1294765",
+			"from": "1157",
+			"to": "1162"
+		},
+		{
+			"wd": "Q887959",
+			"name": "Sigurd Markusfostre",
+			"wiki": "Sigurd_Markusfostre",
+			"office": "Q1294765",
+			"from": "1162",
+			"to": "1163"
+		},
+		{
+			"wd": "Q350213",
+			"name": "Magnus V of Norway",
+			"wiki": "Magnus_Erlingsson",
+			"office": "Q1294765",
+			"from": "1163",
+			"to": "1184"
+		},
+		{
+			"wd": "Q331755",
+			"name": "Sverre of Norway",
+			"wiki": "Sverre_of_Norway",
+			"office": "Q1294765",
+			"from": "1184",
+			"to": "1202"
+		},
+		{
+			"wd": "Q343084",
+			"name": "Haakon III of Norway",
+			"wiki": "Haakon_III",
+			"office": "Q1294765",
+			"from": "1202",
+			"to": "1204"
+		},
+		{
+			"wd": "Q455378",
+			"name": "Guttorm of Norway",
+			"wiki": "Guttorm_of_Norway",
+			"office": "Q1294765",
+			"from": "1204",
+			"to": "1204"
+		},
+		{
+			"wd": "Q365035",
+			"name": "Inge II of Norway",
+			"wiki": "Inge_Bårdsson",
+			"office": "Q1294765",
+			"from": "1205",
+			"to": "1217"
+		},
+		{
+			"wd": "Q316039",
+			"name": "Haakon IV of Norway",
+			"wiki": "Haakon_IV",
+			"office": "Q1294765",
+			"from": "1217",
+			"to": "1263"
+		},
+		{
+			"wd": "Q334673",
+			"name": "Magnus VI of Norway",
+			"wiki": "Magnus_the_Lawmender",
+			"office": "Q1294765",
+			"from": "1263",
+			"to": "1280"
+		},
+		{
+			"wd": "Q314450",
+			"name": "Eric II of Norway",
+			"wiki": "Eric_II_of_Norway",
+			"office": "Q1294765",
+			"from": "1280",
+			"to": "1299"
+		},
+		{
+			"wd": "Q313153",
+			"name": "Haakon V of Norway",
+			"wiki": "Haakon_V",
+			"office": "Q1294765",
+			"from": "1299",
+			"to": "1319"
+		},
+		{
+			"wd": "Q314457",
+			"name": "Magnus IV of Sweden",
+			"wiki": "Magnus_Eriksson",
+			"office": "Q1294765",
+			"from": "1319",
+			"to": "1355"
+		},
+		{
+			"wd": "Q313015",
+			"name": "Haakon VI of Norway",
+			"wiki": "Haakon_VI",
+			"office": "Q1294765",
+			"from": "1355",
+			"to": "1380"
+		},
+		{
+			"wd": "Q313879",
+			"name": "Olaf II of Denmark",
+			"wiki": "Olaf_II_of_Denmark",
+			"office": "Q1294765",
+			"from": "1380",
+			"to": "1387-08-11"
+		},
+		{
+			"wd": "Q202266",
+			"name": "Margaret I of Denmark",
+			"wiki": "Margaret_I_of_Denmark",
+			"office": "Q1294765",
+			"from": "1388-02-10",
+			"to": "1412-11-06"
+		},
+		{
+			"wd": "Q161958",
+			"name": "Eric of Pomerania",
+			"wiki": "Erik_of_Pomerania",
+			"office": "Q1294765",
+			"from": "1389",
+			"to": "1442"
+		},
+		{
+			"wd": "Q58056",
+			"name": "Christopher of Bavaria",
+			"wiki": "Christopher_of_Bavaria",
+			"office": "Q1294765",
+			"from": "1442-06",
+			"to": "1448-01"
+		},
+		{
+			"wd": "Q310433",
+			"name": "Karl Knutsson",
+			"wiki": "Karl_Knutsson",
+			"office": "Q1294765",
+			"from": "1449-11-03",
+			"to": "1450-05-22"
+		},
+		{
+			"wd": "Q153940",
+			"name": "Christian I of Denmark",
+			"wiki": "Christian_I_of_Denmark",
+			"office": "Q1294765",
+			"from": "1450-05-22",
+			"to": "1481-05-30"
+		},
+		{
+			"wd": "Q157776",
+			"name": "John, King of Denmark",
+			"wiki": "Hans,_King_of_Denmark",
+			"office": "Q1294765",
+			"from": "1483",
+			"to": "1513"
+		},
+		{
+			"wd": "Q154460",
+			"name": "Christian II of Denmark",
+			"wiki": "Christian_II_of_Denmark",
+			"office": "Q1294765",
+			"from": "1513",
+			"to": "1523"
+		},
+		{
+			"wd": "Q157789",
+			"name": "Frederick I of Denmark",
+			"wiki": "Frederick_I_of_Denmark",
+			"office": "Q1294765",
+			"from": "1523",
+			"to": "1533-04-20"
+		},
+		{
+			"wd": "Q154998",
+			"name": "Christian III of Denmark",
+			"wiki": "Christian_III_of_Denmark",
+			"office": "Q1294765",
+			"from": "1537",
+			"to": "1559-01-11"
+		},
+		{
+			"wd": "Q154041",
+			"name": "Frederick II of Denmark",
+			"wiki": "Frederick_II_of_Denmark",
+			"office": "Q1294765",
+			"from": "1559-01-11",
+			"to": "1588-04-14"
+		},
+		{
+			"wd": "Q153586",
+			"name": "Christian IV of Denmark",
+			"wiki": "Christian_IV_of_Denmark",
+			"office": "Q1294765",
+			"from": "1588-04-14",
+			"to": "1648-03-09"
+		},
+		{
+			"wd": "Q157812",
+			"name": "Frederick III of Denmark",
+			"wiki": "Frederick_III_of_Denmark",
+			"office": "Q1294765",
+			"from": "1648-07-16",
+			"to": "1670-02-19"
+		},
+		{
+			"wd": "Q157793",
+			"name": "Christian V of Denmark",
+			"wiki": "Christian_V_of_Denmark",
+			"office": "Q1294765",
+			"from": "1670-02-19",
+			"to": "1699-09-04"
+		},
+		{
+			"wd": "Q161059",
+			"name": "Frederik IV of Denmark",
+			"wiki": "Frederick_IV_of_Denmark",
+			"office": "Q1294765",
+			"from": "1699-09-04",
+			"to": "1730-10-12"
+		},
+		{
+			"wd": "Q154993",
+			"name": "Christian VI of Denmark",
+			"wiki": "Christian_VI",
+			"office": "Q1294765",
+			"from": "1730-10-12",
+			"to": "1746-08-06"
+		},
+		{
+			"wd": "Q156187",
+			"name": "Frederick V of Denmark",
+			"wiki": "Frederick_V_of_Denmark",
+			"office": "Q1294765",
+			"from": "1746-08-06",
+			"to": "1766-01-14"
+		},
+		{
+			"wd": "Q156572",
+			"name": "Christian VII of Denmark",
+			"wiki": "Christian_VII",
+			"office": "Q1294765",
+			"from": "1766-01-14",
+			"to": "1808-03-13"
+		},
+		{
+			"wd": "Q155002",
+			"name": "Frederick VI of Denmark",
+			"wiki": "Frederick_VI_of_Denmark",
+			"office": "Q1294765",
+			"from": "1808-03-13",
+			"to": "1814"
+		},
+		{
+			"wd": "Q157781",
+			"name": "Christian VIII of Denmark",
+			"wiki": "Christian_VIII",
+			"office": "Q1294765",
+			"from": "1814-05-17",
+			"to": "1814-10-10"
+		},
+		{
+			"wd": "Q52928",
+			"name": "Charles XIII of Sweden",
+			"wiki": "Charles_XIII",
+			"office": "Q1294765",
+			"from": "1814-11-14",
+			"to": "1818-02-05"
+		},
+		{
+			"wd": "Q52927",
+			"name": "Charles XIV John of Sweden",
+			"wiki": "Charles_XIV_John",
+			"office": "Q1294765",
+			"from": "1818-02-05",
+			"to": "1844-03-08"
+		},
+		{
+			"wd": "Q52926",
+			"name": "Oscar I of Sweden",
+			"wiki": "Oscar_I_of_Sweden",
+			"office": "Q1294765",
+			"from": "1844-03-08",
+			"to": "1859-07-08"
+		},
+		{
+			"wd": "Q52925",
+			"name": "Carl XV of Sweden",
+			"wiki": "Charles_XV",
+			"office": "Q1294765",
+			"from": "1859-07-08",
+			"to": "1872-09-18"
+		},
+		{
+			"wd": "Q52924",
+			"name": "Oscar II of Sweden",
+			"wiki": "Oscar_II",
+			"office": "Q1294765",
+			"from": "1872-09-18",
+			"to": "1905-06-07"
+		},
+		{
+			"wd": "Q154927",
+			"name": "Haakon VII of Norway",
+			"wiki": "Haakon_VII",
+			"office": "Q1294765",
+			"from": "1905-11-18",
+			"to": "1957-09-21"
+		},
+		{
+			"wd": "Q154912",
+			"name": "Olav V of Norway",
+			"wiki": "Olav_V",
+			"office": "Q1294765",
+			"from": "1957-09-21",
+			"to": "1991-01-17"
+		},
+		{
+			"wd": "Q57287",
+			"name": "Harald V of Norway",
+			"wiki": "Harald_V",
+			"office": "Q1294765",
+			"from": "1991-01-17",
+			"to": "2026-08-28"
+		},
+		{
+			"wd": "Q165241",
+			"name": "Haakon VIII of Norway",
+			"wiki": "Haakon_VIII",
+			"office": "Q1294765",
+			"from": "2026-08-28"
+		},
+		{
+			"wd": "Q1782541",
+			"name": "Gudrød Bjørnsson",
+			"wiki": "Gudrød_Bjørnsson",
+			"office": "Q1294765"
+		},
+		{
+			"wd": "Q2521523",
+			"name": "Halfdan Hvitbeinn",
+			"wiki": "Halfdan_Hvitbeinn",
+			"office": "Q1294765"
+		},
+		{
+			"wd": "Q2521540",
+			"name": "Halfdan the Mild",
+			"wiki": "Halfdan_the_Mild",
+			"office": "Q1294765"
+		},
+		{
+			"wd": "Q1772605",
+			"name": "Harald Granraude",
+			"wiki": "Harald_Granraude",
+			"office": "Q1294765"
+		}
+	]
+}

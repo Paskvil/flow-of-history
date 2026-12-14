@@ -1,0 +1,28 @@
+{
+	"wd": "Q335088",
+	"name": "Armenian Kingdom of Cilicia",
+	"wiki": "Armenian_Kingdom_of_Cilicia",
+	"importance": 52,
+	"from": "1080",
+	"to": "1375",
+	"point": [
+		35.5,
+		37
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q2316403",
+			"name": "list of monarchs of the Armenian Kingdom of Cilicia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q992945",
+			"name": "Ruben III, Prince of Armenia",
+			"wiki": "Ruben_III",
+			"office": "Q2316403"
+		}
+	]
+}

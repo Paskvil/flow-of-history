@@ -1,0 +1,22 @@
+{
+	"wd": "Q215443",
+	"name": "Swedish Empire",
+	"wiki": "Swedish_Empire",
+	"importance": 53,
+	"to": "1721",
+	"point": [
+		18.068611111,
+		59.329444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2267264"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3290518"
+		}
+	]
+}

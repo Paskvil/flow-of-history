@@ -1,0 +1,46 @@
+{
+	"wd": "Q2195101",
+	"name": "Principality of Guria",
+	"wiki": "Principality_of_Guria",
+	"importance": 21,
+	"from": "1490",
+	"to": "1829",
+	"point": [
+		41.98333333,
+		41.93333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q3111723",
+			"name": "prince of Guria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q16366918",
+			"name": "Giorgi II Gurieli",
+			"wiki": "George_II_Gurieli",
+			"office": "Q3111723"
+		},
+		{
+			"wd": "Q16371939",
+			"name": "Mamia II Gurieli",
+			"wiki": "Mamia_II_Gurieli",
+			"office": "Q3111723"
+		},
+		{
+			"wd": "Q12866514",
+			"name": "Mamia V Gurieli",
+			"wiki": "Mamia_V_Gurieli",
+			"office": "Q3111723"
+		},
+		{
+			"wd": "Q16374529",
+			"name": "Rostom Gurieli",
+			"wiki": "Rostom_Gurieli",
+			"office": "Q3111723"
+		}
+	]
+}

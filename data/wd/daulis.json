@@ -1,0 +1,17 @@
+{
+	"wd": "Q1172948",
+	"name": "Daulis",
+	"wiki": "Daulis",
+	"importance": 11,
+	"point": [
+		22.730799,
+		38.50996
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2532058"
+		}
+	]
+}

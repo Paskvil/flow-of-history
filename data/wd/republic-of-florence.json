@@ -1,0 +1,27 @@
+{
+	"wd": "Q148540",
+	"name": "Republic of Florence",
+	"wiki": "Republic_of_Florence",
+	"importance": 60,
+	"from": "1115",
+	"to": "1569",
+	"point": [
+		11.256111111,
+		43.769444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2252973"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1867844"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3393334"
+		}
+	]
+}

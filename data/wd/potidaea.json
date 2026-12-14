@@ -1,0 +1,17 @@
+{
+	"wd": "Q999468",
+	"name": "Potidaea",
+	"wiki": "Potidaea",
+	"importance": 27,
+	"point": [
+		23.33333333,
+		40.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q81248"
+		}
+	]
+}

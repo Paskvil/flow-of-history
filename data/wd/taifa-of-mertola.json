@@ -1,0 +1,35 @@
+{
+	"wd": "Q2436604",
+	"name": "Taifa of Mértola",
+	"wiki": "Taifa_of_Mértola",
+	"importance": 14,
+	"from": "1033",
+	"to": "1151",
+	"point": [
+		-7.66666667,
+		37.63333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199688"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q276841"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q276951"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q276841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q75613"
+		}
+	]
+}

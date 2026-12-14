@@ -1,0 +1,17 @@
+{
+	"wd": "Q359627",
+	"name": "Haliartos",
+	"wiki": "Haliartus",
+	"importance": 14,
+	"point": [
+		23.08694444,
+		38.37777778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1235010"
+		}
+	]
+}

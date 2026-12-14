@@ -1,0 +1,19 @@
+{
+	"wd": "Q878319",
+	"name": "Serbian Despotate",
+	"wiki": "Serbian_Despotate",
+	"importance": 37,
+	"from": "1402",
+	"to": "1537",
+	"point": [
+		20.456944444,
+		44.817777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q684030"
+		}
+	]
+}

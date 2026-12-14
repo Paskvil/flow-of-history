@@ -1,0 +1,19 @@
+{
+	"wd": "Q2320005",
+	"name": "Ptolemaic Kingdom",
+	"wiki": "Ptolemaic_Kingdom",
+	"importance": 59,
+	"from": "-304",
+	"to": "-29",
+	"point": [
+		29.8925,
+		31.1975
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q202311"
+		}
+	]
+}

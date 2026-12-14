@@ -1,0 +1,30 @@
+{
+	"wd": "Q2429253",
+	"name": "Islamic State",
+	"wiki": "Islamic_State",
+	"importance": 161,
+	"from": "1999",
+	"point": [
+		40.453333333,
+		35.020833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1076058"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17984585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18206631"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2993709"
+		}
+	]
+}

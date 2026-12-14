@@ -1,0 +1,18 @@
+{
+	"wd": "Q1190403",
+	"name": "Edessa",
+	"wiki": "Edessa",
+	"importance": 43,
+	"from": "-301?",
+	"point": [
+		38.776111111,
+		37.176388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q133118"
+		}
+	]
+}

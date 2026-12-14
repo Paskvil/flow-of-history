@@ -1,0 +1,19 @@
+{
+	"wd": "Q26234937",
+	"name": "First Syrian Republic",
+	"wiki": "First_Syrian_Republic",
+	"importance": 19,
+	"from": "1930-05-14",
+	"to": "1950-09-05",
+	"point": [
+		38,
+		35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q146885"
+		}
+	]
+}

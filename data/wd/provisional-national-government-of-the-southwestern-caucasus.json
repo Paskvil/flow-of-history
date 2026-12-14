@@ -1,0 +1,27 @@
+{
+	"wd": "Q1518576",
+	"name": "Provisional National Government of the Southwestern Caucasus",
+	"wiki": "Provisional_National_Government_of_the_Southwestern_Caucasus",
+	"importance": 22,
+	"from": "1918",
+	"to": "1919",
+	"point": [
+		43.056944444,
+		40.606944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q139670"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q245160"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q43"
+		}
+	]
+}

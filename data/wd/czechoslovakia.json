@@ -1,0 +1,112 @@
+{
+	"wd": "Q33946",
+	"name": "Czechoslovakia",
+	"wiki": "Czechoslovakia",
+	"importance": 169,
+	"from": "1918-10-28",
+	"to": "1992-12-31",
+	"point": [
+		14.416666666,
+		50.083333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42585"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q15233311",
+			"name": "President of Czechoslovakia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q78492",
+			"name": "Tomáš Garrigue Masaryk",
+			"wiki": "Tomáš_Masaryk",
+			"office": "Q15233311",
+			"from": "1918-11-14",
+			"to": "1935-12-14"
+		},
+		{
+			"wd": "Q152274",
+			"name": "Edvard Beneš",
+			"wiki": "Edvard_Beneš",
+			"office": "Q15233311",
+			"from": "1935-12-18",
+			"to": "1938-10-05"
+		},
+		{
+			"wd": "Q156502",
+			"name": "Emil Hácha",
+			"wiki": "Emil_Hácha",
+			"office": "Q15233311",
+			"from": "1938-11-30",
+			"to": "1939-03-14"
+		},
+		{
+			"wd": "Q152274",
+			"name": "Edvard Beneš",
+			"wiki": "Edvard_Beneš",
+			"office": "Q15233311",
+			"from": "1945-04-02",
+			"to": "1948-06-07"
+		},
+		{
+			"wd": "Q296054",
+			"name": "Klement Gottwald",
+			"wiki": "Klement_Gottwald",
+			"office": "Q15233311",
+			"from": "1948-06-14",
+			"to": "1953-03-14"
+		},
+		{
+			"wd": "Q371854",
+			"name": "Antonín Zápotocký",
+			"wiki": "Antonín_Zápotocký",
+			"office": "Q15233311",
+			"from": "1953-03-21",
+			"to": "1957-11-13"
+		},
+		{
+			"wd": "Q156494",
+			"name": "Antonín Novotný",
+			"wiki": "Antonín_Novotný",
+			"office": "Q15233311",
+			"from": "1957-11-19",
+			"to": "1968-03-22"
+		},
+		{
+			"wd": "Q310000",
+			"name": "Ludvík Svoboda",
+			"wiki": "Ludvík_Svoboda",
+			"office": "Q15233311",
+			"from": "1968-03-30",
+			"to": "1975-05-28"
+		},
+		{
+			"wd": "Q157651",
+			"name": "Gustáv Husák",
+			"wiki": "Gustáv_Husák",
+			"office": "Q15233311",
+			"from": "1975-05-29",
+			"to": "1989-12-10"
+		},
+		{
+			"wd": "Q36233",
+			"name": "Václav Havel",
+			"wiki": "Václav_Havel",
+			"office": "Q15233311",
+			"from": "1989-12-29",
+			"to": "1992-07-20"
+		}
+	]
+}

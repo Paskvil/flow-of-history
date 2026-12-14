@@ -1,0 +1,20 @@
+{
+	"wd": "Q1406298",
+	"name": "Serbian Empire",
+	"wiki": "Serbian_Empire",
+	"importance": 44,
+	"from": "1346-04-24",
+	"to": "1371",
+	"point": [
+		20.74,
+		42.23
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

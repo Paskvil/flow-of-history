@@ -1,0 +1,19 @@
+{
+	"wd": "Q256961",
+	"name": "Electorate of Bavaria",
+	"wiki": "Electorate_of_Bavaria",
+	"importance": 43,
+	"from": "1623-02-25",
+	"to": "1805-12-31",
+	"point": [
+		11.575,
+		48.1375
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154195"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q177819",
+	"name": "Old Kingdom of Egypt",
+	"wiki": "Old_Kingdom_of_Egypt",
+	"importance": 73,
+	"from": "-2706",
+	"to": "-2215",
+	"point": [
+		31.250917,
+		29.844667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q232211"
+		},
+		{
+			"type": "follows",
+			"wd": "Q187979"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q2899771",
+	"name": "Principality of Hungary",
+	"wiki": "Principality_of_Hungary",
+	"importance": 31,
+	"from": "895",
+	"to": "1000",
+	"point": [
+		18.740277777,
+		47.785555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q171150"
+		}
+	]
+}

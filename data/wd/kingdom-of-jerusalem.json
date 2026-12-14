@@ -1,0 +1,27 @@
+{
+	"wd": "Q55502",
+	"name": "Kingdom of Jerusalem",
+	"wiki": "Kingdom_of_Jerusalem",
+	"importance": 77,
+	"from": "1099-07-21",
+	"to": "1291-05-25",
+	"point": [
+		35.234156,
+		31.776679
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12407080"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q282428"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		}
+	]
+}

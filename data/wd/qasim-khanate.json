@@ -1,0 +1,177 @@
+{
+	"wd": "Q836169",
+	"name": "Qasim Khanate",
+	"wiki": "Qasim_Khanate",
+	"importance": 37,
+	"from": "1452",
+	"to": "1681",
+	"point": [
+		41.397222222,
+		54.958333333
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q28488145",
+			"name": "Khan of Kazan",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2039445",
+			"name": "Oluğ Möxämmät",
+			"wiki": "Ulugh_Muhammad",
+			"office": "Q28488145",
+			"from": "1438",
+			"to": "1445"
+		},
+		{
+			"wd": "Q2429881",
+			"name": "Mäxmüd of Kazan",
+			"wiki": "Mäxmüd_of_Kazan",
+			"office": "Q28488145",
+			"from": "1445",
+			"to": "1466"
+		},
+		{
+			"wd": "Q1991837",
+			"name": "Xälil",
+			"wiki": "Xälil_of_Kazan",
+			"office": "Q28488145",
+			"from": "1466",
+			"to": "1467"
+		},
+		{
+			"wd": "Q1960215",
+			"name": "Ibrahim of Kazan",
+			"wiki": "Ibrahim_of_Kazan",
+			"office": "Q28488145",
+			"from": "1467",
+			"to": "1479"
+		},
+		{
+			"wd": "Q1991942",
+			"name": "Ilham Ghali of Kazan",
+			"wiki": "Ilham_Ghali_of_Kazan",
+			"office": "Q28488145",
+			"from": "1479",
+			"to": "1484"
+		},
+		{
+			"wd": "Q283802",
+			"name": "Möxämmädämin of Kazan",
+			"wiki": "Möxämmät-Ämin",
+			"office": "Q28488145",
+			"from": "1484",
+			"to": "1485"
+		},
+		{
+			"wd": "Q1991942",
+			"name": "Ilham Ghali of Kazan",
+			"wiki": "Ilham_Ghali_of_Kazan",
+			"office": "Q28488145",
+			"from": "1485",
+			"to": "1487"
+		},
+		{
+			"wd": "Q283802",
+			"name": "Möxämmädämin of Kazan",
+			"wiki": "Möxämmät-Ämin",
+			"office": "Q28488145",
+			"from": "1487",
+			"to": "1495"
+		},
+		{
+			"wd": "Q1991819",
+			"name": "Mamuq of Kazan",
+			"wiki": "Mamuq_of_Kazan",
+			"office": "Q28488145",
+			"from": "1495",
+			"to": "1496"
+		},
+		{
+			"wd": "Q1991878",
+			"name": "Ghabdellatif of Kazan",
+			"wiki": "Ghabdellatif_of_Kazan",
+			"office": "Q28488145",
+			"from": "1496",
+			"to": "1502"
+		},
+		{
+			"wd": "Q283802",
+			"name": "Möxämmädämin of Kazan",
+			"wiki": "Möxämmät-Ämin",
+			"office": "Q28488145",
+			"from": "1502",
+			"to": "1518"
+		},
+		{
+			"wd": "Q2429871",
+			"name": "Shahghali",
+			"wiki": "Shah-Ali",
+			"office": "Q28488145",
+			"from": "1518",
+			"to": "1521"
+		},
+		{
+			"wd": "Q559150",
+			"name": "Sahib I Giray",
+			"wiki": "Sahib_I_Giray",
+			"office": "Q28488145",
+			"from": "1521",
+			"to": "1525"
+		},
+		{
+			"wd": "Q2429871",
+			"name": "Shahghali",
+			"wiki": "Shah-Ali",
+			"office": "Q28488145",
+			"from": "1546",
+			"to": "1546"
+		},
+		{
+			"wd": "Q2429871",
+			"name": "Shahghali",
+			"wiki": "Shah-Ali",
+			"office": "Q28488145",
+			"from": "1551",
+			"to": "1552"
+		},
+		{
+			"wd": "Q11905001",
+			"name": "Ali Akram",
+			"office": "Q28488145"
+		},
+		{
+			"wd": "Q3776952",
+			"name": "Canghali of Kazan",
+			"wiki": "Dzhan-Ali_of_Kazan",
+			"office": "Q28488145"
+		},
+		{
+			"wd": "Q1576797",
+			"name": "Qasim Khan",
+			"wiki": "Qasim_Khan",
+			"office": "Q28488145"
+		},
+		{
+			"wd": "Q2426967",
+			"name": "Safa Giray of Kazan",
+			"wiki": "Safa_Giray_of_Kazan",
+			"office": "Q28488145"
+		},
+		{
+			"wd": "Q1991918",
+			"name": "Utameshgaray of Kazan",
+			"wiki": "Utameshgaray_of_Kazan",
+			"office": "Q28488145"
+		},
+		{
+			"wd": "Q2640696",
+			"name": "Yadegar Mokhammad of Kazan",
+			"wiki": "Yadegar_Mokhammad_of_Kazan",
+			"office": "Q28488145"
+		}
+	]
+}

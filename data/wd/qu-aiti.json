@@ -1,0 +1,33 @@
+{
+	"wd": "Q202775",
+	"name": "Qu'aiti Sultanate",
+	"wiki": "Qu'aiti",
+	"importance": 16,
+	"from": "1858",
+	"to": "1967-09-17",
+	"point": [
+		49.08333333,
+		14.58333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q28471382",
+			"name": "Sultan of Qu'alti",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q5555274",
+			"name": "Ghalib II al-Qu'aiti",
+			"wiki": "Ghalib_II_al-Qu'aiti",
+			"office": "Q28471382"
+		},
+		{
+			"wd": "Q28471373",
+			"name": "Omar bin Awadh Al Qu'aiti",
+			"office": "Q28471382"
+		}
+	]
+}

@@ -1,0 +1,60 @@
+{
+	"wd": "Q37024",
+	"name": "Serbia and Montenegro",
+	"wiki": "Serbia_and_Montenegro",
+	"importance": 121,
+	"from": "2003",
+	"to": "2006-06-04",
+	"point": [
+		19.78,
+		43.15
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q236"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q403"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1150680"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q838261"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q934644"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q889950",
+			"name": "President of Serbia and Montenegro",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q33031",
+			"name": "Vojislav Koštunica",
+			"wiki": "Vojislav_Koštunica",
+			"office": "Q889950",
+			"from": "2000-10-07",
+			"to": "2003-03-07"
+		},
+		{
+			"wd": "Q431413",
+			"name": "Svetozar Marović",
+			"wiki": "Svetozar_Marović",
+			"office": "Q889950",
+			"from": "2003-03-07",
+			"to": "2006-06-03"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q2297073",
+	"name": "Giudicato of Cagliari",
+	"wiki": "Judicate_of_Cagliari",
+	"importance": 14,
+	"from": "1000?",
+	"to": "1258",
+	"point": [
+		9.116666666,
+		39.216666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q55599391"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q266657",
+	"name": "Labin Republic",
+	"wiki": "Labin_Republic",
+	"importance": 17,
+	"from": "1921-03-02",
+	"to": "1921-04-08",
+	"point": [
+		14.120178,
+		45.092914
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "follows",
+			"wd": "Q172579"
+		}
+	]
+}

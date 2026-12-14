@@ -1,0 +1,23 @@
+{
+	"wd": "Q838291",
+	"name": "Socialist Republic of Montenegro",
+	"wiki": "Socialist_Republic_of_Montenegro",
+	"importance": 50,
+	"from": "1945",
+	"to": "1992",
+	"point": [
+		19.46666667,
+		42.78333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1150680"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16838852"
+		}
+	]
+}

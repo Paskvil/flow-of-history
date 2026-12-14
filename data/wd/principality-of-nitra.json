@@ -1,0 +1,22 @@
+{
+	"wd": "Q837326",
+	"name": "Principality of Nitra",
+	"wiki": "Principality_of_Nitra",
+	"importance": 31,
+	"to": "1100~d",
+	"point": [
+		18.0875,
+		48.314722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q193152"
+		},
+		{
+			"type": "follows",
+			"wd": "Q149427"
+		}
+	]
+}

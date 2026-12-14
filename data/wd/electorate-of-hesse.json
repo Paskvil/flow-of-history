@@ -1,0 +1,23 @@
+{
+	"wd": "Q529605",
+	"name": "Electorate of Hesse",
+	"wiki": "Electorate_of_Hesse",
+	"importance": 31,
+	"from": "1814",
+	"to": "1866-08",
+	"point": [
+		9.5,
+		51.30833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q153943"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q693356"
+		}
+	]
+}

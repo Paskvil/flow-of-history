@@ -1,0 +1,100 @@
+{
+	"wd": "Q201038",
+	"name": "Roman Kingdom",
+	"wiki": "Roman_Kingdom",
+	"importance": 80,
+	"from": "-752-04-13",
+	"to": "-508",
+	"point": [
+		12.48333333,
+		41.88333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q17167"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2839628"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q17167"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2839628"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5171759"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q55375123",
+			"name": "King of Rome",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2186",
+			"name": "Romulus",
+			"wiki": "Romulus",
+			"office": "Q55375123",
+			"from": "-752",
+			"to": "-715"
+		},
+		{
+			"wd": "Q200031",
+			"name": "Numa Pompilius",
+			"wiki": "Numa_Pompilius",
+			"office": "Q55375123",
+			"from": "-714",
+			"to": "-672"
+		},
+		{
+			"wd": "Q200859",
+			"name": "Tullus Hostilius",
+			"wiki": "Tullus_Hostilius",
+			"office": "Q55375123",
+			"from": "-672",
+			"to": "-641"
+		},
+		{
+			"wd": "Q206741",
+			"name": "Ancus Marcius",
+			"wiki": "Ancus_Marcius",
+			"office": "Q55375123",
+			"from": "-639",
+			"to": "-615"
+		},
+		{
+			"wd": "Q212671",
+			"name": "Lucius Tarquinius Priscus",
+			"wiki": "Lucius_Tarquinius_Priscus",
+			"office": "Q55375123",
+			"from": "-615",
+			"to": "-577"
+		},
+		{
+			"wd": "Q192998",
+			"name": "Servius Tullius",
+			"wiki": "Servius_Tullius",
+			"office": "Q55375123",
+			"from": "-577",
+			"to": "-533"
+		},
+		{
+			"wd": "Q193047",
+			"name": "Lucius Tarquinius Superbus",
+			"wiki": "Lucius_Tarquinius_Superbus",
+			"office": "Q55375123",
+			"from": "-533",
+			"to": "-508"
+		}
+	]
+}

@@ -1,0 +1,348 @@
+{
+	"wd": "Q45670",
+	"name": "Kingdom of Portugal",
+	"wiki": "Kingdom_of_Portugal",
+	"importance": 61,
+	"from": "1139-08-01",
+	"to": "1910-10-05",
+	"point": [
+		-9.18333333,
+		38.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1139807"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q167360"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q45"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q903779"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1139807"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199688"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q903779"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58800860",
+			"name": "Monarch of Portugal",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q587697",
+			"name": "Afonso I of Portugal",
+			"wiki": "Afonso_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1139-08-01",
+			"to": "1185-12-13"
+		},
+		{
+			"wd": "Q1058544",
+			"name": "Sancho I of Portugal",
+			"wiki": "Sancho_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1185-12-13",
+			"to": "1211-04-02"
+		},
+		{
+			"wd": "Q296463",
+			"name": "Afonso II of Portugal",
+			"wiki": "Afonso_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1211-04-02",
+			"to": "1223-04-01"
+		},
+		{
+			"wd": "Q203996",
+			"name": "Sancho II of Portugal",
+			"wiki": "Sancho_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1223-04-02",
+			"to": "1247-12-11"
+		},
+		{
+			"wd": "Q295850",
+			"name": "Afonso III of Portugal",
+			"wiki": "Afonso_III_of_Portugal",
+			"office": "Q58800860",
+			"from": "1248-01-11",
+			"to": "1279-02-23"
+		},
+		{
+			"wd": "Q212890",
+			"name": "Denis I of Portugal",
+			"wiki": "Denis_of_Portugal",
+			"office": "Q58800860",
+			"from": "1279-02-23",
+			"to": "1325-01-15"
+		},
+		{
+			"wd": "Q272903",
+			"name": "Afonso IV of Portugal",
+			"wiki": "Afonso_IV_of_Portugal",
+			"office": "Q58800860",
+			"from": "1325-01-15",
+			"to": "1357-06-05"
+		},
+		{
+			"wd": "Q295824",
+			"name": "Peter I of Portugal",
+			"wiki": "Peter_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1357-06-05",
+			"to": "1367-01-26"
+		},
+		{
+			"wd": "Q108442",
+			"name": "Ferdinand I of Portugal",
+			"wiki": "Ferdinand_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1367-01-26",
+			"to": "1383-10-30"
+		},
+		{
+			"wd": "Q201575",
+			"name": "John I of Portugal",
+			"wiki": "John_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1385-04-14",
+			"to": "1433-08-23"
+		},
+		{
+			"wd": "Q294607",
+			"name": "Edward I of Portugal",
+			"wiki": "Edward,_King_of_Portugal",
+			"office": "Q58800860",
+			"from": "1433-08-24",
+			"to": "1438-09-18"
+		},
+		{
+			"wd": "Q299119",
+			"name": "Afonso V of Portugal",
+			"wiki": "Afonso_V_of_Portugal",
+			"office": "Q58800860",
+			"from": "1438-09-22",
+			"to": "1481-09-06"
+		},
+		{
+			"wd": "Q217637",
+			"name": "John II of Portugal",
+			"wiki": "John_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1477-11-19",
+			"to": "1477-11-23"
+		},
+		{
+			"wd": "Q217637",
+			"name": "John II of Portugal",
+			"wiki": "John_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1481-09-06",
+			"to": "1495-11-03"
+		},
+		{
+			"wd": "Q191231",
+			"name": "Manuel I of Portugal",
+			"wiki": "Manuel_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1495-11-03",
+			"to": "1521-12-23"
+		},
+		{
+			"wd": "Q216789",
+			"name": "John III of Portugal",
+			"wiki": "John_III_of_Portugal",
+			"office": "Q58800860",
+			"from": "1521-12-23",
+			"to": "1557-06-21"
+		},
+		{
+			"wd": "Q272899",
+			"name": "Sebastian of Portugal",
+			"wiki": "Sebastian,_King_of_Portugal",
+			"office": "Q58800860",
+			"from": "1557-06-21",
+			"to": "1578-08-14"
+		},
+		{
+			"wd": "Q222123",
+			"name": "Henry I of Portugal",
+			"wiki": "Henry,_King_of_Portugal",
+			"office": "Q58800860",
+			"from": "1578-08-14",
+			"to": "1580-02-10"
+		},
+		{
+			"wd": "Q321325",
+			"name": "António, Prior of Crato",
+			"wiki": "António,_Prior_of_Crato",
+			"office": "Q58800860",
+			"from": "1580-06-29",
+			"to": "1580-09-04"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q58800860",
+			"from": "1580-09-22",
+			"to": "1598-09-13"
+		},
+		{
+			"wd": "Q34464",
+			"name": "Philip III of Spain",
+			"wiki": "Philip_III_of_Spain",
+			"office": "Q58800860",
+			"from": "1598-09-13",
+			"to": "1621-03-31"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip IV of Spain",
+			"wiki": "Philip_IV_of_Spain",
+			"office": "Q58800860",
+			"from": "1621-03-31",
+			"to": "1640-12-01"
+		},
+		{
+			"wd": "Q1060796",
+			"name": "John IV of Portugal",
+			"wiki": "John_IV_of_Portugal",
+			"office": "Q58800860",
+			"from": "1640-12-01",
+			"to": "1656-11-06"
+		},
+		{
+			"wd": "Q691168",
+			"name": "Afonso VI of Portugal",
+			"wiki": "Afonso_VI_of_Portugal",
+			"office": "Q58800860",
+			"from": "1656-11-06",
+			"to": "1683-09-12"
+		},
+		{
+			"wd": "Q156190",
+			"name": "Peter II of Portugal",
+			"wiki": "Peter_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1683",
+			"to": "1706"
+		},
+		{
+			"wd": "Q299650",
+			"name": "John V of Portugal",
+			"wiki": "John_V_of_Portugal",
+			"office": "Q58800860",
+			"from": "1706",
+			"to": "1750"
+		},
+		{
+			"wd": "Q1058391",
+			"name": "José I of Portugal",
+			"wiki": "Joseph_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1750",
+			"to": "1777"
+		},
+		{
+			"wd": "Q773874",
+			"name": "Maria I of Portugal",
+			"wiki": "Maria_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1777-02-24",
+			"to": "1816-03-20"
+		},
+		{
+			"wd": "Q676301",
+			"name": "John VI of Portugal",
+			"wiki": "John_VI_of_Portugal",
+			"office": "Q58800860",
+			"from": "1816",
+			"to": "1826"
+		},
+		{
+			"wd": "Q939",
+			"name": "Pedro I of Brazil",
+			"wiki": "Pedro_I_of_Brazil",
+			"office": "Q58800860",
+			"from": "1826-03-10",
+			"to": "1826-05-12"
+		},
+		{
+			"wd": "Q221145",
+			"name": "Maria II of Portugal",
+			"wiki": "Maria_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1826-05-02",
+			"to": "1828-06-23"
+		},
+		{
+			"wd": "Q310790",
+			"name": "Miguel I of Portugal",
+			"wiki": "Miguel_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1828-06-28",
+			"to": "1834-05-26"
+		},
+		{
+			"wd": "Q221145",
+			"name": "Maria II of Portugal",
+			"wiki": "Maria_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1834-05-26",
+			"to": "1853-11-15"
+		},
+		{
+			"wd": "Q156048",
+			"name": "Pedro V of Portugal",
+			"wiki": "Pedro_V_of_Portugal",
+			"office": "Q58800860",
+			"from": "1853-11-11",
+			"to": "1861-11-11"
+		},
+		{
+			"wd": "Q156175",
+			"name": "Luís I of Portugal",
+			"wiki": "Luís_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1861",
+			"to": "1889"
+		},
+		{
+			"wd": "Q158874",
+			"name": "Carlos I of Portugal",
+			"wiki": "Carlos_I_of_Portugal",
+			"office": "Q58800860",
+			"from": "1889-10-19",
+			"to": "1908-02-01"
+		},
+		{
+			"wd": "Q154308",
+			"name": "Manuel II of Portugal",
+			"wiki": "Manuel_II_of_Portugal",
+			"office": "Q58800860",
+			"from": "1908",
+			"to": "1910"
+		}
+	]
+}

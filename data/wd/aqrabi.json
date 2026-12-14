@@ -1,0 +1,23 @@
+{
+	"wd": "Q2121850",
+	"name": "Aqrabi",
+	"wiki": "Aqrabi",
+	"importance": 12,
+	"from": "1800~c",
+	"to": "1967",
+	"point": [
+		44.5,
+		12.53
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q617078",
+	"name": "People's Republic of Mozambique",
+	"wiki": "People's_Republic_of_Mozambique",
+	"importance": 31,
+	"from": "1975-06-25",
+	"to": "1990-12-01",
+	"point": [
+		35,
+		18.25
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1029"
+		}
+	]
+}

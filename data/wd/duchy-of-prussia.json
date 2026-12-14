@@ -1,0 +1,31 @@
+{
+	"wd": "Q153091",
+	"name": "Duchy of Prussia",
+	"wiki": "Duchy_of_Prussia",
+	"importance": 50,
+	"from": "1525",
+	"to": "1618",
+	"point": [
+		20.483333333,
+		55.733333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q157367"
+		},
+		{
+			"type": "follows",
+			"wd": "Q156020"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q103801"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q27306"
+		}
+	]
+}

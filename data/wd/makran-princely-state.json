@@ -1,0 +1,19 @@
+{
+	"wd": "Q2989469",
+	"name": "Makran",
+	"wiki": "Makran_(princely_state)",
+	"importance": 14,
+	"from": "1701~c",
+	"to": "1955",
+	"point": [
+		63.054444444,
+		26.003055555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

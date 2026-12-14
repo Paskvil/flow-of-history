@@ -1,0 +1,19 @@
+{
+	"wd": "Q694594",
+	"name": "Duchy of Bremen and Verden",
+	"wiki": "Bremen-Verden",
+	"importance": 23,
+	"from": "1648",
+	"to": "1823",
+	"point": [
+		9.47638889,
+		53.60083333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q837128"
+		}
+	]
+}

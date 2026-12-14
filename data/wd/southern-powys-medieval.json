@@ -1,0 +1,19 @@
+{
+	"wd": "Q2670639",
+	"name": "Powys Wenwynwyn",
+	"wiki": "Southern_Powys_(medieval)",
+	"importance": 11,
+	"from": "1160",
+	"to": "1283",
+	"point": [
+		-4.016666666,
+		53.233333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q769782"
+		}
+	]
+}

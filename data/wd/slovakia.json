@@ -1,0 +1,119 @@
+{
+	"wd": "Q214",
+	"name": "Slovakia",
+	"wiki": "Slovakia",
+	"importance": 340,
+	"state": true,
+	"from": "1993-01-01",
+	"point": [
+		19.7,
+		48.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1998866"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3496420"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1998866"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3496420"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q6468838",
+			"name": "President of Slovakia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q154346",
+			"name": "Jozef Tiso",
+			"wiki": "Jozef_Tiso",
+			"office": "Q6468838",
+			"from": "1939-10-26",
+			"to": "1945-04-03"
+		},
+		{
+			"wd": "Q356990",
+			"name": "Michal Kováč",
+			"wiki": "Michal_Kováč",
+			"office": "Q6468838",
+			"from": "1993-03-02",
+			"to": "1998-03-02"
+		},
+		{
+			"wd": "Q316526",
+			"name": "Vladimír Mečiar",
+			"wiki": "Vladimír_Mečiar",
+			"office": "Q6468838",
+			"from": "1998-03-02",
+			"to": "1998-10-30"
+		},
+		{
+			"wd": "Q57295",
+			"name": "Ivan Gašparovič",
+			"wiki": "Ivan_Gašparovič",
+			"office": "Q6468838",
+			"from": "1998-07-14",
+			"to": "1998-10-30"
+		},
+		{
+			"wd": "Q212765",
+			"name": "Mikuláš Dzurinda",
+			"wiki": "Mikuláš_Dzurinda",
+			"office": "Q6468838",
+			"from": "1998-10-30",
+			"to": "1999-06-15"
+		},
+		{
+			"wd": "Q163813",
+			"name": "Rudolf Schuster",
+			"wiki": "Rudolf_Schuster",
+			"office": "Q6468838",
+			"from": "1999-06-15",
+			"to": "2004-06-15"
+		},
+		{
+			"wd": "Q57295",
+			"name": "Ivan Gašparovič",
+			"wiki": "Ivan_Gašparovič",
+			"office": "Q6468838",
+			"from": "2004-06-15",
+			"to": "2014-06-15"
+		},
+		{
+			"wd": "Q12762303",
+			"name": "Andrej Kiska",
+			"wiki": "Andrej_Kiska",
+			"office": "Q6468838",
+			"from": "2014-06-15",
+			"to": "2019-06-15"
+		},
+		{
+			"wd": "Q26273268",
+			"name": "Zuzana Čaputová",
+			"wiki": "Zuzana_Čaputová",
+			"office": "Q6468838",
+			"from": "2019-06-15",
+			"to": "2024-06-15"
+		},
+		{
+			"wd": "Q17330556",
+			"name": "Peter Pellegrini",
+			"wiki": "Peter_Pellegrini",
+			"office": "Q6468838",
+			"from": "2024-06-15"
+		}
+	]
+}

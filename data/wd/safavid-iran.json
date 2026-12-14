@@ -1,0 +1,140 @@
+{
+	"wd": "Q18234383",
+	"name": "Safavid Iran",
+	"wiki": "Safavid_Iran",
+	"importance": 62,
+	"from": "1501",
+	"to": "1736-03-08",
+	"point": [
+		50,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q63149558"
+		},
+		{
+			"type": "follows",
+			"wd": "Q117208"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1642939"
+		},
+		{
+			"type": "follows",
+			"wd": "Q484195"
+		},
+		{
+			"type": "follows",
+			"wd": "Q4896318"
+		},
+		{
+			"type": "follows",
+			"wd": "Q555994"
+		},
+		{
+			"type": "follows",
+			"wd": "Q5964522"
+		},
+		{
+			"type": "follows",
+			"wd": "Q6395203"
+		},
+		{
+			"type": "follows",
+			"wd": "Q6845343"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q20110796",
+			"name": "list of Safavid monarchs",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q214559",
+			"name": "Ismail I",
+			"wiki": "Ismail_I",
+			"office": "Q20110796",
+			"from": "1502-01-01",
+			"to": "1524-06-02"
+		},
+		{
+			"wd": "Q298410",
+			"name": "Tahmasp I",
+			"wiki": "Tahmasp_I",
+			"office": "Q20110796",
+			"from": "1524-06-02",
+			"to": "1576-06-04"
+		},
+		{
+			"wd": "Q123088",
+			"name": "Ismail II",
+			"wiki": "Ismail_II",
+			"office": "Q20110796",
+			"from": "1576-09-01",
+			"to": "1577-12-04"
+		},
+		{
+			"wd": "Q353091",
+			"name": "Mohammad Khodabanda",
+			"wiki": "Mohammad_Khodabanda",
+			"office": "Q20110796",
+			"from": "1578-02-21",
+			"to": "1587-10"
+		},
+		{
+			"wd": "Q171349",
+			"name": "Abbas the Great",
+			"wiki": "Abbas_the_Great",
+			"office": "Q20110796",
+			"from": "1588-10-01",
+			"to": "1629-01-19"
+		},
+		{
+			"wd": "Q355327",
+			"name": "Safi of Persia",
+			"wiki": "Safi_of_Persia",
+			"office": "Q20110796",
+			"from": "1629-01-28",
+			"to": "1642-05-02"
+		},
+		{
+			"wd": "Q287081",
+			"name": "Abbas II of Persia",
+			"wiki": "Abbas_II_of_Persia",
+			"office": "Q20110796",
+			"from": "1642-05-15",
+			"to": "1666-10-26"
+		},
+		{
+			"wd": "Q210704",
+			"name": "Suleiman I of Persia",
+			"wiki": "Suleiman_I_of_Persia",
+			"office": "Q20110796",
+			"from": "1666-11-01",
+			"to": "1694-07-29"
+		},
+		{
+			"wd": "Q446965",
+			"name": "Sultan Husayn",
+			"wiki": "Soltan_Hoseyn",
+			"office": "Q20110796",
+			"from": "1694",
+			"to": "1722"
+		},
+		{
+			"wd": "Q374516",
+			"name": "Tahmasp II",
+			"wiki": "Tahmasp_II",
+			"office": "Q20110796",
+			"from": "1729",
+			"to": "1732-09-07"
+		}
+	]
+}

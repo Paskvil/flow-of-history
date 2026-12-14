@@ -1,0 +1,27 @@
+{
+	"wd": "Q659312",
+	"name": "Ligurian Republic",
+	"wiki": "Ligurian_Republic",
+	"importance": 41,
+	"from": "1797-06-14",
+	"to": "1805-06-04",
+	"point": [
+		8.933888888,
+		44.407222222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1452646"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q71084"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q174306"
+		}
+	]
+}

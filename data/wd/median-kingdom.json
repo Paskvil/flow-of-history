@@ -1,0 +1,42 @@
+{
+	"wd": "Q20437507",
+	"name": "Median Kingdom",
+	"wiki": "Median_kingdom",
+	"importance": 43,
+	"from": "-677?",
+	"to": "-549?",
+	"point": [
+		48.516247,
+		34.8065
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q389688"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21011242",
+			"name": "King of Media",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q332578",
+			"name": "Deioces",
+			"wiki": "Deioces",
+			"office": "Q21011242",
+			"from": "-699",
+			"to": "-677"
+		},
+		{
+			"wd": "Q1851846",
+			"name": "Medus",
+			"wiki": "Medus",
+			"office": "Q21011242"
+		}
+	]
+}

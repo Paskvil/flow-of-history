@@ -1,0 +1,27 @@
+{
+	"wd": "Q697787",
+	"name": "Duchy of Limburg",
+	"wiki": "Duchy_of_Limburg",
+	"importance": 32,
+	"from": "1065",
+	"to": "1795",
+	"point": [
+		5.933333333,
+		50.616666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "follows",
+			"wd": "Q66586798"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	]
+}

@@ -1,0 +1,137 @@
+{
+	"wd": "Q796",
+	"name": "Iraq",
+	"wiki": "Iraq",
+	"importance": 350,
+	"state": true,
+	"from": "1932",
+	"point": [
+		43,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q149805"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q965174"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q889817",
+			"name": "President of Iraq",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1193377",
+			"name": "Muhammad Najib Al-Rubaiy",
+			"wiki": "Muhammad_Najib_ar-Ruba'i",
+			"office": "Q889817",
+			"from": "1958-07-14",
+			"to": "1963-02-08"
+		},
+		{
+			"wd": "Q307494",
+			"name": "Abdul Salam Arif",
+			"wiki": "Abdul_Salam_Arif",
+			"office": "Q889817",
+			"from": "1963-02-08",
+			"to": "1966-04-13"
+		},
+		{
+			"wd": "Q307459",
+			"name": "Abd ar-Rahman al-Bazzaz",
+			"wiki": "Abdul-Rahman_al-Bazzaz",
+			"office": "Q889817",
+			"from": "1966-04-13",
+			"to": "1966-04-16"
+		},
+		{
+			"wd": "Q307393",
+			"name": "Abdul Rahman Arif",
+			"wiki": "Abdul_Rahman_Arif",
+			"office": "Q889817",
+			"from": "1966-04-16",
+			"to": "1968-07-17"
+		},
+		{
+			"wd": "Q238046",
+			"name": "Ahmed Hassan al-Bakr",
+			"wiki": "Ahmed_Hassan_al-Bakr",
+			"office": "Q889817",
+			"from": "1968-07-17",
+			"to": "1979-07-16"
+		},
+		{
+			"wd": "Q1316",
+			"name": "Saddam Hussein",
+			"wiki": "Saddam_Hussein",
+			"office": "Q889817",
+			"from": "1979-07-16",
+			"to": "2003-04-09"
+		},
+		{
+			"wd": "Q180911",
+			"name": "Ghazi Mashal Ajil al-Yawer",
+			"wiki": "Ghazi_Mashal_Ajil_al-Yawer",
+			"office": "Q889817",
+			"from": "2004-06-28",
+			"to": "2005-04-07"
+		},
+		{
+			"wd": "Q57306",
+			"name": "Jalal Talabani",
+			"wiki": "Jalal_Talabani",
+			"office": "Q889817",
+			"from": "2005-04-07",
+			"to": "2014-07-24"
+		},
+		{
+			"wd": "Q17410819",
+			"name": "Fuad Masum",
+			"wiki": "Fuad_Masum",
+			"office": "Q889817",
+			"from": "2014-07-24",
+			"to": "2018-10-02"
+		},
+		{
+			"wd": "Q808173",
+			"name": "Barham Salih",
+			"wiki": "Barham_Salih",
+			"office": "Q889817",
+			"from": "2018-10-02",
+			"to": "2022-10-13"
+		},
+		{
+			"wd": "Q6496078",
+			"name": "Abdul Latif Rashid",
+			"wiki": "Abdul_Latif_Rashid",
+			"office": "Q889817",
+			"from": "2022-10-13",
+			"to": "2026-04-11"
+		},
+		{
+			"wd": "Q115579547",
+			"name": "Nizar Amidi",
+			"wiki": "Nizar_Amidi",
+			"office": "Q889817",
+			"from": "2026-04-12"
+		},
+		{
+			"wd": "Q16051068",
+			"name": "Hussein 'Abid al-Majid",
+			"office": "Q889817"
+		},
+		{
+			"wd": "Q12239166",
+			"name": "Q12239166",
+			"office": "Q889817"
+		}
+	]
+}

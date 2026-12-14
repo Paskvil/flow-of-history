@@ -1,0 +1,23 @@
+{
+	"wd": "Q2670895",
+	"name": "Taifa of Alpuente",
+	"wiki": "Taifa_of_Alpuente",
+	"importance": 14,
+	"from": "1009",
+	"to": "1106",
+	"point": [
+		-1.01389,
+		39.8778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q75613"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171740"
+		}
+	]
+}

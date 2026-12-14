@@ -1,0 +1,207 @@
+{
+	"wd": "Q200262",
+	"name": "Kingdom of Navarre",
+	"wiki": "Kingdom_of_Navarre",
+	"importance": 65,
+	"from": "1162?",
+	"to": "1841",
+	"point": [
+		-1.642777777,
+		42.816944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q111628725"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q63021609"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446210"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q12370914",
+			"name": "King of Navarre",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q29166132",
+			"name": "Sovereign of Navarre",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q318258",
+			"name": "Sancho VI of Navarre",
+			"wiki": "Sancho_VI_of_Navarre",
+			"office": "Q29166132",
+			"from": "1162",
+			"to": "1194"
+		},
+		{
+			"wd": "Q318272",
+			"name": "Sancho VII of Navarre",
+			"wiki": "Sancho_VII_of_Navarre",
+			"office": "Q29166132",
+			"from": "1194",
+			"to": "1234"
+		},
+		{
+			"wd": "Q314562",
+			"name": "Theobald I of Navarre",
+			"wiki": "Theobald_I_of_Navarre",
+			"office": "Q29166132",
+			"from": "1234",
+			"to": "1253"
+		},
+		{
+			"wd": "Q351859",
+			"name": "Theobald II of Navarre",
+			"wiki": "Theobald_II_of_Navarre",
+			"office": "Q29166132",
+			"from": "1253",
+			"to": "1270"
+		},
+		{
+			"wd": "Q366919",
+			"name": "Henry I of Navarre",
+			"wiki": "Henry_I_of_Navarre",
+			"office": "Q29166132",
+			"from": "1271",
+			"to": "1274"
+		},
+		{
+			"wd": "Q229189",
+			"name": "Joan I of Navarre",
+			"wiki": "Joan_I_of_Navarre",
+			"office": "Q29166132",
+			"from": "1284",
+			"to": "1305-04-10"
+		},
+		{
+			"wd": "Q8384",
+			"name": "Louis X of France",
+			"wiki": "Louis_X_of_France",
+			"office": "Q29166132",
+			"from": "1305-04-12",
+			"to": "1316-06-13"
+		},
+		{
+			"wd": "Q8404",
+			"name": "John I of France",
+			"wiki": "John_I_of_France",
+			"office": "Q29166132",
+			"from": "1316-11-22",
+			"to": "1316-11-27"
+		},
+		{
+			"wd": "Q8433",
+			"name": "Philip V of France",
+			"wiki": "Philip_V_of_France",
+			"office": "Q29166132",
+			"from": "1316-11-27",
+			"to": "1322-01-11"
+		},
+		{
+			"wd": "Q174964",
+			"name": "Charles IV of France",
+			"wiki": "Charles_IV_of_France",
+			"office": "Q29166132",
+			"from": "1322-01-11",
+			"to": "1328-02-09"
+		},
+		{
+			"wd": "Q230031",
+			"name": "Joan II of Navarre",
+			"wiki": "Joan_II_of_Navarre",
+			"office": "Q29166132",
+			"from": "1328",
+			"to": "1349"
+		},
+		{
+			"wd": "Q43082",
+			"name": "Charles II of Navarre",
+			"wiki": "Charles_II_of_Navarre",
+			"office": "Q29166132",
+			"from": "1349",
+			"to": "1387"
+		},
+		{
+			"wd": "Q358365",
+			"name": "Charles III of Navarre",
+			"wiki": "Charles_III_of_Navarre",
+			"office": "Q29166132",
+			"from": "1387",
+			"to": "1425"
+		},
+		{
+			"wd": "Q233865",
+			"name": "Blanche I of Navarre",
+			"wiki": "Blanche_I_of_Navarre",
+			"office": "Q29166132",
+			"from": "1425-09-17",
+			"to": "1441-04-10"
+		},
+		{
+			"wd": "Q470641",
+			"name": "Charles, Prince of Viana",
+			"wiki": "Charles,_Prince_of_Viana",
+			"office": "Q29166132",
+			"from": "1441",
+			"to": "1461"
+		},
+		{
+			"wd": "Q853282",
+			"name": "Blanche II of Navarre",
+			"wiki": "Blanche_II_of_Navarre",
+			"office": "Q29166132",
+			"from": "1461",
+			"to": "1464"
+		},
+		{
+			"wd": "Q312328",
+			"name": "John II of Aragon",
+			"wiki": "John_II_of_Aragon",
+			"office": "Q29166132",
+			"from": "1464",
+			"to": "1479-01-29"
+		},
+		{
+			"wd": "Q236889",
+			"name": "Leonor I of Navarre",
+			"wiki": "Eleanor_of_Navarre",
+			"office": "Q29166132",
+			"from": "1479-02-06",
+			"to": "1479-02-21"
+		},
+		{
+			"wd": "Q363572",
+			"name": "Francis Phoebus of Navarre",
+			"wiki": "Francis_Phoebus",
+			"office": "Q29166132",
+			"from": "1479-03-04",
+			"to": "1483"
+		},
+		{
+			"wd": "Q236896",
+			"name": "Catherine of Navarre",
+			"wiki": "Catherine_of_Navarre",
+			"office": "Q29166132",
+			"from": "1483-01-30",
+			"to": "1512-02-22"
+		},
+		{
+			"wd": "Q381250",
+			"name": "Sancho II of Pamplona",
+			"wiki": "Sancho_II_of_Pamplona",
+			"office": "Q12370914"
+		}
+	]
+}

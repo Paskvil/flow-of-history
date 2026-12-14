@@ -1,0 +1,27 @@
+{
+	"wd": "Q950644",
+	"name": "Carpatho-Ukraine",
+	"wiki": "Carpatho-Ukraine",
+	"importance": 25,
+	"from": "1939-03-15",
+	"to": "1939-03-18",
+	"point": [
+		23.066666666,
+		48.433333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q600018"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2454585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q90886998"
+		}
+	]
+}

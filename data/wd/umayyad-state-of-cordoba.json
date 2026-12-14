@@ -1,0 +1,128 @@
+{
+	"wd": "Q1337854",
+	"name": "Emirate of Córdoba",
+	"wiki": "Umayyad_state_of_Córdoba",
+	"importance": 59,
+	"from": "756",
+	"to": "929",
+	"point": [
+		-4.78,
+		37.88
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q171740"
+		},
+		{
+			"type": "follows",
+			"wd": "Q6159007"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6159007"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q14565744",
+			"name": "emir of Cordoba",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q29000",
+			"name": "Abd ar-Rahman I",
+			"wiki": "Abd_al-Rahman_I",
+			"office": "Q14565744",
+			"from": "756",
+			"to": "788"
+		},
+		{
+			"wd": "Q348593",
+			"name": "Hisham I of Córdoba",
+			"wiki": "Hisham_I_of_Córdoba",
+			"office": "Q14565744",
+			"from": "788-10-09",
+			"to": "796-04-20"
+		},
+		{
+			"wd": "Q284558",
+			"name": "Al-Hakam I",
+			"wiki": "Al-Hakam_I",
+			"office": "Q14565744",
+			"from": "796-06-16",
+			"to": "822-05-25"
+		},
+		{
+			"wd": "Q307412",
+			"name": "Abd ar-Rahman II",
+			"wiki": "Abd_al-Rahman_II",
+			"office": "Q14565744",
+			"from": "822",
+			"to": "852"
+		},
+		{
+			"wd": "Q356624",
+			"name": "Muhammad I of Córdoba",
+			"wiki": "Muhammad_I_of_Córdoba",
+			"office": "Q14565744",
+			"from": "852",
+			"to": "886"
+		},
+		{
+			"wd": "Q284775",
+			"name": "Al-Mundhir of Córdoba",
+			"wiki": "Al-Mundhir_of_Córdoba",
+			"office": "Q14565744",
+			"from": "886",
+			"to": "888"
+		},
+		{
+			"wd": "Q307680",
+			"name": "Abdullah ibn Muhammad al-Umawi",
+			"wiki": "Abdullah_of_Córdoba",
+			"office": "Q14565744",
+			"from": "888",
+			"to": "912"
+		},
+		{
+			"wd": "Q190418",
+			"name": "Abd-ar-Rahman III",
+			"wiki": "Abd_al-Rahman_III",
+			"office": "Q14565744",
+			"from": "912-10-26",
+			"to": "929-01-21"
+		},
+		{
+			"wd": "Q12223828",
+			"name": "Abd al-Malik ibn Umar ibn Marwan",
+			"wiki": "Abd_al-Malik_ibn_Umar_ibn_Marwan",
+			"office": "Q14565744"
+		},
+		{
+			"wd": "Q5678564",
+			"name": "Ibn al-Qitt",
+			"wiki": "Ibn_al-Qitt",
+			"office": "Q14565744"
+		},
+		{
+			"wd": "Q12216109",
+			"name": "Said bin Mundhir al-Qurashi",
+			"office": "Q14565744"
+		},
+		{
+			"wd": "Q12216695",
+			"name": "Sulayman ibn Abd al-Rahman al-Dakhil",
+			"office": "Q14565744"
+		},
+		{
+			"wd": "Q7876443",
+			"name": "Ubayd Allah Abu Marwan",
+			"wiki": "Ubayd_Allah_Abu_Marwan",
+			"office": "Q14565744"
+		}
+	]
+}

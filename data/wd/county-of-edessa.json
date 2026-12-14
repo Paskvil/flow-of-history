@@ -1,0 +1,19 @@
+{
+	"wd": "Q232806",
+	"name": "County of Edessa",
+	"wiki": "County_of_Edessa",
+	"importance": 52,
+	"from": "1098",
+	"to": "1150",
+	"point": [
+		38.776111111,
+		37.176388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		}
+	]
+}

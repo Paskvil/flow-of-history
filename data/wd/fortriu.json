@@ -1,0 +1,19 @@
+{
+	"wd": "Q567986",
+	"name": "Fortriu",
+	"wiki": "Fortriu",
+	"importance": 21,
+	"from": "430",
+	"to": "848",
+	"point": [
+		-4.21666667,
+		57.48333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1991742"
+		}
+	]
+}

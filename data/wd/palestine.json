@@ -1,0 +1,37 @@
+{
+	"wd": "Q219060",
+	"name": "Palestine",
+	"wiki": "Palestine",
+	"importance": 227,
+	"state": true,
+	"from": "1988-11-15",
+	"point": [
+		35.25,
+		32
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q3911022",
+			"name": "president of the State of Palestine",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q34211",
+			"name": "Yasser Arafat",
+			"wiki": "Yasser_Arafat",
+			"office": "Q3911022",
+			"from": "1989-04-02",
+			"to": "2004-11-11"
+		},
+		{
+			"wd": "Q127998",
+			"name": "Mahmoud Abbas",
+			"wiki": "Mahmoud_Abbas",
+			"office": "Q3911022",
+			"from": "2008-10-14"
+		}
+	]
+}

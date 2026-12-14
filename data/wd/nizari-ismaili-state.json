@@ -1,0 +1,112 @@
+{
+	"wd": "Q6563843",
+	"name": "Nizari Ismaili state",
+	"wiki": "Nizari_Ismaili_state",
+	"importance": 12,
+	"from": "1090",
+	"to": "1256",
+	"point": [
+		50.586111111,
+		36.444722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q207044"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3431885"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3708094"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3813830"
+		},
+		{
+			"type": "follows",
+			"wd": "Q63134381"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12557"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q97012020",
+			"name": "Lord of Alamut",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q124745907",
+			"name": "Hasan-i Sabbah",
+			"wiki": "Hasan-i_Sabbah",
+			"office": "Q97012020",
+			"from": "1090-09-10",
+			"to": "1124-06-19"
+		},
+		{
+			"wd": "Q404118",
+			"name": "Kiya Buzrug-Ummid",
+			"wiki": "Kiya_Buzurg-Ummid",
+			"office": "Q97012020",
+			"from": "1124-06-19",
+			"to": "1138-02-16"
+		},
+		{
+			"wd": "Q12240102",
+			"name": "Muhammad ibn Buzurg-Ummid",
+			"wiki": "Muhammad_ibn_Buzurg-Ummid",
+			"office": "Q97012020",
+			"from": "1138-02-16",
+			"to": "1162-02-27"
+		},
+		{
+			"wd": "Q403911",
+			"name": "Hassan II",
+			"wiki": "Hassan_II_of_Alamut",
+			"office": "Q97012020",
+			"from": "1162-02-27",
+			"to": "1166-01-17"
+		},
+		{
+			"wd": "Q404174",
+			"name": "Nur al-Din Muhammad II",
+			"wiki": "Muhammad_II_of_Alamut",
+			"office": "Q97012020",
+			"from": "1166",
+			"to": "1210"
+		},
+		{
+			"wd": "Q404069",
+			"name": "Jalal al-Din Hassan III",
+			"wiki": "Hassan_III_of_Alamut",
+			"office": "Q97012020",
+			"from": "1210",
+			"to": "1221"
+		},
+		{
+			"wd": "Q403910",
+			"name": "Ala al-Din Muhammad III",
+			"wiki": "Muhammad_III_of_Alamut",
+			"office": "Q97012020",
+			"from": "1221",
+			"to": "1255-12-08"
+		},
+		{
+			"wd": "Q404123",
+			"name": "Rukn al-Din Khurshah",
+			"wiki": "Rukn_al-Din_Khurshah",
+			"office": "Q97012020",
+			"from": "1255-12-08",
+			"to": "1256-11-26"
+		}
+	]
+}

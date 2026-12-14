@@ -1,0 +1,19 @@
+{
+	"wd": "Q303836",
+	"name": "Republic of Tarnobrzeg",
+	"wiki": "Republic_of_Tarnobrzeg",
+	"importance": 12,
+	"from": "1918-11-06",
+	"to": "1919-01-11",
+	"point": [
+		21.683333333,
+		50.583333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q36"
+		}
+	]
+}

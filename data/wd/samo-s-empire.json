@@ -1,0 +1,47 @@
+{
+	"wd": "Q149427",
+	"name": "Samo's realm",
+	"wiki": "Samo's_Empire",
+	"importance": 29,
+	"from": "623",
+	"to": "658",
+	"point": [
+		16.98333333,
+		48.17388889
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q146246"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q193152"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q28411"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q36"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q501754"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q837326"
+		},
+		{
+			"type": "follows",
+			"wd": "Q146246"
+		},
+		{
+			"type": "follows",
+			"wd": "Q28411"
+		}
+	]
+}

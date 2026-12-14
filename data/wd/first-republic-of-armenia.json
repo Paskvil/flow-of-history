@@ -1,0 +1,35 @@
+{
+	"wd": "Q139670",
+	"name": "First Republic of Armenia",
+	"wiki": "First_Republic_of_Armenia",
+	"importance": 53,
+	"from": "1918-05-28",
+	"to": "1920-12-02",
+	"point": [
+		44.514166666,
+		40.176111111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q90579326"
+		},
+		{
+			"type": "follows",
+			"wd": "Q330756"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1926064"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q90579326"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q330756"
+		}
+	]
+}

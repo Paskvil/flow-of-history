@@ -1,0 +1,31 @@
+{
+	"wd": "Q212278",
+	"name": "Kingdom of Holland",
+	"wiki": "Kingdom_of_Holland",
+	"importance": 56,
+	"from": "1806-06-05",
+	"to": "1810-07-09",
+	"point": [
+		4.31,
+		52.08
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q71084"
+		},
+		{
+			"type": "follows",
+			"wd": "Q13134747"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q165269"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q188553"
+		}
+	]
+}

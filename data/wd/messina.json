@@ -1,0 +1,18 @@
+{
+	"wd": "Q13666",
+	"name": "Messina",
+	"wiki": "Messina",
+	"importance": 139,
+	"from": "-800~c",
+	"point": [
+		15.554166666,
+		38.193611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q4023782"
+		}
+	]
+}

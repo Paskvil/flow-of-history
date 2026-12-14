@@ -1,0 +1,38 @@
+{
+	"wd": "Q20135",
+	"name": "Grand Duchy of Hesse",
+	"wiki": "Grand_Duchy_of_Hesse",
+	"importance": 43,
+	"from": "1806",
+	"to": "1918",
+	"point": [
+		8.65,
+		49.8667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q694231"
+		},
+		{
+			"type": "follows",
+			"wd": "Q693551"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q694231"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q137218128",
+			"name": "Grand dukes of Hesse",
+			"via": "P1906"
+		}
+	]
+}

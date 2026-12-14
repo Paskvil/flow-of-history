@@ -1,0 +1,23 @@
+{
+	"wd": "Q2295939",
+	"name": "Duchy of Gascony",
+	"wiki": "Duchy_of_Gascony",
+	"importance": 26,
+	"from": "602",
+	"to": "1453",
+	"point": [
+		-0.579444444,
+		44.837777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3446210"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1552899"
+		}
+	]
+}

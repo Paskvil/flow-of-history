@@ -1,0 +1,23 @@
+{
+	"wd": "Q79965",
+	"name": "Golden Horde",
+	"wiki": "Golden_Horde",
+	"importance": 98,
+	"from": "1243",
+	"to": "1502-07-08",
+	"point": [
+		60,
+		52
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q10957559"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2341105"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q616915",
+	"name": "Duchy of Poland",
+	"wiki": "Duchy_of_Poland_(1138–1227)",
+	"importance": 10,
+	"from": "1138",
+	"to": "1320-01-28",
+	"point": [
+		19.937222222,
+		50.061388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3446214"
+		}
+	]
+}

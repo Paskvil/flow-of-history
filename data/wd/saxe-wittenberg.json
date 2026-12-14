@@ -1,0 +1,23 @@
+{
+	"wd": "Q693562",
+	"name": "Duchy of Saxe-Wittenberg",
+	"wiki": "Saxe-Wittenberg",
+	"importance": 25,
+	"from": "1296",
+	"to": "1423",
+	"point": [
+		12.6484,
+		51.8671
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q156199"
+		},
+		{
+			"type": "follows",
+			"wd": "Q164092"
+		}
+	]
+}

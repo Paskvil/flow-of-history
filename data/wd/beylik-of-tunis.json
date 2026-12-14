@@ -1,0 +1,19 @@
+{
+	"wd": "Q4899891",
+	"name": "Beylik of Tunis",
+	"wiki": "Beylik_of_Tunis",
+	"importance": 21,
+	"from": "1705-07-15",
+	"to": "1881-05-12",
+	"point": [
+		10.18,
+		36.800833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q948"
+		}
+	]
+}

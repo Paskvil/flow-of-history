@@ -1,0 +1,111 @@
+{
+	"wd": "Q217",
+	"name": "Moldova",
+	"wiki": "Moldova",
+	"importance": 330,
+	"state": true,
+	"from": "1991-08-27",
+	"point": [
+		28.516667,
+		47.25
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q170895"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2504040"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q170895"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q312271",
+			"name": "President of Moldova",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q347679",
+			"name": "Mircea Snegur",
+			"wiki": "Mircea_Snegur",
+			"office": "Q312271",
+			"from": "1990-09-03",
+			"to": "1997-01-15"
+		},
+		{
+			"wd": "Q355874",
+			"name": "Petru Lucinschi",
+			"wiki": "Petru_Lucinschi",
+			"office": "Q312271",
+			"from": "1997-01-15",
+			"to": "2001-04-07"
+		},
+		{
+			"wd": "Q189435",
+			"name": "Vladimir Voronin",
+			"wiki": "Vladimir_Voronin",
+			"office": "Q312271",
+			"from": "2001-04-07",
+			"to": "2009-09-11"
+		},
+		{
+			"wd": "Q294473",
+			"name": "Mihai Ghimpu",
+			"wiki": "Mihai_Ghimpu",
+			"office": "Q312271",
+			"from": "2009-09-11",
+			"to": "2010-12-28"
+		},
+		{
+			"wd": "Q57685",
+			"name": "Vlad Filat",
+			"wiki": "Vlad_Filat",
+			"office": "Q312271",
+			"from": "2010-12-28",
+			"to": "2010-12-30"
+		},
+		{
+			"wd": "Q312340",
+			"name": "Marian Lupu",
+			"wiki": "Marian_Lupu",
+			"office": "Q312271",
+			"from": "2010-12-30",
+			"to": "2012-03-23"
+		},
+		{
+			"wd": "Q57478",
+			"name": "Nicolae Timofti",
+			"wiki": "Nicolae_Timofti",
+			"office": "Q312271",
+			"from": "2012-03-22",
+			"to": "2016-12-23"
+		},
+		{
+			"wd": "Q4164146",
+			"name": "Igor Dodon",
+			"wiki": "Igor_Dodon",
+			"office": "Q312271",
+			"from": "2016-12-23",
+			"to": "2020-12-24"
+		},
+		{
+			"wd": "Q15071069",
+			"name": "Maia Sandu",
+			"wiki": "Maia_Sandu",
+			"office": "Q312271",
+			"from": "2020-12-24"
+		}
+	]
+}

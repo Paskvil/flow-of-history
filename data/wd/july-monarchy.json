@@ -1,0 +1,31 @@
+{
+	"wd": "Q58202",
+	"name": "July Monarchy",
+	"wiki": "July_Monarchy",
+	"importance": 55,
+	"from": "1830",
+	"to": "1848-02-24",
+	"point": [
+		2.483333,
+		48.816667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q58326"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2358039"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58326"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q207162"
+		}
+	]
+}

@@ -1,0 +1,1002 @@
+{
+	"wd": "Q228",
+	"name": "Andorra",
+	"wiki": "Andorra",
+	"importance": 333,
+	"state": true,
+	"from": "1278",
+	"point": [
+		1.6,
+		42.5425
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1514510"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15581"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q19808790",
+			"name": "Episcopal Co-Prince",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q19808845",
+			"name": "French co-prince of Andorra",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3375281",
+			"name": "Pere d'Urtx",
+			"wiki": "Pere_d'Urtx",
+			"office": "Q19808790",
+			"from": "1278",
+			"to": "1293-01-19"
+		},
+		{
+			"wd": "Q633333",
+			"name": "Roger-Bernard III, Count of Foix",
+			"wiki": "Roger-Bernard_III_of_Foix",
+			"office": "Q19808845",
+			"from": "1278",
+			"to": "1302-03-11"
+		},
+		{
+			"wd": "Q11924928",
+			"name": "Guillem de Montcada",
+			"wiki": "Guillem_de_Montcada",
+			"office": "Q19808790",
+			"from": "1295-12-26",
+			"to": "1308-11-11"
+		},
+		{
+			"wd": "Q726943",
+			"name": "Gaston I, Count of Foix",
+			"wiki": "Gaston_I_of_Foix",
+			"office": "Q19808845",
+			"from": "1302",
+			"to": "1315-12-21"
+		},
+		{
+			"wd": "Q55631158",
+			"name": "Ramon Trebaylla",
+			"wiki": "Ramon_Trebaylla",
+			"office": "Q19808790",
+			"from": "1308-08-06",
+			"to": "1326-05-20"
+		},
+		{
+			"wd": "Q612148",
+			"name": "Gaston II, Count of Foix",
+			"wiki": "Gaston_II_of_Foix",
+			"office": "Q19808845",
+			"from": "1315",
+			"to": "1343-10-04"
+		},
+		{
+			"wd": "Q55604220",
+			"name": "Arnau de Llordà",
+			"wiki": "Arnau_de_Llordà",
+			"office": "Q19808790",
+			"from": "1326",
+			"to": "1341"
+		},
+		{
+			"wd": "Q69818334",
+			"name": "Peter of Narbonne",
+			"wiki": "Peter_of_Narbonne_(bishop_of_Urgell)",
+			"office": "Q19808790",
+			"from": "1341-12-25",
+			"to": "1347"
+		},
+		{
+			"wd": "Q386816",
+			"name": "Gaston III, Count of Foix",
+			"wiki": "Gaston_III_of_Foix",
+			"office": "Q19808845",
+			"from": "1343-10-04",
+			"to": "1391-08-09"
+		},
+		{
+			"wd": "Q881087",
+			"name": "Niccolò Capocci",
+			"wiki": "Niccolò_Capocci",
+			"office": "Q19808790",
+			"from": "1348-06-21",
+			"to": "1350-12-25"
+		},
+		{
+			"wd": "Q64763202",
+			"name": "Hugo Desbach",
+			"office": "Q19808790",
+			"from": "1351-11-02",
+			"to": "1361-02-28"
+		},
+		{
+			"wd": "Q61740881",
+			"name": "Guillem Arnau i Patau",
+			"office": "Q19808790",
+			"from": "1361",
+			"to": "1364"
+		},
+		{
+			"wd": "Q108524069",
+			"name": "Pere de Luna",
+			"office": "Q19808790",
+			"from": "1365-02-18",
+			"to": "1370-09-28"
+		},
+		{
+			"wd": "Q61442877",
+			"name": "Berenguer de Eril",
+			"office": "Q19808790",
+			"from": "1370-09-28",
+			"to": "1387-05-11"
+		},
+		{
+			"wd": "Q16819619",
+			"name": "Galcerand de Vilanova",
+			"wiki": "Galcerand_de_Vilanova",
+			"office": "Q19808790",
+			"from": "1388-03-19",
+			"to": "1396"
+		},
+		{
+			"wd": "Q562433",
+			"name": "Matthew, Count of Foix",
+			"wiki": "Matthew,_Count_of_Foix",
+			"office": "Q19808845",
+			"from": "1391-08-09",
+			"to": "1396"
+		},
+		{
+			"wd": "Q16819619",
+			"name": "Galcerand de Vilanova",
+			"wiki": "Galcerand_de_Vilanova",
+			"office": "Q19808790",
+			"from": "1396",
+			"to": "1415-04-24"
+		},
+		{
+			"wd": "Q562433",
+			"name": "Matthew, Count of Foix",
+			"wiki": "Matthew,_Count_of_Foix",
+			"office": "Q19808845",
+			"from": "1396",
+			"to": "1398-08"
+		},
+		{
+			"wd": "Q632403",
+			"name": "Archambaud",
+			"wiki": "Archambaud_of_Grailly",
+			"office": "Q19808845",
+			"from": "1398",
+			"to": "1412"
+		},
+		{
+			"wd": "Q279418",
+			"name": "Isabella, Countess of Foix",
+			"wiki": "Isabella_of_Foix",
+			"office": "Q19808845",
+			"from": "1398-08",
+			"to": "1413"
+		},
+		{
+			"wd": "Q879187",
+			"name": "John I, Count of Foix",
+			"wiki": "John_I_of_Foix",
+			"office": "Q19808845",
+			"from": "1413",
+			"to": "1436-05-13"
+		},
+		{
+			"wd": "Q16206219",
+			"name": "Francesc de Tovia",
+			"wiki": "Francesc_de_Tovia",
+			"office": "Q19808790",
+			"from": "1416",
+			"to": "1436"
+		},
+		{
+			"wd": "Q372977",
+			"name": "Gaston IV of Foix",
+			"wiki": "Gaston_IV_of_Foix",
+			"office": "Q19808845",
+			"from": "1436-05-13",
+			"to": "1472-08-03"
+		},
+		{
+			"wd": "Q15947475",
+			"name": "Arnau Roger de Pallars",
+			"wiki": "Arnau_Roger_de_Pallars",
+			"office": "Q19808790",
+			"from": "1436-07-28",
+			"to": "1461-08-25"
+		},
+		{
+			"wd": "Q2535785",
+			"name": "Jaime Cardona",
+			"wiki": "Jaume_Cardona",
+			"office": "Q19808790",
+			"from": "1461-10-02",
+			"to": "1466-12-10"
+		},
+		{
+			"wd": "Q11835074",
+			"name": "Roderic de Borja i Escrivà",
+			"wiki": "Roderic_de_Borja_i_Escrivà",
+			"office": "Q19808790",
+			"from": "1467-12-06",
+			"to": "1472-12-20"
+		},
+		{
+			"wd": "Q363572",
+			"name": "Francis Phoebus of Navarre",
+			"wiki": "Francis_Phoebus",
+			"office": "Q19808845",
+			"from": "1472",
+			"to": "1483"
+		},
+		{
+			"wd": "Q3904360",
+			"name": "Pere Folc de Cardona",
+			"wiki": "Pedro_Folc_de_Cardona",
+			"office": "Q19808790",
+			"from": "1472-12-20",
+			"to": "1512"
+		},
+		{
+			"wd": "Q236896",
+			"name": "Catherine of Navarre",
+			"wiki": "Catherine_of_Navarre",
+			"office": "Q19808845",
+			"from": "1483-02-08",
+			"to": "1512"
+		},
+		{
+			"wd": "Q236896",
+			"name": "Catherine of Navarre",
+			"wiki": "Catherine_of_Navarre",
+			"office": "Q19808845",
+			"from": "1513",
+			"to": "1517-02-22"
+		},
+		{
+			"wd": "Q3904360",
+			"name": "Pere Folc de Cardona",
+			"wiki": "Pedro_Folc_de_Cardona",
+			"office": "Q19808790",
+			"from": "1513",
+			"to": "1515-01-18"
+		},
+		{
+			"wd": "Q20003480",
+			"name": "Joan d'Espés",
+			"office": "Q19808790",
+			"from": "1515-04-28",
+			"to": "1530-11-03"
+		},
+		{
+			"wd": "Q317506",
+			"name": "Henri II of Navarre",
+			"wiki": "Henry_II_of_Navarre",
+			"office": "Q19808845",
+			"from": "1517-02-22",
+			"to": "1555-06-04"
+		},
+		{
+			"wd": "Q61898689",
+			"name": "Pedro Jordán de Urríes",
+			"office": "Q19808790",
+			"from": "1532-05-25",
+			"to": "1533-01-20"
+		},
+		{
+			"wd": "Q23620254",
+			"name": "Francisco de Urries",
+			"wiki": "Francisco_de_Urríes",
+			"office": "Q19808790",
+			"from": "1534-06-18",
+			"to": "1551-11-05"
+		},
+		{
+			"wd": "Q11936956",
+			"name": "Miquel Despuig",
+			"office": "Q19808790",
+			"from": "1552-11-01",
+			"to": "1556-04-23"
+		},
+		{
+			"wd": "Q229286",
+			"name": "Jeanne d'Albret",
+			"wiki": "Jeanne_d'Albret",
+			"office": "Q19808845",
+			"from": "1555-06-04",
+			"to": "1572-06-19"
+		},
+		{
+			"wd": "Q61897210",
+			"name": "Juan García Pérez y Oliván",
+			"wiki": "Joan_Perez_Garcia_de_Olivan",
+			"office": "Q19808790",
+			"from": "1556-05-04",
+			"to": "1560-10-03"
+		},
+		{
+			"wd": "Q61748795",
+			"name": "Pere de Castellet d'Icard",
+			"office": "Q19808790",
+			"from": "1561-08-18",
+			"to": "1571-02-11"
+		},
+		{
+			"wd": "Q936976",
+			"name": "Henry IV of France",
+			"wiki": "Henry_IV_of_France",
+			"office": "Q19808845",
+			"from": "1572-06-19",
+			"to": "1610-05-14"
+		},
+		{
+			"wd": "Q5931395",
+			"name": "Joan Dimas Lloris",
+			"office": "Q19808790",
+			"from": "1572-06-19",
+			"to": "1576-07-14"
+		},
+		{
+			"wd": "Q11936920",
+			"name": "Miquel Jeroni Morell",
+			"office": "Q19808790",
+			"from": "1578-03-03",
+			"to": "1579-09-02"
+		},
+		{
+			"wd": "Q61982478",
+			"name": "Hug Ambròs de Montcada",
+			"office": "Q19808790",
+			"from": "1580-05-19",
+			"to": "1586-12-08"
+		},
+		{
+			"wd": "Q4212873",
+			"name": "Andrés Capella",
+			"office": "Q19808790",
+			"from": "1588-01-29",
+			"to": "1609-09-22"
+		},
+		{
+			"wd": "Q737533",
+			"name": "Louis XIII of France",
+			"wiki": "Louis_XIII",
+			"office": "Q19808845",
+			"from": "1610-05-14",
+			"to": "1643-05-14"
+		},
+		{
+			"wd": "Q62522762",
+			"name": "Bernat de Salbà i de Salbà",
+			"office": "Q19808790",
+			"from": "1610-05-26",
+			"to": "1620-02-24"
+		},
+		{
+			"wd": "Q9025037",
+			"name": "Luis Díez de Aux y Armendáriz",
+			"wiki": "Luis_Díez_de_Aux_y_Armendáriz",
+			"office": "Q19808790",
+			"from": "1622-08-08",
+			"to": "1627-01-03"
+		},
+		{
+			"wd": "Q27824292",
+			"name": "Antonio Pérez",
+			"wiki": "Antonio_Pérez_(bishop)",
+			"office": "Q19808790",
+			"from": "1627-05-17",
+			"to": "1633-02-21"
+		},
+		{
+			"wd": "Q20101436",
+			"name": "Pau Duran",
+			"wiki": "Pau_Duran",
+			"office": "Q19808790",
+			"from": "1634-01-09",
+			"to": "1651-02"
+		},
+		{
+			"wd": "Q7742",
+			"name": "Louis XIV of France",
+			"wiki": "Louis_XIV",
+			"office": "Q19808845",
+			"from": "1643-05-14",
+			"to": "1715-09-01"
+		},
+		{
+			"wd": "Q60582704",
+			"name": "Llorenç Barutell i Puigmarí",
+			"office": "Q19808790",
+			"from": "1651-02",
+			"to": "1659"
+		},
+		{
+			"wd": "Q16027545",
+			"name": "Juan Manuel de Espinosa",
+			"wiki": "Juan_Manuel_de_Espinosa",
+			"office": "Q19808790",
+			"from": "1653-05-25",
+			"to": "1663-11-26"
+		},
+		{
+			"wd": "Q17301516",
+			"name": "Melcior de Palau i Boscà",
+			"office": "Q19808790",
+			"from": "1664-04-04",
+			"to": "1670-04-29"
+		},
+		{
+			"wd": "Q61439140",
+			"name": "Pedro de Copons i de Teixidor",
+			"office": "Q19808790",
+			"from": "1670-12-22",
+			"to": "1681-03-16"
+		},
+		{
+			"wd": "Q21402392",
+			"name": "Joan Baptista Desbach i Martorell",
+			"office": "Q19808790",
+			"from": "1682-02-16",
+			"to": "1688-08-16"
+		},
+		{
+			"wd": "Q19301354",
+			"name": "Oleguer de Montserrat i Rufet",
+			"office": "Q19808790",
+			"from": "1689-05-23",
+			"to": "1694-10-19"
+		},
+		{
+			"wd": "Q36033725",
+			"name": "Francesc Julià Cano i Thebar",
+			"office": "Q19808790",
+			"from": "1695-07-04",
+			"to": "1714-01-17"
+		},
+		{
+			"wd": "Q35946084",
+			"name": "Simeó de Guinda i Apeztegui",
+			"office": "Q19808790",
+			"from": "1714-09-17",
+			"to": "1737-08-27"
+		},
+		{
+			"wd": "Q36208465",
+			"name": "Jorge Curado y Torreblanca",
+			"office": "Q19808790",
+			"from": "1738-05-05",
+			"to": "1747-05-12"
+		},
+		{
+			"wd": "Q6123037",
+			"name": "Sebastián de Emparan",
+			"wiki": "Sebastià_de_Victoria_Emparán_y_Loyola",
+			"office": "Q19808790",
+			"from": "1747-05-15",
+			"to": "1756-10-02"
+		},
+		{
+			"wd": "Q16853861",
+			"name": "Francisco José Catalán de Ocón",
+			"wiki": "Francesc_Josep_Catalán_de_Ocón",
+			"office": "Q19808790",
+			"from": "1757-03-28",
+			"to": "1762-09-08"
+		},
+		{
+			"wd": "Q16205948",
+			"name": "Francesc Fernández de Xátiva y Contreras",
+			"wiki": "Francisco_Fernández_de_Xátiva",
+			"office": "Q19808790",
+			"from": "1763-03-21",
+			"to": "1771-04-22"
+		},
+		{
+			"wd": "Q16206687",
+			"name": "Joaquín de Santiyán y Valdivielso",
+			"wiki": "Joaquín_de_Santiyán_y_Valdivieso",
+			"office": "Q19808790",
+			"from": "1771-10-03",
+			"to": "1779-03-01"
+		},
+		{
+			"wd": "Q7732",
+			"name": "Louis XVI of France",
+			"wiki": "Louis_XVI",
+			"office": "Q19808845",
+			"from": "1774-05-10",
+			"to": "1792-08-10"
+		},
+		{
+			"wd": "Q3810936",
+			"name": "Juan de García y Montenegro",
+			"wiki": "Juan_de_García_y_Montenegro",
+			"office": "Q19808790",
+			"from": "1780-09-18",
+			"to": "1783-05-23"
+		},
+		{
+			"wd": "Q1149286",
+			"name": "Josep de Boltas",
+			"wiki": "Josep_de_Boltas",
+			"office": "Q19808790",
+			"from": "1785-02-14",
+			"to": "1795-12-08"
+		},
+		{
+			"wd": "Q559215",
+			"name": "Francesc Antoni de la Dueña y Cisneros",
+			"wiki": "Francesc_Antoni_de_la_Dueña_y_Cisneros",
+			"office": "Q19808790",
+			"from": "1797-07-24",
+			"to": "1812-01-26"
+		},
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"office": "Q19808845",
+			"from": "1806",
+			"to": "1812-01-26"
+		},
+		{
+			"wd": "Q559215",
+			"name": "Francesc Antoni de la Dueña y Cisneros",
+			"wiki": "Francesc_Antoni_de_la_Dueña_y_Cisneros",
+			"office": "Q19808790",
+			"from": "1814-05-30",
+			"to": "1816-09-23"
+		},
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII of France",
+			"wiki": "Louis_XVIII",
+			"office": "Q19808845",
+			"from": "1814-05-30",
+			"to": "1815-03-20"
+		},
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"office": "Q19808845",
+			"from": "1815-03-20",
+			"to": "1815-06-22"
+		},
+		{
+			"wd": "Q7723",
+			"name": "Napoleon II",
+			"wiki": "Napoleon_II",
+			"office": "Q19808845",
+			"from": "1815-06-22",
+			"to": "1815-07-07"
+		},
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII of France",
+			"wiki": "Louis_XVIII",
+			"office": "Q19808845",
+			"from": "1815-07-08",
+			"to": "1824-09-16"
+		},
+		{
+			"wd": "Q5726757",
+			"name": "Bernardo Francés y Caballero",
+			"wiki": "Bernat_Francés_Caballero_i_Mathet",
+			"office": "Q19808790",
+			"from": "1817-05-26",
+			"to": "1824-08-23"
+		},
+		{
+			"wd": "Q7758",
+			"name": "Charles X of France",
+			"wiki": "Charles_X_of_France",
+			"office": "Q19808845",
+			"from": "1824-09-16",
+			"to": "1830-08-02"
+		},
+		{
+			"wd": "Q5484533",
+			"name": "Bonifaci López y Pulido",
+			"wiki": "Bonifacio_López_Pulido",
+			"office": "Q19808790",
+			"from": "1824-10-28",
+			"to": "1827-05-21"
+		},
+		{
+			"wd": "Q9337098",
+			"name": "Simó de Guardiola y Hortoneda",
+			"wiki": "Simó_de_Guardiola_i_Hortoneda",
+			"office": "Q19808790",
+			"from": "1827-06-25",
+			"to": "1851-08-22"
+		},
+		{
+			"wd": "Q7771",
+			"name": "Louis-Philippe I",
+			"wiki": "Louis_Philippe_I",
+			"office": "Q19808845",
+			"from": "1830-08-09",
+			"to": "1848-02-24"
+		},
+		{
+			"wd": "Q7721",
+			"name": "Napoleon III",
+			"wiki": "Napoleon_III",
+			"office": "Q19808845",
+			"from": "1848-12-20",
+			"to": "1870-09-04"
+		},
+		{
+			"wd": "Q330398",
+			"name": "Josep Caixal i Estradé",
+			"wiki": "Josep_Caixal_i_Estradé",
+			"office": "Q19808790",
+			"from": "1852-11-30",
+			"to": "1879-08-26"
+		},
+		{
+			"wd": "Q5738",
+			"name": "Adolphe Thiers",
+			"wiki": "Adolphe_Thiers",
+			"office": "Q19808845",
+			"from": "1871-08-31",
+			"to": "1873-05-24"
+		},
+		{
+			"wd": "Q158838",
+			"name": "Patrice de MacMahon",
+			"wiki": "Patrice_de_MacMahon",
+			"office": "Q19808845",
+			"from": "1873-05-24",
+			"to": "1879-01-30"
+		},
+		{
+			"wd": "Q296083",
+			"name": "Jules Grévy",
+			"wiki": "Jules_Grévy",
+			"office": "Q19808845",
+			"from": "1879-01-30",
+			"to": "1887-12-02"
+		},
+		{
+			"wd": "Q786613",
+			"name": "Salvador Casañas y Pagés",
+			"wiki": "Salvador_Casañas_y_Pagés",
+			"office": "Q19808790",
+			"from": "1879-02-07",
+			"to": "1901-04-18"
+		},
+		{
+			"wd": "Q215778",
+			"name": "Sadi Carnot",
+			"wiki": "Sadi_Carnot_(statesman)",
+			"office": "Q19808845",
+			"from": "1887-12-03",
+			"to": "1894-06-25"
+		},
+		{
+			"wd": "Q315656",
+			"name": "Jean Casimir-Perier",
+			"wiki": "Jean_Casimir-Perier",
+			"office": "Q19808845",
+			"from": "1894-06-27",
+			"to": "1895-01-16"
+		},
+		{
+			"wd": "Q296076",
+			"name": "Félix Faure",
+			"wiki": "Félix_Faure",
+			"office": "Q19808845",
+			"from": "1895-01-17",
+			"to": "1899-02-16"
+		},
+		{
+			"wd": "Q169502",
+			"name": "Émile Loubet",
+			"wiki": "Émile_Loubet",
+			"office": "Q19808845",
+			"from": "1899-02-18",
+			"to": "1906-02-18"
+		},
+		{
+			"wd": "Q9303880",
+			"name": "Ramon Riu i Cabanes",
+			"wiki": "Ramon_Riu_i_Cabanes",
+			"office": "Q19808790",
+			"from": "1901-04-18",
+			"to": "1901-12-27"
+		},
+		{
+			"wd": "Q9360166",
+			"name": "Toribio Martín",
+			"office": "Q19808790",
+			"from": "1902-01-02",
+			"to": "1902-06-09"
+		},
+		{
+			"wd": "Q9015669",
+			"name": "Joan Josep Laguarda i Fenollera",
+			"wiki": "Joan_Josep_Laguarda_i_Fenollera",
+			"office": "Q19808790",
+			"from": "1902-06-09",
+			"to": "1906-12-06"
+		},
+		{
+			"wd": "Q296673",
+			"name": "Armand Fallières",
+			"wiki": "Armand_Fallières",
+			"office": "Q19808845",
+			"from": "1906-02-18",
+			"to": "1913-02-18"
+		},
+		{
+			"wd": "Q11728406",
+			"name": "Josep Pujargimzú",
+			"office": "Q19808790",
+			"from": "1906-12-06",
+			"to": "1907-06"
+		},
+		{
+			"wd": "Q526235",
+			"name": "Juan Benlloch i Vivó",
+			"wiki": "Juan_Benlloch_i_Vivó",
+			"office": "Q19808790",
+			"from": "1907-06",
+			"to": "1919-01-07"
+		},
+		{
+			"wd": "Q191974",
+			"name": "Raymond Poincaré",
+			"wiki": "Raymond_Poincaré",
+			"office": "Q19808845",
+			"from": "1913-02-18",
+			"to": "1920-02-18"
+		},
+		{
+			"wd": "Q11723353",
+			"name": "Jaume Viladrich i Gaspar",
+			"office": "Q19808790",
+			"from": "1919-07-02",
+			"to": "1920-05-23"
+		},
+		{
+			"wd": "Q2402274",
+			"name": "Justí Guitart i Vilardebó",
+			"wiki": "Justí_Guitart_i_Vilardebó",
+			"office": "Q19808790",
+			"from": "1920-01-09",
+			"to": "1940-01-31"
+		},
+		{
+			"wd": "Q309995",
+			"name": "Paul Deschanel",
+			"wiki": "Paul_Deschanel",
+			"office": "Q19808845",
+			"from": "1920-02-18",
+			"to": "1920-09-21"
+		},
+		{
+			"wd": "Q274540",
+			"name": "Alexandre Millerand",
+			"wiki": "Alexandre_Millerand",
+			"office": "Q19808845",
+			"from": "1920-09-23",
+			"to": "1924-06-11"
+		},
+		{
+			"wd": "Q296064",
+			"name": "Gaston Doumergue",
+			"wiki": "Gaston_Doumergue",
+			"office": "Q19808845",
+			"from": "1924-06-13",
+			"to": "1931-06-13"
+		},
+		{
+			"wd": "Q12680",
+			"name": "Paul Doumer",
+			"wiki": "Paul_Doumer",
+			"office": "Q19808845",
+			"from": "1931-06-13",
+			"to": "1932-05-07"
+		},
+		{
+			"wd": "Q158749",
+			"name": "Albert Lebrun",
+			"wiki": "Albert_Lebrun",
+			"office": "Q19808845",
+			"from": "1932-05-10",
+			"to": "1940-07-11"
+		},
+		{
+			"wd": "Q3430238",
+			"name": "Ricard Fornesa i Puigdemasa",
+			"office": "Q19808790",
+			"from": "1940-02-02",
+			"to": "1943-04-15"
+		},
+		{
+			"wd": "Q5721",
+			"name": "Philippe Pétain",
+			"wiki": "Philippe_Pétain",
+			"office": "Q19808845",
+			"from": "1940-07-11",
+			"to": "1944-08-20"
+		},
+		{
+			"wd": "Q879315",
+			"name": "Ramon Iglesias i Navarri",
+			"wiki": "Ramón_Iglesias_i_Navarri",
+			"office": "Q19808790",
+			"from": "1942-12-29",
+			"to": "1969-04-29"
+		},
+		{
+			"wd": "Q2042",
+			"name": "Charles de Gaulle",
+			"wiki": "Charles_de_Gaulle",
+			"office": "Q19808845",
+			"from": "1944-08-20",
+			"to": "1946-01-20"
+		},
+		{
+			"wd": "Q381187",
+			"name": "Félix Gouin",
+			"wiki": "Félix_Gouin",
+			"office": "Q19808845",
+			"from": "1946-01-26",
+			"to": "1946-06-24"
+		},
+		{
+			"wd": "Q312026",
+			"name": "Georges Bidault",
+			"wiki": "Georges_Bidault",
+			"office": "Q19808845",
+			"from": "1946-06-24",
+			"to": "1947"
+		},
+		{
+			"wd": "Q158772",
+			"name": "Vincent Auriol",
+			"wiki": "Vincent_Auriol",
+			"office": "Q19808845",
+			"from": "1947-01-16",
+			"to": "1954-01-16"
+		},
+		{
+			"wd": "Q158768",
+			"name": "René Coty",
+			"wiki": "René_Coty",
+			"office": "Q19808845",
+			"from": "1954-01-16",
+			"to": "1959-01-08"
+		},
+		{
+			"wd": "Q2042",
+			"name": "Charles de Gaulle",
+			"wiki": "Charles_de_Gaulle",
+			"office": "Q19808845",
+			"from": "1959-01-08",
+			"to": "1969-04-28"
+		},
+		{
+			"wd": "Q12950",
+			"name": "Alain Poher",
+			"wiki": "Alain_Poher",
+			"office": "Q19808845",
+			"from": "1969-04-28",
+			"to": "1969-06-20"
+		},
+		{
+			"wd": "Q944649",
+			"name": "Ramon Malla Call",
+			"wiki": "Ramón_Malla_Call",
+			"office": "Q19808790",
+			"from": "1969-04-29",
+			"to": "1971-01-31"
+		},
+		{
+			"wd": "Q2185",
+			"name": "Georges Pompidou",
+			"wiki": "Georges_Pompidou",
+			"office": "Q19808845",
+			"from": "1969-06-20",
+			"to": "1974-04-02"
+		},
+		{
+			"wd": "Q684487",
+			"name": "Joan Martí i Alanis",
+			"wiki": "Joan_Martí_i_Alanis",
+			"office": "Q19808790",
+			"from": "1971-01-31",
+			"to": "2003-05-12"
+		},
+		{
+			"wd": "Q12950",
+			"name": "Alain Poher",
+			"wiki": "Alain_Poher",
+			"office": "Q19808845",
+			"from": "1974-04-03",
+			"to": "1974-05-27"
+		},
+		{
+			"wd": "Q2124",
+			"name": "Valéry Giscard d'Estaing",
+			"wiki": "Valéry_Giscard_d'Estaing",
+			"office": "Q19808845",
+			"from": "1974-05-27",
+			"to": "1981-05-21"
+		},
+		{
+			"wd": "Q2038",
+			"name": "François Mitterrand",
+			"wiki": "François_Mitterrand",
+			"office": "Q19808845",
+			"from": "1981-05-21",
+			"to": "1995-05-17"
+		},
+		{
+			"wd": "Q2105",
+			"name": "Jacques Chirac",
+			"wiki": "Jacques_Chirac",
+			"office": "Q19808845",
+			"from": "1995-05-17",
+			"to": "2007-05-16"
+		},
+		{
+			"wd": "Q57473",
+			"name": "Joan Enric Vives Sicília",
+			"wiki": "Joan_Enric_Vives_i_Sicília",
+			"office": "Q19808790",
+			"from": "2003-05-12",
+			"to": "2025-05-31"
+		},
+		{
+			"wd": "Q329",
+			"name": "Nicolas Sarkozy",
+			"wiki": "Nicolas_Sarkozy",
+			"office": "Q19808845",
+			"from": "2007",
+			"to": "2012"
+		},
+		{
+			"wd": "Q157",
+			"name": "François Hollande",
+			"wiki": "François_Hollande",
+			"office": "Q19808845",
+			"from": "2012-05-15",
+			"to": "2017-05-14"
+		},
+		{
+			"wd": "Q3052772",
+			"name": "Emmanuel Macron",
+			"wiki": "Emmanuel_Macron",
+			"office": "Q19808845",
+			"from": "2017-05-14"
+		},
+		{
+			"wd": "Q93244592",
+			"name": "Josep-Lluís Serrano Pentinat",
+			"wiki": "Josep-Lluís_Serrano_Pentinat",
+			"office": "Q19808790",
+			"from": "2025-05-31"
+		}
+	]
+}

@@ -1,0 +1,96 @@
+{
+	"wd": "Q71084",
+	"name": "First French Empire",
+	"wiki": "First_French_Empire",
+	"importance": 90,
+	"from": "1804-05-18",
+	"to": "1815-07-07",
+	"point": [
+		2.3325,
+		48.862222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q151938"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q16595757"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q174306"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q207162"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q774783"
+		},
+		{
+			"type": "follows",
+			"wd": "Q212278"
+		},
+		{
+			"type": "follows",
+			"wd": "Q877619"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q151938"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q207162"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q508488"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q58296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q659312"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5373953",
+			"name": "Emperor of the French",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"office": "Q5373953",
+			"from": "1804-05-18",
+			"to": "1814-04-06"
+		},
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"office": "Q5373953",
+			"from": "1815-03-20",
+			"to": "1815-06-22"
+		},
+		{
+			"wd": "Q7721",
+			"name": "Napoleon III",
+			"wiki": "Napoleon_III",
+			"office": "Q5373953",
+			"from": "1852-12-02",
+			"to": "1870-09-04"
+		}
+	]
+}

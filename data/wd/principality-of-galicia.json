@@ -1,0 +1,46 @@
+{
+	"wd": "Q3403551",
+	"name": "Principality of Halych",
+	"wiki": "Principality_of_Galicia",
+	"importance": 25,
+	"from": "1124",
+	"to": "1199",
+	"point": [
+		24.721666666,
+		49.112777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q239502"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q680530"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100709407",
+			"name": "Duke of Halych",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q376190",
+			"name": "Andrew of Hungary",
+			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
+			"office": "Q100709407",
+			"from": "1226",
+			"to": "1229"
+		},
+		{
+			"wd": "Q317236",
+			"name": "Coloman of Galicia-Lodomeria",
+			"wiki": "Coloman_of_Galicia",
+			"office": "Q100709407"
+		}
+	]
+}

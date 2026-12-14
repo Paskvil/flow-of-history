@@ -1,0 +1,20 @@
+{
+	"wd": "Q19336869",
+	"name": "County of Blois",
+	"wiki": "County_of_Blois",
+	"importance": 12,
+	"from": "500?",
+	"to": "1660",
+	"point": [
+		1.327222222,
+		47.593055555
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q61883629",
+			"name": "count of Blois",
+			"via": "P1001"
+		}
+	]
+}

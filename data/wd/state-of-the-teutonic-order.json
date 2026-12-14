@@ -1,0 +1,569 @@
+{
+	"wd": "Q156020",
+	"name": "State of the Teutonic Order",
+	"wiki": "State_of_the_Teutonic_Order",
+	"importance": 45,
+	"from": "1230",
+	"to": "1525",
+	"point": [
+		20.516666666,
+		54.716666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q153091"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2458532"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q589662"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q589662"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9876461"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q9373006",
+			"name": "Grand Master of the Teutonic Knights",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q644755",
+			"name": "Otto von Kerpen",
+			"wiki": "Otto_von_Kerpen",
+			"office": "Q9373006",
+			"from": "1208",
+			"to": "1209"
+		},
+		{
+			"wd": "Q722011",
+			"name": "Heinrich von Tunna",
+			"wiki": "Heinrich_von_Tunna",
+			"office": "Q9373006",
+			"from": "1209",
+			"to": "1239"
+		},
+		{
+			"wd": "Q57994",
+			"name": "Hermann von Salza",
+			"wiki": "Hermann_von_Salza",
+			"office": "Q9373006",
+			"from": "1239",
+			"to": "1240"
+		},
+		{
+			"wd": "Q65456",
+			"name": "Gerhard von Malberg",
+			"wiki": "Gerhard_von_Malberg",
+			"office": "Q9373006",
+			"from": "1240",
+			"to": "1244"
+		},
+		{
+			"wd": "Q61952",
+			"name": "Konrad von Thüringen",
+			"wiki": "Conrad_of_Thuringia",
+			"office": "Q9373006",
+			"from": "1240",
+			"to": "1244"
+		},
+		{
+			"wd": "Q65412",
+			"name": "Heinrich von Hohenlohe",
+			"wiki": "Heinrich_von_Hohenlohe",
+			"office": "Q9373006",
+			"from": "1249",
+			"to": "1252"
+		},
+		{
+			"wd": "Q65431",
+			"name": "Gunther von Wüllersleben",
+			"wiki": "Günther_von_Wüllersleben",
+			"office": "Q9373006",
+			"from": "1252",
+			"to": "1256"
+		},
+		{
+			"wd": "Q65440",
+			"name": "Poppo von Osterna",
+			"wiki": "Poppo_von_Osterna",
+			"office": "Q9373006",
+			"from": "1256",
+			"to": "1273"
+		},
+		{
+			"wd": "Q64252",
+			"name": "Anno von Sangershausen",
+			"wiki": "Anno_von_Sangershausen",
+			"office": "Q9373006",
+			"from": "1273",
+			"to": "1282"
+		},
+		{
+			"wd": "Q704511",
+			"name": "Burchard von Schwanden",
+			"wiki": "Burchard_von_Schwanden",
+			"office": "Q9373006",
+			"from": "1283",
+			"to": "1290"
+		},
+		{
+			"wd": "Q615579",
+			"name": "Hartmann von Heldrungen",
+			"wiki": "Hartmann_von_Heldrungen",
+			"office": "Q9373006",
+			"from": "1283",
+			"to": "1290"
+		},
+		{
+			"wd": "Q64283",
+			"name": "Konrad von Feuchtwangen",
+			"wiki": "Konrad_von_Feuchtwangen",
+			"office": "Q9373006",
+			"from": "1297",
+			"to": "1303"
+		},
+		{
+			"wd": "Q693907",
+			"name": "Gottfried von Hohenlohe",
+			"wiki": "Gottfried_von_Hohenlohe",
+			"office": "Q9373006",
+			"from": "1303",
+			"to": "1311"
+		},
+		{
+			"wd": "Q278914",
+			"name": "Siegfried von Feuchtwangen",
+			"wiki": "Siegfried_von_Feuchtwangen",
+			"office": "Q9373006",
+			"from": "1311",
+			"to": "1324"
+		},
+		{
+			"wd": "Q698963",
+			"name": "Karl von Trier",
+			"wiki": "Karl_von_Trier",
+			"office": "Q9373006",
+			"from": "1324",
+			"to": "1330"
+		},
+		{
+			"wd": "Q240032",
+			"name": "Werner von Orseln",
+			"wiki": "Werner_von_Orseln",
+			"office": "Q9373006",
+			"from": "1331",
+			"to": "1335"
+		},
+		{
+			"wd": "Q677345",
+			"name": "Luther von Braunschweig",
+			"wiki": "Luther_von_Braunschweig",
+			"office": "Q9373006",
+			"from": "1335",
+			"to": "1341"
+		},
+		{
+			"wd": "Q590388",
+			"name": "Dietrich von Altenburg",
+			"wiki": "Dietrich_von_Altenburg",
+			"office": "Q9373006",
+			"from": "1342",
+			"to": "1345"
+		},
+		{
+			"wd": "Q672408",
+			"name": "Ludolf König",
+			"wiki": "Ludolf_König_von_Wattzau",
+			"office": "Q9373006",
+			"from": "1345",
+			"to": "1351"
+		},
+		{
+			"wd": "Q684184",
+			"name": "Heinrich Dusemer",
+			"wiki": "Heinrich_Dusemer",
+			"office": "Q9373006",
+			"from": "1351",
+			"to": "1382"
+		},
+		{
+			"wd": "Q683621",
+			"name": "Winrich von Kniprode",
+			"wiki": "Winrich_von_Kniprode",
+			"office": "Q9373006",
+			"from": "1351",
+			"to": "1382"
+		},
+		{
+			"wd": "Q819564",
+			"name": "Conrad Zöllner von Rothenstein",
+			"wiki": "Konrad_Zöllner_von_Rotenstein",
+			"office": "Q9373006",
+			"from": "1382",
+			"to": "1390"
+		},
+		{
+			"wd": "Q65442",
+			"name": "Konrad von Wallenrode",
+			"wiki": "Konrad_von_Wallenrode",
+			"office": "Q9373006",
+			"from": "1393",
+			"to": "1407"
+		},
+		{
+			"wd": "Q508965",
+			"name": "Konrad von Jungingen",
+			"wiki": "Konrad_von_Jungingen",
+			"office": "Q9373006",
+			"from": "1407",
+			"to": "1410"
+		},
+		{
+			"wd": "Q330895",
+			"name": "Ulrich von Jungingen",
+			"wiki": "Ulrich_von_Jungingen",
+			"office": "Q9373006",
+			"from": "1407",
+			"to": "1410"
+		},
+		{
+			"wd": "Q221559",
+			"name": "Heinrich von Plauen",
+			"wiki": "Heinrich_von_Plauen",
+			"office": "Q9373006",
+			"from": "1414",
+			"to": "1422"
+		},
+		{
+			"wd": "Q684456",
+			"name": "Michael Küchmeister von Sternberg",
+			"wiki": "Michael_Küchmeister_von_Sternberg",
+			"office": "Q9373006",
+			"from": "1422",
+			"to": "1441"
+		},
+		{
+			"wd": "Q116971383",
+			"name": "Zisse of Rutenberg",
+			"office": "Q9373006",
+			"from": "1424",
+			"to": "1433"
+		},
+		{
+			"wd": "Q77415",
+			"name": "Paul von Rusdorf",
+			"wiki": "Paul_von_Rusdorf",
+			"office": "Q9373006",
+			"from": "1441",
+			"to": "1449"
+		},
+		{
+			"wd": "Q65425",
+			"name": "Konrad von Erlichshausen",
+			"wiki": "Konrad_von_Erlichshausen",
+			"office": "Q9373006",
+			"from": "1450",
+			"to": "1467"
+		},
+		{
+			"wd": "Q684194",
+			"name": "Ludwig von Erlichshausen",
+			"wiki": "Ludwig_von_Erlichshausen",
+			"office": "Q9373006",
+			"from": "1467",
+			"to": "1470"
+		},
+		{
+			"wd": "Q65458",
+			"name": "Heinrich Reuß von Plauen",
+			"wiki": "Heinrich_Reuß_von_Plauen",
+			"office": "Q9373006",
+			"from": "1470",
+			"to": "1477"
+		},
+		{
+			"wd": "Q695484",
+			"name": "Heinrich Reffle von Richtenberg",
+			"wiki": "Heinrich_Reffle_von_Richtenberg",
+			"office": "Q9373006",
+			"from": "1477",
+			"to": "1489"
+		},
+		{
+			"wd": "Q700189",
+			"name": "Martin Truchseß von Wetzhausen",
+			"wiki": "Martin_Truchseß_von_Wetzhausen",
+			"office": "Q9373006",
+			"from": "1489",
+			"to": "1497"
+		},
+		{
+			"wd": "Q702822",
+			"name": "Johann von Tiefen",
+			"wiki": "Johann_von_Tiefen",
+			"office": "Q9373006",
+			"from": "1498",
+			"to": "1510"
+		},
+		{
+			"wd": "Q40433",
+			"name": "Albert, Duke in Prussia",
+			"wiki": "Albert,_Duke_of_Prussia",
+			"office": "Q9373006",
+			"from": "1511",
+			"to": "1525"
+		},
+		{
+			"wd": "Q262986",
+			"name": "Frederick of Saxony",
+			"wiki": "Frederick_of_Saxony_(Teutonic_Knight)",
+			"office": "Q9373006",
+			"from": "1511",
+			"to": "1525"
+		},
+		{
+			"wd": "Q698426",
+			"name": "Walter von Cronberg",
+			"wiki": "Walter_von_Cronberg",
+			"office": "Q9373006",
+			"from": "1527",
+			"to": "1543"
+		},
+		{
+			"wd": "Q662386",
+			"name": "Wolfgang Schutzbar",
+			"wiki": "Wolfgang_Schutzbar",
+			"office": "Q9373006",
+			"from": "1543",
+			"to": "1566"
+		},
+		{
+			"wd": "Q571507",
+			"name": "Georg Hund von Wenkheim",
+			"wiki": "Georg_Hund_von_Wenkheim",
+			"office": "Q9373006",
+			"from": "1572",
+			"to": "1590"
+		},
+		{
+			"wd": "Q560804",
+			"name": "Heinrich von Bobenhausen",
+			"wiki": "Heinrich_von_Bobenhausen",
+			"office": "Q9373006",
+			"from": "1590",
+			"to": "1618"
+		},
+		{
+			"wd": "Q283909",
+			"name": "Maximilian III, Archduke of Austria",
+			"wiki": "Maximilian_III_of_Austria",
+			"office": "Q9373006",
+			"from": "1590",
+			"to": "1618"
+		},
+		{
+			"wd": "Q112083",
+			"name": "Charles of Austria, Bishop of Wroclaw",
+			"wiki": "Charles_of_Austria,_Bishop_of_Breslau",
+			"office": "Q9373006",
+			"from": "1625",
+			"to": "1627"
+		},
+		{
+			"wd": "Q560764",
+			"name": "Johann Kaspar von Stadion",
+			"wiki": "Johann_Kaspar_von_Stadion",
+			"office": "Q9373006",
+			"from": "1627",
+			"to": "1641"
+		},
+		{
+			"wd": "Q476327",
+			"name": "John Eustach of Westernach",
+			"wiki": "Johann_Eustach_von_Westernach",
+			"office": "Q9373006",
+			"from": "1627",
+			"to": "1641"
+		},
+		{
+			"wd": "Q437295",
+			"name": "Archduke Leopold Wilhelm of Austria",
+			"wiki": "Archduke_Leopold_Wilhelm_of_Austria",
+			"office": "Q9373006",
+			"from": "1641",
+			"to": "1662"
+		},
+		{
+			"wd": "Q647419",
+			"name": "Archduke Charles Joseph of Austria",
+			"wiki": "Archduke_Charles_Joseph_of_Austria",
+			"office": "Q9373006",
+			"from": "1662",
+			"to": "1664"
+		},
+		{
+			"wd": "Q70832",
+			"name": "John Caspar of Ampringen",
+			"wiki": "Johann_Caspar_von_Ampringen",
+			"office": "Q9373006",
+			"from": "1684",
+			"to": "1694"
+		},
+		{
+			"wd": "Q67431",
+			"name": "Louis Anton of Pfalz-Neuburg",
+			"wiki": "Ludwig_Anton_von_Pfalz-Neuburg",
+			"office": "Q9373006",
+			"from": "1685",
+			"to": "1694"
+		},
+		{
+			"wd": "Q53109",
+			"name": "Count Palatine Francis Louis of Neuburg",
+			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
+			"office": "Q9373006",
+			"from": "1694",
+			"to": "1732"
+		},
+		{
+			"wd": "Q215086",
+			"name": "Clemens August of Bavaria",
+			"wiki": "Clemens_August_of_Bavaria",
+			"office": "Q9373006",
+			"from": "1761",
+			"to": "1780"
+		},
+		{
+			"wd": "Q158232",
+			"name": "Prince Charles Alexander of Lorraine",
+			"wiki": "Prince_Charles_Alexander_of_Lorraine",
+			"office": "Q9373006",
+			"from": "1761",
+			"to": "1780"
+		},
+		{
+			"wd": "Q93362",
+			"name": "Archduke Maximilian Francis of Austria",
+			"wiki": "Archduke_Maximilian_Francis_of_Austria",
+			"office": "Q9373006",
+			"from": "1801",
+			"to": "1804"
+		},
+		{
+			"wd": "Q84201",
+			"name": "Archduke Charles, Duke of Teschen",
+			"wiki": "Archduke_Charles,_Duke_of_Teschen",
+			"office": "Q9373006",
+			"from": "1804",
+			"to": "1835"
+		},
+		{
+			"wd": "Q595088",
+			"name": "Archduke Anton Victor of Austria",
+			"wiki": "Archduke_Anton_Victor_of_Austria",
+			"office": "Q9373006",
+			"from": "1835",
+			"to": "1863"
+		},
+		{
+			"wd": "Q78549",
+			"name": "Archduke Maximilian of Austria-Este",
+			"wiki": "Archduke_Maximilian_of_Austria-Este",
+			"office": "Q9373006",
+			"from": "1863",
+			"to": "1894"
+		},
+		{
+			"wd": "Q702090",
+			"name": "Archduke Wilhelm Franz of Austria",
+			"wiki": "Archduke_Wilhelm_Franz_of_Austria",
+			"office": "Q9373006",
+			"from": "1863",
+			"to": "1894"
+		},
+		{
+			"wd": "Q78578",
+			"name": "Archduke Eugen of Austria",
+			"wiki": "Archduke_Eugen_of_Austria",
+			"office": "Q9373006",
+			"from": "1923",
+			"to": "1933"
+		},
+		{
+			"wd": "Q668073",
+			"name": "Norbert Klein",
+			"wiki": "Norbert_Klein_(bishop)",
+			"office": "Q9373006",
+			"from": "1923",
+			"to": "1933"
+		},
+		{
+			"wd": "Q657831",
+			"name": "Arnold Othmar Wieland",
+			"wiki": "Arnold_Othmar_Wieland",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q523172",
+			"name": "Bruno Platter",
+			"wiki": "Bruno_Platter",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q571817",
+			"name": "Heinrich Walpot von Bassenheim",
+			"wiki": "Heinrich_Walpot_von_Bassenheim",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q667941",
+			"name": "Ildefons Pauler",
+			"wiki": "Ildefons_Pauler",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q571621",
+			"name": "Marian Tumler",
+			"wiki": "Marian_Tumler",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q382251",
+			"name": "Master Sibrand",
+			"wiki": "Master_Sibrand",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q477327",
+			"name": "Paul Heider",
+			"wiki": "Paul_Heider",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q112946",
+			"name": "Robert Schälzky",
+			"wiki": "Robert_Schälzky",
+			"office": "Q9373006"
+		},
+		{
+			"wd": "Q9374552",
+			"name": "Wilhelm von Urenbach",
+			"wiki": "Wilhelm_von_Urenbach",
+			"office": "Q9373006"
+		}
+	]
+}

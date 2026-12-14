@@ -1,0 +1,35 @@
+{
+	"wd": "Q188553",
+	"name": "Batavian Republic",
+	"wiki": "Batavian_Republic",
+	"importance": 65,
+	"from": "1795-01-19",
+	"to": "1806-06-05",
+	"point": [
+		4.313611111,
+		52.079166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q13134747"
+		},
+		{
+			"type": "follows",
+			"wd": "Q170072"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q212278"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q170072"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q283330"
+		}
+	]
+}

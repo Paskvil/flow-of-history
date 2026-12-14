@@ -1,0 +1,23 @@
+{
+	"wd": "Q130802",
+	"name": "Alawite State",
+	"wiki": "Alawite_State",
+	"importance": 31,
+	"from": "1922-06-28",
+	"to": "1936",
+	"point": [
+		35.791666666,
+		35.523611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q108868568"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q25432445"
+		}
+	]
+}

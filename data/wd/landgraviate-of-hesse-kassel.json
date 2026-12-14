@@ -1,0 +1,1179 @@
+{
+	"wd": "Q168651",
+	"name": "Landgraviate of Hesse-Kassel",
+	"wiki": "Landgraviate_of_Hesse-Kassel",
+	"importance": 36,
+	"from": "1567",
+	"to": "1803",
+	"point": [
+		9.497778,
+		51.319722
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q100594799"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q445892"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q695322"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22722",
+			"name": "Prince-Elector",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q841633",
+			"name": "landgrave",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q695428",
+			"name": "Arnold II of Isenburg",
+			"wiki": "Arnold_II_of_Isenburg",
+			"office": "Q22722",
+			"from": "1242",
+			"to": "1259"
+		},
+		{
+			"wd": "Q1597768",
+			"name": "Hendrik II van Finstingen",
+			"office": "Q22722",
+			"from": "1260-08",
+			"to": "1286-05-03"
+		},
+		{
+			"wd": "Q158434",
+			"name": "Albert II, Duke of Austria",
+			"wiki": "Albert_II_of_Austria",
+			"office": "Q841633",
+			"from": "1326",
+			"to": "1357"
+		},
+		{
+			"wd": "Q661654",
+			"name": "Bohemond II",
+			"wiki": "Bohemond_II_(archbishop_of_Trier)",
+			"office": "Q22722",
+			"from": "1356-01-18",
+			"to": "1362-05"
+		},
+		{
+			"wd": "Q702205",
+			"name": "Otto V, Duke of Bavaria",
+			"wiki": "Otto_V_of_Bavaria",
+			"office": "Q22722",
+			"from": "1356",
+			"to": "1373-11-23"
+		},
+		{
+			"wd": "Q57124",
+			"name": "Sigismund",
+			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"office": "Q22722",
+			"from": "1378",
+			"to": "1388"
+		},
+		{
+			"wd": "Q57124",
+			"name": "Sigismund",
+			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"office": "Q22722",
+			"from": "1411",
+			"to": "1415"
+		},
+		{
+			"wd": "Q364838",
+			"name": "Adolf of Nassau-Wiesbaden-Idstein",
+			"wiki": "Adolf_II_(archbishop_of_Mainz)",
+			"office": "Q22722",
+			"from": "1461-08-30",
+			"to": "1475-09-15"
+		},
+		{
+			"wd": "Q85348",
+			"name": "Bertold von Henneberg-Römhild",
+			"wiki": "Berthold_von_Henneberg",
+			"office": "Q22722",
+			"from": "1484"
+		},
+		{
+			"wd": "Q60951",
+			"name": "Albert of Mainz",
+			"wiki": "Albert_of_Brandenburg",
+			"office": "Q22722",
+			"from": "1514"
+		},
+		{
+			"wd": "Q78132",
+			"name": "Johann II. von Blankenfeld",
+			"office": "Q22722",
+			"from": "1514",
+			"to": "1527"
+		},
+		{
+			"wd": "Q78132",
+			"name": "Johann II. von Blankenfeld",
+			"office": "Q22722",
+			"from": "1514",
+			"to": "1525"
+		},
+		{
+			"wd": "Q95916",
+			"name": "Hermann of Wied",
+			"wiki": "Hermann_of_Wied",
+			"office": "Q22722",
+			"from": "1515",
+			"to": "1547"
+		},
+		{
+			"wd": "Q78132",
+			"name": "Johann II. von Blankenfeld",
+			"office": "Q22722",
+			"from": "1518",
+			"to": "1527"
+		},
+		{
+			"wd": "Q78132",
+			"name": "Johann II. von Blankenfeld",
+			"office": "Q22722",
+			"from": "1518",
+			"to": "1525"
+		},
+		{
+			"wd": "Q60746",
+			"name": "Frederick IV, Elector Palatine",
+			"wiki": "Frederick_IV,_Elector_Palatine",
+			"office": "Q22722",
+			"from": "1583",
+			"to": "1610"
+		},
+		{
+			"wd": "Q63249",
+			"name": "Ferdinand of Bavaria",
+			"wiki": "Ferdinand_of_Bavaria_(bishop)",
+			"office": "Q22722",
+			"from": "1612"
+		},
+		{
+			"wd": "Q152727",
+			"name": "Frederick William of Brandenburg",
+			"wiki": "Frederick_William,_the_Great_Elector",
+			"office": "Q22722",
+			"from": "1640-12-01",
+			"to": "1688-05-09"
+		},
+		{
+			"wd": "Q151826",
+			"name": "Frederick I of Prussia",
+			"wiki": "Frederick_I_of_Prussia",
+			"office": "Q22722",
+			"from": "1688",
+			"to": "1713"
+		},
+		{
+			"wd": "Q372190",
+			"name": "Ernest Augustus, Elector of Brunswick-Lüneburg",
+			"wiki": "Ernest_Augustus,_Elector_of_Hanover",
+			"office": "Q22722",
+			"from": "1692"
+		},
+		{
+			"wd": "Q130805",
+			"name": "George I of Great Britain",
+			"wiki": "George_I_of_Great_Britain",
+			"office": "Q22722",
+			"from": "1708",
+			"to": "1727-06-22"
+		},
+		{
+			"wd": "Q215086",
+			"name": "Clemens August of Bavaria",
+			"wiki": "Clemens_August_of_Bavaria",
+			"office": "Q22722",
+			"from": "1723",
+			"to": "1761"
+		},
+		{
+			"wd": "Q131981",
+			"name": "George II of Great Britain",
+			"wiki": "George_II_of_Great_Britain",
+			"office": "Q22722",
+			"from": "1727-06-22",
+			"to": "1760-10-25"
+		},
+		{
+			"wd": "Q44961",
+			"name": "Charles Theodore, Elector of Bavaria",
+			"wiki": "Charles_Theodore,_Elector_of_Bavaria",
+			"office": "Q22722",
+			"from": "1742-12-31",
+			"to": "1777"
+		},
+		{
+			"wd": "Q127318",
+			"name": "George III of Great Britain",
+			"wiki": "George_III",
+			"office": "Q22722",
+			"from": "1760-10-25",
+			"to": "1806-08-06"
+		},
+		{
+			"wd": "Q58020",
+			"name": "Friedrich Christian I, Elector of Saxony",
+			"wiki": "Frederick_Christian,_Elector_of_Saxony",
+			"office": "Q22722",
+			"from": "1763",
+			"to": "1763"
+		},
+		{
+			"wd": "Q44961",
+			"name": "Charles Theodore, Elector of Bavaria",
+			"wiki": "Charles_Theodore,_Elector_of_Bavaria",
+			"office": "Q22722",
+			"from": "1777-12-30",
+			"to": "1799"
+		},
+		{
+			"wd": "Q44319",
+			"name": "Maximilian I Joseph of Bavaria",
+			"wiki": "Maximilian_I_Joseph_of_Bavaria",
+			"office": "Q22722",
+			"from": "1799",
+			"to": "1806"
+		},
+		{
+			"wd": "Q44319",
+			"name": "Maximilian I Joseph of Bavaria",
+			"wiki": "Maximilian_I_Joseph_of_Bavaria",
+			"office": "Q22722",
+			"from": "1799",
+			"to": "1806"
+		},
+		{
+			"wd": "Q68851",
+			"name": "Adolf III of the Marck",
+			"wiki": "Adolf_III_of_Mark",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q98400",
+			"name": "Adolphus XIII of Holstein",
+			"wiki": "Adolf_III_of_Schauenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q674931",
+			"name": "Albert I, Duke of Saxony",
+			"wiki": "Albert_I,_Duke_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q453771",
+			"name": "Albrecht III Achilles, Elector of Brandenburg",
+			"wiki": "Albrecht_III_Achilles",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q449750",
+			"name": "Alwig von Sulz",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q316725",
+			"name": "Anselm Franz von Ingelheim",
+			"wiki": "Anselm_Franz_von_Ingelheim_(archbishop_of_Mainz)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q75871",
+			"name": "Anton of Schauenburg",
+			"wiki": "Anton_of_Schauenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q93362",
+			"name": "Archduke Maximilian Francis of Austria",
+			"wiki": "Archduke_Maximilian_Francis_of_Austria",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q152347",
+			"name": "Baldwin of Luxembourg",
+			"wiki": "Baldwin_of_Luxembourg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q879631",
+			"name": "Bohemond I",
+			"wiki": "Bohemond_I_(archbishop_of_Trier)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q213671",
+			"name": "Charles Frederick, Grand Duke of Baden",
+			"wiki": "Charles_Frederick,_Grand_Duke_of_Baden",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62878",
+			"name": "Charles II, Elector Palatine",
+			"wiki": "Charles_II,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62594",
+			"name": "Charles III Philip, Elector Palatine",
+			"wiki": "Charles_III_Philip",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q155669",
+			"name": "Charles IV",
+			"wiki": "Charles_IV,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q651883",
+			"name": "Charles Joseph of Lorraine",
+			"wiki": "Charles_Joseph_of_Lorraine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles VI, Holy Roman Emperor",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q705358",
+			"name": "Christian I, Elector of Saxony",
+			"wiki": "Christian_I_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q695210",
+			"name": "Christian II of Saxony",
+			"wiki": "Christian_II_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1080417",
+			"name": "Christian II. von Bolanden",
+			"wiki": "Christian_II_(archbishop_of_Mainz)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q95629",
+			"name": "Christian, Landgrave of Hesse-Wanfried-Rheinfels",
+			"wiki": "Christian,_Landgrave_of_Hesse-Wanfried-Rheinfels",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q565780",
+			"name": "Clemens Wenceslaus of Saxony",
+			"wiki": "Clemens_Wenceslaus_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1723786",
+			"name": "Conrad II of Weinsberg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q53109",
+			"name": "Count Palatine Francis Louis of Neuburg",
+			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q73830",
+			"name": "Damian Hartard von der Leyen-Hohengeroldseck",
+			"wiki": "Damian_Hartard_von_der_Leyen-Hohengeroldseck",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q95320",
+			"name": "Daniel Brendel von Homburg",
+			"wiki": "Daniel_Brendel_von_Homburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q76264",
+			"name": "Diether von Isenburg",
+			"wiki": "Diether_von_Isenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q85483",
+			"name": "Emmerich Joseph von Breidbach zu Bürresheim",
+			"wiki": "Emmerich_Joseph_von_Breidbach_zu_Bürresheim",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150586",
+			"name": "Emperor Rudolf II",
+			"wiki": "Rudolf_II,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q69947",
+			"name": "Engelbert III of the Marck, Archbishop of Cologne",
+			"wiki": "Engelbert_III_(archbishop_of_Cologne)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62051",
+			"name": "Ernest of Bavaria",
+			"wiki": "Ernest_of_Bavaria",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150611",
+			"name": "Ferdinand I, Holy Roman Emperor",
+			"wiki": "Ferdinand_I,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150599",
+			"name": "Ferdinand II, Holy Roman Emperor",
+			"wiki": "Ferdinand_II,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q309605",
+			"name": "Ferdinand III, Grand Duke of Tuscany",
+			"wiki": "Ferdinand_III_of_Tuscany",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150575",
+			"name": "Ferdinand III, Holy Roman Emperor",
+			"wiki": "Ferdinand_III,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q157103",
+			"name": "Ferdinand IV, King of the Romans",
+			"wiki": "Ferdinand_IV,_King_of_the_Romans",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis II, Holy Roman Emperor",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q69904",
+			"name": "Franz Georg von Schönborn",
+			"wiki": "Franz_Georg_von_Schönborn",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62811",
+			"name": "Frederick I",
+			"wiki": "Frederick_I,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q170179",
+			"name": "Frederick I of Württemberg",
+			"wiki": "Frederick_I_of_Württemberg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q61336",
+			"name": "Frederick I, Elector of Brandenburg",
+			"wiki": "Frederick_I_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q33550",
+			"name": "Frederick II of Prussia",
+			"wiki": "Frederick_the_Great",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q701736",
+			"name": "Frederick II, Elector of Brandenburg",
+			"wiki": "Frederick_II_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q61245",
+			"name": "Frederick II, Elector Palatine",
+			"wiki": "Frederick_II,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62171",
+			"name": "Frederick III of the Palatinate",
+			"wiki": "Frederick_III,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q86022",
+			"name": "Frederick IV of Wied",
+			"wiki": "Friedrich_IV_of_Wied",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q654867",
+			"name": "Frederick VI, Landgrave of Hesse-Homburg",
+			"wiki": "Frederick_VI_of_Hesse-Homburg",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q37134",
+			"name": "Frederick William III of Prussia",
+			"wiki": "Frederick_William_III",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q550714",
+			"name": "Frederick William, Elector of Hesse",
+			"wiki": "Frederick_William,_Elector_of_Hesse",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q87611",
+			"name": "Friedrich Karl Joseph von Erthal",
+			"wiki": "Friedrich_Karl_Joseph_von_Erthal",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q105013",
+			"name": "Friedrich Wilhelm I of Prussia",
+			"wiki": "Frederick_William_I_of_Prussia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q152229",
+			"name": "Friedrich Wilhelm II of Prussia",
+			"wiki": "Frederick_William_II_of_Prussia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q896392",
+			"name": "Gebhard I von Mansfeld-Vorderort",
+			"wiki": "Gebhard_I_von_Mansfeld-Vorderort",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q70963",
+			"name": "Gebhard Truchsess of Waldburg",
+			"wiki": "Gebhard_Truchsess_von_Waldburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q86787",
+			"name": "Georg Friedrich von Greiffenklau",
+			"wiki": "Georg_Friedrich_von_Greiffenklau",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q159679",
+			"name": "George of Poděbrady",
+			"wiki": "George_of_Poděbrady",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q166675",
+			"name": "George William, Elector of Brandenburg",
+			"wiki": "George_William,_Elector_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1511833",
+			"name": "Gerhard II. von Eppstein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q314874",
+			"name": "Henry III of Virneburg",
+			"wiki": "Heinrich_von_Virneburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q275408",
+			"name": "Henry of Bohemia",
+			"wiki": "Henry_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q314108",
+			"name": "Hermann IV of Hesse",
+			"wiki": "Hermann_IV_of_Hesse",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q101682",
+			"name": "Jakob I. von Sierck",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q105938",
+			"name": "Jakob II of Baden",
+			"wiki": "Jakob_II_von_Baden",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1679124",
+			"name": "Jakob von Eltz-Rübenach",
+			"wiki": "Jakob_von_Eltz-Rübenach",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1694685",
+			"name": "Jan I van Trier",
+			"wiki": "John_I_(archbishop_of_Trier)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q57920",
+			"name": "Joachim Frederick, Elector of Brandenburg",
+			"wiki": "Joachim_Frederick,_Elector_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q61814",
+			"name": "Joachim I Nestor, Elector of Brandenburg",
+			"wiki": "Joachim_I_Nestor_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q506527",
+			"name": "Joachim II Hector, Elector of Brandenburg",
+			"wiki": "Joachim_II_Hector",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q96899",
+			"name": "Johann Adam von Bicken",
+			"wiki": "Johann_Adam_von_Bicken",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q75175",
+			"name": "Johann Friedrich Karl von Ostein",
+			"wiki": "Johann_Friedrich_Karl_von_Ostein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q366652",
+			"name": "Johann Georg I, Elector of Saxony",
+			"wiki": "John_George_I_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1458520",
+			"name": "Johann Ludwig II. von Sulz",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q119556",
+			"name": "Johann Ludwig von Hagen",
+			"wiki": "Johann_Ludwig_von_Hagen",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q65766",
+			"name": "Johann Philipp von Schönborn",
+			"wiki": "Johann_Philipp_von_Schönborn",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q87686",
+			"name": "Johann Philipp von Walderdorf",
+			"wiki": "Johann_IX_Philipp_von_Walderdorff",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q95563",
+			"name": "Johann Schweikhard von Kronberg",
+			"wiki": "Johann_Schweikhard_von_Kronberg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q572386",
+			"name": "Johann von der Leyen",
+			"wiki": "Johann_von_der_Leyen",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q119532",
+			"name": "Johann von Metzenhausen",
+			"wiki": "Johann_von_Metzenhausen",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q64266",
+			"name": "Johann Wilhelm, Elector Palatine",
+			"wiki": "Johann_Wilhelm,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q702209",
+			"name": "John Cicero, Elector of Brandenburg",
+			"wiki": "John_Cicero,_Elector_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q505548",
+			"name": "John George II, Elector of Saxony",
+			"wiki": "John_George_II_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q454483",
+			"name": "John George III of Saxony",
+			"wiki": "John_George_III_of_Saxony",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q61093",
+			"name": "John George IV, Elector of Saxony",
+			"wiki": "John_George_IV",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q505918",
+			"name": "John George, Elector of Brandenburg",
+			"wiki": "John_George,_Elector_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q878159",
+			"name": "John Hugh of Orsbeck",
+			"wiki": "Johann_Hugo_von_Orsbeck",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q104806",
+			"name": "John II of Baden",
+			"wiki": "John_II_of_Baden",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q155167",
+			"name": "John of Bohemia",
+			"wiki": "John_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1696445",
+			"name": "John of Isenburg-Grenzau",
+			"wiki": "John_of_Isenburg-Grenzau",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q40746",
+			"name": "John Sigismund, Elector of Brandenburg",
+			"wiki": "John_Sigismund,_Elector_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1696457",
+			"name": "John VII of Schönenberg",
+			"wiki": "Johann_von_Schönenberg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q76341",
+			"name": "Joseph Clemens of Bavaria",
+			"wiki": "Joseph_Clemens_of_Bavaria",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q152480",
+			"name": "Joseph I, Holy Roman Emperor",
+			"wiki": "Joseph_I,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q76555",
+			"name": "Joseph II, Holy Roman Emperor",
+			"wiki": "Joseph_II",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1636147",
+			"name": "Karl Kaspar von der Leyen",
+			"wiki": "Karl_Kaspar_von_der_Leyen",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q61353",
+			"name": "Karl Theodor von Dalberg",
+			"wiki": "Karl_Theodor_Anton_Maria_von_Dalberg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q104252",
+			"name": "Kuno II of Falkenstein",
+			"wiki": "Kuno_II_von_Falkenstein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q116382",
+			"name": "Ladislaus the Posthumous",
+			"wiki": "Ladislaus_the_Posthumous",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150494",
+			"name": "Leopold I, Holy Roman Emperor",
+			"wiki": "Leopold_I,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold II, Holy Roman Emperor",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q71715",
+			"name": "Lothair Francis of Schönborn",
+			"wiki": "Lothar_Franz_von_Schönborn",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q84596",
+			"name": "Lothar Friedrich von Metternich-Burscheid",
+			"wiki": "Lothar_Friedrich_von_Metternich-Burscheid",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1871059",
+			"name": "Lothar von Metternich",
+			"wiki": "Lothar_von_Metternich",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q157092",
+			"name": "Louis II of Hungary",
+			"wiki": "Louis_II_of_Hungary",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q60831",
+			"name": "Louis II, Elector of Brandenburg",
+			"wiki": "Louis_II_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q64515",
+			"name": "Louis III, Elector Palatine",
+			"wiki": "Louis_III,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q66918",
+			"name": "Louis IV, Elector Palatine",
+			"wiki": "Louis_IV,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62954",
+			"name": "Louis V, Elector Palatine",
+			"wiki": "Louis_V,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q63277",
+			"name": "Louis VI of the Palatinate",
+			"wiki": "Louis_VI,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q234379",
+			"name": "Maria Antonia of Austria",
+			"wiki": "Maria_Antonia_of_Austria",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa of Austria",
+			"wiki": "Maria_Theresa",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q1910424",
+			"name": "Matthias von Buchegg",
+			"wiki": "Matthias_von_Buchegg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q152157",
+			"name": "Matthias, Holy Roman Emperor",
+			"wiki": "Matthias,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q69878",
+			"name": "Maximilian Frederick of  Königsegg-Rothenfels",
+			"wiki": "Maximilian_Friedrich_von_Königsegg-Rothenfels",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q76722",
+			"name": "Maximilian Henry of Bavaria",
+			"wiki": "Maximilian_Henry_of_Bavaria",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q57628",
+			"name": "Maximilian II Emanuel, Elector of Bavaria",
+			"wiki": "Maximilian_II_Emanuel",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150862",
+			"name": "Maximilian II, Holy Roman Emperor",
+			"wiki": "Maximilian_II,_Holy_Roman_Emperor",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q57841",
+			"name": "Maximilian III Joseph, Elector of Bavaria",
+			"wiki": "Maximilian_III_Joseph",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q101894",
+			"name": "Maximilian Philipp Hieronymus, Duke of Bavaria-Leuchtenberg",
+			"wiki": "Maximilian_Philipp_Hieronymus,_Duke_of_Bavaria-Leuchtenberg",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q62117",
+			"name": "Otto Henry, Elector Palatine",
+			"wiki": "Otto_Henry,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q2041339",
+			"name": "Otto von Ziegenhain",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q150320",
+			"name": "Ottokar II of Bohemia",
+			"wiki": "Ottokar_II_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q2086852",
+			"name": "Philip II of Daun-Oberstein",
+			"wiki": "Philip_II_of_Daun-Oberstein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q60514",
+			"name": "Philip William, Elector Palatine",
+			"wiki": "Philip_William,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q64905",
+			"name": "Philip, Elector Palatine",
+			"wiki": "Philip,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q535506",
+			"name": "Philip, Landgrave of Hesse-Homburg",
+			"wiki": "Philip,_Landgrave_of_Hesse-Homburg",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q316832",
+			"name": "Philipp Christoph von Sötern",
+			"wiki": "Philipp_Christoph_von_Sötern",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q315620",
+			"name": "Philipp Karl von Eltz-Kempenich",
+			"wiki": "Philipp_Karl_von_Eltz-Kempenich",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q214304",
+			"name": "Prince Christian of Hesse and by Rhine",
+			"wiki": "Prince_Christian_of_Hesse-Darmstadt",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q883519",
+			"name": "Prince Franz Ernst of Hesse-Darmstadt",
+			"wiki": "Prince_Francis_Ernest_of_Hesse-Darmstadt",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q141692028",
+			"name": "Q141692028",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q88077",
+			"name": "Raban de Helmstatt",
+			"wiki": "Raban_von_Helmstatt",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q91308",
+			"name": "Richard von Greiffenklau zu Vollrads",
+			"wiki": "Richard_von_Greiffenklau_zu_Vollrads",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q168254",
+			"name": "Rudolf I of Bohemia",
+			"wiki": "Rudolf_I_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q66594",
+			"name": "Rudolf II, Count Palatine of the Rhine",
+			"wiki": "Rudolf_II,_Count_Palatine_of_the_Rhine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q57326",
+			"name": "Rupert",
+			"wiki": "Rupert,_King_of_the_Romans",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q63749",
+			"name": "Rupert I, Elector Palatine",
+			"wiki": "Rupert_I,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q62566",
+			"name": "Rupert II, Elector Palatine",
+			"wiki": "Rupert_II,_Elector_Palatine",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q74364",
+			"name": "Ruprecht of the Palatinate",
+			"wiki": "Ruprecht_of_the_Palatinate_(archbishop_of_Cologne)",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q96830",
+			"name": "Salentin IX of Isenburg-Grenzau",
+			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q113959",
+			"name": "Sebastian von Heusenstamm",
+			"wiki": "Sebastian_von_Heusenstamm",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q462156",
+			"name": "Sophie of Brandenburg",
+			"wiki": "Sophie_of_Brandenburg",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q2417137",
+			"name": "Theoderich von Wied",
+			"wiki": "Theoderich_von_Wied",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q658788",
+			"name": "Theodoric II of Moers",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q72132",
+			"name": "Uriel von Gemmingen",
+			"wiki": "Uriel_von_Gemmingen",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q155599",
+			"name": "Vladislaus II of Bohemia and Hungary",
+			"wiki": "Vladislaus_II_of_Hungary",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q155581",
+			"name": "Wenceslaus II of Bohemia",
+			"wiki": "Wenceslaus_II_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q54040",
+			"name": "Wenceslaus III of Bohemia",
+			"wiki": "Wenceslaus_III_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q152148",
+			"name": "Wenceslaus IV of Bohemia",
+			"wiki": "Wenceslaus_IV_of_Bohemia",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q2563012",
+			"name": "Werner von Eppstein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q2563015",
+			"name": "Werner von Falkenstein",
+			"wiki": "Werner_von_Falkenstein",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q95643",
+			"name": "Wilhelm von Gennep",
+			"wiki": "Wilhelm_von_Gennep",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q506216",
+			"name": "William I, Elector of Hesse",
+			"wiki": "William_I,_Elector_of_Hesse",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q543865",
+			"name": "William II of Hesse-Kassel",
+			"wiki": "William_II,_Elector_of_Hesse",
+			"office": "Q22722"
+		},
+		{
+			"wd": "Q871094",
+			"name": "William II, Landgrave of Hesse-Wanfried-Rheinfels",
+			"wiki": "William_II_of_Hesse-Wanfried-Rheinfels",
+			"office": "Q841633"
+		},
+		{
+			"wd": "Q91964",
+			"name": "Wolfgang von Dalberg",
+			"wiki": "Wolfgang_von_Dalberg",
+			"office": "Q22722"
+		}
+	]
+}

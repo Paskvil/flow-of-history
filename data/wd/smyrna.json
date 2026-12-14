@@ -1,0 +1,17 @@
+{
+	"wd": "Q1379299",
+	"name": "Smyrna",
+	"wiki": "Smyrna",
+	"importance": 30,
+	"point": [
+		27.142778,
+		38.423889
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q35997"
+		}
+	]
+}

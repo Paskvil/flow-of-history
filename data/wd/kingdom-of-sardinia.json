@@ -1,0 +1,160 @@
+{
+	"wd": "Q165154",
+	"name": "Kingdom of Sardinia",
+	"wiki": "Kingdom_of_Sardinia",
+	"importance": 78,
+	"from": "1324",
+	"to": "1861",
+	"point": [
+		9.116666666,
+		39.216666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "follows",
+			"wd": "Q16595757"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2527360"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58006791",
+			"name": "King of Sardinia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q312735",
+			"name": "James II of Aragon",
+			"wiki": "James_II_of_Aragon",
+			"office": "Q58006791",
+			"from": "1324",
+			"to": "1327-11-10"
+		},
+		{
+			"wd": "Q380088",
+			"name": "Alfonso IV of Aragon",
+			"wiki": "Alfonso_IV_of_Aragon",
+			"office": "Q58006791",
+			"from": "1327-11-18",
+			"to": "1336-02-01"
+		},
+		{
+			"wd": "Q336823",
+			"name": "Peter IV of Aragon",
+			"wiki": "Peter_IV_of_Aragon",
+			"office": "Q58006791",
+			"from": "1336-02-09",
+			"to": "1387-01-13"
+		},
+		{
+			"wd": "Q358374",
+			"name": "John I of Aragon",
+			"wiki": "John_I_of_Aragon",
+			"office": "Q58006791",
+			"from": "1387-01-13",
+			"to": "1396-05-27"
+		},
+		{
+			"wd": "Q332681",
+			"name": "Martin of Aragon",
+			"wiki": "Martin_of_Aragon",
+			"office": "Q58006791",
+			"from": "1396-05-27",
+			"to": "1410-06-09"
+		},
+		{
+			"wd": "Q47412",
+			"name": "Ferdinand I of Aragon",
+			"wiki": "Ferdinand_I_of_Aragon",
+			"office": "Q58006791",
+			"from": "1412-07-07",
+			"to": "1416-04-11"
+		},
+		{
+			"wd": "Q312304",
+			"name": "Alfonso V of Aragon",
+			"wiki": "Alfonso_V_of_Aragon",
+			"office": "Q58006791",
+			"from": "1416-04-11",
+			"to": "1458-07-06"
+		},
+		{
+			"wd": "Q312328",
+			"name": "John II of Aragon",
+			"wiki": "John_II_of_Aragon",
+			"office": "Q58006791",
+			"from": "1458-07-06",
+			"to": "1479-01-29"
+		},
+		{
+			"wd": "Q12860",
+			"name": "Ferdinand II of Aragon",
+			"wiki": "Ferdinand_II_of_Aragon",
+			"office": "Q58006791",
+			"from": "1479-01-29",
+			"to": "1516-02-02"
+		},
+		{
+			"wd": "Q171136",
+			"name": "Juana I of Castile",
+			"wiki": "Joanna_of_Castile",
+			"office": "Q58006791",
+			"from": "1516-02-02",
+			"to": "1555-04-22"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles V, Holy Roman Emperor",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"office": "Q58006791",
+			"from": "1516-02-12",
+			"to": "1556-01-26"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q58006791",
+			"from": "1556-01-26",
+			"to": "1598-09-13"
+		},
+		{
+			"wd": "Q34464",
+			"name": "Philip III of Spain",
+			"wiki": "Philip_III_of_Spain",
+			"office": "Q58006791",
+			"from": "1598-09-13",
+			"to": "1621-03-31"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip IV of Spain",
+			"wiki": "Philip_IV_of_Spain",
+			"office": "Q58006791",
+			"from": "1621-03-31",
+			"to": "1665-09-17"
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip V of Spain",
+			"wiki": "Philip_V_of_Spain",
+			"office": "Q58006791",
+			"from": "1700-11-16",
+			"to": "1713-07"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"wd": "Q1311990",
+	"name": "Grand Principality of Serbia",
+	"wiki": "Grand_Principality_of_Serbia",
+	"importance": 35,
+	"from": "1084",
+	"to": "1217",
+	"point": [
+		20.415669,
+		43.128342
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2415003"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

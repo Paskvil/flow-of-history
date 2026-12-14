@@ -1,0 +1,144 @@
+{
+	"wd": "Q231392",
+	"name": "Kingdom of Asturias",
+	"wiki": "Kingdom_of_Asturias",
+	"importance": 67,
+	"from": "718",
+	"to": "924",
+	"point": [
+		-5.843055555,
+		43.3625
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q175276"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q175276"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q303421"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2940142"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58769733",
+			"name": "Monarch of the Kingdom of Asturias",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q14655",
+			"name": "Pelagius",
+			"wiki": "Pelagius_of_Asturias",
+			"office": "Q58769733",
+			"from": "718",
+			"to": "737"
+		},
+		{
+			"wd": "Q333648",
+			"name": "Favila of Asturias",
+			"wiki": "Favila_of_Asturias",
+			"office": "Q58769733",
+			"from": "737",
+			"to": "739"
+		},
+		{
+			"wd": "Q333609",
+			"name": "Alfonso I of Asturias",
+			"wiki": "Alfonso_I_of_Asturias",
+			"office": "Q58769733",
+			"from": "739",
+			"to": "757"
+		},
+		{
+			"wd": "Q351715",
+			"name": "Fruela I of Asturias",
+			"wiki": "Fruela_I_of_Asturias",
+			"office": "Q58769733",
+			"from": "757",
+			"to": "768"
+		},
+		{
+			"wd": "Q205565",
+			"name": "Aurelius of Asturias",
+			"wiki": "Aurelius_of_Asturias",
+			"office": "Q58769733",
+			"from": "768",
+			"to": "774"
+		},
+		{
+			"wd": "Q351719",
+			"name": "Silo of Asturias",
+			"wiki": "Silo_of_Asturias",
+			"office": "Q58769733",
+			"from": "774",
+			"to": "783"
+		},
+		{
+			"wd": "Q379777",
+			"name": "Mauregatus",
+			"wiki": "Mauregatus",
+			"office": "Q58769733",
+			"from": "783",
+			"to": "788"
+		},
+		{
+			"wd": "Q379783",
+			"name": "Bermudo I of Asturias",
+			"wiki": "Bermudo_I_of_Asturias",
+			"office": "Q58769733",
+			"from": "788",
+			"to": "791"
+		},
+		{
+			"wd": "Q360388",
+			"name": "Alfonso II of Asturias",
+			"wiki": "Alfonso_II_of_Asturias",
+			"office": "Q58769733",
+			"from": "791",
+			"to": "842"
+		},
+		{
+			"wd": "Q168363",
+			"name": "Ramiro I of Asturias",
+			"wiki": "Ramiro_I_of_Asturias",
+			"office": "Q58769733",
+			"from": "842",
+			"to": "850"
+		},
+		{
+			"wd": "Q223646",
+			"name": "Ordoño I of Asturias",
+			"wiki": "Ordoño_I_of_Asturias",
+			"office": "Q58769733",
+			"from": "850",
+			"to": "866"
+		},
+		{
+			"wd": "Q311138",
+			"name": "Alfonso III of Asturias",
+			"wiki": "Alfonso_III_of_Asturias",
+			"office": "Q58769733",
+			"from": "866",
+			"to": "910"
+		},
+		{
+			"wd": "Q333603",
+			"name": "Fruela II of Asturias",
+			"wiki": "Fruela_II_of_Asturias",
+			"office": "Q58769733",
+			"from": "910",
+			"to": "924"
+		}
+	]
+}

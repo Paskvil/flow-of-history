@@ -1,0 +1,81 @@
+{
+	"wd": "Q15102440",
+	"name": "Kingdom of Serbs, Croats and Slovenes",
+	"wiki": "Kingdom_of_Serbs,_Croats_and_Slovenes",
+	"importance": 42,
+	"from": "1918-12-01",
+	"to": "1929-10-03",
+	"point": [
+		20.462222,
+		44.820556
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q191077"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19937663"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q241748"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q386496"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q548114"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q718374"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q913828"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100235719",
+			"name": "King of Yugoslavia",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q110302577",
+			"name": "monarch of Yugoslavia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q207384",
+			"name": "Alexander I of Yugoslavia",
+			"wiki": "Alexander_I_of_Yugoslavia",
+			"office": "Q100235719",
+			"from": "1921-08-16",
+			"to": "1929-10-03"
+		},
+		{
+			"wd": "Q207384",
+			"name": "Alexander I of Yugoslavia",
+			"wiki": "Alexander_I_of_Yugoslavia",
+			"office": "Q100235719",
+			"from": "1929-10-03",
+			"to": "1934-10-09"
+		},
+		{
+			"wd": "Q223183",
+			"name": "Peter II of Yugoslavia",
+			"wiki": "Peter_II_of_Yugoslavia",
+			"office": "Q100235719",
+			"from": "1934-10-09",
+			"to": "1945-11-29"
+		}
+	]
+}

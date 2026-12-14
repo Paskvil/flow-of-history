@@ -1,0 +1,126 @@
+{
+	"wd": "Q224",
+	"name": "Croatia",
+	"wiki": "Croatia",
+	"importance": 358,
+	"state": true,
+	"from": "1991-06-25",
+	"point": [
+		15.466667,
+		45.25
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q209062"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5330471"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83286"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q268984",
+			"name": "President of Croatia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q380529",
+			"name": "Vladimir Nazor",
+			"wiki": "Vladimir_Nazor",
+			"office": "Q268984",
+			"from": "1946-02-26",
+			"to": "1949-06-19"
+		},
+		{
+			"wd": "Q56220",
+			"name": "Ivo Sanader",
+			"wiki": "Ivo_Sanader",
+			"office": "Q268984",
+			"from": "1995-11-24",
+			"to": "1996-11-05"
+		},
+		{
+			"wd": "Q1278802",
+			"name": "Vlatko Pavletić",
+			"wiki": "Vlatko_Pavletić",
+			"office": "Q268984",
+			"from": "1999-12-10",
+			"to": "2000-02-02"
+		},
+		{
+			"wd": "Q1287389",
+			"name": "Zlatko Tomčić",
+			"wiki": "Zlatko_Tomčić",
+			"office": "Q268984",
+			"from": "2000-02-02",
+			"to": "2000-02-18"
+		},
+		{
+			"wd": "Q146496",
+			"name": "Stjepan Mesić",
+			"wiki": "Stjepan_Mesić",
+			"office": "Q268984",
+			"from": "2000-02-18",
+			"to": "2010-02-18"
+		},
+		{
+			"wd": "Q57258",
+			"name": "Ivo Josipović",
+			"wiki": "Ivo_Josipović",
+			"office": "Q268984",
+			"from": "2010-02-19",
+			"to": "2015-02-18"
+		},
+		{
+			"wd": "Q3176299",
+			"name": "Kolinda Grabar-Kitarović",
+			"wiki": "Kolinda_Grabar-Kitarović",
+			"office": "Q268984",
+			"from": "2015-02-18",
+			"to": "2020-02-18"
+		},
+		{
+			"wd": "Q57687",
+			"name": "Zoran Milanović",
+			"wiki": "Zoran_Milanović",
+			"office": "Q268984",
+			"from": "2020-02-19"
+		},
+		{
+			"wd": "Q12751554",
+			"name": "Ema Derossi-Bjelajac",
+			"wiki": "Ema_Derossi-Bjelajac",
+			"office": "Q268984"
+		},
+		{
+			"wd": "Q1277948",
+			"name": "Ivo Latin",
+			"office": "Q268984"
+		},
+		{
+			"wd": "Q2334974",
+			"name": "Jakov Blažević",
+			"wiki": "Jakov_Blažević",
+			"office": "Q268984"
+		},
+		{
+			"wd": "Q3512801",
+			"name": "Pero Car",
+			"office": "Q268984"
+		},
+		{
+			"wd": "Q15910784",
+			"name": "Q15910784",
+			"office": "Q268984"
+		}
+	]
+}

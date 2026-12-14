@@ -1,0 +1,19 @@
+{
+	"wd": "Q2829270",
+	"name": "Duchy of Spoleto",
+	"wiki": "Duchy_of_Spoleto",
+	"importance": 34,
+	"from": "570",
+	"to": "1203",
+	"point": [
+		12.733333333,
+		42.733333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q170174"
+		}
+	]
+}

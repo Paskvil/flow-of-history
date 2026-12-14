@@ -1,0 +1,23 @@
+{
+	"wd": "Q1613773",
+	"name": "Herodian tetrarchy",
+	"wiki": "Herodian_tetrarchy",
+	"importance": 13,
+	"from": "-3",
+	"to": "44",
+	"point": [
+		35.216666666,
+		31.783333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1003997"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16000109"
+		}
+	]
+}

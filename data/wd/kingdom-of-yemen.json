@@ -1,0 +1,56 @@
+{
+	"wd": "Q580188",
+	"name": "Kingdom of Yemen",
+	"wiki": "Kingdom_of_Yemen",
+	"importance": 45,
+	"from": "1918-10-30",
+	"to": "1970-12-01",
+	"point": [
+		44.011961403,
+		13.571911201
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q267584"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1042069"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q26037668",
+			"name": "king of Mutawakkilite Kingdom of Yemen",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q163945",
+			"name": "Yahya Muhammad Hamid ed-Din",
+			"wiki": "Yahya_Muhammad_Hamid_ed-Din",
+			"office": "Q26037668",
+			"from": "1918",
+			"to": "1948-02-17"
+		},
+		{
+			"wd": "Q400961",
+			"name": "Ahmad bin Yahya",
+			"wiki": "Ahmad_bin_Yahya",
+			"office": "Q26037668",
+			"from": "1948-02-17",
+			"to": "1962-09-19"
+		},
+		{
+			"wd": "Q711230",
+			"name": "Muhammad al-Badr",
+			"wiki": "Muhammad_al-Badr",
+			"office": "Q26037668",
+			"from": "1962-09-19",
+			"to": "1962-09-26"
+		}
+	]
+}

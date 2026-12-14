@@ -1,0 +1,43 @@
+{
+	"wd": "Q4533605",
+	"name": "South Russia",
+	"wiki": "South_Russia_(1919–1920)",
+	"importance": 16,
+	"from": "1919-01-08",
+	"to": "1920-11-22",
+	"point": [
+		33.5225,
+		44.605
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q133356"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1436243"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1639475"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q243610"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4398229"
+		}
+	]
+}

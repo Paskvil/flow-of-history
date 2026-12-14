@@ -1,0 +1,79 @@
+{
+	"wd": "Q399",
+	"name": "Armenia",
+	"wiki": "Armenia",
+	"importance": 357,
+	"state": true,
+	"from": "1991-09-23",
+	"point": [
+		44.95,
+		40.383333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q132856"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q132856"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q4283840",
+			"name": "President of Armenia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q612949",
+			"name": "Levon Ter-Petrosyan",
+			"wiki": "Levon_Ter-Petrosyan",
+			"office": "Q4283840",
+			"from": "1991-11-11",
+			"to": "1998-02-03"
+		},
+		{
+			"wd": "Q613051",
+			"name": "Robert Kocharyan",
+			"wiki": "Robert_Kocharyan",
+			"office": "Q4283840",
+			"from": "1998-04-09",
+			"to": "2008-04-09"
+		},
+		{
+			"wd": "Q612803",
+			"name": "Serzh Sargsyan",
+			"wiki": "Serzh_Sargsyan",
+			"office": "Q4283840",
+			"from": "2008-04-09",
+			"to": "2018-04-09"
+		},
+		{
+			"wd": "Q93153",
+			"name": "Armen Sarkissian",
+			"wiki": "Armen_Sarkissian",
+			"office": "Q4283840",
+			"from": "2018-04-09",
+			"to": "2022-02-01"
+		},
+		{
+			"wd": "Q20513503",
+			"name": "Alen Simonyan",
+			"wiki": "Alen_Simonyan",
+			"office": "Q4283840",
+			"from": "2022-02-01",
+			"to": "2022-03-13"
+		},
+		{
+			"wd": "Q3553274",
+			"name": "Vahagn Khachatryan",
+			"wiki": "Vahagn_Khachaturyan",
+			"office": "Q4283840",
+			"from": "2022-03-13"
+		}
+	]
+}

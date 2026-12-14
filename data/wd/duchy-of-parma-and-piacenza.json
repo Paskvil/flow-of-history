@@ -1,0 +1,43 @@
+{
+	"wd": "Q165040",
+	"name": "Duchy of Parma and Piacenza",
+	"wiki": "Duchy_of_Parma_and_Piacenza",
+	"importance": 52,
+	"from": "1545-09-26",
+	"to": "1859-06-09",
+	"point": [
+		10.328,
+		44.801472
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2268597"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2268597"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q24933875"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3968612"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111372290",
+			"name": "Prince of Parma",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q61050148",
+			"name": "Prince of Bourbon-Parma",
+			"via": "P1001"
+		}
+	]
+}

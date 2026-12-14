@@ -1,0 +1,123 @@
+{
+	"wd": "Q40",
+	"name": "Austria",
+	"wiki": "Austria",
+	"importance": 372,
+	"state": true,
+	"from": "1918-11-12",
+	"point": [
+		14,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q475658",
+			"name": "President of Austria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q84254",
+			"name": "Karl Seitz",
+			"wiki": "Karl_Seitz",
+			"office": "Q475658",
+			"from": "1919-03-05",
+			"to": "1920-12-09"
+		},
+		{
+			"wd": "Q84475",
+			"name": "Michael Hainisch",
+			"wiki": "Michael_Hainisch",
+			"office": "Q475658",
+			"from": "1920-12-09",
+			"to": "1928-12-10"
+		},
+		{
+			"wd": "Q11726",
+			"name": "Karl Renner",
+			"wiki": "Karl_Renner",
+			"office": "Q475658",
+			"from": "1945-12-20",
+			"to": "1950-12-31"
+		},
+		{
+			"wd": "Q11715",
+			"name": "Leopold Figl",
+			"wiki": "Leopold_Figl",
+			"office": "Q475658",
+			"from": "1950-12-31",
+			"to": "1951-06-21"
+		},
+		{
+			"wd": "Q84204",
+			"name": "Theodor Körner",
+			"wiki": "Theodor_Körner_(Austrian_politician)",
+			"office": "Q475658",
+			"from": "1951-06-21",
+			"to": "1957-01-04"
+		},
+		{
+			"wd": "Q72898",
+			"name": "Adolf Schärf",
+			"wiki": "Adolf_Schärf",
+			"office": "Q475658",
+			"from": "1957-05-22",
+			"to": "1965-02-28"
+		},
+		{
+			"wd": "Q13014",
+			"name": "Franz Jonas",
+			"wiki": "Franz_Jonas",
+			"office": "Q475658",
+			"from": "1965-06-09",
+			"to": "1974-04-24"
+		},
+		{
+			"wd": "Q72856",
+			"name": "Rudolf Kirchschläger",
+			"wiki": "Rudolf_Kirchschläger",
+			"office": "Q475658",
+			"from": "1974-07-08",
+			"to": "1986-07-08"
+		},
+		{
+			"wd": "Q1260",
+			"name": "Kurt Waldheim",
+			"wiki": "Kurt_Waldheim",
+			"office": "Q475658",
+			"from": "1986-07-08",
+			"to": "1992-07-08"
+		},
+		{
+			"wd": "Q78490",
+			"name": "Thomas Klestil",
+			"wiki": "Thomas_Klestil",
+			"office": "Q475658",
+			"from": "1992-07-08",
+			"to": "2004-07-06"
+		},
+		{
+			"wd": "Q11753",
+			"name": "Heinz Fischer",
+			"wiki": "Heinz_Fischer",
+			"office": "Q475658",
+			"from": "2004-07-08",
+			"to": "2016-07-08"
+		},
+		{
+			"wd": "Q78869",
+			"name": "Alexander Van der Bellen",
+			"wiki": "Alexander_Van_der_Bellen",
+			"office": "Q475658",
+			"from": "2017-01-26"
+		}
+	]
+}

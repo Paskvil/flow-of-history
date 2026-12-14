@@ -1,0 +1,17 @@
+{
+	"wd": "Q220383",
+	"name": "Stari Grad",
+	"wiki": "Stari_Grad,_Croatia",
+	"importance": 42,
+	"point": [
+		16.5942108,
+		43.1909331
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q21849602"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q650370",
+	"name": "Margraviate of Baden-Durlach",
+	"wiki": "Margraviate_of_Baden-Durlach",
+	"importance": 20,
+	"from": "1515",
+	"to": "1771-10-21",
+	"point": [
+		8.4667,
+		49
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q20011161"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q131545583"
+		}
+	]
+}

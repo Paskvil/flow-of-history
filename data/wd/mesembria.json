@@ -1,0 +1,18 @@
+{
+	"wd": "Q1317936",
+	"name": "Mesembria",
+	"wiki": "Mesembria",
+	"importance": 13,
+	"from": "-600~c",
+	"point": [
+		27.733353,
+		42.658737
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q193241"
+		}
+	]
+}

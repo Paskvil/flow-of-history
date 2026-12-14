@@ -1,0 +1,23 @@
+{
+	"wd": "Q3480281",
+	"name": "Sheikhdom of Kuwait",
+	"wiki": "Emirate_of_Kuwait",
+	"importance": 16,
+	"from": "1752",
+	"to": "1961",
+	"point": [
+		47.98,
+		29.375
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q817"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56376885"
+		}
+	]
+}

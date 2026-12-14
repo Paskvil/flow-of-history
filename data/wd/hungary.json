@@ -1,0 +1,147 @@
+{
+	"wd": "Q28",
+	"name": "Hungary",
+	"wiki": "Hungary",
+	"importance": 358,
+	"state": true,
+	"from": "1000",
+	"point": [
+		19,
+		47
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q16410"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q520765",
+			"name": "President of Hungary",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q461944",
+			"name": "Mátyás Szűrös",
+			"wiki": "Mátyás_Szűrös",
+			"office": "Q520765",
+			"from": "1989-10-23",
+			"to": "1990-05-01"
+		},
+		{
+			"wd": "Q102200",
+			"name": "Árpád Göncz",
+			"wiki": "Árpád_Göncz",
+			"office": "Q520765",
+			"from": "1990-05-02",
+			"to": "1990-08-02"
+		},
+		{
+			"wd": "Q102200",
+			"name": "Árpád Göncz",
+			"wiki": "Árpád_Göncz",
+			"office": "Q520765",
+			"from": "1990-08-03",
+			"to": "1995-08-02"
+		},
+		{
+			"wd": "Q102200",
+			"name": "Árpád Göncz",
+			"wiki": "Árpád_Göncz",
+			"office": "Q520765",
+			"from": "1995-08-03",
+			"to": "2000-08-03"
+		},
+		{
+			"wd": "Q205642",
+			"name": "Ferenc Mádl",
+			"wiki": "Ferenc_Mádl",
+			"office": "Q520765",
+			"from": "2000-08-04",
+			"to": "2005-08-04"
+		},
+		{
+			"wd": "Q152335",
+			"name": "László Sólyom",
+			"wiki": "László_Sólyom",
+			"office": "Q520765",
+			"from": "2005-08-05",
+			"to": "2010-08-05"
+		},
+		{
+			"wd": "Q184810",
+			"name": "Pál Schmitt",
+			"wiki": "Pál_Schmitt",
+			"office": "Q520765",
+			"from": "2010-08-06",
+			"to": "2012-04-02"
+		},
+		{
+			"wd": "Q465476",
+			"name": "László Kövér",
+			"wiki": "László_Kövér",
+			"office": "Q520765",
+			"from": "2012-04-02",
+			"to": "2012-05-09"
+		},
+		{
+			"wd": "Q57467",
+			"name": "János Áder",
+			"wiki": "János_Áder",
+			"office": "Q520765",
+			"from": "2012-05-10",
+			"to": "2017-05-09"
+		},
+		{
+			"wd": "Q57467",
+			"name": "János Áder",
+			"wiki": "János_Áder",
+			"office": "Q520765",
+			"from": "2017-05-10",
+			"to": "2022-05-09"
+		},
+		{
+			"wd": "Q21995345",
+			"name": "Katalin Novák",
+			"wiki": "Katalin_Novák",
+			"office": "Q520765",
+			"from": "2022-05-10",
+			"to": "2024-02-26"
+		},
+		{
+			"wd": "Q465476",
+			"name": "László Kövér",
+			"wiki": "László_Kövér",
+			"office": "Q520765",
+			"from": "2024-02-26",
+			"to": "2024-03-04"
+		},
+		{
+			"wd": "Q28599854",
+			"name": "Tamás Sulyok",
+			"wiki": "Tamás_Sulyok",
+			"office": "Q520765",
+			"from": "2024-03-05",
+			"to": "2026-07-19"
+		},
+		{
+			"wd": "Q136408471",
+			"name": "Ágnes Forsthoffer",
+			"wiki": "Ágnes_Forsthoffer",
+			"office": "Q520765",
+			"from": "2026-07-20",
+			"to": "2026-08-18"
+		},
+		{
+			"wd": "Q788903",
+			"name": "András Baka",
+			"wiki": "András_Baka",
+			"office": "Q520765",
+			"from": "2026-08-19"
+		}
+	]
+}

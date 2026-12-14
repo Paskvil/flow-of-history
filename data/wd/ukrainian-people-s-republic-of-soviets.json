@@ -1,0 +1,36 @@
+{
+	"wd": "Q2381337",
+	"name": "Ukrainian People's Republic of Soviets",
+	"wiki": "Ukrainian_People's_Republic_of_Soviets",
+	"importance": 20,
+	"from": "1917-12-25",
+	"to": "1918-04",
+	"point": [
+		36.2167,
+		49.9833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q243610"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q96070297",
+			"name": "President of the People's Secretariat",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q450008",
+			"name": "Yevgenia Bosch",
+			"wiki": "Yevgenia_Bosch",
+			"office": "Q96070297",
+			"from": "1917-12-27",
+			"to": "1918-03-09"
+		}
+	]
+}

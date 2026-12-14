@@ -1,0 +1,26 @@
+{
+	"wd": "Q62651",
+	"name": "Denmark–Norway",
+	"wiki": "Denmark–Norway",
+	"importance": 62,
+	"from": "1536",
+	"to": "1814",
+	"point": [
+		12.525,
+		55.672222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q62623"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1700739",
+			"name": "King's Law (Lex Regia)",
+			"via": "P1001"
+		}
+	]
+}

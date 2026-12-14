@@ -1,0 +1,19 @@
+{
+	"wd": "Q2060937",
+	"name": "Taifa of Albarracín",
+	"wiki": "Taifa_of_Albarracín",
+	"importance": 16,
+	"from": "1012",
+	"to": "1104",
+	"point": [
+		-1.45,
+		40.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3572054"
+		}
+	]
+}

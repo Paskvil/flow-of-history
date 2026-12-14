@@ -1,0 +1,23 @@
+{
+	"wd": "Q7489715",
+	"name": "Sharifian Caliphate",
+	"wiki": "Sharifian_Caliphate",
+	"importance": 14,
+	"from": "1924-03-03",
+	"to": "1931-06-04",
+	"point": [
+		39.826111111,
+		21.4225
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1756546"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q956357"
+		}
+	]
+}

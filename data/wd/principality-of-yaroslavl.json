@@ -1,0 +1,19 @@
+{
+	"wd": "Q1483421",
+	"name": "Principality of Yaroslavl",
+	"wiki": "Principality_of_Yaroslavl",
+	"importance": 16,
+	"from": "1218",
+	"to": "1463",
+	"point": [
+		39.893333333,
+		57.626388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q28666062"
+		}
+	]
+}

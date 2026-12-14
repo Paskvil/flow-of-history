@@ -1,0 +1,27 @@
+{
+	"wd": "Q1923781",
+	"name": "Albanian Republic",
+	"wiki": "Albanian_Republic_(1925–1928)",
+	"importance": 28,
+	"from": "1925-01-31",
+	"to": "1928-09-01",
+	"point": [
+		20,
+		41
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q582781"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1048340"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q187035"
+		}
+	]
+}

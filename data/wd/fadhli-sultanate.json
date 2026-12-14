@@ -1,0 +1,18 @@
+{
+	"wd": "Q182279",
+	"name": "Fadhli Sultanate",
+	"wiki": "Fadhli_Sultanate",
+	"importance": 16,
+	"to": "1967",
+	"point": [
+		45.666666666,
+		13.416666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1649290",
+	"name": "Idel-Ural State",
+	"wiki": "Idel-Ural_State",
+	"importance": 33,
+	"from": "1918-03-01",
+	"to": "1918-03-28",
+	"point": [
+		49.108888888,
+		55.796388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4452443"
+		}
+	]
+}

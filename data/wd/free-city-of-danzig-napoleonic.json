@@ -1,0 +1,6595 @@
+{
+	"wd": "Q901974",
+	"name": "Free City of Danzig",
+	"wiki": "Free_City_of_Danzig_(Napoleonic)",
+	"importance": 30,
+	"from": "1807-09-09",
+	"to": "1814-01-02",
+	"point": [
+		18.6667,
+		54.35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q161947"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "follows",
+			"wd": "Q161947"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q132050",
+			"name": "governor",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1025598",
+			"name": "Nehemiah",
+			"wiki": "Nehemiah",
+			"office": "Q132050",
+			"from": "-383",
+			"to": "-371"
+		},
+		{
+			"wd": "Q311598",
+			"name": "Hasdrubal the Fair",
+			"wiki": "Hasdrubal_the_Fair",
+			"office": "Q132050",
+			"from": "-227",
+			"to": "-220"
+		},
+		{
+			"wd": "Q736714",
+			"name": "Shi Xie",
+			"wiki": "Shi_Xie",
+			"office": "Q132050",
+			"from": "187",
+			"to": "226"
+		},
+		{
+			"wd": "Q600482",
+			"name": "Aioulf",
+			"wiki": "Aioulf",
+			"office": "Q132050",
+			"from": "456",
+			"to": "457"
+		},
+		{
+			"wd": "Q5658010",
+			"name": "Harith Gassani",
+			"wiki": "Harith_ibn_Abi_Shamir",
+			"office": "Q132050",
+			"from": "529",
+			"to": "569"
+		},
+		{
+			"wd": "Q332786",
+			"name": "Hudhayfah al-Bariqi",
+			"wiki": "Hudhayfah_al-Bariqi",
+			"office": "Q132050",
+			"from": "632"
+		},
+		{
+			"wd": "Q124773521",
+			"name": "Mughith al-Rumi",
+			"office": "Q132050",
+			"from": "711"
+		},
+		{
+			"wd": "Q11929846",
+			"name": "Khalid al-Qasri",
+			"wiki": "Khalid_al-Qasri",
+			"office": "Q132050",
+			"from": "724",
+			"to": "738"
+		},
+		{
+			"wd": "Q2820898",
+			"name": "Abd al-Malik",
+			"office": "Q132050",
+			"from": "759",
+			"to": "788"
+		},
+		{
+			"wd": "Q28401974",
+			"name": "'Umar ibn Ibrahim ibn Waqid al-'Umari",
+			"wiki": "Umar_ibn_Ibrahim_ibn_Waqid_al-Umari",
+			"office": "Q132050",
+			"from": "813",
+			"to": "814"
+		},
+		{
+			"wd": "Q28401964",
+			"name": "Ishaq ibn Musa ibn 'Isa al-Hashimi",
+			"wiki": "Ishaq_ibn_Musa_ibn_Isa_al-Hashimi",
+			"office": "Q132050",
+			"from": "814",
+			"to": "815"
+		},
+		{
+			"wd": "Q110811642",
+			"name": "Saʽid bin Judi",
+			"office": "Q132050",
+			"from": "890",
+			"to": "898"
+		},
+		{
+			"wd": "Q20898227",
+			"name": "Muhammad ibn Rumahis",
+			"wiki": "Ibn_Rumahis",
+			"office": "Q132050",
+			"from": "939",
+			"to": "971"
+		},
+		{
+			"wd": "Q28848906",
+			"name": "Gonzalo Sánchez of Aragon",
+			"wiki": "Gonzalo_Sánchez_of_Aragon",
+			"office": "Q132050",
+			"from": "996",
+			"to": "997"
+		},
+		{
+			"wd": "Q45563305",
+			"name": "Wei Qi",
+			"office": "Q132050",
+			"from": "1075",
+			"to": "1077"
+		},
+		{
+			"wd": "Q1301749",
+			"name": "Artuk Bey",
+			"wiki": "Artuk_Bey",
+			"office": "Q132050",
+			"from": "1086",
+			"to": "1091"
+		},
+		{
+			"wd": "Q56366026",
+			"name": "Mu'ayyad al-Din Muzaffar",
+			"office": "Q132050",
+			"from": "1096",
+			"to": "1100"
+		},
+		{
+			"wd": "Q3572297",
+			"name": "Muhàmmad ibn al-Hajj",
+			"office": "Q132050",
+			"from": "1110-05",
+			"to": "1115"
+		},
+		{
+			"wd": "Q7109895",
+			"name": "Otto de Bonvillano",
+			"wiki": "Otto_de_Bonvillano",
+			"office": "Q132050",
+			"from": "1147"
+		},
+		{
+			"wd": "Q285133",
+			"name": "Al-Adil I",
+			"wiki": "Al-Adil_I",
+			"office": "Q132050",
+			"from": "1183",
+			"to": "1186"
+		},
+		{
+			"wd": "Q27424",
+			"name": "Isaac Komnenos of Cyprus",
+			"wiki": "Isaac_Komnenos_of_Cyprus",
+			"office": "Q132050",
+			"from": "1185",
+			"to": "1191"
+		},
+		{
+			"wd": "Q1089179",
+			"name": "Korguz",
+			"wiki": "Korguz",
+			"office": "Q132050",
+			"from": "1235",
+			"to": "1242"
+		},
+		{
+			"wd": "Q22935833",
+			"name": "Saʿd al-Din al-Humaidi",
+			"wiki": "Saʿd_al-Din_al-Humaidi",
+			"office": "Q132050",
+			"from": "1246",
+			"to": "1249"
+		},
+		{
+			"wd": "Q89103099",
+			"name": "Nasir al-Din Abu al-Fath Abd al-Rahim ibn Abi Mansur",
+			"wiki": "Nasir_al-Din_Abu_al-Fath_Abd_al-Rahim_ibn_Abi_Mansur",
+			"office": "Q132050",
+			"from": "1256-05"
+		},
+		{
+			"wd": "Q3111412",
+			"name": "Timurtash",
+			"wiki": "Timurtash",
+			"office": "Q132050",
+			"from": "1319",
+			"to": "1327"
+		},
+		{
+			"wd": "Q3424904",
+			"name": "Renaud IV de Pons",
+			"office": "Q132050",
+			"from": "1339",
+			"to": "1342"
+		},
+		{
+			"wd": "Q3131301",
+			"name": "Henri II de Villars",
+			"wiki": "Henri_de_Villars_(died_1354)",
+			"office": "Q132050",
+			"from": "1343",
+			"to": "1349"
+		},
+		{
+			"wd": "Q25514685",
+			"name": "Hugues de Genève,",
+			"office": "Q132050",
+			"from": "1349",
+			"to": "1355"
+		},
+		{
+			"wd": "Q3172611",
+			"name": "Jean III de Bueil",
+			"office": "Q132050",
+			"from": "1369"
+		},
+		{
+			"wd": "Q30727715",
+			"name": "Lancelot II Frezeau",
+			"office": "Q132050",
+			"from": "1417",
+			"to": "1428"
+		},
+		{
+			"wd": "Q125678759",
+			"name": "Q125678759",
+			"office": "Q132050",
+			"from": "1417",
+			"to": "1465"
+		},
+		{
+			"wd": "Q133888225",
+			"name": "Q133888225",
+			"office": "Q132050",
+			"from": "1426-09-10",
+			"to": "1427-01-16"
+		},
+		{
+			"wd": "Q111235764",
+			"name": "Jan van Uitkerke",
+			"office": "Q132050",
+			"from": "1428",
+			"to": "1440"
+		},
+		{
+			"wd": "Q30727715",
+			"name": "Lancelot II Frezeau",
+			"office": "Q132050",
+			"from": "1429",
+			"to": "1430"
+		},
+		{
+			"wd": "Q19629211",
+			"name": "Olivier de Feschal",
+			"office": "Q132050",
+			"from": "1430"
+		},
+		{
+			"wd": "Q108595249",
+			"name": "Jacques Binet",
+			"office": "Q132050",
+			"from": "1461"
+		},
+		{
+			"wd": "Q16661281",
+			"name": "Louis Bastet de Crussol",
+			"office": "Q132050",
+			"from": "1463",
+			"to": "1472"
+		},
+		{
+			"wd": "Q125676769",
+			"name": "Q125676769",
+			"office": "Q132050",
+			"from": "1465",
+			"to": "1470"
+		},
+		{
+			"wd": "Q12178384",
+			"name": "Ajwad ibn Zamil",
+			"wiki": "Ajwad_ibn_Zamil",
+			"office": "Q132050",
+			"from": "1470",
+			"to": "1497"
+		},
+		{
+			"wd": "Q104050436",
+			"name": "Jehan Merichon",
+			"office": "Q132050",
+			"from": "1471"
+		},
+		{
+			"wd": "Q741960",
+			"name": "Pedro de Vera",
+			"wiki": "Pedro_de_Vera",
+			"office": "Q132050",
+			"from": "1480-02-13",
+			"to": "1491-04-08"
+		},
+		{
+			"wd": "Q46573633",
+			"name": "Jean de Doyat",
+			"office": "Q132050",
+			"from": "1480",
+			"to": "1482"
+		},
+		{
+			"wd": "Q3175254",
+			"name": "Jean de Baudricourt",
+			"wiki": "Jean_de_Baudricourt",
+			"office": "Q132050",
+			"from": "1481",
+			"to": "1499"
+		},
+		{
+			"wd": "Q3361251",
+			"name": "Palamede de Forbin",
+			"wiki": "Palamède_de_Forbin",
+			"office": "Q132050",
+			"from": "1481-12-28"
+		},
+		{
+			"wd": "Q96403729",
+			"name": "Johann von [Jean d'Estavayer]  Stäffis",
+			"office": "Q132050",
+			"from": "1484"
+		},
+		{
+			"wd": "Q125604936",
+			"name": "Q125604936",
+			"office": "Q132050",
+			"from": "1497",
+			"to": "1511"
+		},
+		{
+			"wd": "Q46552109",
+			"name": "Pierre de Saint-André",
+			"office": "Q132050",
+			"from": "1499",
+			"to": "1509"
+		},
+		{
+			"wd": "Q12847522",
+			"name": "Mohammad Khan Ustajlu",
+			"wiki": "Mohammad_Khan_Ustajlu",
+			"office": "Q132050",
+			"from": "1506",
+			"to": "1524-09-02"
+		},
+		{
+			"wd": "Q125604716",
+			"name": "Q125604716",
+			"office": "Q132050",
+			"from": "1511",
+			"to": "1516"
+		},
+		{
+			"wd": "Q48858616",
+			"name": "Q48858616",
+			"office": "Q132050",
+			"from": "1515",
+			"to": "1517"
+		},
+		{
+			"wd": "Q4299447",
+			"name": "Sayyida al-Hurra",
+			"wiki": "Sayyida_al_Hurra",
+			"office": "Q132050",
+			"from": "1515",
+			"to": "1542"
+		},
+		{
+			"wd": "Q4117450",
+			"name": "Muqrin ibn Zamil",
+			"wiki": "Muqrin_ibn_Zamil",
+			"office": "Q132050",
+			"from": "1516",
+			"to": "1521"
+		},
+		{
+			"wd": "Q25430518",
+			"name": "Simão Correia",
+			"office": "Q132050",
+			"from": "1516",
+			"to": "1517"
+		},
+		{
+			"wd": "Q919967",
+			"name": "Gonzalo Fernández de Oviedo y Valdés",
+			"wiki": "Gonzalo_Fernández_de_Oviedo_y_Valdés",
+			"office": "Q132050",
+			"from": "1520"
+		},
+		{
+			"wd": "Q125618505",
+			"name": "Q125618505",
+			"office": "Q132050",
+			"from": "1521",
+			"to": "1521"
+		},
+		{
+			"wd": "Q125623263",
+			"name": "Q125623263",
+			"office": "Q132050",
+			"from": "1521",
+			"to": "1524"
+		},
+		{
+			"wd": "Q2748963",
+			"name": "Adrien of Croÿ",
+			"office": "Q132050",
+			"from": "1524",
+			"to": "1553"
+		},
+		{
+			"wd": "Q125623867",
+			"name": "Q125623867",
+			"office": "Q132050",
+			"from": "1524",
+			"to": "1525"
+		},
+		{
+			"wd": "Q125624295",
+			"name": "Q125624295",
+			"office": "Q132050",
+			"from": "1525",
+			"to": "1525"
+		},
+		{
+			"wd": "Q125626790",
+			"name": "Q125626790",
+			"office": "Q132050",
+			"from": "1525",
+			"to": "1526"
+		},
+		{
+			"wd": "Q6757955",
+			"name": "Marcos de Aguilar",
+			"wiki": "Marcos_de_Aguilar",
+			"office": "Q132050",
+			"from": "1526-07-26",
+			"to": "1527-03-11"
+		},
+		{
+			"wd": "Q65127530",
+			"name": "Charles Chabot, Baron de Jarnac",
+			"office": "Q132050",
+			"from": "1527"
+		},
+		{
+			"wd": "Q45889543",
+			"name": "Pedro de Navarra y de la Cueva",
+			"office": "Q132050",
+			"from": "1530",
+			"to": "1532"
+		},
+		{
+			"wd": "Q45889543",
+			"name": "Pedro de Navarra y de la Cueva",
+			"office": "Q132050",
+			"from": "1532",
+			"to": "1537"
+		},
+		{
+			"wd": "Q434564",
+			"name": "Pedro de Mendoza",
+			"wiki": "Pedro_de_Mendoza",
+			"office": "Q132050",
+			"from": "1534",
+			"to": "1537"
+		},
+		{
+			"wd": "Q2276707",
+			"name": "Juan de Ayolas",
+			"wiki": "Juan_de_Ayolas",
+			"office": "Q132050",
+			"from": "1537",
+			"to": "1539"
+		},
+		{
+			"wd": "Q61063483",
+			"name": "Bayandor Khan",
+			"office": "Q132050",
+			"from": "1539",
+			"to": "1581"
+		},
+		{
+			"wd": "Q423811",
+			"name": "Domingo Martínez de Irala",
+			"wiki": "Domingo_Martínez_de_Irala",
+			"office": "Q132050",
+			"from": "1539",
+			"to": "1541"
+		},
+		{
+			"wd": "Q2748963",
+			"name": "Adrien of Croÿ",
+			"office": "Q132050",
+			"from": "1540",
+			"to": "1553"
+		},
+		{
+			"wd": "Q250763",
+			"name": "Álvar Núñez Cabeza de Vaca",
+			"wiki": "Álvar_Núñez_Cabeza_de_Vaca",
+			"office": "Q132050",
+			"from": "1541",
+			"to": "1544"
+		},
+		{
+			"wd": "Q2856892",
+			"name": "Antoine de Lettes-Desprez de Montpezat",
+			"office": "Q132050",
+			"from": "1541"
+		},
+		{
+			"wd": "Q5700170",
+			"name": "Antonio de Cháves",
+			"office": "Q132050",
+			"from": "1541",
+			"to": "1541"
+		},
+		{
+			"wd": "Q423811",
+			"name": "Domingo Martínez de Irala",
+			"wiki": "Domingo_Martínez_de_Irala",
+			"office": "Q132050",
+			"from": "1544",
+			"to": "1552"
+		},
+		{
+			"wd": "Q1106340",
+			"name": "Ferdinando Sanseverino, Prince of Salerno",
+			"wiki": "Ferdinando_Sanseverino,_Prince_of_Salerno",
+			"office": "Q132050",
+			"from": "1545"
+		},
+		{
+			"wd": "Q140392912",
+			"name": "Juan de Frías",
+			"office": "Q132050",
+			"from": "1545",
+			"to": "1546"
+		},
+		{
+			"wd": "Q5700170",
+			"name": "Antonio de Cháves",
+			"office": "Q132050",
+			"from": "1546",
+			"to": "1550"
+		},
+		{
+			"wd": "Q45889543",
+			"name": "Pedro de Navarra y de la Cueva",
+			"office": "Q132050",
+			"from": "1548"
+		},
+		{
+			"wd": "Q3132201",
+			"name": "Henri d'Apremont",
+			"office": "Q132050",
+			"from": "1552",
+			"to": "1573"
+		},
+		{
+			"wd": "Q113542045",
+			"name": "Juan de Moncayo",
+			"office": "Q132050",
+			"from": "1553",
+			"to": "1566"
+		},
+		{
+			"wd": "Q2316636",
+			"name": "Charles de Berlaymont",
+			"wiki": "Charles_de_Berlaymont",
+			"office": "Q132050",
+			"from": "1554"
+		},
+		{
+			"wd": "Q127784226",
+			"name": "Louis Adhémar de Monteil comte de Grignan",
+			"office": "Q132050",
+			"from": "1557-09-02"
+		},
+		{
+			"wd": "Q108571078",
+			"name": "Cesare Brancaccio",
+			"office": "Q132050",
+			"from": "1557-11-01",
+			"to": "1559-03-16"
+		},
+		{
+			"wd": "Q3262962",
+			"name": "Louis Prévost de Sansac",
+			"wiki": "Louis_Prévost_de_Sansac",
+			"office": "Q132050",
+			"from": "1559"
+		},
+		{
+			"wd": "Q140409883",
+			"name": "Pablo Collado",
+			"office": "Q132050",
+			"from": "1559-11",
+			"to": "1561-11"
+		},
+		{
+			"wd": "Q55226658",
+			"name": "Camillo Caula",
+			"office": "Q132050",
+			"from": "1560",
+			"to": "1571"
+		},
+		{
+			"wd": "Q31179127",
+			"name": "Namgung Chim",
+			"office": "Q132050",
+			"from": "1564"
+		},
+		{
+			"wd": "Q3086298",
+			"name": "François de Pérusse des Cars",
+			"office": "Q132050",
+			"from": "1565"
+		},
+		{
+			"wd": "Q2275650",
+			"name": "Karma Tseten",
+			"wiki": "Karma_Tseten",
+			"office": "Q132050",
+			"from": "1565",
+			"to": "1599"
+		},
+		{
+			"wd": "Q3539886",
+			"name": "Troilus de Mesqouez",
+			"wiki": "Troilus_de_Mesqouez",
+			"office": "Q132050",
+			"from": "1565"
+		},
+		{
+			"wd": "Q133457094",
+			"name": "Pedro Ponce de León",
+			"office": "Q132050",
+			"from": "1566-05-18",
+			"to": "1569-04-02"
+		},
+		{
+			"wd": "Q727076",
+			"name": "Nicolas Durand de Villegaignon",
+			"wiki": "Nicolas_Durand_de_Villegagnon",
+			"office": "Q132050",
+			"from": "1567"
+		},
+		{
+			"wd": "Q104649270",
+			"name": "Antoine de Lenche",
+			"office": "Q132050",
+			"from": "1568",
+			"to": "1588"
+		},
+		{
+			"wd": "Q51881429",
+			"name": "Ortún de Velasco",
+			"office": "Q132050",
+			"from": "1571",
+			"to": "1571"
+		},
+		{
+			"wd": "Q2966517",
+			"name": "Cristóvão de Barros Cardoso",
+			"office": "Q132050",
+			"from": "1572",
+			"to": "1574"
+		},
+		{
+			"wd": "Q127776801",
+			"name": "Louis de Castellane Adhémar de Monteil comte de Grignan",
+			"office": "Q132050",
+			"from": "1574"
+		},
+		{
+			"wd": "Q6301306",
+			"name": "Juan de Pimentel",
+			"wiki": "Juan_de_Pimentel",
+			"office": "Q132050",
+			"from": "1576-05-08",
+			"to": "1583-11-21"
+		},
+		{
+			"wd": "Q136464664",
+			"name": "Q136464664",
+			"office": "Q132050",
+			"from": "1576-06-07",
+			"to": "1594-10-06"
+		},
+		{
+			"wd": "Q5670315",
+			"name": "Alonso de Espinosa",
+			"office": "Q132050",
+			"from": "1577"
+		},
+		{
+			"wd": "Q25390815",
+			"name": "Guy de Saint-Gelais de Lansac",
+			"wiki": "Guy_de_Saint-Gelais",
+			"office": "Q132050",
+			"from": "1578"
+		},
+		{
+			"wd": "Q56225996",
+			"name": "Bakht-un-Nissa Begum",
+			"wiki": "Bakht-un-Nissa_Begum",
+			"office": "Q132050",
+			"from": "1581"
+		},
+		{
+			"wd": "Q10286117",
+			"name": "Frutuoso Barbosa",
+			"office": "Q132050",
+			"from": "1582",
+			"to": "1585"
+		},
+		{
+			"wd": "Q10286117",
+			"name": "Frutuoso Barbosa",
+			"office": "Q132050",
+			"from": "1586",
+			"to": "1594"
+		},
+		{
+			"wd": "Q10312245",
+			"name": "João Tavares",
+			"office": "Q132050",
+			"from": "1586",
+			"to": "1586"
+		},
+		{
+			"wd": "Q1451233",
+			"name": "François de Bonne, Duke of Lesdiguières",
+			"wiki": "François_de_Bonne,_Duke_of_Lesdiguières",
+			"office": "Q132050",
+			"from": "1591"
+		},
+		{
+			"wd": "Q532146",
+			"name": "Françoise de Cezelli",
+			"wiki": "Françoise_de_Cezelli",
+			"office": "Q132050",
+			"from": "1593"
+		},
+		{
+			"wd": "Q349363",
+			"name": "Charles Blount, 8th Baron Mountjoy",
+			"wiki": "Charles_Blount,_8th_Baron_Mountjoy",
+			"office": "Q132050",
+			"from": "1594"
+		},
+		{
+			"wd": "Q13425240",
+			"name": "Arvid Henrikinpoika Tavast",
+			"office": "Q132050",
+			"from": "1598",
+			"to": "1599"
+		},
+		{
+			"wd": "Q15967163",
+			"name": "René de La Tour Gouvernet",
+			"office": "Q132050",
+			"from": "1600"
+		},
+		{
+			"wd": "Q545679",
+			"name": "Alonso de Ribera",
+			"wiki": "Alonso_de_Ribera",
+			"office": "Q132050",
+			"from": "1601-02-11",
+			"to": "1605"
+		},
+		{
+			"wd": "Q10324056",
+			"name": "Manuel Cerveira Pereira",
+			"office": "Q132050",
+			"from": "1603",
+			"to": "1607"
+		},
+		{
+			"wd": "Q5341916",
+			"name": "Edward Blayney, 1st Baron Blayney",
+			"wiki": "Edward_Blayney,_1st_Baron_Blayney",
+			"office": "Q132050",
+			"from": "1604"
+		},
+		{
+			"wd": "Q545679",
+			"name": "Alonso de Ribera",
+			"wiki": "Alonso_de_Ribera",
+			"office": "Q132050",
+			"from": "1606-01-21",
+			"to": "1611-01-21"
+		},
+		{
+			"wd": "Q1534846",
+			"name": "Pierre Dugua, Sieur de Mons",
+			"wiki": "Pierre_Dugua,_Sieur_de_Mons",
+			"office": "Q132050",
+			"from": "1610",
+			"to": "1618"
+		},
+		{
+			"wd": "Q545679",
+			"name": "Alonso de Ribera",
+			"wiki": "Alonso_de_Ribera",
+			"office": "Q132050",
+			"from": "1612",
+			"to": "1617-03-09"
+		},
+		{
+			"wd": "Q1451233",
+			"name": "François de Bonne, Duke of Lesdiguières",
+			"wiki": "François_de_Bonne,_Duke_of_Lesdiguières",
+			"office": "Q132050",
+			"from": "1612"
+		},
+		{
+			"wd": "Q113549616",
+			"name": "Aleix de Marimon-Jafre i de Comallonga",
+			"office": "Q132050",
+			"from": "1613",
+			"to": "1639"
+		},
+		{
+			"wd": "Q1392598",
+			"name": "Laurens Reael",
+			"wiki": "Laurens_Reael",
+			"office": "Q132050",
+			"from": "1613"
+		},
+		{
+			"wd": "Q4893868",
+			"name": "Bernardino de Ceballos",
+			"wiki": "Bernardino_de_Ceballos",
+			"office": "Q132050",
+			"from": "1614",
+			"to": "1618"
+		},
+		{
+			"wd": "Q5791819",
+			"name": "Cristobal Lechuga",
+			"wiki": "Cristobal_Lechuga",
+			"office": "Q132050",
+			"from": "1614",
+			"to": "1622"
+		},
+		{
+			"wd": "Q116053794",
+			"name": "Henry de Beaumanoir, Marquis de Lavardin",
+			"office": "Q132050",
+			"from": "1614"
+		},
+		{
+			"wd": "Q10324056",
+			"name": "Manuel Cerveira Pereira",
+			"office": "Q132050",
+			"from": "1615",
+			"to": "1617"
+		},
+		{
+			"wd": "Q139793877",
+			"name": "Diego Palomeque de Acuña",
+			"office": "Q132050",
+			"from": "1615-11-08"
+		},
+		{
+			"wd": "Q1392598",
+			"name": "Laurens Reael",
+			"wiki": "Laurens_Reael",
+			"office": "Q132050",
+			"from": "1616",
+			"to": "1619"
+		},
+		{
+			"wd": "Q110493462",
+			"name": "Diego de Escobedo y Gallego",
+			"office": "Q132050",
+			"from": "1622",
+			"to": "1626"
+		},
+		{
+			"wd": "Q3160228",
+			"name": "Jacques d'Estampes de Valençay",
+			"office": "Q132050",
+			"from": "1626",
+			"to": "1632"
+		},
+		{
+			"wd": "Q5975045",
+			"name": "Nils Assersson Mannersköld",
+			"office": "Q132050",
+			"from": "1626",
+			"to": "1642"
+		},
+		{
+			"wd": "Q1339565",
+			"name": "Pierre Belain d'Esnambuc",
+			"wiki": "Pierre_Belain_d'Esnambuc",
+			"office": "Q132050",
+			"from": "1626",
+			"to": "1635-12"
+		},
+		{
+			"wd": "Q5952964",
+			"name": "Juan de Agüero",
+			"office": "Q132050",
+			"from": "1627",
+			"to": "1630"
+		},
+		{
+			"wd": "Q1696679",
+			"name": "Johan Wolfert van Brederode",
+			"office": "Q132050",
+			"from": "1630-01-27"
+		},
+		{
+			"wd": "Q123475474",
+			"name": "Q123475474",
+			"office": "Q132050",
+			"from": "1630-04-05"
+		},
+		{
+			"wd": "Q21707767",
+			"name": "Johan Albert II, Count of Solms-Braunfels",
+			"office": "Q132050",
+			"from": "1630",
+			"to": "1641"
+		},
+		{
+			"wd": "Q5975045",
+			"name": "Nils Assersson Mannersköld",
+			"office": "Q132050",
+			"from": "1633",
+			"to": "1642"
+		},
+		{
+			"wd": "Q3158836",
+			"name": "Jacques Dyel du Parquet",
+			"wiki": "Jacques_Dyel_du_Parquet",
+			"office": "Q132050",
+			"from": "1636-09",
+			"to": "1646-02"
+		},
+		{
+			"wd": "Q28939925",
+			"name": "Jean-Baptiste de Labeaume",
+			"office": "Q132050",
+			"from": "1637-03-20"
+		},
+		{
+			"wd": "Q21707767",
+			"name": "Johan Albert II, Count of Solms-Braunfels",
+			"office": "Q132050",
+			"from": "1641",
+			"to": "1648"
+		},
+		{
+			"wd": "Q95237623",
+			"name": "Michel Sublet d'Heudicourt",
+			"office": "Q132050",
+			"from": "1641"
+		},
+		{
+			"wd": "Q2031124",
+			"name": "Johan Printz",
+			"wiki": "Johan_Björnsson_Printz",
+			"office": "Q132050",
+			"from": "1642",
+			"to": "1653"
+		},
+		{
+			"wd": "Q3159811",
+			"name": "Jacques Pronis",
+			"office": "Q132050",
+			"from": "1642-12-01"
+		},
+		{
+			"wd": "Q3525223",
+			"name": "Tomàs de Banyuls i d'Orís",
+			"office": "Q132050",
+			"from": "1643-01-30",
+			"to": "1654-04-27"
+		},
+		{
+			"wd": "Q56182105",
+			"name": "William Owen",
+			"office": "Q132050",
+			"from": "1644",
+			"to": "1647"
+		},
+		{
+			"wd": "Q3427058",
+			"name": "René de Longueil",
+			"wiki": "René_de_Longueil",
+			"office": "Q132050",
+			"from": "1645",
+			"to": "1653"
+		},
+		{
+			"wd": "Q56812129",
+			"name": "Jérôme du Sarrat, sieur de La Pierrière",
+			"wiki": "Jérôme_du_Sarrat,_sieur_de_La_Pierrière",
+			"office": "Q132050",
+			"from": "1646-02",
+			"to": "1647-01"
+		},
+		{
+			"wd": "Q1337696",
+			"name": "Robert Douglas, Count of Skenninge",
+			"wiki": "Robert_Douglas,_Count_of_Skenninge",
+			"office": "Q132050",
+			"from": "1646",
+			"to": "1650"
+		},
+		{
+			"wd": "Q875817",
+			"name": "George Frederick, Prince of Nassau-Siegen",
+			"wiki": "George_Frederick_of_Nassau-Siegen",
+			"office": "Q132050",
+			"from": "1648",
+			"to": "1658"
+		},
+		{
+			"wd": "Q290175",
+			"name": "Étienne de Flacourt",
+			"wiki": "Étienne_de_Flacourt",
+			"office": "Q132050",
+			"from": "1648-12"
+		},
+		{
+			"wd": "Q842505",
+			"name": "Shang Kexi",
+			"wiki": "Shang_Kexi",
+			"office": "Q132050",
+			"from": "1649"
+		},
+		{
+			"wd": "Q9649555",
+			"name": "Bartolomeu de Vasconcelos da Cunha",
+			"office": "Q132050",
+			"from": "1653",
+			"to": "1654"
+		},
+		{
+			"wd": "Q110644876",
+			"name": "François Sagarre",
+			"office": "Q132050",
+			"from": "1654-04-27"
+		},
+		{
+			"wd": "Q110644876",
+			"name": "François Sagarre",
+			"office": "Q132050",
+			"from": "1654-04-27"
+		},
+		{
+			"wd": "Q3159811",
+			"name": "Jacques Pronis",
+			"office": "Q132050",
+			"from": "1655"
+		},
+		{
+			"wd": "Q124486497",
+			"name": "Luc de Champmargou",
+			"office": "Q132050",
+			"from": "1655"
+		},
+		{
+			"wd": "Q875817",
+			"name": "George Frederick, Prince of Nassau-Siegen",
+			"wiki": "George_Frederick_of_Nassau-Siegen",
+			"office": "Q132050",
+			"from": "1658",
+			"to": "1674"
+		},
+		{
+			"wd": "Q2960509",
+			"name": "Charles d'Hovyne",
+			"wiki": "Charles_de_Hovyne",
+			"office": "Q132050",
+			"from": "1660"
+		},
+		{
+			"wd": "Q3120342",
+			"name": "Guillaume de Guitaut",
+			"office": "Q132050",
+			"from": "1661",
+			"to": "1685-12-27"
+		},
+		{
+			"wd": "Q118705700",
+			"name": "Jacques de Boisseret de Téméricourt",
+			"office": "Q132050",
+			"from": "1665-02-10"
+		},
+		{
+			"wd": "Q321434",
+			"name": "Henri de Bourbon, Duke of Verneuil",
+			"wiki": "Henri,_Duke_of_Verneuil",
+			"office": "Q132050",
+			"from": "1666"
+		},
+		{
+			"wd": "Q4890397",
+			"name": "Diego de Villalba y Toledo",
+			"wiki": "Diego_de_Villalba_y_Toledo",
+			"office": "Q132050",
+			"from": "1667-01-12",
+			"to": "1671-06-02"
+		},
+		{
+			"wd": "Q3086241",
+			"name": "François de Lopès de Montdevergues",
+			"office": "Q132050",
+			"from": "1667-03"
+		},
+		{
+			"wd": "Q441378",
+			"name": "François-Michel le Tellier, Marquis de Louvois",
+			"wiki": "François-Michel_le_Tellier,_Marquis_de_Louvois",
+			"office": "Q132050",
+			"from": "1668-02-08",
+			"to": "1668-06-09"
+		},
+		{
+			"wd": "Q49104619",
+			"name": "Lennart Ribbing",
+			"office": "Q132050",
+			"from": "1668",
+			"to": "1675-10-05"
+		},
+		{
+			"wd": "Q61439125",
+			"name": "François de La La Trémoille, Marquis de Royan, Comte d'Olonne",
+			"office": "Q132050",
+			"from": "1670"
+		},
+		{
+			"wd": "Q101113184",
+			"name": "Jean-François de La Baume Le Blanc",
+			"office": "Q132050",
+			"from": "1670"
+		},
+		{
+			"wd": "Q124486497",
+			"name": "Luc de Champmargou",
+			"office": "Q132050",
+			"from": "1670"
+		},
+		{
+			"wd": "Q3568964",
+			"name": "William Stapleton",
+			"wiki": "Sir_William_Stapleton,_1st_Baronet",
+			"office": "Q132050",
+			"from": "1671",
+			"to": "1672"
+		},
+		{
+			"wd": "Q441378",
+			"name": "François-Michel le Tellier, Marquis de Louvois",
+			"wiki": "François-Michel_le_Tellier,_Marquis_de_Louvois",
+			"office": "Q132050",
+			"from": "1674-05-15",
+			"to": "1675-07-30"
+		},
+		{
+			"wd": "Q6239659",
+			"name": "John Holmes",
+			"wiki": "John_Holmes_(Royal_Navy_officer)",
+			"office": "Q132050",
+			"from": "1675",
+			"to": "1683"
+		},
+		{
+			"wd": "Q106881198",
+			"name": "Jacques Caulier",
+			"office": "Q132050",
+			"from": "1676",
+			"to": "1679"
+		},
+		{
+			"wd": "Q94842575",
+			"name": "Carel Hartsinck",
+			"office": "Q132050",
+			"from": "1679",
+			"to": "1681"
+		},
+		{
+			"wd": "Q49104619",
+			"name": "Lennart Ribbing",
+			"office": "Q132050",
+			"from": "1680",
+			"to": "1686-11-10"
+		},
+		{
+			"wd": "Q109488089",
+			"name": "Alexis-Henri de Châtillon",
+			"office": "Q132050",
+			"from": "1683"
+		},
+		{
+			"wd": "Q5723159",
+			"name": "Henry Holmes",
+			"wiki": "Henry_Holmes_(Yarmouth_MP,_died_1738)",
+			"office": "Q132050",
+			"from": "1683",
+			"to": "1695"
+		},
+		{
+			"wd": "Q20479783",
+			"name": "János Giczy",
+			"office": "Q132050",
+			"from": "1685",
+			"to": "1688"
+		},
+		{
+			"wd": "Q7347045",
+			"name": "Robert Lundy",
+			"wiki": "Robert_Lundy",
+			"office": "Q132050",
+			"from": "1689-03-21",
+			"to": "1689-04-19"
+		},
+		{
+			"wd": "Q47495011",
+			"name": "Juan Beltrán y Pantoja",
+			"office": "Q132050",
+			"from": "1689-08-10",
+			"to": "1690-06-08"
+		},
+		{
+			"wd": "Q4759873",
+			"name": "André Cusaco",
+			"wiki": "André_Cusaco",
+			"office": "Q132050",
+			"from": "1694-08-29"
+		},
+		{
+			"wd": "Q5700183",
+			"name": "Antonio de Escobar y Gutiérrez",
+			"office": "Q132050",
+			"from": "1702",
+			"to": "1705"
+		},
+		{
+			"wd": "Q5723159",
+			"name": "Henry Holmes",
+			"wiki": "Henry_Holmes_(Yarmouth_MP,_died_1738)",
+			"office": "Q132050",
+			"from": "1702",
+			"to": "1714"
+		},
+		{
+			"wd": "Q28662900",
+			"name": "José de la Torre Vela",
+			"office": "Q132050",
+			"from": "1702",
+			"to": "1702"
+		},
+		{
+			"wd": "Q2992314",
+			"name": "George XI of Kartli",
+			"wiki": "George_XI",
+			"office": "Q132050",
+			"from": "1703",
+			"to": "1709-04-21"
+		},
+		{
+			"wd": "Q9014985",
+			"name": "José Ávalos de Mendoza",
+			"office": "Q132050",
+			"from": "1705",
+			"to": "1705"
+		},
+		{
+			"wd": "Q116652342",
+			"name": "Rodrigo de Peralta y Cascales",
+			"office": "Q132050",
+			"from": "1706"
+		},
+		{
+			"wd": "Q30901811",
+			"name": "Esteban de Urizar y Arespacochaga",
+			"office": "Q132050",
+			"from": "1707-06-12",
+			"to": "1724-05-04"
+		},
+		{
+			"wd": "Q4106921",
+			"name": "Mauritz Vellingk",
+			"office": "Q132050",
+			"from": "1710"
+		},
+		{
+			"wd": "Q6828938",
+			"name": "Michael Burke, 10th Earl of Clanricarde",
+			"wiki": "Michael_Burke,_10th_Earl_of_Clanricarde",
+			"office": "Q132050",
+			"from": "1712",
+			"to": "1714"
+		},
+		{
+			"wd": "Q3271728",
+			"name": "Éléonor Marie du Maine du Bourg",
+			"wiki": "Éléonore_Marie_du_Maine_du_Bourg",
+			"office": "Q132050",
+			"from": "1713"
+		},
+		{
+			"wd": "Q12357015",
+			"name": "Zsigmond Kornis",
+			"office": "Q132050",
+			"from": "1713"
+		},
+		{
+			"wd": "Q3380991",
+			"name": "Philippe Pastour de Costebelle",
+			"wiki": "Philippe_Pastour_de_Costebelle",
+			"office": "Q132050",
+			"from": "1714",
+			"to": "1717"
+		},
+		{
+			"wd": "Q136344988",
+			"name": "Jonathan van Beuningen",
+			"office": "Q132050",
+			"from": "1715",
+			"to": "1719"
+		},
+		{
+			"wd": "Q136528932",
+			"name": "Q136528932",
+			"office": "Q132050",
+			"from": "1715"
+		},
+		{
+			"wd": "Q40685976",
+			"name": "Diego de la Haya Fernández",
+			"office": "Q132050",
+			"from": "1718-02-15",
+			"to": "1734-08"
+		},
+		{
+			"wd": "Q3340762",
+			"name": "Nicolas Roze",
+			"wiki": "Nicolas_Roze_(chevalier)",
+			"office": "Q132050",
+			"from": "1723"
+		},
+		{
+			"wd": "Q29169728",
+			"name": "Isidoro Ortiz de Haro",
+			"office": "Q132050",
+			"from": "1724",
+			"to": "1725"
+		},
+		{
+			"wd": "Q30905357",
+			"name": "Alonso de Alfaro",
+			"office": "Q132050",
+			"from": "1725",
+			"to": "1726"
+		},
+		{
+			"wd": "Q5717620",
+			"name": "Baltasar de Abarca y Velasco",
+			"office": "Q132050",
+			"from": "1727",
+			"to": "1730"
+		},
+		{
+			"wd": "Q35831052",
+			"name": "Baltazar de Abarca y Velasco",
+			"office": "Q132050",
+			"from": "1727",
+			"to": "1730"
+		},
+		{
+			"wd": "Q3155253",
+			"name": "Isak I Jakeli",
+			"office": "Q132050",
+			"from": "1727",
+			"to": "1736"
+		},
+		{
+			"wd": "Q1959556",
+			"name": "James Jurin",
+			"wiki": "James_Jurin",
+			"office": "Q132050",
+			"from": "1732"
+		},
+		{
+			"wd": "Q5791795",
+			"name": "Cristóbal Domínguez de Ovelar",
+			"office": "Q132050",
+			"from": "1733",
+			"to": "1735"
+		},
+		{
+			"wd": "Q16845895",
+			"name": "John Richardson",
+			"wiki": "John_Richardson_(colonial_administrator)",
+			"office": "Q132050",
+			"from": "1735",
+			"to": "1741"
+		},
+		{
+			"wd": "Q20961891",
+			"name": "Louis Quentin de La Vienne",
+			"office": "Q132050",
+			"from": "1736",
+			"to": "1757"
+		},
+		{
+			"wd": "Q20961891",
+			"name": "Louis Quentin de La Vienne",
+			"office": "Q132050",
+			"from": "1736",
+			"to": "1757"
+		},
+		{
+			"wd": "Q20961891",
+			"name": "Louis Quentin de La Vienne",
+			"office": "Q132050",
+			"from": "1736"
+		},
+		{
+			"wd": "Q3131129",
+			"name": "Henri François de Ségur",
+			"wiki": "Henri_François,_comte_de_Ségur",
+			"office": "Q132050",
+			"from": "1737",
+			"to": "1751"
+		},
+		{
+			"wd": "Q1158739",
+			"name": "Louis César de La Baume Le Blanc",
+			"wiki": "Louis_César_de_La_Baume_Le_Blanc",
+			"office": "Q132050",
+			"from": "1739",
+			"to": "1754"
+		},
+		{
+			"wd": "Q4329553",
+			"name": "Aleksey Obolensky-Bely",
+			"office": "Q132050",
+			"from": "1740",
+			"to": "1741"
+		},
+		{
+			"wd": "Q3484548",
+			"name": "Simone Buonaccorsi",
+			"office": "Q132050",
+			"from": "1741-01-03",
+			"to": "1742"
+		},
+		{
+			"wd": "Q20961915",
+			"name": "Alain Magon de La Terlaye",
+			"office": "Q132050",
+			"from": "1741"
+		},
+		{
+			"wd": "Q4329553",
+			"name": "Aleksey Obolensky-Bely",
+			"office": "Q132050",
+			"from": "1741",
+			"to": "1743"
+		},
+		{
+			"wd": "Q93142548",
+			"name": "Jean-François de Creil",
+			"office": "Q132050",
+			"from": "1744"
+		},
+		{
+			"wd": "Q5693362",
+			"name": "Juan José de Clou",
+			"office": "Q132050",
+			"from": "1750",
+			"to": "1752"
+		},
+		{
+			"wd": "Q22248918",
+			"name": "Étienne Guinot de Monconseil",
+			"office": "Q132050",
+			"from": "1751",
+			"to": "1763"
+		},
+		{
+			"wd": "Q73103",
+			"name": "Sadiq Khan Zand",
+			"wiki": "Sadeq_Khan_Zand",
+			"office": "Q132050",
+			"from": "1751",
+			"to": "1779"
+		},
+		{
+			"wd": "Q16242632",
+			"name": "Mateo Antonio de Mendoza",
+			"wiki": "Mateo_Antonio_de_Mendoza",
+			"office": "Q132050",
+			"from": "1753",
+			"to": "1761"
+		},
+		{
+			"wd": "Q2871660",
+			"name": "Augustin de Boschenry de Drucour",
+			"wiki": "Augustin_de_Boschenry_de_Drucour",
+			"office": "Q132050",
+			"from": "1754",
+			"to": "1758"
+		},
+		{
+			"wd": "Q21007641",
+			"name": "Jean Louis Quentin de Richebourg",
+			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
+			"office": "Q132050",
+			"from": "1755",
+			"to": "1789"
+		},
+		{
+			"wd": "Q28493881",
+			"name": "Pierre Mathieu Renault de Saint-Germain",
+			"office": "Q132050",
+			"from": "1755"
+		},
+		{
+			"wd": "Q3010479",
+			"name": "César Marie de Talaru",
+			"office": "Q132050",
+			"from": "1756"
+		},
+		{
+			"wd": "Q21007641",
+			"name": "Jean Louis Quentin de Richebourg",
+			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
+			"office": "Q132050",
+			"from": "1757",
+			"to": "1760"
+		},
+		{
+			"wd": "Q21007641",
+			"name": "Jean Louis Quentin de Richebourg",
+			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
+			"office": "Q132050",
+			"from": "1757",
+			"to": "1780"
+		},
+		{
+			"wd": "Q4497214",
+			"name": "Jonas Hanway",
+			"wiki": "Jonas_Hanway",
+			"office": "Q132050",
+			"from": "1758"
+		},
+		{
+			"wd": "Q115000998",
+			"name": "László Kemény",
+			"office": "Q132050",
+			"from": "1758",
+			"to": "1762"
+		},
+		{
+			"wd": "Q18159368",
+			"name": "Louis-Pierre Quentin de Richebourg",
+			"office": "Q132050",
+			"from": "1760",
+			"to": "1775"
+		},
+		{
+			"wd": "Q7347619",
+			"name": "Robert Melville",
+			"wiki": "Robert_Melvill",
+			"office": "Q132050",
+			"from": "1760"
+		},
+		{
+			"wd": "Q5942498",
+			"name": "José Martínez Fontes",
+			"office": "Q132050",
+			"from": "1761",
+			"to": "1764"
+		},
+		{
+			"wd": "Q107293966",
+			"name": "Marc Antoine François Le Pellerin, Seigneur de Gauville, la Chartre-sur-le-Loir",
+			"office": "Q132050",
+			"from": "1761"
+		},
+		{
+			"wd": "Q722359",
+			"name": "Emmanuel-Armand de Richelieu, duc d'Aiguillon",
+			"wiki": "Emmanuel_Armand_de_Vignerot_du_Plessis,_Duke_of_Aiguillon",
+			"office": "Q132050",
+			"from": "1762-03-01",
+			"to": "1788-09-01"
+		},
+		{
+			"wd": "Q28048947",
+			"name": "Carl Fredrik Törnflycht",
+			"office": "Q132050",
+			"from": "1762-06-28",
+			"to": "1766-10"
+		},
+		{
+			"wd": "Q337878",
+			"name": "Henry Vane, 2nd Earl of Darlington",
+			"wiki": "Henry_Vane,_2nd_Earl_of_Darlington",
+			"office": "Q132050",
+			"from": "1763",
+			"to": "1792"
+		},
+		{
+			"wd": "Q1892568",
+			"name": "Marc Charles Frédéric de Sacconay",
+			"office": "Q132050",
+			"from": "1763",
+			"to": "1769"
+		},
+		{
+			"wd": "Q3168202",
+			"name": "Jean-Nicolas Dufort de Cheverny",
+			"office": "Q132050",
+			"from": "1764"
+		},
+		{
+			"wd": "Q9263526",
+			"name": "François Armand d’Usson",
+			"office": "Q132050",
+			"from": "1765"
+		},
+		{
+			"wd": "Q136419416",
+			"name": "Joseph Guillermin de Corny",
+			"office": "Q132050",
+			"from": "1766",
+			"to": "1768"
+		},
+		{
+			"wd": "Q5751093",
+			"name": "Carlos Morphi",
+			"wiki": "Carlos_Morphi",
+			"office": "Q132050",
+			"from": "1766-09-29",
+			"to": "1772-08-23"
+		},
+		{
+			"wd": "Q50328320",
+			"name": "Q50328320",
+			"office": "Q132050",
+			"from": "1767"
+		},
+		{
+			"wd": "Q461023",
+			"name": "Gaspar de Portolà",
+			"wiki": "Gaspar_de_Portolá",
+			"office": "Q132050",
+			"from": "1768",
+			"to": "1770-07-09"
+		},
+		{
+			"wd": "Q125394380",
+			"name": "Joseph Roch Boyer de Fonscolombe",
+			"office": "Q132050",
+			"from": "1768"
+		},
+		{
+			"wd": "Q20989131",
+			"name": "Matías de Armona",
+			"wiki": "Matías_de_Armona",
+			"office": "Q132050",
+			"from": "1769-06-12",
+			"to": "1770-11-09"
+		},
+		{
+			"wd": "Q335063",
+			"name": "Jeffery Amherst, 1st Baron Amherst",
+			"wiki": "Jeffery_Amherst,_1st_Baron_Amherst",
+			"office": "Q132050",
+			"from": "1770",
+			"to": "1794"
+		},
+		{
+			"wd": "Q121918036",
+			"name": "Jules-David Cromot du Bourg",
+			"office": "Q132050",
+			"from": "1774",
+			"to": "1786"
+		},
+		{
+			"wd": "Q29342034",
+			"name": "Sten Abraham Piper",
+			"office": "Q132050",
+			"from": "1774"
+		},
+		{
+			"wd": "Q29342034",
+			"name": "Sten Abraham Piper",
+			"office": "Q132050",
+			"from": "1774"
+		},
+		{
+			"wd": "Q3120062",
+			"name": "Guillaume de Bellecombe",
+			"wiki": "Guillaume_de_Bellecombe",
+			"office": "Q132050",
+			"from": "1777-01-09",
+			"to": "1779-10-18"
+		},
+		{
+			"wd": "Q335286",
+			"name": "Henry Scott, 3rd Duke of Buccleuch",
+			"wiki": "Henry_Scott,_3rd_Duke_of_Buccleuch",
+			"office": "Q132050",
+			"from": "1777",
+			"to": "1812"
+		},
+		{
+			"wd": "Q708914",
+			"name": "Thomas Chittenden",
+			"wiki": "Thomas_Chittenden",
+			"office": "Q132050",
+			"from": "1778",
+			"to": "1789"
+		},
+		{
+			"wd": "Q4172277",
+			"name": "Jean-Baptiste Vigoureux Comte Duplessis",
+			"office": "Q132050",
+			"from": "1780-05-21",
+			"to": "1782"
+		},
+		{
+			"wd": "Q3619836",
+			"name": "Antonio Maria Lorgna",
+			"wiki": "Antonio_Maria_Lorgna",
+			"office": "Q132050",
+			"from": "1784",
+			"to": "1796"
+		},
+		{
+			"wd": "Q3292532",
+			"name": "Marie François Joseph Maxime Cromot du Bourg",
+			"office": "Q132050",
+			"from": "1786",
+			"to": "1791"
+		},
+		{
+			"wd": "Q104416677",
+			"name": "Vice Admiral James Seton",
+			"office": "Q132050",
+			"from": "1787",
+			"to": "1798"
+		},
+		{
+			"wd": "Q16617433",
+			"name": "Pedro Garrido y Durán",
+			"office": "Q132050",
+			"from": "1787-10-30",
+			"to": "1789-06-06"
+		},
+		{
+			"wd": "Q18159368",
+			"name": "Louis-Pierre Quentin de Richebourg",
+			"office": "Q132050",
+			"from": "1789",
+			"to": "1792"
+		},
+		{
+			"wd": "Q888648",
+			"name": "Moses Robinson",
+			"wiki": "Moses_Robinson",
+			"office": "Q132050",
+			"from": "1789",
+			"to": "1790"
+		},
+		{
+			"wd": "Q370186",
+			"name": "Eric Ruuth",
+			"wiki": "Eric_Ruuth",
+			"office": "Q132050",
+			"from": "1790"
+		},
+		{
+			"wd": "Q708914",
+			"name": "Thomas Chittenden",
+			"wiki": "Thomas_Chittenden",
+			"office": "Q132050",
+			"from": "1790",
+			"to": "1791"
+		},
+		{
+			"wd": "Q1399001",
+			"name": "Fay Na",
+			"wiki": "Fay_Na",
+			"office": "Q132050",
+			"from": "1791",
+			"to": "1811"
+		},
+		{
+			"wd": "Q3085906",
+			"name": "François Thomas Galbaud-Dufort",
+			"wiki": "François-Thomas_Galbaud_du_Fort",
+			"office": "Q132050",
+			"from": "1792-06-21",
+			"to": "1792-08-12"
+		},
+		{
+			"wd": "Q2527650",
+			"name": "José de Ribas",
+			"wiki": "José_de_Ribas",
+			"office": "Q132050",
+			"from": "1794"
+		},
+		{
+			"wd": "Q5602672",
+			"name": "Carl Carlheim-Gyllensköld",
+			"office": "Q132050",
+			"from": "1798",
+			"to": "1800"
+		},
+		{
+			"wd": "Q6265506",
+			"name": "John de Burgh, 13th Earl of Clanricarde",
+			"wiki": "John_de_Burgh,_13th_Earl_of_Clanricarde",
+			"office": "Q132050",
+			"from": "1798",
+			"to": "1808"
+		},
+		{
+			"wd": "Q63683432",
+			"name": "Rafael de la Luz",
+			"office": "Q132050",
+			"from": "1798"
+		},
+		{
+			"wd": "Q6265506",
+			"name": "John de Burgh, 13th Earl of Clanricarde",
+			"wiki": "John_de_Burgh,_13th_Earl_of_Clanricarde",
+			"office": "Q132050",
+			"from": "1801",
+			"to": "1808"
+		},
+		{
+			"wd": "Q1144073",
+			"name": "Louis-Élie Moreau de Saint-Méry",
+			"wiki": "Médéric_Louis_Élie_Moreau_de_Saint-Méry",
+			"office": "Q132050",
+			"from": "1801",
+			"to": "1806"
+		},
+		{
+			"wd": "Q2201389",
+			"name": "Jan Willem Janssens",
+			"wiki": "Jan_Willem_Janssens",
+			"office": "Q132050",
+			"from": "1802",
+			"to": "1806"
+		},
+		{
+			"wd": "Q34319167",
+			"name": "Willem Hendrik Rink",
+			"office": "Q132050",
+			"from": "1802",
+			"to": "1807"
+		},
+		{
+			"wd": "Q1961283",
+			"name": "Jean-Gérard Lacuée, count of Cessac",
+			"wiki": "Jean-Gérard_Lacuée,_count_of_Cessac",
+			"office": "Q132050",
+			"from": "1804",
+			"to": "1814"
+		},
+		{
+			"wd": "Q1278870",
+			"name": "Friedrich Wilhelm von der Schulenburg-Kehnert",
+			"office": "Q132050",
+			"from": "1805",
+			"to": "1807"
+		},
+		{
+			"wd": "Q16859222",
+			"name": "Robert Williams",
+			"wiki": "Robert_Williams_(Mississippi_politician)",
+			"office": "Q132050",
+			"from": "1805",
+			"to": "1809"
+		},
+		{
+			"wd": "Q61695554",
+			"name": "Domenico Mattei",
+			"office": "Q132050",
+			"from": "1806",
+			"to": "1808"
+		},
+		{
+			"wd": "Q3035750",
+			"name": "Carlos de Hault de Lassus",
+			"wiki": "Carlos_de_Hault_de_Lassus",
+			"office": "Q132050",
+			"from": "1807",
+			"to": "1810"
+		},
+		{
+			"wd": "Q5993215",
+			"name": "Manuel Gutiérrez Varona",
+			"office": "Q132050",
+			"from": "1807",
+			"to": "1808"
+		},
+		{
+			"wd": "Q1237272",
+			"name": "Charles d'Arberg de Valangin",
+			"office": "Q132050",
+			"from": "1808",
+			"to": "1810"
+		},
+		{
+			"wd": "Q63683470",
+			"name": "Q63683470",
+			"office": "Q132050",
+			"from": "1809",
+			"to": "1809"
+		},
+		{
+			"wd": "Q63683519",
+			"name": "Joaquín Mestre",
+			"office": "Q132050",
+			"from": "1810",
+			"to": "1810"
+		},
+		{
+			"wd": "Q61000446",
+			"name": "Sebastião Martins Mestre",
+			"office": "Q132050",
+			"from": "1810",
+			"to": "1819"
+		},
+		{
+			"wd": "Q133501501",
+			"name": "Q133501501",
+			"office": "Q132050",
+			"from": "1811-10-03",
+			"to": "1821-12-15"
+		},
+		{
+			"wd": "Q1152832",
+			"name": "Louis Thomas Villaret de Joyeuse",
+			"wiki": "Louis_Thomas_Villaret_de_Joyeuse",
+			"office": "Q132050",
+			"from": "1812",
+			"to": "1812-07-24"
+		},
+		{
+			"wd": "Q981423",
+			"name": "Dirk van Hogendorp",
+			"wiki": "Dirk_van_Hogendorp",
+			"office": "Q132050",
+			"from": "1813-06-17",
+			"to": "1813-12-19"
+		},
+		{
+			"wd": "Q21109010",
+			"name": "Q21109010",
+			"office": "Q132050",
+			"from": "1815-05-29",
+			"to": "1827"
+		},
+		{
+			"wd": "Q981423",
+			"name": "Dirk van Hogendorp",
+			"wiki": "Dirk_van_Hogendorp",
+			"office": "Q132050",
+			"from": "1815",
+			"to": "1815"
+		},
+		{
+			"wd": "Q20747949",
+			"name": "François de Mercy-Argenteau",
+			"office": "Q132050",
+			"from": "1815",
+			"to": "1818"
+		},
+		{
+			"wd": "Q55851484",
+			"name": "Franz Freiherr von Hauer",
+			"office": "Q132050",
+			"from": "1815"
+		},
+		{
+			"wd": "Q3184063",
+			"name": "Joseph von Werklein",
+			"office": "Q132050",
+			"from": "1815",
+			"to": "1818"
+		},
+		{
+			"wd": "Q4208978",
+			"name": "Ivan Kalagheorghe",
+			"office": "Q132050",
+			"from": "1816-02-22",
+			"to": "1817-12-30"
+		},
+		{
+			"wd": "Q6293376",
+			"name": "Jose Masot",
+			"wiki": "José_Masot",
+			"office": "Q132050",
+			"from": "1816-03-08",
+			"to": "1818-05-26"
+		},
+		{
+			"wd": "Q4208978",
+			"name": "Ivan Kalagheorghe",
+			"office": "Q132050",
+			"from": "1817",
+			"to": "1820"
+		},
+		{
+			"wd": "Q3083713",
+			"name": "François-Xavier Donzelot",
+			"wiki": "François-Xavier_Donzelot",
+			"office": "Q132050",
+			"from": "1818-01-15",
+			"to": "1826"
+		},
+		{
+			"wd": "Q73448992",
+			"name": "William Williams",
+			"office": "Q132050",
+			"from": "1818-05-20",
+			"to": "1826-09-09"
+		},
+		{
+			"wd": "Q3094678",
+			"name": "Benedictus Josephus Holvoet",
+			"office": "Q132050",
+			"from": "1820",
+			"to": "1822"
+		},
+		{
+			"wd": "Q135235060",
+			"name": "Q135235060",
+			"office": "Q132050",
+			"from": "1820",
+			"to": "1823"
+		},
+		{
+			"wd": "Q124315817",
+			"name": "Antoine Philippe de Lardenoy",
+			"office": "Q132050",
+			"from": "1823"
+		},
+		{
+			"wd": "Q28500706",
+			"name": "Q28500706",
+			"office": "Q132050",
+			"from": "1824",
+			"to": "1826"
+		},
+		{
+			"wd": "Q61000446",
+			"name": "Sebastião Martins Mestre",
+			"office": "Q132050",
+			"from": "1824",
+			"to": "1834"
+		},
+		{
+			"wd": "Q2416644",
+			"name": "Willem Hendrik Alexander Carel van Heeckeren van Kell",
+			"office": "Q132050",
+			"from": "1825",
+			"to": "1846"
+		},
+		{
+			"wd": "Q2144946",
+			"name": "Alexandre François Ghislain van der Fosse",
+			"office": "Q132050",
+			"from": "1826",
+			"to": "1830"
+		},
+		{
+			"wd": "Q2629555",
+			"name": "Jan Adriaan van Zuylen van Nijevelt",
+			"office": "Q132050",
+			"from": "1826",
+			"to": "1840"
+		},
+		{
+			"wd": "Q717801",
+			"name": "Pavel Kiselyov",
+			"wiki": "Pavel_Kiselyov",
+			"office": "Q132050",
+			"from": "1828",
+			"to": "1834"
+		},
+		{
+			"wd": "Q2351582",
+			"name": "Florent van Ertborn",
+			"office": "Q132050",
+			"from": "1828-09-01",
+			"to": "1830-10-25"
+		},
+		{
+			"wd": "Q23751570",
+			"name": "Nikolay Prazhevsky",
+			"office": "Q132050",
+			"from": "1828-11-02",
+			"to": "1829-03-24"
+		},
+		{
+			"wd": "Q23751536",
+			"name": "Аkinfi Sorokunski",
+			"office": "Q132050",
+			"from": "1829-03-24",
+			"to": "1833-04-17"
+		},
+		{
+			"wd": "Q16741840",
+			"name": "John Pearse",
+			"wiki": "John_Pearse_(politician)",
+			"office": "Q132050",
+			"from": "1829",
+			"to": "1836"
+		},
+		{
+			"wd": "Q717801",
+			"name": "Pavel Kiselyov",
+			"wiki": "Pavel_Kiselyov",
+			"office": "Q132050",
+			"from": "1829",
+			"to": "1834"
+		},
+		{
+			"wd": "Q2833202",
+			"name": "Andreas van den Bogaerde van Terbrugge",
+			"wiki": "Andreas_van_den_Bogaerde_van_Terbrugge",
+			"office": "Q132050",
+			"from": "1830",
+			"to": "1842"
+		},
+		{
+			"wd": "Q7290533",
+			"name": "Ramón Músquiz",
+			"wiki": "Ramón_Músquiz",
+			"office": "Q132050",
+			"from": "1830",
+			"to": "1831"
+		},
+		{
+			"wd": "Q13511515",
+			"name": "Daniël Jacob van Ewijck van Oostbroek van de Bilt",
+			"office": "Q132050",
+			"from": "1832",
+			"to": "1840"
+		},
+		{
+			"wd": "Q9013731",
+			"name": "José Cafranga Costilla",
+			"office": "Q132050",
+			"from": "1832-12-18",
+			"to": "1834-06-04"
+		},
+		{
+			"wd": "Q19959742",
+			"name": "James Hall",
+			"wiki": "James_Hall_(governor)",
+			"office": "Q132050",
+			"from": "1833",
+			"to": "1836"
+		},
+		{
+			"wd": "Q2632764",
+			"name": "Vasily Perovsky",
+			"wiki": "Vasily_Perovsky",
+			"office": "Q132050",
+			"from": "1833",
+			"to": "1842"
+		},
+		{
+			"wd": "Q3034822",
+			"name": "Domingo de Cabarrús y Galabert",
+			"office": "Q132050",
+			"from": "1834"
+		},
+		{
+			"wd": "Q3034822",
+			"name": "Domingo de Cabarrús y Galabert",
+			"office": "Q132050",
+			"from": "1834"
+		},
+		{
+			"wd": "Q7290533",
+			"name": "Ramón Músquiz",
+			"wiki": "Ramón_Músquiz",
+			"office": "Q132050",
+			"from": "1835",
+			"to": "1835-05"
+		},
+		{
+			"wd": "Q3181134",
+			"name": "John Brown Russwurm",
+			"wiki": "John_Brown_Russwurm",
+			"office": "Q132050",
+			"from": "1836",
+			"to": "1851"
+		},
+		{
+			"wd": "Q98213036",
+			"name": "Johannes de Veer",
+			"office": "Q132050",
+			"from": "1837",
+			"to": "1854"
+		},
+		{
+			"wd": "Q3187571",
+			"name": "Juan Bautista Alvarado",
+			"wiki": "Juan_Bautista_Alvarado",
+			"office": "Q132050",
+			"from": "1837",
+			"to": "1842"
+		},
+		{
+			"wd": "Q121066234",
+			"name": "Agustín Zaragoza y Godiner",
+			"office": "Q132050",
+			"from": "1838",
+			"to": "1838"
+		},
+		{
+			"wd": "Q16194881",
+			"name": "Hippolyte Gerbaix de Sonnaz",
+			"office": "Q132050",
+			"from": "1839"
+		},
+		{
+			"wd": "Q13511515",
+			"name": "Daniël Jacob van Ewijck van Oostbroek van de Bilt",
+			"office": "Q132050",
+			"from": "1840",
+			"to": "1850"
+		},
+		{
+			"wd": "Q5865585",
+			"name": "Francisco Díaz del Castillo",
+			"office": "Q132050",
+			"from": "1841",
+			"to": "1842"
+		},
+		{
+			"wd": "Q725755",
+			"name": "Gaspard-Théodore-Ignace de la Fontaine",
+			"wiki": "Gaspard-Théodore-Ignace_de_la_Fontaine",
+			"office": "Q132050",
+			"from": "1841",
+			"to": "1848"
+		},
+		{
+			"wd": "Q111030917",
+			"name": "Edward Carstensen",
+			"office": "Q132050",
+			"from": "1842"
+		},
+		{
+			"wd": "Q85991118",
+			"name": "Otto Abraham Boije",
+			"office": "Q132050",
+			"from": "1842",
+			"to": "1847"
+		},
+		{
+			"wd": "Q133062500",
+			"name": "Q133062500",
+			"office": "Q132050",
+			"from": "1843-12-18",
+			"to": "1856-03-15"
+		},
+		{
+			"wd": "Q28500544",
+			"name": "Q28500544",
+			"office": "Q132050",
+			"from": "1843-12-18",
+			"to": "1851-04-20"
+		},
+		{
+			"wd": "Q741464",
+			"name": "Sámuel Jósika",
+			"office": "Q132050",
+			"from": "1844",
+			"to": "1848-04-10"
+		},
+		{
+			"wd": "Q876792",
+			"name": "Maximilian Karl Lamoral O'Donnell",
+			"wiki": "Maximilian_Karl_Lamoral_O'Donnell",
+			"office": "Q132050",
+			"from": "1848-03-18",
+			"to": "1848-03-22"
+		},
+		{
+			"wd": "Q5939714",
+			"name": "Florencio Jiménez",
+			"office": "Q132050",
+			"from": "1848",
+			"to": "1850"
+		},
+		{
+			"wd": "Q56377934",
+			"name": "Julián de los Reyes",
+			"office": "Q132050",
+			"from": "1848",
+			"to": "1853"
+		},
+		{
+			"wd": "Q157040",
+			"name": "Lajos Kossuth",
+			"wiki": "Lajos_Kossuth",
+			"office": "Q132050",
+			"from": "1849-04-14",
+			"to": "1849-08-11"
+		},
+		{
+			"wd": "Q2632764",
+			"name": "Vasily Perovsky",
+			"wiki": "Vasily_Perovsky",
+			"office": "Q132050",
+			"from": "1851",
+			"to": "1857"
+		},
+		{
+			"wd": "Q4756653",
+			"name": "Andrew Wedderburn-Colvile",
+			"wiki": "Andrew_Colvile",
+			"office": "Q132050",
+			"from": "1852",
+			"to": "1856"
+		},
+		{
+			"wd": "Q23956975",
+			"name": "Eugène du Bouzet",
+			"office": "Q132050",
+			"from": "1854",
+			"to": "1858"
+		},
+		{
+			"wd": "Q23751188",
+			"name": "Mihail Ilinski",
+			"office": "Q132050",
+			"from": "1854-07-15",
+			"to": "1857-11-10"
+		},
+		{
+			"wd": "Q114037559",
+			"name": "Q114037559",
+			"office": "Q132050",
+			"from": "1856-03-15",
+			"to": "1858-02-26"
+		},
+		{
+			"wd": "Q12145745",
+			"name": "Q12145745",
+			"office": "Q132050",
+			"from": "1856-03-15",
+			"to": "1856-12-05"
+		},
+		{
+			"wd": "Q12145745",
+			"name": "Q12145745",
+			"office": "Q132050",
+			"from": "1856-12-05",
+			"to": "1860-04-15"
+		},
+		{
+			"wd": "Q27243445",
+			"name": "Carlos de Chacón y Michelena",
+			"office": "Q132050",
+			"from": "1858",
+			"to": "1858"
+		},
+		{
+			"wd": "Q3547643",
+			"name": "José de la Gándara y Navarro",
+			"wiki": "José_de_la_Gándara_y_Navarro",
+			"office": "Q132050",
+			"from": "1859",
+			"to": "1862"
+		},
+		{
+			"wd": "Q12145745",
+			"name": "Q12145745",
+			"office": "Q132050",
+			"from": "1860-04-15",
+			"to": "1861-09-13"
+		},
+		{
+			"wd": "Q15064684",
+			"name": "Rudolf von Braunschweig",
+			"office": "Q132050",
+			"from": "1860-08-15",
+			"to": "1864-06-24"
+		},
+		{
+			"wd": "Q364470",
+			"name": "Giuseppe Pasolini",
+			"wiki": "Giuseppe_Pasolini",
+			"office": "Q132050",
+			"from": "1860-09-30",
+			"to": "1861"
+		},
+		{
+			"wd": "Q124153148",
+			"name": "Q124153148",
+			"office": "Q132050",
+			"from": "1866-03-23",
+			"to": "1869-03-26"
+		},
+		{
+			"wd": "Q32184820",
+			"name": "Francisco Álvarez",
+			"office": "Q132050",
+			"from": "1867",
+			"to": "1867"
+		},
+		{
+			"wd": "Q23751123",
+			"name": "Egor Gangardt",
+			"office": "Q132050",
+			"from": "1867-12-05",
+			"to": "1871-06-03"
+		},
+		{
+			"wd": "Q25932163",
+			"name": "Ludwig von Borcke",
+			"office": "Q132050",
+			"from": "1868-12-24"
+		},
+		{
+			"wd": "Q12123171",
+			"name": "Mestchersky Ivan Vasilievich",
+			"office": "Q132050",
+			"from": "1869",
+			"to": "1873"
+		},
+		{
+			"wd": "Q11466220",
+			"name": "Yamanaka Seiitsu",
+			"office": "Q132050",
+			"from": "1869"
+		},
+		{
+			"wd": "Q9621463",
+			"name": "Antônio Cândido da Rocha",
+			"office": "Q132050",
+			"from": "1869-07-30",
+			"to": "1870-11-05"
+		},
+		{
+			"wd": "Q11466220",
+			"name": "Yamanaka Seiitsu",
+			"office": "Q132050",
+			"from": "1870"
+		},
+		{
+			"wd": "Q1733711",
+			"name": "Karl von Wrangel",
+			"wiki": "Karl_von_Wrangel",
+			"office": "Q132050",
+			"from": "1872-06-11",
+			"to": "1876-12-12"
+		},
+		{
+			"wd": "Q1337080",
+			"name": "Emil von Berger",
+			"office": "Q132050",
+			"from": "1874-03-14",
+			"to": "1876-05-17"
+		},
+		{
+			"wd": "Q10268060",
+			"name": "Domingos Jaci Monteiro",
+			"office": "Q132050",
+			"from": "1876-06-26",
+			"to": "1877-05-26"
+		},
+		{
+			"wd": "Q56377369",
+			"name": "Antonio Gayón",
+			"office": "Q132050",
+			"from": "1877",
+			"to": "1880"
+		},
+		{
+			"wd": "Q3271873",
+			"name": "Léopold Renouard",
+			"wiki": "Léopold_Renouard",
+			"office": "Q132050",
+			"from": "1877",
+			"to": "1878"
+		},
+		{
+			"wd": "Q371464",
+			"name": "Béni Kállay",
+			"wiki": "Béni_Kállay",
+			"office": "Q132050",
+			"from": "1878",
+			"to": "1903"
+		},
+		{
+			"wd": "Q55906551",
+			"name": "Rámon Fernández",
+			"office": "Q132050",
+			"from": "1881"
+		},
+		{
+			"wd": "Q56308241",
+			"name": "Мodest Koniar",
+			"office": "Q132050",
+			"from": "1881-08-16",
+			"to": "1883-06-30"
+		},
+		{
+			"wd": "Q10268026",
+			"name": "Domingos Antônio Raiol",
+			"office": "Q132050",
+			"from": "1882",
+			"to": "1884"
+		},
+		{
+			"wd": "Q4065720",
+			"name": "Nikolay Andreyevsky",
+			"office": "Q132050",
+			"from": "1884",
+			"to": "1889"
+		},
+		{
+			"wd": "Q5872340",
+			"name": "Félix Mariano Paz",
+			"office": "Q132050",
+			"from": "1884-11-25",
+			"to": "1890-06-06"
+		},
+		{
+			"wd": "Q60725583",
+			"name": "Alejandro Posada",
+			"office": "Q132050",
+			"from": "1886",
+			"to": "1888"
+		},
+		{
+			"wd": "Q15711545",
+			"name": "Aristides Augusto Milton",
+			"office": "Q132050",
+			"from": "1889-01-06",
+			"to": "1889-06-18"
+		},
+		{
+			"wd": "Q1037979",
+			"name": "Karl Friedrich Franz Victor von Alten",
+			"office": "Q132050",
+			"from": "1889-12-23",
+			"to": "1893-11-24"
+		},
+		{
+			"wd": "Q3345767",
+			"name": "Noël Ballay",
+			"wiki": "Noël_Ballay",
+			"office": "Q132050",
+			"from": "1891",
+			"to": "1900"
+		},
+		{
+			"wd": "Q55837695",
+			"name": "Julián González Parrado",
+			"office": "Q132050",
+			"from": "1892-02-10",
+			"to": "1896-05-22"
+		},
+		{
+			"wd": "Q5942465",
+			"name": "José Marina Vega",
+			"wiki": "José_Marina_Vega",
+			"office": "Q132050",
+			"from": "1893-05"
+		},
+		{
+			"wd": "Q91776258",
+			"name": "Baldomero Llerena",
+			"office": "Q132050",
+			"from": "1893-08-18",
+			"to": "1893-09-25"
+		},
+		{
+			"wd": "Q834984",
+			"name": "Boris Stürmer",
+			"wiki": "Boris_Shturmer",
+			"office": "Q132050",
+			"from": "1894-04-14",
+			"to": "1896-07-30"
+		},
+		{
+			"wd": "Q459640",
+			"name": "Alfred Sharpe",
+			"wiki": "Alfred_Sharpe",
+			"office": "Q132050",
+			"from": "1896",
+			"to": "1907"
+		},
+		{
+			"wd": "Q16492248",
+			"name": "Antônio Pinto Nogueira Acioly",
+			"office": "Q132050",
+			"from": "1896",
+			"to": "1900"
+		},
+		{
+			"wd": "Q17577",
+			"name": "Joseph Gallieni",
+			"wiki": "Joseph_Gallieni",
+			"office": "Q132050",
+			"from": "1896",
+			"to": "1905"
+		},
+		{
+			"wd": "Q10282189",
+			"name": "Fileto Pires Ferreira",
+			"office": "Q132050",
+			"from": "1896-07-23",
+			"to": "1898-04-04"
+		},
+		{
+			"wd": "Q834984",
+			"name": "Boris Stürmer",
+			"wiki": "Boris_Shturmer",
+			"office": "Q132050",
+			"from": "1896-07-30",
+			"to": "1902-08-10"
+		},
+		{
+			"wd": "Q1721559",
+			"name": "Uchter Knox, 5th Earl of Ranfurly",
+			"wiki": "Uchter_Knox,_5th_Earl_of_Ranfurly",
+			"office": "Q132050",
+			"from": "1897",
+			"to": "1904"
+		},
+		{
+			"wd": "Q68882",
+			"name": "Theodor Leutwein",
+			"wiki": "Theodor_Leutwein",
+			"office": "Q132050",
+			"from": "1898-04-18",
+			"to": "1905-08-19"
+		},
+		{
+			"wd": "Q1490782",
+			"name": "Percy Alexander MacMahon",
+			"wiki": "Percy_Alexander_MacMahon",
+			"office": "Q132050",
+			"from": "1899",
+			"to": "1924"
+		},
+		{
+			"wd": "Q123122954",
+			"name": "Boris Alexandrovich Ozerov",
+			"office": "Q132050",
+			"from": "1899-07-13",
+			"to": "1914"
+		},
+		{
+			"wd": "Q20724470",
+			"name": "Adolphe Cureau",
+			"office": "Q132050",
+			"from": "1900"
+		},
+		{
+			"wd": "Q102112414",
+			"name": "Edward Alexander Stanton",
+			"office": "Q132050",
+			"from": "1900",
+			"to": "1908"
+		},
+		{
+			"wd": "Q3138725",
+			"name": "Ramón González Valencia",
+			"wiki": "Ramón_González_Valencia",
+			"office": "Q132050",
+			"from": "1900",
+			"to": "1901"
+		},
+		{
+			"wd": "Q75755841",
+			"name": "Jonathan Hogg",
+			"office": "Q132050",
+			"from": "1901",
+			"to": "1902"
+		},
+		{
+			"wd": "Q91928016",
+			"name": "Remigio Segundo Carol",
+			"office": "Q132050",
+			"from": "1901-07-01"
+		},
+		{
+			"wd": "Q138487",
+			"name": "Pyotr Stolypin",
+			"wiki": "Pyotr_Stolypin",
+			"office": "Q132050",
+			"from": "1902-05-30",
+			"to": "1903-02-15"
+		},
+		{
+			"wd": "Q69930080",
+			"name": "Godfrey Estcourt Matthews",
+			"wiki": "Godfrey_Estcourt_Matthews",
+			"office": "Q132050",
+			"from": "1903",
+			"to": "1909"
+		},
+		{
+			"wd": "Q25662844",
+			"name": "Juan Pimentel",
+			"office": "Q132050",
+			"from": "1903",
+			"to": "1906"
+		},
+		{
+			"wd": "Q3138725",
+			"name": "Ramón González Valencia",
+			"wiki": "Ramón_González_Valencia",
+			"office": "Q132050",
+			"from": "1903",
+			"to": "1904"
+		},
+		{
+			"wd": "Q25652353",
+			"name": "Manuel de Leon",
+			"office": "Q132050",
+			"from": "1904",
+			"to": "1905"
+		},
+		{
+			"wd": "Q319950",
+			"name": "Sergio Osmeña",
+			"wiki": "Sergio_Osmeña",
+			"office": "Q132050",
+			"from": "1904",
+			"to": "1907-10-16"
+		},
+		{
+			"wd": "Q722306",
+			"name": "Mahmud Shevket Pasha",
+			"wiki": "Mahmud_Shevket_Pasha",
+			"office": "Q132050",
+			"from": "1905-04",
+			"to": "1908-08"
+		},
+		{
+			"wd": "Q6123819",
+			"name": "Segundo Dutari Rodríguez",
+			"office": "Q132050",
+			"from": "1905",
+			"to": "1907"
+		},
+		{
+			"wd": "Q106081",
+			"name": "Friedrich von Lindequist",
+			"wiki": "Friedrich_von_Lindequist",
+			"office": "Q132050",
+			"from": "1905-11",
+			"to": "1907-05-20"
+		},
+		{
+			"wd": "Q3588659",
+			"name": "Émile Merwart",
+			"office": "Q132050",
+			"from": "1906",
+			"to": "1909"
+		},
+		{
+			"wd": "Q3771385",
+			"name": "Giuseppe Salvago Raggi",
+			"wiki": "Giuseppe_Salvago_Raggi",
+			"office": "Q132050",
+			"from": "1907-03-25",
+			"to": "1915-03-17"
+		},
+		{
+			"wd": "Q97224",
+			"name": "Bruno von Schuckmann",
+			"wiki": "Bruno_von_Schuckmann",
+			"office": "Q132050",
+			"from": "1907-05-20",
+			"to": "1910-06-20"
+		},
+		{
+			"wd": "Q459640",
+			"name": "Alfred Sharpe",
+			"wiki": "Alfred_Sharpe",
+			"office": "Q132050",
+			"from": "1907",
+			"to": "1910"
+		},
+		{
+			"wd": "Q16492248",
+			"name": "Antônio Pinto Nogueira Acioly",
+			"office": "Q132050",
+			"from": "1908",
+			"to": "1912"
+		},
+		{
+			"wd": "Q5865499",
+			"name": "Francisco Cruz",
+			"office": "Q132050",
+			"from": "1909",
+			"to": "1909"
+		},
+		{
+			"wd": "Q100548",
+			"name": "Theodor Seitz",
+			"wiki": "Theodor_Seitz",
+			"office": "Q132050",
+			"from": "1910-08-28",
+			"to": "1915-07-09"
+		},
+		{
+			"wd": "Q5840356",
+			"name": "Espiridión Lara",
+			"office": "Q132050",
+			"from": "1911-06-01",
+			"to": "1911-11-30"
+		},
+		{
+			"wd": "Q3588670",
+			"name": "Émile Moreau",
+			"wiki": "Émile_Moreau_(banker)",
+			"office": "Q132050",
+			"from": "1911"
+		},
+		{
+			"wd": "Q4447334",
+			"name": "Nikolai Sukhomlinov",
+			"wiki": "Nikolai_Sukhomlinov",
+			"office": "Q132050",
+			"from": "1911-09-17",
+			"to": "1915-06-06"
+		},
+		{
+			"wd": "Q10325439",
+			"name": "Marcos Franco Rabelo",
+			"office": "Q132050",
+			"from": "1912",
+			"to": "1914"
+		},
+		{
+			"wd": "Q5858445",
+			"name": "Felipe Solís Castillo",
+			"office": "Q132050",
+			"from": "1913"
+		},
+		{
+			"wd": "Q2744120",
+			"name": "Jean Jadot",
+			"wiki": "Jean_Jadot_(banker)",
+			"office": "Q132050",
+			"from": "1913",
+			"to": "1932"
+		},
+		{
+			"wd": "Q3849076",
+			"name": "Djevdet Bey",
+			"wiki": "Cevdet_Tahir_Belbez",
+			"office": "Q132050",
+			"from": "1914"
+		},
+		{
+			"wd": "Q5949153",
+			"name": "Juan Dozal",
+			"office": "Q132050",
+			"from": "1914",
+			"to": "1915"
+		},
+		{
+			"wd": "Q2859495",
+			"name": "Aram Manukian",
+			"wiki": "Aram_Manukian",
+			"office": "Q132050",
+			"from": "1915-04",
+			"to": "1917-12"
+		},
+		{
+			"wd": "Q4447334",
+			"name": "Nikolai Sukhomlinov",
+			"wiki": "Nikolai_Sukhomlinov",
+			"office": "Q132050",
+			"from": "1915-06-06",
+			"to": "1917-03-16"
+		},
+		{
+			"wd": "Q4329542",
+			"name": "Nicolas Obolensky",
+			"wiki": "Nikolai_Leonidovich_Obolensky",
+			"office": "Q132050",
+			"from": "1915-09-15",
+			"to": "1917-05-11"
+		},
+		{
+			"wd": "Q5655269",
+			"name": "Abraham Cornejo",
+			"office": "Q132050",
+			"from": "1916-02-20",
+			"to": "1918-05-09"
+		},
+		{
+			"wd": "Q5942913",
+			"name": "José María Ferreira",
+			"office": "Q132050",
+			"from": "1917",
+			"to": "1917"
+		},
+		{
+			"wd": "Q102112414",
+			"name": "Edward Alexander Stanton",
+			"office": "Q132050",
+			"from": "1918",
+			"to": "1920"
+		},
+		{
+			"wd": "Q223419",
+			"name": "Manuel Roxas",
+			"wiki": "Manuel_Roxas",
+			"office": "Q132050",
+			"from": "1919",
+			"to": "1921"
+		},
+		{
+			"wd": "Q136366489",
+			"name": "Florentino Saguin",
+			"office": "Q132050",
+			"from": "1920",
+			"to": "1925"
+		},
+		{
+			"wd": "Q98582008",
+			"name": "Léopold De Koninck",
+			"office": "Q132050",
+			"from": "1920",
+			"to": "1921"
+		},
+		{
+			"wd": "Q1362112",
+			"name": "Giuseppe Volpi",
+			"wiki": "Giuseppe_Volpi",
+			"office": "Q132050",
+			"from": "1922",
+			"to": "1925"
+		},
+		{
+			"wd": "Q28501962",
+			"name": "Fernando Centeno",
+			"office": "Q132050",
+			"from": "1923-06-26",
+			"to": "1926-06-26"
+		},
+		{
+			"wd": "Q6107976",
+			"name": "Ricardo Aldao",
+			"office": "Q132050",
+			"from": "1924",
+			"to": "1928"
+		},
+		{
+			"wd": "Q10395846",
+			"name": "Álvaro Ribeiro",
+			"office": "Q132050",
+			"from": "1924-07-10",
+			"to": "1924-07-27"
+		},
+		{
+			"wd": "Q10270693",
+			"name": "Eduardo Henrique Girão",
+			"office": "Q132050",
+			"from": "1928",
+			"to": "1928"
+		},
+		{
+			"wd": "Q113997545",
+			"name": "James Leclerc",
+			"office": "Q132050",
+			"from": "1928",
+			"to": "1936"
+		},
+		{
+			"wd": "Q10309148",
+			"name": "José Carlos de Matos Peixoto",
+			"office": "Q132050",
+			"from": "1928",
+			"to": "1930"
+		},
+		{
+			"wd": "Q112805371",
+			"name": "José Manuel Baños",
+			"office": "Q132050",
+			"from": "1932",
+			"to": "1941"
+		},
+		{
+			"wd": "Q6780859",
+			"name": "Mary Trevelyan",
+			"wiki": "Mary_Trevelyan",
+			"office": "Q132050",
+			"from": "1932",
+			"to": "1946"
+		},
+		{
+			"wd": "Q139683789",
+			"name": "Phraya Phichaiburinthra (Sa-at Phumirat)",
+			"office": "Q132050",
+			"from": "1932",
+			"to": "1934"
+		},
+		{
+			"wd": "Q110045726",
+			"name": "Milan Radosavljević",
+			"office": "Q132050",
+			"from": "1935",
+			"to": "1939"
+		},
+		{
+			"wd": "Q2368112",
+			"name": "Arthur Lyon Bowley",
+			"wiki": "Arthur_Lyon_Bowley",
+			"office": "Q132050",
+			"from": "1936",
+			"to": "1947"
+		},
+		{
+			"wd": "Q116838123",
+			"name": "Karel Johann Alex Orie",
+			"office": "Q132050",
+			"from": "1937-02-11",
+			"to": "1942"
+		},
+		{
+			"wd": "Q989568",
+			"name": "Félix Éboué",
+			"wiki": "Félix_Éboué",
+			"office": "Q132050",
+			"from": "1938-07",
+			"to": "1940-11-12"
+		},
+		{
+			"wd": "Q702244",
+			"name": "Liu Wenhui",
+			"wiki": "Liu_Wenhui",
+			"office": "Q132050",
+			"from": "1939"
+		},
+		{
+			"wd": "Q78890",
+			"name": "Otto Wächter",
+			"wiki": "Otto_Wächter",
+			"office": "Q132050",
+			"from": "1939-10-26",
+			"to": "1942-01-22"
+		},
+		{
+			"wd": "Q110045726",
+			"name": "Milan Radosavljević",
+			"office": "Q132050",
+			"from": "1941"
+		},
+		{
+			"wd": "Q78890",
+			"name": "Otto Wächter",
+			"wiki": "Otto_Wächter",
+			"office": "Q132050",
+			"from": "1942-01-22",
+			"to": "1944-08"
+		},
+		{
+			"wd": "Q42313224",
+			"name": "Justo Pablo Rojo",
+			"office": "Q132050",
+			"from": "1943-07-06",
+			"to": "1943-12-05"
+		},
+		{
+			"wd": "Q30539180",
+			"name": "Ángel Solari",
+			"office": "Q132050",
+			"from": "1944",
+			"to": "1945"
+		},
+		{
+			"wd": "Q27441144",
+			"name": "Pedro Arrighi",
+			"office": "Q132050",
+			"from": "1944-08-16",
+			"to": "1944-09-28"
+		},
+		{
+			"wd": "Q3130958",
+			"name": "Henri Deroy",
+			"office": "Q132050",
+			"from": "1945",
+			"to": "1955"
+		},
+		{
+			"wd": "Q11634884",
+			"name": "He Guoguang",
+			"office": "Q132050",
+			"from": "1949-12",
+			"to": "1950-03"
+		},
+		{
+			"wd": "Q22980469",
+			"name": "Anthony Abell",
+			"wiki": "Anthony_Abell",
+			"office": "Q132050",
+			"from": "1950",
+			"to": "1959"
+		},
+		{
+			"wd": "Q61749158",
+			"name": "Adéodat Boissard",
+			"office": "Q132050",
+			"from": "1955",
+			"to": "1976"
+		},
+		{
+			"wd": "Q10346815",
+			"name": "Paulo Sarasate",
+			"office": "Q132050",
+			"from": "1955",
+			"to": "1958"
+		},
+		{
+			"wd": "Q5943642",
+			"name": "José María Velasco Guerrero",
+			"office": "Q132050",
+			"from": "1956-09-06",
+			"to": "1957-06"
+		},
+		{
+			"wd": "Q4331369",
+			"name": "Fox Odendaal",
+			"wiki": "Fox_Odendaal",
+			"office": "Q132050",
+			"from": "1958-11-01",
+			"to": "1966-02-08"
+		},
+		{
+			"wd": "Q782380",
+			"name": "Cheikh Hamidou Kane",
+			"wiki": "Cheikh_Hamidou_Kane",
+			"office": "Q132050",
+			"from": "1960-03"
+		},
+		{
+			"wd": "Q29406696",
+			"name": "Daniel Doustin",
+			"office": "Q132050",
+			"from": "1960-06-23",
+			"to": "1961-08-01"
+		},
+		{
+			"wd": "Q109684191",
+			"name": "Christian Valantin",
+			"office": "Q132050",
+			"from": "1961-06",
+			"to": "1962-12"
+		},
+		{
+			"wd": "Q97573290",
+			"name": "Dário Rizzi",
+			"office": "Q132050",
+			"from": "1961-10-13",
+			"to": "1961-11-06"
+		},
+		{
+			"wd": "Q6182063",
+			"name": "Jereton Mariere",
+			"wiki": "Jereton_Mariere",
+			"office": "Q132050",
+			"from": "1964-02",
+			"to": "1966-01-16"
+		},
+		{
+			"wd": "Q4793454",
+			"name": "Hilda Bynoe",
+			"wiki": "Hilda_Bynoe",
+			"office": "Q132050",
+			"from": "1968",
+			"to": "1974-01-21"
+		},
+		{
+			"wd": "Q6097723",
+			"name": "Rafael Murillo Vidal",
+			"office": "Q132050",
+			"from": "1968",
+			"to": "1974"
+		},
+		{
+			"wd": "Q4893883",
+			"name": "Bernardo Bas",
+			"wiki": "Bernardo_Bas",
+			"office": "Q132050",
+			"from": "1970",
+			"to": "1971"
+		},
+		{
+			"wd": "Q5734594",
+			"name": "Bruno Siebert",
+			"wiki": "Bruno_Siebert",
+			"office": "Q132050",
+			"from": "1974",
+			"to": "1976"
+		},
+		{
+			"wd": "Q141432473",
+			"name": "Bernie Galvin",
+			"wiki": "Bernie_Galvin",
+			"office": "Q132050",
+			"from": "1975",
+			"to": "1986"
+		},
+		{
+			"wd": "Q141432473",
+			"name": "Bernie Galvin",
+			"wiki": "Bernie_Galvin",
+			"office": "Q132050",
+			"from": "1975",
+			"to": "1986"
+		},
+		{
+			"wd": "Q7971166",
+			"name": "Warwick Oswald Fairfax",
+			"wiki": "Warwick_Oswald_Fairfax",
+			"office": "Q132050",
+			"from": "1975",
+			"to": "1985"
+		},
+		{
+			"wd": "Q4775513",
+			"name": "Antoine Mboumbou Miyakou",
+			"wiki": "Antoine_Mboumbou_Miyakou",
+			"office": "Q132050",
+			"from": "1975-12",
+			"to": "1981-10"
+		},
+		{
+			"wd": "Q470024",
+			"name": "Bounnhang Vorachit",
+			"wiki": "Bounnhang_Vorachit",
+			"office": "Q132050",
+			"from": "1981",
+			"to": "1991"
+		},
+		{
+			"wd": "Q4251596",
+			"name": "Lü Peijian",
+			"wiki": "Lü_Peijian",
+			"office": "Q132050",
+			"from": "1982-04",
+			"to": "1985-03"
+		},
+		{
+			"wd": "Q16001768",
+			"name": "J.S. Addo",
+			"wiki": "J._S._Addo",
+			"office": "Q132050",
+			"from": "1983-03-29",
+			"to": "1987-06-03"
+		},
+		{
+			"wd": "Q124286708",
+			"name": "Sergio Rapu Haoa",
+			"office": "Q132050",
+			"from": "1984",
+			"to": "1990"
+		},
+		{
+			"wd": "Q123290104",
+			"name": "Adja Satú Camará",
+			"wiki": "Adja_Satú_Camará",
+			"office": "Q132050",
+			"from": "1985",
+			"to": "1990"
+		},
+		{
+			"wd": "Q5939242",
+			"name": "José Domato",
+			"office": "Q132050",
+			"from": "1987-12-11",
+			"to": "1991-01-18"
+		},
+		{
+			"wd": "Q469036",
+			"name": "Dingiri Banda Wijetunga",
+			"wiki": "D._B._Wijetunga",
+			"office": "Q132050",
+			"from": "1988",
+			"to": "1989"
+		},
+		{
+			"wd": "Q5888460",
+			"name": "Guillermo Cosío Vidaurri",
+			"wiki": "Guillermo_Cosío_Vidaurri",
+			"office": "Q132050",
+			"from": "1989-03-01",
+			"to": "1992-04-30"
+		},
+		{
+			"wd": "Q123290104",
+			"name": "Adja Satú Camará",
+			"wiki": "Adja_Satú_Camará",
+			"office": "Q132050",
+			"from": "1990",
+			"to": "1995"
+		},
+		{
+			"wd": "Q109465845",
+			"name": "Mohamed Belghith",
+			"office": "Q132050",
+			"from": "1991",
+			"to": "1993"
+		},
+		{
+			"wd": "Q6109701",
+			"name": "Roberto Domínguez",
+			"office": "Q132050",
+			"from": "1991-12-10",
+			"to": "1993-05-31"
+		},
+		{
+			"wd": "Q68290819",
+			"name": "Omari Léa Sisi",
+			"office": "Q132050",
+			"from": "1992-02",
+			"to": "1997-03"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "1993",
+			"to": "1998"
+		},
+		{
+			"wd": "Q55606670",
+			"name": "Carlos Campos",
+			"wiki": "Carlos_Campos_(politician)",
+			"office": "Q132050",
+			"from": "1993",
+			"to": "1994"
+		},
+		{
+			"wd": "Q109465845",
+			"name": "Mohamed Belghith",
+			"office": "Q132050",
+			"from": "1993",
+			"to": "1995"
+		},
+		{
+			"wd": "Q125541936",
+			"name": "Agnes Lukundi",
+			"office": "Q132050",
+			"from": "1994",
+			"to": "1998"
+		},
+		{
+			"wd": "Q2857264",
+			"name": "Antonio Domingo Bussi",
+			"wiki": "Antonio_Domingo_Bussi",
+			"office": "Q132050",
+			"from": "1995-10-29",
+			"to": "1999-10-29"
+		},
+		{
+			"wd": "Q16180022",
+			"name": "Jérôme Meyssonnier",
+			"office": "Q132050",
+			"from": "1996",
+			"to": "1999"
+		},
+		{
+			"wd": "Q975528",
+			"name": "Saber Abdel Aziz al-Douri",
+			"wiki": "Saber_Abdel_Aziz_al-Douri",
+			"office": "Q132050",
+			"from": "1996",
+			"to": "2001"
+		},
+		{
+			"wd": "Q123290104",
+			"name": "Adja Satú Camará",
+			"wiki": "Adja_Satú_Camará",
+			"office": "Q132050",
+			"from": "1997",
+			"to": "1999"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "1998",
+			"to": "1999"
+		},
+		{
+			"wd": "Q513607",
+			"name": "Yves Mersch",
+			"wiki": "Yves_Mersch",
+			"office": "Q132050",
+			"from": "1998",
+			"to": "2013"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "1999",
+			"to": "2003"
+		},
+		{
+			"wd": "Q5949404",
+			"name": "Juan Fernando Bonilla",
+			"office": "Q132050",
+			"from": "1999",
+			"to": "2000"
+		},
+		{
+			"wd": "Q109465845",
+			"name": "Mohamed Belghith",
+			"office": "Q132050",
+			"from": "1999",
+			"to": "2000"
+		},
+		{
+			"wd": "Q135917876",
+			"name": "Richard Adeniyi Adebayo",
+			"office": "Q132050",
+			"from": "1999",
+			"to": "2003"
+		},
+		{
+			"wd": "Q105575939",
+			"name": "Wilson Kamit",
+			"office": "Q132050",
+			"from": "1999",
+			"to": "2009"
+		},
+		{
+			"wd": "Q136409072",
+			"name": "Janchivdorjiyn Adiya",
+			"office": "Q132050",
+			"from": "2000",
+			"to": "2004"
+		},
+		{
+			"wd": "Q109465845",
+			"name": "Mohamed Belghith",
+			"office": "Q132050",
+			"from": "2000",
+			"to": "2001"
+		},
+		{
+			"wd": "Q3060173",
+			"name": "Eugène Serufuli Ngayabaseka",
+			"wiki": "Eugène_Serufuli_Ngayabaseka",
+			"office": "Q132050",
+			"from": "2000-07-31",
+			"to": "2007-02-24"
+		},
+		{
+			"wd": "Q75328534",
+			"name": "Camilla Jane Gage",
+			"office": "Q132050",
+			"from": "2001"
+		},
+		{
+			"wd": "Q109465845",
+			"name": "Mohamed Belghith",
+			"office": "Q132050",
+			"from": "2001",
+			"to": "2001"
+		},
+		{
+			"wd": "Q3318575",
+			"name": "Mohamed Halab",
+			"office": "Q132050",
+			"from": "2001-07",
+			"to": "2005-06"
+		},
+		{
+			"wd": "Q16525088",
+			"name": "Abdesslam Bekrate",
+			"office": "Q132050",
+			"from": "2002-12",
+			"to": "2009-01"
+		},
+		{
+			"wd": "Q881193",
+			"name": "Blairo Maggi",
+			"wiki": "Blairo_Maggi",
+			"office": "Q132050",
+			"from": "2003-01-01",
+			"to": "2010-03-31"
+		},
+		{
+			"wd": "Q97940954",
+			"name": "Fernando Aguirre Cordero",
+			"office": "Q132050",
+			"from": "2003-01-15",
+			"to": "2005-04-20"
+		},
+		{
+			"wd": "Q6875446",
+			"name": "Misha'an al-Juburi",
+			"wiki": "Misha'an_al-Juburi",
+			"office": "Q132050",
+			"from": "2003-04-13",
+			"to": "2003-05-28"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "2003",
+			"to": "2004"
+		},
+		{
+			"wd": "Q30308949",
+			"name": "Abdelouafi Laftit",
+			"wiki": "Abdelouafi_Laftit",
+			"office": "Q132050",
+			"from": "2003-09-13",
+			"to": "2006-10"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "2004",
+			"to": "2009"
+		},
+		{
+			"wd": "Q5483849",
+			"name": "Francisco Rangel Gómez",
+			"wiki": "Francisco_Rangel_Gómez",
+			"office": "Q132050",
+			"from": "2004",
+			"to": "2017"
+		},
+		{
+			"wd": "Q3515662",
+			"name": "Tarek William Saab",
+			"wiki": "Tarek_William_Saab",
+			"office": "Q132050",
+			"from": "2004-10-31",
+			"to": "2012-12-28"
+		},
+		{
+			"wd": "Q954245",
+			"name": "Mohamed Hassad",
+			"wiki": "Mohamed_Hassad",
+			"office": "Q132050",
+			"from": "2005-06",
+			"to": "2012-06"
+		},
+		{
+			"wd": "Q140078299",
+			"name": "Marceline Bararufise",
+			"office": "Q132050",
+			"from": "2005"
+		},
+		{
+			"wd": "Q106622868",
+			"name": "Theoneste Mutsindashyaka",
+			"office": "Q132050",
+			"from": "2006"
+		},
+		{
+			"wd": "Q30308949",
+			"name": "Abdelouafi Laftit",
+			"wiki": "Abdelouafi_Laftit",
+			"office": "Q132050",
+			"from": "2006-10",
+			"to": "2010-03"
+		},
+		{
+			"wd": "Q3431066",
+			"name": "Richard Ndambu Wolang",
+			"wiki": "Richard_Ndambu_Wolang",
+			"office": "Q132050",
+			"from": "2007-01-27",
+			"to": "2011"
+		},
+		{
+			"wd": "Q4889912",
+			"name": "Benno Ndulu",
+			"wiki": "Benno_Ndulu",
+			"office": "Q132050",
+			"from": "2008-01-08",
+			"to": "2018-01-07"
+		},
+		{
+			"wd": "Q3359997",
+			"name": "Pablo Pérez Álvarez",
+			"wiki": "Pablo_Pérez_Álvarez",
+			"office": "Q132050",
+			"from": "2008"
+		},
+		{
+			"wd": "Q127699160",
+			"name": "Mongkol Surasajja",
+			"wiki": "Mongkol_Surasajja",
+			"office": "Q132050",
+			"from": "2008-10-01",
+			"to": "2009-09-30"
+		},
+		{
+			"wd": "Q116789099",
+			"name": "Christian Dulansky",
+			"office": "Q132050",
+			"from": "2008-12-10",
+			"to": "2010-03-11"
+		},
+		{
+			"wd": "Q3318575",
+			"name": "Mohamed Halab",
+			"office": "Q132050",
+			"from": "2009-01",
+			"to": "2012-05"
+		},
+		{
+			"wd": "Q16525088",
+			"name": "Abdesslam Bekrate",
+			"office": "Q132050",
+			"from": "2009-01-22",
+			"to": "2012-05-11"
+		},
+		{
+			"wd": "Q256336",
+			"name": "Abdul Basir Salangi",
+			"wiki": "Abdul_Basir_Salangi",
+			"office": "Q132050",
+			"from": "2009-05-06",
+			"to": "2015-06-08"
+		},
+		{
+			"wd": "Q16267988",
+			"name": "Alami Zbadi",
+			"office": "Q132050",
+			"from": "2009",
+			"to": "2012"
+		},
+		{
+			"wd": "Q5993357",
+			"name": "Manuel José Bonett Locarno",
+			"wiki": "Manuel_José_Bonnet",
+			"office": "Q132050",
+			"from": "2010",
+			"to": "2012"
+		},
+		{
+			"wd": "Q4699098",
+			"name": "Aisa Kirabo Kacyira",
+			"wiki": "Aisa_Kirabo_Kacyira",
+			"office": "Q132050",
+			"from": "2011-02",
+			"to": "2011-10"
+		},
+		{
+			"wd": "Q15966124",
+			"name": "Haisen Ribera",
+			"office": "Q132050",
+			"from": "2011-12-16",
+			"to": "2013-03-01"
+		},
+		{
+			"wd": "Q16525088",
+			"name": "Abdesslam Bekrate",
+			"office": "Q132050",
+			"from": "2012-05-11",
+			"to": "2014-01-21"
+		},
+		{
+			"wd": "Q16269372",
+			"name": "El Mostapha El Attar",
+			"office": "Q132050",
+			"from": "2012"
+		},
+		{
+			"wd": "Q99576700",
+			"name": "Ahmad Faisal Begzad",
+			"wiki": "Ahmad_Faisal_Begzad",
+			"office": "Q132050",
+			"from": "2012-09-20",
+			"to": "2013-07-08"
+		},
+		{
+			"wd": "Q5704253",
+			"name": "Aristóteles Sandoval",
+			"wiki": "Aristóteles_Sandoval",
+			"office": "Q132050",
+			"from": "2013-03-01",
+			"to": "2018-12-05"
+		},
+		{
+			"wd": "Q16166787",
+			"name": "Anak Agung Gde Agung Bharata",
+			"office": "Q132050",
+			"from": "2013",
+			"to": "2018"
+		},
+		{
+			"wd": "Q16525088",
+			"name": "Abdesslam Bekrate",
+			"office": "Q132050",
+			"from": "2014-01-21",
+			"to": "2015-10-13"
+		},
+		{
+			"wd": "Q3216750",
+			"name": "Lamine Benomar",
+			"office": "Q132050",
+			"from": "2014-01-21",
+			"to": "2023-10-19"
+		},
+		{
+			"wd": "Q30308949",
+			"name": "Abdelouafi Laftit",
+			"wiki": "Abdelouafi_Laftit",
+			"office": "Q132050",
+			"from": "2014-01-24",
+			"to": "2017-06-25"
+		},
+		{
+			"wd": "Q10310117",
+			"name": "José Melo de Oliveira",
+			"wiki": "José_Melo_de_Oliveira",
+			"office": "Q132050",
+			"from": "2014-04-14"
+		},
+		{
+			"wd": "Q112075568",
+			"name": "Johanna Ortiz",
+			"wiki": "Johanna_Ortiz",
+			"office": "Q132050",
+			"from": "2014",
+			"to": "2017"
+		},
+		{
+			"wd": "Q18921365",
+			"name": "B. M. A. R. Perera",
+			"wiki": "Marshal_Perera",
+			"office": "Q132050",
+			"from": "2015-01",
+			"to": "2018-04"
+		},
+		{
+			"wd": "Q5511626",
+			"name": "Félix Patzi",
+			"wiki": "Félix_Patzi",
+			"office": "Q132050",
+			"from": "2015-05-31"
+		},
+		{
+			"wd": "Q23783391",
+			"name": "Veerathai Santiprabhob",
+			"wiki": "Veerathai_Santiprabhob",
+			"office": "Q132050",
+			"from": "2015-10-01"
+		},
+		{
+			"wd": "Q99576700",
+			"name": "Ahmad Faisal Begzad",
+			"wiki": "Ahmad_Faisal_Begzad",
+			"office": "Q132050",
+			"from": "2015-10-20"
+		},
+		{
+			"wd": "Q5697816",
+			"name": "Antonio Barreto Sira",
+			"office": "Q132050",
+			"from": "2017",
+			"to": "2021"
+		},
+		{
+			"wd": "Q45318878",
+			"name": "Omar Prieto",
+			"wiki": "Omar_Prieto",
+			"office": "Q132050",
+			"from": "2017",
+			"to": "2021"
+		},
+		{
+			"wd": "Q16301804",
+			"name": "Rodolfo Marco Torres",
+			"wiki": "Rodolfo_Marco_Torres",
+			"office": "Q132050",
+			"from": "2017",
+			"to": "2021"
+		},
+		{
+			"wd": "Q6297432",
+			"name": "Joyce Cherono Laboso",
+			"wiki": "Joyce_Laboso",
+			"office": "Q132050",
+			"from": "2017-08-22",
+			"to": "2019-07-29"
+		},
+		{
+			"wd": "Q256336",
+			"name": "Abdul Basir Salangi",
+			"wiki": "Abdul_Basir_Salangi",
+			"office": "Q132050",
+			"from": "2018-01-28"
+		},
+		{
+			"wd": "Q61367325",
+			"name": "I Made Agus Mahayastra",
+			"office": "Q132050",
+			"from": "2018"
+		},
+		{
+			"wd": "Q108133663",
+			"name": "Salima Mazari",
+			"wiki": "Salima_Mazari",
+			"office": "Q132050",
+			"from": "2018",
+			"to": "2021-08-20"
+		},
+		{
+			"wd": "Q54634337",
+			"name": "Bakary Sanyang",
+			"office": "Q132050",
+			"from": "2018-08-01"
+		},
+		{
+			"wd": "Q28497436",
+			"name": "Aleksandr Gusev",
+			"wiki": "Aleksandr_Gusev_(politician)",
+			"office": "Q132050",
+			"from": "2018-09-09"
+		},
+		{
+			"wd": "Q136658868",
+			"name": "Lylison René de Rolland",
+			"office": "Q132050",
+			"from": "2019-09-25"
+		},
+		{
+			"wd": "Q123137686",
+			"name": "Muhammad Al-Sharif",
+			"office": "Q132050",
+			"from": "2019-11-27"
+		},
+		{
+			"wd": "Q99703564",
+			"name": "Muhammad Zia Hamdard",
+			"wiki": "Muhammad_Zia_Hamdard",
+			"office": "Q132050",
+			"from": "2020-05-14"
+		},
+		{
+			"wd": "Q139827563",
+			"name": "Akaash Maharaj",
+			"office": "Q132050",
+			"from": "2020"
+		},
+		{
+			"wd": "Q130509001",
+			"name": "Rémy Vincent",
+			"office": "Q132050",
+			"from": "2020"
+		},
+		{
+			"wd": "Q108263999",
+			"name": "Mullah Shirin Akhund",
+			"wiki": "Mullah_Shirin_Akhund",
+			"office": "Q132050",
+			"from": "2021-08-24",
+			"to": "2023-05-04"
+		},
+		{
+			"wd": "Q115119444",
+			"name": "Mojtaba Abdollahi",
+			"wiki": "Mojtaba_Abdollahi",
+			"office": "Q132050",
+			"from": "2021-11-07"
+		},
+		{
+			"wd": "Q106686918",
+			"name": "Eduardo Piñate",
+			"wiki": "Eduardo_Piñate",
+			"office": "Q132050",
+			"from": "2021-11-24",
+			"to": "2024"
+		},
+		{
+			"wd": "Q109720769",
+			"name": "Ernesto Luna",
+			"office": "Q132050",
+			"from": "2021-11-24"
+		},
+		{
+			"wd": "Q87450749",
+			"name": "Luis Marcano",
+			"office": "Q132050",
+			"from": "2021-12-03",
+			"to": "2025"
+		},
+		{
+			"wd": "Q522057",
+			"name": "Edgar Wright",
+			"wiki": "Edgar_Wright",
+			"office": "Q132050",
+			"from": "2022-04-08"
+		},
+		{
+			"wd": "Q97230555",
+			"name": "Davut Gül",
+			"wiki": "Davut_Gül",
+			"office": "Q132050",
+			"from": "2023-06-05"
+		},
+		{
+			"wd": "Q139827563",
+			"name": "Akaash Maharaj",
+			"office": "Q132050",
+			"from": "2023"
+		},
+		{
+			"wd": "Q116525596",
+			"name": "Ridwan Rumasukun",
+			"office": "Q132050",
+			"from": "2023"
+		},
+		{
+			"wd": "Q131384454",
+			"name": "Peter Cirimwami",
+			"wiki": "Peter_Cirimwami_Nkuba",
+			"office": "Q132050",
+			"from": "2023-09-18"
+		},
+		{
+			"wd": "Q123338989",
+			"name": "Ali Baham Temongmere",
+			"office": "Q132050",
+			"from": "2023-11-01"
+		},
+		{
+			"wd": "Q131596891",
+			"name": "Maher Marwan",
+			"wiki": "Maher_Marwan",
+			"office": "Q132050",
+			"from": "2024-12-15"
+		},
+		{
+			"wd": "Q87450749",
+			"name": "Luis Marcano",
+			"office": "Q132050",
+			"from": "2025-05-25",
+			"to": "2025"
+		},
+		{
+			"wd": "Q5962488",
+			"name": "Hyun Song Shin",
+			"wiki": "Hyun-Song_Shin",
+			"office": "Q132050",
+			"from": "2026-04"
+		},
+		{
+			"wd": "Q114785322",
+			"name": "Abdikarim Adan Haji Diriye",
+			"wiki": "Abdikarim_Adan_Haji_Diriye",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5963890",
+			"name": "Abdollah Mirza",
+			"wiki": "Abdollah_Mirza_Dara",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4665370",
+			"name": "Abdul Hakeem Khan",
+			"wiki": "Abdul_Hakeem_Khan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q37191554",
+			"name": "Abdul Hamid al-Dik",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108883123",
+			"name": "Aboubakar Ousmane Mey",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2822096",
+			"name": "Abu Zakariya Yahya al-Wattasi",
+			"wiki": "Abu_Zakariya_Yahya_al-Wattasi",
+			"office": "Q132050",
+			"to": "1420"
+		},
+		{
+			"wd": "Q4070935",
+			"name": "Adam Arcimowicz",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q251936",
+			"name": "Adergoudounbades",
+			"wiki": "Adergoudounbades",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5638907",
+			"name": "Adherbal",
+			"wiki": "Adherbal_(governor)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q47091943",
+			"name": "Aegidius van der Dussen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11904469",
+			"name": "Ahmad ibn Sahl",
+			"wiki": "Ahmad_ibn_Sahl",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4696233",
+			"name": "Ahmose called Si-Tayit",
+			"wiki": "Ahmose_called_Si-Tayit",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q22123113",
+			"name": "Akizuki Kitsumon",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q22123113",
+			"name": "Akizuki Kitsumon",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17620516",
+			"name": "Alberto D'Uva",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q42550948",
+			"name": "Alberto Vázquez",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27535980",
+			"name": "Alejandro Gancedo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4077718",
+			"name": "Aleksandr Baranov",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15064401",
+			"name": "Aleksandr Beklemishev",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q116968752",
+			"name": "Alexa Solorzano",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27970981",
+			"name": "Alexander Paszthory",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1948980",
+			"name": "Alexandre Galopin",
+			"wiki": "Alexandre_Galopin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134578357",
+			"name": "Ali Jaberian Hamedani",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4724909",
+			"name": "Ali Jan Orakzai",
+			"wiki": "Ali_Jan_Orakzai",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q137574820",
+			"name": "Ali-Akbar Hosseini Mehrab",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q106731979",
+			"name": "Almançor",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q30032904",
+			"name": "Alonso de Arce y Soria",
+			"wiki": "Alonso_de_Arce_y_Soria",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q555219",
+			"name": "Alp Tigin",
+			"wiki": "Alp-Tegin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28517683",
+			"name": "Anacarsis Lanús",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28702359",
+			"name": "Anatolii Yepifanov",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4492445",
+			"name": "Anatoliy Frantsuz",
+			"wiki": "Anatolii_Frantsuz",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q123137572",
+			"name": "André de Dortans",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q114567791",
+			"name": "André de Porcellet-Maillane",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6384975",
+			"name": "Andrés Girón",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q8199379",
+			"name": "Andrés Ortiz de Ocampo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q107406467",
+			"name": "Andrey Vsevolozhsky",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16863302",
+			"name": "Andronikos Palaiologos",
+			"wiki": "Andronikos_Doukas_Palaiologos",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2851095",
+			"name": "Anne François Mellinet",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q20107709",
+			"name": "Aram",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4784599",
+			"name": "Arbab Sikandar Khan",
+			"wiki": "Arbab_Sikandar_Khan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4790533",
+			"name": "Arif Bangash",
+			"wiki": "Arif_Bangash",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q106501267",
+			"name": "Arnaud 'Arnaud le Grand' de Villeneuve, Seigneur des Arcs",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q43044632",
+			"name": "Arthur Bailey",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108543726",
+			"name": "Artus Prunier",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q19289904",
+			"name": "Asbert de Mediona",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q107722897",
+			"name": "Awwal Ibrahim",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3974077",
+			"name": "Balthasar Bort",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28121380",
+			"name": "Bartol I Frankopan",
+			"wiki": "Bartholomew_of_Krk",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5721328",
+			"name": "Bartolomé Aldunate",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2899710",
+			"name": "Bertrand d'Ogeron de La Bouëre",
+			"wiki": "Bertrand_d'Ogeron",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15967079",
+			"name": "Bertrand-Rambaud V de Simiane",
+			"wiki": "Bertrand-Rambaud_de_Simiane",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q140408522",
+			"name": "Beyram Beyk Afshar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q121333867",
+			"name": "Bindweed Jibirilla",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q110182779",
+			"name": "Blas de la Trinxeria",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q23647491",
+			"name": "Blas de Vera",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q9177935",
+			"name": "Borys Klimchuk",
+			"wiki": "Borys_Klimchuk_(politician)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q75420950",
+			"name": "Cadwallader Blayney, 7th Lord Blayney, Baron of Monaghan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2932888",
+			"name": "Caetano Alexandre de Almeida e Albuquerque",
+			"wiki": "Caetano_Alexandre_de_Almeida_e_Albuquerque",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q13523003",
+			"name": "Camille Janssen",
+			"wiki": "Camille_Janssen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q59086255",
+			"name": "Carel van Hien",
+			"wiki": "Carel_van_Hien",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q32253098",
+			"name": "Carmen José Domínguez",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2946647",
+			"name": "Cerice de Vogüé",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q55350572",
+			"name": "César Alvarenga",
+			"wiki": "César_Alvarenga",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3010517",
+			"name": "César de Saint-Lary",
+			"wiki": "César_de_Saint-Lary",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q128750240",
+			"name": "Chaophraya Yommarat (Kaeo Singhaseni)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q95063846",
+			"name": "Charles de Boisot",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16538602",
+			"name": "Charles de Bryas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2960647",
+			"name": "Charles de Montesson",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q543976",
+			"name": "Charles de Montesson",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q101113248",
+			"name": "Charles François de La Baume Le Blanc",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2959170",
+			"name": "Charles Gaspard Dodun",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16538489",
+			"name": "Charles I Emmanuel, 1st Prince de Gavre",
+			"wiki": "Charles_I_Emmanuel,_1st_Prince_de_Gavre",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2959738",
+			"name": "Charles Marchal",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q59130660",
+			"name": "Charles Talbot Blayney, 8th Baron Blayney",
+			"wiki": "Charles_Blayney,_8th_Baron_Blayney",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2965003",
+			"name": "Christian Anton Gabaléon de Salmour",
+			"office": "Q132050",
+			"to": "1830-07-18"
+		},
+		{
+			"wd": "Q131666832",
+			"name": "Christian Kitungwa Muteba",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2966308",
+			"name": "Christophe Juvénal des Ursins",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q117573202",
+			"name": "Claude de Neufchâtel-Bourgogne",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q79253930",
+			"name": "Claude-Marie de Lastic Saint-Jal",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q59211077",
+			"name": "Cleitinho",
+			"wiki": "Cleitinho",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2991003",
+			"name": "Cola de Montfort",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q249292",
+			"name": "Cornelis de Witt",
+			"wiki": "Cornelis_de_Witt",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1133631",
+			"name": "Cornelis van Aerssen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q731748",
+			"name": "Cristoforo della Rovere",
+			"wiki": "Cristoforo_della_Rovere",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3012865",
+			"name": "Damian of Tarsus",
+			"wiki": "Damian_of_Tarsus",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q51369655",
+			"name": "Daniel Rollin de Saint-André",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3042267",
+			"name": "Dávid Bélaváry",
+			"wiki": "Dávid_Bélaváry",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q406119",
+			"name": "Demetrios Palaiologos Metochites",
+			"wiki": "Demetrios_Palaiologos_Metochites",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5262733",
+			"name": "Dermod O'Brien",
+			"wiki": "Dermod_O'Brien",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q972422",
+			"name": "Diego de Vargas",
+			"wiki": "Diego_de_Vargas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5310430",
+			"name": "Duarte Lôbo da Gama",
+			"wiki": "Duarte_Lôbo_da_Gama",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q686754",
+			"name": "Duarte Pacheco Pereira",
+			"wiki": "Duarte_Pacheco_Pereira",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4353330",
+			"name": "Ebba Stenbock",
+			"wiki": "Ebba_Stenbock",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q96900623",
+			"name": "Edson Oczachoque",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q940191",
+			"name": "Edward Poynings",
+			"wiki": "Edward_Poynings",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q940191",
+			"name": "Edward Poynings",
+			"wiki": "Edward_Poynings",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17384904",
+			"name": "Eliel Ilmari Wuorinen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17384904",
+			"name": "Eliel Ilmari Wuorinen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q517349",
+			"name": "Elizabeth Thompson",
+			"wiki": "Elizabeth_Thompson",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q20794854",
+			"name": "Émile Masson",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q8078321",
+			"name": "Émile Wangermée",
+			"wiki": "Émile_Wangermée",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q113688069",
+			"name": "Emilio Echeverri Mejía",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10273006",
+			"name": "Enoque da Silva Reis",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28501959",
+			"name": "Enrique J. Cáceres",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16932687",
+			"name": "Étienne Pézard de la Tousche Champlain",
+			"wiki": "Étienne_Pézard_de_la_Tousche_Champlain",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15639609",
+			"name": "Everard de Mérode",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q138713376",
+			"name": "Fatik as Safi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5439221",
+			"name": "Fazle Haq",
+			"wiki": "Fazle_Haq",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5859122",
+			"name": "Fernando Aguirre Colorado",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5860570",
+			"name": "Fernando Ávalos",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5444985",
+			"name": "Fernando de Castro, senhor do Paul do Boquilobo",
+			"wiki": "Fernando_de_Castro",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5446657",
+			"name": "Fida Mohammad Khan",
+			"wiki": "Fida_Mohammad_Khan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q14850788",
+			"name": "Filips de Zoete",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11307445",
+			"name": "Florent-Théodore de Berlaymont",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16197303",
+			"name": "Florimond Robertet d'Alluye",
+			"wiki": "Florimond_III_Robertet_d'Alluye",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q93578648",
+			"name": "Francesco Martinengo Colleoni",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3081798",
+			"name": "Francisco Antonio Fernández de Velasco y Tovar",
+			"wiki": "Francisco_de_Velasco_y_Tovar,_Conde_de_Melgar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28678616",
+			"name": "Francisco de Azevedo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2270219",
+			"name": "Francisco de Moncada, 3rd Marquis of Aitona",
+			"wiki": "Francisco_de_Moncada,_3rd_Marquis_of_Aitona",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q42904476",
+			"name": "Francisco Manso de Contreras",
+			"wiki": "Francisco_Manso_de_Contreras",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q24072989",
+			"name": "Francisco Medina Ascencio",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q682207",
+			"name": "François de Bourbon",
+			"wiki": "François_de_Bourbon,_Prince_of_Conti",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3086229",
+			"name": "François de La Rochefoucauld, marquis de Montendre",
+			"wiki": "François_de_La_Rochefoucauld,_Marquis_de_Montandre",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q50687255",
+			"name": "François de Monestay de Chazeron",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3086262",
+			"name": "François de Montmorin-Saint-Hérem",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q91012921",
+			"name": "François de Roncherolles",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q110614312",
+			"name": "François du Breil, Seigneur de Rays",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q102536868",
+			"name": "François Hyacinthe Visdelou, Comte de Bienassis",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q165349",
+			"name": "Frederick, Prince of Wales",
+			"wiki": "Frederick,_Prince_of_Wales",
+			"office": "Q132050",
+			"to": "1751"
+		},
+		{
+			"wd": "Q12312715",
+			"name": "Frederik Oxholm",
+			"wiki": "Frederik_Oxholm",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3087725",
+			"name": "Friedrich Johann Peter von Lichtenstein",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17602917",
+			"name": "Fritz Feddersen",
+			"wiki": "Hans_Ditmar_Frederik_Feddersen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3093939",
+			"name": "Gabriel Rousseau de Villejouin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q56692049",
+			"name": "Gaspard de Forbin Janson",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q85853290",
+			"name": "Gaspard de Forbin Solliès",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3098823",
+			"name": "Gaspard de Montmorin-Saint-Hérem",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q25991334",
+			"name": "Geoffrey Eden, 7th Baron Auckland",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q23039756",
+			"name": "Georg Henrik von Wright",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4843834",
+			"name": "George Cunningham",
+			"wiki": "George_Cunningham_(civil_servant)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q75307777",
+			"name": "George Stewart",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q61858104",
+			"name": "Gerónimo Luis de Matorras",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15974054",
+			"name": "Ghislain de Bryas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131302994",
+			"name": "Gholamali Heidary",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5557783",
+			"name": "Gia Getsadze",
+			"wiki": "Gia_Getsadze",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5879533",
+			"name": "Gil Ramírez Dávalos",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3105743",
+			"name": "Gilbert I de La Forest",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3105744",
+			"name": "Gilbert III de Lévis",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3106619",
+			"name": "Gillion-Othon Ier de Trazegnies",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5883380",
+			"name": "Gonzalo de Palma",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5883082",
+			"name": "Gonzalo Martínez Corbalá",
+			"wiki": "Gonzalo_Martínez_Corbalá",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28502835",
+			"name": "Gonzalo Portillo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2673599",
+			"name": "Grace Padaca",
+			"wiki": "Grace_Padaca",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q18811",
+			"name": "grand vizier",
+			"wiki": "Grand_vizier",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5885458",
+			"name": "Gregorio López",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5885458",
+			"name": "Gregorio López",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16863308",
+			"name": "Grigorios Taronites",
+			"wiki": "Gregory_Taronites_(governor_of_Chaldia)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3119820",
+			"name": "Guillaume Dufresne d'Arsel",
+			"wiki": "Guillaume_Dufresne_d'Arsel",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q57353",
+			"name": "Gustav Noske",
+			"wiki": "Gustav_Noske",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q20015351",
+			"name": "Guy Le Bouteiller",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q699711",
+			"name": "Han Fu",
+			"wiki": "Han_Fu_(warlord)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q66583",
+			"name": "Hans Karl von Winterfeldt",
+			"wiki": "Hans_Karl_von_Winterfeldt",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1138734",
+			"name": "Hayashi Tadasu",
+			"wiki": "Hayashi_Tadasu",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1138734",
+			"name": "Hayashi Tadasu",
+			"wiki": "Hayashi_Tadasu",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131782640",
+			"name": "Hecebolus of Tyre",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108738057",
+			"name": "Hector de La Tour du Pin Gouvernet",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3132228",
+			"name": "Henri de Bourbon",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3132291",
+			"name": "Henri de La Ferté-Senneterre",
+			"wiki": "Henri_de_La_Ferté-Senneterre",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q111443356",
+			"name": "Henri de Quatrebarbes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108771457",
+			"name": "Henri François de Lambert",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3380315",
+			"name": "Henri Roussel de Courcy",
+			"wiki": "Henri_Roussel_de_Courcy",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q98749151",
+			"name": "Henri-Camille de Beringhen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15732737",
+			"name": "Henri-François de Saint-Nectaire",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16031292",
+			"name": "Herbert Raphael",
+			"wiki": "Herbert_Raphael",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q137443782",
+			"name": "Hippolyte Caïmo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27916361",
+			"name": "Howard Kilroy",
+			"wiki": "Howard_Kilroy",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16713539",
+			"name": "Hryhoriy Pustovit",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1884776",
+			"name": "Hyacinthe van der Fosse",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q311789",
+			"name": "Ibrahim Pasha of Egypt",
+			"wiki": "Ibrahim_Pasha_of_Egypt",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2604029",
+			"name": "Iftikhar ad-Daula",
+			"wiki": "Iftikhar_al-Dawla",
+			"office": "Q132050",
+			"to": "1099-07-21"
+		},
+		{
+			"wd": "Q5913539",
+			"name": "Ignacio Rengifo Borrero",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q85861871",
+			"name": "Ilu-issija",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q56350530",
+			"name": "Ioannes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q60323954",
+			"name": "Isidoro de la Peña",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4503681",
+			"name": "Ivan Bogdanovich Zeidler",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q47489870",
+			"name": "Iwan Borschosch",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108525652",
+			"name": "Jacques d'Angennes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3160228",
+			"name": "Jacques d'Estampes de Valençay",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16011078",
+			"name": "Jacques de Bryas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q123360199",
+			"name": "Jacques de Forbin de La Barben",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131731088",
+			"name": "Jacques Hyacinthe, Vicomte de Sarsfield",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5781082",
+			"name": "James Haarlef Haasum",
+			"wiki": "James_Haarlef_Haasum",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q471059",
+			"name": "Jan Krukowiecki",
+			"wiki": "Jan_Krukowiecki",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3171255",
+			"name": "Jean Charles de la Ferté",
+			"wiki": "Jean_Charles_de_Saint-Nectaire",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q123501838",
+			"name": "Jean de Forbin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q21007641",
+			"name": "Jean Louis Quentin de Richebourg",
+			"wiki": "Louis_René_Quentin_de_Richebourg,_marquis_de_Champcenetz",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q21634606",
+			"name": "Jean-Baptiste Amador de Vignerot du Plessis",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28939925",
+			"name": "Jean-Baptiste de Labeaume",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q125209521",
+			"name": "Jean-Baptiste Félicité de Coëtlogon",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q20961870",
+			"name": "Jean-Baptiste Magon de La Giclais",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4172277",
+			"name": "Jean-Baptiste Vigoureux Comte Duplessis",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q79254989",
+			"name": "Jean-Claude de Lastic Saint-Jal",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108583184",
+			"name": "Jean-Marie Quentin de Champlost",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3168721",
+			"name": "Jean-Paul d'Angosse",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2001400",
+			"name": "Jerome Tseraerts",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10311197",
+			"name": "João Bonifácio Gomes de Siqueira",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10311698",
+			"name": "João José de Melo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10307401",
+			"name": "Joaquim Rufino Ramos Jubé",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6188829",
+			"name": "Johan Gabriel Stenbock",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6215498",
+			"name": "Johan van der Burg",
+			"wiki": "Johan_van_der_Burg",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132472762",
+			"name": "John Ambrose",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1186537",
+			"name": "John Carver",
+			"wiki": "John_Carver_(governor)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q14949163",
+			"name": "John Hanna Robb",
+			"wiki": "John_Hanna_Robb",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q47153255",
+			"name": "John Kirkpatrick",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6252686",
+			"name": "John Petraliphas",
+			"wiki": "John_Petraliphas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6255053",
+			"name": "John Robartes, 1st Earl of Radnor",
+			"wiki": "John_Robartes,_1st_Earl_of_Radnor",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28089044",
+			"name": "John Taronites",
+			"wiki": "John_Taronites",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28042882",
+			"name": "José Bermejo López",
+			"wiki": "José_Bermejo_López",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10310718",
+			"name": "José da Trindade Prado",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17181186",
+			"name": "José de Funes de Villalpando",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17296591",
+			"name": "José de Urriés",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5940600",
+			"name": "José Ignacio Vernaza",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q20666608",
+			"name": "José Lopes de Sousa",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6292908",
+			"name": "José López Portillo y Rojas",
+			"wiki": "José_López_Portillo_y_Rojas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5942161",
+			"name": "José Manuel López",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q97578570",
+			"name": "José María Carrascón",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q96772759",
+			"name": "Josef Ezdorf",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q19300337",
+			"name": "Josep de la Trinxeria",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q121676394",
+			"name": "Joseph Bordes de Parfondry",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q105815712",
+			"name": "Joseph Charles II de Vimeur, Marquis de Rochambeau",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16011508",
+			"name": "Joseph de Montesquiou d'Artagnan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11979347",
+			"name": "Joseph Mubiru",
+			"wiki": "Joseph_Mary_Mubiru",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6298999",
+			"name": "Juan Bautista Paz",
+			"wiki": "Juan_Bautista_Paz",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28501963",
+			"name": "Juan Carlos Cepeda",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5953052",
+			"name": "Juan de Cardona",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q113542045",
+			"name": "Juan de Moncayo",
+			"office": "Q132050",
+			"to": "1553"
+		},
+		{
+			"wd": "Q5950585",
+			"name": "Juan José de la Bárcena",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5840805",
+			"name": "Juan Montalvo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5952473",
+			"name": "Juan Salvador Anselmo Daza",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q30914914",
+			"name": "Juan Velázquez Ramiro de Logrosán",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5403220",
+			"name": "Julián Abitia",
+			"wiki": "Julián_Abitia",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2990983",
+			"name": "Julian, Count of Ceuta",
+			"wiki": "Julian,_Count_of_Ceuta",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17635769",
+			"name": "Julio Amarante",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6403426",
+			"name": "K. M. Azhar",
+			"wiki": "K._M._Azhar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6399778",
+			"name": "Khalilur Rehman",
+			"wiki": "Khalilur_Rehman_(governor)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6403144",
+			"name": "Khurshid Ali Khan",
+			"wiki": "Khurshid_Ali_Khan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1740608",
+			"name": "Khwaja Shahabuddin",
+			"wiki": "Khwaja_Shahabuddin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5577066",
+			"name": "Klas Hansson Bjelkenstjerna",
+			"wiki": "Klas_Hansson_Bjelkenstjerna",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3198757",
+			"name": "Konrád Burchard-Bélaváry",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6498287",
+			"name": "Laukpya",
+			"wiki": "Laukpya",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17371138",
+			"name": "Leonard Mayaen",
+			"wiki": "Leonard_Mayaen",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15816058",
+			"name": "Lord Leigh of Hurley",
+			"wiki": "Howard_Leigh,_Baron_Leigh_of_Hurley",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q65898",
+			"name": "Lothar von Trotha",
+			"wiki": "Lothar_von_Trotha",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q105596853",
+			"name": "Louis d'Orléans, count of Charny",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q63106396",
+			"name": "Louis de Clouet",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3263520",
+			"name": "Louis de Madaillan d'Estissac",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11762845",
+			"name": "Louis de Prie",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15967168",
+			"name": "Louis Gouffier",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q120747763",
+			"name": "Louis Jousseaume de La Bretesche",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3263270",
+			"name": "Louis Victoire Lux de Montmorin-Saint-Hérem",
+			"wiki": "Louis_Victoire_Lux_de_Montmorin-Saint-Hérem",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16798428",
+			"name": "Louis-Alexandre-Céleste d'Aumont",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3260733",
+			"name": "Louis-Marie de Mailly",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17486076",
+			"name": "Louis-Marie-Victor d'Aumont",
+			"wiki": "Louis_Marie_Victor_d'Aumont,_2nd_Duke_of_Aumont",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3260867",
+			"name": "Louis-Roger Brûlart, marquis de Sillery",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3260867",
+			"name": "Louis-Roger Brûlart, marquis de Sillery",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136071414",
+			"name": "Luang Kosa",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q316241",
+			"name": "Lugal-zage-si",
+			"wiki": "Lugal-zage-si",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q89405457",
+			"name": "Luigi Bargagli",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3113049",
+			"name": "Luis Colón, 1st Duke of Veragua",
+			"wiki": "Luis_Colón,_1st_Duke_of_Veragua",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108542678",
+			"name": "Macé Picot",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11655417",
+			"name": "Majima Fuyumichi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11655417",
+			"name": "Majima Fuyumichi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q115783830",
+			"name": "Manhiem Bol Malek",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q23639022",
+			"name": "Manuel de Escandón",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q65162526",
+			"name": "Manuel José García",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q47499594",
+			"name": "Manuel Soler",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q5994415",
+			"name": "Manuel Taboada",
+			"wiki": "Manuel_Taboada",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q941366",
+			"name": "Marco Antonio Bragadin",
+			"wiki": "Marco_Antonio_Bragadin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q12286064",
+			"name": "Marcus Valerius Bradua",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q25662845",
+			"name": "Mariano Abella",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3291384",
+			"name": "Mariano Guadalupe Vallejo",
+			"wiki": "Mariano_Guadalupe_Vallejo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q12082378",
+			"name": "Mark Berfman",
+			"wiki": "Mark_Berfman",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2357848",
+			"name": "Masood Kausar",
+			"wiki": "Masood_Kausar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11936234",
+			"name": "Maurianus of Armenia",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q84514",
+			"name": "Maximilian Anton Karl, Count Baillet de Latour",
+			"wiki": "Maximilian_Anton_Karl,_Count_Baillet_de_Latour",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27971641",
+			"name": "Mehmet Yasar",
+			"wiki": "Mehmet_Yasar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6809885",
+			"name": "Mehtab Ahmed Khan",
+			"wiki": "Mehtab_Abbasi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6009465",
+			"name": "Melchor Pérez de Baráiz e Ibero",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6827663",
+			"name": "Miangul Aurangzeb",
+			"wiki": "Miangul_Aurangzeb",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16855847",
+			"name": "Michel de Dreux-Brézé",
+			"wiki": "Michel_de_Dreux-Brézé",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16855847",
+			"name": "Michel de Dreux-Brézé",
+			"wiki": "Michel_de_Dreux-Brézé",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q139676509",
+			"name": "Michel Yaovi Galley",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q369930",
+			"name": "Midhat Pasha",
+			"wiki": "Midhat_Pasha",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q12184235",
+			"name": "Mohamed el Kebir",
+			"wiki": "Mohammed_el_Kebir",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6892059",
+			"name": "Mohammad Ibrahim Khan Jhagra",
+			"wiki": "Mohammad_Ibrahim_Khan_Jhagra",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134700665",
+			"name": "Mohammad Sarvar Sabat",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131531167",
+			"name": "Mohammad Tayeb Sahrai",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q978715",
+			"name": "Moïse Katumbi",
+			"wiki": "Moïse_Katumbi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132184514",
+			"name": "Moise Mussa Kabwankubi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4068878",
+			"name": "Moses Argutinsky-Dolgorukov",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q32991",
+			"name": "Muhammad bin Qasim",
+			"wiki": "Muhammad_ibn_al-Qasim",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q114404987",
+			"name": "Muhammad Danjuma Goje",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q62326774",
+			"name": "Muhammad Inuwa Yahaya",
+			"wiki": "Muhammad_Inuwa_Yahaya",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q121333873",
+			"name": "Murtala Nyako",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27916268",
+			"name": "Muzaffaruddin",
+			"wiki": "Muzaffaruddin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16701673",
+			"name": "Mykola Klochko",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4397465",
+			"name": "Mykola Romanyuk",
+			"wiki": "Mykola_Romanyuk",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3696229",
+			"name": "Naseerullah Babar",
+			"wiki": "Naseerullah_Babar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16014075",
+			"name": "Nawabzada Abdul Ghafoor Khan Hoti",
+			"wiki": "Abdul_Ghafoor_Hoti",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1025598",
+			"name": "Nehemiah",
+			"wiki": "Nehemiah",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q19873068",
+			"name": "Nelson Cárcamo Barrera",
+			"wiki": "Nelson_Cárcamo_Barrera",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28495305",
+			"name": "Nicolas de Bausset",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q71559263",
+			"name": "Nicolas de Tristan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q124229734",
+			"name": "Nicolas des Ayvelles",
+			"office": "Q132050",
+			"to": "1574-11"
+		},
+		{
+			"wd": "Q3340553",
+			"name": "Nicolas Magon de La Gervaisais",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q18026394",
+			"name": "Nikephoros Proteuon",
+			"wiki": "Nikephoros_Proteuon",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4358870",
+			"name": "Nils Philip Gyldenstolpe",
+			"wiki": "Nils_Philip_Gyldenstolpe",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16696094",
+			"name": "Nina Harkava",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q21093141",
+			"name": "Nouria Yamina Zerhouni",
+			"wiki": "Nouria_Yamina_Zerhouni",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q65199308",
+			"name": "Oleksandr Kyrychuk",
+			"wiki": "Oleksandr_Kyrychuk",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q54900294",
+			"name": "Oleksandr Savchenko",
+			"wiki": "Oleksandr_Savchenko",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4931587",
+			"name": "Oreste Arbo y Blanco",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2630476",
+			"name": "Otte Brahe",
+			"wiki": "Otte_Brahe",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3359956",
+			"name": "Pablo Abeita",
+			"wiki": "Pablo_Abeita",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7155409",
+			"name": "Paulus Traudenius",
+			"wiki": "Paulus_Traudenius",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6068256",
+			"name": "Pedro Barrenechea",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q123137024",
+			"name": "Perceval de Dortans",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q53869759",
+			"name": "Peter Chester",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q54482361",
+			"name": "Petzeas",
+			"wiki": "Petzeas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2408761",
+			"name": "Philippe Emanuel, Prince of Hornes",
+			"wiki": "Philippe_Emmanuel,_Prince_of_Hornes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q935822",
+			"name": "Philippe II de Croÿ",
+			"wiki": "Philippe_II_de_Croÿ",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136324744",
+			"name": "Phraya Sakhon Khanaphirak",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2094014",
+			"name": "Pierre de Conty d'Argencour",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3386128",
+			"name": "Pierre Marie Alexis du Plessis d'Argentré",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q59460534",
+			"name": "Pierre Sicardin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q61677885",
+			"name": "Pio Pico Koreatown Branch",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7236875",
+			"name": "Powes Parkop",
+			"wiki": "Powes_Parkop",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3121082",
+			"name": "Prince Gustav Adolph of Stolberg-Gedern",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q19916254",
+			"name": "Pyotr Saburov",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q108760919",
+			"name": "Q108760919",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q110280799",
+			"name": "Q110280799",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q123915650",
+			"name": "Q123915650",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q125209650",
+			"name": "Q125209650",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130283141",
+			"name": "Q130283141",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130425443",
+			"name": "Q130425443",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130459112",
+			"name": "Q130459112",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130611624",
+			"name": "Q130611624",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130701953",
+			"name": "Q130701953",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131289579",
+			"name": "Q131289579",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131350750",
+			"name": "Q131350750",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131350750",
+			"name": "Q131350750",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131350865",
+			"name": "Q131350865",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131462520",
+			"name": "Q131462520",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131540165",
+			"name": "Q131540165",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131549605",
+			"name": "Q131549605",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131745344",
+			"name": "Q131745344",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131749672",
+			"name": "Q131749672",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132561670",
+			"name": "Q132561670",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132671252",
+			"name": "Q132671252",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132705830",
+			"name": "Q132705830",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q133282673",
+			"name": "Q133282673",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q133288459",
+			"name": "Q133288459",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q133443595",
+			"name": "Q133443595",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q133541994",
+			"name": "Q133541994",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q133819583",
+			"name": "Q133819583",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134694206",
+			"name": "Q134694206",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134717615",
+			"name": "Q134717615",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134717639",
+			"name": "Q134717639",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134717984",
+			"name": "Q134717984",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134718019",
+			"name": "Q134718019",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134719011",
+			"name": "Q134719011",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134719017",
+			"name": "Q134719017",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q134971574",
+			"name": "Q134971574",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135010495",
+			"name": "Q135010495",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135218502",
+			"name": "Q135218502",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135235595",
+			"name": "Q135235595",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135236774",
+			"name": "Q135236774",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135396283",
+			"name": "Q135396283",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135490355",
+			"name": "Q135490355",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135526228",
+			"name": "Q135526228",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135537987",
+			"name": "Q135537987",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135550957",
+			"name": "Q135550957",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q135617772",
+			"name": "Q135617772",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136031046",
+			"name": "Q136031046",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136186066",
+			"name": "Q136186066",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136228373",
+			"name": "Q136228373",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136391078",
+			"name": "Q136391078",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136412918",
+			"name": "Q136412918",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136434467",
+			"name": "Q136434467",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136513129",
+			"name": "Q136513129",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136513189",
+			"name": "Q136513189",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136548744",
+			"name": "Q136548744",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136653643",
+			"name": "Q136653643",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136678172",
+			"name": "Q136678172",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136678218",
+			"name": "Q136678218",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136847191",
+			"name": "Q136847191",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q136934263",
+			"name": "Q136934263",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q137212092",
+			"name": "Q137212092",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q137882798",
+			"name": "Q137882798",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q138329277",
+			"name": "Q138329277",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q138842634",
+			"name": "Q138842634",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q139410972",
+			"name": "Q139410972",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q140187914",
+			"name": "Q140187914",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q140191342",
+			"name": "Q140191342",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q141626929",
+			"name": "Q141626929",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q141626945",
+			"name": "Q141626945",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16535849",
+			"name": "Q16535849",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16699137",
+			"name": "Q16699137",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28702374",
+			"name": "Q28702374",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q28702377",
+			"name": "Q28702377",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q30879752",
+			"name": "Q30879752",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q47489602",
+			"name": "Q47489602",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q65198967",
+			"name": "Q65198967",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q72920741",
+			"name": "Q72920741",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q85859912",
+			"name": "Q85859912",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3412386",
+			"name": "Qa`id Ramadan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7272935",
+			"name": "Qurban Ali Khan",
+			"wiki": "Qurban_Ali_Khan_(governor)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4688367",
+			"name": "Ralph Griffith",
+			"wiki": "Ralph_Griffith_(Indian_Army_officer)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3418514",
+			"name": "Ramon-Xavier de Vial",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q112875620",
+			"name": "Raoul Charles Louis Goury des Tuileries",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3455864",
+			"name": "Régnault Girard",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q18222107",
+			"name": "René de Canaber",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q17422956",
+			"name": "René de Cossé",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q109012775",
+			"name": "René de La Tour du Pin-Montauban",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15967163",
+			"name": "René de La Tour Gouvernet",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q15967163",
+			"name": "René de La Tour Gouvernet",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q18736516",
+			"name": "René du Bellay",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q50750443",
+			"name": "Riccardo",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q101110680",
+			"name": "Richar Nelson Sierra Alquerque",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3435534",
+			"name": "Robert Jean Antoine de Franquetot de Coigny",
+			"wiki": "Robert_Jean_Antoine_de_Franquetot_de_Coigny",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2157707",
+			"name": "Robert John Kennedy",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3438399",
+			"name": "Rodolphe de Maistre",
+			"wiki": "Rodolphe_de_Maistre",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q30899442",
+			"name": "Rodrigo Enrique de Colmenares",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2262469",
+			"name": "Romée de Villeneuve",
+			"wiki": "Romée_de_Villeneuve",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10365200",
+			"name": "Rufino Eneias Gustavo Galvão",
+			"wiki": "Rufino_Galvão,_Viscount_of_Maracaju",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7399624",
+			"name": "Sahibzada Mohammad Khurshid",
+			"wiki": "Sahibzada_Mohammad_Khurshid",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7415563",
+			"name": "Sanballat II",
+			"wiki": "Sanballat_II",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6120799",
+			"name": "Santiago Aguilar Duhau",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q332070",
+			"name": "Sebastián de Belalcázar",
+			"wiki": "Sebastián_de_Belalcázar",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q10369095",
+			"name": "Sebastião Gaspar de Almeida Boto",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4176646",
+			"name": "Sergey Nikolayevich Yermolov",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q2275280",
+			"name": "Severino Quiñónez",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7461320",
+			"name": "Shah Nawaz Khan",
+			"wiki": "Shah_Nawaz_Khan_(judge)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q4362156",
+			"name": "Shaukatullah Khan",
+			"wiki": "Shaukatullah_Khan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q9077025",
+			"name": "Sidi Mandri",
+			"wiki": "Ali_al-Mandri",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3484485",
+			"name": "Simon de Bauffe",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q104649276",
+			"name": "Simon Lablache",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16027100",
+			"name": "Sir Hutcheson Poë, 1st Baronet",
+			"wiki": "Hutcheson_Poë",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6248479",
+			"name": "Sir John Mennes",
+			"wiki": "John_Mennes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q85998970",
+			"name": "Sophron",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q112606591",
+			"name": "Stefan Vacarescu",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q110542444",
+			"name": "Stefano, Marquis of Candia",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q115475430",
+			"name": "Sudun al-Zahiri",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q130800512",
+			"name": "Suttipong Juljarern",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7660329",
+			"name": "Syed Ghawas",
+			"wiki": "Sayad_Ghawas",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7660454",
+			"name": "Syed Usman Ali Shah",
+			"wiki": "Syed_Usman_Ali_Shah",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q131240111",
+			"name": "Taciano Rakotomanga",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q11655672",
+			"name": "Takayoshi Sekiguchi",
+			"wiki": "Takayoshi_Sekiguchi",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16480665",
+			"name": "Thái Lập Thành",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3526527",
+			"name": "Théodore de Quatrebarbes",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q7794029",
+			"name": "Thomas Smith",
+			"wiki": "Thomas_Smith_(Royal_Navy_officer,_died_1762)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q96318769",
+			"name": "Tomás O'Neill",
+			"wiki": "Tomás_O'Neill",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q61732418",
+			"name": "Umaru Fintiri",
+			"wiki": "Ahmadu_Fintiri",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q61732418",
+			"name": "Umaru Fintiri",
+			"wiki": "Ahmadu_Fintiri",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q24340772",
+			"name": "Vasily Naryshkin",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q109423848",
+			"name": "Venustian",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q132672148",
+			"name": "Verasak Vichitsangsri",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q6161131",
+			"name": "Vicente García Córdoba",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q978389",
+			"name": "Vicente Riva Palacio",
+			"wiki": "Vicente_Riva_Palacio",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q23658577",
+			"name": "Vladimir Blazhenchuk",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q16697154",
+			"name": "Volodymyr Hunchyk",
+			"wiki": "Volodymyr_Hunchyk",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q139174742",
+			"name": "Wahib Farah",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3288683",
+			"name": "Weatherby Swann",
+			"wiki": "Weatherby_Swann",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q8020773",
+			"name": "William de Burgh",
+			"wiki": "William_de_Burgh",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q56317781",
+			"name": "Ximena Blázquez",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q12610184",
+			"name": "Yun Kwan",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q27952811",
+			"name": "Yunbok",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q3573827",
+			"name": "Yves Marie Desmarets de Maillebois",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q106458185",
+			"name": "Zala Ben Zala",
+			"office": "Q132050",
+			"to": "1415-08-30"
+		},
+		{
+			"wd": "Q113329594",
+			"name": "Zebul (biblical figure)",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q320139",
+			"name": "Zerubbabel",
+			"wiki": "Zerubbabel",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q12357026",
+			"name": "Zsigmond Rákóczi",
+			"office": "Q132050"
+		}
+	]
+}

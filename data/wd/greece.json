@@ -1,0 +1,163 @@
+{
+	"wd": "Q41",
+	"name": "Greece",
+	"wiki": "Greece",
+	"importance": 377,
+	"state": true,
+	"from": "1821-04-06",
+	"point": [
+		23,
+		38.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q17765809"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3409203",
+			"name": "President of Greece",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q374655",
+			"name": "Pavlos Kountouriotis",
+			"wiki": "Pavlos_Kountouriotis",
+			"office": "Q3409203",
+			"from": "1924-03-25",
+			"to": "1926-04-06"
+		},
+		{
+			"wd": "Q515693",
+			"name": "Theodoros Pangalos",
+			"wiki": "Theodoros_Pangalos",
+			"office": "Q3409203",
+			"from": "1926-07-19",
+			"to": "1926-08-22"
+		},
+		{
+			"wd": "Q374655",
+			"name": "Pavlos Kountouriotis",
+			"wiki": "Pavlos_Kountouriotis",
+			"office": "Q3409203",
+			"from": "1926-08-22",
+			"to": "1929-12-10"
+		},
+		{
+			"wd": "Q332096",
+			"name": "Alexandros Zaimis",
+			"wiki": "Alexandros_Zaimis",
+			"office": "Q3409203",
+			"from": "1929",
+			"to": "1935"
+		},
+		{
+			"wd": "Q156505",
+			"name": "Georgios Papadopoulos",
+			"wiki": "Georgios_Papadopoulos",
+			"office": "Q3409203",
+			"from": "1973-06-01",
+			"to": "1973-11-25"
+		},
+		{
+			"wd": "Q365196",
+			"name": "Phaedon Gizikis",
+			"wiki": "Phaedon_Gizikis",
+			"office": "Q3409203",
+			"from": "1973-11-25",
+			"to": "1974-12-17"
+		},
+		{
+			"wd": "Q373532",
+			"name": "Michael Stasinopoulos",
+			"wiki": "Michail_Stasinopoulos",
+			"office": "Q3409203",
+			"from": "1974-12-18",
+			"to": "1975-07-19"
+		},
+		{
+			"wd": "Q365209",
+			"name": "Konstantinos Tsatsos",
+			"wiki": "Konstantinos_Tsatsos",
+			"office": "Q3409203",
+			"from": "1975-06-20",
+			"to": "1980-05-15"
+		},
+		{
+			"wd": "Q365209",
+			"name": "Konstantinos Tsatsos",
+			"wiki": "Konstantinos_Tsatsos",
+			"office": "Q3409203",
+			"from": "1975-07-19",
+			"to": "1980-05-10"
+		},
+		{
+			"wd": "Q156806",
+			"name": "Konstantinos Karamanlis",
+			"wiki": "Konstantinos_Karamanlis",
+			"office": "Q3409203",
+			"from": "1980-05-10",
+			"to": "1985-03-10"
+		},
+		{
+			"wd": "Q344729",
+			"name": "Christos Sartzetakis",
+			"wiki": "Christos_Sartzetakis",
+			"office": "Q3409203",
+			"from": "1985-03-29",
+			"to": "1990-05-05"
+		},
+		{
+			"wd": "Q156806",
+			"name": "Konstantinos Karamanlis",
+			"wiki": "Konstantinos_Karamanlis",
+			"office": "Q3409203",
+			"from": "1990-05-05",
+			"to": "1995-03-10"
+		},
+		{
+			"wd": "Q206421",
+			"name": "Konstantinos Stephanopoulos",
+			"wiki": "Konstantinos_Stephanopoulos",
+			"office": "Q3409203",
+			"from": "1995-03-10",
+			"to": "2005-03-12"
+		},
+		{
+			"wd": "Q57303",
+			"name": "Karolos Papoulias",
+			"wiki": "Karolos_Papoulias",
+			"office": "Q3409203",
+			"from": "2005-03-21",
+			"to": "2015-03-13"
+		},
+		{
+			"wd": "Q3407316",
+			"name": "Prokopis Pavlopoulos",
+			"wiki": "Prokopis_Pavlopoulos",
+			"office": "Q3409203",
+			"from": "2015-03-13",
+			"to": "2020-03-13"
+		},
+		{
+			"wd": "Q57415743",
+			"name": "Katerina Sakellaropoulou",
+			"wiki": "Katerina_Sakellaropoulou",
+			"office": "Q3409203",
+			"from": "2020-03-13",
+			"to": "2025-03-13"
+		},
+		{
+			"wd": "Q20995518",
+			"name": "Konstantinos Tasoulas",
+			"wiki": "Konstantinos_Tasoulas",
+			"office": "Q3409203",
+			"from": "2025-03-13"
+		}
+	]
+}

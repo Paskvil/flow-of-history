@@ -1,0 +1,28 @@
+{
+	"wd": "Q152750",
+	"name": "Protectorate of Bohemia and Moravia",
+	"wiki": "Protectorate_of_Bohemia_and_Moravia",
+	"importance": 52,
+	"from": "1939-03-16",
+	"to": "1945-05-08",
+	"point": [
+		14.4667,
+		50.0833
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q4392760",
+			"name": "Q4392760",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q153421",
+			"name": "Konstantin von Neurath",
+			"wiki": "Konstantin_von_Neurath",
+			"office": "Q4392760"
+		}
+	]
+}

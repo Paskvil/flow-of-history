@@ -1,0 +1,27 @@
+{
+	"wd": "Q157013",
+	"name": "Principality of Hohenzollern-Sigmaringen",
+	"wiki": "Hohenzollern-Sigmaringen",
+	"importance": 36,
+	"from": "1576",
+	"to": "1850-03",
+	"point": [
+		9.216666666,
+		48.088055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q819762"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1154377"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q316124"
+		}
+	]
+}

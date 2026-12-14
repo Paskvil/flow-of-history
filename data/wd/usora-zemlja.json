@@ -1,0 +1,22 @@
+{
+	"wd": "Q295985",
+	"name": "Usora",
+	"wiki": "Usora_(zemlja)",
+	"importance": 10,
+	"to": "1463",
+	"point": [
+		18.483333333,
+		44.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12628176"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7557747"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1852345",
+	"name": "Trucial States",
+	"wiki": "Trucial_States",
+	"importance": 35,
+	"from": "1820-01-08",
+	"to": "1971-12-02",
+	"point": [
+		54,
+		23.783333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q878"
+		}
+	]
+}

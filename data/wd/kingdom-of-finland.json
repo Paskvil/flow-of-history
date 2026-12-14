@@ -1,0 +1,27 @@
+{
+	"wd": "Q615902",
+	"name": "Kingdom of Finland",
+	"wiki": "Kingdom_of_Finland",
+	"importance": 43,
+	"from": "1918-10-09",
+	"to": "1919-07-17",
+	"point": [
+		24.93333333,
+		60.16666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q33"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1811029"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62633"
+		}
+	]
+}

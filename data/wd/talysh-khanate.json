@@ -1,0 +1,23 @@
+{
+	"wd": "Q1546773",
+	"name": "Talysh Khanate",
+	"wiki": "Talysh_Khanate",
+	"importance": 19,
+	"from": "1747",
+	"to": "1828-02-22",
+	"point": [
+		48.851111111,
+		38.753611111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q98853318"
+		}
+	]
+}

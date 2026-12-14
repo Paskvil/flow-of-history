@@ -1,0 +1,38 @@
+{
+	"wd": "Q178913",
+	"name": "Empire of Trebizond",
+	"wiki": "Empire_of_Trebizond",
+	"importance": 68,
+	"from": "1204",
+	"to": "1461",
+	"point": [
+		39.730556,
+		41.006389
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12560"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12544"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3854038"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12544"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q782456",
+			"name": "autokrator",
+			"via": "P1906"
+		}
+	]
+}

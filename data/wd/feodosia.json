@@ -1,0 +1,18 @@
+{
+	"wd": "Q158491",
+	"name": "Feodosiia",
+	"wiki": "Feodosia",
+	"importance": 86,
+	"from": "-600~c",
+	"point": [
+		35.379166666,
+		45.048888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q134691244"
+		}
+	]
+}

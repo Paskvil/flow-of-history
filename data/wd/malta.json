@@ -1,0 +1,132 @@
+{
+	"wd": "Q233",
+	"name": "Malta",
+	"wiki": "Malta",
+	"importance": 326,
+	"state": true,
+	"from": "1964-09-21",
+	"point": [
+		14.4,
+		35.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q6744657"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7603765"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q796593",
+			"name": "President of Malta",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q356756",
+			"name": "Anthony Mamo",
+			"wiki": "Anthony_Mamo",
+			"office": "Q796593",
+			"from": "1974-12-13",
+			"to": "1976-12-27"
+		},
+		{
+			"wd": "Q250177",
+			"name": "Anton Buttigieg",
+			"wiki": "Anton_Buttigieg",
+			"office": "Q796593",
+			"from": "1976-12-27",
+			"to": "1981-12-27"
+		},
+		{
+			"wd": "Q168387",
+			"name": "Agatha Barbara",
+			"wiki": "Agatha_Barbara",
+			"office": "Q796593",
+			"from": "1982-02-15",
+			"to": "1987-02-15"
+		},
+		{
+			"wd": "Q167796",
+			"name": "Paul Xuereb",
+			"wiki": "Paul_Xuereb",
+			"office": "Q796593",
+			"from": "1987-02-16",
+			"to": "1989-04-04"
+		},
+		{
+			"wd": "Q167937",
+			"name": "Ċensu Tabone",
+			"wiki": "Ċensu_Tabone",
+			"office": "Q796593",
+			"from": "1989-04-04",
+			"to": "1994-04-04"
+		},
+		{
+			"wd": "Q167699",
+			"name": "Ugo Mifsud Bonnici",
+			"wiki": "Ugo_Mifsud_Bonnici",
+			"office": "Q796593",
+			"from": "1994-04-04",
+			"to": "1999-04-04"
+		},
+		{
+			"wd": "Q167724",
+			"name": "Guido de Marco",
+			"wiki": "Guido_de_Marco",
+			"office": "Q796593",
+			"from": "1999-04-04",
+			"to": "2004-04-04"
+		},
+		{
+			"wd": "Q152511",
+			"name": "Eddie Fenech Adami",
+			"wiki": "Eddie_Fenech_Adami",
+			"office": "Q796593",
+			"from": "2004-04-04",
+			"to": "2009-04-04"
+		},
+		{
+			"wd": "Q57502",
+			"name": "George Abela",
+			"wiki": "George_Abela",
+			"office": "Q796593",
+			"from": "2009-04-04",
+			"to": "2014-04-04"
+		},
+		{
+			"wd": "Q6762928",
+			"name": "Marie-Louise Coleiro Preca",
+			"wiki": "Marie-Louise_Coleiro_Preca",
+			"office": "Q796593",
+			"from": "2014-04-04",
+			"to": "2019-04-04"
+		},
+		{
+			"wd": "Q1508402",
+			"name": "George William Vella",
+			"wiki": "George_Vella",
+			"office": "Q796593",
+			"from": "2019-04-04",
+			"to": "2024-04-04"
+		},
+		{
+			"wd": "Q1647394",
+			"name": "Myriam Spiteri Debono",
+			"wiki": "Myriam_Spiteri_Debono",
+			"office": "Q796593",
+			"from": "2024-04-04"
+		},
+		{
+			"wd": "Q774900",
+			"name": "William of Aragon, Count of Malta",
+			"office": "Q796593"
+		}
+	]
+}

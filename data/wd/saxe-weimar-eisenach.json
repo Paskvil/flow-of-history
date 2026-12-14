@@ -1,0 +1,26 @@
+{
+	"wd": "Q155570",
+	"name": "Duchy of Saxe-Weimar-Eisenach",
+	"wiki": "Saxe-Weimar-Eisenach",
+	"importance": 38,
+	"from": "1741",
+	"to": "1918",
+	"point": [
+		11.166666666,
+		50.983333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q696651"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q122911802",
+			"name": "Prince of Saxe-Weimar-Eisenach",
+			"via": "P1001"
+		}
+	]
+}

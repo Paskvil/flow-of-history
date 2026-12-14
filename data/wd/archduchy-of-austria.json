@@ -1,0 +1,48 @@
+{
+	"wd": "Q699964",
+	"name": "Archduchy of Austria",
+	"wiki": "Archduchy_of_Austria",
+	"importance": 57,
+	"from": "1358",
+	"to": "1918",
+	"point": [
+		16.3667,
+		48.2167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q131964"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3624335"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q131964"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q110636748",
+			"name": "Archduke of Austria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q150665",
+			"name": "Charles VI, Holy Roman Emperor",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"office": "Q110636748"
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold II, Holy Roman Emperor",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"office": "Q110636748"
+		}
+	]
+}

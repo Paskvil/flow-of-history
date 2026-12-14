@@ -1,0 +1,23 @@
+{
+	"wd": "Q874567",
+	"name": "County of Hanau",
+	"wiki": "County_of_Hanau",
+	"importance": 10,
+	"from": "1429",
+	"to": "1736",
+	"point": [
+		8.916944444,
+		50.132777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1614394"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19902345"
+		}
+	]
+}

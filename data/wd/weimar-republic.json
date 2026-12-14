@@ -1,0 +1,76 @@
+{
+	"wd": "Q41304",
+	"name": "Weimar Republic",
+	"wiki": "Weimar_Republic",
+	"importance": 114,
+	"from": "1918-11-09",
+	"to": "1933-03-23",
+	"point": [
+		13.375,
+		52.52
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q216173"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7318"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q109599840"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q43287"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55633633"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q157740",
+			"name": "president of Germany",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2646",
+			"name": "Friedrich Ebert",
+			"wiki": "Friedrich_Ebert",
+			"office": "Q157740",
+			"from": "1919-02-11",
+			"to": "1925-02-28"
+		},
+		{
+			"wd": "Q2667",
+			"name": "Paul von Hindenburg",
+			"wiki": "Paul_von_Hindenburg",
+			"office": "Q157740",
+			"from": "1925-05-12",
+			"to": "1934-08-02"
+		},
+		{
+			"wd": "Q352",
+			"name": "Adolf Hitler",
+			"wiki": "Adolf_Hitler",
+			"office": "Q157740",
+			"from": "1934-08-02",
+			"to": "1945-04-30"
+		},
+		{
+			"wd": "Q76437",
+			"name": "Karl Dönitz",
+			"wiki": "Karl_Dönitz",
+			"office": "Q157740",
+			"from": "1945-04-30",
+			"to": "1945-05-23"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"wd": "Q1051600",
+	"name": "Duchy of Naples",
+	"wiki": "Duchy_of_Naples",
+	"importance": 30,
+	"to": "1137",
+	"point": [
+		14.248611111,
+		40.835833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q686312"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q188586"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q115868077",
+			"name": "Prince of Naples",
+			"via": "P1001"
+		}
+	]
+}

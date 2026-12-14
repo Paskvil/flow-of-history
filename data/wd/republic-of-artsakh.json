@@ -1,0 +1,91 @@
+{
+	"wd": "Q244165",
+	"name": "Republic of Artsakh",
+	"wiki": "Republic_of_Artsakh",
+	"importance": 133,
+	"from": "1991-09-02",
+	"to": "2023",
+	"point": [
+		46.750555555,
+		39.817222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q137168714"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2407022",
+			"name": "President of Artsakh",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1509230",
+			"name": "Georgi Petrosjan",
+			"wiki": "Georgi_Petrosian",
+			"office": "Q2407022",
+			"from": "1992-04-15",
+			"to": "1993-06-14"
+		},
+		{
+			"wd": "Q4074547",
+			"name": "Karen Baburyan",
+			"office": "Q2407022",
+			"from": "1993-06-14",
+			"to": "1994-12-29"
+		},
+		{
+			"wd": "Q613051",
+			"name": "Robert Kocharyan",
+			"wiki": "Robert_Kocharyan",
+			"office": "Q2407022",
+			"from": "1994-12-29",
+			"to": "1997-03-20"
+		},
+		{
+			"wd": "Q511888",
+			"name": "Leonard Petrosyan",
+			"wiki": "Leonard_Petrosyan",
+			"office": "Q2407022",
+			"from": "1997-03-20",
+			"to": "1997-09-08"
+		},
+		{
+			"wd": "Q541507",
+			"name": "Arkadi Ghukasyan",
+			"wiki": "Arkadi_Ghukasyan",
+			"office": "Q2407022",
+			"from": "1997-09-08",
+			"to": "2007-09-07"
+		},
+		{
+			"wd": "Q360462",
+			"name": "Bako Sahakyan",
+			"wiki": "Bako_Sahakyan",
+			"office": "Q2407022",
+			"from": "2007-09-07",
+			"to": "2020-05-20"
+		},
+		{
+			"wd": "Q440824",
+			"name": "Arayik Harutyunyan",
+			"wiki": "Arayik_Harutyunyan",
+			"office": "Q2407022",
+			"from": "2020-05-21",
+			"to": "2023-09-01"
+		},
+		{
+			"wd": "Q97925295",
+			"name": "Samvel Shahramanyan",
+			"wiki": "Samvel_Shahramanyan",
+			"office": "Q2407022",
+			"from": "2023-09-09",
+			"to": "2024-01-01"
+		}
+	]
+}

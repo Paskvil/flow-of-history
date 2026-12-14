@@ -1,0 +1,19 @@
+{
+	"wd": "Q3327860",
+	"name": "Gaelic Ireland",
+	"wiki": "Gaelic_Ireland",
+	"importance": 21,
+	"from": "500~c",
+	"to": "1603",
+	"point": [
+		-6.25,
+		53.333333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q215530"
+		}
+	]
+}

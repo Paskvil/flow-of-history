@@ -1,0 +1,18 @@
+{
+	"wd": "Q13670",
+	"name": "Syracuse",
+	"wiki": "Syracuse,_Sicily",
+	"importance": 120,
+	"from": "-732",
+	"point": [
+		15.2875,
+		37.069166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q4420718"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"wd": "Q249428",
+	"name": "Grand Duchy of Berg",
+	"wiki": "Grand_Duchy_of_Berg",
+	"importance": 29,
+	"from": "1806",
+	"to": "1813",
+	"point": [
+		6.776666666,
+		51.225555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q932656"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151095"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q641138"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q932656"
+		}
+	]
+}

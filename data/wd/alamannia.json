@@ -1,0 +1,59 @@
+{
+	"wd": "Q2208978",
+	"name": "Alamannia",
+	"wiki": "Alamannia",
+	"importance": 32,
+	"from": "300~c",
+	"to": "911~c",
+	"point": [
+		9.152652,
+		48.42333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q146246"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q693980"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q95950649"
+		},
+		{
+			"type": "follows",
+			"wd": "Q132990"
+		},
+		{
+			"type": "follows",
+			"wd": "Q153553"
+		},
+		{
+			"type": "follows",
+			"wd": "Q156789"
+		},
+		{
+			"type": "follows",
+			"wd": "Q396547"
+		},
+		{
+			"type": "follows",
+			"wd": "Q42834"
+		},
+		{
+			"type": "follows",
+			"wd": "Q682900"
+		},
+		{
+			"type": "follows",
+			"wd": "Q707801"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	]
+}

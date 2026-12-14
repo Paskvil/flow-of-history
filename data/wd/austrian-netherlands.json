@@ -1,0 +1,23 @@
+{
+	"wd": "Q700283",
+	"name": "Austrian Netherlands",
+	"wiki": "Austrian_Netherlands",
+	"importance": 46,
+	"from": "1714",
+	"to": "1797",
+	"point": [
+		4.3525,
+		50.846680555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3044803"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q622783"
+		}
+	]
+}

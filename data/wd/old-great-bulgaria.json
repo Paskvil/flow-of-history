@@ -1,0 +1,27 @@
+{
+	"wd": "Q191484",
+	"name": "Old Great Bulgaria",
+	"wiki": "Old_Great_Bulgaria",
+	"importance": 49,
+	"from": "632",
+	"to": "668",
+	"point": [
+		42,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q185488"
+		},
+		{
+			"type": "follows",
+			"wd": "Q28411"
+		},
+		{
+			"type": "follows",
+			"wd": "Q874357"
+		}
+	]
+}

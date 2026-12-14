@@ -1,0 +1,31 @@
+{
+	"wd": "Q206411",
+	"name": "Azerbaijan Democratic Republic",
+	"wiki": "Azerbaijan_Democratic_Republic",
+	"importance": 68,
+	"from": "1918-05-28",
+	"to": "1920-04-28",
+	"point": [
+		47.56,
+		40.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q140889072"
+		},
+		{
+			"type": "follows",
+			"wd": "Q330756"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q140889072"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q330756"
+		}
+	]
+}

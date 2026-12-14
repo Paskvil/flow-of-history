@@ -1,0 +1,82 @@
+{
+	"wd": "Q767089",
+	"name": "Salamis",
+	"wiki": "Salamis,_Cyprus",
+	"importance": 41,
+	"from": "-1100~c",
+	"to": "117",
+	"point": [
+		33.9,
+		35.183333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q100403855",
+			"name": "king of Salamis of Cyprus",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q308023",
+			"name": "Abdemon",
+			"wiki": "Abdemon",
+			"office": "Q100403855",
+			"to": "-410"
+		},
+		{
+			"wd": "Q463301",
+			"name": "Evagoras",
+			"wiki": "Evagoras_I",
+			"office": "Q100403855",
+			"to": "-373"
+		},
+		{
+			"wd": "Q11921366",
+			"name": "Evagoras II",
+			"wiki": "Evagoras_II",
+			"office": "Q100403855",
+			"to": "-359?"
+		},
+		{
+			"wd": "Q11921356",
+			"name": "Evelthon",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q14848041",
+			"name": "Gorgus of Cyprus",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q11938705",
+			"name": "Nicocles",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q715078",
+			"name": "Nicocles",
+			"wiki": "Nicocles_of_Salamis",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q181585",
+			"name": "Nicocreon",
+			"wiki": "Nicocreon_of_Cyprus",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q1278391",
+			"name": "Onesilus",
+			"wiki": "Onesilus",
+			"office": "Q100403855"
+		},
+		{
+			"wd": "Q889243",
+			"name": "Pnytagoras",
+			"wiki": "Pnytagoras",
+			"office": "Q100403855"
+		}
+	]
+}

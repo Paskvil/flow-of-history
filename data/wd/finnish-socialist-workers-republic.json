@@ -1,0 +1,23 @@
+{
+	"wd": "Q1811029",
+	"name": "Finnish Socialist Workers' Republic",
+	"wiki": "Finnish_Socialist_Workers'_Republic",
+	"importance": 30,
+	"from": "1918-01-27",
+	"to": "1918-05-16",
+	"point": [
+		24.9375,
+		60.170833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q33"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62633"
+		}
+	]
+}

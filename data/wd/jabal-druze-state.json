@@ -1,0 +1,23 @@
+{
+	"wd": "Q146740",
+	"name": "Jabal Druze",
+	"wiki": "Jabal_Druze_State",
+	"importance": 27,
+	"from": "1921-03-16",
+	"to": "1936-12-02",
+	"point": [
+		36.566666666,
+		32.7
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q108868568"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146562"
+		}
+	]
+}

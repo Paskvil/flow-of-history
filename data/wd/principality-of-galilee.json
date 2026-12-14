@@ -1,0 +1,54 @@
+{
+	"wd": "Q2109946",
+	"name": "Principality of Galilee",
+	"wiki": "Principality_of_Galilee",
+	"importance": 20,
+	"from": "1099",
+	"to": "1187",
+	"point": [
+		35.524722222,
+		32.789722222
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q51804323",
+			"name": "prince of Galilee and lord of Tiberias",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q51719",
+			"name": "Joscelin I, Count of Edessa",
+			"wiki": "Joscelin_I_of_Edessa",
+			"office": "Q51804323",
+			"from": "1112",
+			"to": "1119"
+		},
+		{
+			"wd": "Q1367093",
+			"name": "Eschiva of Saint-Omer",
+			"wiki": "Eschiva_of_Saint-Omer",
+			"office": "Q51804323"
+		},
+		{
+			"wd": "Q51722",
+			"name": "Hugh of Saint Omer",
+			"wiki": "Hugh_of_Fauquembergues",
+			"office": "Q51804323"
+		},
+		{
+			"wd": "Q434484",
+			"name": "Ralph of Tiberias",
+			"wiki": "Ralph_of_Saint-Omer",
+			"office": "Q51804323"
+		},
+		{
+			"wd": "Q2544921",
+			"name": "Walter of Saint Omer",
+			"wiki": "Walter_of_Saint-Omer",
+			"office": "Q51804323"
+		}
+	]
+}

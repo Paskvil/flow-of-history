@@ -1,0 +1,19 @@
+{
+	"wd": "Q650645",
+	"name": "Prince-Bishopric of Minden",
+	"wiki": "Prince-Bishopric_of_Minden",
+	"importance": 13,
+	"from": "1180",
+	"to": "1648",
+	"point": [
+		8.85361,
+		52.3156
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q876546"
+		}
+	]
+}

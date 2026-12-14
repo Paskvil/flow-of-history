@@ -1,0 +1,92 @@
+{
+	"wd": "Q154195",
+	"name": "Kingdom of Bavaria",
+	"wiki": "Kingdom_of_Bavaria",
+	"importance": 64,
+	"from": "1806-01-01",
+	"to": "1918-11-09",
+	"point": [
+		11.566666666,
+		48.133333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q980"
+		},
+		{
+			"type": "follows",
+			"wd": "Q256961"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1541693"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q48758020"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q4389210",
+			"name": "King of Bavaria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q44319",
+			"name": "Maximilian I Joseph of Bavaria",
+			"wiki": "Maximilian_I_Joseph_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1806",
+			"to": "1825"
+		},
+		{
+			"wd": "Q44361",
+			"name": "Ludwig I of Bavaria",
+			"wiki": "Ludwig_I_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1825-10-13",
+			"to": "1848-03-20"
+		},
+		{
+			"wd": "Q44530",
+			"name": "Maximilian II of Bavaria",
+			"wiki": "Maximilian_II_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1848-03-20",
+			"to": "1864-03-10"
+		},
+		{
+			"wd": "Q44039",
+			"name": "Ludwig II of Bavaria",
+			"wiki": "Ludwig_II_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1864-03-10",
+			"to": "1886-06-13"
+		},
+		{
+			"wd": "Q44825",
+			"name": "Otto, King of Bavaria",
+			"wiki": "Otto,_King_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1886-06-14",
+			"to": "1913-11-05"
+		},
+		{
+			"wd": "Q44393",
+			"name": "Ludwig III of Bavaria",
+			"wiki": "Ludwig_III_of_Bavaria",
+			"office": "Q4389210",
+			"from": "1913-11-05",
+			"to": "1918-11-13"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q282475",
+	"name": "Kingdom of Kartli-Kakheti",
+	"wiki": "Kingdom_of_Kartli-Kakheti",
+	"importance": 34,
+	"from": "1762",
+	"to": "1801",
+	"point": [
+		44.7925,
+		41.7225
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1209822"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q195972"
+		}
+	]
+}

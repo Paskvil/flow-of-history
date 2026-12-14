@@ -1,0 +1,19 @@
+{
+	"wd": "Q13590051",
+	"name": "Kingdom of the Burgundians",
+	"wiki": "Kingdom_of_the_Burgundians",
+	"importance": 27,
+	"from": "411",
+	"to": "534",
+	"point": [
+		6,
+		45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	]
+}

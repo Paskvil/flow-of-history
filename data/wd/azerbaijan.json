@@ -1,0 +1,95 @@
+{
+	"wd": "Q227",
+	"name": "Azerbaijan",
+	"wiki": "Azerbaijan",
+	"importance": 364,
+	"state": true,
+	"from": "1991",
+	"point": [
+		47.7,
+		40.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q131337"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q131337"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q205602",
+			"name": "President of Azerbaijan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q355850",
+			"name": "Ayaz Mutallibov",
+			"wiki": "Ayaz_Mutallibov",
+			"office": "Q205602",
+			"from": "1991-02-05",
+			"to": "1992-03-06"
+		},
+		{
+			"wd": "Q1189565",
+			"name": "Yaqub Mammadov",
+			"wiki": "Yagub_Mammadov_(politician)",
+			"office": "Q205602",
+			"from": "1992-03-06",
+			"to": "1992-05-14"
+		},
+		{
+			"wd": "Q355850",
+			"name": "Ayaz Mutallibov",
+			"wiki": "Ayaz_Mutallibov",
+			"office": "Q205602",
+			"from": "1992-05-14",
+			"to": "1992-05-18"
+		},
+		{
+			"wd": "Q344034",
+			"name": "Isa Gambar",
+			"wiki": "Isa_Gambar",
+			"office": "Q205602",
+			"from": "1992-05-18",
+			"to": "1992-06-17"
+		},
+		{
+			"wd": "Q319912",
+			"name": "Abulfaz Elchibey",
+			"wiki": "Abulfaz_Elchibey",
+			"office": "Q205602",
+			"from": "1992-06-16",
+			"to": "1993-09-01"
+		},
+		{
+			"wd": "Q157451",
+			"name": "Heydar Aliyev",
+			"wiki": "Heydar_Aliyev",
+			"office": "Q205602",
+			"from": "1993-06-24",
+			"to": "1993-10-03"
+		},
+		{
+			"wd": "Q157451",
+			"name": "Heydar Aliyev",
+			"wiki": "Heydar_Aliyev",
+			"office": "Q205602",
+			"from": "1993-10-03",
+			"to": "2003-12-12"
+		},
+		{
+			"wd": "Q57371",
+			"name": "Ilham Aliyev",
+			"wiki": "Ilham_Aliyev",
+			"office": "Q205602",
+			"from": "2003-10-31"
+		}
+	]
+}

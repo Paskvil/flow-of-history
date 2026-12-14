@@ -1,0 +1,103 @@
+{
+	"wd": "Q230",
+	"name": "Georgia",
+	"wiki": "Georgia_(country)",
+	"importance": 350,
+	"state": true,
+	"from": "1991-12-25",
+	"point": [
+		44,
+		42
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q130229"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q130229"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q843405",
+			"name": "President of Georgia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q218435",
+			"name": "Zviad Gamsakhurdia",
+			"wiki": "Zviad_Gamsakhurdia",
+			"office": "Q843405",
+			"from": "1991-04-14",
+			"to": "1992-01-06"
+		},
+		{
+			"wd": "Q151929",
+			"name": "Eduard Shevardnadze",
+			"wiki": "Eduard_Shevardnadze",
+			"office": "Q843405",
+			"from": "1995-11-26",
+			"to": "2003-11-23"
+		},
+		{
+			"wd": "Q229493",
+			"name": "Nino Burjanadze",
+			"wiki": "Nino_Burjanadze",
+			"office": "Q843405",
+			"from": "2003-11-23",
+			"to": "2004-01-25"
+		},
+		{
+			"wd": "Q43330",
+			"name": "Mikheil Saakashvili",
+			"wiki": "Mikheil_Saakashvili",
+			"office": "Q843405",
+			"from": "2004-01-25",
+			"to": "2007-11-25"
+		},
+		{
+			"wd": "Q229493",
+			"name": "Nino Burjanadze",
+			"wiki": "Nino_Burjanadze",
+			"office": "Q843405",
+			"from": "2007-11-25",
+			"to": "2008-01-20"
+		},
+		{
+			"wd": "Q43330",
+			"name": "Mikheil Saakashvili",
+			"wiki": "Mikheil_Saakashvili",
+			"office": "Q843405",
+			"from": "2008-01-20",
+			"to": "2013-11-17"
+		},
+		{
+			"wd": "Q13107337",
+			"name": "Giorgi Marghvilashvili",
+			"wiki": "Giorgi_Margvelashvili",
+			"office": "Q843405",
+			"from": "2013-11-17",
+			"to": "2018-12-16"
+		},
+		{
+			"wd": "Q272416",
+			"name": "Salome Zourabichvili",
+			"wiki": "Salomé_Zourabichvili",
+			"office": "Q843405",
+			"from": "2018-12-16",
+			"to": "2024-12-29"
+		},
+		{
+			"wd": "Q711893",
+			"name": "Mikheil Kavelashvili",
+			"wiki": "Mikheil_Kavelashvili",
+			"office": "Q843405",
+			"from": "2024-12-29"
+		}
+	]
+}

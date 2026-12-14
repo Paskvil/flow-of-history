@@ -1,0 +1,23 @@
+{
+	"wd": "Q1991742",
+	"name": "Kingdom of Alba",
+	"wiki": "Kingdom_of_Alba",
+	"importance": 29,
+	"from": "900~c",
+	"to": "1286",
+	"point": [
+		-3,
+		57
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q111471"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q567986"
+		}
+	]
+}

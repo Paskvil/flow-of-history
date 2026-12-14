@@ -1,0 +1,80 @@
+{
+	"wd": "Q267584",
+	"name": "Yemen Arab Republic",
+	"wiki": "Yemen_Arab_Republic",
+	"importance": 52,
+	"from": "1962-09-26",
+	"to": "1990-05-22",
+	"point": [
+		44.206666666,
+		15.354722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q805"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q580188"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q865728",
+			"name": "President of Yemen Arab Republic",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q317752",
+			"name": "Abdullah as-Sallal",
+			"wiki": "Abdullah_al-Sallal",
+			"office": "Q865728",
+			"from": "1962-09-27",
+			"to": "1967-11-05"
+		},
+		{
+			"wd": "Q317420",
+			"name": "Abd ar-Rahman al-Iryani",
+			"wiki": "Abdul_Rahman_al-Eryani",
+			"office": "Q865728",
+			"from": "1967-11-05",
+			"to": "1974-06-13"
+		},
+		{
+			"wd": "Q715482",
+			"name": "Ibrahim al-Hamdi",
+			"wiki": "Ibrahim_al-Hamdi",
+			"office": "Q865728",
+			"from": "1974-06-13",
+			"to": "1977-10-11"
+		},
+		{
+			"wd": "Q401266",
+			"name": "Ahmed Hussein al-Ghashmi",
+			"wiki": "Ahmad_al-Ghashmi",
+			"office": "Q865728",
+			"from": "1977-10-11",
+			"to": "1978-06-24"
+		},
+		{
+			"wd": "Q307252",
+			"name": "Abdul Karim Abdullah al-Arashi",
+			"wiki": "Abdul_Karim_Abdullah_al-Arashi",
+			"office": "Q865728",
+			"from": "1978-06-24",
+			"to": "1978-07-18"
+		},
+		{
+			"wd": "Q483672",
+			"name": "Ali Abdullah Saleh",
+			"wiki": "Ali_Abdullah_Saleh",
+			"office": "Q865728",
+			"from": "1978-07-18",
+			"to": "1990-05-22"
+		}
+	]
+}

@@ -1,0 +1,20 @@
+{
+	"wd": "Q12817455",
+	"name": "County of Nassau",
+	"wiki": "County_of_Nassau",
+	"importance": 16,
+	"from": "1160",
+	"to": "1806",
+	"point": [
+		7.802222222,
+		50.315833333
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q93879636",
+			"name": "Count of Nassau",
+			"via": "P1001"
+		}
+	]
+}

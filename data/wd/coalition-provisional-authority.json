@@ -1,0 +1,23 @@
+{
+	"wd": "Q965174",
+	"name": "Coalition Provisional Authority",
+	"wiki": "Coalition_Provisional_Authority",
+	"importance": 25,
+	"from": "2003",
+	"to": "2004",
+	"point": [
+		44.383333333,
+		33.333333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q187332"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q796"
+		}
+	]
+}

@@ -1,0 +1,67 @@
+{
+	"wd": "Q154667",
+	"name": "Kingdom of Georgia",
+	"wiki": "Kingdom_of_Georgia",
+	"importance": 54,
+	"from": "1008",
+	"to": "1466",
+	"point": [
+		42.705555555,
+		42.271666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1069959"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q1209822"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q195972"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2029317"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q6899546"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1337828"
+		},
+		{
+			"type": "follows",
+			"wd": "Q154816"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2622868"
+		},
+		{
+			"type": "follows",
+			"wd": "Q325493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q7216494"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q154816"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q325493"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7216494"
+		}
+	]
+}

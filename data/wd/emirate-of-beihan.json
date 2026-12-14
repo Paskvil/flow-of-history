@@ -1,0 +1,23 @@
+{
+	"wd": "Q2485209",
+	"name": "Emirate of Beihan",
+	"wiki": "Emirate_of_Beihan",
+	"importance": 13,
+	"from": "1680",
+	"to": "1967-11-30",
+	"point": [
+		45.6667,
+		13.4167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1028133",
+	"name": "Autonomous Albanian Republic of Korçë",
+	"wiki": "Autonomous_Province_of_Korçë",
+	"importance": 13,
+	"from": "1916-12-10",
+	"to": "1920-06-15",
+	"point": [
+		20.775277777,
+		40.623055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q187035"
+		}
+	]
+}

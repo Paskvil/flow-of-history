@@ -1,0 +1,19 @@
+{
+	"wd": "Q568523",
+	"name": "Nobatia",
+	"wiki": "Nobatia",
+	"importance": 30,
+	"from": "400?",
+	"to": "650?",
+	"point": [
+		31.466666666,
+		22.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q829356"
+		}
+	]
+}

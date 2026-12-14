@@ -1,0 +1,19 @@
+{
+	"wd": "Q639100",
+	"name": "Principality of Reuss-Gera",
+	"wiki": "Principality_of_Reuss-Gera",
+	"importance": 28,
+	"from": "1806",
+	"to": "1918",
+	"point": [
+		12.08242,
+		50.87818
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q541199"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q518101",
+	"name": "First Republic of Austria",
+	"wiki": "First_Austrian_Republic",
+	"importance": 46,
+	"from": "1919-10-21",
+	"to": "1934-05-01",
+	"point": [
+		16.36666667,
+		48.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q176495"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q268970"
+		}
+	]
+}

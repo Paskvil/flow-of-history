@@ -1,0 +1,23 @@
+{
+	"wd": "Q267484",
+	"name": "Taifa of Málaga",
+	"wiki": "Taifa_of_Málaga",
+	"importance": 15,
+	"from": "1026",
+	"to": "1239",
+	"point": [
+		-4.4,
+		36.73
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q5947557"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8851"
+		}
+	]
+}

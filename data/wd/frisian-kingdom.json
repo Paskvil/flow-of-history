@@ -1,0 +1,19 @@
+{
+	"wd": "Q87791",
+	"name": "Frisian Kingdom",
+	"wiki": "Frisian_Kingdom",
+	"importance": 28,
+	"from": "500",
+	"to": "734",
+	"point": [
+		5.12222,
+		52.09083
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q146246"
+		}
+	]
+}

@@ -1,0 +1,83 @@
+{
+	"wd": "Q55",
+	"name": "Netherlands",
+	"wiki": "Netherlands",
+	"importance": 375,
+	"state": true,
+	"from": "1795-01-19",
+	"point": [
+		5.55,
+		52.316666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q15864"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2045066",
+			"name": "King of the Netherlands",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2079957",
+			"name": "William I of the Netherlands",
+			"wiki": "William_I_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1815-03-16",
+			"to": "1840-10-07"
+		},
+		{
+			"wd": "Q154287",
+			"name": "William II of the Netherlands",
+			"wiki": "William_II_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1840-10-07",
+			"to": "1849-03-17"
+		},
+		{
+			"wd": "Q125649",
+			"name": "William III of the Netherlands",
+			"wiki": "William_III_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1849-03-17",
+			"to": "1890-11-23"
+		},
+		{
+			"wd": "Q150747",
+			"name": "Wilhelmina of the Netherlands",
+			"wiki": "Wilhelmina_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1890-11-23",
+			"to": "1948-09-04"
+		},
+		{
+			"wd": "Q154946",
+			"name": "Juliana of the Netherlands",
+			"wiki": "Juliana_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1948-09-04",
+			"to": "1980-04-30"
+		},
+		{
+			"wd": "Q29574",
+			"name": "Beatrix of the Netherlands",
+			"wiki": "Beatrix_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "1980-04-30",
+			"to": "2013-04-30"
+		},
+		{
+			"wd": "Q154952",
+			"name": "William Alexander of the Netherlands",
+			"wiki": "Willem-Alexander_of_the_Netherlands",
+			"office": "Q2045066",
+			"from": "2013-04-30"
+		}
+	]
+}

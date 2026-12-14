@@ -1,0 +1,19 @@
+{
+	"wd": "Q830084",
+	"name": "Principality of Brunswick-Wolfenbüttel",
+	"wiki": "Principality_of_Brunswick-Wolfenbüttel",
+	"importance": 28,
+	"from": "1269",
+	"to": "1815",
+	"point": [
+		10.536944444,
+		52.162222222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q326029"
+		}
+	]
+}

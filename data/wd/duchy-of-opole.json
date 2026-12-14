@@ -1,0 +1,30 @@
+{
+	"wd": "Q661980",
+	"name": "Duchy of Opole",
+	"wiki": "Duchy_of_Opole",
+	"importance": 19,
+	"from": "1172",
+	"to": "1532",
+	"point": [
+		17.916666666,
+		50.666666666
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q3500205",
+			"name": "Duke of Opole",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q368154",
+			"name": "Sigismund Báthory",
+			"wiki": "Sigismund_Báthory",
+			"office": "Q3500205",
+			"from": "1597",
+			"to": "1598"
+		}
+	]
+}

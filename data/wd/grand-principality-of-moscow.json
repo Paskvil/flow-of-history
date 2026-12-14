@@ -1,0 +1,196 @@
+{
+	"wd": "Q170770",
+	"name": "Grand Principality of Moscow",
+	"wiki": "Grand_Principality_of_Moscow",
+	"importance": 76,
+	"from": "1263",
+	"to": "1547",
+	"point": [
+		37.6175,
+		55.750555555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q186096"
+		},
+		{
+			"type": "follows",
+			"wd": "Q83546"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q186096"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11750528"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13403037"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q12370487",
+			"name": "Prince of Moscow",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q295186",
+			"name": "Daniel of Moscow",
+			"wiki": "Daniel_of_Moscow",
+			"office": "Q12370487",
+			"from": "1263",
+			"to": "1303-03-13"
+		},
+		{
+			"wd": "Q297295",
+			"name": "Yury of Moscow",
+			"wiki": "Yury_of_Moscow",
+			"office": "Q12370487",
+			"from": "1303-03-13",
+			"to": "1325-11-29"
+		},
+		{
+			"wd": "Q185316",
+			"name": "Ivan I of Moscow",
+			"wiki": "Ivan_I_of_Moscow",
+			"office": "Q12370487",
+			"from": "1325",
+			"to": "1340-04-08"
+		},
+		{
+			"wd": "Q297102",
+			"name": "Simeon of Moscow",
+			"wiki": "Simeon_of_Moscow",
+			"office": "Q12370487",
+			"from": "1340-04-08",
+			"to": "1353-05-05"
+		},
+		{
+			"wd": "Q210162",
+			"name": "Ivan II of Moscow",
+			"wiki": "Ivan_II_of_Moscow",
+			"office": "Q12370487",
+			"from": "1353-05-05",
+			"to": "1359-11-21"
+		},
+		{
+			"wd": "Q188995",
+			"name": "Dmitry Donskoy",
+			"wiki": "Dmitry_Donskoy",
+			"office": "Q12370487",
+			"from": "1359",
+			"to": "1389"
+		},
+		{
+			"wd": "Q272156",
+			"name": "Vasily I of Moscow",
+			"wiki": "Vasily_I_of_Moscow",
+			"office": "Q12370487",
+			"from": "1389",
+			"to": "1425"
+		},
+		{
+			"wd": "Q210359",
+			"name": "Vasily II of Moscow",
+			"wiki": "Vasily_II_of_Moscow",
+			"office": "Q12370487",
+			"from": "1425-03-08",
+			"to": "1433-05-04"
+		},
+		{
+			"wd": "Q2622520",
+			"name": "Yury of Zvenigorod",
+			"wiki": "Yury_of_Zvenigorod",
+			"office": "Q12370487",
+			"from": "1433-05-04",
+			"to": "1433-10-07"
+		},
+		{
+			"wd": "Q210359",
+			"name": "Vasily II of Moscow",
+			"wiki": "Vasily_II_of_Moscow",
+			"office": "Q12370487",
+			"from": "1433-10-07",
+			"to": "1434-04-09"
+		},
+		{
+			"wd": "Q2622520",
+			"name": "Yury of Zvenigorod",
+			"wiki": "Yury_of_Zvenigorod",
+			"office": "Q12370487",
+			"from": "1434-04-09",
+			"to": "1434-06-14"
+		},
+		{
+			"wd": "Q1282755",
+			"name": "Vasily Kosoy",
+			"wiki": "Vasily_Kosoy",
+			"office": "Q12370487",
+			"from": "1434-06-14",
+			"to": "1434-07"
+		},
+		{
+			"wd": "Q210359",
+			"name": "Vasily II of Moscow",
+			"wiki": "Vasily_II_of_Moscow",
+			"office": "Q12370487",
+			"from": "1434-07",
+			"to": "1445-07-16"
+		},
+		{
+			"wd": "Q1282778",
+			"name": "Dmitry Shemyaka",
+			"wiki": "Dmitry_Shemyaka",
+			"office": "Q12370487",
+			"from": "1445-07-16",
+			"to": "1445-11-04"
+		},
+		{
+			"wd": "Q210359",
+			"name": "Vasily II of Moscow",
+			"wiki": "Vasily_II_of_Moscow",
+			"office": "Q12370487",
+			"from": "1445-11-04",
+			"to": "1446-02-21"
+		},
+		{
+			"wd": "Q171185",
+			"name": "Ivan III of Moscow",
+			"wiki": "Ivan_III_of_Russia",
+			"office": "Q12370487",
+			"from": "1452-06-13",
+			"to": "1505-11-06"
+		},
+		{
+			"wd": "Q433484",
+			"name": "Dmitry Ivanovich",
+			"wiki": "Dmitry_Ivanovich_(grandson_of_Ivan_III)",
+			"office": "Q12370487",
+			"from": "1498",
+			"to": "1502"
+		},
+		{
+			"wd": "Q49686",
+			"name": "Vasili III of Moscow",
+			"wiki": "Vasili_III_of_Russia",
+			"office": "Q12370487",
+			"from": "1502",
+			"to": "1505"
+		},
+		{
+			"wd": "Q7731",
+			"name": "Alexei I of Russia",
+			"wiki": "Alexis_of_Russia",
+			"office": "Q12370487",
+			"from": "1645-07-14",
+			"to": "1676-01-29"
+		}
+	]
+}

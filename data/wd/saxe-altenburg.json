@@ -1,0 +1,31 @@
+{
+	"wd": "Q158151",
+	"name": "Duchy of Saxe-Altenburg",
+	"wiki": "Saxe-Altenburg",
+	"importance": 35,
+	"from": "1603",
+	"to": "1918",
+	"point": [
+		12.433333,
+		50.985
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1454726"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q675085"
+		},
+		{
+			"type": "follows",
+			"wd": "Q315667"
+		},
+		{
+			"type": "follows",
+			"wd": "Q675085"
+		}
+	]
+}

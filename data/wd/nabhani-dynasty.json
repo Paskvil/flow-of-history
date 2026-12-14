@@ -1,0 +1,20 @@
+{
+	"wd": "Q11938308",
+	"name": "Nabhani dynasty",
+	"wiki": "Nabhani_dynasty",
+	"importance": 11,
+	"from": "1154",
+	"to": "1624",
+	"point": [
+		57,
+		21
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q140701115",
+			"name": "Prince of Al-Nabhan",
+			"via": "P1001"
+		}
+	]
+}

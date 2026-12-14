@@ -1,0 +1,54 @@
+{
+	"wd": "Q2429397",
+	"name": "Ancient Carthage",
+	"wiki": "Ancient_Carthage",
+	"importance": 62,
+	"from": "-813",
+	"to": "-145",
+	"point": [
+		10.32644723,
+		36.84391668
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q181238"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q186513"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q309272"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q691321"
+		},
+		{
+			"type": "follows",
+			"wd": "Q41642"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q181238"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1500489",
+			"name": "Shophet",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2915864",
+			"name": "Bomilcar",
+			"wiki": "Bomilcar_(suffete)",
+			"office": "Q1500489"
+		}
+	]
+}

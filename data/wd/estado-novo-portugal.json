@@ -1,0 +1,23 @@
+{
+	"wd": "Q824489",
+	"name": "Estado Novo",
+	"wiki": "Estado_Novo_(Portugal)",
+	"importance": 38,
+	"from": "1933-03-19",
+	"to": "1974-04-25",
+	"point": [
+		-9.155277777,
+		38.712777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1259200"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2729197"
+		}
+	]
+}

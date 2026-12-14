@@ -1,0 +1,176 @@
+{
+	"wd": "Q2261321",
+	"name": "Beylik of Adana",
+	"wiki": "Ramadanid_Emirate",
+	"importance": 17,
+	"from": "1352",
+	"to": "1608",
+	"point": [
+		35.321333333,
+		37
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3736239"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q975405"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q52336169",
+			"name": "Bey of Adana",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q6078364",
+			"name": "Ramazan Bey",
+			"office": "Q52336169",
+			"from": "1352",
+			"to": "1378"
+		},
+		{
+			"wd": "Q52336773",
+			"name": "İbrâhim Bey",
+			"office": "Q52336169",
+			"from": "1378",
+			"to": "1383"
+		},
+		{
+			"wd": "Q52336899",
+			"name": "Şihâbeddîn Ahmed Bey",
+			"wiki": "Ahmed_of_Ramadan",
+			"office": "Q52336169",
+			"from": "1383",
+			"to": "1416"
+		},
+		{
+			"wd": "Q52337377",
+			"name": "İbrâhim II Bey",
+			"wiki": "Ibrahim_II_of_Ramadan",
+			"office": "Q52336169",
+			"from": "1416",
+			"to": "1418"
+		},
+		{
+			"wd": "Q52337478",
+			"name": "İzzeddîn Hamza Bey",
+			"office": "Q52336169",
+			"from": "1418",
+			"to": "1426"
+		},
+		{
+			"wd": "Q52337765",
+			"name": "Adanalı Mehmet Bey",
+			"office": "Q52336169",
+			"from": "1426",
+			"to": "1435"
+		},
+		{
+			"wd": "Q52338313",
+			"name": "Eylûk Bey",
+			"office": "Q52336169",
+			"from": "1435",
+			"to": "1439"
+		},
+		{
+			"wd": "Q52338616",
+			"name": "Dündar Bey",
+			"office": "Q52336169",
+			"from": "1439",
+			"to": "1470"
+		},
+		{
+			"wd": "Q52338970",
+			"name": "Ömer Bey",
+			"office": "Q52336169",
+			"from": "1470",
+			"to": "1485"
+		},
+		{
+			"wd": "Q27970551",
+			"name": "Gıyâseddîn Halil Bey",
+			"wiki": "Gıyâseddîn_Halil_Bey",
+			"office": "Q52336169",
+			"from": "1485",
+			"to": "1510"
+		},
+		{
+			"wd": "Q52339891",
+			"name": "Mahmûd Bey of Adana",
+			"office": "Q52336169",
+			"from": "1510",
+			"to": "1514"
+		},
+		{
+			"wd": "Q52342677",
+			"name": "Selim Bey",
+			"office": "Q52336169",
+			"from": "1514",
+			"to": "1516"
+		},
+		{
+			"wd": "Q52339891",
+			"name": "Mahmûd Bey of Adana",
+			"office": "Q52336169",
+			"from": "1516",
+			"to": "1517"
+		},
+		{
+			"wd": "Q52343101",
+			"name": "Kubad Paşa",
+			"office": "Q52336169",
+			"from": "1517",
+			"to": "1520"
+		},
+		{
+			"wd": "Q838407",
+			"name": "Piri Mehmed Paşa",
+			"wiki": "Piri_Mehmed_Pasha",
+			"office": "Q52336169",
+			"from": "1520",
+			"to": "1568"
+		},
+		{
+			"wd": "Q108881268",
+			"name": "Ramazanoğlu Piri Mehmet Paşa",
+			"office": "Q52336169",
+			"from": "1520",
+			"to": "1567"
+		},
+		{
+			"wd": "Q52343850",
+			"name": "Derviş Bey",
+			"office": "Q52336169",
+			"from": "1568",
+			"to": "1569"
+		},
+		{
+			"wd": "Q52343994",
+			"name": "İbrahim III Bey",
+			"office": "Q52336169",
+			"from": "1569",
+			"to": "1589"
+		},
+		{
+			"wd": "Q52344089",
+			"name": "Mehmed II Bey",
+			"office": "Q52336169",
+			"from": "1589",
+			"to": "1594"
+		},
+		{
+			"wd": "Q52344284",
+			"name": "Pir Mansur Bey",
+			"office": "Q52336169",
+			"from": "1594",
+			"to": "1608"
+		}
+	]
+}

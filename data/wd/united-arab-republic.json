@@ -1,0 +1,39 @@
+{
+	"wd": "Q170468",
+	"name": "United Arab Republic",
+	"wiki": "United_Arab_Republic",
+	"importance": 81,
+	"from": "1958",
+	"to": "1971",
+	"point": [
+		31.216666666,
+		30.033333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q146885"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q79"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q79"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q858"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146885"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3087763"
+		}
+	]
+}

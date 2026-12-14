@@ -1,0 +1,18 @@
+{
+	"wd": "Q638064",
+	"name": "Shirvan",
+	"wiki": "Shirvan",
+	"importance": 40,
+	"from": "400~c",
+	"point": [
+		48.920278,
+		39.931944
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11929656"
+		}
+	]
+}

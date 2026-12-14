@@ -1,0 +1,23 @@
+{
+	"wd": "Q838261",
+	"name": "Federal Republic of Yugoslavia",
+	"wiki": "Federal_Republic_of_Yugoslavia",
+	"importance": 46,
+	"from": "1992-04-27",
+	"to": "2003-02-04",
+	"point": [
+		20.4667,
+		44.8167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q37024"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83286"
+		}
+	]
+}

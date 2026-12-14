@@ -1,0 +1,40 @@
+{
+	"wd": "Q1131500",
+	"name": "Free State of Icaria",
+	"wiki": "Free_State_of_Ikaria",
+	"importance": 15,
+	"from": "1912-07-18",
+	"to": "1912-11-17",
+	"point": [
+		26.16666667,
+		37.58333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q209065"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12560"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q60727603",
+			"name": "Q60727603",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1671920",
+			"name": "Ioannis Malahias",
+			"wiki": "Ioannis_Malachias",
+			"office": "Q60727603",
+			"from": "1912-07-18",
+			"to": "1912-11-17"
+		}
+	]
+}

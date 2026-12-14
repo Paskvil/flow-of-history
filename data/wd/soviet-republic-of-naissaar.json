@@ -1,0 +1,19 @@
+{
+	"wd": "Q665833",
+	"name": "Soviet Republic of Naissaar",
+	"wiki": "Soviet_Republic_of_Naissaar",
+	"importance": 16,
+	"from": "1917-12-17",
+	"to": "1918-02-26",
+	"point": [
+		24.516666666,
+		59.566666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q570767"
+		}
+	]
+}

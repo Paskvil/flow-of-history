@@ -1,0 +1,19 @@
+{
+	"wd": "Q1398212",
+	"name": "Valais Republic",
+	"wiki": "Valais_Republic",
+	"importance": 17,
+	"from": "1802",
+	"to": "1810",
+	"point": [
+		7.36606,
+		46.23045
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q685048"
+		}
+	]
+}

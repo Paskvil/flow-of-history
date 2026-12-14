@@ -1,0 +1,26 @@
+{
+	"wd": "Q2415003",
+	"name": "Kingdom of Serbia",
+	"wiki": "Kingdom_of_Serbia_(1217–1346)",
+	"importance": 34,
+	"from": "1217",
+	"to": "1346",
+	"point": [
+		20.415669,
+		43.128342
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1311990"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

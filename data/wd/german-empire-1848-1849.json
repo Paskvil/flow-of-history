@@ -1,0 +1,40 @@
+{
+	"wd": "Q18285930",
+	"name": "German Empire of 1848/1849",
+	"wiki": "German_Empire_(1848–1849)",
+	"importance": 19,
+	"from": "1848-06-28",
+	"to": "1849",
+	"point": [
+		8.682222222,
+		50.110555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q151624"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q18289063",
+			"name": "Imperial Regent of Germany 1848/1849",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q93427",
+			"name": "Archduke John of Austria",
+			"wiki": "Archduke_John_of_Austria",
+			"office": "Q18289063",
+			"from": "1848-06-29",
+			"to": "1849-12-20"
+		}
+	]
+}

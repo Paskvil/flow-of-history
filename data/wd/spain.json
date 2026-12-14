@@ -1,0 +1,171 @@
+{
+	"wd": "Q29",
+	"name": "Spain",
+	"wiki": "Spain",
+	"importance": 396,
+	"state": true,
+	"from": "1516-03-24",
+	"point": [
+		-3.5,
+		40.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q199442"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q204920"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q497777"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q766543"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q80702"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3847454",
+			"name": "Monarch of Spain",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q170467",
+			"name": "Philip V of Spain",
+			"wiki": "Philip_V_of_Spain",
+			"office": "Q3847454",
+			"from": "1714-09-07",
+			"to": "1724-01-15"
+		},
+		{
+			"wd": "Q212457",
+			"name": "Louis I of Spain",
+			"wiki": "Louis_I_of_Spain",
+			"office": "Q3847454",
+			"from": "1724-01-15",
+			"to": "1724-08-31"
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip V of Spain",
+			"wiki": "Philip_V_of_Spain",
+			"office": "Q3847454",
+			"from": "1724-09-06",
+			"to": "1746-07-09"
+		},
+		{
+			"wd": "Q193157",
+			"name": "Ferdinand VI of Spain",
+			"wiki": "Ferdinand_VI",
+			"office": "Q3847454",
+			"from": "1746-07-09",
+			"to": "1759-08-10"
+		},
+		{
+			"wd": "Q36234",
+			"name": "Charles III of Spain",
+			"wiki": "Charles_III_of_Spain",
+			"office": "Q3847454",
+			"from": "1759-08-10",
+			"to": "1788-12-14"
+		},
+		{
+			"wd": "Q183226",
+			"name": "Charles IV of Spain",
+			"wiki": "Charles_IV_of_Spain",
+			"office": "Q3847454",
+			"from": "1788-12-14",
+			"to": "1808-03-19"
+		},
+		{
+			"wd": "Q186256",
+			"name": "Ferdinand VII of Spain",
+			"wiki": "Ferdinand_VII",
+			"office": "Q3847454",
+			"from": "1808-03-19",
+			"to": "1808-05-04"
+		},
+		{
+			"wd": "Q183226",
+			"name": "Charles IV of Spain",
+			"wiki": "Charles_IV_of_Spain",
+			"office": "Q3847454",
+			"from": "1808-05-05",
+			"to": "1808-05-06"
+		},
+		{
+			"wd": "Q7726",
+			"name": "Joseph Bonaparte",
+			"wiki": "Joseph_Bonaparte",
+			"office": "Q3847454",
+			"from": "1808-06-06",
+			"to": "1813-12-11"
+		},
+		{
+			"wd": "Q186256",
+			"name": "Ferdinand VII of Spain",
+			"wiki": "Ferdinand_VII",
+			"office": "Q3847454",
+			"from": "1814-05-04",
+			"to": "1833-09-29"
+		},
+		{
+			"wd": "Q183085",
+			"name": "Isabella II of Spain",
+			"wiki": "Isabella_II",
+			"office": "Q3847454",
+			"from": "1833",
+			"to": "1868-09-30"
+		},
+		{
+			"wd": "Q32432",
+			"name": "Amadeo I of Spain",
+			"wiki": "Amadeo_I_of_Spain",
+			"office": "Q3847454",
+			"from": "1870-11-16",
+			"to": "1873-02-11"
+		},
+		{
+			"wd": "Q32347",
+			"name": "Alfonso XII of Spain",
+			"wiki": "Alfonso_XII",
+			"office": "Q3847454",
+			"from": "1874-12-29",
+			"to": "1885-11-25"
+		},
+		{
+			"wd": "Q18363",
+			"name": "Alfonso XIII",
+			"wiki": "Alfonso_XIII",
+			"office": "Q3847454",
+			"from": "1886-05-17",
+			"to": "1931-04-14"
+		},
+		{
+			"wd": "Q19943",
+			"name": "Juan Carlos I of Spain",
+			"wiki": "Juan_Carlos_I",
+			"office": "Q3847454",
+			"from": "1975-11-22",
+			"to": "2014-06-17"
+		},
+		{
+			"wd": "Q191045",
+			"name": "Felipe VI of Spain",
+			"wiki": "Felipe_VI",
+			"office": "Q3847454",
+			"from": "2014-06-19"
+		}
+	]
+}

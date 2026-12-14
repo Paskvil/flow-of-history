@@ -1,0 +1,19 @@
+{
+	"wd": "Q3393334",
+	"name": "Signoria of Florence",
+	"wiki": "Signoria_of_Florence",
+	"importance": 11,
+	"from": "1300~c",
+	"to": "1494",
+	"point": [
+		11.254166666,
+		43.771388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q148540"
+		}
+	]
+}

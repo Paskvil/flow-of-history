@@ -1,0 +1,23 @@
+{
+	"wd": "Q2089487",
+	"name": "Kingdom of Meath",
+	"wiki": "Kingdom_of_Meath",
+	"importance": 20,
+	"from": "100~c",
+	"to": "1172-03",
+	"point": [
+		-6.611944444,
+		53.5775
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16257815"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q95566614"
+		}
+	]
+}

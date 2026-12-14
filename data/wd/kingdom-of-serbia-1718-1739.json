@@ -1,0 +1,20 @@
+{
+	"wd": "Q2603851",
+	"name": "Kingdom of Serbia",
+	"wiki": "Kingdom_of_Serbia_(1718–1739)",
+	"importance": 26,
+	"from": "1718-07-21",
+	"to": "1739-09-18",
+	"point": [
+		20.456944444,
+		44.817777777
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

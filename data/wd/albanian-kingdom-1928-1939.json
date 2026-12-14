@@ -1,0 +1,23 @@
+{
+	"wd": "Q1048340",
+	"name": "Albanian Kingdom",
+	"wiki": "Albanian_Kingdom_(1928–1939)",
+	"importance": 30,
+	"from": "1928-09-01",
+	"to": "1939-04-09",
+	"point": [
+		20,
+		41
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1448131"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1923781"
+		}
+	]
+}

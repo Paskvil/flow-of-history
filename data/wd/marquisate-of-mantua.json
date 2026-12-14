@@ -1,0 +1,19 @@
+{
+	"wd": "Q3845763",
+	"name": "Margravate of Mantua",
+	"wiki": "Marquisate_of_Mantua",
+	"importance": 10,
+	"from": "1433-10-01",
+	"to": "1530-04-04",
+	"point": [
+		10.791111111,
+		45.156388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q766501"
+		}
+	]
+}

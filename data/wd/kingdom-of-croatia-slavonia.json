@@ -1,0 +1,27 @@
+{
+	"wd": "Q533558",
+	"name": "Kingdom of Croatia-Slavonia",
+	"wiki": "Kingdom_of_Croatia-Slavonia",
+	"importance": 39,
+	"from": "1868",
+	"to": "1918",
+	"point": [
+		15.96666667,
+		45.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q718374"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q623573"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q623589"
+		}
+	]
+}

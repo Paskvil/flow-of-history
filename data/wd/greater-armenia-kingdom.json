@@ -1,0 +1,23 @@
+{
+	"wd": "Q208404",
+	"name": "Kingdom of Armenia",
+	"wiki": "Greater_Armenia_(kingdom)",
+	"importance": 60,
+	"from": "-552",
+	"to": "428",
+	"point": [
+		43.416666666,
+		38.501944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2571688"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18083901"
+		}
+	]
+}

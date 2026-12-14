@@ -1,0 +1,20 @@
+{
+	"wd": "Q671362",
+	"name": "Principality of Turov and Pinsk",
+	"wiki": "Principality_of_Turov",
+	"importance": 24,
+	"from": "988",
+	"to": "1340",
+	"point": [
+		26.75,
+		52.1667
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q130532185",
+			"name": "Duke of Turov",
+			"via": "P1001"
+		}
+	]
+}

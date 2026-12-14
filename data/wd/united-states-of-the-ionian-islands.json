@@ -1,0 +1,23 @@
+{
+	"wd": "Q1063498",
+	"name": "United States of the Ionian Islands",
+	"wiki": "United_States_of_the_Ionian_Islands",
+	"importance": 37,
+	"from": "1815-11-09",
+	"to": "1864-05-28",
+	"point": [
+		19.917,
+		39.617
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q209065"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1077630"
+		}
+	]
+}

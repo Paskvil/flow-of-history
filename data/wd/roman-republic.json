@@ -1,0 +1,55 @@
+{
+	"wd": "Q17167",
+	"name": "Roman Republic",
+	"wiki": "Roman_Republic",
+	"importance": 125,
+	"from": "-508",
+	"to": "-26-01-14",
+	"point": [
+		12.5,
+		41.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q206414"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2277"
+		},
+		{
+			"type": "follows",
+			"wd": "Q119137625"
+		},
+		{
+			"type": "follows",
+			"wd": "Q16931679"
+		},
+		{
+			"type": "follows",
+			"wd": "Q201038"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q206414"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2277"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q119137625"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16931679"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q201038"
+		}
+	]
+}

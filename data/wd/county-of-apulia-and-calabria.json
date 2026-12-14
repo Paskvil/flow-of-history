@@ -1,0 +1,20 @@
+{
+	"wd": "Q3715874",
+	"name": "Duchy of Apulia and Calabria",
+	"wiki": "County_of_Apulia_and_Calabria",
+	"importance": 25,
+	"from": "1059",
+	"to": "1130",
+	"point": [
+		15.655833333,
+		40.996388888
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q100982861",
+			"name": "Duke of Apulia and Calabria",
+			"via": "P1001"
+		}
+	]
+}

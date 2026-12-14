@@ -1,0 +1,19 @@
+{
+	"wd": "Q2616953",
+	"name": "Quisling regime",
+	"wiki": "Quisling_regime",
+	"importance": 25,
+	"from": "1942-02-01",
+	"to": "1945-05-09",
+	"point": [
+		10.738888888,
+		59.913333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q10976959"
+		}
+	]
+}

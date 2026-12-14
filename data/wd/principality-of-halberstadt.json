@@ -1,0 +1,23 @@
+{
+	"wd": "Q2135462",
+	"name": "Principality of Halberstadt",
+	"wiki": "Principality_of_Halberstadt",
+	"importance": 11,
+	"from": "1648",
+	"to": "1817",
+	"point": [
+		11.033333333,
+		51.883333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q340210"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q645981"
+		}
+	]
+}

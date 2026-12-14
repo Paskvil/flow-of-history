@@ -1,0 +1,19 @@
+{
+	"wd": "Q1077630",
+	"name": "Septinsular Republic",
+	"wiki": "Septinsular_Republic",
+	"importance": 34,
+	"from": "1800-03-21",
+	"to": "1807",
+	"point": [
+		20.5,
+		38.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q65040778"
+		}
+	]
+}

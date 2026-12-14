@@ -1,0 +1,23 @@
+{
+	"wd": "Q16835712",
+	"name": "Duchy of Estonia",
+	"wiki": "Duchy_of_Estonia_(1561–1721)",
+	"importance": 35,
+	"from": "1561",
+	"to": "1721-09-10",
+	"point": [
+		24.75,
+		59.4333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q620851"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2458532"
+		}
+	]
+}

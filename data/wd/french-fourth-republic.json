@@ -1,0 +1,23 @@
+{
+	"wd": "Q69829",
+	"name": "French Fourth Republic",
+	"wiki": "French_Fourth_Republic",
+	"importance": 62,
+	"from": "1946",
+	"to": "1958-10-04",
+	"point": [
+		2.333055555,
+		48.866666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q200686"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783684"
+		}
+	]
+}

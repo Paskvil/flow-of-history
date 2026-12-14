@@ -1,0 +1,23 @@
+{
+	"wd": "Q3326429",
+	"name": "mutasarrifate of Mount Lebanon",
+	"wiki": "Mount_Lebanon_Mutasarrifate",
+	"importance": 17,
+	"from": "1861",
+	"to": "1918",
+	"point": [
+		35.766666666,
+		33.833333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7075820"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7245108"
+		}
+	]
+}

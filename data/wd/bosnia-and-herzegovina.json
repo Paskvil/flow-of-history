@@ -1,0 +1,26 @@
+{
+	"wd": "Q225",
+	"name": "Bosnia and Herzegovina",
+	"wiki": "Bosnia_and_Herzegovina",
+	"importance": 342,
+	"state": true,
+	"from": "1992-03-06",
+	"point": [
+		18,
+		44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q83286"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q844944",
+			"name": "Presidency of Bosnia and Herzegovina",
+			"via": "P1906"
+		}
+	]
+}

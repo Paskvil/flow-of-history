@@ -1,0 +1,19 @@
+{
+	"wd": "Q877875",
+	"name": "Palmyrene Empire",
+	"wiki": "Palmyrene_Empire",
+	"importance": 46,
+	"from": "270",
+	"to": "273",
+	"point": [
+		38.2675,
+		34.555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q136702067"
+		}
+	]
+}

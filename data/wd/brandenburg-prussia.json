@@ -1,0 +1,23 @@
+{
+	"wd": "Q157367",
+	"name": "Brandenburg-Prussia",
+	"wiki": "Brandenburg–Prussia",
+	"importance": 42,
+	"from": "1618",
+	"to": "1701",
+	"point": [
+		13.4,
+		52.516666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q27306"
+		}
+	]
+}

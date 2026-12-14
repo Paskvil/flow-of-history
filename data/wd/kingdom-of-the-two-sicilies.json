@@ -1,0 +1,52 @@
+{
+	"wd": "Q180393",
+	"name": "Kingdom of the Two Sicilies",
+	"wiki": "Kingdom_of_the_Two_Sicilies",
+	"importance": 76,
+	"from": "1738",
+	"to": "1861-02-21",
+	"point": [
+		14.25,
+		40.83333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "follows",
+			"wd": "Q48779892"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q172579"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58006517",
+			"name": "Monarch of the Kingdom of the Two Sicilies",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q150953",
+			"name": "Henry VI",
+			"wiki": "Henry_VI,_Holy_Roman_Emperor",
+			"office": "Q58006517",
+			"from": "1195-01-01",
+			"to": "1197-10-05"
+		},
+		{
+			"wd": "Q332717",
+			"name": "Ferdinand II of the Two Sicilies",
+			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
+			"office": "Q58006517",
+			"from": "1830",
+			"to": "1859"
+		}
+	]
+}

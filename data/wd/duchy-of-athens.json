@@ -1,0 +1,188 @@
+{
+	"wd": "Q334714",
+	"name": "Duchy of Athens",
+	"wiki": "Duchy_of_Athens",
+	"importance": 45,
+	"from": "1205",
+	"to": "1458",
+	"point": [
+		23.717067,
+		38.003852
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12560"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q51071208",
+			"name": "duke of Athens",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q717710",
+			"name": "Otto de la Roche",
+			"wiki": "Othon_de_la_Roche",
+			"office": "Q51071208",
+			"from": "1205",
+			"to": "1225"
+		},
+		{
+			"wd": "Q925205",
+			"name": "Guy I de la Roche",
+			"wiki": "Guy_I_de_la_Roche",
+			"office": "Q51071208",
+			"from": "1225",
+			"to": "1263"
+		},
+		{
+			"wd": "Q1366731",
+			"name": "John I de la Roche",
+			"wiki": "John_I_de_la_Roche",
+			"office": "Q51071208",
+			"from": "1263",
+			"to": "1280"
+		},
+		{
+			"wd": "Q264233",
+			"name": "William I de la Roche",
+			"wiki": "William_I_de_la_Roche",
+			"office": "Q51071208",
+			"from": "1280",
+			"to": "1287"
+		},
+		{
+			"wd": "Q717726",
+			"name": "Guy II de la Roche",
+			"wiki": "Guy_II_de_la_Roche",
+			"office": "Q51071208",
+			"from": "1287",
+			"to": "1308-10-13"
+		},
+		{
+			"wd": "Q721440",
+			"name": "Walter V, Count of Brienne",
+			"wiki": "Walter_V_of_Brienne",
+			"office": "Q51071208",
+			"from": "1308",
+			"to": "1311"
+		},
+		{
+			"wd": "Q1366648",
+			"name": "Roger Deslaur",
+			"wiki": "Roger_Deslaur",
+			"office": "Q51071208",
+			"from": "1311-03",
+			"to": "1312"
+		},
+		{
+			"wd": "Q1388172",
+			"name": "Manfred of Athens",
+			"wiki": "Manfred_of_Athens",
+			"office": "Q51071208",
+			"from": "1312",
+			"to": "1317"
+		},
+		{
+			"wd": "Q1060357",
+			"name": "William II of Athens",
+			"wiki": "William_II_of_Athens",
+			"office": "Q51071208",
+			"from": "1317",
+			"to": "1338"
+		},
+		{
+			"wd": "Q557092",
+			"name": "John, marquess of Randazzo",
+			"wiki": "John_of_Randazzo",
+			"office": "Q51071208",
+			"from": "1338",
+			"to": "1348"
+		},
+		{
+			"wd": "Q683029",
+			"name": "Frederick I, Duke of Athens and Neopatria",
+			"wiki": "Frederick_of_Randazzo",
+			"office": "Q51071208",
+			"from": "1348",
+			"to": "1355"
+		},
+		{
+			"wd": "Q468672",
+			"name": "Frederick III the Simple",
+			"wiki": "Frederick_the_Simple",
+			"office": "Q51071208",
+			"from": "1355",
+			"to": "1377"
+		},
+		{
+			"wd": "Q286612",
+			"name": "Maria, Queen of Sicily",
+			"wiki": "Maria,_Queen_of_Sicily",
+			"office": "Q51071208",
+			"from": "1377",
+			"to": "1381"
+		},
+		{
+			"wd": "Q336823",
+			"name": "Peter IV of Aragon",
+			"wiki": "Peter_IV_of_Aragon",
+			"office": "Q51071208",
+			"from": "1381",
+			"to": "1387-01-13"
+		},
+		{
+			"wd": "Q677674",
+			"name": "Nerio I Acciaioli",
+			"wiki": "Nerio_I_Acciaioli",
+			"office": "Q51071208",
+			"from": "1388",
+			"to": "1394-10-03"
+		},
+		{
+			"wd": "Q602484",
+			"name": "Antonio I Acciaioli",
+			"wiki": "Antonio_I_Acciaioli",
+			"office": "Q51071208",
+			"from": "1394",
+			"to": "1395"
+		},
+		{
+			"wd": "Q602484",
+			"name": "Antonio I Acciaioli",
+			"wiki": "Antonio_I_Acciaioli",
+			"office": "Q51071208",
+			"from": "1403",
+			"to": "1435"
+		},
+		{
+			"wd": "Q608409",
+			"name": "Nerio II Acciaioli",
+			"wiki": "Nerio_II_Acciaioli",
+			"office": "Q51071208",
+			"from": "1435",
+			"to": "1439"
+		},
+		{
+			"wd": "Q608409",
+			"name": "Nerio II Acciaioli",
+			"wiki": "Nerio_II_Acciaioli",
+			"office": "Q51071208",
+			"from": "1441",
+			"to": "1451"
+		},
+		{
+			"wd": "Q1405777",
+			"name": "Francesco II Acciaioli",
+			"wiki": "Francesco_II_Acciaioli",
+			"office": "Q51071208",
+			"from": "1455",
+			"to": "1458"
+		}
+	]
+}

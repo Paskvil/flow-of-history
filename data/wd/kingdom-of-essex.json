@@ -1,0 +1,147 @@
+{
+	"wd": "Q110888",
+	"name": "Kingdom of Essex",
+	"wiki": "Kingdom_of_Essex",
+	"importance": 46,
+	"from": "527~c",
+	"to": "825",
+	"point": [
+		0,
+		51.5
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q27213339",
+			"name": "King of Essex",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q272140",
+			"name": "Æscwine of Essex",
+			"wiki": "Æscwine_of_Essex",
+			"office": "Q27213339",
+			"from": "527",
+			"to": "587"
+		},
+		{
+			"wd": "Q154934",
+			"name": "Ecgberht",
+			"wiki": "Ecgberht,_King_of_Wessex",
+			"office": "Q27213339",
+			"from": "825",
+			"to": "839"
+		},
+		{
+			"wd": "Q888531",
+			"name": "Offa of Essex",
+			"wiki": "Offa_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888546",
+			"name": "Sæbbi of Essex",
+			"wiki": "Sæbbi_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q558536",
+			"name": "Sæberht of Essex",
+			"wiki": "Sæberht_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888840",
+			"name": "Saelred of Essex",
+			"wiki": "Saelred_of_Essex",
+			"office": "Q27213339",
+			"to": "746"
+		},
+		{
+			"wd": "Q888995",
+			"name": "Sæward of Essex",
+			"wiki": "Sæward_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q886977",
+			"name": "Sexred",
+			"wiki": "Sexræd_and_Sæward_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q880230",
+			"name": "Sigeberht the Good",
+			"wiki": "Sigeberht_the_Good",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q878990",
+			"name": "Sigeberht the Little",
+			"wiki": "Sigeberht_the_Little",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888813",
+			"name": "Sigeheard of Essex",
+			"wiki": "Sigeheard_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888863",
+			"name": "Sigered of Essex",
+			"wiki": "Sigered_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q1729271",
+			"name": "Sigeric II",
+			"wiki": "Sigeric_II_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q886990",
+			"name": "Sigeric of Essex",
+			"wiki": "Sigeric_I_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q685195",
+			"name": "Sighere of Essex",
+			"wiki": "Sighere_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q495530",
+			"name": "Sledd of Essex",
+			"wiki": "Sledd_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q887660",
+			"name": "Swæfberht of Essex",
+			"wiki": "Swæfberht_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888573",
+			"name": "Swæfred of Essex",
+			"wiki": "Swæfred_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q888565",
+			"name": "Swithhelm of Essex",
+			"wiki": "Swithhelm_of_Essex",
+			"office": "Q27213339"
+		},
+		{
+			"wd": "Q744179",
+			"name": "Swithred of Essex",
+			"wiki": "Swithred_of_Essex",
+			"office": "Q27213339"
+		}
+	]
+}

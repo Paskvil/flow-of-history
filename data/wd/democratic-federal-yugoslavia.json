@@ -1,0 +1,43 @@
+{
+	"wd": "Q1277557",
+	"name": "Democratic Federal Yugoslavia",
+	"wiki": "Democratic_Federal_Yugoslavia",
+	"importance": 30,
+	"from": "1943-11-29",
+	"to": "1945-11-29",
+	"point": [
+		20.456944444,
+		44.817777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1290149"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q83286"
+		},
+		{
+			"type": "follows",
+			"wd": "Q191077"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q153128"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q83286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q153128"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q191077"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q964024",
+	"name": "Moldavian Democratic Republic",
+	"wiki": "Moldavian_Democratic_Republic",
+	"importance": 33,
+	"from": "1917-12-15",
+	"to": "1918-04-09",
+	"point": [
+		28.8172,
+		47.0222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1190582"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1190582"
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"wd": "Q1250763",
+	"name": "Muslim Sicily",
+	"wiki": "Muslim_Sicily",
+	"importance": 50,
+	"from": "831",
+	"to": "1072",
+	"point": [
+		14.1928,
+		37.6425
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1917014"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1895939"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q115868037",
+			"name": "Prince of Sicily",
+			"via": "P1001"
+		}
+	]
+}

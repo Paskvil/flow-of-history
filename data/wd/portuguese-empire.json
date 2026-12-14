@@ -1,0 +1,19 @@
+{
+	"wd": "Q200464",
+	"name": "Portuguese Empire",
+	"wiki": "Portuguese_Empire",
+	"importance": 92,
+	"from": "1415-08-30",
+	"to": "1999-12-20",
+	"point": [
+		-9.13333333,
+		38.71666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q45"
+		}
+	]
+}

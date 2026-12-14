@@ -1,0 +1,190 @@
+{
+	"wd": "Q3708094",
+	"name": "Seljuk Empire",
+	"wiki": "Seljuk_Empire",
+	"importance": 81,
+	"from": "1037",
+	"to": "1194-03-26",
+	"point": [
+		58.8,
+		36.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q975405"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1099731"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q975405"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1099731"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28477721",
+			"name": "Sultan of the Seljuq Empire",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q144565",
+			"name": "Tughril I",
+			"wiki": "Tughril_I",
+			"office": "Q28477721",
+			"from": "1037",
+			"to": "1063-09-10"
+		},
+		{
+			"wd": "Q200193",
+			"name": "Alp Arslan",
+			"wiki": "Alp_Arslan",
+			"office": "Q28477721",
+			"from": "1063-09-10",
+			"to": "1072-12-21"
+		},
+		{
+			"wd": "Q311482",
+			"name": "Malik-Shah I",
+			"wiki": "Malik-Shah_I",
+			"office": "Q28477721",
+			"from": "1072-12-21",
+			"to": "1092-11-25"
+		},
+		{
+			"wd": "Q1252100",
+			"name": "Mahmud I of Great Seljuk",
+			"wiki": "Mahmud_I_(Seljuk_sultan)",
+			"office": "Q28477721",
+			"from": "1092-11-25",
+			"to": "1094"
+		},
+		{
+			"wd": "Q387011",
+			"name": "Barkiyaruq",
+			"wiki": "Berkyaruq",
+			"office": "Q28477721",
+			"from": "1092-11-26",
+			"to": "1104-12-09"
+		},
+		{
+			"wd": "Q1378402",
+			"name": "Malik-Shah II",
+			"wiki": "Malik-Shah_II",
+			"office": "Q28477721",
+			"from": "1105",
+			"to": "1105"
+		},
+		{
+			"wd": "Q1296751",
+			"name": "Muhammad I Tapar",
+			"wiki": "Muhammad_I_Tapar",
+			"office": "Q28477721",
+			"from": "1105",
+			"to": "1118"
+		},
+		{
+			"wd": "Q337506",
+			"name": "Ahmad Sanjar",
+			"wiki": "Ahmad_Sanjar",
+			"office": "Q28477721",
+			"from": "1118",
+			"to": "1157"
+		},
+		{
+			"wd": "Q1658770",
+			"name": "Mahmud II of Great Seljuq",
+			"wiki": "Mahmud_II_(Seljuk_sultan)",
+			"office": "Q28477721",
+			"from": "1118",
+			"to": "1131"
+		},
+		{
+			"wd": "Q3104911",
+			"name": "Daud I ibn Mahmud",
+			"wiki": "Dawud_(Seljuk_sultan)",
+			"office": "Q28477721",
+			"from": "1131",
+			"to": "1132"
+		},
+		{
+			"wd": "Q981706",
+			"name": "Ghiyath ad-Din Mas'ud",
+			"wiki": "Ghiyath_ad-Din_Mas'ud",
+			"office": "Q28477721",
+			"from": "1131",
+			"to": "1132"
+		},
+		{
+			"wd": "Q3530371",
+			"name": "Toghrul II",
+			"wiki": "Tughril_II",
+			"office": "Q28477721",
+			"from": "1132",
+			"to": "1134"
+		},
+		{
+			"wd": "Q981706",
+			"name": "Ghiyath ad-Din Mas'ud",
+			"wiki": "Ghiyath_ad-Din_Mas'ud",
+			"office": "Q28477721",
+			"from": "1133",
+			"to": "1152"
+		},
+		{
+			"wd": "Q16201172",
+			"name": "Malik-Shah III",
+			"wiki": "Malik-Shah_III",
+			"office": "Q28477721",
+			"from": "1152",
+			"to": "1153"
+		},
+		{
+			"wd": "Q11937804",
+			"name": "Muhammad II of Great Seljuq",
+			"wiki": "Muhammad_II_ibn_Mahmud",
+			"office": "Q28477721",
+			"from": "1153",
+			"to": "1159"
+		},
+		{
+			"wd": "Q1799152",
+			"name": "Suleyman Shah",
+			"wiki": "Suleyman_Shah",
+			"office": "Q28477721",
+			"from": "1159",
+			"to": "1161"
+		},
+		{
+			"wd": "Q28478392",
+			"name": "Arslan-Shah",
+			"wiki": "Arslan-Shah_(Seljuk_sultan)",
+			"office": "Q28477721",
+			"from": "1161",
+			"to": "1177"
+		},
+		{
+			"wd": "Q280697",
+			"name": "Toghrul III",
+			"wiki": "Tughril_III",
+			"office": "Q28477721",
+			"from": "1175",
+			"to": "1176"
+		},
+		{
+			"wd": "Q3412494",
+			"name": "Qizil Arslan",
+			"wiki": "Qizil_Arslan",
+			"office": "Q28477721"
+		}
+	]
+}

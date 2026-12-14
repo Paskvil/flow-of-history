@@ -1,0 +1,26 @@
+{
+	"wd": "Q64",
+	"name": "Berlin",
+	"wiki": "Berlin",
+	"importance": 334,
+	"from": "1244",
+	"point": [
+		13.383333333,
+		52.516666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q321674"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56036"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56037"
+		}
+	]
+}

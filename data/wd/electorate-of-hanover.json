@@ -1,0 +1,23 @@
+{
+	"wd": "Q706018",
+	"name": "Electorate of Hanover",
+	"wiki": "Electorate_of_Hanover",
+	"importance": 41,
+	"from": "1692",
+	"to": "1814",
+	"point": [
+		9.716666666,
+		52.366666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q164079"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q164079"
+		}
+	]
+}

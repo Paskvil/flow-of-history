@@ -1,0 +1,31 @@
+{
+	"wd": "Q146761",
+	"name": "Hatay State",
+	"wiki": "Hatay_State",
+	"importance": 35,
+	"from": "1938-09-07",
+	"to": "1939-06-29",
+	"point": [
+		36.17417,
+		36.43028
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q83274"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q139708"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1657225"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q26234937"
+		}
+	]
+}

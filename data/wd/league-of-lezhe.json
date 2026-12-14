@@ -1,0 +1,19 @@
+{
+	"wd": "Q669241",
+	"name": "League of Lezhë",
+	"wiki": "League_of_Lezhë",
+	"importance": 31,
+	"from": "1444-03-11",
+	"to": "1479",
+	"point": [
+		19.6434,
+		41.7805
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2047479"
+		}
+	]
+}

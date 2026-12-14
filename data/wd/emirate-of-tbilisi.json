@@ -1,0 +1,19 @@
+{
+	"wd": "Q1337828",
+	"name": "Emirate of Tbilisi",
+	"wiki": "Emirate_of_Tbilisi",
+	"importance": 29,
+	"from": "740",
+	"to": "1122",
+	"point": [
+		44.783333,
+		41.716667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154667"
+		}
+	]
+}

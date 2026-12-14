@@ -1,0 +1,19 @@
+{
+	"wd": "Q10295972",
+	"name": "Hunnic Empire",
+	"wiki": "History_of_the_Huns",
+	"importance": 30,
+	"from": "316",
+	"to": "484",
+	"point": [
+		19.05,
+		47.466666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2784785"
+		}
+	]
+}

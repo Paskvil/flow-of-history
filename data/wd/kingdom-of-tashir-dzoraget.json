@@ -1,0 +1,23 @@
+{
+	"wd": "Q112745",
+	"name": "Kingdom of Lori",
+	"wiki": "Kingdom_of_Tashir-Dzoraget",
+	"importance": 19,
+	"from": "879",
+	"to": "1118",
+	"point": [
+		44.4312,
+		41.002638
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q230"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2622868"
+		}
+	]
+}

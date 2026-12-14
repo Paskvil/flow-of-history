@@ -1,0 +1,17 @@
+{
+	"wd": "Q645234",
+	"name": "Tegea",
+	"wiki": "Tegea",
+	"importance": 29,
+	"point": [
+		22.428524,
+		37.464359
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q105076661"
+		}
+	]
+}

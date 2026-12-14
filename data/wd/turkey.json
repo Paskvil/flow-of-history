@@ -1,0 +1,147 @@
+{
+	"wd": "Q43",
+	"name": "Turkey",
+	"wiki": "Turkey",
+	"importance": 434,
+	"state": true,
+	"from": "1923-10-29",
+	"point": [
+		36,
+		39
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q12560"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1922067",
+			"name": "President of Turkey",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q5152",
+			"name": "Mustafa Kemal Atatürk",
+			"wiki": "Mustafa_Kemal_Atatürk",
+			"office": "Q1922067",
+			"from": "1923-10-29",
+			"to": "1938-11-10"
+		},
+		{
+			"wd": "Q183297",
+			"name": "İsmet İnönü",
+			"wiki": "İsmet_İnönü",
+			"office": "Q1922067",
+			"from": "1938-11-11",
+			"to": "1950-05-22"
+		},
+		{
+			"wd": "Q151735",
+			"name": "Celâl Bayar",
+			"wiki": "Celâl_Bayar",
+			"office": "Q1922067",
+			"from": "1950-05-27",
+			"to": "1960-05-27"
+		},
+		{
+			"wd": "Q159161",
+			"name": "Cemal Gürsel",
+			"wiki": "Cemal_Gürsel",
+			"office": "Q1922067",
+			"from": "1961-11-10",
+			"to": "1966-02-02"
+		},
+		{
+			"wd": "Q158500",
+			"name": "Cevdet Sunay",
+			"wiki": "Cevdet_Sunay",
+			"office": "Q1922067",
+			"from": "1966-02-02",
+			"to": "1973-03-28"
+		},
+		{
+			"wd": "Q12812897",
+			"name": "İbrahim Şevki Atasagun",
+			"wiki": "İbrahim_Şevki_Atasagun",
+			"office": "Q1922067",
+			"from": "1966-02-02",
+			"to": "1966-03-28"
+		},
+		{
+			"wd": "Q4544707",
+			"name": "Tekin Arıburun",
+			"wiki": "Tekin_Arıburun",
+			"office": "Q1922067",
+			"from": "1973-03-28",
+			"to": "1973-04-06"
+		},
+		{
+			"wd": "Q313357",
+			"name": "Fahri Korutürk",
+			"wiki": "Fahri_Korutürk",
+			"office": "Q1922067",
+			"from": "1973-04-06",
+			"to": "1980-04-06"
+		},
+		{
+			"wd": "Q343514",
+			"name": "İhsan Sabri Çağlayangil",
+			"wiki": "İhsan_Sabri_Çağlayangil",
+			"office": "Q1922067",
+			"from": "1980-04-06",
+			"to": "1980-09-12"
+		},
+		{
+			"wd": "Q216983",
+			"name": "Kenan Evren",
+			"wiki": "Kenan_Evren",
+			"office": "Q1922067",
+			"from": "1980-09-12",
+			"to": "1989-11-09"
+		},
+		{
+			"wd": "Q180280",
+			"name": "Turgut Özal",
+			"wiki": "Turgut_Özal",
+			"office": "Q1922067",
+			"from": "1989-11-09",
+			"to": "1993-04-17"
+		},
+		{
+			"wd": "Q151729",
+			"name": "Süleyman Demirel",
+			"wiki": "Süleyman_Demirel",
+			"office": "Q1922067",
+			"from": "1993-05-16",
+			"to": "2000-05-16"
+		},
+		{
+			"wd": "Q165487",
+			"name": "Ahmet Necdet Sezer",
+			"wiki": "Ahmet_Necdet_Sezer",
+			"office": "Q1922067",
+			"from": "2000-05-16",
+			"to": "2007-08-28"
+		},
+		{
+			"wd": "Q42852",
+			"name": "Abdullah Gül",
+			"wiki": "Abdullah_Gül",
+			"office": "Q1922067",
+			"from": "2007-08-28",
+			"to": "2014-08-28"
+		},
+		{
+			"wd": "Q39259",
+			"name": "Recep Tayyip Erdoğan",
+			"wiki": "Recep_Tayyip_Erdoğan",
+			"office": "Q1922067",
+			"from": "2014-08-28"
+		}
+	]
+}

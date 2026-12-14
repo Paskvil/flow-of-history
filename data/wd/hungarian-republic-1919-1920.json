@@ -1,0 +1,23 @@
+{
+	"wd": "Q16985296",
+	"name": "Provisional Goverment of the Republic of Hungary",
+	"wiki": "Hungarian_Republic_(1919–1920)",
+	"importance": 17,
+	"from": "1919-08-08",
+	"to": "1920-02-29",
+	"point": [
+		19.03333333,
+		47.48333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q600018"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q516160"
+		}
+	]
+}

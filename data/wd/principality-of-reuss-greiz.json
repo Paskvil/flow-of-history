@@ -1,0 +1,27 @@
+{
+	"wd": "Q531783",
+	"name": "Principality of Reuss-Greiz",
+	"wiki": "Principality_of_Reuss-Greiz",
+	"importance": 31,
+	"from": "1778",
+	"to": "1919",
+	"point": [
+		12.199722222,
+		50.654722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1205"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q541199"
+		}
+	]
+}

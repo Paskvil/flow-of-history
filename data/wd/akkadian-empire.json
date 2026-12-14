@@ -1,0 +1,19 @@
+{
+	"wd": "Q4461035",
+	"name": "Akkadian Empire",
+	"wiki": "Akkadian_Empire",
+	"importance": 91,
+	"from": "-2333?",
+	"to": "-2153",
+	"point": [
+		44.1,
+		33.1
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q132272"
+		}
+	]
+}

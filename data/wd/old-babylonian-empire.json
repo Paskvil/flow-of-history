@@ -1,0 +1,23 @@
+{
+	"wd": "Q733897",
+	"name": "Old Babylonian Empire",
+	"wiki": "Old_Babylonian_Empire",
+	"importance": 39,
+	"from": "-1829",
+	"to": "-1749",
+	"point": [
+		44.421111111,
+		32.5425
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q243312"
+		},
+		{
+			"type": "follows",
+			"wd": "Q723587"
+		}
+	]
+}

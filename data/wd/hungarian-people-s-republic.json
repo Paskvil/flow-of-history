@@ -1,0 +1,80 @@
+{
+	"wd": "Q16410",
+	"name": "Hungarian People's Republic",
+	"wiki": "Hungarian_People's_Republic",
+	"importance": 53,
+	"from": "1949-08-20",
+	"to": "1989-10-23",
+	"point": [
+		19,
+		47
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q940741"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2535193",
+			"name": "President of the Presidential Council of the Hungarian People's Republic",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q252414",
+			"name": "Árpád Szakasits",
+			"wiki": "Árpád_Szakasits",
+			"office": "Q2535193",
+			"from": "1949-08-23",
+			"to": "1950-04-24"
+		},
+		{
+			"wd": "Q880210",
+			"name": "Sándor Rónai",
+			"wiki": "Sándor_Rónai",
+			"office": "Q2535193",
+			"from": "1950-05-08",
+			"to": "1952-08-14"
+		},
+		{
+			"wd": "Q680175",
+			"name": "István Dobi",
+			"wiki": "István_Dobi",
+			"office": "Q2535193",
+			"from": "1952-08-14",
+			"to": "1967-04-14"
+		},
+		{
+			"wd": "Q542858",
+			"name": "Pál Losonczi",
+			"wiki": "Pál_Losonczi",
+			"office": "Q2535193",
+			"from": "1967-04-14",
+			"to": "1987-06-25"
+		},
+		{
+			"wd": "Q256990",
+			"name": "Károly Németh",
+			"wiki": "Károly_Németh_(politician)",
+			"office": "Q2535193",
+			"from": "1987-06-25",
+			"to": "1988-06-29"
+		},
+		{
+			"wd": "Q527867",
+			"name": "Brunó Ferenc Straub",
+			"wiki": "Brunó_Ferenc_Straub",
+			"office": "Q2535193",
+			"from": "1988-06-29",
+			"to": "1989-10-23"
+		}
+	]
+}

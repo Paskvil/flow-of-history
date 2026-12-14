@@ -1,0 +1,448 @@
+{
+	"wd": "Q230791",
+	"name": "Kingdom of Scotland",
+	"wiki": "Kingdom_of_Scotland",
+	"importance": 75,
+	"from": "843~c",
+	"to": "1707-04-30",
+	"point": [
+		-5,
+		57
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q161885"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q22"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q12716207",
+			"name": "Monarch of Scotland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q298263",
+			"name": "Kenneth MacAlpin",
+			"wiki": "Kenneth_MacAlpin",
+			"office": "Q12716207",
+			"from": "843",
+			"to": "858"
+		},
+		{
+			"wd": "Q312589",
+			"name": "Domnall mac Ailpín",
+			"wiki": "Domnall_mac_Ailpín",
+			"office": "Q12716207",
+			"from": "858-02-17",
+			"to": "862-04-17"
+		},
+		{
+			"wd": "Q317457",
+			"name": "Causantín mac Cináeda",
+			"wiki": "Causantín_mac_Cináeda",
+			"office": "Q12716207",
+			"from": "862-04-17",
+			"to": "877"
+		},
+		{
+			"wd": "Q305341",
+			"name": "Áed mac Cináeda",
+			"wiki": "Áed_mac_Cináeda",
+			"office": "Q12716207",
+			"from": "877",
+			"to": "878"
+		},
+		{
+			"wd": "Q448307",
+			"name": "Eochaid, son of Rhun",
+			"wiki": "Eochaid_ab_Rhun",
+			"office": "Q12716207",
+			"from": "878",
+			"to": "889"
+		},
+		{
+			"wd": "Q139139",
+			"name": "Giric",
+			"wiki": "Giric",
+			"office": "Q12716207",
+			"from": "878",
+			"to": "889"
+		},
+		{
+			"wd": "Q378081",
+			"name": "Donald II of Scotland",
+			"wiki": "Donald_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "889",
+			"to": "900"
+		},
+		{
+			"wd": "Q333748",
+			"name": "Constantine II of Scotland",
+			"wiki": "Constantine_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "900",
+			"to": "943"
+		},
+		{
+			"wd": "Q333730",
+			"name": "Malcolm I of Scotland",
+			"wiki": "Malcolm_I_of_Scotland",
+			"office": "Q12716207",
+			"from": "943",
+			"to": "954"
+		},
+		{
+			"wd": "Q363132",
+			"name": "Indulf",
+			"wiki": "Indulf",
+			"office": "Q12716207",
+			"from": "954",
+			"to": "962"
+		},
+		{
+			"wd": "Q363154",
+			"name": "Dub",
+			"wiki": "Dub,_King_of_Scotland",
+			"office": "Q12716207",
+			"from": "962",
+			"to": "967"
+		},
+		{
+			"wd": "Q432721",
+			"name": "Cuilén",
+			"wiki": "Cuilén",
+			"office": "Q12716207",
+			"from": "967",
+			"to": "971"
+		},
+		{
+			"wd": "Q352800",
+			"name": "Kenneth II of Scotland",
+			"wiki": "Kenneth_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "971",
+			"to": "995"
+		},
+		{
+			"wd": "Q320078",
+			"name": "Constantine III of Scotland",
+			"wiki": "Constantine_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "995",
+			"to": "997"
+		},
+		{
+			"wd": "Q221229",
+			"name": "Kenneth III of Scotland",
+			"wiki": "Kenneth_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "997",
+			"to": "1005"
+		},
+		{
+			"wd": "Q332136",
+			"name": "Malcolm II of Scotland",
+			"wiki": "Malcolm_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1005",
+			"to": "1034"
+		},
+		{
+			"wd": "Q26326",
+			"name": "Duncan I of Scotland",
+			"wiki": "Duncan_I_of_Scotland",
+			"office": "Q12716207",
+			"from": "1034",
+			"to": "1040"
+		},
+		{
+			"wd": "Q244403",
+			"name": "Macbeth",
+			"wiki": "Macbeth,_King_of_Scotland",
+			"office": "Q12716207",
+			"from": "1040",
+			"to": "1057"
+		},
+		{
+			"wd": "Q3841958",
+			"name": "Macbeth",
+			"wiki": "Macbeth_(Gargoyles)",
+			"office": "Q12716207",
+			"from": "1040",
+			"to": "1057"
+		},
+		{
+			"wd": "Q117633",
+			"name": "Lulach",
+			"wiki": "Lulach",
+			"office": "Q12716207",
+			"from": "1057-08-21",
+			"to": "1058-03-23"
+		},
+		{
+			"wd": "Q68508",
+			"name": "Malcolm III of Scotland",
+			"wiki": "Malcolm_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1058",
+			"to": "1093-11-19"
+		},
+		{
+			"wd": "Q356602",
+			"name": "Donald III of Scotland",
+			"wiki": "Donald_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1093",
+			"to": "1094-05"
+		},
+		{
+			"wd": "Q366745",
+			"name": "Duncan II of Scotland",
+			"wiki": "Duncan_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1094-05",
+			"to": "1094-11-18"
+		},
+		{
+			"wd": "Q356602",
+			"name": "Donald III of Scotland",
+			"wiki": "Donald_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1094-11-18",
+			"to": "1097"
+		},
+		{
+			"wd": "Q729517",
+			"name": "Edmund of Scotland",
+			"wiki": "Edmund_of_Scotland",
+			"office": "Q12716207",
+			"from": "1094-11-18",
+			"to": "1097-10"
+		},
+		{
+			"wd": "Q332140",
+			"name": "Edgar",
+			"wiki": "Edgar,_King_of_Scotland",
+			"office": "Q12716207",
+			"from": "1097-10",
+			"to": "1107-01-15"
+		},
+		{
+			"wd": "Q60843",
+			"name": "Alexander I of Scotland",
+			"wiki": "Alexander_I_of_Scotland",
+			"office": "Q12716207",
+			"from": "1107-01-15",
+			"to": "1124-04-30"
+		},
+		{
+			"wd": "Q216787",
+			"name": "David I of Scotland",
+			"wiki": "David_I_of_Scotland",
+			"office": "Q12716207",
+			"from": "1124-04-30",
+			"to": "1153-05-31"
+		},
+		{
+			"wd": "Q122479",
+			"name": "Malcolm IV of Scotland",
+			"wiki": "Malcolm_IV_of_Scotland",
+			"office": "Q12716207",
+			"from": "1153-05-31",
+			"to": "1165-12-16"
+		},
+		{
+			"wd": "Q312594",
+			"name": "William the Lion",
+			"wiki": "William_the_Lion",
+			"office": "Q12716207",
+			"from": "1165-12-16",
+			"to": "1214-12-11"
+		},
+		{
+			"wd": "Q237889",
+			"name": "Alexander",
+			"wiki": "Alexander_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1214-12-11",
+			"to": "1249-07-13"
+		},
+		{
+			"wd": "Q211109",
+			"name": "Alexander III of Scotland",
+			"wiki": "Alexander_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1249-07-13",
+			"to": "1286-03-26"
+		},
+		{
+			"wd": "Q229159",
+			"name": "Margaret, Maid of Norway",
+			"wiki": "Margaret,_Maid_of_Norway",
+			"office": "Q12716207",
+			"from": "1286-12-02",
+			"to": "1290-10-03"
+		},
+		{
+			"wd": "Q310065",
+			"name": "John of Scotland",
+			"wiki": "John_Balliol",
+			"office": "Q12716207",
+			"from": "1292-11-24",
+			"to": "1296-07-17"
+		},
+		{
+			"wd": "Q187312",
+			"name": "Robert I of Scotland",
+			"wiki": "Robert_the_Bruce",
+			"office": "Q12716207",
+			"from": "1306-04-02",
+			"to": "1329-06-15"
+		},
+		{
+			"wd": "Q239486",
+			"name": "David II of Scotland",
+			"wiki": "David_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1329-06-15",
+			"to": "1371-03-02"
+		},
+		{
+			"wd": "Q471796",
+			"name": "Edward Balliol",
+			"wiki": "Edward_Balliol",
+			"office": "Q12716207",
+			"from": "1332-10-02",
+			"to": "1336"
+		},
+		{
+			"wd": "Q312592",
+			"name": "Robert II of Scotland",
+			"wiki": "Robert_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1371-03-02",
+			"to": "1390-04-27"
+		},
+		{
+			"wd": "Q294671",
+			"name": "Robert III of Scotland",
+			"wiki": "Robert_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1390-04-27",
+			"to": "1406-04-13"
+		},
+		{
+			"wd": "Q235234",
+			"name": "James I of Scotland",
+			"wiki": "James_I_of_Scotland",
+			"office": "Q12716207",
+			"from": "1406-04-13",
+			"to": "1437-03-02"
+		},
+		{
+			"wd": "Q272864",
+			"name": "James II of Scotland",
+			"wiki": "James_II_of_Scotland",
+			"office": "Q12716207",
+			"from": "1437-03-02",
+			"to": "1460-08-12"
+		},
+		{
+			"wd": "Q222616",
+			"name": "James III of Scotland",
+			"wiki": "James_III_of_Scotland",
+			"office": "Q12716207",
+			"from": "1460-08-12",
+			"to": "1488-06-20"
+		},
+		{
+			"wd": "Q137906",
+			"name": "James IV of Scotland",
+			"wiki": "James_IV",
+			"office": "Q12716207",
+			"from": "1488-06-20",
+			"to": "1513-09-19"
+		},
+		{
+			"wd": "Q137814",
+			"name": "James V of Scotland",
+			"wiki": "James_V",
+			"office": "Q12716207",
+			"from": "1513-09-19",
+			"to": "1542-12-24"
+		},
+		{
+			"wd": "Q131412",
+			"name": "Mary, Queen of Scots",
+			"wiki": "Mary,_Queen_of_Scots",
+			"office": "Q12716207",
+			"from": "1542-12-24",
+			"to": "1567-08-03"
+		},
+		{
+			"wd": "Q79972",
+			"name": "James VI and I",
+			"wiki": "James_VI_and_I",
+			"office": "Q12716207",
+			"from": "1587-02-18",
+			"to": "1625-03-27"
+		},
+		{
+			"wd": "Q81506",
+			"name": "Charles I of England",
+			"wiki": "Charles_I_of_England",
+			"office": "Q12716207",
+			"from": "1625-03-27",
+			"to": "1649-01-30"
+		},
+		{
+			"wd": "Q122553",
+			"name": "Charles II of England",
+			"wiki": "Charles_II_of_England",
+			"office": "Q12716207",
+			"from": "1660-05-29",
+			"to": "1685-02-06"
+		},
+		{
+			"wd": "Q126188",
+			"name": "James II of England",
+			"wiki": "James_II_of_England",
+			"office": "Q12716207",
+			"from": "1685-02-16",
+			"to": "1688-12-11"
+		},
+		{
+			"wd": "Q130812",
+			"name": "Mary II of England",
+			"wiki": "Mary_II",
+			"office": "Q12716207",
+			"from": "1689-02-13",
+			"to": "1694-12-28"
+		},
+		{
+			"wd": "Q129987",
+			"name": "William III of England",
+			"wiki": "William_III_of_England",
+			"office": "Q12716207",
+			"from": "1694-12-28",
+			"to": "1702-03-19"
+		},
+		{
+			"wd": "Q119702",
+			"name": "Anne of Great Britain",
+			"wiki": "Anne,_Queen_of_Great_Britain",
+			"office": "Q12716207",
+			"from": "1702-03-19",
+			"to": "1707-05-12"
+		}
+	]
+}

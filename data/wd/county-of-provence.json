@@ -1,0 +1,89 @@
+{
+	"wd": "Q2991382",
+	"name": "County of Provence",
+	"wiki": "County_of_Provence",
+	"importance": 14,
+	"from": "855",
+	"to": "1487",
+	"point": [
+		5.445555555,
+		43.527777777
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q21095877",
+			"name": "count of Provence",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q271784",
+			"name": "Gerberga, Countess of Provence",
+			"wiki": "Gerberga_of_Provence",
+			"office": "Q21095877",
+			"from": "1093",
+			"to": "1115"
+		},
+		{
+			"wd": "Q254927",
+			"name": "Douce I, Countess of Provence",
+			"wiki": "Douce_I_of_Provence",
+			"office": "Q21095877",
+			"from": "1112-02-10",
+			"to": "1129"
+		},
+		{
+			"wd": "Q367001",
+			"name": "Ramon Berenguer III",
+			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"office": "Q21095877",
+			"from": "1112-02-10",
+			"to": "1131-07-26"
+		},
+		{
+			"wd": "Q299156",
+			"name": "Alfonso II of Aragon",
+			"wiki": "Alfonso_II_of_Aragon",
+			"office": "Q21095877",
+			"from": "1167",
+			"to": "1173"
+		},
+		{
+			"wd": "Q918950",
+			"name": "Ramon Berenguer III, Count of Provence",
+			"wiki": "Ramon_Berenguer_III_of_Provence",
+			"office": "Q21095877",
+			"from": "1173",
+			"to": "1181-04-12"
+		},
+		{
+			"wd": "Q940156",
+			"name": "Sancho, Count of Provence",
+			"wiki": "Sancho_of_Provence",
+			"office": "Q21095877",
+			"from": "1181-04-12",
+			"to": "1185"
+		},
+		{
+			"wd": "Q2885952",
+			"name": "Barthélemy Bonvin",
+			"office": "Q21095877",
+			"from": "1246",
+			"to": "1285"
+		},
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII of France",
+			"wiki": "Louis_XVIII",
+			"office": "Q21095877",
+			"from": "1755"
+		},
+		{
+			"wd": "Q16598869",
+			"name": "Rotbold I of Provence",
+			"office": "Q21095877"
+		}
+	]
+}

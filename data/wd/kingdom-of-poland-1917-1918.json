@@ -1,0 +1,27 @@
+{
+	"wd": "Q696908",
+	"name": "Kingdom of Poland",
+	"wiki": "Kingdom_of_Poland_(1917–1918)",
+	"importance": 43,
+	"from": "1916",
+	"to": "1918",
+	"point": [
+		21.011111111,
+		52.23
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "follows",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q207272"
+		}
+	]
+}

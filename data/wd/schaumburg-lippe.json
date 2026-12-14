@@ -1,0 +1,19 @@
+{
+	"wd": "Q310650",
+	"name": "Schaumburg-Lippe",
+	"wiki": "Schaumburg-Lippe",
+	"importance": 34,
+	"from": "1643",
+	"to": "1918-11-15",
+	"point": [
+		9.049166666,
+		52.260833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q427703"
+		}
+	]
+}

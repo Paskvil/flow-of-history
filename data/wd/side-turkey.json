@@ -1,0 +1,17 @@
+{
+	"wd": "Q152405",
+	"name": "Side",
+	"wiki": "Side,_Turkey",
+	"importance": 52,
+	"point": [
+		31.3934,
+		36.7724
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q88976790"
+		}
+	]
+}

@@ -1,0 +1,52 @@
+{
+	"wd": "Q516160",
+	"name": "First Hungarian Republic",
+	"wiki": "First_Hungarian_Republic",
+	"importance": 42,
+	"from": "1918-11-16",
+	"to": "1919-03-21",
+	"point": [
+		19.03333333,
+		47.48333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16985296"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q243652"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171150"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q243652"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q25395037"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q124480154",
+			"name": "President of the Republic",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q346703",
+			"name": "Mihály Károlyi",
+			"wiki": "Mihály_Károlyi",
+			"office": "Q124480154",
+			"from": "1919-01-11",
+			"to": "1919-03-21"
+		}
+	]
+}

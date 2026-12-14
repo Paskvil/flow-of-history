@@ -1,0 +1,31 @@
+{
+	"wd": "Q837136",
+	"name": "Kingdom of Deheubarth",
+	"wiki": "Deheubarth",
+	"importance": 29,
+	"from": "920",
+	"to": "1197",
+	"point": [
+		-4.0184,
+		51.8768
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1483510"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2456191"
+		},
+		{
+			"type": "follows",
+			"wd": "Q954585"
+		},
+		{
+			"type": "follows",
+			"wd": "Q956451"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q72785",
+	"name": "Cretan State",
+	"wiki": "Cretan_State",
+	"importance": 39,
+	"from": "1898",
+	"to": "1913",
+	"point": [
+		24.01666667,
+		35.51666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q6041944"
+		}
+	]
+}

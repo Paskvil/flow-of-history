@@ -1,0 +1,31 @@
+{
+	"wd": "Q154816",
+	"name": "Kingdom of the Iberians",
+	"wiki": "Kingdom_of_the_Iberians",
+	"importance": 27,
+	"from": "888",
+	"to": "1008",
+	"point": [
+		42.0546,
+		41.1267
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q230"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199389"
+		}
+	]
+}

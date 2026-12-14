@@ -1,0 +1,34 @@
+{
+	"wd": "Q723118",
+	"name": "Italian Republic",
+	"wiki": "Italian_Republic_(Napoleonic)",
+	"importance": 38,
+	"from": "1802-01-26",
+	"to": "1805",
+	"point": [
+		9.16666667,
+		45.46666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q223936"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q213353"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q302454"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100920123",
+			"name": "president of the Italian Republic",
+			"via": "P1906"
+		}
+	]
+}

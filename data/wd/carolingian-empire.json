@@ -1,0 +1,35 @@
+{
+	"wd": "Q31929",
+	"name": "Carolingian Empire",
+	"wiki": "Carolingian_Empire",
+	"importance": 67,
+	"from": "800",
+	"to": "887",
+	"point": [
+		6.176944444,
+		49.119722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q153080"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q46370"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q468902"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1152508"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146246"
+		}
+	]
+}

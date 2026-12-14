@@ -1,0 +1,19 @@
+{
+	"wd": "Q83311",
+	"name": "Persian Empire",
+	"wiki": "Persian_Empire",
+	"importance": 84,
+	"from": "-549",
+	"to": "1979-02-11",
+	"point": [
+		53,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q794"
+		}
+	]
+}

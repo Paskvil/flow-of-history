@@ -1,0 +1,23 @@
+{
+	"wd": "Q1540575",
+	"name": "Gozo",
+	"wiki": "Gozo_(1798–1800)",
+	"importance": 11,
+	"from": "1798",
+	"to": "1800",
+	"point": [
+		14.24694444,
+		36.04333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q6744683"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2984282"
+		}
+	]
+}

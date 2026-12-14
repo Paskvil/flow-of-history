@@ -1,0 +1,19 @@
+{
+	"wd": "Q252580",
+	"name": "Duchy of Modena and Reggio",
+	"wiki": "Duchy_of_Modena_and_Reggio",
+	"importance": 44,
+	"from": "1452",
+	"to": "1859",
+	"point": [
+		10.92572,
+		44.64582
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2268597"
+		}
+	]
+}

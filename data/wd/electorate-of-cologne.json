@@ -1,0 +1,568 @@
+{
+	"wd": "Q7904317",
+	"name": "Electorate of Cologne",
+	"wiki": "Electorate_of_Cologne",
+	"importance": 39,
+	"from": "953",
+	"to": "1803",
+	"point": [
+		6.833333333,
+		51
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q105070728",
+			"name": "Roman Catholic Archbishop of Cologne",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q314428",
+			"name": "Hildebold",
+			"wiki": "Hildebold_of_Cologne",
+			"office": "Q105070728",
+			"from": "784"
+		},
+		{
+			"wd": "Q1567390",
+			"name": "Hadebald",
+			"office": "Q105070728",
+			"from": "819",
+			"to": "841"
+		},
+		{
+			"wd": "Q1328585",
+			"name": "Hilduin",
+			"office": "Q105070728",
+			"from": "842"
+		},
+		{
+			"wd": "Q1866147",
+			"name": "Liutbert",
+			"office": "Q105070728",
+			"from": "842"
+		},
+		{
+			"wd": "Q897146",
+			"name": "Gunther",
+			"wiki": "Gunther_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "850?"
+		},
+		{
+			"wd": "Q698303",
+			"name": "Hugh the Abbot",
+			"wiki": "Hugh_the_Abbot",
+			"office": "Q105070728",
+			"from": "864",
+			"to": "870"
+		},
+		{
+			"wd": "Q895998",
+			"name": "Wilbert",
+			"wiki": "Wilbert_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "870"
+		},
+		{
+			"wd": "Q896142",
+			"name": "Herman I",
+			"wiki": "Herman_I_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "890"
+		},
+		{
+			"wd": "Q1867680",
+			"name": "Wichfrid",
+			"office": "Q105070728",
+			"from": "924"
+		},
+		{
+			"wd": "Q56228",
+			"name": "Bruno the Great",
+			"wiki": "Bruno_the_Great",
+			"office": "Q105070728",
+			"from": "953-09-04"
+		},
+		{
+			"wd": "Q896570",
+			"name": "Folcmar",
+			"office": "Q105070728",
+			"from": "965"
+		},
+		{
+			"wd": "Q561828",
+			"name": "Gero",
+			"wiki": "Gero_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "969",
+			"to": "976"
+		},
+		{
+			"wd": "Q1680869",
+			"name": "Warin of Cologne",
+			"wiki": "Warin_of_Cologne",
+			"office": "Q105070728",
+			"from": "976"
+		},
+		{
+			"wd": "Q1382020",
+			"name": "Ebergar",
+			"wiki": "Ebergar",
+			"office": "Q105070728",
+			"from": "984"
+		},
+		{
+			"wd": "Q660370",
+			"name": "Heribert of Cologne",
+			"wiki": "Heribert_of_Cologne",
+			"office": "Q105070728",
+			"from": "999-07-14"
+		},
+		{
+			"wd": "Q510332",
+			"name": "Pilgrim",
+			"wiki": "Pilgrim_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1021"
+		},
+		{
+			"wd": "Q68247",
+			"name": "Herman II",
+			"wiki": "Herman_II_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1036-08"
+		},
+		{
+			"wd": "Q180797",
+			"name": "Anno II, Archbishop of Cologne",
+			"wiki": "Anno_II",
+			"office": "Q105070728",
+			"from": "1056-03-09",
+			"to": "1075-12-10"
+		},
+		{
+			"wd": "Q88065",
+			"name": "Hidolf",
+			"office": "Q105070728",
+			"from": "1076-03-12"
+		},
+		{
+			"wd": "Q896369",
+			"name": "Sigwin von Are",
+			"wiki": "Sigwin_von_Are",
+			"office": "Q105070728",
+			"from": "1078",
+			"to": "1089-06-06"
+		},
+		{
+			"wd": "Q896255",
+			"name": "Herman III of Hochstaden",
+			"office": "Q105070728",
+			"from": "1089-06"
+		},
+		{
+			"wd": "Q75915",
+			"name": "Frederick I",
+			"wiki": "Frederick_I_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1100"
+		},
+		{
+			"wd": "Q87983",
+			"name": "Bruno II von Berg",
+			"wiki": "Bruno_II_von_Berg",
+			"office": "Q105070728",
+			"from": "1132-01-01"
+		},
+		{
+			"wd": "Q1636021",
+			"name": "Hugo von Sponheim",
+			"office": "Q105070728",
+			"from": "1137-06"
+		},
+		{
+			"wd": "Q91474",
+			"name": "Arnold I of Cologne",
+			"wiki": "Arnold_I_of_Cologne",
+			"office": "Q105070728",
+			"from": "1138-04-10"
+		},
+		{
+			"wd": "Q96544",
+			"name": "Arnold of Wied",
+			"office": "Q105070728",
+			"from": "1151-04-22"
+		},
+		{
+			"wd": "Q896411",
+			"name": "Frederick II",
+			"wiki": "Frederick_II_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1156-06"
+		},
+		{
+			"wd": "Q55619",
+			"name": "Rainald of Dassel",
+			"wiki": "Rainald_of_Dassel",
+			"office": "Q105070728",
+			"from": "1165-10-02"
+		},
+		{
+			"wd": "Q455269",
+			"name": "Philip I",
+			"wiki": "Philip_I_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1168-08-22"
+		},
+		{
+			"wd": "Q258257",
+			"name": "Bruno III of Berg",
+			"wiki": "Bruno_III_von_Berg",
+			"office": "Q105070728",
+			"from": "1191",
+			"to": "1193"
+		},
+		{
+			"wd": "Q68433",
+			"name": "Adolf of Altena",
+			"wiki": "Adolf_of_Altena",
+			"office": "Q105070728",
+			"from": "1193-11-28",
+			"to": "1205-03-20"
+		},
+		{
+			"wd": "Q993379",
+			"name": "Bruno Ⅳ. von Sayn",
+			"wiki": "Bruno_IV_von_Sayn",
+			"office": "Q105070728",
+			"from": "1205-12-30"
+		},
+		{
+			"wd": "Q1223817",
+			"name": "Dietrich I of Hengebach",
+			"wiki": "Dietrich_I_von_Hengebach",
+			"office": "Q105070728",
+			"from": "1208-12-29",
+			"to": "1212-04-03"
+		},
+		{
+			"wd": "Q64802",
+			"name": "Engelbert II of Berg",
+			"wiki": "Engelbert_II_of_Berg",
+			"office": "Q105070728",
+			"from": "1216-03-07",
+			"to": "1225-11-14"
+		},
+		{
+			"wd": "Q1597734",
+			"name": "Henry I of Müllenark",
+			"wiki": "Heinrich_I_von_Müllenark",
+			"office": "Q105070728",
+			"from": "1226-09-20"
+		},
+		{
+			"wd": "Q77882",
+			"name": "Conrad I of Hochstaden",
+			"wiki": "Konrad_von_Hochstaden",
+			"office": "Q105070728",
+			"from": "1239-10-28"
+		},
+		{
+			"wd": "Q1341910",
+			"name": "Engelbert II of Valkenburg",
+			"office": "Q105070728",
+			"from": "1262-12-31"
+		},
+		{
+			"wd": "Q73215",
+			"name": "Siegfried II of Westerburg",
+			"wiki": "Siegfried_II_of_Westerburg",
+			"office": "Q105070728",
+			"from": "1275-03-23"
+		},
+		{
+			"wd": "Q896389",
+			"name": "Wigbold von Holte",
+			"wiki": "Wigbold_von_Holte",
+			"office": "Q105070728",
+			"from": "1297-05"
+		},
+		{
+			"wd": "Q87060",
+			"name": "Henry II of Virneburg",
+			"wiki": "Heinrich_II_of_Virneburg",
+			"office": "Q105070728",
+			"from": "1306-01",
+			"to": "1332-01-14"
+		},
+		{
+			"wd": "Q95402",
+			"name": "Walram of Jülich",
+			"wiki": "Walram_of_Jülich",
+			"office": "Q105070728",
+			"from": "1332-02-04",
+			"to": "1349-08-22"
+		},
+		{
+			"wd": "Q95643",
+			"name": "Wilhelm von Gennep",
+			"wiki": "Wilhelm_von_Gennep",
+			"office": "Q105070728",
+			"from": "1349-12-26"
+		},
+		{
+			"wd": "Q68851",
+			"name": "Adolf III of the Marck",
+			"wiki": "Adolf_III_of_Mark",
+			"office": "Q105070728",
+			"from": "1363-06-29",
+			"to": "1364-04-23"
+		},
+		{
+			"wd": "Q69947",
+			"name": "Engelbert III of the Marck, Archbishop of Cologne",
+			"wiki": "Engelbert_III_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1364",
+			"to": "1368"
+		},
+		{
+			"wd": "Q1459981",
+			"name": "Frederick III of Saarwerden",
+			"wiki": "Friedrich_III_von_Saarwerden",
+			"office": "Q105070728",
+			"from": "1370-11-21",
+			"to": "1414-04-18"
+		},
+		{
+			"wd": "Q658788",
+			"name": "Theodoric II of Moers",
+			"office": "Q105070728",
+			"from": "1415-02-12",
+			"to": "1446-02-02"
+		},
+		{
+			"wd": "Q74364",
+			"name": "Ruprecht of the Palatinate",
+			"wiki": "Ruprecht_of_the_Palatinate_(archbishop_of_Cologne)",
+			"office": "Q105070728",
+			"from": "1468-04-19"
+		},
+		{
+			"wd": "Q314108",
+			"name": "Hermann IV of Hesse",
+			"wiki": "Hermann_IV_of_Hesse",
+			"office": "Q105070728",
+			"from": "1480",
+			"to": "1508"
+		},
+		{
+			"wd": "Q2086852",
+			"name": "Philip II of Daun-Oberstein",
+			"wiki": "Philip_II_of_Daun-Oberstein",
+			"office": "Q105070728",
+			"from": "1508-11-23"
+		},
+		{
+			"wd": "Q95916",
+			"name": "Hermann of Wied",
+			"wiki": "Hermann_of_Wied",
+			"office": "Q105070728",
+			"from": "1515",
+			"to": "1547"
+		},
+		{
+			"wd": "Q98400",
+			"name": "Adolphus XIII of Holstein",
+			"wiki": "Adolf_III_of_Schauenburg",
+			"office": "Q105070728",
+			"from": "1548-04-28"
+		},
+		{
+			"wd": "Q75871",
+			"name": "Anton of Schauenburg",
+			"wiki": "Anton_of_Schauenburg",
+			"office": "Q105070728",
+			"from": "1556-10-26"
+		},
+		{
+			"wd": "Q896392",
+			"name": "Gebhard I von Mansfeld-Vorderort",
+			"wiki": "Gebhard_I_von_Mansfeld-Vorderort",
+			"office": "Q105070728",
+			"from": "1558-08-05",
+			"to": "1562"
+		},
+		{
+			"wd": "Q96830",
+			"name": "Salentin IX of Isenburg-Grenzau",
+			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
+			"office": "Q105070728",
+			"from": "1568-01-02"
+		},
+		{
+			"wd": "Q62051",
+			"name": "Ernest of Bavaria",
+			"wiki": "Ernest_of_Bavaria",
+			"office": "Q105070728",
+			"from": "1583"
+		},
+		{
+			"wd": "Q63249",
+			"name": "Ferdinand of Bavaria",
+			"wiki": "Ferdinand_of_Bavaria_(bishop)",
+			"office": "Q105070728",
+			"from": "1612"
+		},
+		{
+			"wd": "Q76722",
+			"name": "Maximilian Henry of Bavaria",
+			"wiki": "Maximilian_Henry_of_Bavaria",
+			"office": "Q105070728",
+			"from": "1650-09-13",
+			"to": "1688-06-03"
+		},
+		{
+			"wd": "Q76341",
+			"name": "Joseph Clemens of Bavaria",
+			"wiki": "Joseph_Clemens_of_Bavaria",
+			"office": "Q105070728",
+			"from": "1707-05-01"
+		},
+		{
+			"wd": "Q215086",
+			"name": "Clemens August of Bavaria",
+			"wiki": "Clemens_August_of_Bavaria",
+			"office": "Q105070728",
+			"from": "1723",
+			"to": "1761"
+		},
+		{
+			"wd": "Q69878",
+			"name": "Maximilian Frederick of  Königsegg-Rothenfels",
+			"wiki": "Maximilian_Friedrich_von_Königsegg-Rothenfels",
+			"office": "Q105070728",
+			"from": "1761-08-16",
+			"to": "1784"
+		},
+		{
+			"wd": "Q93362",
+			"name": "Archduke Maximilian Francis of Austria",
+			"wiki": "Archduke_Maximilian_Francis_of_Austria",
+			"office": "Q105070728",
+			"from": "1785-05-08",
+			"to": "1801"
+		},
+		{
+			"wd": "Q84741",
+			"name": "Ferdinand August von Spiegel",
+			"wiki": "Ferdinand_August_von_Spiegel",
+			"office": "Q105070728",
+			"from": "1825-06-11",
+			"to": "1835"
+		},
+		{
+			"wd": "Q66960",
+			"name": "Clemens August von Droste-Vischering",
+			"wiki": "Clemens_August_Droste_zu_Vischering",
+			"office": "Q105070728",
+			"from": "1835",
+			"to": "1845-10-19"
+		},
+		{
+			"wd": "Q64783",
+			"name": "Johannes von Geissel",
+			"wiki": "Johannes_von_Geissel",
+			"office": "Q105070728",
+			"from": "1845-10-19"
+		},
+		{
+			"wd": "Q69149",
+			"name": "Paul Melchers",
+			"wiki": "Paul_Melchers",
+			"office": "Q105070728",
+			"from": "1866",
+			"to": "1885"
+		},
+		{
+			"wd": "Q64804",
+			"name": "Philipp Krementz",
+			"wiki": "Philipp_Krementz",
+			"office": "Q105070728",
+			"from": "1885",
+			"to": "1899"
+		},
+		{
+			"wd": "Q90802",
+			"name": "Hubert Theophil Simar",
+			"office": "Q105070728",
+			"from": "1899",
+			"to": "1902"
+		},
+		{
+			"wd": "Q63988",
+			"name": "Anton Hubert Fischer",
+			"wiki": "Anton_Hubert_Fischer",
+			"office": "Q105070728",
+			"from": "1903-02-14",
+			"to": "1912-07-30"
+		},
+		{
+			"wd": "Q62720",
+			"name": "Felix von Hartmann",
+			"wiki": "Felix_von_Hartmann",
+			"office": "Q105070728",
+			"from": "1912",
+			"to": "1919"
+		},
+		{
+			"wd": "Q61891",
+			"name": "Karl Joseph Schulte",
+			"wiki": "Karl_Joseph_Schulte",
+			"office": "Q105070728",
+			"from": "1920-03-08",
+			"to": "1941-03-11"
+		},
+		{
+			"wd": "Q44589",
+			"name": "Josef Frings",
+			"wiki": "Josef_Frings",
+			"office": "Q105070728",
+			"from": "1942-06-21",
+			"to": "1969"
+		},
+		{
+			"wd": "Q45060",
+			"name": "Joseph Höffner",
+			"wiki": "Joseph_Höffner",
+			"office": "Q105070728",
+			"from": "1969-02-24",
+			"to": "1987-09-14"
+		},
+		{
+			"wd": "Q45066",
+			"name": "Joachim Meisner",
+			"wiki": "Joachim_Meisner",
+			"office": "Q105070728",
+			"from": "1988-12-20",
+			"to": "2014-02-28"
+		},
+		{
+			"wd": "Q45201",
+			"name": "Rainer Woelki",
+			"wiki": "Rainer_Woelki",
+			"office": "Q105070728",
+			"from": "2014-09-20"
+		},
+		{
+			"wd": "Q314428",
+			"name": "Hildebold",
+			"wiki": "Hildebold_of_Cologne",
+			"office": "Q105070728",
+			"to": "818"
+		}
+	]
+}

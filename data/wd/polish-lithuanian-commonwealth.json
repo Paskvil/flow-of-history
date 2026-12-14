@@ -1,0 +1,558 @@
+{
+	"wd": "Q172107",
+	"name": "Polish–Lithuanian Commonwealth",
+	"wiki": "Polish–Lithuanian_Commonwealth",
+	"importance": 105,
+	"state": true,
+	"from": "1569-06-21",
+	"to": "1795-10-24",
+	"point": [
+		19.93333333,
+		50.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q825902"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1649871"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2639920",
+			"name": "Grand Duke of Lithuania",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q3273712",
+			"name": "King of Poland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q53436",
+			"name": "Bolesław I the Brave",
+			"wiki": "Bolesław_I_the_Brave",
+			"office": "Q3273712",
+			"from": "1025-04-18",
+			"to": "1025-06-17"
+		},
+		{
+			"wd": "Q28468",
+			"name": "Mieszko II",
+			"wiki": "Mieszko_II_Lambert",
+			"office": "Q3273712",
+			"from": "1025-12-25",
+			"to": "1031"
+		},
+		{
+			"wd": "Q53440",
+			"name": "Bolesław II the Generous",
+			"wiki": "Bolesław_II_the_Bold",
+			"office": "Q3273712",
+			"from": "1076-12-25",
+			"to": "1079"
+		},
+		{
+			"wd": "Q53445",
+			"name": "Henry I the Bearded",
+			"wiki": "Henry_the_Bearded",
+			"office": "Q3273712",
+			"from": "1201",
+			"to": "1238"
+		},
+		{
+			"wd": "Q242436",
+			"name": "Mindaugas",
+			"wiki": "Mindaugas",
+			"office": "Q2639920",
+			"from": "1236",
+			"to": "1253"
+		},
+		{
+			"wd": "Q324506",
+			"name": "Treniota",
+			"wiki": "Treniota",
+			"office": "Q2639920",
+			"from": "1263",
+			"to": "1264"
+		},
+		{
+			"wd": "Q324500",
+			"name": "Wojsiełk",
+			"wiki": "Vaišvilkas",
+			"office": "Q2639920",
+			"from": "1264",
+			"to": "1267"
+		},
+		{
+			"wd": "Q324493",
+			"name": "Shvarn",
+			"wiki": "Shvarn",
+			"office": "Q2639920",
+			"from": "1267",
+			"to": "1269"
+		},
+		{
+			"wd": "Q638655",
+			"name": "Traidenis",
+			"wiki": "Traidenis",
+			"office": "Q2639920",
+			"from": "1269",
+			"to": "1282"
+		},
+		{
+			"wd": "Q638650",
+			"name": "Butigeidis",
+			"wiki": "Butigeidis",
+			"office": "Q2639920",
+			"from": "1282",
+			"to": "1292"
+		},
+		{
+			"wd": "Q638646",
+			"name": "Butvydas",
+			"wiki": "Butvydas",
+			"office": "Q2639920",
+			"from": "1292",
+			"to": "1296"
+		},
+		{
+			"wd": "Q54017",
+			"name": "Przemysł II",
+			"wiki": "Przemysł_II",
+			"office": "Q3273712",
+			"from": "1295-06-26",
+			"to": "1296-02-08"
+		},
+		{
+			"wd": "Q557859",
+			"name": "Vytenis",
+			"wiki": "Vytenis",
+			"office": "Q2639920",
+			"from": "1295",
+			"to": "1316"
+		},
+		{
+			"wd": "Q155581",
+			"name": "Wenceslaus II of Bohemia",
+			"wiki": "Wenceslaus_II_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1300-08",
+			"to": "1305-06-21"
+		},
+		{
+			"wd": "Q54040",
+			"name": "Wenceslaus III of Bohemia",
+			"wiki": "Wenceslaus_III_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1305",
+			"to": "1306-08-04"
+		},
+		{
+			"wd": "Q275408",
+			"name": "Henry of Bohemia",
+			"wiki": "Henry_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1306",
+			"to": "1306"
+		},
+		{
+			"wd": "Q168254",
+			"name": "Rudolf I of Bohemia",
+			"wiki": "Rudolf_I_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1306",
+			"to": "1307-07-03"
+		},
+		{
+			"wd": "Q275408",
+			"name": "Henry of Bohemia",
+			"wiki": "Henry_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1307-07-11",
+			"to": "1310-09-08"
+		},
+		{
+			"wd": "Q155167",
+			"name": "John of Bohemia",
+			"wiki": "John_of_Bohemia",
+			"office": "Q3273712",
+			"from": "1310",
+			"to": "1333"
+		},
+		{
+			"wd": "Q54048",
+			"name": "Władysław I the Elbow-high",
+			"wiki": "Władysław_I_Łokietek",
+			"office": "Q3273712",
+			"from": "1320-01-20",
+			"to": "1333-03-02"
+		},
+		{
+			"wd": "Q53457",
+			"name": "Casimir III the Great",
+			"wiki": "Casimir_III_the_Great",
+			"office": "Q3273712",
+			"from": "1333-04-25",
+			"to": "1370-11-05"
+		},
+		{
+			"wd": "Q557916",
+			"name": "Jaunutis",
+			"wiki": "Jaunutis",
+			"office": "Q2639920",
+			"from": "1341",
+			"to": "1345"
+		},
+		{
+			"wd": "Q336754",
+			"name": "Algirdas",
+			"wiki": "Algirdas",
+			"office": "Q2639920",
+			"from": "1345",
+			"to": "1377"
+		},
+		{
+			"wd": "Q53998",
+			"name": "Louis I of Hungary",
+			"wiki": "Louis_I_of_Hungary",
+			"office": "Q3273712",
+			"from": "1370-11-17",
+			"to": "1382-09-10"
+		},
+		{
+			"wd": "Q355869",
+			"name": "Kęstutis",
+			"wiki": "Kęstutis",
+			"office": "Q2639920",
+			"from": "1381",
+			"to": "1382"
+		},
+		{
+			"wd": "Q53449",
+			"name": "Jadwiga I of Poland",
+			"wiki": "Jadwiga_of_Poland",
+			"office": "Q3273712",
+			"from": "1384-10-16",
+			"to": "1399-07-17"
+		},
+		{
+			"wd": "Q54049",
+			"name": "Władysław II Jagiełło",
+			"wiki": "Władysław_II_Jagiełło",
+			"office": "Q3273712",
+			"from": "1386-03-04",
+			"to": "1434-06-01"
+		},
+		{
+			"wd": "Q218186",
+			"name": "Vytautas",
+			"wiki": "Vytautas_the_Great",
+			"office": "Q2639920",
+			"from": "1392-08-12",
+			"to": "1430-11-05"
+		},
+		{
+			"wd": "Q392792",
+			"name": "Švitrigaila / Svidrigiello",
+			"wiki": "Švitrigaila",
+			"office": "Q2639920",
+			"from": "1430",
+			"to": "1432"
+		},
+		{
+			"wd": "Q1091376",
+			"name": "Sigismund Kęstutaitis",
+			"wiki": "Sigismund_Kęstutaitis",
+			"office": "Q2639920",
+			"from": "1432",
+			"to": "1440"
+		},
+		{
+			"wd": "Q54053",
+			"name": "Władysław III of Poland",
+			"wiki": "Władysław_III_of_Poland",
+			"office": "Q3273712",
+			"from": "1434-07-25",
+			"to": "1444-11-10"
+		},
+		{
+			"wd": "Q53459",
+			"name": "Casimir IV Jagiellon",
+			"wiki": "Casimir_IV_Jagiellon",
+			"office": "Q2639920",
+			"from": "1440",
+			"to": "1492-06-16"
+		},
+		{
+			"wd": "Q53459",
+			"name": "Casimir IV Jagiellon",
+			"wiki": "Casimir_IV_Jagiellon",
+			"office": "Q3273712",
+			"from": "1447-06-25",
+			"to": "1492-06-07"
+		},
+		{
+			"wd": "Q53451",
+			"name": "John I Albert",
+			"wiki": "John_I_Albert",
+			"office": "Q3273712",
+			"from": "1492-09-23",
+			"to": "1501-06-17"
+		},
+		{
+			"wd": "Q53450",
+			"name": "Alexander Jagiellon",
+			"wiki": "Alexander_Jagiellon",
+			"office": "Q3273712",
+			"from": "1501-12-12",
+			"to": "1506-08-19"
+		},
+		{
+			"wd": "Q54056",
+			"name": "Sigismund I the Old",
+			"wiki": "Sigismund_I_the_Old",
+			"office": "Q3273712",
+			"from": "1507-01-24",
+			"to": "1548-04-01"
+		},
+		{
+			"wd": "Q54058",
+			"name": "Sigismund II Augustus",
+			"wiki": "Sigismund_II_Augustus",
+			"office": "Q3273712",
+			"from": "1530-02-20",
+			"to": "1572-07-07"
+		},
+		{
+			"wd": "Q53448",
+			"name": "Henry III of France",
+			"wiki": "Henry_III_of_France",
+			"office": "Q3273712",
+			"from": "1573-05-11",
+			"to": "1574-06-18"
+		},
+		{
+			"wd": "Q233989",
+			"name": "Anna Jagiellon",
+			"wiki": "Anna_Jagiellon",
+			"office": "Q3273712",
+			"from": "1575-12-13",
+			"to": "1596-09-09"
+		},
+		{
+			"wd": "Q54030",
+			"name": "Stephen Báthory",
+			"wiki": "Stephen_Báthory",
+			"office": "Q3273712",
+			"from": "1576-05-01",
+			"to": "1586-12-12"
+		},
+		{
+			"wd": "Q52940",
+			"name": "Sigismund III Vasa",
+			"wiki": "Sigismund_III_Vasa",
+			"office": "Q3273712",
+			"from": "1587-08-19",
+			"to": "1632-04-19"
+		},
+		{
+			"wd": "Q54054",
+			"name": "Władysław IV Vasa",
+			"wiki": "Władysław_IV_Vasa",
+			"office": "Q3273712",
+			"from": "1632-11-08",
+			"to": "1648-05-20"
+		},
+		{
+			"wd": "Q53452",
+			"name": "John II Casimir Vasa",
+			"wiki": "John_II_Casimir_Vasa",
+			"office": "Q3273712",
+			"from": "1648-11-20",
+			"to": "1668-09-16"
+		},
+		{
+			"wd": "Q54041",
+			"name": "Michał Korybut Wiśniowiecki",
+			"wiki": "Michał_Korybut_Wiśniowiecki",
+			"office": "Q3273712",
+			"from": "1669-06-19",
+			"to": "1673-11-10"
+		},
+		{
+			"wd": "Q53454",
+			"name": "John III Sobieski",
+			"wiki": "John_III_Sobieski",
+			"office": "Q3273712",
+			"from": "1674-05-21",
+			"to": "1696-06-17"
+		},
+		{
+			"wd": "Q53437",
+			"name": "Augustus II the Strong",
+			"wiki": "Augustus_II_the_Strong",
+			"office": "Q3273712",
+			"from": "1697-09-15",
+			"to": "1706-09"
+		},
+		{
+			"wd": "Q54022",
+			"name": "Stanisław Leszczyński",
+			"wiki": "Stanisław_Leszczyński",
+			"office": "Q3273712",
+			"from": "1704-07-12",
+			"to": "1709-07-08"
+		},
+		{
+			"wd": "Q53437",
+			"name": "Augustus II the Strong",
+			"wiki": "Augustus_II_the_Strong",
+			"office": "Q3273712",
+			"from": "1709-10-20",
+			"to": "1733-02-01"
+		},
+		{
+			"wd": "Q54022",
+			"name": "Stanisław Leszczyński",
+			"wiki": "Stanisław_Leszczyński",
+			"office": "Q3273712",
+			"from": "1733-09-12",
+			"to": "1736-01-26"
+		},
+		{
+			"wd": "Q53438",
+			"name": "Augustus III of Poland",
+			"wiki": "Augustus_III_of_Poland",
+			"office": "Q3273712",
+			"from": "1733-10-05",
+			"to": "1763-10-05"
+		},
+		{
+			"wd": "Q53438",
+			"name": "Augustus III of Poland",
+			"wiki": "Augustus_III_of_Poland",
+			"office": "Q2639920",
+			"from": "1734-06-30",
+			"to": "1763-10-05"
+		},
+		{
+			"wd": "Q54019",
+			"name": "Stanisław August Poniatowski",
+			"wiki": "Stanisław_August_Poniatowski",
+			"office": "Q3273712",
+			"from": "1764-09-07",
+			"to": "1795-11-25"
+		},
+		{
+			"wd": "Q40787",
+			"name": "Nicholas II of Russia",
+			"wiki": "Nicholas_II",
+			"office": "Q3273712",
+			"from": "1894-11-01",
+			"to": "1916-11-05"
+		},
+		{
+			"wd": "Q120180",
+			"name": "Alexander III of Russia",
+			"wiki": "Alexander_III_of_Russia",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q53442",
+			"name": "Bolesław IV the Curly",
+			"wiki": "Bolesław_IV_the_Curly",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q53443",
+			"name": "Bolesław V the Chaste",
+			"wiki": "Bolesław_V_the_Chaste",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q53456",
+			"name": "Casimir II the Just",
+			"wiki": "Casimir_II_the_Just",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q464674",
+			"name": "François Louis, Prince of Conti",
+			"wiki": "François_Louis,_Prince_of_Conti",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q2128810",
+			"name": "Helen of Znojmo",
+			"wiki": "Helena_of_Znojmo",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q53460",
+			"name": "Konrad I of Masovia",
+			"wiki": "Konrad_I_of_Masovia",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q53994",
+			"name": "Leszek II the Black",
+			"wiki": "Leszek_II_the_Black",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q263296",
+			"name": "Maria Dobroniega of Kiev",
+			"wiki": "Maria_Dobroniega_of_Kiev",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q547527",
+			"name": "Maria Karolina Sobieska",
+			"wiki": "Maria_Karolina_Sobieska",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q161831",
+			"name": "Siemomysl",
+			"wiki": "Siemomysł",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q52940",
+			"name": "Sigismund III Vasa",
+			"wiki": "Sigismund_III_Vasa",
+			"office": "Q2639920"
+		},
+		{
+			"wd": "Q367578",
+			"name": "Vladislaus II of Bohemia",
+			"wiki": "Vladislaus_II,_Duke_and_King_of_Bohemia",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q54046",
+			"name": "Władysław I Herman",
+			"wiki": "Władysław_I_Herman",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q54052",
+			"name": "Władysław III Spindleshanks",
+			"wiki": "Władysław_III_Spindleshanks",
+			"office": "Q3273712"
+		},
+		{
+			"wd": "Q167992",
+			"name": "Zbigniew of Poland",
+			"wiki": "Zbigniew_(duke_of_Poland)",
+			"office": "Q3273712"
+		}
+	]
+}

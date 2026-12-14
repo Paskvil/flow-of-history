@@ -1,0 +1,34 @@
+{
+	"wd": "Q155019",
+	"name": "Duchy of Lorraine",
+	"wiki": "Duchy_of_Lorraine",
+	"importance": 45,
+	"from": "959",
+	"to": "1766",
+	"point": [
+		6.183611,
+		48.692778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3113477"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21096112",
+			"name": "Duke of Lorraine",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q505005",
+			"name": "Gilbert, Duke of Lorraine",
+			"wiki": "Gilbert,_Duke_of_Lorraine",
+			"office": "Q21096112"
+		}
+	]
+}

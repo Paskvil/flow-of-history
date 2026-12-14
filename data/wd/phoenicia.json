@@ -1,0 +1,19 @@
+{
+	"wd": "Q41642",
+	"name": "Phoenicia",
+	"wiki": "Phoenicia",
+	"importance": 106,
+	"from": "-2499?",
+	"to": "-63",
+	"point": [
+		35.65,
+		34.116667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q163329"
+		}
+	]
+}

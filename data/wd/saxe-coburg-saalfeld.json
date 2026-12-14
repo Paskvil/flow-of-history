@@ -1,0 +1,20 @@
+{
+	"wd": "Q700663",
+	"name": "Saxe-Coburg-Saalfeld",
+	"wiki": "Saxe-Coburg-Saalfeld",
+	"importance": 28,
+	"from": "1699",
+	"to": "1825-08-06",
+	"point": [
+		11.354166666,
+		50.650555555
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q123011608",
+			"name": "Prince of Saxe-Coburg-Saalfeld",
+			"via": "P1001"
+		}
+	]
+}

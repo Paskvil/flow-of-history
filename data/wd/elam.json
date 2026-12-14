@@ -1,0 +1,476 @@
+{
+	"wd": "Q128904",
+	"name": "Elam",
+	"wiki": "Elam",
+	"importance": 85,
+	"from": "-2699",
+	"to": "-538",
+	"point": [
+		52.4,
+		29.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q389688"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1196237"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1196237"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q59155756",
+			"name": "ruler of Elam",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q878401",
+			"name": "Kutik-Inshushinak",
+			"wiki": "Puzur-Inshushinak",
+			"office": "Q59155756",
+			"from": "-2239",
+			"to": "-2219"
+		},
+		{
+			"wd": "Q1290550",
+			"name": "Q1290550",
+			"office": "Q59155756",
+			"from": "-691",
+			"to": "-688"
+		},
+		{
+			"wd": "Q889638",
+			"name": "Humban-Haltash I",
+			"office": "Q59155756",
+			"from": "-688",
+			"to": "-680"
+		},
+		{
+			"wd": "Q378980",
+			"name": "Humban-Haltash II",
+			"office": "Q59155756",
+			"from": "-680",
+			"to": "-674"
+		},
+		{
+			"wd": "Q888042",
+			"name": "Urtak",
+			"wiki": "Urtak_(king_of_Elam)",
+			"office": "Q59155756",
+			"from": "-673",
+			"to": "-662"
+		},
+		{
+			"wd": "Q889651",
+			"name": "Tempti-Huban-Inšušinak",
+			"wiki": "Teumman",
+			"office": "Q59155756",
+			"from": "-663",
+			"to": "-652"
+		},
+		{
+			"wd": "Q885563",
+			"name": "Humban-haltash III",
+			"wiki": "Humban-haltash_III",
+			"office": "Q59155756",
+			"from": "-647",
+			"to": "-643"
+		},
+		{
+			"wd": "Q6913101",
+			"name": "Açîna",
+			"wiki": "Açina",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q612444",
+			"name": "Anum-muttabil",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4780892",
+			"name": "Appalaya",
+			"wiki": "Appalaya",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q3503771",
+			"name": "Atamaita",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q757913",
+			"name": "Atta-hushu",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4825828",
+			"name": "Autalummash",
+			"wiki": "Autalummash",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2118973",
+			"name": "Chedorlaomer",
+			"wiki": "Chedorlaomer",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1346694",
+			"name": "Eparti II",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q425400",
+			"name": "Hallutush-Inshushinak II",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4497165",
+			"name": "Helu",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4497992",
+			"name": "Hishep-Ratep",
+			"wiki": "Hishep-ratep",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4497992",
+			"name": "Hishep-Ratep",
+			"wiki": "Hishep-ratep",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4497915",
+			"name": "Hita",
+			"wiki": "Khita",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q885563",
+			"name": "Humban-haltash III",
+			"wiki": "Humban-haltash_III",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1556640",
+			"name": "Humban-nikaš II",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q48339090",
+			"name": "Humban-Nikash III",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1636764",
+			"name": "Humban-Numena",
+			"wiki": "Humban-Numena",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q780767",
+			"name": "Humban-tahrah",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q9295028",
+			"name": "Hurbatila",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q889387",
+			"name": "Hutelutush-Inshushinak",
+			"wiki": "Hutelutush-Inshushinak",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4502590",
+			"name": "Hutran-Temti",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q15858754",
+			"name": "Hutran-Tepti",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4197840",
+			"name": "Idaddu I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4197841",
+			"name": "Idaddu II",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q889393",
+			"name": "Igi-Halki",
+			"wiki": "Igi-Halki",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1661003",
+			"name": "Indabibi",
+			"wiki": "Indabibi",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4200673",
+			"name": "Indattu-Napir",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4200674",
+			"name": "Indattu-Temti",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1671883",
+			"name": "Inshushinak-shar-ili",
+			"wiki": "Inshushinak-shar-ili",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1533294",
+			"name": "Kidin-Hutran I",
+			"wiki": "Kidin-Hutran",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q13743235",
+			"name": "Kidin-Hutran III",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1740870",
+			"name": "Kidinu",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4220766",
+			"name": "Kindattu",
+			"wiki": "Kindattu",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1492457",
+			"name": "Kuduzulush I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q972284",
+			"name": "Kutir-Nahhunte I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q323908",
+			"name": "Kutir-Nahhunte III",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q885591",
+			"name": "Kutir-Nahhunte IV",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4269914",
+			"name": "Luh-ishan",
+			"wiki": "Luh-ishan",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4532047",
+			"name": "Lurak-Luhhan",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q3503760",
+			"name": "Martiya",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1964911",
+			"name": "Napiriša-untaš",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1396257",
+			"name": "Pahir-Ishshan",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q48746572",
+			"name": "Peli",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1571972",
+			"name": "Q1571972",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1740868",
+			"name": "Q1740868",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2496664",
+			"name": "Q2496664",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q391574",
+			"name": "Q391574",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4072274",
+			"name": "Q4072274",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4475341",
+			"name": "Q4475341",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q58835644",
+			"name": "Q58835644",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q613170",
+			"name": "Q613170",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q757818",
+			"name": "Q757818",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q757906",
+			"name": "Q757906",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q885379",
+			"name": "Q885379",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2230417",
+			"name": "Schalla",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q391572",
+			"name": "Shilhaha",
+			"wiki": "Shilhaha",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q323897",
+			"name": "Shilhak-Inshushinak",
+			"wiki": "Shilhak-Inshushinak",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q391583",
+			"name": "Shilhina-hamru-Lagamar",
+			"wiki": "Shilhina-hamru-Lagamar",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4419892",
+			"name": "Shimut-Wartash I",
+			"wiki": "Shimut-wartash_I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4524293",
+			"name": "Shirukduh",
+			"wiki": "Shirukduh",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2290815",
+			"name": "Siwepalarhuhpak",
+			"wiki": "Siwe-Palar-Khuppak",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q392714",
+			"name": "Šutruk-Nahhunte III",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q392723",
+			"name": "Šutur-Nahhunte",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2391697",
+			"name": "Tammaritu",
+			"wiki": "Tammaritu_II",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q96479857",
+			"name": "Tammaritu (son of Urtak)",
+			"wiki": "Tammaritu_I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1525323",
+			"name": "Tan-Ruhurater II.",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q4451015",
+			"name": "Tan-Ruhuratir I",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q2403108",
+			"name": "Temti-Agun",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1687831",
+			"name": "Tepti-Ahar",
+			"wiki": "Tepti-Ahar",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1636768",
+			"name": "Ummanigash (son of Urtak)",
+			"wiki": "Ummanigash_(son_of_Urtak)",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q1268414",
+			"name": "Ummanunu",
+			"office": "Q59155756"
+		},
+		{
+			"wd": "Q878671",
+			"name": "Untash-Napirisha",
+			"wiki": "Untash-Napirisha",
+			"office": "Q59155756"
+		}
+	]
+}

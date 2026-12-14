@@ -1,0 +1,97 @@
+{
+	"wd": "Q219",
+	"name": "Bulgaria",
+	"wiki": "Bulgaria",
+	"importance": 361,
+	"state": true,
+	"from": "1878-07-13",
+	"point": [
+		25.5,
+		42.75
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q121932"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q14946265",
+			"name": "President of Bulgaria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q81144",
+			"name": "Petar Mladenov",
+			"wiki": "Petar_Mladenov",
+			"office": "Q14946265",
+			"from": "1990-04-03",
+			"to": "1990-07-06"
+		},
+		{
+			"wd": "Q276567",
+			"name": "Zhelyu Zhelev",
+			"wiki": "Zhelyu_Zhelev",
+			"office": "Q14946265",
+			"from": "1992-01-22",
+			"to": "1997-01-22"
+		},
+		{
+			"wd": "Q81215",
+			"name": "Petar Stoyanov",
+			"wiki": "Petar_Stoyanov",
+			"office": "Q14946265",
+			"from": "1997-01-22",
+			"to": "2002-01-22"
+		},
+		{
+			"wd": "Q57261",
+			"name": "Georgi Parvanov",
+			"wiki": "Georgi_Parvanov",
+			"office": "Q14946265",
+			"from": "2002-01-22",
+			"to": "2012-01-22"
+		},
+		{
+			"wd": "Q295212",
+			"name": "Rosen Plevneliev",
+			"wiki": "Rosen_Plevneliev",
+			"office": "Q14946265",
+			"from": "2012-01-22",
+			"to": "2017-01-22"
+		},
+		{
+			"wd": "Q26257557",
+			"name": "Rumen Radev",
+			"wiki": "Rumen_Radev",
+			"office": "Q14946265",
+			"from": "2017-01-22",
+			"to": "2022-01-22"
+		},
+		{
+			"wd": "Q26257557",
+			"name": "Rumen Radev",
+			"wiki": "Rumen_Radev",
+			"office": "Q14946265",
+			"from": "2022-01-22",
+			"to": "2026-01-23"
+		},
+		{
+			"wd": "Q433338",
+			"name": "Iliana Iotova",
+			"wiki": "Iliana_Iotova",
+			"office": "Q14946265",
+			"from": "2026-01-23"
+		},
+		{
+			"wd": "Q350248",
+			"name": "Vasil Kolarov",
+			"wiki": "Vasil_Kolarov",
+			"office": "Q14946265"
+		}
+	]
+}

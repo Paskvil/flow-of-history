@@ -1,0 +1,730 @@
+{
+	"wd": "Q208169",
+	"name": "Republic of Ragusa",
+	"wiki": "Republic_of_Ragusa",
+	"importance": 59,
+	"from": "1358-06-04",
+	"to": "1806-05-27",
+	"point": [
+		18.06666667,
+		42.65
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q3721547",
+			"name": "Rector",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q90274251",
+			"name": "Marco de Bobali",
+			"office": "Q3721547",
+			"from": "1390"
+		},
+		{
+			"wd": "Q90274026",
+			"name": "Vittorio de Bobali",
+			"office": "Q3721547",
+			"from": "1417"
+		},
+		{
+			"wd": "Q90274030",
+			"name": "Giunio Andrea de Bobali",
+			"office": "Q3721547",
+			"from": "1501"
+		},
+		{
+			"wd": "Q90274252",
+			"name": "Simone de Benessa",
+			"office": "Q3721547",
+			"from": "1504"
+		},
+		{
+			"wd": "Q90274030",
+			"name": "Giunio Andrea de Bobali",
+			"office": "Q3721547",
+			"from": "1507"
+		},
+		{
+			"wd": "Q90274263",
+			"name": "Luca de Bona",
+			"office": "Q3721547",
+			"from": "1510"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1512"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1515"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1518"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1521"
+		},
+		{
+			"wd": "Q90274047",
+			"name": "Giacomo de Bona",
+			"office": "Q3721547",
+			"from": "1522",
+			"to": "1522"
+		},
+		{
+			"wd": "Q90274053",
+			"name": "Bartolo de Bona",
+			"office": "Q3721547",
+			"from": "1523"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1524"
+		},
+		{
+			"wd": "Q90274040",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1527"
+		},
+		{
+			"wd": "Q90274047",
+			"name": "Giacomo de Bona",
+			"office": "Q3721547",
+			"from": "1527"
+		},
+		{
+			"wd": "Q90274151",
+			"name": "Luiggi de Bona",
+			"office": "Q3721547",
+			"from": "1530"
+		},
+		{
+			"wd": "Q90274328",
+			"name": "Michele Giunio de Bobali",
+			"office": "Q3721547",
+			"from": "1531"
+		},
+		{
+			"wd": "Q31198595",
+			"name": "Damjan Beneša",
+			"office": "Q3721547",
+			"from": "1532"
+		},
+		{
+			"wd": "Q90274075",
+			"name": "Francesco de Bona",
+			"office": "Q3721547",
+			"from": "1532"
+		},
+		{
+			"wd": "Q90274151",
+			"name": "Luiggi de Bona",
+			"office": "Q3721547",
+			"from": "1533"
+		},
+		{
+			"wd": "Q31198595",
+			"name": "Damjan Beneša",
+			"office": "Q3721547",
+			"from": "1535"
+		},
+		{
+			"wd": "Q90274075",
+			"name": "Francesco de Bona",
+			"office": "Q3721547",
+			"from": "1535"
+		},
+		{
+			"wd": "Q90274151",
+			"name": "Luiggi de Bona",
+			"office": "Q3721547",
+			"from": "1535"
+		},
+		{
+			"wd": "Q90274351",
+			"name": "Michele Simone de Bobali",
+			"office": "Q3721547",
+			"from": "1537"
+		},
+		{
+			"wd": "Q31198595",
+			"name": "Damjan Beneša",
+			"office": "Q3721547",
+			"from": "1538"
+		},
+		{
+			"wd": "Q90274075",
+			"name": "Francesco de Bona",
+			"office": "Q3721547",
+			"from": "1539"
+		},
+		{
+			"wd": "Q90274328",
+			"name": "Michele Giunio de Bobali",
+			"office": "Q3721547",
+			"from": "1543"
+		},
+		{
+			"wd": "Q90274159",
+			"name": "Zuppano de Bona",
+			"office": "Q3721547",
+			"from": "1548"
+		},
+		{
+			"wd": "Q90274159",
+			"name": "Zuppano de Bona",
+			"office": "Q3721547",
+			"from": "1555"
+		},
+		{
+			"wd": "Q90274391",
+			"name": "Geronimo Sigismondo de Bobali",
+			"office": "Q3721547",
+			"from": "1559"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1559"
+		},
+		{
+			"wd": "Q90274164",
+			"name": "Luciano de Bona",
+			"office": "Q3721547",
+			"from": "1560"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1562"
+		},
+		{
+			"wd": "Q90274170",
+			"name": "Simone de Bobali",
+			"office": "Q3721547",
+			"from": "1563"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1565"
+		},
+		{
+			"wd": "Q90274177",
+			"name": "Lorenzo Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1565"
+		},
+		{
+			"wd": "Q1764051",
+			"name": "Nikola Vitov Gučetić",
+			"wiki": "Nikola_Vitov_Gučetić",
+			"office": "Q3721547",
+			"from": "1568"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1569"
+		},
+		{
+			"wd": "Q90274177",
+			"name": "Lorenzo Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1570"
+		},
+		{
+			"wd": "Q1764051",
+			"name": "Nikola Vitov Gučetić",
+			"wiki": "Nikola_Vitov_Gučetić",
+			"office": "Q3721547",
+			"from": "1570"
+		},
+		{
+			"wd": "Q90274179",
+			"name": "Jacopo Antonio de Benessa",
+			"office": "Q3721547",
+			"from": "1571"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1572"
+		},
+		{
+			"wd": "Q90274179",
+			"name": "Jacopo Antonio de Benessa",
+			"office": "Q3721547",
+			"from": "1573"
+		},
+		{
+			"wd": "Q90274167",
+			"name": "Giunio Michele de Bobali",
+			"office": "Q3721547",
+			"from": "1575"
+		},
+		{
+			"wd": "Q90274179",
+			"name": "Jacopo Antonio de Benessa",
+			"office": "Q3721547",
+			"from": "1575"
+		},
+		{
+			"wd": "Q90274448",
+			"name": "Giorgio de Menze",
+			"office": "Q3721547",
+			"from": "1576"
+		},
+		{
+			"wd": "Q1764051",
+			"name": "Nikola Vitov Gučetić",
+			"wiki": "Nikola_Vitov_Gučetić",
+			"office": "Q3721547",
+			"from": "1576"
+		},
+		{
+			"wd": "Q90274184",
+			"name": "Natalis de Proculo",
+			"office": "Q3721547",
+			"from": "1578"
+		},
+		{
+			"wd": "Q90274179",
+			"name": "Jacopo Antonio de Benessa",
+			"office": "Q3721547",
+			"from": "1579"
+		},
+		{
+			"wd": "Q90274187",
+			"name": "Antonio de Bona",
+			"office": "Q3721547",
+			"from": "1580"
+		},
+		{
+			"wd": "Q90274164",
+			"name": "Luciano de Bona",
+			"office": "Q3721547",
+			"from": "1580"
+		},
+		{
+			"wd": "Q90274190",
+			"name": "Giovanni de Binciola",
+			"office": "Q3721547",
+			"from": "1588"
+		},
+		{
+			"wd": "Q90274191",
+			"name": "Matteo de Benessa",
+			"office": "Q3721547",
+			"from": "1589"
+		},
+		{
+			"wd": "Q90274192",
+			"name": "Geronimo de Buchia",
+			"office": "Q3721547",
+			"from": "1591"
+		},
+		{
+			"wd": "Q90274193",
+			"name": "Aloysius de Saraca",
+			"office": "Q3721547",
+			"from": "1592"
+		},
+		{
+			"wd": "Q90274194",
+			"name": "Francesco de Caboga",
+			"office": "Q3721547",
+			"from": "1611"
+		},
+		{
+			"wd": "Q90274462",
+			"name": "Biagio de Gondola",
+			"office": "Q3721547",
+			"from": "1612"
+		},
+		{
+			"wd": "Q90274195",
+			"name": "Luciano de Caboga",
+			"office": "Q3721547",
+			"from": "1651"
+		},
+		{
+			"wd": "Q90274467",
+			"name": "Luca de Sorgo",
+			"office": "Q3721547",
+			"from": "1652"
+		},
+		{
+			"wd": "Q90274197",
+			"name": "Francesco de Ghetaldi",
+			"office": "Q3721547",
+			"from": "1654"
+		},
+		{
+			"wd": "Q90274199",
+			"name": "Marino de Proculo",
+			"office": "Q3721547",
+			"from": "1655"
+		},
+		{
+			"wd": "Q1637923",
+			"name": "Ivan Bunić Vučić",
+			"wiki": "Ivan_Bunić_Vučić",
+			"office": "Q3721547",
+			"from": "1658"
+		},
+		{
+			"wd": "Q90274199",
+			"name": "Marino de Proculo",
+			"office": "Q3721547",
+			"from": "1661"
+		},
+		{
+			"wd": "Q90274496",
+			"name": "Francesco Sigismondo de Sorgo",
+			"office": "Q3721547",
+			"from": "1662"
+		},
+		{
+			"wd": "Q90274503",
+			"name": "Simone de Menze",
+			"office": "Q3721547",
+			"from": "1664"
+		},
+		{
+			"wd": "Q90274200",
+			"name": "Luca de Resti",
+			"office": "Q3721547",
+			"from": "1665"
+		},
+		{
+			"wd": "Q90274201",
+			"name": "Michele de Menze",
+			"office": "Q3721547",
+			"from": "1667"
+		},
+		{
+			"wd": "Q90274203",
+			"name": "Marino de Sorgo",
+			"office": "Q3721547",
+			"from": "1670"
+		},
+		{
+			"wd": "Q90274205",
+			"name": "Giovanni Matteo de Ghetaldi",
+			"office": "Q3721547",
+			"from": "1671"
+		},
+		{
+			"wd": "Q90275696",
+			"name": "Geronimo de Menze",
+			"office": "Q3721547",
+			"from": "1672"
+		},
+		{
+			"wd": "Q90274206",
+			"name": "Clemente de Menze",
+			"office": "Q3721547",
+			"from": "1680"
+		},
+		{
+			"wd": "Q90274207",
+			"name": "Matteo de Bona",
+			"office": "Q3721547",
+			"from": "1681"
+		},
+		{
+			"wd": "Q90274208",
+			"name": "Niccolò de Binciola",
+			"office": "Q3721547",
+			"from": "1682"
+		},
+		{
+			"wd": "Q90274210",
+			"name": "Sigismondo de Gondola",
+			"office": "Q3721547",
+			"from": "1684"
+		},
+		{
+			"wd": "Q90274213",
+			"name": "Giovanni Sigismondo de Gondola",
+			"office": "Q3721547",
+			"from": "1700"
+		},
+		{
+			"wd": "Q90274522",
+			"name": "Giunio de Gozze",
+			"office": "Q3721547",
+			"from": "1703"
+		},
+		{
+			"wd": "Q90274531",
+			"name": "Giovanni de Menze",
+			"office": "Q3721547",
+			"from": "1706"
+		},
+		{
+			"wd": "Q90274537",
+			"name": "Francesco de Tudisi",
+			"office": "Q3721547",
+			"from": "1707"
+		},
+		{
+			"wd": "Q90274214",
+			"name": "Gunio de Gozze",
+			"office": "Q3721547",
+			"from": "1708"
+		},
+		{
+			"wd": "Q90274215",
+			"name": "Luca Marino de Sorgo",
+			"office": "Q3721547",
+			"from": "1710"
+		},
+		{
+			"wd": "Q90274547",
+			"name": "Giovanni de Gozze",
+			"office": "Q3721547",
+			"from": "1726"
+		},
+		{
+			"wd": "Q90274218",
+			"name": "Giovanni de Basilio",
+			"office": "Q3721547",
+			"from": "1727"
+		},
+		{
+			"wd": "Q90274220",
+			"name": "Vladislavo de Sorgo",
+			"office": "Q3721547",
+			"from": "1728"
+		},
+		{
+			"wd": "Q90274547",
+			"name": "Giovanni de Gozze",
+			"office": "Q3721547",
+			"from": "1729"
+		},
+		{
+			"wd": "Q23889301",
+			"name": "Giunio Resti",
+			"office": "Q3721547",
+			"from": "1730"
+		},
+		{
+			"wd": "Q90274224",
+			"name": "Giovanni de Sorgo",
+			"office": "Q3721547",
+			"from": "1761"
+		},
+		{
+			"wd": "Q90274225",
+			"name": "Matteo de Zamagna",
+			"office": "Q3721547",
+			"from": "1762"
+		},
+		{
+			"wd": "Q90274226",
+			"name": "Balthazaro de Gozze",
+			"office": "Q3721547",
+			"from": "1763"
+		},
+		{
+			"wd": "Q90274227",
+			"name": "Niccolò de Proculo",
+			"office": "Q3721547",
+			"from": "1764"
+		},
+		{
+			"wd": "Q90274228",
+			"name": "Luca de Giorgi",
+			"office": "Q3721547",
+			"from": "1765"
+		},
+		{
+			"wd": "Q90274229",
+			"name": "Antonio de Resti",
+			"office": "Q3721547",
+			"from": "1767"
+		},
+		{
+			"wd": "Q90274230",
+			"name": "Savino de Giorgi",
+			"office": "Q3721547",
+			"from": "1768"
+		},
+		{
+			"wd": "Q90274231",
+			"name": "Giovanni Raffaele de Gozze",
+			"office": "Q3721547",
+			"from": "1770"
+		},
+		{
+			"wd": "Q90275720",
+			"name": "Marino de Natali",
+			"office": "Q3721547",
+			"from": "1770"
+		},
+		{
+			"wd": "Q90274227",
+			"name": "Niccolò de Proculo",
+			"office": "Q3721547",
+			"from": "1773"
+		},
+		{
+			"wd": "Q90274233",
+			"name": "Martoliza de Bosdari",
+			"office": "Q3721547",
+			"from": "1775"
+		},
+		{
+			"wd": "Q90274236",
+			"name": "Luca de Zamagna",
+			"office": "Q3721547",
+			"from": "1776"
+		},
+		{
+			"wd": "Q90274226",
+			"name": "Balthazaro de Gozze",
+			"office": "Q3721547",
+			"from": "1777"
+		},
+		{
+			"wd": "Q90274241",
+			"name": "Marino de Giorgi",
+			"office": "Q3721547",
+			"from": "1797"
+		},
+		{
+			"wd": "Q90274244",
+			"name": "Clemente de Menze",
+			"office": "Q3721547",
+			"from": "1798"
+		},
+		{
+			"wd": "Q90274243",
+			"name": "Giovanni de Basilio",
+			"office": "Q3721547",
+			"from": "1798"
+		},
+		{
+			"wd": "Q90274249",
+			"name": "Matteo de Zamagna",
+			"office": "Q3721547",
+			"from": "1798"
+		},
+		{
+			"wd": "Q90274247",
+			"name": "Marino de Bona",
+			"office": "Q3721547",
+			"from": "1800"
+		},
+		{
+			"wd": "Q90274582",
+			"name": "Francesco de Gozze",
+			"office": "Q3721547",
+			"from": "1801"
+		},
+		{
+			"wd": "Q90274604",
+			"name": "Antonio Marino de Caboga",
+			"office": "Q3721547",
+			"from": "1802"
+		},
+		{
+			"wd": "Q90274248",
+			"name": "Matteo de Ghetaldi",
+			"office": "Q3721547",
+			"from": "1802"
+		},
+		{
+			"wd": "Q90274592",
+			"name": "Simone de Giorgi",
+			"office": "Q3721547",
+			"from": "1808"
+		},
+		{
+			"wd": "Q90275683",
+			"name": "Francesco de Gondola",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274488",
+			"name": "Luca de Gozze",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90267158",
+			"name": "Marco Mauroceno",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274212",
+			"name": "Matteo de Gondola",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90274154",
+			"name": "Matteo Francesco de Bobali",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q1764051",
+			"name": "Nikola Vitov Gučetić",
+			"wiki": "Nikola_Vitov_Gučetić",
+			"office": "Q3721547"
+		},
+		{
+			"wd": "Q90275668",
+			"name": "Pasquale Francesco de Cerva",
+			"office": "Q3721547"
+		}
+	]
+}

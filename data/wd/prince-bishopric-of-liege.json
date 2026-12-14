@@ -1,0 +1,39 @@
+{
+	"wd": "Q158835",
+	"name": "Prince-Bishopric of Liège",
+	"wiki": "Prince-Bishopric_of_Liège",
+	"importance": 42,
+	"from": "985",
+	"to": "1795",
+	"point": [
+		5.5,
+		50.66666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q688859"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3456469"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3294806"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3456469"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q707584"
+		}
+	]
+}

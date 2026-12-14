@@ -1,0 +1,47 @@
+{
+	"wd": "Q140359",
+	"name": "First Czechoslovak Republic",
+	"wiki": "First_Czechoslovak_Republic",
+	"importance": 42,
+	"from": "1918",
+	"to": "1938",
+	"point": [
+		14.4667,
+		50.0833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2010024"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12054859"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q268970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q533534"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q686971"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q696970"
+		}
+	]
+}

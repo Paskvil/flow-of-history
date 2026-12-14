@@ -1,0 +1,34 @@
+{
+	"wd": "Q684030",
+	"name": "Principality of Serbia",
+	"wiki": "Principality_of_Serbia",
+	"importance": 43,
+	"from": "1815",
+	"to": "1882",
+	"point": [
+		20.4625,
+		44.810833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q241748"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12560"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q878319"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q121199695",
+			"name": "Prince of Serbia",
+			"via": "P1001"
+		}
+	]
+}

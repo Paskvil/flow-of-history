@@ -1,0 +1,27 @@
+{
+	"wd": "Q154849",
+	"name": "Grand Duchy of Tuscany",
+	"wiki": "Grand_Duchy_of_Tuscany",
+	"importance": 62,
+	"from": "1569-09-06",
+	"to": "1860",
+	"point": [
+		11,
+		43
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2268597"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2252973"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2393278"
+		}
+	]
+}

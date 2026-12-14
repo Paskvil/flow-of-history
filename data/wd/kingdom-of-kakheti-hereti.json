@@ -1,0 +1,35 @@
+{
+	"wd": "Q7216494",
+	"name": "First Kingdom of Kakheti",
+	"wiki": "Kingdom_of_Kakheti-Hereti",
+	"importance": 13,
+	"from": "1020",
+	"to": "1104",
+	"point": [
+		45.47315,
+		41.91978
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q154667"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q230"
+		},
+		{
+			"type": "follows",
+			"wd": "Q187461"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2919785"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q154667"
+		}
+	]
+}

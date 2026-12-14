@@ -1,0 +1,47 @@
+{
+	"wd": "Q838931",
+	"name": "Kingdom of Italy",
+	"wiki": "Kingdom_of_Italy_(Holy_Roman_Empire)",
+	"importance": 41,
+	"from": "961",
+	"to": "1806-08-06",
+	"point": [
+		11,
+		44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q131964"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q142"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q170174"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q213353"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q223793"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q4948"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q659312"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q854415"
+		}
+	]
+}

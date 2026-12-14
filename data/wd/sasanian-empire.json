@@ -1,0 +1,459 @@
+{
+	"wd": "Q83891",
+	"name": "Sasanian Empire",
+	"wiki": "Sasanian_Empire",
+	"importance": 108,
+	"from": "224",
+	"to": "651",
+	"point": [
+		53,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q11936115"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q11955566"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q12490507"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q17014713"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2472640"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2816439"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1275158"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19276517"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1986139"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28108903",
+			"name": "emperor of the Sasanian Empire",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q43184",
+			"name": "list of shahenshahs of the Sassanid Empire",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q938153",
+			"name": "King of Kings",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q8423",
+			"name": "Cyrus the Great",
+			"wiki": "Cyrus_the_Great",
+			"office": "Q938153",
+			"from": "-558",
+			"to": "-529"
+		},
+		{
+			"wd": "Q182483",
+			"name": "Cambyses II",
+			"wiki": "Cambyses_II",
+			"office": "Q938153",
+			"from": "-529",
+			"to": "-521"
+		},
+		{
+			"wd": "Q242267",
+			"name": "Bardiya",
+			"wiki": "Bardiya",
+			"office": "Q938153",
+			"from": "-521",
+			"to": "-521-09-23"
+		},
+		{
+			"wd": "Q44387",
+			"name": "Darius I",
+			"wiki": "Darius_the_Great",
+			"office": "Q938153",
+			"from": "-521-09-23",
+			"to": "-485-09-26"
+		},
+		{
+			"wd": "Q129165",
+			"name": "Xerxes I",
+			"wiki": "Xerxes_I",
+			"office": "Q938153",
+			"from": "-485-10",
+			"to": "-464-08"
+		},
+		{
+			"wd": "Q298631",
+			"name": "Sogdianus",
+			"wiki": "Sogdianus",
+			"office": "Q938153",
+			"from": "-423",
+			"to": "-422"
+		},
+		{
+			"wd": "Q272043",
+			"name": "Xerxes II",
+			"wiki": "Xerxes_II",
+			"office": "Q938153",
+			"from": "-423",
+			"to": "-423"
+		},
+		{
+			"wd": "Q202236",
+			"name": "Darius II",
+			"wiki": "Darius_II",
+			"office": "Q938153",
+			"from": "-422"
+		},
+		{
+			"wd": "Q260783",
+			"name": "Arses",
+			"wiki": "Arses_of_Persia",
+			"office": "Q938153",
+			"from": "-337",
+			"to": "-335"
+		},
+		{
+			"wd": "Q102865",
+			"name": "Darius III",
+			"wiki": "Darius_III",
+			"office": "Q938153",
+			"from": "-335",
+			"to": "-329"
+		},
+		{
+			"wd": "Q467466",
+			"name": "Musa of Parthia",
+			"wiki": "Musa_of_Parthia",
+			"office": "Q938153",
+			"from": "-1",
+			"to": "4"
+		},
+		{
+			"wd": "Q1397542",
+			"name": "Gondophares",
+			"wiki": "Gondophares",
+			"office": "Q938153",
+			"from": "19",
+			"to": "49"
+		},
+		{
+			"wd": "Q371319",
+			"name": "Ardashir I",
+			"wiki": "Ardashir_I",
+			"office": "Q28108903",
+			"from": "224-04-28",
+			"to": "242-02"
+		},
+		{
+			"wd": "Q191455",
+			"name": "Shapur I",
+			"wiki": "Shapur_I",
+			"office": "Q28108903",
+			"from": "240-04-12",
+			"to": "270-05"
+		},
+		{
+			"wd": "Q310287",
+			"name": "Hormizd I",
+			"wiki": "Hormizd_I",
+			"office": "Q28108903",
+			"from": "270-05",
+			"to": "271-06"
+		},
+		{
+			"wd": "Q310215",
+			"name": "Bahram I",
+			"wiki": "Bahram_I",
+			"office": "Q28108903",
+			"from": "271-06",
+			"to": "274-09"
+		},
+		{
+			"wd": "Q299255",
+			"name": "Bahram II",
+			"wiki": "Bahram_II",
+			"office": "Q28108903",
+			"from": "274",
+			"to": "293"
+		},
+		{
+			"wd": "Q304722",
+			"name": "Bahram III",
+			"wiki": "Bahram_III",
+			"office": "Q28108903",
+			"from": "293",
+			"to": "293"
+		},
+		{
+			"wd": "Q264903",
+			"name": "Narseh",
+			"wiki": "Narseh",
+			"office": "Q28108903",
+			"from": "293",
+			"to": "302"
+		},
+		{
+			"wd": "Q313599",
+			"name": "Hormizd II",
+			"wiki": "Hormizd_II",
+			"office": "Q28108903",
+			"from": "302",
+			"to": "309"
+		},
+		{
+			"wd": "Q1937609",
+			"name": "Adhur Narseh",
+			"wiki": "Adur_Narseh",
+			"office": "Q28108903",
+			"from": "309-02",
+			"to": "309-03"
+		},
+		{
+			"wd": "Q234860",
+			"name": "Shapur II",
+			"wiki": "Shapur_II",
+			"office": "Q28108903",
+			"from": "309",
+			"to": "379"
+		},
+		{
+			"wd": "Q310311",
+			"name": "Ardashir II",
+			"wiki": "Ardashir_II",
+			"office": "Q28108903",
+			"from": "379",
+			"to": "383"
+		},
+		{
+			"wd": "Q310267",
+			"name": "Shapur III",
+			"wiki": "Shapur_III",
+			"office": "Q28108903",
+			"from": "383",
+			"to": "388-12"
+		},
+		{
+			"wd": "Q313644",
+			"name": "Bahram IV",
+			"wiki": "Bahram_IV",
+			"office": "Q28108903",
+			"from": "388",
+			"to": "399"
+		},
+		{
+			"wd": "Q217290",
+			"name": "Yazdegerd I",
+			"wiki": "Yazdegerd_I",
+			"office": "Q28108903",
+			"from": "399",
+			"to": "420-01-22"
+		},
+		{
+			"wd": "Q1985912",
+			"name": "Shapur IV",
+			"wiki": "Shapur_IV",
+			"office": "Q28108903",
+			"from": "420-01-22",
+			"to": "420"
+		},
+		{
+			"wd": "Q299271",
+			"name": "Bahram V",
+			"wiki": "Bahram_V",
+			"office": "Q28108903",
+			"from": "420",
+			"to": "438"
+		},
+		{
+			"wd": "Q3196212",
+			"name": "Khosrau the Usurper",
+			"wiki": "Khosrow_(son_of_Bahram_IV)",
+			"office": "Q28108903",
+			"from": "420",
+			"to": "420"
+		},
+		{
+			"wd": "Q310303",
+			"name": "Yazdegerd II",
+			"wiki": "Yazdegerd_II",
+			"office": "Q28108903",
+			"from": "438",
+			"to": "457"
+		},
+		{
+			"wd": "Q315929",
+			"name": "Hormizd III",
+			"wiki": "Hormizd_III",
+			"office": "Q28108903",
+			"from": "457",
+			"to": "459"
+		},
+		{
+			"wd": "Q310233",
+			"name": "Peroz I",
+			"wiki": "Peroz_I",
+			"office": "Q28108903",
+			"from": "459",
+			"to": "484"
+		},
+		{
+			"wd": "Q313612",
+			"name": "Balash",
+			"wiki": "Balash",
+			"office": "Q28108903",
+			"from": "484",
+			"to": "488"
+		},
+		{
+			"wd": "Q244071",
+			"name": "Kavad I",
+			"wiki": "Kavad_I",
+			"office": "Q938153",
+			"from": "488",
+			"to": "496"
+		},
+		{
+			"wd": "Q244071",
+			"name": "Kavad I",
+			"wiki": "Kavad_I",
+			"office": "Q938153",
+			"from": "498",
+			"to": "531"
+		},
+		{
+			"wd": "Q207381",
+			"name": "Khosrow I",
+			"wiki": "Khosrow_I",
+			"office": "Q28108903",
+			"from": "531-09-15",
+			"to": "579-02-02"
+		},
+		{
+			"wd": "Q315902",
+			"name": "Hormizd IV",
+			"wiki": "Hormizd_IV",
+			"office": "Q28108903",
+			"from": "579",
+			"to": "590"
+		},
+		{
+			"wd": "Q212732",
+			"name": "Khosrow II",
+			"wiki": "Khosrow_II",
+			"office": "Q28108903",
+			"from": "590"
+		},
+		{
+			"wd": "Q212732",
+			"name": "Khosrow II",
+			"wiki": "Khosrow_II",
+			"office": "Q28108903",
+			"from": "591",
+			"to": "628-03-02"
+		},
+		{
+			"wd": "Q315873",
+			"name": "Kavadh II",
+			"wiki": "Kavad_II",
+			"office": "Q28108903",
+			"from": "628-02-28",
+			"to": "628-09-09"
+		},
+		{
+			"wd": "Q313629",
+			"name": "Ardashir III",
+			"wiki": "Ardashir_III",
+			"office": "Q28108903",
+			"from": "628-09-09",
+			"to": "630-04-30"
+		},
+		{
+			"wd": "Q347447",
+			"name": "Shahrbaraz",
+			"wiki": "Shahrbaraz",
+			"office": "Q28108903",
+			"from": "630-04-30",
+			"to": "630-06-12"
+		},
+		{
+			"wd": "Q271282",
+			"name": "Azarmidokht",
+			"wiki": "Azarmidokht",
+			"office": "Q28108903",
+			"from": "630",
+			"to": "631"
+		},
+		{
+			"wd": "Q5680831",
+			"name": "Farrokh Hormizd",
+			"wiki": "Farrukh_Hormizd",
+			"office": "Q28108903",
+			"from": "630",
+			"to": "631"
+		},
+		{
+			"wd": "Q208463",
+			"name": "Yazdegerd III",
+			"wiki": "Yazdegerd_III",
+			"office": "Q28108903",
+			"from": "632-06-19",
+			"to": "651"
+		},
+		{
+			"wd": "Q189689",
+			"name": "Artaxerxes I",
+			"wiki": "Artaxerxes_I",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q188472",
+			"name": "Artaxerxes II",
+			"wiki": "Artaxerxes_II",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q192867",
+			"name": "Artaxerxes III",
+			"wiki": "Artaxerxes_III",
+			"office": "Q938153",
+			"to": "-337"
+		},
+		{
+			"wd": "Q311283",
+			"name": "Bahram Chobin",
+			"wiki": "Bahram_Chobin",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q557609",
+			"name": "Gaumata",
+			"wiki": "Gaumata",
+			"office": "Q938153"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q2288441",
+	"name": "Kingdom of Candia",
+	"wiki": "Kingdom_of_Candia",
+	"importance": 23,
+	"from": "1205",
+	"to": "1669",
+	"point": [
+		25.1333,
+		35.3167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2599571"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5004694"
+		}
+	]
+}

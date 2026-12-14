@@ -1,0 +1,19 @@
+{
+	"wd": "Q33242",
+	"name": "Lower Burgundy",
+	"wiki": "Lower_Burgundy",
+	"importance": 24,
+	"from": "855-09-23",
+	"to": "933",
+	"point": [
+		6,
+		44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3271735"
+		}
+	]
+}

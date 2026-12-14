@@ -1,0 +1,52 @@
+{
+	"wd": "Q157070",
+	"name": "County of Flanders",
+	"wiki": "County_of_Flanders",
+	"importance": 47,
+	"from": "866",
+	"to": "1797-10-17",
+	"point": [
+		3.72,
+		51.06
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1824016",
+			"name": "Count of Flanders",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q469598",
+			"name": "Baldwin V, Count of Hainaut",
+			"wiki": "Baldwin_V_of_Hainaut",
+			"office": "Q1824016",
+			"from": "1191",
+			"to": "1194"
+		},
+		{
+			"wd": "Q298896",
+			"name": "Baldwin I of Constantinople",
+			"wiki": "Baldwin_I,_Latin_Emperor",
+			"office": "Q1824016",
+			"from": "1194",
+			"to": "1205"
+		},
+		{
+			"wd": "Q466311",
+			"name": "Joan, Countess of Flanders",
+			"wiki": "Joan,_Countess_of_Flanders",
+			"office": "Q1824016",
+			"from": "1205",
+			"to": "1244"
+		}
+	]
+}

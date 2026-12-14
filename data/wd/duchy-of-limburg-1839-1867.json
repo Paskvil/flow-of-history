@@ -1,0 +1,27 @@
+{
+	"wd": "Q376009",
+	"name": "Duchy of Limburg",
+	"wiki": "Duchy_of_Limburg_(1839–1867)",
+	"importance": 23,
+	"from": "1839",
+	"to": "1866",
+	"point": [
+		5.933333333,
+		51.216666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1093"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1569278"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15864"
+		}
+	]
+}

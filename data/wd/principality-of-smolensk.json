@@ -1,0 +1,45 @@
+{
+	"wd": "Q1483495",
+	"name": "Principality of Smolensk",
+	"wiki": "Principality_of_Smolensk",
+	"importance": 23,
+	"from": "1010?",
+	"to": "1508",
+	"point": [
+		32.045277777,
+		54.782777777
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q112152621",
+			"name": "Grand Prince of Smolensk",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q4439380",
+			"name": "Stanislav Vladimirovich of Kyiv, Prince of Smolensk",
+			"office": "Q112152621",
+			"from": "1010",
+			"to": "1015"
+		},
+		{
+			"wd": "Q4130535",
+			"name": "Vyacheslav Yaroslavich",
+			"wiki": "Vyacheslav_Yaroslavich",
+			"office": "Q112152621",
+			"from": "1054",
+			"to": "1057"
+		},
+		{
+			"wd": "Q4197646",
+			"name": "Igor Yaroslavich",
+			"wiki": "Igor_Yaroslavich",
+			"office": "Q112152621",
+			"from": "1057",
+			"to": "1060"
+		}
+	]
+}

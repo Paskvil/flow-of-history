@@ -1,0 +1,27 @@
+{
+	"wd": "Q10416611",
+	"name": "Vandal Kingdom",
+	"wiki": "Vandal_Kingdom",
+	"importance": 46,
+	"from": "435",
+	"to": "534",
+	"point": [
+		10.314722,
+		36.886667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3910149"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q181238"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	]
+}

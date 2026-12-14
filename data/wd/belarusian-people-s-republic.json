@@ -1,0 +1,23 @@
+{
+	"wd": "Q842199",
+	"name": "Belarusian People's Republic",
+	"wiki": "Belarusian_People's_Republic",
+	"importance": 48,
+	"from": "1918-03-25",
+	"to": "1919",
+	"point": [
+		23.816666666,
+		53.666666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2895"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q68678"
+		}
+	]
+}

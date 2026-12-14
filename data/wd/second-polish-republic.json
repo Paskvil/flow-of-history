@@ -1,0 +1,83 @@
+{
+	"wd": "Q207272",
+	"name": "Second Polish Republic",
+	"wiki": "Second_Polish_Republic",
+	"importance": 67,
+	"from": "1918-11-16",
+	"to": "1939-09-28",
+	"point": [
+		21.011111111,
+		52.23
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q15180"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q154401"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q156111"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q210846"
+		},
+		{
+			"type": "follows",
+			"wd": "Q139319"
+		},
+		{
+			"type": "follows",
+			"wd": "Q28513"
+		},
+		{
+			"type": "follows",
+			"wd": "Q43287"
+		},
+		{
+			"type": "follows",
+			"wd": "Q696908"
+		},
+		{
+			"type": "follows",
+			"wd": "Q76236"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q116080"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q210846"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q211274"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q533534"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q696908"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7308003"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9301958"
+		}
+	]
+}

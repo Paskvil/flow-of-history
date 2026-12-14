@@ -1,0 +1,52 @@
+{
+	"wd": "Q956357",
+	"name": "Kingdom of Hejaz",
+	"wiki": "Kingdom_of_Hejaz",
+	"importance": 48,
+	"from": "1916-06-10",
+	"to": "1926-01-08",
+	"point": [
+		39.82611111,
+		21.4225
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1756546"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7489715"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3558385"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28548469",
+			"name": "King of Hejaz",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q128906",
+			"name": "Hussein bin Ali",
+			"wiki": "Hussein,_King_of_Hejaz",
+			"office": "Q28548469",
+			"from": "1916-10",
+			"to": "1924-10-03"
+		},
+		{
+			"wd": "Q2304055",
+			"name": "Ali of Hejaz",
+			"wiki": "Ali_bin_Hussein,_King_of_Hejaz",
+			"office": "Q28548469",
+			"from": "1924-10-03",
+			"to": "1925-12-19"
+		}
+	]
+}

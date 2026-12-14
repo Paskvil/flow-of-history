@@ -1,0 +1,644 @@
+{
+	"wd": "Q1122980",
+	"name": "Comtat Venaissin",
+	"wiki": "Comtat_Venaissin",
+	"importance": 33,
+	"from": "1274",
+	"to": "1791-09-14",
+	"point": [
+		5,
+		44.08333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q69323"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q94440611",
+			"name": "papal vice-legate",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2832758",
+			"name": "Alessandro Campeggio",
+			"wiki": "Alessandro_Campeggio",
+			"office": "Q94440611",
+			"from": "1542",
+			"to": "1544"
+		},
+		{
+			"wd": "Q2857477",
+			"name": "Antonio Trivulzio, iuniore",
+			"wiki": "Antonio_Trivulzio,_iuniore",
+			"office": "Q94440611",
+			"from": "1544",
+			"to": "1547"
+		},
+		{
+			"wd": "Q94443729",
+			"name": "Camille Mentuato",
+			"office": "Q94440611",
+			"from": "1547",
+			"to": "1552"
+		},
+		{
+			"wd": "Q3526370",
+			"name": "Théodore-Jean de Clermont-Tallard",
+			"office": "Q94440611",
+			"from": "1553",
+			"to": "1553"
+		},
+		{
+			"wd": "Q94443731",
+			"name": "Jacques-Marie de Sala",
+			"office": "Q94440611",
+			"from": "1554",
+			"to": "1559"
+		},
+		{
+			"wd": "Q94443732",
+			"name": "Alexandre Guidiccione",
+			"office": "Q94440611",
+			"from": "1560",
+			"to": "1562"
+		},
+		{
+			"wd": "Q94443735",
+			"name": "Laurent Lenzi",
+			"office": "Q94440611",
+			"from": "1562",
+			"to": "1565"
+		},
+		{
+			"wd": "Q3035197",
+			"name": "Domenico Grimaldi",
+			"office": "Q94440611",
+			"from": "1585",
+			"to": "1589"
+		},
+		{
+			"wd": "Q3035197",
+			"name": "Domenico Grimaldi",
+			"office": "Q94440611",
+			"from": "1585",
+			"to": "1592"
+		},
+		{
+			"wd": "Q94443738",
+			"name": "Guillaume Du Blanc",
+			"office": "Q94440611",
+			"from": "1585",
+			"to": "1585"
+		},
+		{
+			"wd": "Q94443741",
+			"name": "Dominique Petrucci",
+			"office": "Q94440611",
+			"from": "1589",
+			"to": "1592"
+		},
+		{
+			"wd": "Q3035197",
+			"name": "Domenico Grimaldi",
+			"office": "Q94440611",
+			"from": "1592",
+			"to": "1589"
+		},
+		{
+			"wd": "Q3035197",
+			"name": "Domenico Grimaldi",
+			"office": "Q94440611",
+			"from": "1592",
+			"to": "1592"
+		},
+		{
+			"wd": "Q529223",
+			"name": "Silvio Savelli",
+			"office": "Q94440611",
+			"from": "1592",
+			"to": "1593"
+		},
+		{
+			"wd": "Q2857116",
+			"name": "Antonin Gianotti",
+			"office": "Q94440611",
+			"from": "1594",
+			"to": "1595"
+		},
+		{
+			"wd": "Q27508130",
+			"name": "Giovanni Francesco Bordini",
+			"office": "Q94440611",
+			"from": "1596",
+			"to": "1599"
+		},
+		{
+			"wd": "Q241447",
+			"name": "Carlo Conti",
+			"wiki": "Carlo_Conti_(cardinal)",
+			"office": "Q94440611",
+			"from": "1599",
+			"to": "1604"
+		},
+		{
+			"wd": "Q41848125",
+			"name": "Pietro Francesco Montorio",
+			"wiki": "Pietro_Francesco_Montorio",
+			"office": "Q94440611",
+			"from": "1604",
+			"to": "1607"
+		},
+		{
+			"wd": "Q94443744",
+			"name": "Joseph Ferrier",
+			"office": "Q94440611",
+			"from": "1607",
+			"to": "1609"
+		},
+		{
+			"wd": "Q27508128",
+			"name": "François-Etienne Dulci",
+			"wiki": "François-Etienne_Dulci",
+			"office": "Q94440611",
+			"from": "1609",
+			"to": "1610"
+		},
+		{
+			"wd": "Q3071885",
+			"name": "Filippo Filonardi",
+			"wiki": "Filippo_Filonardi",
+			"office": "Q94440611",
+			"from": "1611",
+			"to": "1614"
+		},
+		{
+			"wd": "Q3107186",
+			"name": "Giovanni Francesco Guidi di Bagno",
+			"wiki": "Giovanni_Francesco_Guidi_di_Bagno",
+			"office": "Q94440611",
+			"from": "1614",
+			"to": "1621"
+		},
+		{
+			"wd": "Q30527309",
+			"name": "Guillaume Du Nozet",
+			"wiki": "Guillaume_Du_Nozet",
+			"office": "Q94440611",
+			"from": "1621",
+			"to": "1622"
+		},
+		{
+			"wd": "Q94443745",
+			"name": "Octavien Corsini",
+			"office": "Q94440611",
+			"from": "1622",
+			"to": "1622"
+		},
+		{
+			"wd": "Q3695138",
+			"name": "Cosimo de' Bardi",
+			"office": "Q94440611",
+			"from": "1623",
+			"to": "1629"
+		},
+		{
+			"wd": "Q27508120",
+			"name": "Marius Filonardi",
+			"office": "Q94440611",
+			"from": "1629",
+			"to": "1634"
+		},
+		{
+			"wd": "Q166056",
+			"name": "Cardinal Mazarin",
+			"wiki": "Cardinal_Mazarin",
+			"office": "Q94440611",
+			"from": "1634",
+			"to": "1637"
+		},
+		{
+			"wd": "Q3067936",
+			"name": "Federico Sforza",
+			"wiki": "Federico_Sforza",
+			"office": "Q94440611",
+			"from": "1637",
+			"to": "1645"
+		},
+		{
+			"wd": "Q64751318",
+			"name": "Bernard Pinelli",
+			"office": "Q94440611",
+			"from": "1645",
+			"to": "1645"
+		},
+		{
+			"wd": "Q94443750",
+			"name": "Laurent Corsi",
+			"office": "Q94440611",
+			"from": "1645",
+			"to": "1653"
+		},
+		{
+			"wd": "Q64744916",
+			"name": "Didier Dominique Marini",
+			"wiki": "Domenico_de'_Marini_(1599–1669)",
+			"office": "Q94440611",
+			"from": "1653",
+			"to": "1654"
+		},
+		{
+			"wd": "Q94443754",
+			"name": "Q94443754",
+			"office": "Q94440611",
+			"from": "1654",
+			"to": "1655"
+		},
+		{
+			"wd": "Q3105283",
+			"name": "John Nicholas Conti",
+			"wiki": "Giannicolò_Conti",
+			"office": "Q94440611",
+			"from": "1655",
+			"to": "1659"
+		},
+		{
+			"wd": "Q24935921",
+			"name": "Gaspard de Lascaris",
+			"office": "Q94440611",
+			"from": "1659",
+			"to": "1664"
+		},
+		{
+			"wd": "Q94443757",
+			"name": "Alexandre Colonna",
+			"office": "Q94440611",
+			"from": "1664",
+			"to": "1665"
+		},
+		{
+			"wd": "Q94443760",
+			"name": "Laurent Lomellini",
+			"office": "Q94440611",
+			"from": "1665",
+			"to": "1670"
+		},
+		{
+			"wd": "Q21546828",
+			"name": "Azon Ariosti",
+			"office": "Q94440611",
+			"from": "1670",
+			"to": "1670"
+		},
+		{
+			"wd": "Q3355153",
+			"name": "Orazio Mattei",
+			"office": "Q94440611",
+			"from": "1670",
+			"to": "1671"
+		},
+		{
+			"wd": "Q94443766",
+			"name": "Pierre Bargellini",
+			"office": "Q94440611",
+			"from": "1671",
+			"to": "1672"
+		},
+		{
+			"wd": "Q3289631",
+			"name": "Marcello Durazzo",
+			"wiki": "Marcello_Durazzo",
+			"office": "Q94440611",
+			"from": "1672",
+			"to": "1673"
+		},
+		{
+			"wd": "Q94443768",
+			"name": "Charles Anguisciola",
+			"office": "Q94440611",
+			"from": "1673",
+			"to": "1676"
+		},
+		{
+			"wd": "Q39559057",
+			"name": "Hyacinthe Libelli",
+			"wiki": "Hyacinthe_Libelli",
+			"office": "Q94440611",
+			"from": "1673",
+			"to": "1673"
+		},
+		{
+			"wd": "Q39559057",
+			"name": "Hyacinthe Libelli",
+			"wiki": "Hyacinthe_Libelli",
+			"office": "Q94440611",
+			"from": "1673",
+			"to": "1677"
+		},
+		{
+			"wd": "Q39559057",
+			"name": "Hyacinthe Libelli",
+			"wiki": "Hyacinthe_Libelli",
+			"office": "Q94440611",
+			"from": "1676",
+			"to": "1673"
+		},
+		{
+			"wd": "Q39559057",
+			"name": "Hyacinthe Libelli",
+			"wiki": "Hyacinthe_Libelli",
+			"office": "Q94440611",
+			"from": "1676",
+			"to": "1677"
+		},
+		{
+			"wd": "Q94443771",
+			"name": "François Niccolini",
+			"office": "Q94440611",
+			"from": "1677",
+			"to": "1685"
+		},
+		{
+			"wd": "Q2880654",
+			"name": "Baldassarre Cenci",
+			"wiki": "Baldassare_Cenci_(seniore)",
+			"office": "Q94440611",
+			"from": "1685",
+			"to": "1691"
+		},
+		{
+			"wd": "Q76769",
+			"name": "Lorenzo Fieschi",
+			"office": "Q94440611",
+			"from": "1691",
+			"to": "1692"
+		},
+		{
+			"wd": "Q3015062",
+			"name": "Daniele Dolfin",
+			"wiki": "Daniello_Marco_Delfino",
+			"office": "Q94440611",
+			"from": "1692",
+			"to": "1696"
+		},
+		{
+			"wd": "Q1108288",
+			"name": "Filippo Antonio Gualterio",
+			"wiki": "Filippo_Antonio_Gualterio_(cardinal)",
+			"office": "Q94440611",
+			"from": "1696",
+			"to": "1700"
+		},
+		{
+			"wd": "Q1154430",
+			"name": "Antonio Francesco Sanvitale",
+			"wiki": "Antonio_Francesco_Sanvitale",
+			"office": "Q94440611",
+			"from": "1700",
+			"to": "1703"
+		},
+		{
+			"wd": "Q94443774",
+			"name": "Jean-Baptiste Sicci",
+			"office": "Q94440611",
+			"from": "1700",
+			"to": "1700"
+		},
+		{
+			"wd": "Q2857188",
+			"name": "Antonio Banchieri",
+			"wiki": "Antonio_Banchieri",
+			"office": "Q94440611",
+			"from": "1703",
+			"to": "1706"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1706",
+			"to": "1719"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1706",
+			"to": "1706"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1706",
+			"to": "1731"
+		},
+		{
+			"wd": "Q3484992",
+			"name": "Sinibaldo Doria",
+			"wiki": "Sinibaldo_Doria",
+			"office": "Q94440611",
+			"from": "1706",
+			"to": "1711"
+		},
+		{
+			"wd": "Q2830440",
+			"name": "Alamanno Salviati",
+			"wiki": "Alamanno_Salviati",
+			"office": "Q94440611",
+			"from": "1711",
+			"to": "1717"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1717",
+			"to": "1719"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1717",
+			"to": "1706"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1717",
+			"to": "1731"
+		},
+		{
+			"wd": "Q1936673",
+			"name": "Rainiero d'Elci",
+			"wiki": "Rainiero_d'Elci",
+			"office": "Q94440611",
+			"from": "1719",
+			"to": "1731"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1731",
+			"to": "1719"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1731",
+			"to": "1706"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"office": "Q94440611",
+			"from": "1731",
+			"to": "1731"
+		},
+		{
+			"wd": "Q94443775",
+			"name": "Philippe Bondelmonti",
+			"office": "Q94440611",
+			"from": "1731",
+			"to": "1739"
+		},
+		{
+			"wd": "Q2646405",
+			"name": "Marcello Crescenzi",
+			"office": "Q94440611",
+			"from": "1739",
+			"to": "1739"
+		},
+		{
+			"wd": "Q3341199",
+			"name": "Niccolò Maria Lercari",
+			"office": "Q94440611",
+			"from": "1739",
+			"to": "1744"
+		},
+		{
+			"wd": "Q3012438",
+			"name": "Pasquale Acquaviva d'Aragona",
+			"office": "Q94440611",
+			"from": "1744",
+			"to": "1754"
+		},
+		{
+			"wd": "Q94443778",
+			"name": "Paul Passionei",
+			"office": "Q94440611",
+			"from": "1754",
+			"to": "1760"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1760",
+			"to": "1760"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1760",
+			"to": "1774"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1760",
+			"to": "1767"
+		},
+		{
+			"wd": "Q363862",
+			"name": "Gregorio Salviati",
+			"wiki": "Gregorio_Salviati",
+			"office": "Q94440611",
+			"from": "1760",
+			"to": "1766"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1766",
+			"to": "1760"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1766",
+			"to": "1774"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1766",
+			"to": "1767"
+		},
+		{
+			"wd": "Q94443781",
+			"name": "Joseph Vincentini",
+			"office": "Q94440611",
+			"from": "1767",
+			"to": "1768"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1774",
+			"to": "1760"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1774",
+			"to": "1774"
+		},
+		{
+			"wd": "Q24935538",
+			"name": "François-Marie de Manzi",
+			"office": "Q94440611",
+			"from": "1774",
+			"to": "1767"
+		},
+		{
+			"wd": "Q536156",
+			"name": "Angelo Maria Durini",
+			"wiki": "Angelo_Maria_Durini",
+			"office": "Q94440611",
+			"from": "1775",
+			"to": "1776"
+		},
+		{
+			"wd": "Q94443784",
+			"name": "Jacques Filomarino della Rocca",
+			"office": "Q94440611",
+			"from": "1776",
+			"to": "1787"
+		},
+		{
+			"wd": "Q60769675",
+			"name": "Filippo Casoni",
+			"wiki": "Filippo_Casoni_(bishop)",
+			"office": "Q94440611",
+			"from": "1787",
+			"to": "1790"
+		}
+	]
+}

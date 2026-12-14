@@ -1,0 +1,40 @@
+{
+	"wd": "Q69808",
+	"name": "Vichy France",
+	"wiki": "Vichy_France",
+	"importance": 88,
+	"from": "1940",
+	"to": "1944-08-29",
+	"point": [
+		3.4,
+		46.166667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q783684"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q70802"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q19018293",
+			"name": "Head of State of Vichy France",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q5721",
+			"name": "Philippe Pétain",
+			"wiki": "Philippe_Pétain",
+			"office": "Q19018293",
+			"from": "1940-07-11",
+			"to": "1944-08-20"
+		}
+	]
+}

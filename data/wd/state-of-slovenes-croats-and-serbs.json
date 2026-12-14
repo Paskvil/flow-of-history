@@ -1,0 +1,27 @@
+{
+	"wd": "Q718374",
+	"name": "State of Slovenes, Croats and Serbs",
+	"wiki": "State_of_Slovenes,_Croats_and_Serbs",
+	"importance": 50,
+	"from": "1918-10-29",
+	"to": "1918-12-01",
+	"point": [
+		15.966666666,
+		45.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15102440"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q268970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		}
+	]
+}

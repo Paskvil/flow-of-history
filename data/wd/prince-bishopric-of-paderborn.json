@@ -1,0 +1,242 @@
+{
+	"wd": "Q649192",
+	"name": "Prince-Bishopric of Paderborn",
+	"wiki": "Prince-Bishopric_of_Paderborn",
+	"importance": 16,
+	"from": "1281",
+	"to": "1802",
+	"point": [
+		8.75628,
+		51.7187
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1455113"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q115204407",
+			"name": "Roman Catholic Bishop of Paderborn",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q463997",
+			"name": "Meinwerk",
+			"wiki": "Meinwerk",
+			"office": "Q115204407",
+			"from": "1009"
+		},
+		{
+			"wd": "Q1292173",
+			"name": "Henry I of Assel",
+			"office": "Q115204407",
+			"from": "1084-12",
+			"to": "1090"
+		},
+		{
+			"wd": "Q76083",
+			"name": "Wilbrand van Oldenburg",
+			"wiki": "Wilbrand_of_Oldenburg",
+			"office": "Q115204407",
+			"from": "1225-10"
+		},
+		{
+			"wd": "Q2287556",
+			"name": "Simon I of Lippe",
+			"office": "Q115204407",
+			"from": "1247"
+		},
+		{
+			"wd": "Q96432",
+			"name": "Günther I of Schwalenberg",
+			"wiki": "Günther_I_of_Schwalenberg",
+			"office": "Q115204407",
+			"from": "1307",
+			"to": "1310-05-23"
+		},
+		{
+			"wd": "Q2176704",
+			"name": "Ruprecht von Berg",
+			"office": "Q115204407",
+			"from": "1389-11-17"
+		},
+		{
+			"wd": "Q314108",
+			"name": "Hermann IV of Hesse",
+			"wiki": "Hermann_IV_of_Hesse",
+			"office": "Q115204407",
+			"from": "1498-03-16"
+		},
+		{
+			"wd": "Q75547",
+			"name": "Eric of Brunswick-Grubenhagen",
+			"wiki": "Eric_of_Brunswick-Grubenhagen",
+			"office": "Q115204407",
+			"from": "1508-11-27"
+		},
+		{
+			"wd": "Q1288151",
+			"name": "Rembert von Kerssenbrock",
+			"office": "Q115204407",
+			"from": "1547-04-05"
+		},
+		{
+			"wd": "Q1694775",
+			"name": "Johann IV. von Hoya",
+			"wiki": "Johann_IV_of_Osnabrück",
+			"office": "Q115204407",
+			"from": "1568-03-03"
+		},
+		{
+			"wd": "Q96830",
+			"name": "Salentin IX of Isenburg-Grenzau",
+			"wiki": "Salentin_IX_of_Isenburg-Grenzau",
+			"office": "Q115204407",
+			"from": "1574-05-01"
+		},
+		{
+			"wd": "Q89268",
+			"name": "Henry of Saxe-Lauenburg",
+			"wiki": "Henry_of_Saxe-Lauenburg",
+			"office": "Q115204407",
+			"from": "1577",
+			"to": "1585-05-03"
+		},
+		{
+			"wd": "Q87630",
+			"name": "Dietrich of Fürstenberg",
+			"wiki": "Dietrich_IV,_Bishop_of_Paderborn",
+			"office": "Q115204407",
+			"from": "1585-06-05"
+		},
+		{
+			"wd": "Q63249",
+			"name": "Ferdinand of Bavaria",
+			"wiki": "Ferdinand_of_Bavaria_(bishop)",
+			"office": "Q115204407",
+			"from": "1618-12-13"
+		},
+		{
+			"wd": "Q1223645",
+			"name": "Dietrich Adolf von der Recke",
+			"office": "Q115204407",
+			"from": "1650-11-03"
+		},
+		{
+			"wd": "Q1405964",
+			"name": "Ferdinand von Fürstenberg",
+			"wiki": "Ferdinand_of_Fürstenberg_(1626–1683)",
+			"office": "Q115204407",
+			"from": "1661-04-20"
+		},
+		{
+			"wd": "Q1613052",
+			"name": "Hermann Werner von Wolff-Metternich zur Gracht",
+			"office": "Q115204407",
+			"from": "1683-09-15"
+		},
+		{
+			"wd": "Q108305",
+			"name": "Franz Arnold von Wolff-Metternich zur Gracht",
+			"office": "Q115204407",
+			"from": "1704-05-21"
+		},
+		{
+			"wd": "Q215086",
+			"name": "Clemens August of Bavaria",
+			"wiki": "Clemens_August_of_Bavaria",
+			"office": "Q115204407",
+			"from": "1719-03-27"
+		},
+		{
+			"wd": "Q109630",
+			"name": "Wilhelm Anton von der Asseburg",
+			"wiki": "William_Anton_of_Asseburg",
+			"office": "Q115204407",
+			"from": "1763-01-25"
+		},
+		{
+			"wd": "Q109613",
+			"name": "Frederick William of Westphalia",
+			"office": "Q115204407",
+			"from": "1782-12-26",
+			"to": "1789-01-06"
+		},
+		{
+			"wd": "Q1446631",
+			"name": "Franz Egon von Fürstenberg",
+			"wiki": "Franz_Egon_von_Fürstenberg_(1737–1825)",
+			"office": "Q115204407",
+			"from": "1789-01-06",
+			"to": "1825"
+		},
+		{
+			"wd": "Q1458758",
+			"name": "Friedrich Clemens von Ledebur",
+			"office": "Q115204407",
+			"from": "1825-11-10"
+		},
+		{
+			"wd": "Q2149281",
+			"name": "Richard Dammers",
+			"office": "Q115204407",
+			"from": "1841-11-27"
+		},
+		{
+			"wd": "Q1446574",
+			"name": "Johann Franz Drepper",
+			"office": "Q115204407",
+			"from": "1845-01-11"
+		},
+		{
+			"wd": "Q96628",
+			"name": "Konrad Martin",
+			"wiki": "Konrad_Martin",
+			"office": "Q115204407",
+			"from": "1856-01-29"
+		},
+		{
+			"wd": "Q107257",
+			"name": "Franz Kaspar Drobe",
+			"office": "Q115204407",
+			"from": "1882-03-24"
+		},
+		{
+			"wd": "Q90802",
+			"name": "Hubert Theophil Simar",
+			"office": "Q115204407",
+			"from": "1891-06-25"
+		},
+		{
+			"wd": "Q2574945",
+			"name": "Wilhelm Schneider",
+			"office": "Q115204407",
+			"from": "1900-05-10"
+		},
+		{
+			"wd": "Q61891",
+			"name": "Karl Joseph Schulte",
+			"wiki": "Karl_Joseph_Schulte",
+			"office": "Q115204407",
+			"from": "1910",
+			"to": "1920"
+		},
+		{
+			"wd": "Q658364",
+			"name": "Caspar Klein",
+			"wiki": "Caspar_Klein",
+			"office": "Q115204407",
+			"from": "1920-04-30"
+		},
+		{
+			"wd": "Q2146142",
+			"name": "Rethar",
+			"office": "Q115204407"
+		}
+	]
+}

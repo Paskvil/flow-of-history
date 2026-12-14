@@ -1,0 +1,156 @@
+{
+	"wd": "Q623751",
+	"name": "Kingdom of Bernicia",
+	"wiki": "Bernicia",
+	"importance": 43,
+	"from": "420~d",
+	"to": "634",
+	"point": [
+		-2,
+		55.16666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q107299"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q26728742",
+			"name": "king of Bernicia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q437743",
+			"name": "Ida",
+			"wiki": "Ida_of_Bernicia",
+			"office": "Q26728742",
+			"from": "547",
+			"to": "559"
+		},
+		{
+			"wd": "Q739164",
+			"name": "Glappa of Bernicia",
+			"wiki": "Glappa_of_Bernicia",
+			"office": "Q26728742",
+			"from": "559",
+			"to": "560"
+		},
+		{
+			"wd": "Q352784",
+			"name": "Adda of Bernicia",
+			"wiki": "Adda_of_Bernicia",
+			"office": "Q26728742",
+			"from": "560",
+			"to": "568"
+		},
+		{
+			"wd": "Q272249",
+			"name": "Æthelric",
+			"wiki": "Æthelric_of_Bernicia",
+			"office": "Q26728742",
+			"from": "568",
+			"to": "572"
+		},
+		{
+			"wd": "Q878662",
+			"name": "Theodric of Bernicia",
+			"wiki": "Theodric_of_Bernicia",
+			"office": "Q26728742",
+			"from": "572",
+			"to": "579"
+		},
+		{
+			"wd": "Q881478",
+			"name": "Frithuwald of Bernicia",
+			"wiki": "Frithuwald_of_Bernicia",
+			"office": "Q26728742",
+			"from": "579",
+			"to": "585"
+		},
+		{
+			"wd": "Q743085",
+			"name": "Hussa of Bernicia",
+			"wiki": "Hussa_of_Bernicia",
+			"office": "Q26728742",
+			"from": "585",
+			"to": "592"
+		},
+		{
+			"wd": "Q743085",
+			"name": "Hussa of Bernicia",
+			"wiki": "Hussa_of_Bernicia",
+			"office": "Q26728742",
+			"from": "585",
+			"to": "593"
+		},
+		{
+			"wd": "Q272196",
+			"name": "Æthelfrith of Northumbria",
+			"wiki": "Æthelfrith",
+			"office": "Q26728742",
+			"from": "592",
+			"to": "616"
+		},
+		{
+			"wd": "Q348955",
+			"name": "Edwin of Northumbria",
+			"wiki": "Edwin_of_Northumbria",
+			"office": "Q26728742",
+			"from": "616",
+			"to": "632"
+		},
+		{
+			"wd": "Q348955",
+			"name": "Edwin of Northumbria",
+			"wiki": "Edwin_of_Northumbria",
+			"office": "Q26728742",
+			"from": "616",
+			"to": "633-10-15"
+		},
+		{
+			"wd": "Q881239",
+			"name": "Eanfrith of Bernicia",
+			"wiki": "Eanfrith_of_Bernicia",
+			"office": "Q26728742",
+			"from": "632",
+			"to": "633"
+		},
+		{
+			"wd": "Q881239",
+			"name": "Eanfrith of Bernicia",
+			"wiki": "Eanfrith_of_Bernicia",
+			"office": "Q26728742",
+			"from": "633",
+			"to": "634"
+		},
+		{
+			"wd": "Q336016",
+			"name": "Oswald of Northumbria",
+			"wiki": "Oswald_of_Northumbria",
+			"office": "Q26728742",
+			"from": "634",
+			"to": "642-08-08"
+		},
+		{
+			"wd": "Q468847",
+			"name": "Oswiu",
+			"wiki": "Oswiu",
+			"office": "Q26728742",
+			"from": "642-08-08",
+			"to": "670"
+		},
+		{
+			"wd": "Q453676",
+			"name": "Ecgfrith of Northumbria",
+			"wiki": "Ecgfrith_of_Northumbria",
+			"office": "Q26728742",
+			"from": "670",
+			"to": "685"
+		}
+	]
+}

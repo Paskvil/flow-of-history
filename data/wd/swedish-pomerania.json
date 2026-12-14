@@ -1,0 +1,23 @@
+{
+	"wd": "Q682318",
+	"name": "Swedish Pomerania",
+	"wiki": "Swedish_Pomerania",
+	"importance": 34,
+	"from": "1648",
+	"to": "1815",
+	"point": [
+		13.383333333,
+		54.083333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		}
+	]
+}

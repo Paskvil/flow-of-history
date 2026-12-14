@@ -1,0 +1,59 @@
+{
+	"wd": "Q810",
+	"name": "Jordan",
+	"wiki": "Jordan",
+	"importance": 316,
+	"state": true,
+	"from": "1946",
+	"point": [
+		36.5,
+		31.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q193714"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q14625123",
+			"name": "King of Jordan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q192780",
+			"name": "Abdullah I of Jordan",
+			"wiki": "Abdullah_I_of_Jordan",
+			"office": "Q14625123",
+			"from": "1946-05-25",
+			"to": "1951-07-20"
+		},
+		{
+			"wd": "Q294365",
+			"name": "Talal I of Jordan",
+			"wiki": "Talal_of_Jordan",
+			"office": "Q14625123",
+			"from": "1951-07-20",
+			"to": "1952-08-11"
+		},
+		{
+			"wd": "Q146906",
+			"name": "Hussein I of Jordan",
+			"wiki": "Hussein_of_Jordan",
+			"office": "Q14625123",
+			"from": "1952-08-11",
+			"to": "1999-02-07"
+		},
+		{
+			"wd": "Q57464",
+			"name": "Abdullah II of Jordan",
+			"wiki": "Abdullah_II",
+			"office": "Q14625123",
+			"from": "1999-02-07"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q560771",
+	"name": "Margraviate of Baden-Baden",
+	"wiki": "Margraviate_of_Baden-Baden",
+	"importance": 19,
+	"from": "1515",
+	"to": "1771",
+	"point": [
+		8.240833333,
+		48.761944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q20011161"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q131545583"
+		}
+	]
+}

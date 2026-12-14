@@ -1,0 +1,19 @@
+{
+	"wd": "Q1436243",
+	"name": "Makhnovshchina",
+	"wiki": "Makhnovshchina",
+	"importance": 39,
+	"from": "1918-10-20",
+	"to": "1921-08-28",
+	"point": [
+		36.25,
+		47.65
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q4533605"
+		}
+	]
+}

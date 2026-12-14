@@ -1,0 +1,31 @@
+{
+	"wd": "Q76821846",
+	"name": "first Islamic state",
+	"wiki": "First_Islamic_state",
+	"importance": 19,
+	"from": "622",
+	"to": "632",
+	"point": [
+		39.616666666,
+		24.466666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12490507"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q47855"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q60788299"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q60789097"
+		}
+	]
+}

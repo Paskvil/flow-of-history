@@ -1,0 +1,199 @@
+{
+	"wd": "Q36",
+	"name": "Poland",
+	"wiki": "Poland",
+	"importance": 391,
+	"state": true,
+	"from": "1918-11-11",
+	"point": [
+		19,
+		52
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q211274"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q221457"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q303836"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7308003"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9301958"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1054799",
+			"name": "President of the Republic of Poland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q55836",
+			"name": "Gabriel Narutowicz",
+			"wiki": "Gabriel_Narutowicz",
+			"office": "Q1054799",
+			"from": "1922-12-11",
+			"to": "1922-12-16"
+		},
+		{
+			"wd": "Q246296",
+			"name": "Maciej Rataj",
+			"wiki": "Maciej_Rataj",
+			"office": "Q1054799",
+			"from": "1922-12-16",
+			"to": "1922-12-22"
+		},
+		{
+			"wd": "Q55844",
+			"name": "Stanisław Wojciechowski",
+			"wiki": "Stanisław_Wojciechowski",
+			"office": "Q1054799",
+			"from": "1922-12-22",
+			"to": "1926-05-14"
+		},
+		{
+			"wd": "Q246296",
+			"name": "Maciej Rataj",
+			"wiki": "Maciej_Rataj",
+			"office": "Q1054799",
+			"from": "1926-05-15",
+			"to": "1926-06-04"
+		},
+		{
+			"wd": "Q310594",
+			"name": "Ignacy Mościcki",
+			"wiki": "Ignacy_Mościcki",
+			"office": "Q1054799",
+			"from": "1926-06-04",
+			"to": "1939-09-30"
+		},
+		{
+			"wd": "Q55840",
+			"name": "Władysław Raczkiewicz",
+			"wiki": "Władysław_Raczkiewicz",
+			"office": "Q1054799",
+			"from": "1939-09-30",
+			"to": "1947-06-05"
+		},
+		{
+			"wd": "Q55832",
+			"name": "Bolesław Bierut",
+			"wiki": "Bolesław_Bierut",
+			"office": "Q1054799",
+			"from": "1944-12-31",
+			"to": "1947-02-04"
+		},
+		{
+			"wd": "Q55832",
+			"name": "Bolesław Bierut",
+			"wiki": "Bolesław_Bierut",
+			"office": "Q1054799",
+			"from": "1947-02-05",
+			"to": "1952-11-21"
+		},
+		{
+			"wd": "Q712459",
+			"name": "Aleksander Zawadzki",
+			"wiki": "Aleksander_Zawadzki",
+			"office": "Q1054799",
+			"from": "1952-11-20",
+			"to": "1964-08-07"
+		},
+		{
+			"wd": "Q55842",
+			"name": "Kazimierz Sabbat",
+			"wiki": "Kazimierz_Sabbat",
+			"office": "Q1054799",
+			"from": "1986-04-08",
+			"to": "1989-07-19"
+		},
+		{
+			"wd": "Q55835",
+			"name": "Ryszard Kaczorowski",
+			"wiki": "Ryszard_Kaczorowski",
+			"office": "Q1054799",
+			"from": "1989-07-19",
+			"to": "1990-12-22"
+		},
+		{
+			"wd": "Q55834",
+			"name": "Wojciech Jaruzelski",
+			"wiki": "Wojciech_Jaruzelski",
+			"office": "Q1054799",
+			"from": "1989-07-19",
+			"to": "1990-12-22"
+		},
+		{
+			"wd": "Q444",
+			"name": "Lech Wałęsa",
+			"wiki": "Lech_Wałęsa",
+			"office": "Q1054799",
+			"from": "1990-12-22",
+			"to": "1995-12-22"
+		},
+		{
+			"wd": "Q55758",
+			"name": "Aleksander Kwaśniewski",
+			"wiki": "Aleksander_Kwaśniewski",
+			"office": "Q1054799",
+			"from": "1995-12-23",
+			"to": "2005-12-23"
+		},
+		{
+			"wd": "Q2757",
+			"name": "Lech Kaczyński",
+			"wiki": "Lech_Kaczyński",
+			"office": "Q1054799",
+			"from": "2005-12-23",
+			"to": "2010-04-10"
+		},
+		{
+			"wd": "Q42939",
+			"name": "Bronisław Komorowski",
+			"wiki": "Bronisław_Komorowski",
+			"office": "Q1054799",
+			"from": "2010-08-06",
+			"to": "2015-08-06"
+		},
+		{
+			"wd": "Q9151911",
+			"name": "Andrzej Duda",
+			"wiki": "Andrzej_Duda",
+			"office": "Q1054799",
+			"from": "2015-08-06",
+			"to": "2025-08-06"
+		},
+		{
+			"wd": "Q17704749",
+			"name": "Karol Nawrocki",
+			"wiki": "Karol_Nawrocki",
+			"office": "Q1054799",
+			"from": "2025-08-06"
+		},
+		{
+			"wd": "Q55838",
+			"name": "Stanisław Ostrowski",
+			"wiki": "Stanisław_Ostrowski",
+			"office": "Q1054799"
+		},
+		{
+			"wd": "Q159603",
+			"name": "Władysław Gomułka",
+			"wiki": "Władysław_Gomułka",
+			"office": "Q1054799"
+		}
+	]
+}

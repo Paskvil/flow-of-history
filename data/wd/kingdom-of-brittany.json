@@ -1,0 +1,23 @@
+{
+	"wd": "Q771193",
+	"name": "Kingdom of Brittany",
+	"wiki": "Kingdom_of_Brittany",
+	"importance": 21,
+	"from": "851",
+	"to": "939",
+	"point": [
+		-3,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q71747"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q842091"
+		}
+	]
+}

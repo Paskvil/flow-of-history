@@ -1,0 +1,39 @@
+{
+	"wd": "Q159631",
+	"name": "Kingdom of Württemberg",
+	"wiki": "Kingdom_of_Württemberg",
+	"importance": 54,
+	"from": "1806-01-01",
+	"to": "1918-11-06",
+	"point": [
+		9.18,
+		48.7775
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q569871"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2227570"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q58856346"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q700102"
+		}
+	]
+}

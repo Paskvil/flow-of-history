@@ -1,0 +1,23 @@
+{
+	"wd": "Q758709",
+	"name": "Audhali",
+	"wiki": "Audhali",
+	"importance": 13,
+	"from": "1800~c",
+	"to": "1967",
+	"point": [
+		45.878179,
+		13.940104
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

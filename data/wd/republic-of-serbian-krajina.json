@@ -1,0 +1,40 @@
+{
+	"wd": "Q211853",
+	"name": "Republic of Serbian Krajina",
+	"wiki": "Republic_of_Serbian_Krajina",
+	"importance": 54,
+	"from": "1991-12-19",
+	"to": "1995",
+	"point": [
+		16.199166666,
+		44.0425
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q5330471"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4416712"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q4376763",
+			"name": "Q4376763",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q295043",
+			"name": "Goran Hadžić",
+			"wiki": "Goran_Hadžić",
+			"office": "Q4376763",
+			"from": "1992",
+			"to": "1994"
+		}
+	]
+}

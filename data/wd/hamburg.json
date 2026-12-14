@@ -1,0 +1,29 @@
+{
+	"wd": "Q1055",
+	"name": "Hamburg",
+	"wiki": "Hamburg",
+	"importance": 229,
+	"point": [
+		10,
+		53.55
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q131303430"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1803003"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62565881"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62572079"
+		}
+	]
+}

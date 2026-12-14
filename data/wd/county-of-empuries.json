@@ -1,0 +1,320 @@
+{
+	"wd": "Q1541699",
+	"name": "County of Empúries",
+	"wiki": "County_of_Empúries",
+	"importance": 13,
+	"from": "812",
+	"to": "1402",
+	"point": [
+		3.116666666,
+		42.133333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q204920"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58481205"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q663258"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q84701409",
+			"name": "Count of Empúries",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q743562",
+			"name": "Ermenguer",
+			"wiki": "Ermenguer",
+			"office": "Q84701409",
+			"from": "813",
+			"to": "817"
+		},
+		{
+			"wd": "Q2665690",
+			"name": "Gaucelm",
+			"wiki": "Gaucelm",
+			"office": "Q84701409",
+			"from": "817",
+			"to": "832"
+		},
+		{
+			"wd": "Q763220",
+			"name": "Berengar the Wise",
+			"wiki": "Berengar_the_Wise",
+			"office": "Q84701409",
+			"from": "832",
+			"to": "835"
+		},
+		{
+			"wd": "Q796442",
+			"name": "Sunyer I, Count of Empúries",
+			"wiki": "Sunyer_I_of_Empúries",
+			"office": "Q84701409",
+			"from": "835",
+			"to": "848"
+		},
+		{
+			"wd": "Q1340512",
+			"name": "William of Septimania",
+			"wiki": "William_of_Septimania",
+			"office": "Q84701409",
+			"from": "848",
+			"to": "850"
+		},
+		{
+			"wd": "Q745499",
+			"name": "Humfrid",
+			"wiki": "Humfrid,_Margrave_of_Gothia",
+			"office": "Q84701409",
+			"from": "858",
+			"to": "862"
+		},
+		{
+			"wd": "Q1186070",
+			"name": "Dela",
+			"wiki": "Dela,_Count_of_Empúries",
+			"office": "Q84701409",
+			"from": "862",
+			"to": "894"
+		},
+		{
+			"wd": "Q420535",
+			"name": "Sunyer II, Count of Empúries",
+			"wiki": "Sunyer_II_of_Empúries",
+			"office": "Q84701409",
+			"from": "862",
+			"to": "915"
+		},
+		{
+			"wd": "Q816735",
+			"name": "Bencion",
+			"wiki": "Bencion",
+			"office": "Q84701409",
+			"from": "915",
+			"to": "916"
+		},
+		{
+			"wd": "Q1253076",
+			"name": "Gausbert",
+			"wiki": "Gausbert",
+			"office": "Q84701409",
+			"from": "915",
+			"to": "931"
+		},
+		{
+			"wd": "Q1388389",
+			"name": "Gausfred I",
+			"wiki": "Gausfred_I",
+			"office": "Q84701409",
+			"from": "931",
+			"to": "991"
+		},
+		{
+			"wd": "Q2072026",
+			"name": "Hugh I, Count of Empúries",
+			"wiki": "Hugh_I_of_Empúries",
+			"office": "Q84701409",
+			"from": "991",
+			"to": "1040"
+		},
+		{
+			"wd": "Q9061651",
+			"name": "Ponzio I di Empúries",
+			"office": "Q84701409",
+			"from": "1040",
+			"to": "1078"
+		},
+		{
+			"wd": "Q4894977",
+			"name": "Hugh II, Count of Empúries",
+			"wiki": "Hugh_II_of_Empúries",
+			"office": "Q84701409",
+			"from": "1078",
+			"to": "1116"
+		},
+		{
+			"wd": "Q9061646",
+			"name": "Ponç II d'Empúries",
+			"office": "Q84701409",
+			"from": "1116",
+			"to": "1154"
+		},
+		{
+			"wd": "Q9061646",
+			"name": "Ponç II d'Empúries",
+			"office": "Q84701409",
+			"from": "1116",
+			"to": "1154"
+		},
+		{
+			"wd": "Q9061646",
+			"name": "Ponç II d'Empúries",
+			"office": "Q84701409",
+			"from": "1116",
+			"to": "1154"
+		},
+		{
+			"wd": "Q9061646",
+			"name": "Ponç II d'Empúries",
+			"office": "Q84701409",
+			"from": "1116",
+			"to": "1154"
+		},
+		{
+			"wd": "Q2834394",
+			"name": "Hug III d'Empúries",
+			"office": "Q84701409",
+			"from": "1154",
+			"to": "1173"
+		},
+		{
+			"wd": "Q2834394",
+			"name": "Hug III d'Empúries",
+			"office": "Q84701409",
+			"from": "1154",
+			"to": "1173"
+		},
+		{
+			"wd": "Q2834394",
+			"name": "Hug III d'Empúries",
+			"office": "Q84701409",
+			"from": "1154",
+			"to": "1173"
+		},
+		{
+			"wd": "Q2834394",
+			"name": "Hug III d'Empúries",
+			"office": "Q84701409",
+			"from": "1154",
+			"to": "1173"
+		},
+		{
+			"wd": "Q11700023",
+			"name": "Ponzio III di Empúries",
+			"office": "Q84701409",
+			"from": "1173",
+			"to": "1200"
+		},
+		{
+			"wd": "Q9005288",
+			"name": "Ugo IV di Empúries",
+			"office": "Q84701409",
+			"from": "1200",
+			"to": "1230"
+		},
+		{
+			"wd": "Q11700028",
+			"name": "Ponzio IV di Empúries",
+			"office": "Q84701409",
+			"from": "1230",
+			"to": "1269"
+		},
+		{
+			"wd": "Q9005310",
+			"name": "Ugo V di Empúries",
+			"office": "Q84701409",
+			"from": "1269",
+			"to": "1277"
+		},
+		{
+			"wd": "Q1774697",
+			"name": "Ponç Hug IV, Count of Empúries",
+			"wiki": "Ponç_V_of_Empúries",
+			"office": "Q84701409",
+			"from": "1277",
+			"to": "1313"
+		},
+		{
+			"wd": "Q9061653",
+			"name": "Ponzio VI di Empúries",
+			"office": "Q84701409",
+			"from": "1313",
+			"to": "1322"
+		},
+		{
+			"wd": "Q3787493",
+			"name": "Hugo I de Cardona",
+			"office": "Q84701409",
+			"from": "1322",
+			"to": "1325"
+		},
+		{
+			"wd": "Q11935616",
+			"name": "Marquesa d'Empúries",
+			"office": "Q84701409",
+			"from": "1322",
+			"to": "1322"
+		},
+		{
+			"wd": "Q3903970",
+			"name": "Peter IV of Ribagorza",
+			"wiki": "Peter,_Count_of_Ribagorza",
+			"office": "Q84701409",
+			"from": "1325",
+			"to": "1341"
+		},
+		{
+			"wd": "Q3929569",
+			"name": "Raimondo Berengario d'Aragona",
+			"office": "Q84701409",
+			"from": "1341",
+			"to": "1364"
+		},
+		{
+			"wd": "Q11927763",
+			"name": "John I, Count of Empúries",
+			"office": "Q84701409",
+			"from": "1364",
+			"to": "1398"
+		},
+		{
+			"wd": "Q19116342",
+			"name": "John II, Count of Empúries",
+			"office": "Q84701409",
+			"from": "1398",
+			"to": "1401"
+		},
+		{
+			"wd": "Q11940986",
+			"name": "Peter III, Count of Empúries",
+			"office": "Q84701409",
+			"from": "1401",
+			"to": "1401"
+		},
+		{
+			"wd": "Q332681",
+			"name": "Martin of Aragon",
+			"wiki": "Martin_of_Aragon",
+			"office": "Q84701409",
+			"from": "1402",
+			"to": "1410-06-09"
+		},
+		{
+			"wd": "Q527576",
+			"name": "Infante Henry, Duke of Villena",
+			"wiki": "Henry,_Duke_of_Villena",
+			"office": "Q84701409",
+			"from": "1436",
+			"to": "1445"
+		},
+		{
+			"wd": "Q370930",
+			"name": "Henry II of Aragon",
+			"wiki": "Enrique_de_Aragón_y_Pimentel",
+			"office": "Q84701409",
+			"from": "1458",
+			"to": "1522"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q2564694",
+	"name": "Powys Fadog",
+	"wiki": "Northern_Powys_(medieval)",
+	"importance": 11,
+	"from": "1160",
+	"to": "1277",
+	"point": [
+		-3.15903,
+		52.97909
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q769782"
+		}
+	]
+}

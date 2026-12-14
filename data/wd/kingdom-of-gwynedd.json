@@ -1,0 +1,23 @@
+{
+	"wd": "Q816814",
+	"name": "Kingdom of Gwynedd",
+	"wiki": "Kingdom_of_Gwynedd",
+	"importance": 38,
+	"from": "401",
+	"to": "1216",
+	"point": [
+		-3.916667,
+		52.833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1483510"
+		},
+		{
+			"type": "follows",
+			"wd": "Q977566"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q1209822",
+	"name": "Kingdom of Kakheti",
+	"wiki": "Kingdom_of_Kakheti",
+	"importance": 30,
+	"from": "1465",
+	"to": "1762",
+	"point": [
+		45.483333333,
+		41.916666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q154667"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q282475"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3249160"
+		}
+	]
+}

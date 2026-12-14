@@ -1,0 +1,27 @@
+{
+	"wd": "Q146562",
+	"name": "State of Damascus",
+	"wiki": "State_of_Damascus",
+	"importance": 24,
+	"from": "1920-09-01",
+	"to": "1925-01-01",
+	"point": [
+		36.292,
+		33.513
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q146740"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q146880"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7075820"
+		}
+	]
+}

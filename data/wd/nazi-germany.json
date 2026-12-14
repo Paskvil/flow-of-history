@@ -1,0 +1,109 @@
+{
+	"wd": "Q7318",
+	"name": "Nazi Germany",
+	"wiki": "Nazi_Germany",
+	"importance": 183,
+	"from": "1933-03-15",
+	"to": "1945-05-23",
+	"point": [
+		13.379722222,
+		52.511111111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q55300"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q55304"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q55306"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q55309"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q176495"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q216173"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q41304"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q8272919"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1312424",
+			"name": "President of the Reichstag",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q157740",
+			"name": "president of Germany",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q95696",
+			"name": "Albert von Levetzow",
+			"wiki": "Albert_von_Levetzow",
+			"office": "Q1312424",
+			"from": "1881",
+			"to": "1884"
+		},
+		{
+			"wd": "Q95696",
+			"name": "Albert von Levetzow",
+			"wiki": "Albert_von_Levetzow",
+			"office": "Q1312424",
+			"from": "1888",
+			"to": "1895"
+		},
+		{
+			"wd": "Q2646",
+			"name": "Friedrich Ebert",
+			"wiki": "Friedrich_Ebert",
+			"office": "Q157740",
+			"from": "1919-02-11",
+			"to": "1925-02-28"
+		},
+		{
+			"wd": "Q2667",
+			"name": "Paul von Hindenburg",
+			"wiki": "Paul_von_Hindenburg",
+			"office": "Q157740",
+			"from": "1925-05-12",
+			"to": "1934-08-02"
+		},
+		{
+			"wd": "Q352",
+			"name": "Adolf Hitler",
+			"wiki": "Adolf_Hitler",
+			"office": "Q157740",
+			"from": "1934-08-02",
+			"to": "1945-04-30"
+		},
+		{
+			"wd": "Q76437",
+			"name": "Karl Dönitz",
+			"wiki": "Karl_Dönitz",
+			"office": "Q157740",
+			"from": "1945-04-30",
+			"to": "1945-05-23"
+		}
+	]
+}

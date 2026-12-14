@@ -1,0 +1,23 @@
+{
+	"wd": "Q693551",
+	"name": "Landgraviate of Hesse-Darmstadt",
+	"wiki": "Landgraviate_of_Hesse-Darmstadt",
+	"importance": 30,
+	"from": "1567",
+	"to": "1806",
+	"point": [
+		8.65,
+		49.866666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q20135"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q695322"
+		}
+	]
+}

@@ -1,0 +1,114 @@
+{
+	"wd": "Q203493",
+	"name": "Kingdom of Romania",
+	"wiki": "Kingdom_of_Romania",
+	"importance": 65,
+	"state": true,
+	"from": "1881-03-14",
+	"to": "1947",
+	"point": [
+		26.1,
+		44.416666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q133356"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q147909"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q170895"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2685298"
+		},
+		{
+			"type": "follows",
+			"wd": "Q133356"
+		},
+		{
+			"type": "follows",
+			"wd": "Q147909"
+		},
+		{
+			"type": "follows",
+			"wd": "Q156513"
+		},
+		{
+			"type": "follows",
+			"wd": "Q4137588"
+		},
+		{
+			"type": "follows",
+			"wd": "Q516160"
+		},
+		{
+			"type": "follows",
+			"wd": "Q958291"
+		},
+		{
+			"type": "follows",
+			"wd": "Q964024"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2507497"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2685298"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2507497"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q696970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q958291"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q116727716",
+			"name": "Monarch of Romania",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q116730140",
+			"name": "head of state of Romania",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1947-12-30",
+			"to": "1948-04-13"
+		},
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1958-01-07",
+			"to": "1958-01-11"
+		}
+	]
+}

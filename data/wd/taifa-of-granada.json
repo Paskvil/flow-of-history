@@ -1,0 +1,19 @@
+{
+	"wd": "Q205708",
+	"name": "Taifa of Granada",
+	"wiki": "Taifa_of_Granada",
+	"importance": 26,
+	"from": "1013",
+	"to": "1090",
+	"point": [
+		-3.583333333,
+		37.166666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q75613"
+		}
+	]
+}

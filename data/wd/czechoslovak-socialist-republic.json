@@ -1,0 +1,35 @@
+{
+	"wd": "Q853348",
+	"name": "Czechoslovak Socialist Republic",
+	"wiki": "Czechoslovak_Socialist_Republic",
+	"importance": 50,
+	"from": "1948-05-09",
+	"to": "1990-03-29",
+	"point": [
+		14.4667,
+		50.0833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q11177699"
+		},
+		{
+			"type": "follows",
+			"wd": "Q11178782"
+		},
+		{
+			"type": "follows",
+			"wd": "Q154401"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q11177699"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11178782"
+		}
+	]
+}

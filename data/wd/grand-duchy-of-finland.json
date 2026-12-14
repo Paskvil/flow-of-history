@@ -1,0 +1,54 @@
+{
+	"wd": "Q62633",
+	"name": "Grand Duchy of Finland",
+	"wiki": "Grand_Duchy_of_Finland",
+	"importance": 62,
+	"from": "1809-10-01",
+	"to": "1917-12-05",
+	"point": [
+		26,
+		64
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1811029"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q615902"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3257510",
+			"name": "Grand Duke of Finland",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q130734",
+			"name": "Nicholas I of Russia",
+			"wiki": "Nicholas_I_of_Russia",
+			"office": "Q3257510",
+			"from": "1825-12-01",
+			"to": "1855-03-02"
+		},
+		{
+			"wd": "Q40787",
+			"name": "Nicholas II of Russia",
+			"wiki": "Nicholas_II",
+			"office": "Q3257510",
+			"from": "1894-11-01",
+			"to": "1917-03-15"
+		},
+		{
+			"wd": "Q120180",
+			"name": "Alexander III of Russia",
+			"wiki": "Alexander_III_of_Russia",
+			"office": "Q3257510"
+		}
+	]
+}

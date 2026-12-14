@@ -1,0 +1,36 @@
+{
+	"wd": "Q589251",
+	"name": "County of Montbéliard",
+	"wiki": "County_of_Montbéliard",
+	"importance": 14,
+	"from": "1042",
+	"to": "1793",
+	"point": [
+		6.79888889,
+		47.51027778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q478169"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22674497",
+			"name": "count of Montbeliard",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q62959",
+			"name": "Eberhard III, Count of Württemberg",
+			"wiki": "Eberhard_III_of_Württemberg",
+			"office": "Q22674497",
+			"from": "1397",
+			"to": "1409"
+		}
+	]
+}

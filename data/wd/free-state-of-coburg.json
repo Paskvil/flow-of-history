@@ -1,0 +1,23 @@
+{
+	"wd": "Q314925",
+	"name": "Free State of Coburg",
+	"wiki": "Free_State_of_Coburg",
+	"importance": 11,
+	"from": "1918-11",
+	"to": "1920-07-01",
+	"point": [
+		10.972222222,
+		50.269444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q980"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3462133"
+		}
+	]
+}

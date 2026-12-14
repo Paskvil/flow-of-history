@@ -1,0 +1,23 @@
+{
+	"wd": "Q8890160",
+	"name": "Kingdom of Poland",
+	"wiki": "Kingdom_of_Poland",
+	"importance": 16,
+	"from": "966",
+	"to": "1795",
+	"point": [
+		19.933333,
+		50.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q152115"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q221457"
+		}
+	]
+}

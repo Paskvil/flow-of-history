@@ -1,0 +1,30 @@
+{
+	"wd": "Q70802",
+	"name": "French Third Republic",
+	"wiki": "French_Third_Republic",
+	"importance": 83,
+	"from": "1870-09-04",
+	"to": "1940-07-10",
+	"point": [
+		2.316388888,
+		48.870277777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q69808"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q71092"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100711848",
+			"name": "President of the Government of National Defense",
+			"via": "P1001"
+		}
+	]
+}

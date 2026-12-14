@@ -1,0 +1,30 @@
+{
+	"wd": "Q1044536",
+	"name": "Spain under the Restoration",
+	"wiki": "Restoration_(Spain)",
+	"importance": 38,
+	"from": "1874",
+	"to": "1931",
+	"point": [
+		-3.5,
+		40.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q178038"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12411956"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q101001005",
+			"name": "President of the Minister-Regency",
+			"via": "P1001"
+		}
+	]
+}

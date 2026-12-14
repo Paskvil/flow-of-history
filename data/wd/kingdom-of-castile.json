@@ -1,0 +1,104 @@
+{
+	"wd": "Q179293",
+	"name": "Kingdom of Castile",
+	"wiki": "Kingdom_of_Castile",
+	"importance": 67,
+	"from": "1065",
+	"to": "1833-11-30",
+	"point": [
+		-3.699722222,
+		42.340833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q217196"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1249230"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1249230"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58005513",
+			"name": "Monarch of the Kingdom of Castile",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q317905",
+			"name": "Sancho II of León and Castile",
+			"wiki": "Sancho_II_of_Castile_and_León",
+			"office": "Q58005513",
+			"from": "1065",
+			"to": "1072-10-13"
+		},
+		{
+			"wd": "Q235080",
+			"name": "Alfonso VI of León and Castile",
+			"wiki": "Alfonso_VI_of_León_and_Castile",
+			"office": "Q58005513",
+			"from": "1072-10-19",
+			"to": "1109-07-08"
+		},
+		{
+			"wd": "Q128701",
+			"name": "Urraca of León",
+			"wiki": "Urraca_of_León_and_Castile",
+			"office": "Q58005513",
+			"from": "1109",
+			"to": "1111"
+		},
+		{
+			"wd": "Q312767",
+			"name": "Alfonso VII of Castile",
+			"wiki": "Alfonso_VII_of_León_and_Castile",
+			"office": "Q58005513",
+			"from": "1126",
+			"to": "1157"
+		},
+		{
+			"wd": "Q295268",
+			"name": "Alfonso VIII of Castile",
+			"wiki": "Alfonso_VIII_of_Castile",
+			"office": "Q58005513",
+			"from": "1158",
+			"to": "1214"
+		},
+		{
+			"wd": "Q348943",
+			"name": "Henry I of Castile",
+			"wiki": "Henry_I_of_Castile",
+			"office": "Q58005513",
+			"from": "1214",
+			"to": "1217"
+		},
+		{
+			"wd": "Q232323",
+			"name": "Berengaria of Castile",
+			"wiki": "Berengaria_of_Castile",
+			"office": "Q58005513",
+			"from": "1217-06-13",
+			"to": "1217-07-08"
+		},
+		{
+			"wd": "Q243122",
+			"name": "Ferdinand III of Castille",
+			"wiki": "Ferdinand_III_of_Castile",
+			"office": "Q58005513",
+			"from": "1217-07-08",
+			"to": "1230"
+		}
+	]
+}

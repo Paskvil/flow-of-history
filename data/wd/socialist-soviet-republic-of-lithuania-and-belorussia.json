@@ -1,0 +1,39 @@
+{
+	"wd": "Q76236",
+	"name": "Lithuanian–Byelorussian Soviet Socialist Republic",
+	"wiki": "Socialist_Soviet_Republic_of_Lithuania_and_Belorussia",
+	"importance": 38,
+	"from": "1919-02-27",
+	"to": "1920-07-31",
+	"point": [
+		27,
+		54
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2895"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q523380"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q68678"
+		},
+		{
+			"type": "follows",
+			"wd": "Q68678"
+		},
+		{
+			"type": "follows",
+			"wd": "Q80211"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q2478280",
+	"name": "Ormus",
+	"wiki": "Kingdom_of_Hormuz",
+	"importance": 28,
+	"point": [
+		56.452276,
+		27.092432
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q4116181"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q272033",
+	"name": "County of Tripoli",
+	"wiki": "County_of_Tripoli",
+	"importance": 50,
+	"from": "1102",
+	"to": "1289-05-03",
+	"point": [
+		35.834444444,
+		34.436666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		}
+	]
+}

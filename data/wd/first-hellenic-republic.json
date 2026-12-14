@@ -1,0 +1,23 @@
+{
+	"wd": "Q528546",
+	"name": "First Hellenic Republic",
+	"wiki": "First_Hellenic_Republic",
+	"importance": 38,
+	"from": "1822",
+	"to": "1832",
+	"point": [
+		22.796388888,
+		37.565555555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q209065"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3568317"
+		}
+	]
+}

@@ -1,0 +1,92 @@
+{
+	"wd": "Q12490507",
+	"name": "Rashidun Caliphate",
+	"wiki": "Rashidun_Caliphate",
+	"importance": 77,
+	"from": "632-06",
+	"to": "661-07-31",
+	"point": [
+		44.4,
+		32.03
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q8575586"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1018761"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12544"
+		},
+		{
+			"type": "follows",
+			"wd": "Q5990386"
+		},
+		{
+			"type": "follows",
+			"wd": "Q76821846"
+		},
+		{
+			"type": "follows",
+			"wd": "Q83891"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q76821846"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q180465",
+			"name": "Rashidun",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q334923",
+			"name": "Abu Bakr",
+			"wiki": "Abu_Bakr",
+			"office": "Q180465",
+			"from": "632-06-11",
+			"to": "634-08-25"
+		},
+		{
+			"wd": "Q8467",
+			"name": "Umar ibn Al-Khattāb",
+			"wiki": "Umar",
+			"office": "Q180465",
+			"from": "634-08-25",
+			"to": "644-11-06"
+		},
+		{
+			"wd": "Q37731",
+			"name": "Uthman ibn Affan",
+			"wiki": "Uthman",
+			"office": "Q180465",
+			"from": "644-11-08",
+			"to": "656-06-17"
+		},
+		{
+			"wd": "Q39619",
+			"name": "Alī ibn Abī Ṭālib",
+			"wiki": "Ali",
+			"office": "Q180465",
+			"from": "656",
+			"to": "661-01-30"
+		},
+		{
+			"wd": "Q182914",
+			"name": "Hasan ibn Ali",
+			"wiki": "Hasan_ibn_Ali",
+			"office": "Q180465",
+			"from": "661",
+			"to": "661-08"
+		}
+	]
+}

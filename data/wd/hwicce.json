@@ -1,0 +1,23 @@
+{
+	"wd": "Q733799",
+	"name": "Kingdom of the Hwicce",
+	"wiki": "Hwicce",
+	"importance": 25,
+	"from": "577",
+	"to": "780~d",
+	"point": [
+		-2.220555555,
+		52.191111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q105092"
+		},
+		{
+			"type": "follows",
+			"wd": "Q977566"
+		}
+	]
+}

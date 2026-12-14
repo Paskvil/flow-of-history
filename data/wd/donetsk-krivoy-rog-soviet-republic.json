@@ -1,0 +1,23 @@
+{
+	"wd": "Q61427",
+	"name": "Donetsk-Krivoy Rog Soviet Republic",
+	"wiki": "Donetsk–Krivoy_Rog_Soviet_Republic",
+	"importance": 29,
+	"from": "1918-02-12",
+	"to": "1919-02-17",
+	"point": [
+		36.3,
+		49.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q4533648"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1136962"
+		}
+	]
+}

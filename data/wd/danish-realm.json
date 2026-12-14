@@ -1,0 +1,609 @@
+{
+	"wd": "Q756617",
+	"name": "Kingdom of Denmark",
+	"wiki": "Danish_Realm",
+	"importance": 56,
+	"state": true,
+	"from": "965?",
+	"point": [
+		10,
+		56
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3591815"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3591815"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q18341329",
+			"name": "Monarch of Denmark",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2078430",
+			"name": "Sigfred",
+			"wiki": "Sigfred",
+			"office": "Q18341329",
+			"from": "770~d",
+			"to": "800~d"
+		},
+		{
+			"wd": "Q461614",
+			"name": "Gudfred",
+			"wiki": "Gudfred",
+			"office": "Q18341329",
+			"from": "800",
+			"to": "810"
+		},
+		{
+			"wd": "Q345762",
+			"name": "Hemming of Denmark",
+			"wiki": "Hemming_of_Denmark",
+			"office": "Q18341329",
+			"from": "810",
+			"to": "812"
+		},
+		{
+			"wd": "Q714874",
+			"name": "Harald Klak",
+			"wiki": "Harald_Klak",
+			"office": "Q18341329",
+			"from": "812",
+			"to": "813"
+		},
+		{
+			"wd": "Q2787996",
+			"name": "Horik I",
+			"wiki": "Horik_I",
+			"office": "Q18341329",
+			"from": "813",
+			"to": "854"
+		},
+		{
+			"wd": "Q714874",
+			"name": "Harald Klak",
+			"wiki": "Harald_Klak",
+			"office": "Q18341329",
+			"from": "819",
+			"to": "823"
+		},
+		{
+			"wd": "Q714874",
+			"name": "Harald Klak",
+			"wiki": "Harald_Klak",
+			"office": "Q18341329",
+			"from": "826",
+			"to": "827"
+		},
+		{
+			"wd": "Q2667498",
+			"name": "Horik II",
+			"wiki": "Horik_II",
+			"office": "Q18341329",
+			"from": "854"
+		},
+		{
+			"wd": "Q442876",
+			"name": "Harthacnut I of Denmark",
+			"wiki": "Harthacnut_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "910~d",
+			"to": "920~d"
+		},
+		{
+			"wd": "Q314490",
+			"name": "Gorm the Old",
+			"wiki": "Gorm_the_Old",
+			"office": "Q18341329",
+			"from": "934",
+			"to": "964"
+		},
+		{
+			"wd": "Q314490",
+			"name": "Gorm the Old",
+			"wiki": "Gorm_the_Old",
+			"office": "Q18341329",
+			"from": "936",
+			"to": "964"
+		},
+		{
+			"wd": "Q5960270",
+			"name": "Canute Danaást",
+			"office": "Q18341329",
+			"from": "947",
+			"to": "962"
+		},
+		{
+			"wd": "Q201041",
+			"name": "Harald Bluetooth",
+			"wiki": "Harald_Bluetooth",
+			"office": "Q18341329",
+			"from": "962",
+			"to": "985"
+		},
+		{
+			"wd": "Q181896",
+			"name": "Swein Forkbeard",
+			"wiki": "Swein_Forkbeard",
+			"office": "Q18341329",
+			"from": "986",
+			"to": "1014-02-09"
+		},
+		{
+			"wd": "Q318912",
+			"name": "Eric the Victorious",
+			"wiki": "Eric_the_Victorious",
+			"office": "Q18341329",
+			"from": "992",
+			"to": "993"
+		},
+		{
+			"wd": "Q311011",
+			"name": "Harald II of Denmark",
+			"wiki": "Harald_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1014",
+			"to": "1018"
+		},
+		{
+			"wd": "Q134128",
+			"name": "Cnut the Great",
+			"wiki": "Cnut",
+			"office": "Q18341329",
+			"from": "1018",
+			"to": "1035-11-18"
+		},
+		{
+			"wd": "Q190091",
+			"name": "Harthacanute",
+			"wiki": "Harthacnut",
+			"office": "Q18341329",
+			"from": "1035",
+			"to": "1042-06-14"
+		},
+		{
+			"wd": "Q310999",
+			"name": "Magnus the Good",
+			"wiki": "Magnus_the_Good",
+			"office": "Q18341329",
+			"from": "1042-06-14",
+			"to": "1047-10-31"
+		},
+		{
+			"wd": "Q246812",
+			"name": "Sweyn II of Denmark",
+			"wiki": "Sweyn_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1047",
+			"to": "1076-05-04"
+		},
+		{
+			"wd": "Q225212",
+			"name": "Harald III of Denmark",
+			"wiki": "Harald_Hen",
+			"office": "Q18341329",
+			"from": "1076",
+			"to": "1080-04-23"
+		},
+		{
+			"wd": "Q212284",
+			"name": "Canute IV of Denmark",
+			"wiki": "Canute_IV_of_Denmark",
+			"office": "Q18341329",
+			"from": "1080",
+			"to": "1086"
+		},
+		{
+			"wd": "Q266495",
+			"name": "Olaf I of Denmark",
+			"wiki": "Olaf_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1086-07-16",
+			"to": "1095-08-24"
+		},
+		{
+			"wd": "Q318478",
+			"name": "Eric I of Denmark",
+			"wiki": "Eric_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1095",
+			"to": "1103"
+		},
+		{
+			"wd": "Q364751",
+			"name": "Niels",
+			"wiki": "Niels,_King_of_Denmark",
+			"office": "Q18341329",
+			"from": "1104",
+			"to": "1134"
+		},
+		{
+			"wd": "Q365085",
+			"name": "Eric II of Denmark",
+			"wiki": "Eric_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1134",
+			"to": "1137"
+		},
+		{
+			"wd": "Q365064",
+			"name": "Eric III of Denmark",
+			"wiki": "Eric_III_of_Denmark",
+			"office": "Q18341329",
+			"from": "1137",
+			"to": "1146"
+		},
+		{
+			"wd": "Q381042",
+			"name": "Sweyn III of Denmark",
+			"wiki": "Sweyn_III_of_Denmark",
+			"office": "Q18341329",
+			"from": "1146",
+			"to": "1154"
+		},
+		{
+			"wd": "Q381080",
+			"name": "Canute V of Denmark",
+			"wiki": "Canute_V_of_Denmark",
+			"office": "Q18341329",
+			"from": "1147",
+			"to": "1157"
+		},
+		{
+			"wd": "Q297194",
+			"name": "Valdemar I of Denmark",
+			"wiki": "Valdemar_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1154",
+			"to": "1182"
+		},
+		{
+			"wd": "Q359596",
+			"name": "Canute VI of Denmark",
+			"wiki": "Canute_VI_of_Denmark",
+			"office": "Q18341329",
+			"from": "1182",
+			"to": "1202"
+		},
+		{
+			"wd": "Q157799",
+			"name": "Valdemar II of Denmark",
+			"wiki": "Valdemar_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1202",
+			"to": "1241"
+		},
+		{
+			"wd": "Q481439",
+			"name": "Valdemar the Young",
+			"wiki": "Valdemar_the_Young",
+			"office": "Q18341329",
+			"from": "1215",
+			"to": "1231"
+		},
+		{
+			"wd": "Q350226",
+			"name": "Eric IV of Denmark",
+			"wiki": "Eric_IV_of_Denmark",
+			"office": "Q18341329",
+			"from": "1241",
+			"to": "1250"
+		},
+		{
+			"wd": "Q27932",
+			"name": "Abel of Denmark",
+			"wiki": "Abel,_King_of_Denmark",
+			"office": "Q18341329",
+			"from": "1250-11-08",
+			"to": "1252-07-06"
+		},
+		{
+			"wd": "Q206315",
+			"name": "Christopher I of Denmark",
+			"wiki": "Christopher_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1252",
+			"to": "1259"
+		},
+		{
+			"wd": "Q359588",
+			"name": "Eric V of Denmark",
+			"wiki": "Eric_V_of_Denmark",
+			"office": "Q18341329",
+			"from": "1259",
+			"to": "1286"
+		},
+		{
+			"wd": "Q359601",
+			"name": "Eric VI of Denmark",
+			"wiki": "Eric_VI_of_Denmark",
+			"office": "Q18341329",
+			"from": "1286",
+			"to": "1319"
+		},
+		{
+			"wd": "Q350186",
+			"name": "Christopher II of Denmark",
+			"wiki": "Christopher_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1320",
+			"to": "1326"
+		},
+		{
+			"wd": "Q381082",
+			"name": "Valdemar III of Denmark",
+			"wiki": "Valdemar_III_of_Denmark",
+			"office": "Q18341329",
+			"from": "1326",
+			"to": "1329"
+		},
+		{
+			"wd": "Q350186",
+			"name": "Christopher II of Denmark",
+			"wiki": "Christopher_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1329",
+			"to": "1332"
+		},
+		{
+			"wd": "Q216630",
+			"name": "Valdemar IV of Denmark",
+			"wiki": "Valdemar_IV_of_Denmark",
+			"office": "Q18341329",
+			"from": "1340-07-02",
+			"to": "1375-11-01"
+		},
+		{
+			"wd": "Q313879",
+			"name": "Olaf II of Denmark",
+			"wiki": "Olaf_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1376-05-11",
+			"to": "1387-08-11"
+		},
+		{
+			"wd": "Q202266",
+			"name": "Margaret I of Denmark",
+			"wiki": "Margaret_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1387-08-18",
+			"to": "1412-11-06"
+		},
+		{
+			"wd": "Q161958",
+			"name": "Eric of Pomerania",
+			"wiki": "Erik_of_Pomerania",
+			"office": "Q18341329",
+			"from": "1396",
+			"to": "1439"
+		},
+		{
+			"wd": "Q58056",
+			"name": "Christopher of Bavaria",
+			"wiki": "Christopher_of_Bavaria",
+			"office": "Q18341329",
+			"from": "1440-04-18",
+			"to": "1448-01-14"
+		},
+		{
+			"wd": "Q153940",
+			"name": "Christian I of Denmark",
+			"wiki": "Christian_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1448-10-07",
+			"to": "1481-05-30"
+		},
+		{
+			"wd": "Q157776",
+			"name": "John, King of Denmark",
+			"wiki": "Hans,_King_of_Denmark",
+			"office": "Q18341329",
+			"from": "1481",
+			"to": "1513"
+		},
+		{
+			"wd": "Q154460",
+			"name": "Christian II of Denmark",
+			"wiki": "Christian_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1513",
+			"to": "1523"
+		},
+		{
+			"wd": "Q157789",
+			"name": "Frederick I of Denmark",
+			"wiki": "Frederick_I_of_Denmark",
+			"office": "Q18341329",
+			"from": "1523-04-23",
+			"to": "1533-04-20"
+		},
+		{
+			"wd": "Q154998",
+			"name": "Christian III of Denmark",
+			"wiki": "Christian_III_of_Denmark",
+			"office": "Q18341329",
+			"from": "1534-07-14",
+			"to": "1559-01-11"
+		},
+		{
+			"wd": "Q154041",
+			"name": "Frederick II of Denmark",
+			"wiki": "Frederick_II_of_Denmark",
+			"office": "Q18341329",
+			"from": "1559-01-11",
+			"to": "1588-04-14"
+		},
+		{
+			"wd": "Q153586",
+			"name": "Christian IV of Denmark",
+			"wiki": "Christian_IV_of_Denmark",
+			"office": "Q18341329",
+			"from": "1588-04-14",
+			"to": "1648-03-09"
+		},
+		{
+			"wd": "Q157812",
+			"name": "Frederick III of Denmark",
+			"wiki": "Frederick_III_of_Denmark",
+			"office": "Q18341329",
+			"from": "1648-07-16",
+			"to": "1670-02-19"
+		},
+		{
+			"wd": "Q157793",
+			"name": "Christian V of Denmark",
+			"wiki": "Christian_V_of_Denmark",
+			"office": "Q18341329",
+			"from": "1670-02-19",
+			"to": "1699-09-04"
+		},
+		{
+			"wd": "Q161059",
+			"name": "Frederik IV of Denmark",
+			"wiki": "Frederick_IV_of_Denmark",
+			"office": "Q18341329",
+			"from": "1699-09-04",
+			"to": "1730-10-12"
+		},
+		{
+			"wd": "Q154993",
+			"name": "Christian VI of Denmark",
+			"wiki": "Christian_VI",
+			"office": "Q18341329",
+			"from": "1730-10-12",
+			"to": "1746-08-06"
+		},
+		{
+			"wd": "Q156187",
+			"name": "Frederick V of Denmark",
+			"wiki": "Frederick_V_of_Denmark",
+			"office": "Q18341329",
+			"from": "1746-08-06",
+			"to": "1766-01-14"
+		},
+		{
+			"wd": "Q156572",
+			"name": "Christian VII of Denmark",
+			"wiki": "Christian_VII",
+			"office": "Q18341329",
+			"from": "1766-01-14",
+			"to": "1808-03-13"
+		},
+		{
+			"wd": "Q155002",
+			"name": "Frederick VI of Denmark",
+			"wiki": "Frederick_VI_of_Denmark",
+			"office": "Q18341329",
+			"from": "1808-03-13",
+			"to": "1839-12-03"
+		},
+		{
+			"wd": "Q157781",
+			"name": "Christian VIII of Denmark",
+			"wiki": "Christian_VIII",
+			"office": "Q18341329",
+			"from": "1839-12-03",
+			"to": "1848-01-20"
+		},
+		{
+			"wd": "Q94941",
+			"name": "Frederick VII of Denmark",
+			"wiki": "Frederick_VII_of_Denmark",
+			"office": "Q18341329",
+			"from": "1848-01-20",
+			"to": "1863-11-15"
+		},
+		{
+			"wd": "Q151305",
+			"name": "Christian IX of Denmark",
+			"wiki": "Christian_IX",
+			"office": "Q18341329",
+			"from": "1863-11-15",
+			"to": "1906-01-29"
+		},
+		{
+			"wd": "Q152756",
+			"name": "Frederik VIII of Denmark",
+			"wiki": "Frederick_VIII_of_Denmark",
+			"office": "Q18341329",
+			"from": "1906-01-29",
+			"to": "1912-05-14"
+		},
+		{
+			"wd": "Q156617",
+			"name": "Christian X of Denmark",
+			"wiki": "Christian_X",
+			"office": "Q18341329",
+			"from": "1912-05-14",
+			"to": "1947-04-20"
+		},
+		{
+			"wd": "Q151312",
+			"name": "Frederik IX of Denmark",
+			"wiki": "Frederik_IX",
+			"office": "Q18341329",
+			"from": "1947-04-20",
+			"to": "1972-01-14"
+		},
+		{
+			"wd": "Q102139",
+			"name": "Margrethe II of Denmark",
+			"wiki": "Margrethe_II",
+			"office": "Q18341329",
+			"from": "1972-01-14",
+			"to": "2024-01-14"
+		},
+		{
+			"wd": "Q1004037",
+			"name": "Frederik X of Denmark",
+			"wiki": "Frederik_X",
+			"office": "Q18341329",
+			"from": "2024-01-14"
+		},
+		{
+			"wd": "Q5213727",
+			"name": "Dan II of Denmark",
+			"wiki": "Dan_II_of_Denmark",
+			"office": "Q18341329"
+		},
+		{
+			"wd": "Q13581242",
+			"name": "Halfdan the Old",
+			"wiki": "Halfdan_the_Old",
+			"office": "Q18341329"
+		},
+		{
+			"wd": "Q41863",
+			"name": "Halga",
+			"wiki": "Halga",
+			"office": "Q18341329"
+		},
+		{
+			"wd": "Q28493354",
+			"name": "Harald, king of the Danes",
+			"office": "Q18341329",
+			"to": "760~d"
+		},
+		{
+			"wd": "Q662533",
+			"name": "Hrólfr Kraki",
+			"wiki": "Hrólfr_Kraki",
+			"office": "Q18341329"
+		},
+		{
+			"wd": "Q2335581",
+			"name": "Randver",
+			"wiki": "Randver",
+			"office": "Q18341329"
+		}
+	]
+}

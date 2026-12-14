@@ -1,0 +1,31 @@
+{
+	"wd": "Q3627069",
+	"name": "Banate of Bosnia",
+	"wiki": "Banate_of_Bosnia",
+	"importance": 33,
+	"from": "1136",
+	"to": "1377-11-03",
+	"point": [
+		18.238046127,
+		44.136676979
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2980623"
+		},
+		{
+			"type": "follows",
+			"wd": "Q25340956"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2980623"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q25340956"
+		}
+	]
+}

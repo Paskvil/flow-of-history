@@ -1,0 +1,170 @@
+{
+	"wd": "Q171740",
+	"name": "Caliphate of Córdoba",
+	"wiki": "Caliphate_of_Córdoba",
+	"importance": 71,
+	"from": "929",
+	"to": "1031",
+	"point": [
+		-4.76666667,
+		37.88333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1337854"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1994569"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q965692"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q15057711",
+			"name": "caliph of Córdoba",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q190418",
+			"name": "Abd-ar-Rahman III",
+			"wiki": "Abd_al-Rahman_III",
+			"office": "Q15057711",
+			"from": "929-01-21",
+			"to": "961-10-20"
+		},
+		{
+			"wd": "Q284531",
+			"name": "Al-Hakam II",
+			"wiki": "Al-Hakam_II",
+			"office": "Q15057711",
+			"from": "961",
+			"to": "976"
+		},
+		{
+			"wd": "Q169640",
+			"name": "Hisham II",
+			"wiki": "Hisham_II_of_Córdoba",
+			"office": "Q15057711",
+			"from": "976",
+			"to": "1009"
+		},
+		{
+			"wd": "Q919257",
+			"name": "Muhammad II of Córdoba",
+			"wiki": "Muhammad_II_of_Córdoba",
+			"office": "Q15057711",
+			"from": "1009",
+			"to": "1010"
+		},
+		{
+			"wd": "Q919199",
+			"name": "Sulayman ibn al-Hakam",
+			"wiki": "Sulayman_ibn_al-Hakam",
+			"office": "Q15057711",
+			"from": "1009",
+			"to": "1010"
+		},
+		{
+			"wd": "Q169640",
+			"name": "Hisham II",
+			"wiki": "Hisham_II_of_Córdoba",
+			"office": "Q15057711",
+			"from": "1010",
+			"to": "1013"
+		},
+		{
+			"wd": "Q919199",
+			"name": "Sulayman ibn al-Hakam",
+			"wiki": "Sulayman_ibn_al-Hakam",
+			"office": "Q15057711",
+			"from": "1013",
+			"to": "1016"
+		},
+		{
+			"wd": "Q1273086",
+			"name": "Ali ibn Hammud al-Nasir",
+			"wiki": "Ali_ibn_Hammud_al-Nasir",
+			"office": "Q15057711",
+			"from": "1016",
+			"to": "1018"
+		},
+		{
+			"wd": "Q285574",
+			"name": "Al-Qasim al-Ma'mun",
+			"wiki": "Al-Qasim_al-Ma'mun",
+			"office": "Q15057711",
+			"from": "1018-03-30",
+			"to": "1021-08-10"
+		},
+		{
+			"wd": "Q1931590",
+			"name": "Yahya ibn Ali ibn Hammud al-Mu'tali",
+			"wiki": "Yahya_ibn_Ali_ibn_Hammud_al-Mu'tali",
+			"office": "Q15057711",
+			"from": "1021-08-19",
+			"to": "1023-02-12"
+		},
+		{
+			"wd": "Q285574",
+			"name": "Al-Qasim al-Ma'mun",
+			"wiki": "Al-Qasim_al-Ma'mun",
+			"office": "Q15057711",
+			"from": "1023-02-18",
+			"to": "1023-09-15"
+		},
+		{
+			"wd": "Q307458",
+			"name": "Abd ar-Rahman V",
+			"wiki": "Abd_al-Rahman_V",
+			"office": "Q15057711",
+			"from": "1023-12-08",
+			"to": "1024-01-23"
+		},
+		{
+			"wd": "Q919001",
+			"name": "Muhammad III of Córdoba",
+			"wiki": "Muhammad_III_of_Córdoba",
+			"office": "Q15057711",
+			"from": "1024-01-23",
+			"to": "1025-06-18"
+		},
+		{
+			"wd": "Q1931590",
+			"name": "Yahya ibn Ali ibn Hammud al-Mu'tali",
+			"wiki": "Yahya_ibn_Ali_ibn_Hammud_al-Mu'tali",
+			"office": "Q15057711",
+			"from": "1025-11-15",
+			"to": "1026-06-25"
+		},
+		{
+			"wd": "Q962721",
+			"name": "Hisham III of Córdoba",
+			"wiki": "Hisham_III_of_Córdoba",
+			"office": "Q15057711",
+			"from": "1026",
+			"to": "1031"
+		},
+		{
+			"wd": "Q141144592",
+			"name": "Pseudo-Hisham",
+			"wiki": "Pseudo-Hisham",
+			"office": "Q15057711",
+			"from": "1035",
+			"to": "1044"
+		},
+		{
+			"wd": "Q307429",
+			"name": "Abd ar-Rahman IV",
+			"wiki": "Abd_al-Rahman_IV",
+			"office": "Q15057711"
+		}
+	]
+}

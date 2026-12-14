@@ -1,0 +1,326 @@
+{
+	"wd": "Q1233672",
+	"name": "County of Barcelona",
+	"wiki": "County_of_Barcelona",
+	"importance": 40,
+	"from": "801",
+	"to": "1164",
+	"point": [
+		2.176944444,
+		41.3825
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15581"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11919178"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1342521"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1541779"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q20103241"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2037817"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q663258"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q956729"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q38673587",
+			"name": "Count of Barcelona",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q829350",
+			"name": "Bera",
+			"wiki": "Bera,_Count_of_Barcelona",
+			"office": "Q38673587",
+			"from": "801",
+			"to": "820"
+		},
+		{
+			"wd": "Q1397550",
+			"name": "Rampon, Count of Barcelona",
+			"wiki": "Rampon,_Count_of_Barcelona",
+			"office": "Q38673587",
+			"from": "820",
+			"to": "825"
+		},
+		{
+			"wd": "Q1397550",
+			"name": "Rampon, Count of Barcelona",
+			"wiki": "Rampon,_Count_of_Barcelona",
+			"office": "Q38673587",
+			"from": "820",
+			"to": "826"
+		},
+		{
+			"wd": "Q826380",
+			"name": "Bernard of Septimania",
+			"wiki": "Bernard_of_Septimania",
+			"office": "Q38673587",
+			"from": "826",
+			"to": "832"
+		},
+		{
+			"wd": "Q763220",
+			"name": "Berengar the Wise",
+			"wiki": "Berengar_the_Wise",
+			"office": "Q38673587",
+			"from": "832",
+			"to": "835"
+		},
+		{
+			"wd": "Q826380",
+			"name": "Bernard of Septimania",
+			"wiki": "Bernard_of_Septimania",
+			"office": "Q38673587",
+			"from": "835",
+			"to": "844"
+		},
+		{
+			"wd": "Q1342360",
+			"name": "Sunifred, Count of Barcelona",
+			"wiki": "Sunifred_of_Barcelona",
+			"office": "Q38673587",
+			"from": "844",
+			"to": "848"
+		},
+		{
+			"wd": "Q1340512",
+			"name": "William of Septimania",
+			"wiki": "William_of_Septimania",
+			"office": "Q38673587",
+			"from": "848",
+			"to": "850"
+		},
+		{
+			"wd": "Q1382132",
+			"name": "Aleran",
+			"wiki": "Aleran",
+			"office": "Q38673587",
+			"from": "850",
+			"to": "852"
+		},
+		{
+			"wd": "Q1364248",
+			"name": "Isembart",
+			"wiki": "Isembard,_Count_of_Autun",
+			"office": "Q38673587",
+			"from": "850",
+			"to": "852"
+		},
+		{
+			"wd": "Q586059",
+			"name": "Odalric, Count of Barcelona",
+			"wiki": "Odalric_of_Barcelona",
+			"office": "Q38673587",
+			"from": "852",
+			"to": "858"
+		},
+		{
+			"wd": "Q745499",
+			"name": "Humfrid",
+			"wiki": "Humfrid,_Margrave_of_Gothia",
+			"office": "Q38673587",
+			"from": "858",
+			"to": "864"
+		},
+		{
+			"wd": "Q478012",
+			"name": "Bernard of Gothia",
+			"wiki": "Bernard_of_Gothia",
+			"office": "Q38673587",
+			"from": "865",
+			"to": "878"
+		},
+		{
+			"wd": "Q504283",
+			"name": "Guifré el Pilós",
+			"wiki": "Wilfred_the_Hairy",
+			"office": "Q38673587",
+			"from": "878-09-15",
+			"to": "897-08-15"
+		},
+		{
+			"wd": "Q947540",
+			"name": "Wifred II, Count of Barcelona",
+			"wiki": "Wilfred_II_Borell",
+			"office": "Q38673587",
+			"from": "897-08-15",
+			"to": "911-05-01"
+		},
+		{
+			"wd": "Q200879",
+			"name": "Sunyer, Count of Barcelona",
+			"wiki": "Sunyer_of_Barcelona",
+			"office": "Q38673587",
+			"from": "911",
+			"to": "947"
+		},
+		{
+			"wd": "Q509228",
+			"name": "Borrell II, Count of Barcelona",
+			"wiki": "Borrell_II",
+			"office": "Q38673587",
+			"from": "947",
+			"to": "966-11-05"
+		},
+		{
+			"wd": "Q2275861",
+			"name": "Miró I",
+			"wiki": "Miro_of_Barcelona",
+			"office": "Q38673587",
+			"from": "947",
+			"to": "966-11-05"
+		},
+		{
+			"wd": "Q509228",
+			"name": "Borrell II, Count of Barcelona",
+			"wiki": "Borrell_II",
+			"office": "Q38673587",
+			"from": "966-11-05",
+			"to": "992-10-05"
+		},
+		{
+			"wd": "Q953213",
+			"name": "Ramon Borrell, Count of Barcelona",
+			"wiki": "Ramon_Borrell",
+			"office": "Q38673587",
+			"from": "992-10-05",
+			"to": "1017-09-14"
+		},
+		{
+			"wd": "Q819030",
+			"name": "Berenguer Ramon I, Count of Barcelona",
+			"wiki": "Berenguer_Ramon_I",
+			"office": "Q38673587",
+			"from": "1021",
+			"to": "1035-04-06"
+		},
+		{
+			"wd": "Q536326",
+			"name": "Ramon Berenguer I, Count of Barcelona",
+			"wiki": "Ramon_Berenguer_I_of_Barcelona",
+			"office": "Q38673587",
+			"from": "1035-04-06",
+			"to": "1076-06-01"
+		},
+		{
+			"wd": "Q60939",
+			"name": "Berenguer Ramon II, Count of Barcelona",
+			"wiki": "Berenguer_Ramon_II",
+			"office": "Q38673587",
+			"from": "1076-06-01",
+			"to": "1082-12-11"
+		},
+		{
+			"wd": "Q60943",
+			"name": "Ramon Berenguer II, Count of Barcelona",
+			"wiki": "Ramon_Berenguer_II_of_Barcelona",
+			"office": "Q38673587",
+			"from": "1076-06-01",
+			"to": "1082-12-11"
+		},
+		{
+			"wd": "Q60939",
+			"name": "Berenguer Ramon II, Count of Barcelona",
+			"wiki": "Berenguer_Ramon_II",
+			"office": "Q38673587",
+			"from": "1082-12-11",
+			"to": "1097-06-26"
+		},
+		{
+			"wd": "Q367001",
+			"name": "Ramon Berenguer III",
+			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"office": "Q38673587",
+			"from": "1082-12-11",
+			"to": "1097-06-26"
+		},
+		{
+			"wd": "Q367001",
+			"name": "Ramon Berenguer III",
+			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"office": "Q38673587",
+			"from": "1097-06-26",
+			"to": "1131-07-26"
+		},
+		{
+			"wd": "Q319439",
+			"name": "Ramon Berenguer IV",
+			"wiki": "Ramon_Berenguer_IV_of_Barcelona",
+			"office": "Q38673587",
+			"from": "1131-07-26",
+			"to": "1162-08-13"
+		},
+		{
+			"wd": "Q299156",
+			"name": "Alfonso II of Aragon",
+			"wiki": "Alfonso_II_of_Aragon",
+			"office": "Q38673587",
+			"from": "1162-08-13",
+			"to": "1196-05-02"
+		},
+		{
+			"wd": "Q235409",
+			"name": "Petronilla of Aragon",
+			"wiki": "Petronilla_of_Aragon",
+			"office": "Q38673587",
+			"from": "1162-08-13",
+			"to": "1164-07-25"
+		},
+		{
+			"wd": "Q315058",
+			"name": "Peter II of Aragon",
+			"wiki": "Peter_II_of_Aragon",
+			"office": "Q38673587",
+			"from": "1196",
+			"to": "1213"
+		},
+		{
+			"wd": "Q212052",
+			"name": "James I of Aragon",
+			"wiki": "James_I_of_Aragon",
+			"office": "Q38673587",
+			"from": "1213",
+			"to": "1276-08-03"
+		},
+		{
+			"wd": "Q312311",
+			"name": "Peter III of Aragon",
+			"wiki": "Peter_III_of_Aragon",
+			"office": "Q38673587",
+			"from": "1276",
+			"to": "1285"
+		},
+		{
+			"wd": "Q965686",
+			"name": "Peter, Constable of Portugal",
+			"wiki": "Peter,_Constable_of_Portugal",
+			"office": "Q38673587"
+		}
+	]
+}

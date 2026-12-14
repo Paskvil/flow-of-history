@@ -1,0 +1,64 @@
+{
+	"wd": "Q273025",
+	"name": "Gallic Empire",
+	"wiki": "Gallic_Empire",
+	"importance": 52,
+	"from": "260",
+	"to": "274",
+	"point": [
+		6.957777777,
+		50.942222222
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q100740654",
+			"name": "Emperor of the Gallic Empire",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q312910",
+			"name": "Aureolus",
+			"wiki": "Aureolus",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q265083",
+			"name": "Domitianus II",
+			"wiki": "Domitian_II",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q326560",
+			"name": "Laelian",
+			"wiki": "Laelian",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q310442",
+			"name": "Marcus Aurelius Marius",
+			"wiki": "Marcus_Aurelius_Marius",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q312603",
+			"name": "Postumus",
+			"wiki": "Postumus",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q312672",
+			"name": "Tetricus I",
+			"wiki": "Tetricus_I",
+			"office": "Q100740654"
+		},
+		{
+			"wd": "Q333770",
+			"name": "Victorinus",
+			"wiki": "Victorinus",
+			"office": "Q100740654"
+		}
+	]
+}

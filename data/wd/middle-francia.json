@@ -1,0 +1,31 @@
+{
+	"wd": "Q468902",
+	"name": "Middle Francia",
+	"wiki": "Middle_Francia",
+	"importance": 44,
+	"from": "843",
+	"to": "855",
+	"point": [
+		6.083788,
+		50.776207
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12548"
+		},
+		{
+			"type": "follows",
+			"wd": "Q146246"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5343710"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q31929"
+		}
+	]
+}

@@ -1,0 +1,47 @@
+{
+	"wd": "Q139319",
+	"name": "Russian Republic",
+	"wiki": "Russian_Republic",
+	"importance": 59,
+	"from": "1917-09-14",
+	"to": "1917-11-07",
+	"point": [
+		30.316666666,
+		59.95
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2305208"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q330756"
+		},
+		{
+			"type": "follows",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q16692637"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2184"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2305208"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q34266"
+		}
+	]
+}

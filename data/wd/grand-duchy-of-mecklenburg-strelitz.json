@@ -1,0 +1,19 @@
+{
+	"wd": "Q161215",
+	"name": "Grand Duchy of Mecklenburg-Strelitz",
+	"wiki": "Grand_Duchy_of_Mecklenburg-Strelitz",
+	"importance": 39,
+	"from": "1815-06-28",
+	"to": "1918-02-23",
+	"point": [
+		13.063611111,
+		53.364722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q979756"
+		}
+	]
+}

@@ -1,0 +1,99 @@
+{
+	"wd": "Q347",
+	"name": "Liechtenstein",
+	"wiki": "Liechtenstein",
+	"importance": 315,
+	"state": true,
+	"from": "1806-07-12",
+	"point": [
+		9.553889,
+		47.145
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q66087897"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151624"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q66087897"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q63415597",
+			"name": "Prince of Lichtenstein",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q506533",
+			"name": "Karl I, Prince of Liechtenstein",
+			"wiki": "Karl_I_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1608",
+			"to": "1627"
+		},
+		{
+			"wd": "Q698118",
+			"name": "Karl Eusebius, Prince of Liechtenstein",
+			"wiki": "Karl_Eusebius,_Prince_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1627",
+			"to": "1684"
+		},
+		{
+			"wd": "Q310528",
+			"name": "Johann I Joseph, Prince of Liechtenstein",
+			"wiki": "Johann_I_Joseph_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1805",
+			"to": "1836"
+		},
+		{
+			"wd": "Q506521",
+			"name": "Prince Alois II, Prince of Liechtenstein",
+			"wiki": "Aloys_II_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1836",
+			"to": "1858"
+		},
+		{
+			"wd": "Q317016",
+			"name": "Johann II, Prince of Liechtenstein",
+			"wiki": "Johann_II_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1858",
+			"to": "1929"
+		},
+		{
+			"wd": "Q455890",
+			"name": "Franz I, Prince of Liechtenstein",
+			"wiki": "Franz_I_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1929-02-11",
+			"to": "1938-07-25"
+		},
+		{
+			"wd": "Q165674",
+			"name": "Franz Joseph II, Prince of Liechtenstein",
+			"wiki": "Franz_Joseph_II_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1938-07-25",
+			"to": "1989-11-13"
+		},
+		{
+			"wd": "Q57454",
+			"name": "Hans-Adam II, Prince of Liechtenstein",
+			"wiki": "Hans-Adam_II_of_Liechtenstein",
+			"office": "Q63415597",
+			"from": "1989-11-13"
+		}
+	]
+}

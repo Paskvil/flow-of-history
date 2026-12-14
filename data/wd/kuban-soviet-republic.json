@@ -1,0 +1,23 @@
+{
+	"wd": "Q2287085",
+	"name": "Kuban Soviet Republic",
+	"wiki": "Kuban_Soviet_Republic",
+	"importance": 22,
+	"from": "1918-04-13",
+	"to": "1918-05-30",
+	"point": [
+		38.96666667,
+		45.03333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1761355"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1778994"
+		}
+	]
+}

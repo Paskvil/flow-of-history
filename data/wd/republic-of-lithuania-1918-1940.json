@@ -1,0 +1,27 @@
+{
+	"wd": "Q8272919",
+	"name": "Republic of Lithuania",
+	"wiki": "Republic_of_Lithuania_(1918–1940)",
+	"importance": 18,
+	"from": "1918-02-16",
+	"to": "1940-07-21",
+	"point": [
+		23.933333333,
+		54.9
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q173761"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q58473"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7318"
+		}
+	]
+}

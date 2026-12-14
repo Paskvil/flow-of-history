@@ -1,0 +1,109 @@
+{
+	"wd": "Q1246",
+	"name": "Kosovo",
+	"wiki": "Kosovo",
+	"importance": 285,
+	"state": true,
+	"from": "2008-02-17",
+	"point": [
+		20.833333333,
+		42.55
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q886947",
+			"name": "President of Kosovo",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q192138",
+			"name": "Ibrahim Rugova",
+			"wiki": "Ibrahim_Rugova",
+			"office": "Q886947",
+			"from": "2002-03-04",
+			"to": "2006-01-21"
+		},
+		{
+			"wd": "Q887923",
+			"name": "Nexhat Daci",
+			"wiki": "Nexhat_Daci",
+			"office": "Q886947",
+			"from": "2006-01-21",
+			"to": "2006-02-10"
+		},
+		{
+			"wd": "Q193148",
+			"name": "Fatmir Sejdiu",
+			"wiki": "Fatmir_Sejdiu",
+			"office": "Q886947",
+			"from": "2008-02-17",
+			"to": "2010-09-27"
+		},
+		{
+			"wd": "Q562918",
+			"name": "Jakup Krasniqi",
+			"wiki": "Jakup_Krasniqi",
+			"office": "Q886947",
+			"from": "2010-09-27",
+			"to": "2011-02-22"
+		},
+		{
+			"wd": "Q123004",
+			"name": "Behgjet Pacolli",
+			"wiki": "Behgjet_Pacolli",
+			"office": "Q886947",
+			"from": "2011-02-22",
+			"to": "2011-04-04"
+		},
+		{
+			"wd": "Q562918",
+			"name": "Jakup Krasniqi",
+			"wiki": "Jakup_Krasniqi",
+			"office": "Q886947",
+			"from": "2011-04-04",
+			"to": "2011-04-07"
+		},
+		{
+			"wd": "Q57509",
+			"name": "Atifete Jahjaga",
+			"wiki": "Atifete_Jahjaga",
+			"office": "Q886947",
+			"from": "2011-04-07",
+			"to": "2016-04-07"
+		},
+		{
+			"wd": "Q57634",
+			"name": "Hashim Thaçi",
+			"wiki": "Hashim_Thaçi",
+			"office": "Q886947",
+			"from": "2016-04-07",
+			"to": "2020-11-05"
+		},
+		{
+			"wd": "Q13047644",
+			"name": "Vjosa Osmani",
+			"wiki": "Vjosa_Osmani",
+			"office": "Q886947",
+			"from": "2020-11-05",
+			"to": "2021-03-22"
+		},
+		{
+			"wd": "Q5567306",
+			"name": "Glauk Konjufca",
+			"wiki": "Glauk_Konjufca",
+			"office": "Q886947",
+			"from": "2021-03-22",
+			"to": "2021-04-04"
+		},
+		{
+			"wd": "Q13047644",
+			"name": "Vjosa Osmani",
+			"wiki": "Vjosa_Osmani",
+			"office": "Q886947",
+			"from": "2021-04-04"
+		}
+	]
+}

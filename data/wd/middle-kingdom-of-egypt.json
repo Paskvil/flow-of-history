@@ -1,0 +1,23 @@
+{
+	"wd": "Q191324",
+	"name": "Middle Kingdom of Egypt",
+	"wiki": "Middle_Kingdom_of_Egypt",
+	"importance": 62,
+	"from": "-2039",
+	"to": "-1781",
+	"point": [
+		32.610278,
+		25.720556
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q206715"
+		},
+		{
+			"type": "follows",
+			"wd": "Q232211"
+		}
+	]
+}

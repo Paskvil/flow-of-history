@@ -1,0 +1,27 @@
+{
+	"wd": "Q199383",
+	"name": "Kingdom of Ossory",
+	"wiki": "Osraige",
+	"importance": 14,
+	"from": "150~d",
+	"to": "1185",
+	"point": [
+		-7.251388888,
+		52.650555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q180231"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q7898841"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q101511100"
+		}
+	]
+}

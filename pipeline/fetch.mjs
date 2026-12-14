@@ -1,0 +1,152 @@
+// fetch polities + rulers from Wikidata into data/wd/<slug>.json (one source file per polity)
+// usage: node pipeline/fetch.mjs   (results are cached in .cache/wdqs/, delete it to refetch)
+import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
+import { batched, query } from "./wdqs.mjs";
+import { inBox, leafRegions, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
+
+const MIN_SITELINKS = 10; // fetch floor - the build applies its own (higher) cut
+const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q1250464"]; // historical country, sovereign state, empire, kingdom, city-state, realm
+const EXTRA_CLASSES = ["Q154547", "Q208500", "Q6256"]; // duchy, principality, country
+// P1001 offices of a historical polity: keep only head-of-state-like ones (the rest are MPs, parishes, ...)
+const HEAD_OF_STATE =
+	/^(the )?(king|queen|emperor|empress|sultan|caliph|shah|khan|khagan|tsar|czar|doge|duke|grand duke|grand prince|prince|pharaoh|monarch|president|head of state|emir|basileus|despot|voivode|captains? regent|tetrarch|count|margrave|landgrave|archduke|stadtholder|ruler|lord|sovereign|grand master|co-prince|exarch|prince-bishop|bey|dey|hetman)s?\b|\b(monarch|emperor|king|sultan|caliph|doge|shah|khan) of\b|byzantine emperor|roman emperor/i;
+
+const CONSORT = /consort|jure uxoris|^(queen|empress)\b/i;
+const OUT = new URL("../data/wd/", import.meta.url);
+const regions = JSON.parse(await readFile(new URL("../data/regions.json", import.meta.url), "utf8")).regions;
+const boxes = leafRegions(regions);
+
+const log = (...a) => console.log(...a);
+const group = (rows, key) => rows.reduce((m, r) => (m.get(r[key]) ?? m.set(r[key], []).get(r[key])).push(r) && m, new Map());
+
+// 1. polity classes
+log("classes");
+const roots = ROOT_CLASSES.map((c) => `wd:${c}`).join(" ");
+const classes = [...new Set([...(await query(`SELECT DISTINCT ?cls WHERE { VALUES ?root { ${roots} } ?cls wdt:P279* ?root }`)).map((r) => r.cls), ...EXTRA_CLASSES])];
+log(`  ${classes.length}`);
+
+// 2. polities with enough sitelinks and an English article
+log("polities");
+const found = await batched(classes, 25, (v) => `SELECT DISTINCT ?item ?n WHERE { VALUES ?cls { ${v} } ?item wdt:P31 ?cls ; wikibase:sitelinks ?n . FILTER(?n >= ${MIN_SITELINKS}) }`);
+const sitelinks = new Map(found.map((r) => [r.item, Number(r.n)]));
+const named = await batched([...sitelinks.keys()], 800, (v) => `SELECT ?item ?label ?title WHERE { VALUES ?item { ${v} }
+	?w schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
+	OPTIONAL { ?item rdfs:label ?label FILTER(LANG(?label) = "en") } }`);
+const polities = new Map(named.map((r) => [r.item, { wd: r.item, name: r.label ?? r.title, wiki: r.title.replaceAll(" ", "_"), importance: sitelinks.get(r.item) }]));
+log(`  ${polities.size} (of ${sitelinks.size} with >= ${MIN_SITELINKS} sitelinks)`);
+
+// 3. placement: own point, else the capital's; keep only polities inside our region boxes
+log("places");
+const ids = [...polities.keys()];
+const own = await batched(ids, 1000, (v) => `SELECT ?item ?c WHERE { VALUES ?item { ${v} } ?item wdt:P625 ?c }`);
+const cap = await batched(ids, 1000, (v) => `SELECT ?item ?c WHERE { VALUES ?item { ${v} } ?item wdt:P36 ?cap . ?cap wdt:P625 ?c }`);
+for (const [rows, via] of [[cap, "capital"], [own, "own"]]) // own last, so it wins
+	for (const r of rows) {
+		const p = parsePoint(r.c);
+		if (p) Object.assign(polities.get(r.item), { point: p, pointFrom: via });
+	}
+const unplaced = [];
+for (const [id, p] of polities) {
+	if (!p.point) unplaced.push(p);
+	if (!p.point || !boxes.some((b) => inBox(p.point, b.box))) polities.delete(id);
+}
+log(`  ${polities.size} in our regions, ${unplaced.length} without any point (see .cache/unplaced.json)`);
+await writeFile(new URL("../.cache/unplaced.json", import.meta.url), JSON.stringify(unplaced.sort((a, b) => b.importance - a.importance), null, 1));
+const scope = [...polities.keys()];
+
+// 4. start/end dates with precision (preferred rank wins, deprecated ones are skipped)
+log("dates");
+const dates = await batched(scope, 800, (v) => `SELECT ?item ?which ?t ?prec ?rank ?circa WHERE { VALUES ?item { ${v} }
+	VALUES (?prop ?psv ?which) { (p:P571 psv:P571 "from") (p:P576 psv:P576 "to") }
+	?item ?prop ?st . ?st ?psv ?v ; wikibase:rank ?rank . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
+	FILTER(?rank != wikibase:DeprecatedRank) OPTIONAL { ?st pq:P1480 ?circa } }`);
+for (const [id, rows] of group(dates, "item")) {
+	for (const which of ["from", "to"]) {
+		const cands = rows.filter((r) => r.which === which);
+		const pref = cands.filter((r) => r.rank.endsWith("PreferredRank"));
+		const pool = pref.length ? pref : cands;
+		if (!pool.length) continue;
+		// several normal-rank values: take the widest span
+		pool.sort((a, b) => (which === "from" ? 1 : -1) * (Date.parse(a.t) - Date.parse(b.t)) || 0);
+		const d = wdDate(pool[0].t, pool[0].prec, !!pool[0].circa);
+		if (d) polities.get(id)[which] = d;
+	}
+}
+
+// 4b. current states: without an end date, only these are polities (the rest are cities that also carry a polity class)
+const sovereign = new Set(
+	(await batched(scope, 800, (v) => `SELECT DISTINCT ?item WHERE { VALUES ?item { ${v} } VALUES ?c { wd:Q3624078 wd:Q6256 } ?item wdt:P31 ?c }`)).map((r) => r.item),
+);
+for (const id of sovereign) polities.get(id).state = true;
+
+// 5. succession
+log("relations");
+const rel = await batched(scope, 800, (v) => `SELECT ?item ?p ?other WHERE { VALUES ?item { ${v} }
+	VALUES ?p { wdt:P1365 wdt:P1366 wdt:P155 wdt:P156 } ?item ?p ?other }`);
+const REL = { P1365: "replaces", P1366: "replacedBy", P155: "follows", P156: "followedBy" };
+for (const r of rel) (polities.get(r.item).rel ??= []).push({ type: REL[r.p.split("/").pop()], wd: r.other });
+
+// 6. head-of-state offices: polity P1906, plus office P1001 (historical polities only - modern ones have thousands)
+log("offices");
+const viaHos = await batched(scope, 800, (v) => `SELECT ?item ?office WHERE { VALUES ?item { ${v} } ?item wdt:P1906 ?office }`);
+const historical = scope.filter((id) => polities.get(id).to);
+const viaJur = await batched(historical, 300, (v) => `SELECT DISTINCT ?item ?office WHERE { VALUES ?item { ${v} } ?office wdt:P1001 ?item }`);
+const officeIds = [...new Set([...viaHos, ...viaJur].map((r) => r.office))];
+const officeLabels = new Map(
+	(await batched(officeIds, 2000, (v) => `SELECT ?o ?l WHERE { VALUES ?o { ${v} } ?o rdfs:label ?l FILTER(LANG(?l) = "en") }`)).map((r) => [r.o, r.l]),
+);
+// a polity that names its head-of-state office (P1906) gets only that one; the P1001 offices are a fallback
+// (they also pull in sub-offices, e.g. the prince-electors for the Holy Roman Empire)
+const offices = new Map(); // office -> Set(polity)
+const add = (office, id, via) => {
+	(offices.get(office) ?? offices.set(office, new Set()).get(office)).add(id);
+	const list = (polities.get(id).offices ??= []);
+	if (!list.some((o) => o.wd === office)) list.push({ wd: office, name: officeLabels.get(office) ?? office, via });
+};
+const hasOwn = new Set(viaHos.map((r) => r.item));
+for (const r of viaHos) add(r.office, r.item, "P1906");
+for (const r of viaJur)
+	if (!hasOwn.has(r.item) && HEAD_OF_STATE.test(officeLabels.get(r.office) ?? "") && !CONSORT.test(officeLabels.get(r.office) ?? "")) add(r.office, r.item, "P1001");
+log(`  ${offices.size} offices`);
+
+// 7. office holders with dated terms
+log("rulers");
+const holders = await batched([...offices.keys()], 150, (v) => `SELECT ?office ?person ?start ?sprec ?end ?eprec ?circa WHERE { VALUES ?office { ${v} }
+	?person p:P39 ?st . ?st ps:P39 ?office ; wikibase:rank ?rank . FILTER(?rank != wikibase:DeprecatedRank)
+	OPTIONAL { ?st pqv:P580 ?sv . ?sv wikibase:timeValue ?start ; wikibase:timePrecision ?sprec }
+	OPTIONAL { ?st pqv:P582 ?ev . ?ev wikibase:timeValue ?end ; wikibase:timePrecision ?eprec }
+	OPTIONAL { ?st pq:P1480 ?circa } }`);
+const people = [...new Set(holders.map((r) => r.person))];
+const personInfo = new Map();
+for (const r of await batched(people, 1500, (v) => `SELECT ?p ?label ?title WHERE { VALUES ?p { ${v} }
+	OPTIONAL { ?p rdfs:label ?label FILTER(LANG(?label) = "en") }
+	OPTIONAL { ?w schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`))
+	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_") });
+for (const h of holders) {
+	const info = personInfo.get(h.person) ?? { name: h.person };
+	const ruler = {
+		wd: h.person,
+		name: info.name,
+		...(info.wiki && { wiki: info.wiki }),
+		office: h.office,
+		...(h.start && { from: wdDate(h.start, h.sprec, !!h.circa) }),
+		...(h.end && { to: wdDate(h.end, h.eprec, !!h.circa) }),
+	};
+	for (const id of offices.get(h.office)) (polities.get(id).rulers ??= []).push(ruler);
+}
+log(`  ${holders.length} terms, ${people.length} people`);
+
+// 8. write one file per polity, stable order so diffs stay readable
+await rm(OUT, { recursive: true, force: true });
+await mkdir(OUT, { recursive: true });
+const yearOf = (d) => (d ? parseDate(d).y : Infinity);
+const byStart = (a, b) => yearOf(a.from) - yearOf(b.from) || a.name.localeCompare(b.name);
+for (const p of polities.values()) {
+	p.rulers?.sort(byStart);
+	p.rel?.sort((a, b) => a.type.localeCompare(b.type) || a.wd.localeCompare(b.wd));
+	p.offices?.sort((a, b) => a.wd.localeCompare(b.wd));
+	const { wd, name, wiki, importance, state, from, to, point, pointFrom, offices: o, rel: r, rulers } = p;
+	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, rel: r, offices: o, rulers };
+	await writeFile(new URL(`${slugify(wiki)}.json`, OUT), JSON.stringify(doc, null, "\t") + "\n");
+}
+log(`wrote ${polities.size} polities to data/wd/`);

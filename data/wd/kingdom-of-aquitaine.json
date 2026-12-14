@@ -1,0 +1,17 @@
+{
+	"wd": "Q2990516",
+	"name": "Kingdom of Aquitaine",
+	"wiki": "Kingdom_of_Aquitaine",
+	"importance": 15,
+	"point": [
+		1.443888888,
+		43.604438888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q7703611"
+		}
+	]
+}

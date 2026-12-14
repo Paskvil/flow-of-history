@@ -1,0 +1,23 @@
+{
+	"wd": "Q14551680",
+	"name": "Principality of Lippe",
+	"wiki": "Principality_of_Lippe",
+	"importance": 31,
+	"from": "1789",
+	"to": "1918",
+	"point": [
+		8.877296,
+		51.93609
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q835382"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1541723"
+		}
+	]
+}

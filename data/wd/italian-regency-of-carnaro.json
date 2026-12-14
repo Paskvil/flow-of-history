@@ -1,0 +1,19 @@
+{
+	"wd": "Q1423581",
+	"name": "Italian Regency of Carnaro",
+	"wiki": "Italian_Regency_of_Carnaro",
+	"importance": 32,
+	"from": "1920",
+	"to": "1920",
+	"point": [
+		14.43,
+		45.33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q548114"
+		}
+	]
+}

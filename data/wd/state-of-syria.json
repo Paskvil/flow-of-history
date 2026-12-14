@@ -1,0 +1,64 @@
+{
+	"wd": "Q146880",
+	"name": "State of Syria",
+	"wiki": "State_of_Syria",
+	"importance": 26,
+	"from": "1925-01-01",
+	"to": "1930",
+	"point": [
+		36.291944,
+		33.513056
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q108868568"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12183911"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q64841617",
+			"name": "President of the State of Syria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3545202",
+			"name": "Subhi Bey Barakat",
+			"wiki": "Subhi_Bey_Barakat",
+			"office": "Q64841617",
+			"from": "1925-01-01",
+			"to": "1925-12-21"
+		},
+		{
+			"wd": "Q3085560",
+			"name": "François Pierre-Alype",
+			"wiki": "François_Pierre-Alype",
+			"office": "Q64841617",
+			"from": "1926-02-09",
+			"to": "1926-04-28"
+		},
+		{
+			"wd": "Q4312771",
+			"name": "Ahmad Nami",
+			"wiki": "Ahmad_Nami",
+			"office": "Q64841617",
+			"from": "1926-04-28",
+			"to": "1928-02-25"
+		},
+		{
+			"wd": "Q423124",
+			"name": "Taj al-Din al-Hasani",
+			"wiki": "Taj_al-Din_al-Hasani",
+			"office": "Q64841617",
+			"from": "1928",
+			"to": "1931"
+		}
+	]
+}

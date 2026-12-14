@@ -1,0 +1,19 @@
+{
+	"wd": "Q3652371",
+	"name": "Abasgia",
+	"wiki": "Abasgia",
+	"importance": 10,
+	"from": "64",
+	"to": "786",
+	"point": [
+		40.807777777,
+		43.094444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q325493"
+		}
+	]
+}

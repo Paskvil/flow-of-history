@@ -1,0 +1,23 @@
+{
+	"wd": "Q1649871",
+	"name": "Kingdom of Poland",
+	"wiki": "Kingdom_of_Poland_(1385–1569)",
+	"importance": 38,
+	"from": "1386-03-12",
+	"to": "1569-07-11",
+	"point": [
+		19.937222222,
+		50.061388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q172107"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446214"
+		}
+	]
+}

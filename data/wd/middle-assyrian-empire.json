@@ -1,0 +1,27 @@
+{
+	"wd": "Q12642600",
+	"name": "Middle Assyrian Empire",
+	"wiki": "Middle_Assyrian_Empire",
+	"importance": 23,
+	"from": "-1362",
+	"to": "-911",
+	"point": [
+		43.2625,
+		35.456666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q10914393"
+		},
+		{
+			"type": "follows",
+			"wd": "Q178665"
+		},
+		{
+			"type": "follows",
+			"wd": "Q22948607"
+		}
+	]
+}

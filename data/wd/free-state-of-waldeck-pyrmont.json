@@ -1,0 +1,19 @@
+{
+	"wd": "Q954891",
+	"name": "Free State of Waldeck-Pyrmont",
+	"wiki": "Free_State_of_Waldeck-Pyrmont",
+	"importance": 11,
+	"from": "1918-11-13",
+	"to": "1929",
+	"point": [
+		9.016666666,
+		51.366666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q136802438"
+		}
+	]
+}

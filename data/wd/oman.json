@@ -1,0 +1,229 @@
+{
+	"wd": "Q842",
+	"name": "Oman",
+	"wiki": "Oman",
+	"importance": 298,
+	"state": true,
+	"from": "1970-07-23",
+	"point": [
+		57,
+		21
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2342282"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28478447",
+			"name": "Sultan of Oman",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q107970099",
+			"name": "Muhammed al-Fallah",
+			"office": "Q28478447",
+			"from": "1406",
+			"to": "1435"
+		},
+		{
+			"wd": "Q114528647",
+			"name": "Muhammad bin Ismail",
+			"office": "Q28478447",
+			"from": "1500",
+			"to": "1501"
+		},
+		{
+			"wd": "Q114529580",
+			"name": "Taamir al Barakat",
+			"office": "Q28478447",
+			"from": "1596",
+			"to": "1615"
+		},
+		{
+			"wd": "Q889847",
+			"name": "Faisal bin Turki Al Busaidi",
+			"wiki": "Faisal_bin_Turki_Al_Busaidi",
+			"office": "Q28478447",
+			"from": "1888-06-04",
+			"to": "1913-10-09"
+		},
+		{
+			"wd": "Q888278",
+			"name": "Taimur bin Faisal Al Said",
+			"wiki": "Taimur_bin_Feisal",
+			"office": "Q28478447",
+			"from": "1913-10-09",
+			"to": "1932-02-10"
+		},
+		{
+			"wd": "Q879869",
+			"name": "Said bin Taimur Al Said",
+			"wiki": "Said_bin_Taimur",
+			"office": "Q28478447",
+			"from": "1932-02-10",
+			"to": "1970-07-23"
+		},
+		{
+			"wd": "Q57331",
+			"name": "Qaboos bin Said Al Said",
+			"wiki": "Qaboos_bin_Said",
+			"office": "Q28478447",
+			"from": "1970-07-23",
+			"to": "2020-01-10"
+		},
+		{
+			"wd": "Q12250314",
+			"name": "Haitham bin Tarik Al Said",
+			"wiki": "Haitham_bin_Tariq",
+			"office": "Q28478447",
+			"from": "2020-01-11"
+		},
+		{
+			"wd": "Q400949",
+			"name": "Ahmad bin Said Al Busaidi",
+			"wiki": "Ahmad_bin_Said_al-Busaidi",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q794432",
+			"name": "Azzan bin Qais Al Busaidi",
+			"wiki": "Azzan_bin_Qais",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q9164499",
+			"name": "Bal'arab bin Himyar",
+			"wiki": "Bal'arab_bin_Himyar",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q15408575",
+			"name": "Bil'arab bin Sultan",
+			"wiki": "Bil'arab_bin_Sultan",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q3497798",
+			"name": "Ghalib Bin Ali",
+			"wiki": "Ghalib_bin_Ali",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q1572582",
+			"name": "Hamad bin Said Al Busaidi",
+			"wiki": "Hamad_bin_Said",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q11786522",
+			"name": "Muhammad bin Nasir",
+			"wiki": "Muhammad_bin_Nasir",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q16859427",
+			"name": "Muhanna bin Sultan",
+			"wiki": "Muhanna_bin_Sultan",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q125854169",
+			"name": "Q125854169",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q22931439",
+			"name": "Q22931439",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q5894969",
+			"name": "Q5894969",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q885411",
+			"name": "Said bin Ahmad Al Busaidi",
+			"wiki": "Said_bin_Ahmad_Al_Busaidi",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q506193",
+			"name": "Said bin Sultan Al Busaidi",
+			"wiki": "Said_bin_Sultan",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q1704432",
+			"name": "Saif bin Sultan",
+			"wiki": "Saif_bin_Sultan",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q2212189",
+			"name": "Saif bin Sultan II",
+			"wiki": "Saif_bin_Sultan_II",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q16859073",
+			"name": "Salim bin Sultan Al Busaidi",
+			"wiki": "Salim_bin_Sultan",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q638919",
+			"name": "Salim bin Thuwaini Al Busaidi",
+			"wiki": "Salim_bin_Thuwaini",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q885547",
+			"name": "Sultan bin Ahmad Al Busaidi",
+			"wiki": "Sultan_bin_Ahmad",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q16205691",
+			"name": "Sultan bin Murshid",
+			"wiki": "Sultan_bin_Murshid",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q2364811",
+			"name": "Sultan bin Saif",
+			"wiki": "Sultan_bin_Saif",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q1667673",
+			"name": "Sultan bin Saif II",
+			"wiki": "Sultan_bin_Saif_II",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q888050",
+			"name": "Thuwaini bin Said Al Busaidi",
+			"wiki": "Thuwaini_bin_Said",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q580930",
+			"name": "Turki bin Said Al Busaidi",
+			"wiki": "Turki_bin_Said",
+			"office": "Q28478447"
+		},
+		{
+			"wd": "Q16859653",
+			"name": "Ya'arab bin Bel'arab",
+			"wiki": "Ya'arab_bin_Bel'arab",
+			"office": "Q28478447"
+		}
+	]
+}

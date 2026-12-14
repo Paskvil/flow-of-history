@@ -1,0 +1,44 @@
+{
+	"wd": "Q330533",
+	"name": "Seventeen Provinces",
+	"wiki": "Seventeen_Provinces",
+	"importance": 47,
+	"from": "1482",
+	"to": "1581",
+	"point": [
+		4.3547,
+		50.8467
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q170072"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q622783"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58876855",
+			"name": "Lord of the Netherlands",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q32500",
+			"name": "Charles V, Holy Roman Emperor",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"office": "Q58876855"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q58876855"
+		}
+	]
+}

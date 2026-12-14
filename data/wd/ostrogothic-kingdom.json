@@ -1,0 +1,139 @@
+{
+	"wd": "Q583038",
+	"name": "Ostrogothic Kingdom",
+	"wiki": "Ostrogothic_Kingdom",
+	"importance": 45,
+	"from": "493",
+	"to": "553",
+	"point": [
+		12.2,
+		44.416667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1152508"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q848383"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3755547"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22953196",
+			"name": "King of the Ostrogoths",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q558533",
+			"name": "Valamir",
+			"wiki": "Valamir",
+			"office": "Q22953196",
+			"from": "447",
+			"to": "465"
+		},
+		{
+			"wd": "Q334777",
+			"name": "Theodemir",
+			"wiki": "Theodemir_(Ostrogothic_king)",
+			"office": "Q22953196",
+			"from": "470",
+			"to": "475"
+		},
+		{
+			"wd": "Q105105",
+			"name": "Theodoric the Great",
+			"wiki": "Theodoric_the_Great",
+			"office": "Q22953196",
+			"from": "475",
+			"to": "526-09-01"
+		},
+		{
+			"wd": "Q110895",
+			"name": "Athalaric",
+			"wiki": "Athalaric",
+			"office": "Q22953196",
+			"from": "526",
+			"to": "534"
+		},
+		{
+			"wd": "Q312601",
+			"name": "Theodahad",
+			"wiki": "Theodahad",
+			"office": "Q22953196",
+			"from": "534",
+			"to": "536"
+		},
+		{
+			"wd": "Q312607",
+			"name": "Vitiges",
+			"wiki": "Vitiges",
+			"office": "Q22953196",
+			"from": "536",
+			"to": "540"
+		},
+		{
+			"wd": "Q159707",
+			"name": "Totila",
+			"wiki": "Totila",
+			"office": "Q22953196",
+			"from": "541-11",
+			"to": "552-07-03"
+		},
+		{
+			"wd": "Q310031",
+			"name": "Teia",
+			"wiki": "Teia",
+			"office": "Q22953196",
+			"from": "551",
+			"to": "552-09"
+		},
+		{
+			"wd": "Q2576063",
+			"name": "Athanerik",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q28987",
+			"name": "Ermanaric",
+			"wiki": "Ermanaric",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q1413462",
+			"name": "Filimer",
+			"wiki": "Filimer",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q3293815",
+			"name": "Vandalarius",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q2010788",
+			"name": "Viderico",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q12093418",
+			"name": "Vinitharius",
+			"wiki": "Vinithar",
+			"office": "Q22953196"
+		},
+		{
+			"wd": "Q2047960",
+			"name": "Vithimiris",
+			"wiki": "Vithimir",
+			"office": "Q22953196"
+		}
+	]
+}

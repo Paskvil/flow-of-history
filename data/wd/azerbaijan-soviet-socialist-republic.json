@@ -1,0 +1,137 @@
+{
+	"wd": "Q131337",
+	"name": "Azerbaijan Soviet Socialist Republic",
+	"wiki": "Azerbaijan_Soviet_Socialist_Republic",
+	"importance": 97,
+	"from": "1920-04-28",
+	"to": "1991-10-18",
+	"point": [
+		47.7,
+		40.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q227"
+		},
+		{
+			"type": "follows",
+			"wd": "Q140889072"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q227"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111446683",
+			"name": "President of the Azerbaijan SSR",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q111446851",
+			"name": "President of the Council of Ministers of the Azerbaijan SSR",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q11192171",
+			"name": "Teymur Guliyev",
+			"wiki": "Teymur_Guliyev",
+			"office": "Q111446851",
+			"from": "1946-03-28",
+			"to": "1953-04-18"
+		},
+		{
+			"wd": "Q1613935",
+			"name": "Mirjafar Baghirov",
+			"wiki": "Mir_Jafar_Baghirov",
+			"office": "Q111446851",
+			"from": "1953-04-18",
+			"to": "1953-08-17"
+		},
+		{
+			"wd": "Q11192171",
+			"name": "Teymur Guliyev",
+			"wiki": "Teymur_Guliyev",
+			"office": "Q111446851",
+			"from": "1953-08-17",
+			"to": "1954-03-09"
+		},
+		{
+			"wd": "Q11193085",
+			"name": "Sadig Rahimov",
+			"wiki": "Sadig_Rahimov",
+			"office": "Q111446851",
+			"from": "1954-03-09",
+			"to": "1958-07-08"
+		},
+		{
+			"wd": "Q2023823",
+			"name": "Vali Akhundov",
+			"wiki": "Vali_Akhundov",
+			"office": "Q111446851",
+			"from": "1958-07-08",
+			"to": "1959-07-10"
+		},
+		{
+			"wd": "Q4203846",
+			"name": "Mammad Isgandarov",
+			"wiki": "Mamed_Iskenderov",
+			"office": "Q111446851",
+			"from": "1959-07-10",
+			"to": "1961-12-29"
+		},
+		{
+			"wd": "Q4062469",
+			"name": "Anvar Alikhanov",
+			"wiki": "Enver_Alikhanov",
+			"office": "Q111446851",
+			"from": "1961-12-29",
+			"to": "1970-04-10"
+		},
+		{
+			"wd": "Q4195355",
+			"name": "Ali Ibrahimov",
+			"wiki": "Ali_Ibrahimov",
+			"office": "Q111446851",
+			"from": "1970-04-10",
+			"to": "1981-01-22"
+		},
+		{
+			"wd": "Q12094414",
+			"name": "Hasan Seyidov",
+			"wiki": "Hasan_Seyidov",
+			"office": "Q111446851",
+			"from": "1981-01-22",
+			"to": "1989-01-27"
+		},
+		{
+			"wd": "Q355850",
+			"name": "Ayaz Mutallibov",
+			"wiki": "Ayaz_Mutallibov",
+			"office": "Q111446851",
+			"from": "1989-01-27",
+			"to": "1990-01-26"
+		},
+		{
+			"wd": "Q2468588",
+			"name": "Hasan Hasanov",
+			"wiki": "Hasan_Hasanov",
+			"office": "Q111446851",
+			"from": "1990-01-25",
+			"to": "1991-02-07"
+		},
+		{
+			"wd": "Q355850",
+			"name": "Ayaz Mutallibov",
+			"wiki": "Ayaz_Mutallibov",
+			"office": "Q111446683",
+			"from": "1990-05-18",
+			"to": "1991-02-05"
+		}
+	]
+}

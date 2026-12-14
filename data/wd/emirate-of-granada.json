@@ -1,0 +1,99 @@
+{
+	"wd": "Q238445",
+	"name": "Emirate of Granada",
+	"wiki": "Emirate_of_Granada",
+	"importance": 66,
+	"from": "1238",
+	"to": "1492-01-11",
+	"point": [
+		-3.59,
+		37.1775
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1796202"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104178315"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q33083118",
+			"name": "emir of Granada",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3574936",
+			"name": "Zawi ibn Ziri",
+			"wiki": "Zawi_ibn_Ziri",
+			"office": "Q33083118",
+			"from": "1013",
+			"to": "1019"
+		},
+		{
+			"wd": "Q3031826",
+			"name": "Habbus al-Muzaffar",
+			"wiki": "Habbus_al-Muzaffar",
+			"office": "Q33083118",
+			"from": "1019",
+			"to": "1038"
+		},
+		{
+			"wd": "Q2878706",
+			"name": "Badis ben Habus",
+			"wiki": "Badis_ibn_Habus",
+			"office": "Q33083118",
+			"from": "1038",
+			"to": "1073"
+		},
+		{
+			"wd": "Q2820941",
+			"name": "Abdallah ibn Buluggin",
+			"wiki": "Abdallah_ibn_Buluggin",
+			"office": "Q33083118",
+			"from": "1073"
+		},
+		{
+			"wd": "Q510879",
+			"name": "Muhammad I of Granada",
+			"wiki": "Muhammad_I_of_Granada",
+			"office": "Q33083118",
+			"from": "1238",
+			"to": "1273-01"
+		},
+		{
+			"wd": "Q972278",
+			"name": "Muhammad II of Granada",
+			"wiki": "Muhammad_II_of_Granada",
+			"office": "Q33083118",
+			"from": "1273-01",
+			"to": "1302-04"
+		},
+		{
+			"wd": "Q704786",
+			"name": "Muhammad III of Granada",
+			"wiki": "Muhammad_III_of_Granada",
+			"office": "Q33083118",
+			"from": "1302-04-16",
+			"to": "1309-03-22"
+		},
+		{
+			"wd": "Q321060",
+			"name": "Nasr of Granada",
+			"wiki": "Nasr_of_Granada",
+			"office": "Q33083118",
+			"from": "1309-03-22",
+			"to": "1314"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"wd": "Q146862",
+	"name": "Second Saudi State",
+	"wiki": "Second_Saudi_state",
+	"importance": 34,
+	"from": "1818",
+	"to": "1891-01-24",
+	"point": [
+		45.5,
+		23
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2011891"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q111822288"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146871"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q491507"
+		}
+	]
+}

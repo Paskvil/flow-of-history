@@ -1,0 +1,23 @@
+{
+	"wd": "Q426488",
+	"name": "March of Turin",
+	"wiki": "March_of_Turin",
+	"importance": 16,
+	"from": "964",
+	"to": "1091",
+	"point": [
+		7.7,
+		45.07
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1232887"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q681348"
+		}
+	]
+}

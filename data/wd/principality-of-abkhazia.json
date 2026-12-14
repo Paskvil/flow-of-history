@@ -1,0 +1,23 @@
+{
+	"wd": "Q1760473",
+	"name": "Principality of Abkhazia",
+	"wiki": "Principality_of_Abkhazia",
+	"importance": 22,
+	"from": "1463",
+	"to": "1810",
+	"point": [
+		40.616666666,
+		43.15
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1069959"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"wd": "Q4496560",
+	"name": "Hatti",
+	"wiki": "Hittite_Empire",
+	"importance": 20,
+	"from": "-1649",
+	"to": "-1177?",
+	"point": [
+		34.615277777,
+		40.019722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q770281"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100752647",
+			"name": "King of Hatti",
+			"via": "P1001"
+		}
+	]
+}

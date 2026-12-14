@@ -1,0 +1,27 @@
+{
+	"wd": "Q139708",
+	"name": "French Mandate for Syria and the Lebanon",
+	"wiki": "Mandate_for_Syria_and_the_Lebanon",
+	"importance": 42,
+	"from": "1923",
+	"to": "1946",
+	"point": [
+		37.15,
+		36.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q108868572"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q146761"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q822"
+		}
+	]
+}

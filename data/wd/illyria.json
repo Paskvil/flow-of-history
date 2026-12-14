@@ -1,0 +1,17 @@
+{
+	"wd": "Q32047",
+	"name": "Illyria",
+	"wiki": "Illyria",
+	"importance": 69,
+	"point": [
+		19.8,
+		40.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q753824"
+		}
+	]
+}

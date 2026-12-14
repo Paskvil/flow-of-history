@@ -1,0 +1,27 @@
+{
+	"wd": "Q569871",
+	"name": "Free People's State of Württemberg",
+	"wiki": "Free_People's_State_of_Württemberg",
+	"importance": 20,
+	"from": "1918-11-09",
+	"to": "1945",
+	"point": [
+		9.18,
+		48.7775
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q251660"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q262733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q159631"
+		}
+	]
+}

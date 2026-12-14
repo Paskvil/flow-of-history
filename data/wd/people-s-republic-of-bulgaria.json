@@ -1,0 +1,23 @@
+{
+	"wd": "Q121932",
+	"name": "People's Republic of Bulgaria",
+	"wiki": "People's_Republic_of_Bulgaria",
+	"importance": 56,
+	"from": "1946-09-15",
+	"to": "1990-11-15",
+	"point": [
+		23.323333333,
+		42.697222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q147909"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q219"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q3567546",
+	"name": "Epidamnos",
+	"wiki": "Epidamnos",
+	"importance": 14,
+	"point": [
+		19.45,
+		41.3167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q83285"
+		}
+	]
+}

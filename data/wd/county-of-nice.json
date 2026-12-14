@@ -1,0 +1,39 @@
+{
+	"wd": "Q706553",
+	"name": "County of Nice",
+	"wiki": "County_of_Nice",
+	"importance": 28,
+	"from": "1388-10-06?",
+	"to": "1818-11-10",
+	"point": [
+		7.27,
+		43.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3032383"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12898672"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12898672"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q129162673"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q65142834"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q788123"
+		}
+	]
+}

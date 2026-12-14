@@ -1,0 +1,2209 @@
+{
+	"wd": "Q237",
+	"name": "Vatican City",
+	"wiki": "Vatican_City",
+	"importance": 345,
+	"state": true,
+	"from": "1929-02-11",
+	"point": [
+		12.453,
+		41.904
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q170174"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q19546",
+			"name": "Pope",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q33923",
+			"name": "Saint Peter",
+			"wiki": "Saint_Peter",
+			"office": "Q19546",
+			"from": "33?",
+			"to": "67?"
+		},
+		{
+			"wd": "Q47144",
+			"name": "Linus",
+			"wiki": "Pope_Linus",
+			"office": "Q19546",
+			"from": "67",
+			"to": "79"
+		},
+		{
+			"wd": "Q80450",
+			"name": "Anacletus",
+			"wiki": "Pope_Anacletus",
+			"office": "Q19546",
+			"from": "79~d",
+			"to": "92"
+		},
+		{
+			"wd": "Q42887",
+			"name": "Clement",
+			"wiki": "Clement_of_Rome",
+			"office": "Q19546",
+			"from": "88",
+			"to": "99"
+		},
+		{
+			"wd": "Q47746",
+			"name": "Evaristus",
+			"wiki": "Pope_Evaristus",
+			"office": "Q19546",
+			"from": "99~d",
+			"to": "105"
+		},
+		{
+			"wd": "Q80028",
+			"name": "Alexander I",
+			"wiki": "Pope_Alexander_I",
+			"office": "Q19546",
+			"from": "107~d",
+			"to": "110~d"
+		},
+		{
+			"wd": "Q81634",
+			"name": "Sixtus I",
+			"wiki": "Pope_Sixtus_I",
+			"office": "Q19546",
+			"from": "115~d",
+			"to": "120~d"
+		},
+		{
+			"wd": "Q81647",
+			"name": "Telesphorus",
+			"wiki": "Pope_Telesphorus",
+			"office": "Q19546",
+			"from": "126~d",
+			"to": "130~d"
+		},
+		{
+			"wd": "Q80604",
+			"name": "Hyginus",
+			"wiki": "Pope_Hyginus",
+			"office": "Q19546",
+			"from": "138",
+			"to": "140"
+		},
+		{
+			"wd": "Q83198",
+			"name": "Pius I",
+			"wiki": "Pope_Pius_I",
+			"office": "Q19546",
+			"from": "140",
+			"to": "154"
+		},
+		{
+			"wd": "Q546590",
+			"name": "Anicetus",
+			"wiki": "Pope_Anicetus",
+			"office": "Q19546",
+			"from": "150~d",
+			"to": "160~d"
+		},
+		{
+			"wd": "Q101280",
+			"name": "Soter",
+			"wiki": "Pope_Soter",
+			"office": "Q19546",
+			"from": "168-04-19",
+			"to": "174"
+		},
+		{
+			"wd": "Q101090",
+			"name": "Eleuterus",
+			"wiki": "Pope_Eleutherius",
+			"office": "Q19546",
+			"from": "175",
+			"to": "189"
+		},
+		{
+			"wd": "Q127989",
+			"name": "Victor I",
+			"wiki": "Pope_Victor_I",
+			"office": "Q19546",
+			"from": "189",
+			"to": "199"
+		},
+		{
+			"wd": "Q101306",
+			"name": "Zephyrinus",
+			"wiki": "Pope_Zephyrinus",
+			"office": "Q19546",
+			"from": "199",
+			"to": "217-12-20"
+		},
+		{
+			"wd": "Q122376",
+			"name": "Callixtus I",
+			"wiki": "Pope_Callixtus_I",
+			"office": "Q19546",
+			"from": "218",
+			"to": "222"
+		},
+		{
+			"wd": "Q125631",
+			"name": "Urban I",
+			"wiki": "Pope_Urban_I",
+			"office": "Q19546",
+			"from": "222",
+			"to": "230-05-23"
+		},
+		{
+			"wd": "Q132113",
+			"name": "Pontian",
+			"wiki": "Pope_Pontian",
+			"office": "Q19546",
+			"from": "230-07-21",
+			"to": "235-09-28"
+		},
+		{
+			"wd": "Q132100",
+			"name": "Anterus",
+			"wiki": "Pope_Anterus",
+			"office": "Q19546",
+			"from": "235-11-21",
+			"to": "236-01-03"
+		},
+		{
+			"wd": "Q131159",
+			"name": "Fabian",
+			"wiki": "Pope_Fabian",
+			"office": "Q19546",
+			"from": "236-01-10",
+			"to": "250-01-20"
+		},
+		{
+			"wd": "Q54798",
+			"name": "Cornelius",
+			"wiki": "Pope_Cornelius",
+			"office": "Q19546",
+			"from": "251-03",
+			"to": "253-06"
+		},
+		{
+			"wd": "Q132793",
+			"name": "Lucius I",
+			"wiki": "Pope_Lucius_I",
+			"office": "Q19546",
+			"from": "253-06-25",
+			"to": "254-03-05"
+		},
+		{
+			"wd": "Q134666",
+			"name": "Stephen I",
+			"wiki": "Pope_Stephen_I",
+			"office": "Q19546",
+			"from": "254-05-12",
+			"to": "257-08-02"
+		},
+		{
+			"wd": "Q127385",
+			"name": "Sixtus II",
+			"wiki": "Pope_Sixtus_II",
+			"office": "Q19546",
+			"from": "257-08-31",
+			"to": "258-08-06"
+		},
+		{
+			"wd": "Q131162",
+			"name": "Dionysius",
+			"wiki": "Pope_Dionysius",
+			"office": "Q19546",
+			"from": "259-07-22",
+			"to": "268-12-26"
+		},
+		{
+			"wd": "Q134687",
+			"name": "Felix I",
+			"wiki": "Pope_Felix_I",
+			"office": "Q19546",
+			"from": "269-01-05",
+			"to": "274-12-30"
+		},
+		{
+			"wd": "Q162972",
+			"name": "Eutychian",
+			"wiki": "Pope_Eutychian",
+			"office": "Q19546",
+			"from": "275-01-04",
+			"to": "283-12-07"
+		},
+		{
+			"wd": "Q160882",
+			"name": "Caius",
+			"wiki": "Pope_Caius",
+			"office": "Q19546",
+			"from": "283-12-17",
+			"to": "296-04-22"
+		},
+		{
+			"wd": "Q160373",
+			"name": "Marcellinus",
+			"wiki": "Pope_Marcellinus",
+			"office": "Q19546",
+			"from": "296-06-30",
+			"to": "304-04-03"
+		},
+		{
+			"wd": "Q102131",
+			"name": "Marcellus I",
+			"wiki": "Pope_Marcellus_I",
+			"office": "Q19546",
+			"from": "308",
+			"to": "309-01-17"
+		},
+		{
+			"wd": "Q160514",
+			"name": "Eusebius",
+			"wiki": "Pope_Eusebius",
+			"office": "Q19546",
+			"from": "309-04-19",
+			"to": "309-08-18"
+		},
+		{
+			"wd": "Q162090",
+			"name": "Miltiades",
+			"wiki": "Pope_Miltiades",
+			"office": "Q19546",
+			"from": "311-07-03",
+			"to": "314-01-11"
+		},
+		{
+			"wd": "Q47149",
+			"name": "Sylvester I",
+			"wiki": "Pope_Sylvester_I",
+			"office": "Q19546",
+			"from": "314-02-01",
+			"to": "336-01-01"
+		},
+		{
+			"wd": "Q132797",
+			"name": "Mark",
+			"wiki": "Pope_Mark",
+			"office": "Q19546",
+			"from": "336-01-20",
+			"to": "336-10-08"
+		},
+		{
+			"wd": "Q103101",
+			"name": "Julius I",
+			"wiki": "Pope_Julius_I",
+			"office": "Q19546",
+			"from": "337-02-08",
+			"to": "352-04-13"
+		},
+		{
+			"wd": "Q102105",
+			"name": "Liberius",
+			"wiki": "Pope_Liberius",
+			"office": "Q19546",
+			"from": "352-05-18",
+			"to": "366-09-25"
+		},
+		{
+			"wd": "Q130997",
+			"name": "Damasus I",
+			"wiki": "Pope_Damasus_I",
+			"office": "Q19546",
+			"from": "366-10-01",
+			"to": "384-12-12"
+		},
+		{
+			"wd": "Q161443",
+			"name": "Siricius",
+			"wiki": "Pope_Siricius",
+			"office": "Q19546",
+			"from": "384-12",
+			"to": "399-11-26"
+		},
+		{
+			"wd": "Q134682",
+			"name": "Anastasius I",
+			"wiki": "Pope_Anastasius_I",
+			"office": "Q19546",
+			"from": "399-11-28",
+			"to": "401-12-19"
+		},
+		{
+			"wd": "Q134694",
+			"name": "Innocent I",
+			"wiki": "Pope_Innocent_I",
+			"office": "Q19546",
+			"from": "402",
+			"to": "417-03-12"
+		},
+		{
+			"wd": "Q162571",
+			"name": "Zosimus",
+			"wiki": "Pope_Zosimus",
+			"office": "Q19546",
+			"from": "417-03-20",
+			"to": "418-12-28"
+		},
+		{
+			"wd": "Q160907",
+			"name": "Boniface I",
+			"wiki": "Pope_Boniface_I",
+			"office": "Q19546",
+			"from": "418-12-30",
+			"to": "422-09-04"
+		},
+		{
+			"wd": "Q160922",
+			"name": "Celestine I",
+			"wiki": "Pope_Celestine_I",
+			"office": "Q19546",
+			"from": "422-09-12",
+			"to": "432-07-27"
+		},
+		{
+			"wd": "Q167065",
+			"name": "Sixtus III",
+			"wiki": "Pope_Sixtus_III",
+			"office": "Q19546",
+			"from": "432-08-02",
+			"to": "440-08-18"
+		},
+		{
+			"wd": "Q43954",
+			"name": "Leo I",
+			"wiki": "Pope_Leo_I",
+			"office": "Q19546",
+			"from": "440-09-29",
+			"to": "461-11-10"
+		},
+		{
+			"wd": "Q172377",
+			"name": "Hilarius",
+			"wiki": "Pope_Hilarius",
+			"office": "Q19546",
+			"from": "461-11-21",
+			"to": "468-02-28"
+		},
+		{
+			"wd": "Q168741",
+			"name": "Simplicius",
+			"wiki": "Pope_Simplicius",
+			"office": "Q19546",
+			"from": "468-03-03",
+			"to": "483-03-10"
+		},
+		{
+			"wd": "Q174029",
+			"name": "Felix III",
+			"wiki": "Pope_Felix_III",
+			"office": "Q19546",
+			"from": "483-03-15",
+			"to": "492-01-03"
+		},
+		{
+			"wd": "Q162135",
+			"name": "Gelasius I",
+			"wiki": "Pope_Gelasius_I",
+			"office": "Q19546",
+			"from": "492-03-03",
+			"to": "496-11-19"
+		},
+		{
+			"wd": "Q132786",
+			"name": "Anastasius II",
+			"wiki": "Pope_Anastasius_II",
+			"office": "Q19546",
+			"from": "496-11-26",
+			"to": "498-11-16"
+		},
+		{
+			"wd": "Q160935",
+			"name": "Symmachus",
+			"wiki": "Pope_Symmachus",
+			"office": "Q19546",
+			"from": "498-11-24",
+			"to": "514-07-19"
+		},
+		{
+			"wd": "Q160931",
+			"name": "Hormisdas",
+			"wiki": "Pope_Hormisdas",
+			"office": "Q19546",
+			"from": "514-07-24",
+			"to": "523-08-06"
+		},
+		{
+			"wd": "Q160916",
+			"name": "John I",
+			"wiki": "Pope_John_I",
+			"office": "Q19546",
+			"from": "523-08-17",
+			"to": "526-05-18"
+		},
+		{
+			"wd": "Q162080",
+			"name": "Felix IV",
+			"wiki": "Pope_Felix_IV",
+			"office": "Q19546",
+			"from": "526-07-17",
+			"to": "530-09-24"
+		},
+		{
+			"wd": "Q103300",
+			"name": "Boniface II",
+			"wiki": "Pope_Boniface_II",
+			"office": "Q19546",
+			"from": "530-09-24",
+			"to": "532-10-19"
+		},
+		{
+			"wd": "Q168736",
+			"name": "John II",
+			"wiki": "Pope_John_II",
+			"office": "Q19546",
+			"from": "533-01-06",
+			"to": "535-05-08"
+		},
+		{
+			"wd": "Q160900",
+			"name": "Agapetus I",
+			"wiki": "Pope_Agapetus_I",
+			"office": "Q19546",
+			"from": "535-05-17",
+			"to": "536-04-22"
+		},
+		{
+			"wd": "Q149315",
+			"name": "Silverius",
+			"wiki": "Pope_Silverius",
+			"office": "Q19546",
+			"from": "536-06-12",
+			"to": "537-03"
+		},
+		{
+			"wd": "Q168734",
+			"name": "Vigilius",
+			"wiki": "Pope_Vigilius",
+			"office": "Q19546",
+			"from": "537-04-02",
+			"to": "555-06-07"
+		},
+		{
+			"wd": "Q170303",
+			"name": "Pelagius I",
+			"wiki": "Pope_Pelagius_I",
+			"office": "Q19546",
+			"from": "556",
+			"to": "561-03-03"
+		},
+		{
+			"wd": "Q103260",
+			"name": "John III",
+			"wiki": "Pope_John_III",
+			"office": "Q19546",
+			"from": "561-07-21",
+			"to": "574-07-13"
+		},
+		{
+			"wd": "Q151902",
+			"name": "Benedict I",
+			"wiki": "Pope_Benedict_I",
+			"office": "Q19546",
+			"from": "575-06-06",
+			"to": "579-07-30"
+		},
+		{
+			"wd": "Q151908",
+			"name": "Pelagius II",
+			"wiki": "Pope_Pelagius_II",
+			"office": "Q19546",
+			"from": "579-11-30",
+			"to": "590-02-07"
+		},
+		{
+			"wd": "Q42827",
+			"name": "Gregory I",
+			"wiki": "Pope_Gregory_I",
+			"office": "Q19546",
+			"from": "590-09-03",
+			"to": "604-03-12"
+		},
+		{
+			"wd": "Q170498",
+			"name": "Sabinian",
+			"wiki": "Pope_Sabinian",
+			"office": "Q19546",
+			"from": "604-09-19",
+			"to": "606-02-22"
+		},
+		{
+			"wd": "Q170297",
+			"name": "Boniface III",
+			"wiki": "Pope_Boniface_III",
+			"office": "Q19546",
+			"from": "607-02-25",
+			"to": "607-11-12"
+		},
+		{
+			"wd": "Q170505",
+			"name": "Boniface IV",
+			"wiki": "Pope_Boniface_IV",
+			"office": "Q19546",
+			"from": "608-10-01",
+			"to": "615-05-08"
+		},
+		{
+			"wd": "Q170550",
+			"name": "Adeodatus I",
+			"wiki": "Pope_Adeodatus_I",
+			"office": "Q19546",
+			"from": "615-11-19",
+			"to": "618-11-08"
+		},
+		{
+			"wd": "Q170299",
+			"name": "Boniface V",
+			"wiki": "Pope_Boniface_V",
+			"office": "Q19546",
+			"from": "619-12-29",
+			"to": "625-10-25"
+		},
+		{
+			"wd": "Q170502",
+			"name": "Honorius I",
+			"wiki": "Pope_Honorius_I",
+			"office": "Q19546",
+			"from": "625-11-02",
+			"to": "638-10-12"
+		},
+		{
+			"wd": "Q199486",
+			"name": "Severinus",
+			"wiki": "Pope_Severinus",
+			"office": "Q19546",
+			"from": "640-06-03",
+			"to": "640-08-02"
+		},
+		{
+			"wd": "Q199491",
+			"name": "John IV",
+			"wiki": "Pope_John_IV",
+			"office": "Q19546",
+			"from": "640-12-30",
+			"to": "642-10-12"
+		},
+		{
+			"wd": "Q104244",
+			"name": "Theodore I",
+			"wiki": "Pope_Theodore_I",
+			"office": "Q19546",
+			"from": "642-11-30",
+			"to": "649-05-14"
+		},
+		{
+			"wd": "Q172390",
+			"name": "Martin I",
+			"wiki": "Pope_Martin_I",
+			"office": "Q19546",
+			"from": "649-07-27",
+			"to": "655-09-16"
+		},
+		{
+			"wd": "Q199498",
+			"name": "Eugene I",
+			"wiki": "Pope_Eugene_I",
+			"office": "Q19546",
+			"from": "656",
+			"to": "657-06-01"
+		},
+		{
+			"wd": "Q199612",
+			"name": "Vitalian",
+			"wiki": "Pope_Vitalian",
+			"office": "Q19546",
+			"from": "657-08-05",
+			"to": "672-01-27"
+		},
+		{
+			"wd": "Q103396",
+			"name": "Adeodatus II",
+			"wiki": "Pope_Adeodatus_II",
+			"office": "Q19546",
+			"from": "672-04-11",
+			"to": "676-06-16"
+		},
+		{
+			"wd": "Q103545",
+			"name": "Donus",
+			"wiki": "Pope_Donus",
+			"office": "Q19546",
+			"from": "676-11-08",
+			"to": "678-04-11"
+		},
+		{
+			"wd": "Q104467",
+			"name": "Agatho",
+			"wiki": "Pope_Agatho",
+			"office": "Q19546",
+			"from": "678-07-03",
+			"to": "681-01-10"
+		},
+		{
+			"wd": "Q103328",
+			"name": "Leo II",
+			"wiki": "Pope_Leo_II",
+			"office": "Q19546",
+			"from": "682-08-23",
+			"to": "683-06-28"
+		},
+		{
+			"wd": "Q163787",
+			"name": "Benedict II",
+			"wiki": "Pope_Benedict_II",
+			"office": "Q19546",
+			"from": "684-07-02",
+			"to": "685-05-08"
+		},
+		{
+			"wd": "Q199533",
+			"name": "John V",
+			"wiki": "Pope_John_V",
+			"office": "Q19546",
+			"from": "685-07-26",
+			"to": "686-08-02"
+		},
+		{
+			"wd": "Q171537",
+			"name": "Conon",
+			"wiki": "Pope_Conon",
+			"office": "Q19546",
+			"from": "686-10-27",
+			"to": "687-09-21"
+		},
+		{
+			"wd": "Q173086",
+			"name": "Sergius I",
+			"wiki": "Pope_Sergius_I",
+			"office": "Q19546",
+			"from": "687-12-21",
+			"to": "701-09-08"
+		},
+		{
+			"wd": "Q199487",
+			"name": "John VI",
+			"wiki": "Pope_John_VI",
+			"office": "Q19546",
+			"from": "701-11-03",
+			"to": "705-01-15"
+		},
+		{
+			"wd": "Q199496",
+			"name": "John VII",
+			"wiki": "Pope_John_VII",
+			"office": "Q19546",
+			"from": "705-03-09",
+			"to": "707-10-18"
+		},
+		{
+			"wd": "Q103277",
+			"name": "Sisinnius",
+			"wiki": "Pope_Sisinnius",
+			"office": "Q19546",
+			"from": "708-01-23",
+			"to": "708-02-04"
+		},
+		{
+			"wd": "Q103314",
+			"name": "Constantine",
+			"wiki": "Pope_Constantine",
+			"office": "Q19546",
+			"from": "708-03-29",
+			"to": "715-04-13"
+		},
+		{
+			"wd": "Q103321",
+			"name": "Gregory II",
+			"wiki": "Pope_Gregory_II",
+			"office": "Q19546",
+			"from": "715-05-27",
+			"to": "731-02-11"
+		},
+		{
+			"wd": "Q103268",
+			"name": "Gregory III",
+			"wiki": "Pope_Gregory_III",
+			"office": "Q19546",
+			"from": "731-02-19",
+			"to": "741-11-28"
+		},
+		{
+			"wd": "Q139467",
+			"name": "Zachary",
+			"wiki": "Pope_Zachary",
+			"office": "Q19546",
+			"from": "741-12-18",
+			"to": "752-03-19"
+		},
+		{
+			"wd": "Q383322",
+			"name": "Pope-elect Stephen",
+			"wiki": "Pope-elect_Stephen",
+			"office": "Q19546",
+			"from": "752-03-23",
+			"to": "752-03-26"
+		},
+		{
+			"wd": "Q211789",
+			"name": "Stephen II",
+			"wiki": "Pope_Stephen_II",
+			"office": "Q19546",
+			"from": "752-04-03",
+			"to": "757-04-26"
+		},
+		{
+			"wd": "Q103404",
+			"name": "Paul I",
+			"wiki": "Pope_Paul_I",
+			"office": "Q19546",
+			"from": "757-06-06",
+			"to": "767-06-28"
+		},
+		{
+			"wd": "Q320531",
+			"name": "Stephen III",
+			"wiki": "Pope_Stephen_III",
+			"office": "Q19546",
+			"from": "768-08-15",
+			"to": "772-02-01"
+		},
+		{
+			"wd": "Q103292",
+			"name": "Adrian I",
+			"wiki": "Pope_Adrian_I",
+			"office": "Q19546",
+			"from": "772-02-09",
+			"to": "795-12-29"
+		},
+		{
+			"wd": "Q132086",
+			"name": "Leo III",
+			"wiki": "Pope_Leo_III",
+			"office": "Q19546",
+			"from": "796-01-04",
+			"to": "816-06-12"
+		},
+		{
+			"wd": "Q193854",
+			"name": "Stephen IV",
+			"wiki": "Pope_Stephen_IV",
+			"office": "Q19546",
+			"from": "816-06-30",
+			"to": "817-01-28"
+		},
+		{
+			"wd": "Q103308",
+			"name": "Paschal I",
+			"wiki": "Pope_Paschal_I",
+			"office": "Q19546",
+			"from": "817-02-02",
+			"to": "824-02-11"
+		},
+		{
+			"wd": "Q104205",
+			"name": "Eugene II",
+			"wiki": "Pope_Eugene_II",
+			"office": "Q19546",
+			"from": "824-05-19",
+			"to": "827-08-27"
+		},
+		{
+			"wd": "Q168733",
+			"name": "Valentine",
+			"wiki": "Pope_Valentine",
+			"office": "Q19546",
+			"from": "827-09-08",
+			"to": "827-10-10"
+		},
+		{
+			"wd": "Q167052",
+			"name": "Gregory IV",
+			"wiki": "Pope_Gregory_IV",
+			"office": "Q19546",
+			"from": "827-10",
+			"to": "844-01-25"
+		},
+		{
+			"wd": "Q228644",
+			"name": "Sergius II",
+			"wiki": "Pope_Sergius_II",
+			"office": "Q19546",
+			"from": "844-01",
+			"to": "847-01-24"
+		},
+		{
+			"wd": "Q228205",
+			"name": "Leo IV",
+			"wiki": "Pope_Leo_IV",
+			"office": "Q19546",
+			"from": "847-01-31",
+			"to": "855-07-17"
+		},
+		{
+			"wd": "Q172445",
+			"name": "Benedict III",
+			"wiki": "Pope_Benedict_III",
+			"office": "Q19546",
+			"from": "855-10-07",
+			"to": "858-04-17"
+		},
+		{
+			"wd": "Q170503",
+			"name": "Nicholas I",
+			"wiki": "Pope_Nicholas_I",
+			"office": "Q19546",
+			"from": "858-05-02",
+			"to": "867-11-13"
+		},
+		{
+			"wd": "Q173995",
+			"name": "Adrian II",
+			"wiki": "Pope_Adrian_II",
+			"office": "Q19546",
+			"from": "867-12-22",
+			"to": "872-12-14"
+		},
+		{
+			"wd": "Q170504",
+			"name": "John VIII",
+			"wiki": "Pope_John_VIII",
+			"office": "Q19546",
+			"from": "872-12-21",
+			"to": "882-12-16"
+		},
+		{
+			"wd": "Q227721",
+			"name": "Marinus I",
+			"wiki": "Pope_Marinus_I",
+			"office": "Q19546",
+			"from": "882-12-24",
+			"to": "884-05-19"
+		},
+		{
+			"wd": "Q172398",
+			"name": "Adrian III",
+			"wiki": "Pope_Adrian_III",
+			"office": "Q19546",
+			"from": "884-05-25",
+			"to": "885-07-12"
+		},
+		{
+			"wd": "Q245030",
+			"name": "Stephen V",
+			"wiki": "Pope_Stephen_V",
+			"office": "Q19546",
+			"from": "885-09",
+			"to": "891-09-18"
+		},
+		{
+			"wd": "Q170499",
+			"name": "Formosus",
+			"wiki": "Pope_Formosus",
+			"office": "Q19546",
+			"from": "891-10-14",
+			"to": "896-04-08"
+		},
+		{
+			"wd": "Q178071",
+			"name": "Boniface VI",
+			"wiki": "Pope_Boniface_VI",
+			"office": "Q19546",
+			"from": "896-04-15",
+			"to": "896-04-30"
+		},
+		{
+			"wd": "Q238947",
+			"name": "Stephen VI",
+			"wiki": "Pope_Stephen_VI",
+			"office": "Q19546",
+			"from": "896-05-30",
+			"to": "897-08-18"
+		},
+		{
+			"wd": "Q170500",
+			"name": "Romanus",
+			"wiki": "Pope_Romanus",
+			"office": "Q19546",
+			"from": "897-08",
+			"to": "897-11"
+		},
+		{
+			"wd": "Q172432",
+			"name": "Theodore II",
+			"wiki": "Pope_Theodore_II",
+			"office": "Q19546",
+			"from": "897-12",
+			"to": "897-12-24"
+		},
+		{
+			"wd": "Q227961",
+			"name": "John IX",
+			"wiki": "Pope_John_IX",
+			"office": "Q19546",
+			"from": "898-01-22",
+			"to": "900-01-09"
+		},
+		{
+			"wd": "Q182463",
+			"name": "Benedict IV",
+			"wiki": "Pope_Benedict_IV",
+			"office": "Q19546",
+			"from": "900-02-09",
+			"to": "903-07"
+		},
+		{
+			"wd": "Q172404",
+			"name": "Leo V",
+			"wiki": "Pope_Leo_V",
+			"office": "Q19546",
+			"from": "903-07",
+			"to": "904-02"
+		},
+		{
+			"wd": "Q172424",
+			"name": "Sergius III",
+			"wiki": "Pope_Sergius_III",
+			"office": "Q19546",
+			"from": "904-02-08",
+			"to": "911-04-19"
+		},
+		{
+			"wd": "Q103431",
+			"name": "Anastasius III",
+			"wiki": "Pope_Anastasius_III",
+			"office": "Q19546",
+			"from": "911-04",
+			"to": "913-06"
+		},
+		{
+			"wd": "Q104798",
+			"name": "Lando",
+			"wiki": "Pope_Lando",
+			"office": "Q19546",
+			"from": "913-07",
+			"to": "914-01"
+		},
+		{
+			"wd": "Q227976",
+			"name": "John X",
+			"wiki": "Pope_John_X",
+			"office": "Q19546",
+			"from": "914-03",
+			"to": "928-05"
+		},
+		{
+			"wd": "Q103795",
+			"name": "Leo VI",
+			"wiki": "Pope_Leo_VI",
+			"office": "Q19546",
+			"from": "928-06",
+			"to": "928-12"
+		},
+		{
+			"wd": "Q235920",
+			"name": "Stephen VII",
+			"wiki": "Pope_Stephen_VII",
+			"office": "Q19546",
+			"from": "929-02",
+			"to": "931-03-15"
+		},
+		{
+			"wd": "Q181959",
+			"name": "John XI",
+			"wiki": "Pope_John_XI",
+			"office": "Q19546",
+			"from": "931-03",
+			"to": "935-12"
+		},
+		{
+			"wd": "Q182489",
+			"name": "Leo VII",
+			"wiki": "Pope_Leo_VII",
+			"office": "Q19546",
+			"from": "936-01-13",
+			"to": "939-07-13"
+		},
+		{
+			"wd": "Q222500",
+			"name": "Stephen VIII",
+			"wiki": "Pope_Stephen_VIII",
+			"office": "Q19546",
+			"from": "939-07-24",
+			"to": "942-10"
+		},
+		{
+			"wd": "Q103423",
+			"name": "Marinus II",
+			"wiki": "Pope_Marinus_II",
+			"office": "Q19546",
+			"from": "942-11-09",
+			"to": "946-05"
+		},
+		{
+			"wd": "Q103389",
+			"name": "Agapetus II",
+			"wiki": "Pope_Agapetus_II",
+			"office": "Q19546",
+			"from": "946-05-20",
+			"to": "955-11-08"
+		},
+		{
+			"wd": "Q172933",
+			"name": "John XII",
+			"wiki": "Pope_John_XII",
+			"office": "Q19546",
+			"from": "955-12-21",
+			"to": "964-05-14"
+		},
+		{
+			"wd": "Q170559",
+			"name": "Benedict V",
+			"wiki": "Pope_Benedict_V",
+			"office": "Q19546",
+			"from": "964-06-01",
+			"to": "964-06-28"
+		},
+		{
+			"wd": "Q227965",
+			"name": "Leo VIII",
+			"wiki": "Pope_Leo_VIII",
+			"office": "Q19546",
+			"from": "964-06-28",
+			"to": "965-03-06"
+		},
+		{
+			"wd": "Q181952",
+			"name": "John XIII",
+			"wiki": "Pope_John_XIII",
+			"office": "Q19546",
+			"from": "965-10-11",
+			"to": "972-09-06"
+		},
+		{
+			"wd": "Q179882",
+			"name": "Benedict VI",
+			"wiki": "Pope_Benedict_VI",
+			"office": "Q19546",
+			"from": "973-01-29",
+			"to": "974-06"
+		},
+		{
+			"wd": "Q179697",
+			"name": "Benedict VII",
+			"wiki": "Pope_Benedict_VII",
+			"office": "Q19546",
+			"from": "974-10",
+			"to": "983-07-10"
+		},
+		{
+			"wd": "Q227972",
+			"name": "John XIV",
+			"wiki": "Pope_John_XIV",
+			"office": "Q19546",
+			"from": "983-11",
+			"to": "984-08-20"
+		},
+		{
+			"wd": "Q228649",
+			"name": "John XV",
+			"wiki": "Pope_John_XV",
+			"office": "Q19546",
+			"from": "985-08",
+			"to": "996-03"
+		},
+		{
+			"wd": "Q58571",
+			"name": "Gregory V",
+			"wiki": "Pope_Gregory_V",
+			"office": "Q19546",
+			"from": "996-05-13",
+			"to": "999-02-18"
+		},
+		{
+			"wd": "Q172383",
+			"name": "Sylvester II",
+			"wiki": "Pope_Sylvester_II",
+			"office": "Q19546",
+			"from": "999-04-12",
+			"to": "1003-05-12"
+		},
+		{
+			"wd": "Q227963",
+			"name": "John XVII",
+			"wiki": "Pope_John_XVII",
+			"office": "Q19546",
+			"from": "1003-05-28",
+			"to": "1003-12-06"
+		},
+		{
+			"wd": "Q179702",
+			"name": "John XVIII",
+			"wiki": "Pope_John_XVIII",
+			"office": "Q19546",
+			"from": "1003-12-31",
+			"to": "1009-07-24"
+		},
+		{
+			"wd": "Q227970",
+			"name": "Sergius IV",
+			"wiki": "Pope_Sergius_IV",
+			"office": "Q19546",
+			"from": "1009-08-12",
+			"to": "1012-05-12"
+		},
+		{
+			"wd": "Q162102",
+			"name": "Benedict VIII",
+			"wiki": "Pope_Benedict_VIII",
+			"office": "Q19546",
+			"from": "1012-05-30",
+			"to": "1024-04-09"
+		},
+		{
+			"wd": "Q227978",
+			"name": "John XIX",
+			"wiki": "Pope_John_XIX",
+			"office": "Q19546",
+			"from": "1024-04-25",
+			"to": "1032-10-15"
+		},
+		{
+			"wd": "Q178799",
+			"name": "Benedict IX",
+			"wiki": "Pope_Benedict_IX",
+			"office": "Q19546",
+			"from": "1032-10",
+			"to": "1044-09"
+		},
+		{
+			"wd": "Q46090",
+			"name": "Sylvester III",
+			"wiki": "Pope_Sylvester_III",
+			"office": "Q19546",
+			"from": "1045-01-26",
+			"to": "1045-03-16"
+		},
+		{
+			"wd": "Q178799",
+			"name": "Benedict IX",
+			"wiki": "Pope_Benedict_IX",
+			"office": "Q19546",
+			"from": "1045-04",
+			"to": "1045-05"
+		},
+		{
+			"wd": "Q227981",
+			"name": "Gregory VI",
+			"wiki": "Pope_Gregory_VI",
+			"office": "Q19546",
+			"from": "1045-05-17",
+			"to": "1047-01-01"
+		},
+		{
+			"wd": "Q58573",
+			"name": "Clement II",
+			"wiki": "Pope_Clement_II",
+			"office": "Q19546",
+			"from": "1047-01-06",
+			"to": "1047-10"
+		},
+		{
+			"wd": "Q178799",
+			"name": "Benedict IX",
+			"wiki": "Pope_Benedict_IX",
+			"office": "Q19546",
+			"from": "1047-11",
+			"to": "1048-07"
+		},
+		{
+			"wd": "Q60063",
+			"name": "Damasus II",
+			"wiki": "Pope_Damasus_II",
+			"office": "Q19546",
+			"from": "1048-07-29",
+			"to": "1048-08-09"
+		},
+		{
+			"wd": "Q58559",
+			"name": "Leo IX",
+			"wiki": "Pope_Leo_IX",
+			"office": "Q19546",
+			"from": "1049-02-24",
+			"to": "1054-04-25"
+		},
+		{
+			"wd": "Q58563",
+			"name": "Victor II",
+			"wiki": "Pope_Victor_II",
+			"office": "Q19546",
+			"from": "1055-04-25",
+			"to": "1057-07-28"
+		},
+		{
+			"wd": "Q58568",
+			"name": "Stephen IX",
+			"wiki": "Pope_Stephen_IX",
+			"office": "Q19546",
+			"from": "1057-08-15",
+			"to": "1058-03-29"
+		},
+		{
+			"wd": "Q117656",
+			"name": "Benedict X",
+			"wiki": "Antipope_Benedict_X",
+			"office": "Q19546",
+			"from": "1058-04-05",
+			"to": "1059-01-24"
+		},
+		{
+			"wd": "Q117840",
+			"name": "Nicholas II",
+			"wiki": "Pope_Nicholas_II",
+			"office": "Q19546",
+			"from": "1059-02-05",
+			"to": "1061-07-27"
+		},
+		{
+			"wd": "Q171112",
+			"name": "Alexander II",
+			"wiki": "Pope_Alexander_II",
+			"office": "Q19546",
+			"from": "1061-10-12",
+			"to": "1073-04-21"
+		},
+		{
+			"wd": "Q133063",
+			"name": "Gregory VII",
+			"wiki": "Pope_Gregory_VII",
+			"office": "Q19546",
+			"from": "1073-04-22",
+			"to": "1085-05-25"
+		},
+		{
+			"wd": "Q227724",
+			"name": "Victor III",
+			"wiki": "Pope_Victor_III",
+			"office": "Q19546",
+			"from": "1086-06-05",
+			"to": "1087-09-16"
+		},
+		{
+			"wd": "Q30578",
+			"name": "Urban II",
+			"wiki": "Pope_Urban_II",
+			"office": "Q19546",
+			"from": "1088-03-24",
+			"to": "1099-08-04"
+		},
+		{
+			"wd": "Q227967",
+			"name": "Paschal II",
+			"wiki": "Pope_Paschal_II",
+			"office": "Q19546",
+			"from": "1099-08-19",
+			"to": "1118-01-28"
+		},
+		{
+			"wd": "Q180882",
+			"name": "Gelasius II",
+			"wiki": "Pope_Gelasius_II",
+			"office": "Q19546",
+			"from": "1118-02-07",
+			"to": "1119-01-29"
+		},
+		{
+			"wd": "Q170654",
+			"name": "Callixtus II",
+			"wiki": "Pope_Callixtus_II",
+			"office": "Q19546",
+			"from": "1119-02-15",
+			"to": "1124-12-20"
+		},
+		{
+			"wd": "Q173071",
+			"name": "Honorius II",
+			"wiki": "Pope_Honorius_II",
+			"office": "Q19546",
+			"from": "1125-01-04",
+			"to": "1130-02-13"
+		},
+		{
+			"wd": "Q170386",
+			"name": "Innocent II",
+			"wiki": "Pope_Innocent_II",
+			"office": "Q19546",
+			"from": "1130-02-28",
+			"to": "1143-09-24"
+		},
+		{
+			"wd": "Q171144",
+			"name": "Celestine II",
+			"wiki": "Pope_Celestine_II",
+			"office": "Q19546",
+			"from": "1143-10-09",
+			"to": "1144-03-15"
+		},
+		{
+			"wd": "Q170385",
+			"name": "Lucius II",
+			"wiki": "Pope_Lucius_II",
+			"office": "Q19546",
+			"from": "1144-03-23",
+			"to": "1145-02-22"
+		},
+		{
+			"wd": "Q167610",
+			"name": "Eugene III",
+			"wiki": "Pope_Eugene_III",
+			"office": "Q19546",
+			"from": "1145-03-01",
+			"to": "1153-07-08"
+		},
+		{
+			"wd": "Q179389",
+			"name": "Anastasius IV",
+			"wiki": "Pope_Anastasius_IV",
+			"office": "Q19546",
+			"from": "1153-07-23",
+			"to": "1154-12-10"
+		},
+		{
+			"wd": "Q132845",
+			"name": "Adrian IV",
+			"wiki": "Pope_Adrian_IV",
+			"office": "Q19546",
+			"from": "1154-12-18",
+			"to": "1159-09-08"
+		},
+		{
+			"wd": "Q160116",
+			"name": "Alexander III",
+			"wiki": "Pope_Alexander_III",
+			"office": "Q19546",
+			"from": "1159-09-21",
+			"to": "1181-08-30"
+		},
+		{
+			"wd": "Q182474",
+			"name": "Lucius III",
+			"wiki": "Pope_Lucius_III",
+			"office": "Q19546",
+			"from": "1181-09-15",
+			"to": "1185-12-02"
+		},
+		{
+			"wd": "Q171520",
+			"name": "Urban III",
+			"wiki": "Pope_Urban_III",
+			"office": "Q19546",
+			"from": "1185-12-09",
+			"to": "1187-10-20"
+		},
+		{
+			"wd": "Q101866",
+			"name": "Gregory VIII",
+			"wiki": "Pope_Gregory_VIII",
+			"office": "Q19546",
+			"from": "1187-11-08",
+			"to": "1187-12-17"
+		},
+		{
+			"wd": "Q171001",
+			"name": "Clement III",
+			"wiki": "Pope_Clement_III",
+			"office": "Q19546",
+			"from": "1188-01-07",
+			"to": "1191-03-27"
+		},
+		{
+			"wd": "Q103437",
+			"name": "Celestine III",
+			"wiki": "Pope_Celestine_III",
+			"office": "Q19546",
+			"from": "1191-04-04",
+			"to": "1198-01-15"
+		},
+		{
+			"wd": "Q128076",
+			"name": "Innocent III",
+			"wiki": "Pope_Innocent_III",
+			"office": "Q19546",
+			"from": "1198-01-22",
+			"to": "1216-07-23"
+		},
+		{
+			"wd": "Q160182",
+			"name": "Honorius III",
+			"wiki": "Pope_Honorius_III",
+			"office": "Q19546",
+			"from": "1216-08-01",
+			"to": "1227-03-18"
+		},
+		{
+			"wd": "Q124831",
+			"name": "Gregory IX",
+			"wiki": "Pope_Gregory_IX",
+			"office": "Q19546",
+			"from": "1227-04-02",
+			"to": "1241-08-22"
+		},
+		{
+			"wd": "Q171238",
+			"name": "Celestine IV",
+			"wiki": "Pope_Celestine_IV",
+			"office": "Q19546",
+			"from": "1241-11-08",
+			"to": "1241-11-17"
+		},
+		{
+			"wd": "Q160609",
+			"name": "Innocent IV",
+			"wiki": "Pope_Innocent_IV",
+			"office": "Q19546",
+			"from": "1243-07-02",
+			"to": "1254-12-14"
+		},
+		{
+			"wd": "Q169915",
+			"name": "Alexander IV",
+			"wiki": "Pope_Alexander_IV",
+			"office": "Q19546",
+			"from": "1254-12-26",
+			"to": "1261-05-25"
+		},
+		{
+			"wd": "Q169305",
+			"name": "Urban IV",
+			"wiki": "Pope_Urban_IV",
+			"office": "Q19546",
+			"from": "1261-09-12",
+			"to": "1264-10-02"
+		},
+		{
+			"wd": "Q172928",
+			"name": "Clement IV",
+			"wiki": "Pope_Clement_IV",
+			"office": "Q19546",
+			"from": "1265-02-12",
+			"to": "1268-11-29"
+		},
+		{
+			"wd": "Q161740",
+			"name": "Gregory X",
+			"wiki": "Pope_Gregory_X",
+			"office": "Q19546",
+			"from": "1271-09-15",
+			"to": "1276-01-10"
+		},
+		{
+			"wd": "Q170871",
+			"name": "Innocent V",
+			"wiki": "Pope_Innocent_V",
+			"office": "Q19546",
+			"from": "1276-02-04",
+			"to": "1276-06-22"
+		},
+		{
+			"wd": "Q173000",
+			"name": "Adrian V",
+			"wiki": "Pope_Adrian_V",
+			"office": "Q19546",
+			"from": "1276-07-18",
+			"to": "1276-08-18"
+		},
+		{
+			"wd": "Q172916",
+			"name": "John XXI",
+			"wiki": "Pope_John_XXI",
+			"office": "Q19546",
+			"from": "1276-09-27",
+			"to": "1277-05-27"
+		},
+		{
+			"wd": "Q170859",
+			"name": "Nicholas III",
+			"wiki": "Pope_Nicholas_III",
+			"office": "Q19546",
+			"from": "1277-12-09",
+			"to": "1280-08-22"
+		},
+		{
+			"wd": "Q227719",
+			"name": "Martin IV",
+			"wiki": "Pope_Martin_IV",
+			"office": "Q19546",
+			"from": "1281-03-07",
+			"to": "1285-03-28"
+		},
+		{
+			"wd": "Q227743",
+			"name": "Honorius IV",
+			"wiki": "Pope_Honorius_IV",
+			"office": "Q19546",
+			"from": "1285-04-16",
+			"to": "1287-04-10"
+		},
+		{
+			"wd": "Q103625",
+			"name": "Nicholas IV",
+			"wiki": "Pope_Nicholas_IV",
+			"office": "Q19546",
+			"from": "1288-03-07",
+			"to": "1292-04-18"
+		},
+		{
+			"wd": "Q118081",
+			"name": "Celestine V",
+			"wiki": "Pope_Celestine_V",
+			"office": "Q19546",
+			"from": "1294-07-19",
+			"to": "1294-12-27"
+		},
+		{
+			"wd": "Q134646",
+			"name": "Boniface VIII",
+			"wiki": "Pope_Boniface_VIII",
+			"office": "Q19546",
+			"from": "1295-01-07",
+			"to": "1303-10-11"
+		},
+		{
+			"wd": "Q169301",
+			"name": "Benedict XI",
+			"wiki": "Pope_Benedict_XI",
+			"office": "Q19546",
+			"from": "1303-11-07",
+			"to": "1304-07-07"
+		},
+		{
+			"wd": "Q131463",
+			"name": "Clement V",
+			"wiki": "Pope_Clement_V",
+			"office": "Q19546",
+			"from": "1305-06-21",
+			"to": "1314-04-28"
+		},
+		{
+			"wd": "Q165568",
+			"name": "John XXII",
+			"wiki": "Pope_John_XXII",
+			"office": "Q19546",
+			"from": "1316-08-23",
+			"to": "1334-12-04"
+		},
+		{
+			"wd": "Q170389",
+			"name": "Benedict XII",
+			"wiki": "Pope_Benedict_XII",
+			"office": "Q19546",
+			"from": "1335-01-05",
+			"to": "1342-05-03"
+		},
+		{
+			"wd": "Q170863",
+			"name": "Clement VI",
+			"wiki": "Pope_Clement_VI",
+			"office": "Q19546",
+			"from": "1342-05-23",
+			"to": "1352-12-06"
+		},
+		{
+			"wd": "Q169288",
+			"name": "Innocent VI",
+			"wiki": "Pope_Innocent_VI",
+			"office": "Q19546",
+			"from": "1353-01-03",
+			"to": "1362-09-12"
+		},
+		{
+			"wd": "Q133046",
+			"name": "Urban V",
+			"wiki": "Pope_Urban_V",
+			"office": "Q19546",
+			"from": "1362-10-14",
+			"to": "1370-12-19"
+		},
+		{
+			"wd": "Q169594",
+			"name": "Gregory XI",
+			"wiki": "Pope_Gregory_XI",
+			"office": "Q19546",
+			"from": "1371-01-15",
+			"to": "1378-03-27"
+		},
+		{
+			"wd": "Q171626",
+			"name": "Urban VI",
+			"wiki": "Pope_Urban_VI",
+			"office": "Q19546",
+			"from": "1378-04-16",
+			"to": "1389-10-23"
+		},
+		{
+			"wd": "Q165561",
+			"name": "Boniface IX",
+			"wiki": "Pope_Boniface_IX",
+			"office": "Q19546",
+			"from": "1389-11-18",
+			"to": "1404-10-01"
+		},
+		{
+			"wd": "Q227713",
+			"name": "Innocent VII",
+			"wiki": "Pope_Innocent_VII",
+			"office": "Q19546",
+			"from": "1404-11-04",
+			"to": "1406-11-15"
+		},
+		{
+			"wd": "Q227694",
+			"name": "Gregory XII",
+			"wiki": "Pope_Gregory_XII",
+			"office": "Q19546",
+			"from": "1406-12-18",
+			"to": "1415-07-22"
+		},
+		{
+			"wd": "Q169612",
+			"name": "Martin V",
+			"wiki": "Pope_Martin_V",
+			"office": "Q19546",
+			"from": "1417-12-02",
+			"to": "1431-02-20"
+		},
+		{
+			"wd": "Q167561",
+			"name": "Eugene IV",
+			"wiki": "Pope_Eugene_IV",
+			"office": "Q19546",
+			"from": "1431-03-21",
+			"to": "1447-02-23"
+		},
+		{
+			"wd": "Q134588",
+			"name": "Nicholas V",
+			"wiki": "Pope_Nicholas_V",
+			"office": "Q19546",
+			"from": "1447-03-15",
+			"to": "1455-04-02"
+		},
+		{
+			"wd": "Q160369",
+			"name": "Callixtus III",
+			"wiki": "Pope_Callixtus_III",
+			"office": "Q19546",
+			"from": "1455-04-26",
+			"to": "1458-08-15"
+		},
+		{
+			"wd": "Q101437",
+			"name": "Pius II",
+			"wiki": "Pope_Pius_II",
+			"office": "Q19546",
+			"from": "1458-08-19",
+			"to": "1464-08-14"
+		},
+		{
+			"wd": "Q102605",
+			"name": "Paul II",
+			"wiki": "Pope_Paul_II",
+			"office": "Q19546",
+			"from": "1464-08-30",
+			"to": "1471-07-26"
+		},
+		{
+			"wd": "Q163514",
+			"name": "Sixtus IV",
+			"wiki": "Pope_Sixtus_IV",
+			"office": "Q19546",
+			"from": "1471-08-18",
+			"to": "1484-08-12"
+		},
+		{
+			"wd": "Q161351",
+			"name": "Innocent VIII",
+			"wiki": "Pope_Innocent_VIII",
+			"office": "Q19546",
+			"from": "1484-09-16",
+			"to": "1492-07-25"
+		},
+		{
+			"wd": "Q108316",
+			"name": "Alexander VI",
+			"wiki": "Pope_Alexander_VI",
+			"office": "Q19546",
+			"from": "1492-08-29",
+			"to": "1503-08-28"
+		},
+		{
+			"wd": "Q160030",
+			"name": "Pius III",
+			"wiki": "Pope_Pius_III",
+			"office": "Q19546",
+			"from": "1503-10-12",
+			"to": "1503-10-18"
+		},
+		{
+			"wd": "Q80516",
+			"name": "Julius II",
+			"wiki": "Pope_Julius_II",
+			"office": "Q19546",
+			"from": "1503-11-21",
+			"to": "1513-02-21"
+		},
+		{
+			"wd": "Q49237",
+			"name": "Leo X",
+			"wiki": "Pope_Leo_X",
+			"office": "Q19546",
+			"from": "1513-03-29",
+			"to": "1521-12-11"
+		},
+		{
+			"wd": "Q57087",
+			"name": "Adrian VI",
+			"wiki": "Pope_Adrian_VI",
+			"office": "Q19546",
+			"from": "1522-01-29",
+			"to": "1523-09-24"
+		},
+		{
+			"wd": "Q83159",
+			"name": "Clement VII",
+			"wiki": "Pope_Clement_VII",
+			"office": "Q19546",
+			"from": "1523-12-09",
+			"to": "1534-10-05"
+		},
+		{
+			"wd": "Q133001",
+			"name": "Paul III",
+			"wiki": "Pope_Paul_III",
+			"office": "Q19546",
+			"from": "1534-10-23",
+			"to": "1549-11-10"
+		},
+		{
+			"wd": "Q169911",
+			"name": "Julius III",
+			"wiki": "Pope_Julius_III",
+			"office": "Q19546",
+			"from": "1550-02-27",
+			"to": "1555-03-23"
+		},
+		{
+			"wd": "Q101776",
+			"name": "Marcellus II",
+			"wiki": "Pope_Marcellus_II",
+			"office": "Q19546",
+			"from": "1555-04-29",
+			"to": "1555-05-11"
+		},
+		{
+			"wd": "Q101430",
+			"name": "Paul IV",
+			"wiki": "Pope_Paul_IV",
+			"office": "Q19546",
+			"from": "1555-05-23",
+			"to": "1559-08-18"
+		},
+		{
+			"wd": "Q161983",
+			"name": "Pius IV",
+			"wiki": "Pope_Pius_IV",
+			"office": "Q19546",
+			"from": "1560-01-14",
+			"to": "1565-12-09"
+		},
+		{
+			"wd": "Q131945",
+			"name": "Pius V",
+			"wiki": "Pope_Pius_V",
+			"office": "Q19546",
+			"from": "1566-01-27",
+			"to": "1572-05-11"
+		},
+		{
+			"wd": "Q83029",
+			"name": "Gregory XIII",
+			"wiki": "Pope_Gregory_XIII",
+			"office": "Q19546",
+			"from": "1572-06-02",
+			"to": "1585-04-10"
+		},
+		{
+			"wd": "Q133350",
+			"name": "Sixtus V",
+			"wiki": "Pope_Sixtus_V",
+			"office": "Q19546",
+			"from": "1585-04-24",
+			"to": "1590-08-27"
+		},
+		{
+			"wd": "Q134337",
+			"name": "Urban VII",
+			"wiki": "Pope_Urban_VII",
+			"office": "Q19546",
+			"from": "1590-09-15",
+			"to": "1590-09-27"
+		},
+		{
+			"wd": "Q171622",
+			"name": "Gregory XIV",
+			"wiki": "Pope_Gregory_XIV",
+			"office": "Q19546",
+			"from": "1590-12-05",
+			"to": "1591-10-16"
+		},
+		{
+			"wd": "Q167959",
+			"name": "Innocent IX",
+			"wiki": "Pope_Innocent_IX",
+			"office": "Q19546",
+			"from": "1591-10-29",
+			"to": "1591-12-30"
+		},
+		{
+			"wd": "Q170395",
+			"name": "Clement VIII",
+			"wiki": "Pope_Clement_VIII",
+			"office": "Q19546",
+			"from": "1592-01-30",
+			"to": "1605-03-03"
+		},
+		{
+			"wd": "Q132716",
+			"name": "Leo XI",
+			"wiki": "Pope_Leo_XI",
+			"office": "Q19546",
+			"from": "1605-04-01",
+			"to": "1605-04-27"
+		},
+		{
+			"wd": "Q132711",
+			"name": "Paul V",
+			"wiki": "Pope_Paul_V",
+			"office": "Q19546",
+			"from": "1605-05-16",
+			"to": "1621-01-28"
+		},
+		{
+			"wd": "Q132692",
+			"name": "Gregory XV",
+			"wiki": "Pope_Gregory_XV",
+			"office": "Q19546",
+			"from": "1621-02-09",
+			"to": "1623-07-08"
+		},
+		{
+			"wd": "Q131579",
+			"name": "Urban VIII",
+			"wiki": "Pope_Urban_VIII",
+			"office": "Q19546",
+			"from": "1623-08-06",
+			"to": "1644-07-29"
+		},
+		{
+			"wd": "Q101266",
+			"name": "Innocent X",
+			"wiki": "Pope_Innocent_X",
+			"office": "Q19546",
+			"from": "1644-09-15",
+			"to": "1655-01-07"
+		},
+		{
+			"wd": "Q127254",
+			"name": "Alexander VII",
+			"wiki": "Pope_Alexander_VII",
+			"office": "Q19546",
+			"from": "1655-04-07",
+			"to": "1667-05-22"
+		},
+		{
+			"wd": "Q155961",
+			"name": "Clement IX",
+			"wiki": "Pope_Clement_IX",
+			"office": "Q19546",
+			"from": "1667-06-20",
+			"to": "1669-12-09"
+		},
+		{
+			"wd": "Q155956",
+			"name": "Clement X",
+			"wiki": "Pope_Clement_X",
+			"office": "Q19546",
+			"from": "1670-04-29",
+			"to": "1676-07-22"
+		},
+		{
+			"wd": "Q101286",
+			"name": "Innocent XI",
+			"wiki": "Pope_Innocent_XI",
+			"office": "Q19546",
+			"from": "1676-09-21",
+			"to": "1689-08-12"
+		},
+		{
+			"wd": "Q101294",
+			"name": "Alexander VIII",
+			"wiki": "Pope_Alexander_VIII",
+			"office": "Q19546",
+			"from": "1689-10-06",
+			"to": "1691-02-01"
+		},
+		{
+			"wd": "Q132708",
+			"name": "Innocent XII",
+			"wiki": "Pope_Innocent_XII",
+			"office": "Q19546",
+			"from": "1691-07-12",
+			"to": "1700-09-27"
+		},
+		{
+			"wd": "Q129967",
+			"name": "Clement XI",
+			"wiki": "Pope_Clement_XI",
+			"office": "Q19546",
+			"from": "1700-11-23",
+			"to": "1721-03-19"
+		},
+		{
+			"wd": "Q133100",
+			"name": "Innocent XIII",
+			"wiki": "Pope_Innocent_XIII",
+			"office": "Q19546",
+			"from": "1721-05-08",
+			"to": "1724-03-07"
+		},
+		{
+			"wd": "Q155971",
+			"name": "Benedict XIII",
+			"wiki": "Pope_Benedict_XIII",
+			"office": "Q19546",
+			"from": "1724-05-29",
+			"to": "1730-02-23"
+		},
+		{
+			"wd": "Q133108",
+			"name": "Clement XII",
+			"wiki": "Pope_Clement_XII",
+			"office": "Q19546",
+			"from": "1730-07-12",
+			"to": "1740-02-06"
+		},
+		{
+			"wd": "Q126711",
+			"name": "Benedict XIV",
+			"wiki": "Pope_Benedict_XIV",
+			"office": "Q19546",
+			"from": "1740-08-17",
+			"to": "1758-05-03"
+		},
+		{
+			"wd": "Q133121",
+			"name": "Clement XIII",
+			"wiki": "Pope_Clement_XIII",
+			"office": "Q19546",
+			"from": "1758-07-06",
+			"to": "1769-02-02"
+		},
+		{
+			"wd": "Q131587",
+			"name": "Clement XIV",
+			"wiki": "Pope_Clement_XIV",
+			"office": "Q19546",
+			"from": "1769-05-19",
+			"to": "1774-09-22"
+		},
+		{
+			"wd": "Q128019",
+			"name": "Pius VI",
+			"wiki": "Pope_Pius_VI",
+			"office": "Q19546",
+			"from": "1775-02-15",
+			"to": "1799-08-29"
+		},
+		{
+			"wd": "Q124754",
+			"name": "Pius VII",
+			"wiki": "Pope_Pius_VII",
+			"office": "Q19546",
+			"from": "1800-03-14",
+			"to": "1823-08-20"
+		},
+		{
+			"wd": "Q43727",
+			"name": "Leo XII",
+			"wiki": "Pope_Leo_XII",
+			"office": "Q19546",
+			"from": "1823-09-28",
+			"to": "1829-02-10"
+		},
+		{
+			"wd": "Q4443",
+			"name": "Pius VIII",
+			"wiki": "Pope_Pius_VIII",
+			"office": "Q19546",
+			"from": "1829-03-31",
+			"to": "1830-11-30"
+		},
+		{
+			"wd": "Q43734",
+			"name": "Gregory XVI",
+			"wiki": "Pope_Gregory_XVI",
+			"office": "Q19546",
+			"from": "1831-02-02",
+			"to": "1846-06-01"
+		},
+		{
+			"wd": "Q43720",
+			"name": "Pius IX",
+			"wiki": "Pope_Pius_IX",
+			"office": "Q19546",
+			"from": "1846-06-16",
+			"to": "1878-02-07"
+		},
+		{
+			"wd": "Q43922",
+			"name": "Leo XIII",
+			"wiki": "Pope_Leo_XIII",
+			"office": "Q19546",
+			"from": "1878-02-20",
+			"to": "1903-07-20"
+		},
+		{
+			"wd": "Q43739",
+			"name": "Pius X",
+			"wiki": "Pope_Pius_X",
+			"office": "Q19546",
+			"from": "1903-08-04",
+			"to": "1914-08-20"
+		},
+		{
+			"wd": "Q4448",
+			"name": "Benedict XV",
+			"wiki": "Pope_Benedict_XV",
+			"office": "Q19546",
+			"from": "1914-09-03",
+			"to": "1922-01-22"
+		},
+		{
+			"wd": "Q42323",
+			"name": "Pius XI",
+			"wiki": "Pope_Pius_XI",
+			"office": "Q19546",
+			"from": "1922-02-06",
+			"to": "1939-02-10"
+		},
+		{
+			"wd": "Q2604",
+			"name": "Pius XII",
+			"wiki": "Pope_Pius_XII",
+			"office": "Q19546",
+			"from": "1939-03-02",
+			"to": "1958-10-09"
+		},
+		{
+			"wd": "Q23873",
+			"name": "John XXIII",
+			"wiki": "Pope_John_XXIII",
+			"office": "Q19546",
+			"from": "1958-10-28",
+			"to": "1963-06-03"
+		},
+		{
+			"wd": "Q16975",
+			"name": "Paul VI",
+			"wiki": "Pope_Paul_VI",
+			"office": "Q19546",
+			"from": "1963-06-21",
+			"to": "1978-08-06"
+		},
+		{
+			"wd": "Q37278",
+			"name": "John Paul I",
+			"wiki": "Pope_John_Paul_I",
+			"office": "Q19546",
+			"from": "1978-08-26",
+			"to": "1978-09-28"
+		},
+		{
+			"wd": "Q989",
+			"name": "John Paul II",
+			"wiki": "Pope_John_Paul_II",
+			"office": "Q19546",
+			"from": "1978-10-16",
+			"to": "2005-04-02"
+		},
+		{
+			"wd": "Q2494",
+			"name": "Benedict XVI",
+			"wiki": "Pope_Benedict_XVI",
+			"office": "Q19546",
+			"from": "2005-04-19",
+			"to": "2013-02-28"
+		},
+		{
+			"wd": "Q450675",
+			"name": "Pope Francis",
+			"wiki": "Pope_Francis",
+			"office": "Q19546",
+			"from": "2013-03-13",
+			"to": "2025-04-21"
+		},
+		{
+			"wd": "Q6109517",
+			"name": "Leo XIV",
+			"wiki": "Pope_Leo_XIV",
+			"office": "Q19546",
+			"from": "2025-05-08"
+		},
+		{
+			"wd": "Q312931",
+			"name": "Boniface VII",
+			"wiki": "Antipope_Boniface_VII",
+			"office": "Q19546"
+		},
+		{
+			"wd": "Q3658466",
+			"name": "Cardinal Lamberto",
+			"wiki": "Cardinal_Lamberto",
+			"office": "Q19546"
+		},
+		{
+			"wd": "Q313964",
+			"name": "Christopher",
+			"wiki": "Antipope_Christopher",
+			"office": "Q19546"
+		},
+		{
+			"wd": "Q355773",
+			"name": "Honorius II",
+			"wiki": "Antipope_Honorius_II",
+			"office": "Q19546"
+		},
+		{
+			"wd": "Q6190098",
+			"name": "Jewish pope Andreas",
+			"wiki": "Jewish_pope_Andreas",
+			"office": "Q19546"
+		}
+	]
+}

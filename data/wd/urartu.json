@@ -1,0 +1,138 @@
+{
+	"wd": "Q185068",
+	"name": "Urartu",
+	"wiki": "Urartu",
+	"importance": 80,
+	"from": "-860~d",
+	"to": "-589",
+	"point": [
+		43.3425,
+		38.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q18083901"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q14488671",
+			"name": "king of Urartu",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q336087",
+			"name": "Arame of Urartu",
+			"wiki": "Arame_of_Urartu",
+			"office": "Q14488671",
+			"from": "-857",
+			"to": "-843"
+		},
+		{
+			"wd": "Q766247",
+			"name": "Lutipri",
+			"wiki": "Lutipri",
+			"office": "Q14488671",
+			"from": "-843",
+			"to": "-833"
+		},
+		{
+			"wd": "Q363475",
+			"name": "Sarduri I",
+			"wiki": "Sarduri_I",
+			"office": "Q14488671",
+			"from": "-833",
+			"to": "-827"
+		},
+		{
+			"wd": "Q369780",
+			"name": "Ishpuini of Urartu",
+			"wiki": "Ishpuini",
+			"office": "Q14488671",
+			"from": "-827",
+			"to": "-809"
+		},
+		{
+			"wd": "Q381947",
+			"name": "Menua",
+			"wiki": "Menua",
+			"office": "Q14488671",
+			"from": "-809",
+			"to": "-784"
+		},
+		{
+			"wd": "Q317030",
+			"name": "Argishti I of Urartu",
+			"wiki": "Argišti_I",
+			"office": "Q14488671",
+			"from": "-784",
+			"to": "-762"
+		},
+		{
+			"wd": "Q353497",
+			"name": "Sarduri II",
+			"wiki": "Sarduri_II",
+			"office": "Q14488671",
+			"from": "-762",
+			"to": "-734"
+		},
+		{
+			"wd": "Q352690",
+			"name": "Rusa I",
+			"wiki": "Rusa_I",
+			"office": "Q14488671",
+			"from": "-734",
+			"to": "-713"
+		},
+		{
+			"wd": "Q380815",
+			"name": "Argishti II",
+			"wiki": "Argišti_II",
+			"office": "Q14488671",
+			"from": "-713",
+			"to": "-679"
+		},
+		{
+			"wd": "Q460078",
+			"name": "Rusa II",
+			"wiki": "Rusa_II",
+			"office": "Q14488671",
+			"from": "-679",
+			"to": "-638"
+		},
+		{
+			"wd": "Q1060531",
+			"name": "Sarduri III",
+			"wiki": "Sarduri_III",
+			"office": "Q14488671",
+			"from": "-638",
+			"to": "-634"
+		},
+		{
+			"wd": "Q673022",
+			"name": "Rusa IV",
+			"wiki": "Rusa_IV",
+			"office": "Q14488671",
+			"from": "-628",
+			"to": "-614"
+		},
+		{
+			"wd": "Q1060828",
+			"name": "Sarduri IV",
+			"wiki": "Sarduri_IV",
+			"office": "Q14488671",
+			"from": "-614",
+			"to": "-594"
+		},
+		{
+			"wd": "Q541989",
+			"name": "Rusa III",
+			"wiki": "Rusa_III",
+			"office": "Q14488671"
+		}
+	]
+}

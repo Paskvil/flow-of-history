@@ -1,0 +1,23 @@
+{
+	"wd": "Q3315525",
+	"name": "Taifa of Majorca",
+	"wiki": "Taifa_of_Majorca",
+	"importance": 17,
+	"from": "1076",
+	"to": "1203",
+	"point": [
+		2.74667,
+		39.6331
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q104178581"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q836676"
+		}
+	]
+}

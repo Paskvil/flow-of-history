@@ -1,0 +1,20 @@
+{
+	"wd": "Q692015",
+	"name": "United Belgian States",
+	"wiki": "United_Belgian_States",
+	"importance": 34,
+	"from": "1790-01-11",
+	"to": "1790-12-02",
+	"point": [
+		4.3525,
+		50.846680555
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q17054802",
+			"name": "Sovereign Congress",
+			"via": "P1001"
+		}
+	]
+}

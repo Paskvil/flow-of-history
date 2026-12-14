@@ -1,0 +1,19 @@
+{
+	"wd": "Q2453974",
+	"name": "Don Republic",
+	"wiki": "Don_Republic",
+	"importance": 29,
+	"from": "1918-09-15",
+	"to": "1920",
+	"point": [
+		40.1,
+		47.4167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q72858"
+		}
+	]
+}

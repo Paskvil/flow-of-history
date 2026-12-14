@@ -1,0 +1,23 @@
+{
+	"wd": "Q330362",
+	"name": "Commonwealth of England",
+	"wiki": "Commonwealth_of_England",
+	"importance": 54,
+	"from": "1649-05-19",
+	"to": "1660",
+	"point": [
+		-0.11666667,
+		51.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q179876"
+		},
+		{
+			"type": "follows",
+			"wd": "Q179876"
+		}
+	]
+}

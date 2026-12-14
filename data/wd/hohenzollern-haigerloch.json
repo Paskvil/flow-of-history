@@ -1,0 +1,23 @@
+{
+	"wd": "Q316124",
+	"name": "County of Hohenzollern-Haigerloch",
+	"wiki": "Hohenzollern-Haigerloch",
+	"importance": 12,
+	"from": "1576",
+	"to": "1767",
+	"point": [
+		8.8,
+		48.366666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q157013"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1154377"
+		}
+	]
+}

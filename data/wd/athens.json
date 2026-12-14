@@ -1,0 +1,18 @@
+{
+	"wd": "Q1524",
+	"name": "Athens",
+	"wiki": "Athens",
+	"importance": 289,
+	"from": "-7000~m?",
+	"point": [
+		23.728055555,
+		37.984166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q844930"
+		}
+	]
+}

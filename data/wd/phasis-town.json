@@ -1,0 +1,17 @@
+{
+	"wd": "Q378091",
+	"name": "Phasis",
+	"wiki": "Phasis_(town)",
+	"importance": 11,
+	"point": [
+		41.666667,
+		42.15
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q185345"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q541199",
+	"name": "Republic of Reuss",
+	"wiki": "People's_State_of_Reuss",
+	"importance": 15,
+	"from": "1919-04-04",
+	"to": "1920-05-01",
+	"point": [
+		12.083333333,
+		50.880555555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q873634"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q531783"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q639100"
+		}
+	]
+}

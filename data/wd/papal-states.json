@@ -1,0 +1,75 @@
+{
+	"wd": "Q170174",
+	"name": "Papal States",
+	"wiki": "Papal_States",
+	"importance": 91,
+	"from": "754",
+	"to": "1870-09-20",
+	"point": [
+		12.4875,
+		41.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q1788988"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1788988"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1072140"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1788988"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q237"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q106396892"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1072140"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1788988"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2393278"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2829270"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3968612"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5154037"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q694740"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q848383"
+		}
+	]
+}

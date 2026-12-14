@@ -1,0 +1,104 @@
+{
+	"wd": "Q43287",
+	"name": "German Empire",
+	"wiki": "German_Empire",
+	"importance": 129,
+	"from": "1871-01-01",
+	"to": "1918-11-09",
+	"point": [
+		13.376111111,
+		52.518611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q41304"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q150981"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3240735",
+			"name": "King in Prussia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q151826",
+			"name": "Frederick I of Prussia",
+			"wiki": "Frederick_I_of_Prussia",
+			"office": "Q3240735",
+			"from": "1701-01-18",
+			"to": "1713-02-25"
+		},
+		{
+			"wd": "Q105013",
+			"name": "Friedrich Wilhelm I of Prussia",
+			"wiki": "Frederick_William_I_of_Prussia",
+			"office": "Q3240735",
+			"from": "1713-02-25",
+			"to": "1740-05-31"
+		},
+		{
+			"wd": "Q33550",
+			"name": "Frederick II of Prussia",
+			"wiki": "Frederick_the_Great",
+			"office": "Q3240735",
+			"from": "1740",
+			"to": "1786"
+		},
+		{
+			"wd": "Q152229",
+			"name": "Friedrich Wilhelm II of Prussia",
+			"wiki": "Frederick_William_II_of_Prussia",
+			"office": "Q3240735",
+			"from": "1786-08-17",
+			"to": "1797-11-16"
+		},
+		{
+			"wd": "Q37134",
+			"name": "Frederick William III of Prussia",
+			"wiki": "Frederick_William_III",
+			"office": "Q3240735",
+			"from": "1797",
+			"to": "1840"
+		},
+		{
+			"wd": "Q57180",
+			"name": "Frederick William IV of Prussia",
+			"wiki": "Frederick_William_IV",
+			"office": "Q3240735",
+			"from": "1840-06-07",
+			"to": "1861-01-02"
+		},
+		{
+			"wd": "Q150652",
+			"name": "Wilhelm I",
+			"wiki": "Wilhelm_I",
+			"office": "Q3240735",
+			"from": "1861-01-02",
+			"to": "1888-03-09"
+		},
+		{
+			"wd": "Q58600",
+			"name": "Frederick III, German Emperor",
+			"wiki": "Frederick_III,_German_Emperor",
+			"office": "Q3240735",
+			"from": "1888-03-09",
+			"to": "1888-06-15"
+		},
+		{
+			"wd": "Q2677",
+			"name": "Wilhelm II",
+			"wiki": "Wilhelm_II",
+			"office": "Q3240735",
+			"from": "1888-06-15",
+			"to": "1918-11-09"
+		}
+	]
+}

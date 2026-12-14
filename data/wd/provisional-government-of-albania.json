@@ -1,0 +1,27 @@
+{
+	"wd": "Q1989935",
+	"name": "Provisional Government of Albania",
+	"wiki": "Provisional_Government_of_Albania",
+	"importance": 15,
+	"from": "1912-12-04",
+	"to": "1914-02-21",
+	"point": [
+		19.483333333,
+		40.45
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q187035"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12560"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q372199"
+		}
+	]
+}

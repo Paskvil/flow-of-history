@@ -1,0 +1,31 @@
+{
+	"wd": "Q2132267",
+	"name": "Rasulid dynasty",
+	"wiki": "Rasulid_dynasty",
+	"importance": 20,
+	"from": "1229",
+	"to": "1454",
+	"point": [
+		44.011961403,
+		13.571911201
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2342941"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1042069"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2342941"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q793397"
+		}
+	]
+}

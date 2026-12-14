@@ -1,0 +1,23 @@
+{
+	"wd": "Q783684",
+	"name": "Provisional Government of the French Republic",
+	"wiki": "Provisional_Government_of_the_French_Republic",
+	"importance": 44,
+	"from": "1944-06-03",
+	"to": "1946-10-27",
+	"point": [
+		2.33305556,
+		48.86666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q69829"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q69808"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q38872",
+	"name": "Prussia",
+	"wiki": "Prussia",
+	"importance": 135,
+	"from": "1525",
+	"to": "1947-02-25",
+	"point": [
+		13.383333333,
+		52.516666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q183"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7318"
+		}
+	]
+}

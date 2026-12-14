@@ -1,0 +1,19 @@
+{
+	"wd": "Q1778994",
+	"name": "Kuban People's Republic",
+	"wiki": "Kuban_People's_Republic",
+	"importance": 33,
+	"from": "1918-01-28",
+	"to": "1920-03",
+	"point": [
+		38.96666667,
+		45.03333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1786286"
+		}
+	]
+}

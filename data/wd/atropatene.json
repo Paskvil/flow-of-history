@@ -1,0 +1,19 @@
+{
+	"wd": "Q260437",
+	"name": "Atropatene",
+	"wiki": "Atropatene",
+	"importance": 53,
+	"from": "-322",
+	"to": "226",
+	"point": [
+		48,
+		37
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q274536"
+		}
+	]
+}

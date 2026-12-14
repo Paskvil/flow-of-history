@@ -1,0 +1,112 @@
+{
+	"wd": "Q209065",
+	"name": "Kingdom of Greece",
+	"wiki": "Kingdom_of_Greece",
+	"importance": 62,
+	"from": "1832-05-07",
+	"to": "1973-06-01",
+	"point": [
+		23.740223,
+		37.972399
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1063498"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1131500"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q528546"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q730163"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q87071077",
+			"name": "King of the Hellenes",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q77067",
+			"name": "Otto of Greece",
+			"wiki": "Otto_of_Greece",
+			"office": "Q87071077",
+			"from": "1832-05-27",
+			"to": "1862-10-23"
+		},
+		{
+			"wd": "Q17142",
+			"name": "George I of Greece",
+			"wiki": "George_I_of_Greece",
+			"office": "Q87071077",
+			"from": "1863-03-30",
+			"to": "1913-03-18"
+		},
+		{
+			"wd": "Q152099",
+			"name": "Constantine I of Greece",
+			"wiki": "Constantine_I_of_Greece",
+			"office": "Q87071077",
+			"from": "1913-03-18",
+			"to": "1917-06-12"
+		},
+		{
+			"wd": "Q151742",
+			"name": "Alexander of Greece",
+			"wiki": "Alexander_of_Greece",
+			"office": "Q87071077",
+			"from": "1917-06-11",
+			"to": "1920-10-25"
+		},
+		{
+			"wd": "Q152099",
+			"name": "Constantine I of Greece",
+			"wiki": "Constantine_I_of_Greece",
+			"office": "Q87071077",
+			"from": "1920-12-19",
+			"to": "1922-09-27"
+		},
+		{
+			"wd": "Q152935",
+			"name": "George II of Greece",
+			"wiki": "George_II_of_Greece",
+			"office": "Q87071077",
+			"from": "1922-09-27",
+			"to": "1924-03-25"
+		},
+		{
+			"wd": "Q152935",
+			"name": "George II of Greece",
+			"wiki": "George_II_of_Greece",
+			"office": "Q87071077",
+			"from": "1935-11-03",
+			"to": "1947-04-01"
+		},
+		{
+			"wd": "Q155394",
+			"name": "Paul of Greece",
+			"wiki": "Paul_of_Greece",
+			"office": "Q87071077",
+			"from": "1947-04-01",
+			"to": "1964-03-06"
+		},
+		{
+			"wd": "Q151773",
+			"name": "Constantine II of Greece",
+			"wiki": "Constantine_II_of_Greece",
+			"office": "Q87071077",
+			"from": "1964-03-06",
+			"to": "1973-06-01"
+		}
+	]
+}

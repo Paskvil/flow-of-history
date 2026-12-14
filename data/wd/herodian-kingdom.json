@@ -1,0 +1,23 @@
+{
+	"wd": "Q16000109",
+	"name": "Herodian Kingdom of Judea",
+	"wiki": "Herodian_kingdom",
+	"importance": 20,
+	"from": "-36",
+	"to": "-3",
+	"point": [
+		35.216666666,
+		31.783333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1613773"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q10359001"
+		}
+	]
+}

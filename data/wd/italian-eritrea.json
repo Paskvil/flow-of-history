@@ -1,0 +1,23 @@
+{
+	"wd": "Q1232988",
+	"name": "Italian Eritrea",
+	"wiki": "Italian_Eritrea",
+	"importance": 31,
+	"from": "1890",
+	"to": "1936",
+	"point": [
+		38.916666666,
+		15.333333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q328478"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16678194"
+		}
+	]
+}

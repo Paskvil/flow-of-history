@@ -1,0 +1,18 @@
+{
+	"wd": "Q4420718",
+	"name": "Syracuse",
+	"wiki": "Ancient_Syracuse",
+	"importance": 10,
+	"from": "-734",
+	"point": [
+		15.283333333,
+		37.083333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q13670"
+		}
+	]
+}

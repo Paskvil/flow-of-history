@@ -1,0 +1,23 @@
+{
+	"wd": "Q1994382",
+	"name": "North Caucasian Emirate",
+	"wiki": "North_Caucasian_Emirate",
+	"importance": 26,
+	"from": "1919",
+	"to": "1920",
+	"point": [
+		46.10384,
+		42.961601
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1157215"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q865918"
+		}
+	]
+}

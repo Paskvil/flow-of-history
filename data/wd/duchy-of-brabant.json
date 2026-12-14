@@ -1,0 +1,47 @@
+{
+	"wd": "Q159856",
+	"name": "Duchy of Brabant",
+	"wiki": "Duchy_of_Brabant",
+	"importance": 52,
+	"from": "1183",
+	"to": "1795-10-01",
+	"point": [
+		4.3,
+		50.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1206596"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q1268811"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q770862"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2196143"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2532161"
+		},
+		{
+			"type": "follows",
+			"wd": "Q751868"
+		},
+		{
+			"type": "follows",
+			"wd": "Q772861"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	]
+}

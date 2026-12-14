@@ -1,0 +1,27 @@
+{
+	"wd": "Q156199",
+	"name": "Electorate of Saxony",
+	"wiki": "Electorate_of_Saxony",
+	"importance": 49,
+	"from": "1356",
+	"to": "1806-12-19",
+	"point": [
+		13.733333,
+		51.033333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q153015"
+		},
+		{
+			"type": "follows",
+			"wd": "Q693562"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q153015"
+		}
+	]
+}

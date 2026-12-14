@@ -1,0 +1,35 @@
+{
+	"wd": "Q771332",
+	"name": "Prince-Bishopric of Strasbourg",
+	"wiki": "Prince-Bishopric_of_Strasbourg",
+	"importance": 11,
+	"from": "982",
+	"to": "1803",
+	"point": [
+		7.74861,
+		48.5844
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1876237"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q637238"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q70972"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q95977667"
+		},
+		{
+			"type": "follows",
+			"wd": "Q693980"
+		}
+	]
+}

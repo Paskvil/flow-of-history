@@ -1,0 +1,26 @@
+{
+	"wd": "Q223936",
+	"name": "Kingdom of Italy",
+	"wiki": "Kingdom_of_Italy_(Napoleonic)",
+	"importance": 53,
+	"from": "1805-03-17",
+	"to": "1814-05-25",
+	"point": [
+		9.19,
+		45.466944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q723118"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q135994711",
+			"name": "King of Italy",
+			"via": "P1001"
+		}
+	]
+}

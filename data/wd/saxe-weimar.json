@@ -1,0 +1,27 @@
+{
+	"wd": "Q315667",
+	"name": "Duchy of Saxe-Weimar",
+	"wiki": "Saxe-Weimar",
+	"importance": 33,
+	"from": "1572",
+	"to": "1809",
+	"point": [
+		11.329444444,
+		50.981111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "follows",
+			"wd": "Q67865"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q155570"
+		}
+	]
+}

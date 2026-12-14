@@ -1,0 +1,23 @@
+{
+	"wd": "Q774783",
+	"name": "Sovereign Principality of the United Netherlands",
+	"wiki": "Sovereign_Principality_of_the_United_Netherlands",
+	"importance": 19,
+	"from": "1813-11-21",
+	"to": "1815-03-16",
+	"point": [
+		5.55,
+		52.3167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q15864"
+		},
+		{
+			"type": "follows",
+			"wd": "Q71084"
+		}
+	]
+}

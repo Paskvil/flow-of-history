@@ -1,0 +1,23 @@
+{
+	"wd": "Q2507497",
+	"name": "National Legionary State",
+	"wiki": "National_Legionary_State",
+	"importance": 16,
+	"from": "1940-09-14",
+	"to": "1941-02-14",
+	"point": [
+		26.097777777,
+		44.413361111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q203493"
+		}
+	]
+}

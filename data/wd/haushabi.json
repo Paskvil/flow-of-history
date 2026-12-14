@@ -1,0 +1,18 @@
+{
+	"wd": "Q1591062",
+	"name": "Haushabi",
+	"wiki": "Haushabi",
+	"importance": 13,
+	"to": "1967",
+	"point": [
+		44.6,
+		13.4333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		}
+	]
+}

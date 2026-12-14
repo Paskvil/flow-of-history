@@ -1,0 +1,68 @@
+{
+	"wd": "Q766501",
+	"name": "Duchy of Mantua",
+	"wiki": "Duchy_of_Mantua",
+	"importance": 37,
+	"from": "1530-04-04",
+	"to": "1797-10-17",
+	"point": [
+		10.791111,
+		45.156389
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q3845763"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q137688315",
+			"name": "Duke of Màntua",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q715234",
+			"name": "Francesco III Gonzaga, Duke of Mantua",
+			"wiki": "Francesco_III_Gonzaga",
+			"office": "Q137688315",
+			"from": "1540-07-08",
+			"to": "1550-03-03"
+		},
+		{
+			"wd": "Q714803",
+			"name": "Francesco IV Gonzaga, Duke of Mantua",
+			"wiki": "Francesco_IV_Gonzaga",
+			"office": "Q137688315",
+			"from": "1612-06-10",
+			"to": "1612-12-22"
+		},
+		{
+			"wd": "Q2142124",
+			"name": "Vincenzo II Gonzaga, Duke of Mantua",
+			"wiki": "Vincenzo_II_Gonzaga",
+			"office": "Q137688315",
+			"from": "1626",
+			"to": "1627"
+		},
+		{
+			"wd": "Q731656",
+			"name": "Charles II Gonzaga, Duke of Mantua and Montferrat",
+			"wiki": "Charles_II_Gonzaga_of_Mantua_and_Montferrat",
+			"office": "Q137688315",
+			"from": "1637",
+			"to": "1665"
+		},
+		{
+			"wd": "Q714792",
+			"name": "Ferdinando Carlo Gonzaga, Duke of Mantua and Montferrat",
+			"wiki": "Ferdinando_Carlo_Gonzaga",
+			"office": "Q137688315",
+			"from": "1665-08-14",
+			"to": "1708-07-05"
+		}
+	]
+}

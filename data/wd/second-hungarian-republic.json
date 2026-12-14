@@ -1,0 +1,52 @@
+{
+	"wd": "Q940741",
+	"name": "Second Hungarian Republic",
+	"wiki": "Second_Hungarian_Republic",
+	"importance": 34,
+	"from": "1946-02-01",
+	"to": "1949-08-20",
+	"point": [
+		19.050277777,
+		47.471944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16410"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171150"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q600018"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q115656008",
+			"name": "President of the Republic",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q219062",
+			"name": "Zoltán Tildy",
+			"wiki": "Zoltán_Tildy",
+			"office": "Q115656008",
+			"from": "1946-02-01",
+			"to": "1948-08-03"
+		},
+		{
+			"wd": "Q252414",
+			"name": "Árpád Szakasits",
+			"wiki": "Árpád_Szakasits",
+			"office": "Q115656008",
+			"from": "1948-02-03",
+			"to": "1949-08-23"
+		}
+	]
+}

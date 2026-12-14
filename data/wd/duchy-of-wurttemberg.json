@@ -1,0 +1,23 @@
+{
+	"wd": "Q2227570",
+	"name": "Duchy of Württemberg",
+	"wiki": "Duchy_of_Württemberg",
+	"importance": 31,
+	"from": "1495",
+	"to": "1803",
+	"point": [
+		9.18,
+		48.7775
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q159631"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2991474"
+		}
+	]
+}

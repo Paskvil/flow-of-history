@@ -1,0 +1,19 @@
+{
+	"wd": "Q633573",
+	"name": "Kingdom of Rheged",
+	"wiki": "Rheged",
+	"importance": 23,
+	"from": "500~c",
+	"to": "650~d",
+	"point": [
+		-2.936388888,
+		54.894722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q107299"
+		}
+	]
+}

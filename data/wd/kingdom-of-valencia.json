@@ -1,0 +1,48 @@
+{
+	"wd": "Q142417",
+	"name": "Kingdom of Valencia",
+	"wiki": "Kingdom_of_Valencia",
+	"importance": 46,
+	"from": "1238",
+	"to": "1707-06-29",
+	"point": [
+		-0.3764,
+		39.47
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2993587"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5720"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58006132",
+			"name": "King of Valencia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q212052",
+			"name": "James I of Aragon",
+			"wiki": "James_I_of_Aragon",
+			"office": "Q58006132",
+			"from": "1238",
+			"to": "1276-08-03"
+		},
+		{
+			"wd": "Q312311",
+			"name": "Peter III of Aragon",
+			"wiki": "Peter_III_of_Aragon",
+			"office": "Q58006132",
+			"from": "1276",
+			"to": "1285"
+		}
+	]
+}

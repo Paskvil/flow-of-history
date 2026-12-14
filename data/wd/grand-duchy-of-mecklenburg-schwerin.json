@@ -1,0 +1,23 @@
+{
+	"wd": "Q158445",
+	"name": "Grand Duchy of Mecklenburg-Schwerin",
+	"wiki": "Grand_Duchy_of_Mecklenburg-Schwerin",
+	"importance": 40,
+	"from": "1815",
+	"to": "1918",
+	"point": [
+		11.416666666,
+		53.633333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1998459"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11024667"
+		}
+	]
+}

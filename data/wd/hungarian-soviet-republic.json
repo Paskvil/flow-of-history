@@ -1,0 +1,23 @@
+{
+	"wd": "Q243652",
+	"name": "Hungarian Soviet Republic",
+	"wiki": "Hungarian_Soviet_Republic",
+	"importance": 54,
+	"from": "1919-03-21",
+	"to": "1919-08-01",
+	"point": [
+		19.0333,
+		47.4833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16985296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q516160"
+		}
+	]
+}

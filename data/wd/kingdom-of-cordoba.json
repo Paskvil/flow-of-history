@@ -1,0 +1,38 @@
+{
+	"wd": "Q1796198",
+	"name": "Kingdom of Córdoba",
+	"wiki": "Kingdom_of_Córdoba",
+	"importance": 10,
+	"from": "1236",
+	"to": "1833",
+	"point": [
+		-4.766666666,
+		37.883333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q81972"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5783"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q81972"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199688"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111678014",
+			"name": "King of Cordoba",
+			"via": "P1001"
+		}
+	]
+}

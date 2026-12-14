@@ -1,0 +1,131 @@
+{
+	"wd": "Q33",
+	"name": "Finland",
+	"wiki": "Finland",
+	"importance": 402,
+	"state": true,
+	"from": "1917-12-06",
+	"point": [
+		27,
+		65
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q615902"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q29558",
+			"name": "President of Finland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q214029",
+			"name": "Kaarlo Juho Ståhlberg",
+			"wiki": "Kaarlo_Juho_Ståhlberg",
+			"office": "Q29558",
+			"from": "1919-07-25",
+			"to": "1925-03-02"
+		},
+		{
+			"wd": "Q214009",
+			"name": "Lauri Kristian Relander",
+			"wiki": "Lauri_Kristian_Relander",
+			"office": "Q29558",
+			"from": "1925-03-02",
+			"to": "1931-03-01"
+		},
+		{
+			"wd": "Q209439",
+			"name": "Pehr Evind Svinhufvud",
+			"wiki": "Pehr_Evind_Svinhufvud",
+			"office": "Q29558",
+			"from": "1931-03-01",
+			"to": "1937-03-01"
+		},
+		{
+			"wd": "Q209441",
+			"name": "Kyösti Kallio",
+			"wiki": "Kyösti_Kallio",
+			"office": "Q29558",
+			"from": "1937-03-01",
+			"to": "1940-12-19"
+		},
+		{
+			"wd": "Q209435",
+			"name": "Risto Ryti",
+			"wiki": "Risto_Ryti",
+			"office": "Q29558",
+			"from": "1940-12-19",
+			"to": "1944-08-01"
+		},
+		{
+			"wd": "Q152306",
+			"name": "Carl Gustaf Emil Mannerheim",
+			"wiki": "Carl_Gustaf_Emil_Mannerheim",
+			"office": "Q29558",
+			"from": "1944-08-04",
+			"to": "1946-03-04"
+		},
+		{
+			"wd": "Q202171",
+			"name": "Juho Kusti Paasikivi",
+			"wiki": "Juho_Kusti_Paasikivi",
+			"office": "Q29558",
+			"from": "1946-03-11",
+			"to": "1956-03-01"
+		},
+		{
+			"wd": "Q179858",
+			"name": "Urho Kekkonen",
+			"wiki": "Urho_Kekkonen",
+			"office": "Q29558",
+			"from": "1956-03-01",
+			"to": "1982-01-27"
+		},
+		{
+			"wd": "Q29021",
+			"name": "Mauno Koivisto",
+			"wiki": "Mauno_Koivisto",
+			"office": "Q29558",
+			"from": "1982-01-27",
+			"to": "1994-03-01"
+		},
+		{
+			"wd": "Q29230",
+			"name": "Martti Ahtisaari",
+			"wiki": "Martti_Ahtisaari",
+			"office": "Q29558",
+			"from": "1994-03-01",
+			"to": "2000-03-01"
+		},
+		{
+			"wd": "Q29213",
+			"name": "Tarja Halonen",
+			"wiki": "Tarja_Halonen",
+			"office": "Q29558",
+			"from": "2000-03-01",
+			"to": "2012-03-01"
+		},
+		{
+			"wd": "Q29207",
+			"name": "Sauli Niinistö",
+			"wiki": "Sauli_Niinistö",
+			"office": "Q29558",
+			"from": "2012-03-01",
+			"to": "2024-03-01"
+		},
+		{
+			"wd": "Q503143",
+			"name": "Alexander Stubb",
+			"wiki": "Alexander_Stubb",
+			"office": "Q29558",
+			"from": "2024-03-01"
+		}
+	]
+}

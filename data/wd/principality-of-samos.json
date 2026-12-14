@@ -1,0 +1,19 @@
+{
+	"wd": "Q2618121",
+	"name": "Principality of Samos",
+	"wiki": "Principality_of_Samos",
+	"importance": 17,
+	"from": "1834",
+	"to": "1912",
+	"point": [
+		26.983333333,
+		37.733333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q6851943"
+		}
+	]
+}

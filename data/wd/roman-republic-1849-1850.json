@@ -1,0 +1,23 @@
+{
+	"wd": "Q1072140",
+	"name": "Roman Republic",
+	"wiki": "Roman_Republic_(1849–1850)",
+	"importance": 43,
+	"from": "1849-02-09",
+	"to": "1849-07-04",
+	"point": [
+		12.482777777,
+		41.893055555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q170174"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q170174"
+		}
+	]
+}

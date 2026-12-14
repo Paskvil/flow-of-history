@@ -1,0 +1,88 @@
+{
+	"wd": "Q854415",
+	"name": "Kingdom of the Lombards",
+	"wiki": "Kingdom_of_the_Lombards",
+	"importance": 40,
+	"from": "568",
+	"to": "774",
+	"point": [
+		9.155,
+		45.185280555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q838931"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22997793",
+			"name": "King of Lombards",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q152877",
+			"name": "Alboin",
+			"wiki": "Alboin",
+			"office": "Q22997793",
+			"from": "560~d",
+			"to": "572"
+		},
+		{
+			"wd": "Q312406",
+			"name": "Cleph",
+			"wiki": "Cleph",
+			"office": "Q22997793",
+			"from": "572",
+			"to": "574"
+		},
+		{
+			"wd": "Q313395",
+			"name": "Authari",
+			"wiki": "Authari",
+			"office": "Q22997793",
+			"from": "584",
+			"to": "590-09-07"
+		},
+		{
+			"wd": "Q315276",
+			"name": "Agilulf",
+			"wiki": "Agilulf",
+			"office": "Q22997793",
+			"from": "591-05-03",
+			"to": "616-05-04"
+		},
+		{
+			"wd": "Q318237",
+			"name": "Ansprand",
+			"wiki": "Ansprand",
+			"office": "Q22997793",
+			"from": "712-03",
+			"to": "712-07"
+		},
+		{
+			"wd": "Q251836",
+			"name": "Liutprand, King of the Lombards",
+			"wiki": "Liutprand,_King_of_the_Lombards",
+			"office": "Q22997793",
+			"from": "712",
+			"to": "744"
+		},
+		{
+			"wd": "Q3044",
+			"name": "Charlemagne",
+			"wiki": "Charlemagne",
+			"office": "Q22997793",
+			"to": "814-02-01"
+		},
+		{
+			"wd": "Q3981402",
+			"name": "Tassia",
+			"office": "Q22997793"
+		}
+	]
+}

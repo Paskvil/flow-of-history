@@ -1,0 +1,23 @@
+{
+	"wd": "Q1897800",
+	"name": "Wahidi Balhaf",
+	"wiki": "Wahidi_Balhaf",
+	"importance": 13,
+	"from": "1830",
+	"to": "1967",
+	"point": [
+		48.1833,
+		13.9667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

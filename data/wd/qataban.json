@@ -1,0 +1,19 @@
+{
+	"wd": "Q748595",
+	"name": "Qataban",
+	"wiki": "Qataban",
+	"importance": 28,
+	"from": "-800~c",
+	"to": "150",
+	"point": [
+		45.81583333,
+		15.00166667
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q369778"
+		}
+	]
+}

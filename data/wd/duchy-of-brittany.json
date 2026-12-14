@@ -1,0 +1,60 @@
+{
+	"wd": "Q71747",
+	"name": "Duchy of Brittany",
+	"wiki": "Duchy_of_Brittany",
+	"importance": 41,
+	"from": "939",
+	"to": "1547",
+	"point": [
+		-1.553888888,
+		47.217222222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q771193"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q54506275",
+			"name": "duke of Brittany",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q338985",
+			"name": "Conan IV, Duke of Brittany",
+			"wiki": "Conan_IV_of_Brittany",
+			"office": "Q54506275",
+			"from": "1156",
+			"to": "1166-08-07"
+		},
+		{
+			"wd": "Q234317",
+			"name": "Constance, duchess of Brittany",
+			"wiki": "Constance_of_Brittany",
+			"office": "Q54506275",
+			"from": "1166-08-07",
+			"to": "1201-09-12"
+		},
+		{
+			"wd": "Q314550",
+			"name": "Geoffrey II",
+			"wiki": "Geoffrey_II_of_Brittany",
+			"office": "Q54506275",
+			"from": "1181",
+			"to": "1186-08-26"
+		},
+		{
+			"wd": "Q363800",
+			"name": "Arthur I",
+			"wiki": "Arthur_I_of_Brittany",
+			"office": "Q54506275",
+			"from": "1196",
+			"to": "1203-04-10"
+		}
+	]
+}

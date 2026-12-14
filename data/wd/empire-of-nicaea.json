@@ -1,0 +1,23 @@
+{
+	"wd": "Q181254",
+	"name": "Empire of Nicaea",
+	"wiki": "Empire_of_Nicaea",
+	"importance": 69,
+	"from": "1204",
+	"to": "1261",
+	"point": [
+		29.719444444,
+		40.428888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12544"
+		}
+	]
+}

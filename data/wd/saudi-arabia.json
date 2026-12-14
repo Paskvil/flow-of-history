@@ -1,0 +1,87 @@
+{
+	"wd": "Q851",
+	"name": "Saudi Arabia",
+	"wiki": "Saudi_Arabia",
+	"importance": 351,
+	"state": true,
+	"from": "1727",
+	"point": [
+		44.116667,
+		23.716667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q56885910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1756546"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q850168",
+			"name": "King of Saudi Arabia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q151509",
+			"name": "Ibn Saud",
+			"wiki": "Ibn_Saud",
+			"office": "Q850168",
+			"from": "1932-01-15",
+			"to": "1953-11-09"
+		},
+		{
+			"wd": "Q244206",
+			"name": "Saud of Saudi Arabia",
+			"wiki": "Saud_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "1953-11-09",
+			"to": "1964-11-02"
+		},
+		{
+			"wd": "Q217167",
+			"name": "King Faisal bin Abdulaziz Al Saud",
+			"wiki": "Faisal_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "1964-11-02",
+			"to": "1975-03-25"
+		},
+		{
+			"wd": "Q208301",
+			"name": "Khalid of Saudi Arabia",
+			"wiki": "Khalid_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "1975-03-25",
+			"to": "1982-06-13"
+		},
+		{
+			"wd": "Q183187",
+			"name": "Fahd bin Abdulaziz Al Saud",
+			"wiki": "Fahd_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "1982-06-13",
+			"to": "2005-08-01"
+		},
+		{
+			"wd": "Q57298",
+			"name": "Abdullah of Saudi Arabia",
+			"wiki": "Abdullah_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "2005-08-01",
+			"to": "2015-01-23"
+		},
+		{
+			"wd": "Q367825",
+			"name": "Salman bin Abdulaziz Al Saud",
+			"wiki": "Salman_of_Saudi_Arabia",
+			"office": "Q850168",
+			"from": "2015-01-23"
+		}
+	]
+}

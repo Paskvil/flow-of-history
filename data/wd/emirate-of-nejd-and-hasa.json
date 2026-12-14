@@ -1,0 +1,19 @@
+{
+	"wd": "Q96028967",
+	"name": "Emirate of Nejd and Hasa",
+	"wiki": "Emirate_of_Nejd_and_Hasa",
+	"importance": 27,
+	"from": "1902",
+	"to": "1921",
+	"point": [
+		46.715,
+		24.638333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q34590835"
+		}
+	]
+}

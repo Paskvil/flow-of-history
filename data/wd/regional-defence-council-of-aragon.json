@@ -1,0 +1,31 @@
+{
+	"wd": "Q2994258",
+	"name": "Regional Defence Council of Aragon",
+	"wiki": "Regional_Defence_Council_of_Aragon",
+	"importance": 16,
+	"from": "1936-10-06",
+	"to": "1937-08-10",
+	"point": [
+		-0.0333333,
+		41.2333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q178038"
+		},
+		{
+			"type": "follows",
+			"wd": "Q178038"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q178038"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q178038"
+		}
+	]
+}

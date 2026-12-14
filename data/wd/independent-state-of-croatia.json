@@ -1,0 +1,48 @@
+{
+	"wd": "Q153128",
+	"name": "Independent State of Croatia",
+	"wiki": "Independent_State_of_Croatia",
+	"importance": 59,
+	"from": "1941-04-10",
+	"to": "1945-05-08",
+	"point": [
+		15.9772,
+		45.8131
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q191077"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q191077"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1048318",
+			"name": "Poglavnik",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q36965",
+			"name": "Ante Pavelić",
+			"wiki": "Ante_Pavelić",
+			"office": "Q1048318",
+			"from": "1941-04-10",
+			"to": "1945-05-08"
+		}
+	]
+}

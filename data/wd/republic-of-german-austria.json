@@ -1,0 +1,39 @@
+{
+	"wd": "Q268970",
+	"name": "Republic of German-Austria",
+	"wiki": "Republic_of_German-Austria",
+	"importance": 49,
+	"from": "1918-11-12",
+	"to": "1919-09-10",
+	"point": [
+		16.3667,
+		48.2167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q140359"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q518101"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q718374"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q533534"
+		}
+	]
+}

@@ -1,0 +1,1184 @@
+{
+	"wd": "Q12544",
+	"name": "Byzantine Empire",
+	"wiki": "Byzantine_Empire",
+	"importance": 192,
+	"from": "395-01-18",
+	"to": "1453-06-07",
+	"point": [
+		28.98,
+		41.0125
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12490507"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q12560"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q178913"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q603771"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q8575586"
+		},
+		{
+			"type": "follows",
+			"wd": "Q137185582"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1747689"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2886278"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1152508"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12560"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q178897"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q603771"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q6753657"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q178897"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2277"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q24089696"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q18577504",
+			"name": "Byzantine emperor",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q185538",
+			"name": "Constans",
+			"wiki": "Constans",
+			"office": "Q18577504",
+			"from": "337-05-23",
+			"to": "350-01"
+		},
+		{
+			"wd": "Q46418",
+			"name": "Constantius II",
+			"wiki": "Constantius_II",
+			"office": "Q18577504",
+			"from": "337-05-23",
+			"to": "361-10-06"
+		},
+		{
+			"wd": "Q34074",
+			"name": "Jovian",
+			"wiki": "Jovian_(emperor)",
+			"office": "Q18577504",
+			"from": "363-06-29",
+			"to": "364-02-18"
+		},
+		{
+			"wd": "Q172471",
+			"name": "Valens",
+			"wiki": "Valens",
+			"office": "Q18577504",
+			"from": "364-03-29",
+			"to": "378-08-10"
+		},
+		{
+			"wd": "Q46696",
+			"name": "Theodosius I",
+			"wiki": "Theodosius_I",
+			"office": "Q18577504",
+			"from": "379-01-20",
+			"to": "395-01-18"
+		},
+		{
+			"wd": "Q159369",
+			"name": "Arcadius",
+			"wiki": "Arcadius",
+			"office": "Q18577504",
+			"from": "395-01-18",
+			"to": "408-05-02"
+		},
+		{
+			"wd": "Q232981",
+			"name": "Aelia Eudoxia",
+			"wiki": "Aelia_Eudoxia",
+			"office": "Q18577504",
+			"from": "395",
+			"to": "404"
+		},
+		{
+			"wd": "Q160353",
+			"name": "Theodosius II",
+			"wiki": "Theodosius_II",
+			"office": "Q18577504",
+			"from": "408-05-02",
+			"to": "450-07-29"
+		},
+		{
+			"wd": "Q229307",
+			"name": "Aelia Eudocia",
+			"wiki": "Aelia_Eudocia",
+			"office": "Q18577504",
+			"from": "421",
+			"to": "450"
+		},
+		{
+			"wd": "Q178004",
+			"name": "Marcian",
+			"wiki": "Marcian",
+			"office": "Q18577504",
+			"from": "450",
+			"to": "457-01"
+		},
+		{
+			"wd": "Q231919",
+			"name": "Pulcheria",
+			"wiki": "Pulcheria",
+			"office": "Q18577504",
+			"from": "450",
+			"to": "453"
+		},
+		{
+			"wd": "Q183776",
+			"name": "Leo I",
+			"wiki": "Leo_I_(emperor)",
+			"office": "Q18577504",
+			"from": "457-02-08",
+			"to": "474-01-19"
+		},
+		{
+			"wd": "Q258150",
+			"name": "Verina",
+			"wiki": "Verina",
+			"office": "Q18577504",
+			"from": "457",
+			"to": "474"
+		},
+		{
+			"wd": "Q191707",
+			"name": "Leo II",
+			"wiki": "Leo_II_(emperor)",
+			"office": "Q18577504",
+			"from": "474-01-19",
+			"to": "474-11-18"
+		},
+		{
+			"wd": "Q183452",
+			"name": "Zeno",
+			"wiki": "Zeno_(emperor)",
+			"office": "Q18577504",
+			"from": "474-02-10",
+			"to": "475-01-10"
+		},
+		{
+			"wd": "Q291756",
+			"name": "Ariadne",
+			"wiki": "Ariadne_(empress)",
+			"office": "Q18577504",
+			"from": "474",
+			"to": "475"
+		},
+		{
+			"wd": "Q193056",
+			"name": "Basiliscus",
+			"wiki": "Basiliscus",
+			"office": "Q18577504",
+			"from": "475-01-10",
+			"to": "476-08"
+		},
+		{
+			"wd": "Q2316077",
+			"name": "Zenonis",
+			"wiki": "Zenonis",
+			"office": "Q18577504",
+			"from": "475",
+			"to": "476"
+		},
+		{
+			"wd": "Q291756",
+			"name": "Ariadne",
+			"wiki": "Ariadne_(empress)",
+			"office": "Q18577504",
+			"from": "476",
+			"to": "515"
+		},
+		{
+			"wd": "Q183452",
+			"name": "Zeno",
+			"wiki": "Zeno_(emperor)",
+			"office": "Q18577504",
+			"from": "476-08",
+			"to": "491-04-10"
+		},
+		{
+			"wd": "Q173470",
+			"name": "Anastasius I",
+			"wiki": "Anastasius_I_Dicorus",
+			"office": "Q18577504",
+			"from": "491-04-12",
+			"to": "518-07-11"
+		},
+		{
+			"wd": "Q183445",
+			"name": "Justin I",
+			"wiki": "Justin_I",
+			"office": "Q18577504",
+			"from": "518",
+			"to": "527-08-03"
+		},
+		{
+			"wd": "Q41866",
+			"name": "Justinian I",
+			"wiki": "Justinian_I",
+			"office": "Q18577504",
+			"from": "527-04-03",
+			"to": "565-11-16"
+		},
+		{
+			"wd": "Q204843",
+			"name": "Theodora",
+			"wiki": "Theodora_(wife_of_Justinian_I)",
+			"office": "Q18577504",
+			"from": "527-08-11",
+			"to": "548-06-30"
+		},
+		{
+			"wd": "Q271671",
+			"name": "Sophia",
+			"wiki": "Sophia_(empress)",
+			"office": "Q18577504",
+			"from": "565",
+			"to": "578"
+		},
+		{
+			"wd": "Q183813",
+			"name": "Justin II",
+			"wiki": "Justin_II",
+			"office": "Q18577504",
+			"from": "565-11-17",
+			"to": "574"
+		},
+		{
+			"wd": "Q31491",
+			"name": "Tiberius II Constantine",
+			"wiki": "Tiberius_II_Constantine",
+			"office": "Q18577504",
+			"from": "574",
+			"to": "582"
+		},
+		{
+			"wd": "Q125493963",
+			"name": "Ino Anastasia",
+			"wiki": "Ino_Anastasia",
+			"office": "Q18577504",
+			"from": "578",
+			"to": "582"
+		},
+		{
+			"wd": "Q3695445",
+			"name": "Constantina",
+			"wiki": "Constantina_(empress)",
+			"office": "Q18577504",
+			"from": "582",
+			"to": "602"
+		},
+		{
+			"wd": "Q181764",
+			"name": "Maurice",
+			"wiki": "Maurice_(emperor)",
+			"office": "Q18577504",
+			"from": "582-08-16",
+			"to": "602-11-30"
+		},
+		{
+			"wd": "Q31556",
+			"name": "Phocas",
+			"wiki": "Phocas",
+			"office": "Q18577504",
+			"from": "602",
+			"to": "610"
+		},
+		{
+			"wd": "Q41852",
+			"name": "Heraclius",
+			"wiki": "Heraclius",
+			"office": "Q18577504",
+			"from": "610-10-08",
+			"to": "641-02-14"
+		},
+		{
+			"wd": "Q41615",
+			"name": "Heraclius Constantine",
+			"wiki": "Heraclius_Constantine",
+			"office": "Q18577504",
+			"from": "641-02",
+			"to": "641-05"
+		},
+		{
+			"wd": "Q31513",
+			"name": "Heraklonas",
+			"wiki": "Heraclonas",
+			"office": "Q18577504",
+			"from": "641-02",
+			"to": "641-09"
+		},
+		{
+			"wd": "Q273871",
+			"name": "Gregoria",
+			"wiki": "Gregoria",
+			"office": "Q18577504",
+			"from": "641",
+			"to": "642"
+		},
+		{
+			"wd": "Q41613",
+			"name": "Constans II",
+			"wiki": "Constans_II",
+			"office": "Q18577504",
+			"from": "641-09",
+			"to": "668-09-18"
+		},
+		{
+			"wd": "Q41605",
+			"name": "Constantine IV",
+			"wiki": "Constantine_IV",
+			"office": "Q18577504",
+			"from": "654",
+			"to": "685-09-17"
+		},
+		{
+			"wd": "Q12729945",
+			"name": "Heraclius",
+			"wiki": "Heraclius_(son_of_Constans_II)",
+			"office": "Q18577504",
+			"from": "659",
+			"to": "681"
+		},
+		{
+			"wd": "Q4751845",
+			"name": "Anastasia",
+			"wiki": "Anastasia_(wife_of_Constantine_IV)",
+			"office": "Q18577504",
+			"from": "668",
+			"to": "685"
+		},
+		{
+			"wd": "Q42021",
+			"name": "Justinian II",
+			"wiki": "Justinian_II",
+			"office": "Q18577504",
+			"from": "685-09-17",
+			"to": "695"
+		},
+		{
+			"wd": "Q44386",
+			"name": "Leontius",
+			"wiki": "Leontius",
+			"office": "Q18577504",
+			"from": "695",
+			"to": "698"
+		},
+		{
+			"wd": "Q41637",
+			"name": "Tiberios III",
+			"wiki": "Tiberius_III",
+			"office": "Q18577504",
+			"from": "698",
+			"to": "705"
+		},
+		{
+			"wd": "Q42021",
+			"name": "Justinian II",
+			"wiki": "Justinian_II",
+			"office": "Q18577504",
+			"from": "705",
+			"to": "711-12-15"
+		},
+		{
+			"wd": "Q44560",
+			"name": "Philippikos Bardanes",
+			"wiki": "Philippicus",
+			"office": "Q18577504",
+			"from": "711-12-19",
+			"to": "713-06-11"
+		},
+		{
+			"wd": "Q41620",
+			"name": "Anastasios II",
+			"wiki": "Anastasius_II_(emperor)",
+			"office": "Q18577504",
+			"from": "713-06",
+			"to": "715-11"
+		},
+		{
+			"wd": "Q41836",
+			"name": "Theodosios III",
+			"wiki": "Theodosius_III",
+			"office": "Q18577504",
+			"from": "715-05",
+			"to": "717-03-29"
+		},
+		{
+			"wd": "Q31755",
+			"name": "Leo III the Syrian",
+			"wiki": "Leo_III_the_Isaurian",
+			"office": "Q18577504",
+			"from": "717-03-29",
+			"to": "741-06-22"
+		},
+		{
+			"wd": "Q41635",
+			"name": "Konstantinos V",
+			"wiki": "Constantine_V",
+			"office": "Q18577504",
+			"from": "741-06-22",
+			"to": "775-09-18"
+		},
+		{
+			"wd": "Q41645",
+			"name": "Leo IV the Khazar",
+			"wiki": "Leo_IV_the_Khazar",
+			"office": "Q18577504",
+			"from": "775-09-18",
+			"to": "780-06-22"
+		},
+		{
+			"wd": "Q41661",
+			"name": "Konstantinos VI",
+			"wiki": "Constantine_VI",
+			"office": "Q18577504",
+			"from": "780-09-12",
+			"to": "797-08-05"
+		},
+		{
+			"wd": "Q206737",
+			"name": "Irene of Athens",
+			"wiki": "Irene_of_Athens",
+			"office": "Q18577504",
+			"from": "797",
+			"to": "802-11-04"
+		},
+		{
+			"wd": "Q208754",
+			"name": "Nikephoros I",
+			"wiki": "Nikephoros_I",
+			"office": "Q18577504",
+			"from": "802-11-04",
+			"to": "811-07-30"
+		},
+		{
+			"wd": "Q237587",
+			"name": "Stauracius",
+			"wiki": "Staurakios",
+			"office": "Q18577504",
+			"from": "811-07-30",
+			"to": "811-10-06"
+		},
+		{
+			"wd": "Q41652",
+			"name": "Michael I Rangabe",
+			"wiki": "Michael_I_Rangabe",
+			"office": "Q18577504",
+			"from": "811-10-06",
+			"to": "813-06-26"
+		},
+		{
+			"wd": "Q134078998",
+			"name": "Staurakios",
+			"wiki": "Staurakios_(son_of_Michael_I)",
+			"office": "Q18577504",
+			"from": "811-12-29",
+			"to": "813"
+		},
+		{
+			"wd": "Q41641",
+			"name": "Leo V the Armenian",
+			"wiki": "Leo_V_the_Armenian",
+			"office": "Q18577504",
+			"from": "813-06-26",
+			"to": "820-12-29"
+		},
+		{
+			"wd": "Q41640",
+			"name": "Michael II",
+			"wiki": "Michael_II",
+			"office": "Q18577504",
+			"from": "820-12-29",
+			"to": "829-10-06"
+		},
+		{
+			"wd": "Q60199",
+			"name": "Theophilos",
+			"wiki": "Theophilos_(emperor)",
+			"office": "Q18577504",
+			"from": "829-10-06",
+			"to": "842-01-24"
+		},
+		{
+			"wd": "Q41622",
+			"name": "Michael III",
+			"wiki": "Michael_III",
+			"office": "Q18577504",
+			"from": "842",
+			"to": "867"
+		},
+		{
+			"wd": "Q41592",
+			"name": "Basil I",
+			"wiki": "Basil_I",
+			"office": "Q18577504",
+			"from": "867",
+			"to": "886"
+		},
+		{
+			"wd": "Q41618",
+			"name": "Leo VI the Wise",
+			"wiki": "Leo_VI_the_Wise",
+			"office": "Q18577504",
+			"from": "886-09-02",
+			"to": "912-05-16"
+		},
+		{
+			"wd": "Q294425",
+			"name": "Alexander",
+			"wiki": "Alexander_(Byzantine_emperor)",
+			"office": "Q18577504",
+			"from": "912-05-16",
+			"to": "913-06-11"
+		},
+		{
+			"wd": "Q41608",
+			"name": "Konstantinos VII",
+			"wiki": "Constantine_VII",
+			"office": "Q18577504",
+			"from": "913-06-11",
+			"to": "959-11-14"
+		},
+		{
+			"wd": "Q41646",
+			"name": "Romanos I Lekapenos",
+			"wiki": "Romanos_I_Lekapenos",
+			"office": "Q18577504",
+			"from": "920",
+			"to": "944"
+		},
+		{
+			"wd": "Q2191351",
+			"name": "Christopher Lekapenos",
+			"wiki": "Christopher_Lekapenos",
+			"office": "Q18577504",
+			"from": "921",
+			"to": "931"
+		},
+		{
+			"wd": "Q41847",
+			"name": "Romanos II",
+			"wiki": "Romanos_II",
+			"office": "Q18577504",
+			"from": "959-11-14",
+			"to": "963-03-20"
+		},
+		{
+			"wd": "Q41625",
+			"name": "Nikephoros II Phokas",
+			"wiki": "Nikephoros_II_Phokas",
+			"office": "Q18577504",
+			"from": "963-08-21",
+			"to": "969-12-16"
+		},
+		{
+			"wd": "Q41603",
+			"name": "John I Tzimiskes",
+			"wiki": "John_I_Tzimiskes",
+			"office": "Q18577504",
+			"from": "969-12-16",
+			"to": "976-01-15"
+		},
+		{
+			"wd": "Q41833",
+			"name": "Basil II",
+			"wiki": "Basil_II",
+			"office": "Q18577504",
+			"from": "976-01-15",
+			"to": "1025-12-21"
+		},
+		{
+			"wd": "Q41663",
+			"name": "Konstantinos VIII",
+			"wiki": "Constantine_VIII",
+			"office": "Q18577504",
+			"from": "1025-12-21",
+			"to": "1028-11-21"
+		},
+		{
+			"wd": "Q41657",
+			"name": "Romanos III Argyros",
+			"wiki": "Romanos_III_Argyros",
+			"office": "Q18577504",
+			"from": "1028-11-21",
+			"to": "1034-04-17"
+		},
+		{
+			"wd": "Q41654",
+			"name": "Michael IV the Paphlagonian",
+			"wiki": "Michael_IV_the_Paphlagonian",
+			"office": "Q18577504",
+			"from": "1034-04-17",
+			"to": "1041-12-16"
+		},
+		{
+			"wd": "Q41838",
+			"name": "Michael V Kalaphates",
+			"wiki": "Michael_V_Kalaphates",
+			"office": "Q18577504",
+			"from": "1041-12-16",
+			"to": "1042-04-26"
+		},
+		{
+			"wd": "Q41666",
+			"name": "Theodora Porphyrogenita",
+			"wiki": "Theodora_Porphyrogenita",
+			"office": "Q18577504",
+			"from": "1042-04-25",
+			"to": "1056-09-06"
+		},
+		{
+			"wd": "Q30594",
+			"name": "Konstantinos IX Monomachos",
+			"wiki": "Constantine_IX_Monomachos",
+			"office": "Q18577504",
+			"from": "1042-06-17",
+			"to": "1055-01-17"
+		},
+		{
+			"wd": "Q41659",
+			"name": "Zoe Porphyrogenita",
+			"wiki": "Zoe_Porphyrogenita",
+			"office": "Q18577504",
+			"from": "1042",
+			"to": "1055"
+		},
+		{
+			"wd": "Q41681",
+			"name": "Michael VI Bringas",
+			"wiki": "Michael_VI_Bringas",
+			"office": "Q18577504",
+			"from": "1056-09",
+			"to": "1057-09-06"
+		},
+		{
+			"wd": "Q41643",
+			"name": "Isaac I Komnenos",
+			"wiki": "Isaac_I_Komnenos",
+			"office": "Q18577504",
+			"from": "1057-06-11",
+			"to": "1059-11-28"
+		},
+		{
+			"wd": "Q41660",
+			"name": "Konstantinos X Doukas",
+			"wiki": "Constantine_X_Doukas",
+			"office": "Q18577504",
+			"from": "1059-11-30",
+			"to": "1067-05-28"
+		},
+		{
+			"wd": "Q514180",
+			"name": "Konstantios Doukas",
+			"wiki": "Konstantios_Doukas",
+			"office": "Q18577504",
+			"from": "1060",
+			"to": "1078"
+		},
+		{
+			"wd": "Q210564",
+			"name": "Michael VII Doukas",
+			"wiki": "Michael_VII_Doukas",
+			"office": "Q18577504",
+			"from": "1067-05-28",
+			"to": "1078-03-30"
+		},
+		{
+			"wd": "Q4759496",
+			"name": "Andronikos Doukas",
+			"wiki": "Andronikos_Doukas_(co-emperor)",
+			"office": "Q18577504",
+			"from": "1068",
+			"to": "1070~d"
+		},
+		{
+			"wd": "Q41834",
+			"name": "Romanos IV Diogenes",
+			"wiki": "Romanos_IV_Diogenes",
+			"office": "Q18577504",
+			"from": "1068",
+			"to": "1071"
+		},
+		{
+			"wd": "Q41689",
+			"name": "Nikephoros III Botaneiates",
+			"wiki": "Nikephoros_III_Botaneiates",
+			"office": "Q18577504",
+			"from": "1078-04-06",
+			"to": "1081-04-10"
+		},
+		{
+			"wd": "Q41600",
+			"name": "Alexios I Komnenos",
+			"wiki": "Alexios_I_Komnenos",
+			"office": "Q18577504",
+			"from": "1081-04-10",
+			"to": "1118-08-22"
+		},
+		{
+			"wd": "Q41628",
+			"name": "John II Komnenos",
+			"wiki": "John_II_Komnenos",
+			"office": "Q18577504",
+			"from": "1118-08-22",
+			"to": "1143-04-15"
+		},
+		{
+			"wd": "Q41610",
+			"name": "Manuel I Komnenos",
+			"wiki": "Manuel_I_Komnenos",
+			"office": "Q18577504",
+			"from": "1143-04-15",
+			"to": "1180-10-01"
+		},
+		{
+			"wd": "Q41849",
+			"name": "Alexios II Komnenos",
+			"wiki": "Alexios_II_Komnenos",
+			"office": "Q18577504",
+			"from": "1180-10-01",
+			"to": "1183-10"
+		},
+		{
+			"wd": "Q41830",
+			"name": "Andronikos I Komnenos",
+			"wiki": "Andronikos_I_Komnenos",
+			"office": "Q18577504",
+			"from": "1183",
+			"to": "1185-09-18"
+		},
+		{
+			"wd": "Q37135",
+			"name": "Isaac II Angelos",
+			"wiki": "Isaac_II_Angelos",
+			"office": "Q18577504",
+			"from": "1185",
+			"to": "1195"
+		},
+		{
+			"wd": "Q37065",
+			"name": "Alexios III Angelos",
+			"wiki": "Alexios_III_Angelos",
+			"office": "Q18577504",
+			"from": "1195-03",
+			"to": "1203-07-24"
+		},
+		{
+			"wd": "Q37135",
+			"name": "Isaac II Angelos",
+			"wiki": "Isaac_II_Angelos",
+			"office": "Q18577504",
+			"from": "1203",
+			"to": "1204"
+		},
+		{
+			"wd": "Q37069",
+			"name": "Alexios IV Angelos",
+			"wiki": "Alexios_IV_Angelos",
+			"office": "Q18577504",
+			"from": "1203-07-26",
+			"to": "1204-02-03"
+		},
+		{
+			"wd": "Q37076",
+			"name": "Alexios V Doukas",
+			"wiki": "Alexios_V_Doukas",
+			"office": "Q18577504",
+			"from": "1204-02-12",
+			"to": "1204-04-20"
+		},
+		{
+			"wd": "Q37092",
+			"name": "Konstantinos Laskaris",
+			"wiki": "Constantine_Laskaris",
+			"office": "Q18577504",
+			"from": "1204",
+			"to": "1205"
+		},
+		{
+			"wd": "Q22343002",
+			"name": "Nicholas Laskaris",
+			"wiki": "Nicholas_Laskaris",
+			"office": "Q18577504",
+			"from": "1208",
+			"to": "1210"
+		},
+		{
+			"wd": "Q37088",
+			"name": "John IV Laskaris",
+			"wiki": "John_IV_Doukas_Laskaris",
+			"office": "Q18577504",
+			"from": "1259-01-08",
+			"to": "1262-01-01"
+		},
+		{
+			"wd": "Q200033",
+			"name": "Michael VIII Palaiologos",
+			"wiki": "Michael_VIII_Palaiologos",
+			"office": "Q18577504",
+			"from": "1261-08-22",
+			"to": "1282-12-18"
+		},
+		{
+			"wd": "Q2774126",
+			"name": "Anna of Hungary",
+			"wiki": "Anna_of_Hungary_(Byzantine_empress)",
+			"office": "Q18577504",
+			"from": "1273",
+			"to": "1281"
+		},
+		{
+			"wd": "Q37067",
+			"name": "Andronikos II Palaiologos",
+			"wiki": "Andronikos_II_Palaiologos",
+			"office": "Q18577504",
+			"from": "1282-12-18",
+			"to": "1328-06-01"
+		},
+		{
+			"wd": "Q37063",
+			"name": "Andronikos III Palaiologos",
+			"wiki": "Andronikos_III_Palaiologos",
+			"office": "Q18577504",
+			"from": "1328-06-01",
+			"to": "1341-06-23"
+		},
+		{
+			"wd": "Q37070",
+			"name": "John V Palaiologos",
+			"wiki": "John_V_Palaiologos",
+			"office": "Q18577504",
+			"from": "1341-06-23",
+			"to": "1376-08-20"
+		},
+		{
+			"wd": "Q37084",
+			"name": "John VI Kantakouzenos",
+			"wiki": "John_VI_Kantakouzenos",
+			"office": "Q18577504",
+			"from": "1347-04-08",
+			"to": "1354-12-18"
+		},
+		{
+			"wd": "Q37078",
+			"name": "Andronikos IV Palaiologos",
+			"wiki": "Andronikos_IV_Palaiologos",
+			"office": "Q18577504",
+			"from": "1376-08-20",
+			"to": "1379-07-09"
+		},
+		{
+			"wd": "Q37070",
+			"name": "John V Palaiologos",
+			"wiki": "John_V_Palaiologos",
+			"office": "Q18577504",
+			"from": "1379-07-09",
+			"to": "1390-04-22"
+		},
+		{
+			"wd": "Q37074",
+			"name": "John VII Palaiologos",
+			"wiki": "John_VII_Palaiologos",
+			"office": "Q18577504",
+			"from": "1390-04-22",
+			"to": "1390-09"
+		},
+		{
+			"wd": "Q37070",
+			"name": "John V Palaiologos",
+			"wiki": "John_V_Palaiologos",
+			"office": "Q18577504",
+			"from": "1390-09-25",
+			"to": "1391-02-24"
+		},
+		{
+			"wd": "Q37097",
+			"name": "Manuel II Palaiologos",
+			"wiki": "Manuel_II_Palaiologos",
+			"office": "Q18577504",
+			"from": "1391-02-24",
+			"to": "1425-07-30"
+		},
+		{
+			"wd": "Q3657814",
+			"name": "Irene Gattilusio",
+			"wiki": "Irene_Gattilusio",
+			"office": "Q18577504",
+			"from": "1399",
+			"to": "1408"
+		},
+		{
+			"wd": "Q37089",
+			"name": "Andronikos V Palaiologos",
+			"wiki": "Andronikos_V_Palaiologos",
+			"office": "Q18577504",
+			"from": "1403",
+			"to": "1407"
+		},
+		{
+			"wd": "Q2028843",
+			"name": "Anna of Moscow",
+			"wiki": "Anna_of_Moscow",
+			"office": "Q18577504",
+			"from": "1416",
+			"to": "1417"
+		},
+		{
+			"wd": "Q37062",
+			"name": "John VIII Palaiologos",
+			"wiki": "John_VIII_Palaiologos",
+			"office": "Q18577504",
+			"from": "1425",
+			"to": "1448"
+		},
+		{
+			"wd": "Q37142",
+			"name": "Konstantinos XI Palaiologos",
+			"wiki": "Constantine_XI_Palaiologos",
+			"office": "Q18577504",
+			"from": "1449-01-15",
+			"to": "1453-06-07"
+		},
+		{
+			"wd": "Q1226606",
+			"name": "Alexios Komnenos",
+			"wiki": "Alexios_Komnenos_(co-emperor)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q235097",
+			"name": "Artabasdos",
+			"wiki": "Artabasdos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q116977",
+			"name": "Basil Onomagoulos",
+			"wiki": "Basil_Onomagoulos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q17322879",
+			"name": "Constantine",
+			"wiki": "Constantine_(son_of_Basil_I)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q17322880",
+			"name": "Constantine",
+			"wiki": "Constantine_(son_of_Theophilos)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q3960993",
+			"name": "Constantine",
+			"wiki": "Constantine_(son_of_Leo_V)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q17720341",
+			"name": "Constantine Diogenes",
+			"wiki": "Constantine_Diogenes_(son_of_Romanos_IV)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q16190137",
+			"name": "Cristòfor Cèsar",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q1176856",
+			"name": "David",
+			"wiki": "David_(son_of_Heraclius)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q20790667",
+			"name": "II. Manuel Paleologos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q12900494",
+			"name": "John Komnenos",
+			"wiki": "John_Komnenos_(son_of_Andronikos_I)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q727828",
+			"name": "Konstantinos Doukas",
+			"wiki": "Constantine_Doukas_(co-emperor)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q1281912",
+			"name": "Konstantinos Lekapenos",
+			"wiki": "Constantine_Lekapenos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q4256155",
+			"name": "Leo Diogenes",
+			"wiki": "Leo_Diogenes",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q772412",
+			"name": "Leontios",
+			"wiki": "Leontius_(usurper)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q1905644",
+			"name": "Martinus",
+			"wiki": "Martinus_(son_of_Heraclius)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q329708",
+			"name": "Matthew Kantakouzenos",
+			"wiki": "Matthew_Asen_Kantakouzenos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q559582",
+			"name": "Mezezius",
+			"wiki": "Mizizios",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q37098",
+			"name": "Michael IX Palaiologos",
+			"wiki": "Michael_IX_Palaiologos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q1651009",
+			"name": "Muqawqis",
+			"wiki": "Al-Muqawqis",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q381230",
+			"name": "Nicholas Kanabos",
+			"wiki": "Nicholas_Kanabos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q12736564",
+			"name": "Nikephoros",
+			"wiki": "Nikephoros_(son_of_Artabasdos)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q3341215",
+			"name": "Nikephoros Diogenes",
+			"wiki": "Nikephoros_Diogenes",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q365620",
+			"name": "Robert of Courtenay",
+			"wiki": "Robert_of_Courtenay",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q17418195",
+			"name": "Romanos Lakapenos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q1291408",
+			"name": "Stephen Lekapenos",
+			"wiki": "Stephen_Lekapenos",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q354997",
+			"name": "Theodosius",
+			"wiki": "Theodosius_(son_of_Maurice)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q7782336",
+			"name": "Theophylact",
+			"wiki": "Theophylact_(son_of_Michael_I)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q17326584",
+			"name": "Tiberios",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q366707",
+			"name": "Tiberius",
+			"wiki": "Tiberius_(son_of_Maurice)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q7800372",
+			"name": "Tiberius",
+			"wiki": "Tiberius_(son_of_Justinian_II)",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q7800376",
+			"name": "Tiberius",
+			"wiki": "Tiberius_(son_of_Constans_II)",
+			"office": "Q18577504"
+		}
+	]
+}

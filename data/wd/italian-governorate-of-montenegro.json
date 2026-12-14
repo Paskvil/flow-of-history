@@ -1,0 +1,23 @@
+{
+	"wd": "Q616992",
+	"name": "Governorate of Montenegro",
+	"wiki": "Italian_governorate_of_Montenegro",
+	"importance": 34,
+	"from": "1941",
+	"to": "1944",
+	"point": [
+		18.923055555,
+		42.389444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16838852"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q191077"
+		}
+	]
+}

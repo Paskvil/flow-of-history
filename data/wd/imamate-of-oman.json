@@ -1,0 +1,19 @@
+{
+	"wd": "Q2342282",
+	"name": "Oman proper",
+	"wiki": "Imamate_of_Oman",
+	"importance": 21,
+	"from": "751",
+	"to": "1970-07-23",
+	"point": [
+		57.533333333,
+		22.933333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q842"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q170390",
+	"name": "County of Oldenburg",
+	"wiki": "County_of_Oldenburg",
+	"importance": 15,
+	"from": "1091",
+	"to": "1774",
+	"point": [
+		8.21594444,
+		53.138
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q697084"
+		},
+		{
+			"type": "follows",
+			"wd": "Q164092"
+		}
+	]
+}

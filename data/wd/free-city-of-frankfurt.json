@@ -1,0 +1,23 @@
+{
+	"wd": "Q704300",
+	"name": "Free City of Frankfurt",
+	"wiki": "Free_City_of_Frankfurt",
+	"importance": 28,
+	"from": "1372",
+	"to": "1866-10-08",
+	"point": [
+		8.68222222,
+		50.11027778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q314243"
+		}
+	]
+}

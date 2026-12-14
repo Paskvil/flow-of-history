@@ -1,0 +1,52 @@
+{
+	"wd": "Q623573",
+	"name": "Kingdom of Croatia",
+	"wiki": "Kingdom_of_Croatia_(Habsburg)",
+	"importance": 32,
+	"from": "1527",
+	"to": "1868",
+	"point": [
+		15.977222222,
+		45.813055555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q131964"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q130407442",
+			"name": "King of Dalmatia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q470647",
+			"name": "Demetrius Zvonimir of Croatia",
+			"wiki": "Demetrius_Zvonimir",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q741354",
+			"name": "Petar Snačić",
+			"wiki": "Petar_Snačić",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q281316",
+			"name": "Peter Krešimir IV of Croatia",
+			"wiki": "Peter_Krešimir_IV",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q1060057",
+			"name": "Stephen II of Croatia",
+			"wiki": "Stephen_II_of_Croatia",
+			"office": "Q130407442"
+		}
+	]
+}

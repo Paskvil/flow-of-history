@@ -1,0 +1,20 @@
+{
+	"wd": "Q1917014",
+	"name": "County of Sicily",
+	"wiki": "County_of_Sicily",
+	"importance": 32,
+	"from": "1071",
+	"to": "1130",
+	"point": [
+		13.35,
+		38.116666666
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q50822153",
+			"name": "count of Sicily",
+			"via": "P1001"
+		}
+	]
+}

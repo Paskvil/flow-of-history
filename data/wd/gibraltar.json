@@ -1,0 +1,66 @@
+{
+	"wd": "Q1410",
+	"name": "Gibraltar",
+	"wiki": "Gibraltar",
+	"importance": 221,
+	"from": "1704",
+	"point": [
+		-5.35,
+		36.14
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1796239"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q9134365",
+			"name": "Monarch of the United Kingdom",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q269412",
+			"name": "George V",
+			"wiki": "George_V",
+			"office": "Q9134365",
+			"from": "1927-04-12",
+			"to": "1936-01-20"
+		},
+		{
+			"wd": "Q590227",
+			"name": "Edward VIII",
+			"wiki": "Edward_VIII",
+			"office": "Q9134365",
+			"from": "1936-01-20",
+			"to": "1936-12-11"
+		},
+		{
+			"wd": "Q280856",
+			"name": "George VI",
+			"wiki": "George_VI",
+			"office": "Q9134365",
+			"from": "1936-12-11",
+			"to": "1952-02-06"
+		},
+		{
+			"wd": "Q9682",
+			"name": "Elizabeth II",
+			"wiki": "Elizabeth_II",
+			"office": "Q9134365",
+			"from": "1952-02-06",
+			"to": "2022-09-08"
+		},
+		{
+			"wd": "Q43274",
+			"name": "Charles III",
+			"wiki": "Charles_III",
+			"office": "Q9134365",
+			"from": "2022-09-08"
+		}
+	]
+}

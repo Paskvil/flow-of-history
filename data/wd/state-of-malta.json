@@ -1,0 +1,40 @@
+{
+	"wd": "Q7603765",
+	"name": "State of Malta",
+	"wiki": "State_of_Malta",
+	"importance": 22,
+	"from": "1964-09-21",
+	"to": "1974-12-13",
+	"point": [
+		14.45,
+		35.883333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q233"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6744657"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q34519859",
+			"name": "monarch of the State of Malta",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q9682",
+			"name": "Elizabeth II",
+			"wiki": "Elizabeth_II",
+			"office": "Q34519859",
+			"from": "1964",
+			"to": "1974"
+		}
+	]
+}

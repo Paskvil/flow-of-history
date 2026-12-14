@@ -1,0 +1,39 @@
+{
+	"wd": "Q622783",
+	"name": "Spanish Netherlands",
+	"wiki": "Spanish_Netherlands",
+	"importance": 52,
+	"from": "1581",
+	"to": "1714",
+	"point": [
+		4.3525,
+		50.846680555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q170072"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q700283"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1031430"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q700283"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1031430"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q330533"
+		}
+	]
+}

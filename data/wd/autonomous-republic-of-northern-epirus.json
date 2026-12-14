@@ -1,0 +1,27 @@
+{
+	"wd": "Q730163",
+	"name": "Autonomous Republic of Northern Epirus",
+	"wiki": "Autonomous_Republic_of_Northern_Epirus",
+	"importance": 28,
+	"from": "1914-02-28",
+	"to": "1914-10-27",
+	"point": [
+		20.1333,
+		40.0667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q209065"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q209065"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q582781"
+		}
+	]
+}

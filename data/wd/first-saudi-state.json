@@ -1,0 +1,27 @@
+{
+	"wd": "Q146871",
+	"name": "First Saudi State",
+	"wiki": "First_Saudi_state",
+	"importance": 35,
+	"from": "1744",
+	"to": "1818-09-09",
+	"point": [
+		46.575556,
+		24.733333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q146862"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56376885"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56885910"
+		}
+	]
+}

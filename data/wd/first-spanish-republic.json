@@ -1,0 +1,80 @@
+{
+	"wd": "Q497777",
+	"name": "First Spanish Republic",
+	"wiki": "First_Spanish_Republic",
+	"importance": 47,
+	"from": "1873-02-11",
+	"to": "1874-12-29",
+	"point": [
+		-3.5,
+		40.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q178038"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q29"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3399982"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q65163807"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58330145",
+			"name": "President of the Republic of Spain",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q553120",
+			"name": "Estanislao Figueras",
+			"wiki": "Estanislao_Figueras",
+			"office": "Q58330145",
+			"from": "1873-02-12",
+			"to": "1873-06-11"
+		},
+		{
+			"wd": "Q450271",
+			"name": "Francisco Pi y Margall",
+			"wiki": "Francesc_Pi_i_Margall",
+			"office": "Q58330145",
+			"from": "1873-06-11",
+			"to": "1873-07-18"
+		},
+		{
+			"wd": "Q742660",
+			"name": "Nicolás Salmerón",
+			"wiki": "Nicolás_Salmerón",
+			"office": "Q58330145",
+			"from": "1873-07-18",
+			"to": "1873-09-07"
+		},
+		{
+			"wd": "Q718209",
+			"name": "Emilio Castelar",
+			"wiki": "Emilio_Castelar",
+			"office": "Q58330145",
+			"from": "1873-09-07",
+			"to": "1874-01-03"
+		},
+		{
+			"wd": "Q515741",
+			"name": "Francisco Serrano, 1st Duke of la Torre",
+			"wiki": "Francisco_Serrano,_1st_Duke_of_la_Torre",
+			"office": "Q58330145",
+			"from": "1874-01-03",
+			"to": "1874-12-30"
+		}
+	]
+}

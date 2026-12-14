@@ -1,0 +1,27 @@
+{
+	"wd": "Q176495",
+	"name": "Federal State of Austria",
+	"wiki": "Federal_State_of_Austria",
+	"importance": 35,
+	"from": "1934-05-01",
+	"to": "1938-03-13",
+	"point": [
+		16.366666666,
+		48.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1206012"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1457322"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q518101"
+		}
+	]
+}

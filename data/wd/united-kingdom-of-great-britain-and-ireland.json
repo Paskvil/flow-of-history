@@ -1,0 +1,116 @@
+{
+	"wd": "Q174193",
+	"name": "United Kingdom of Great Britain and Ireland",
+	"wiki": "United_Kingdom_of_Great_Britain_and_Ireland",
+	"importance": 80,
+	"from": "1801-01-01",
+	"to": "1927-04-12",
+	"point": [
+		-0.1275,
+		51.507222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1140152"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q145"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q27"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q31747"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q408"
+		},
+		{
+			"type": "follows",
+			"wd": "Q161885"
+		},
+		{
+			"type": "follows",
+			"wd": "Q215530"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q145"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q31747"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q161885"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q215530"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111722535",
+			"name": "monarch of the United Kingdom of Great Britain and Ireland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q127318",
+			"name": "George III of Great Britain",
+			"wiki": "George_III",
+			"office": "Q111722535",
+			"from": "1801-01-01",
+			"to": "1820-01-29"
+		},
+		{
+			"wd": "Q130586",
+			"name": "George IV of the United Kingdom",
+			"wiki": "George_IV",
+			"office": "Q111722535",
+			"from": "1820-01-29",
+			"to": "1830-06-26"
+		},
+		{
+			"wd": "Q130822",
+			"name": "William IV",
+			"wiki": "William_IV",
+			"office": "Q111722535",
+			"from": "1830-06-26",
+			"to": "1837-06-20"
+		},
+		{
+			"wd": "Q9439",
+			"name": "Victoria",
+			"wiki": "Queen_Victoria",
+			"office": "Q111722535",
+			"from": "1837-06-20",
+			"to": "1901-01-22"
+		},
+		{
+			"wd": "Q20875",
+			"name": "Edward VII",
+			"wiki": "Edward_VII",
+			"office": "Q111722535",
+			"from": "1901-01-22",
+			"to": "1910-05-06"
+		},
+		{
+			"wd": "Q269412",
+			"name": "George V",
+			"wiki": "George_V",
+			"office": "Q111722535",
+			"from": "1910-05-06",
+			"to": "1927-04-12"
+		}
+	]
+}

@@ -1,0 +1,110 @@
+{
+	"wd": "Q7703611",
+	"name": "Duchy of Aquitaine",
+	"wiki": "Duchy_of_Aquitaine",
+	"importance": 38,
+	"from": "841",
+	"to": "1449",
+	"point": [
+		1.443333333,
+		43.604444444
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q21096233",
+			"name": "duke of Aquitaine",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2530994",
+			"name": "Felix of Aquitaine",
+			"wiki": "Felix_of_Aquitaine",
+			"office": "Q21096233",
+			"from": "660",
+			"to": "670"
+		},
+		{
+			"wd": "Q983527",
+			"name": "Lupus I of Aquitaine",
+			"wiki": "Lupus_I_of_Aquitaine",
+			"office": "Q21096233",
+			"from": "670",
+			"to": "688"
+		},
+		{
+			"wd": "Q269536",
+			"name": "Odo the Great",
+			"wiki": "Odo_the_Great",
+			"office": "Q21096233",
+			"from": "688",
+			"to": "735"
+		},
+		{
+			"wd": "Q965437",
+			"name": "Hunald of Aquitaine",
+			"wiki": "Hunald_I",
+			"office": "Q21096233",
+			"from": "735",
+			"to": "744"
+		},
+		{
+			"wd": "Q728283",
+			"name": "Waifer of Aquitaine",
+			"wiki": "Waiofar",
+			"office": "Q21096233",
+			"from": "745",
+			"to": "768"
+		},
+		{
+			"wd": "Q3143287",
+			"name": "Hunold II of Aquitaine",
+			"wiki": "Hunald_II",
+			"office": "Q21096233",
+			"from": "768",
+			"to": "769"
+		},
+		{
+			"wd": "Q264821",
+			"name": "Odo of Gascony",
+			"wiki": "Odo_of_Gascony",
+			"office": "Q21096233",
+			"from": "1038",
+			"to": "1039"
+		},
+		{
+			"wd": "Q178525",
+			"name": "Eleanor of Aquitaine",
+			"wiki": "Eleanor_of_Aquitaine",
+			"office": "Q21096233",
+			"from": "1137-04-16",
+			"to": "1204"
+		},
+		{
+			"wd": "Q102140",
+			"name": "Henry II of England",
+			"wiki": "Henry_II_of_England",
+			"office": "Q21096233"
+		},
+		{
+			"wd": "Q160337",
+			"name": "Henry VI of England",
+			"wiki": "Henry_VI_of_England",
+			"office": "Q21096233"
+		},
+		{
+			"wd": "Q134259",
+			"name": "Louis VII of France",
+			"wiki": "Louis_VII_of_France",
+			"office": "Q21096233"
+		},
+		{
+			"wd": "Q42305",
+			"name": "Richard I of England",
+			"wiki": "Richard_I_of_England",
+			"office": "Q21096233"
+		}
+	]
+}

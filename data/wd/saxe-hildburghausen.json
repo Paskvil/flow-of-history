@@ -1,0 +1,27 @@
+{
+	"wd": "Q281005",
+	"name": "Duchy of Saxe-Hildburghausen",
+	"wiki": "Saxe-Hildburghausen",
+	"importance": 29,
+	"from": "1680-02-24",
+	"to": "1826-11-12",
+	"point": [
+		10.725277777,
+		50.280555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q157710"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3462133"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q700229"
+		}
+	]
+}

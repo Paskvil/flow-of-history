@@ -1,0 +1,18 @@
+{
+	"wd": "Q1741",
+	"name": "Vienna",
+	"wiki": "Vienna",
+	"importance": 296,
+	"from": "-100~c",
+	"point": [
+		16.3725,
+		48.208333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q871525"
+		}
+	]
+}

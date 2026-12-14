@@ -1,0 +1,23 @@
+{
+	"wd": "Q2010024",
+	"name": "Second Czechoslovak Republic",
+	"wiki": "Second_Czechoslovak_Republic",
+	"importance": 37,
+	"from": "1938",
+	"to": "1939",
+	"point": [
+		14.421388888,
+		50.0875
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q430161"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q140359"
+		}
+	]
+}

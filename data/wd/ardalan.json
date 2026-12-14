@@ -1,0 +1,19 @@
+{
+	"wd": "Q638522",
+	"name": "Ardalan",
+	"wiki": "Ardalan",
+	"importance": 20,
+	"from": "1400~c",
+	"to": "1867",
+	"point": [
+		46.998888888,
+		35.309722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q134386"
+		}
+	]
+}

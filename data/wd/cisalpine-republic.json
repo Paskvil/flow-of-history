@@ -1,0 +1,47 @@
+{
+	"wd": "Q213353",
+	"name": "Cisalpine Republic",
+	"wiki": "Cisalpine_Republic",
+	"importance": 42,
+	"from": "1797-06-29",
+	"to": "1802-01-25",
+	"point": [
+		9.16666667,
+		45.46666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q463289"
+		},
+		{
+			"type": "follows",
+			"wd": "Q729481"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q153529"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q723118"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q165040"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3456373"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4948"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q685105"
+		}
+	]
+}

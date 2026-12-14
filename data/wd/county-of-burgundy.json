@@ -1,0 +1,20 @@
+{
+	"wd": "Q642314",
+	"name": "County of Burgundy",
+	"wiki": "County_of_Burgundy",
+	"importance": 33,
+	"from": "982",
+	"to": "1678",
+	"point": [
+		5.489722,
+		47.092222
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q61668238",
+			"name": "count of Burgundy",
+			"via": "P1906"
+		}
+	]
+}

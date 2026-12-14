@@ -1,0 +1,31 @@
+{
+	"wd": "Q207162",
+	"name": "Bourbon Restoration in France",
+	"wiki": "Bourbon_Restoration_in_France",
+	"importance": 53,
+	"from": "1815",
+	"to": "1830-08-09",
+	"point": [
+		2.352222222,
+		48.856666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q58202"
+		},
+		{
+			"type": "follows",
+			"wd": "Q71084"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58202"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q71084"
+		}
+	]
+}

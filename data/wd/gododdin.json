@@ -1,0 +1,17 @@
+{
+	"wd": "Q1345964",
+	"name": "Gododdin",
+	"wiki": "Gododdin",
+	"importance": 23,
+	"point": [
+		-2.5,
+		55
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q107299"
+		}
+	]
+}

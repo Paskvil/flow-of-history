@@ -1,0 +1,62 @@
+{
+	"wd": "Q313175",
+	"name": "Duchy of Saxe-Lauenburg",
+	"wiki": "Saxe-Lauenburg",
+	"importance": 31,
+	"from": "1296",
+	"to": "1876",
+	"point": [
+		10.558888888,
+		53.375833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "follows",
+			"wd": "Q164092"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5313049",
+			"name": "Duke of Lauenburg",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q157781",
+			"name": "Christian VIII of Denmark",
+			"wiki": "Christian_VIII",
+			"office": "Q5313049",
+			"from": "1839-12-03",
+			"to": "1848-01-20"
+		},
+		{
+			"wd": "Q94941",
+			"name": "Frederick VII of Denmark",
+			"wiki": "Frederick_VII_of_Denmark",
+			"office": "Q5313049",
+			"from": "1848-01-20",
+			"to": "1863-11-15"
+		},
+		{
+			"wd": "Q151305",
+			"name": "Christian IX of Denmark",
+			"wiki": "Christian_IX",
+			"office": "Q5313049",
+			"from": "1863-11-15",
+			"to": "1864"
+		},
+		{
+			"wd": "Q155002",
+			"name": "Frederick VI of Denmark",
+			"wiki": "Frederick_VI_of_Denmark",
+			"office": "Q5313049"
+		}
+	]
+}

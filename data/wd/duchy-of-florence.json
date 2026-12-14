@@ -1,0 +1,23 @@
+{
+	"wd": "Q2252973",
+	"name": "Duchy of Florence",
+	"wiki": "Duchy_of_Florence",
+	"importance": 40,
+	"from": "1532",
+	"to": "1569",
+	"point": [
+		11.25,
+		43.78333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q154849"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q148540"
+		}
+	]
+}

@@ -1,0 +1,105 @@
+{
+	"wd": "Q48779892",
+	"name": "Kingdom of Naples",
+	"wiki": "Kingdom_of_Naples_(Napoleonic)",
+	"importance": 21,
+	"from": "1806-05-11",
+	"to": "1815-03-30",
+	"point": [
+		14.248611111,
+		40.835833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q180393"
+		},
+		{
+			"type": "follows",
+			"wd": "Q173065"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21096118",
+			"name": "King of Naples",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q314331",
+			"name": "Charles II of Naples",
+			"wiki": "Charles_II_of_Naples",
+			"office": "Q21096118",
+			"from": "1285",
+			"to": "1309"
+		},
+		{
+			"wd": "Q311861",
+			"name": "Charles III of Naples",
+			"wiki": "Charles_III_of_Naples",
+			"office": "Q21096118",
+			"from": "1382-05-20",
+			"to": "1386-03-04"
+		},
+		{
+			"wd": "Q36234",
+			"name": "Charles III of Spain",
+			"wiki": "Charles_III_of_Spain",
+			"office": "Q21096118",
+			"from": "1734-05-10",
+			"to": "1759-10-06"
+		},
+		{
+			"wd": "Q7726",
+			"name": "Joseph Bonaparte",
+			"wiki": "Joseph_Bonaparte",
+			"office": "Q21096118",
+			"from": "1806-03-30",
+			"to": "1808-07-05"
+		},
+		{
+			"wd": "Q312304",
+			"name": "Alfonso V of Aragon",
+			"wiki": "Alfonso_V_of_Aragon",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q3337857",
+			"name": "Alonso",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q332717",
+			"name": "Ferdinand II of the Two Sicilies",
+			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q317593",
+			"name": "Ladislaus of Naples",
+			"wiki": "Ladislaus_of_Naples",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q2057918",
+			"name": "Philip of Sicily",
+			"wiki": "Philip_of_Sicily",
+			"office": "Q21096118"
+		},
+		{
+			"wd": "Q193901",
+			"name": "Roger II of Sicily",
+			"wiki": "Roger_II_of_Sicily",
+			"office": "Q21096118"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q599613",
+	"name": "County of Namur",
+	"wiki": "County_of_Namur",
+	"importance": 25,
+	"from": "981",
+	"to": "1795",
+	"point": [
+		4.866666666,
+		50.466666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	]
+}

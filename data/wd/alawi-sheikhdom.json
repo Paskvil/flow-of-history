@@ -1,0 +1,23 @@
+{
+	"wd": "Q2121839",
+	"name": "Alawi",
+	"wiki": "Alawi_Sheikhdom",
+	"importance": 12,
+	"from": "1743",
+	"to": "1967",
+	"point": [
+		44.656,
+		13.468
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

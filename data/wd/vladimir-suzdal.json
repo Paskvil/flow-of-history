@@ -1,0 +1,70 @@
+{
+	"wd": "Q83546",
+	"name": "Grand Principality of Vladimir",
+	"wiki": "Vladimir-Suzdal",
+	"importance": 63,
+	"from": "1125",
+	"to": "1389",
+	"point": [
+		40.4058,
+		56.1286
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q100708814",
+			"name": "Grand Duke of Vladimir",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q348689",
+			"name": "Vsevolod III the Big Nest",
+			"wiki": "Vsevolod_the_Big_Nest",
+			"office": "Q100708814",
+			"from": "1176",
+			"to": "1212-04-20"
+		},
+		{
+			"wd": "Q297295",
+			"name": "Yury of Moscow",
+			"wiki": "Yury_of_Moscow",
+			"office": "Q100708814",
+			"from": "1318",
+			"to": "1322"
+		},
+		{
+			"wd": "Q185316",
+			"name": "Ivan I of Moscow",
+			"wiki": "Ivan_I_of_Moscow",
+			"office": "Q100708814",
+			"from": "1328",
+			"to": "1340-04-08"
+		},
+		{
+			"wd": "Q297102",
+			"name": "Simeon of Moscow",
+			"wiki": "Simeon_of_Moscow",
+			"office": "Q100708814",
+			"from": "1340",
+			"to": "1353-05-05"
+		},
+		{
+			"wd": "Q210162",
+			"name": "Ivan II of Moscow",
+			"wiki": "Ivan_II_of_Moscow",
+			"office": "Q100708814",
+			"from": "1354-04-02",
+			"to": "1359-11-21"
+		},
+		{
+			"wd": "Q188995",
+			"name": "Dmitry Donskoy",
+			"wiki": "Dmitry_Donskoy",
+			"office": "Q100708814",
+			"from": "1363",
+			"to": "1389"
+		}
+	]
+}

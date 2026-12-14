@@ -1,0 +1,19 @@
+{
+	"wd": "Q208475",
+	"name": "Edom",
+	"wiki": "Edom",
+	"importance": 59,
+	"from": "-1300~c",
+	"to": "-532",
+	"point": [
+		35.441944444,
+		30.328611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q163329"
+		}
+	]
+}

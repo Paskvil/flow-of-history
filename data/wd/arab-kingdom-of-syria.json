@@ -1,0 +1,19 @@
+{
+	"wd": "Q146600",
+	"name": "Arab Kingdom of Syria",
+	"wiki": "Arab_Kingdom_of_Syria",
+	"importance": 45,
+	"from": "1920",
+	"to": "1920",
+	"point": [
+		36.291944444,
+		33.513055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q7075820"
+		}
+	]
+}

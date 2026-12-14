@@ -1,0 +1,13 @@
+{
+	"wd": "Q661340",
+	"name": "Duchy of Salzburg",
+	"wiki": "Duchy_of_Salzburg",
+	"importance": 25,
+	"from": "1849",
+	"to": "1918",
+	"point": [
+		13.045,
+		47.8
+	],
+	"pointFrom": "capital"
+}

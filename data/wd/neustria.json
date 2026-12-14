@@ -1,0 +1,23 @@
+{
+	"wd": "Q106577",
+	"name": "Neustria",
+	"wiki": "Neustria",
+	"importance": 59,
+	"from": "511",
+	"to": "977",
+	"point": [
+		3.3225,
+		49.381111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q70972"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1247508"
+		}
+	]
+}

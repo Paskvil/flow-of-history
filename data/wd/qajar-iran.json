@@ -1,0 +1,27 @@
+{
+	"wd": "Q63158027",
+	"name": "Qajar Iran",
+	"wiki": "Qajar_Iran",
+	"importance": 38,
+	"from": "1789",
+	"to": "1925",
+	"point": [
+		51.416666944,
+		35.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q107258515"
+		},
+		{
+			"type": "follows",
+			"wd": "Q63149558"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q107258515"
+		}
+	]
+}

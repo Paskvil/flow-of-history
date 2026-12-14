@@ -1,0 +1,18 @@
+{
+	"wd": "Q139315",
+	"name": "Dʿmt",
+	"wiki": "Dʿmt",
+	"importance": 34,
+	"to": "-399?",
+	"point": [
+		39.019102,
+		14.286121
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q139377"
+		}
+	]
+}

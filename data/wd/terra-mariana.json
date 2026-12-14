@@ -1,0 +1,31 @@
+{
+	"wd": "Q2458532",
+	"name": "Terra Mariana",
+	"wiki": "Terra_Mariana",
+	"importance": 39,
+	"from": "1207",
+	"to": "1561",
+	"point": [
+		25,
+		57
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q156020"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1352878"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q156038"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q16835712"
+		}
+	]
+}

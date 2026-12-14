@@ -1,0 +1,23 @@
+{
+	"wd": "Q2029317",
+	"name": "Samtskhe atabegate",
+	"wiki": "Samtskhe-Saatabago",
+	"importance": 18,
+	"from": "1268",
+	"to": "1628",
+	"point": [
+		42.986111111,
+		41.638888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q13052566"
+		},
+		{
+			"type": "follows",
+			"wd": "Q154667"
+		}
+	]
+}

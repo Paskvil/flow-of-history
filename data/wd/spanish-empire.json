@@ -1,0 +1,27 @@
+{
+	"wd": "Q80702",
+	"name": "Spanish Empire",
+	"wiki": "Spanish_Empire",
+	"importance": 105,
+	"from": "1402",
+	"to": "1976-02-26",
+	"point": [
+		-3.68333333,
+		40.41666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q29"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q204920"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q217196"
+		}
+	]
+}

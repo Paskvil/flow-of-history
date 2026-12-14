@@ -1,0 +1,17 @@
+{
+	"wd": "Q1481525",
+	"name": "Kydonia",
+	"wiki": "Kydonia",
+	"importance": 26,
+	"point": [
+		24.019485,
+		35.517291
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q182299"
+		}
+	]
+}

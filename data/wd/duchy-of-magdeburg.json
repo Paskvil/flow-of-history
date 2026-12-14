@@ -1,0 +1,23 @@
+{
+	"wd": "Q702012",
+	"name": "Duchy of Magdeburg",
+	"wiki": "Duchy_of_Magdeburg",
+	"importance": 21,
+	"from": "1680",
+	"to": "1807",
+	"point": [
+		12.05,
+		51.85
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q340210"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q636389"
+		}
+	]
+}

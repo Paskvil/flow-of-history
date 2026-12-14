@@ -1,0 +1,19 @@
+{
+	"wd": "Q752662",
+	"name": "Hafsid dynasty",
+	"wiki": "Hafsid_dynasty",
+	"importance": 48,
+	"from": "1229",
+	"to": "1574",
+	"point": [
+		10.18,
+		36.800833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		}
+	]
+}

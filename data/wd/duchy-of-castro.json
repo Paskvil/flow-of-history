@@ -1,0 +1,54 @@
+{
+	"wd": "Q1615411",
+	"name": "Duchy of Castro",
+	"wiki": "Duchy_of_Castro",
+	"importance": 17,
+	"from": "1537",
+	"to": "1649",
+	"point": [
+		11.648611111,
+		42.532777777
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q15876288",
+			"name": "Duke of Castro",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q364023",
+			"name": "Pier Luigi Farnese",
+			"wiki": "Pier_Luigi_Farnese",
+			"office": "Q15876288",
+			"from": "1537-03-24",
+			"to": "1545-10-03"
+		},
+		{
+			"wd": "Q442497",
+			"name": "Ottavio Farnese",
+			"wiki": "Ottavio_Farnese,_Duke_of_Parma",
+			"office": "Q15876288",
+			"from": "1545-10-03",
+			"to": "1547-09-20"
+		},
+		{
+			"wd": "Q932707",
+			"name": "Orazio Farnese, Duke of Castro",
+			"wiki": "Orazio_Farnese,_Duke_of_Castro",
+			"office": "Q15876288",
+			"from": "1547-09-20",
+			"to": "1553-07-28"
+		},
+		{
+			"wd": "Q442497",
+			"name": "Ottavio Farnese",
+			"wiki": "Ottavio_Farnese,_Duke_of_Parma",
+			"office": "Q15876288",
+			"from": "1553-07-28",
+			"to": "1586-09-18"
+		}
+	]
+}

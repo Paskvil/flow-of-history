@@ -1,0 +1,30 @@
+{
+	"wd": "Q211274",
+	"name": "Polish People's Republic",
+	"wiki": "Polish_People's_Republic",
+	"importance": 65,
+	"from": "1944-07-22",
+	"to": "1989-12-31",
+	"point": [
+		21.03333333,
+		52.21666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q36"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q207272"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100549983",
+			"name": "President of the State National Council",
+			"via": "P1001"
+		}
+	]
+}

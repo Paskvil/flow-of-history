@@ -1,0 +1,23 @@
+{
+	"wd": "Q3087763",
+	"name": "Republic of Egypt",
+	"wiki": "Republic_of_Egypt_(1953–1958)",
+	"importance": 22,
+	"from": "1953-06-18",
+	"to": "1958-02-22",
+	"point": [
+		31.216666666,
+		30.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q170468"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q124943"
+		}
+	]
+}

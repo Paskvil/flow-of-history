@@ -1,0 +1,27 @@
+{
+	"wd": "Q2504040",
+	"name": "Gagauz Republic",
+	"wiki": "Gagauz_Republic",
+	"importance": 28,
+	"from": "1989-11-12",
+	"to": "1995-01-14",
+	"point": [
+		28.657222222,
+		46.300277777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q164819"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q217"
+		},
+		{
+			"type": "follows",
+			"wd": "Q170895"
+		}
+	]
+}

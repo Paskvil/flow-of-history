@@ -1,0 +1,23 @@
+{
+	"wd": "Q1994569",
+	"name": "Taifa of Silves",
+	"wiki": "Taifa_of_Silves",
+	"importance": 12,
+	"from": "1027",
+	"to": "1063",
+	"point": [
+		-8.433333333,
+		37.183333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q276951"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171740"
+		}
+	]
+}

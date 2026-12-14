@@ -1,0 +1,27 @@
+{
+	"wd": "Q769782",
+	"name": "Kingdom of Powys",
+	"wiki": "Kingdom_of_Powys",
+	"importance": 34,
+	"from": "500~c",
+	"to": "1160",
+	"point": [
+		-4.01666667,
+		53.23333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2564694"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2670639"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q185103"
+		}
+	]
+}

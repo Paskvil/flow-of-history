@@ -1,0 +1,136 @@
+{
+	"wd": "Q46370",
+	"name": "West Francia",
+	"wiki": "West_Francia",
+	"importance": 62,
+	"from": "843",
+	"to": "987",
+	"point": [
+		2.352222222,
+		48.856666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q70972"
+		},
+		{
+			"type": "follows",
+			"wd": "Q146246"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q70972"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q31929"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q29168087",
+			"name": "King of West Francia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q71231",
+			"name": "Charles the Bald",
+			"wiki": "Charles_the_Bald",
+			"office": "Q29168087",
+			"from": "843-08-15",
+			"to": "877-10-10"
+		},
+		{
+			"wd": "Q182840",
+			"name": "Louis the Stammerer",
+			"wiki": "Louis_the_Stammerer",
+			"office": "Q29168087",
+			"from": "877-10-10",
+			"to": "879-04-15"
+		},
+		{
+			"wd": "Q192846",
+			"name": "Carloman II of France",
+			"wiki": "Carloman_II",
+			"office": "Q29168087",
+			"from": "879-04-15",
+			"to": "884-12-10"
+		},
+		{
+			"wd": "Q193112",
+			"name": "Louis III of France",
+			"wiki": "Louis_III_of_France",
+			"office": "Q29168087",
+			"from": "879-04-15",
+			"to": "882-08-09"
+		},
+		{
+			"wd": "Q150712",
+			"name": "Charles the Fat",
+			"wiki": "Charles_the_Fat",
+			"office": "Q29168087",
+			"from": "885-06",
+			"to": "887-11"
+		},
+		{
+			"wd": "Q208086",
+			"name": "Odo of France",
+			"wiki": "Odo_of_France",
+			"office": "Q29168087",
+			"from": "888-03-04",
+			"to": "898-01-07"
+		},
+		{
+			"wd": "Q187519",
+			"name": "Charles the Simple",
+			"wiki": "Charles_the_Simple",
+			"office": "Q29168087",
+			"from": "898-01-07",
+			"to": "922-07-05"
+		},
+		{
+			"wd": "Q208082",
+			"name": "Robert I of France",
+			"wiki": "Robert_I_of_France",
+			"office": "Q29168087",
+			"from": "922-07-04",
+			"to": "923-06-20"
+		},
+		{
+			"wd": "Q273273",
+			"name": "Rudolph of France",
+			"wiki": "Rudolph_of_France",
+			"office": "Q29168087",
+			"from": "923-06-20",
+			"to": "936-01-20"
+		},
+		{
+			"wd": "Q193658",
+			"name": "Louis IV of France",
+			"wiki": "Louis_IV_of_France",
+			"office": "Q29168087",
+			"from": "936-06-24",
+			"to": "954-09-15"
+		},
+		{
+			"wd": "Q242832",
+			"name": "Lothair of France",
+			"wiki": "Lothair_of_France",
+			"office": "Q29168087",
+			"from": "954-09-15",
+			"to": "986-03-07"
+		},
+		{
+			"wd": "Q205289",
+			"name": "Louis V of France",
+			"wiki": "Louis_V_of_France",
+			"office": "Q29168087",
+			"from": "986-03-07",
+			"to": "987-05-26"
+		}
+	]
+}

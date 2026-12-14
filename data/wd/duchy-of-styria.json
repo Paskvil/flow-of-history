@@ -1,0 +1,34 @@
+{
+	"wd": "Q580447",
+	"name": "Duchy of Styria",
+	"wiki": "Duchy_of_Styria",
+	"importance": 37,
+	"from": "1180",
+	"to": "1918",
+	"point": [
+		15.433333333,
+		47.066666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q694829"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q65498159",
+			"name": "Duke of Styria",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q701617",
+			"name": "Ottokar IV, Duke of Styria",
+			"wiki": "Ottokar_IV_of_Styria",
+			"office": "Q65498159"
+		}
+	]
+}

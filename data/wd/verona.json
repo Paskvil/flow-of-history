@@ -1,0 +1,18 @@
+{
+	"wd": "Q2028",
+	"name": "Verona",
+	"wiki": "Verona",
+	"importance": 142,
+	"from": "-549?",
+	"point": [
+		10.992777777,
+		45.438611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q112062731"
+		}
+	]
+}

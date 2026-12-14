@@ -1,0 +1,27 @@
+{
+	"wd": "Q2301372",
+	"name": "Kingdom of Toledo",
+	"wiki": "Kingdom_of_Toledo_(Crown_of_Castile)",
+	"importance": 17,
+	"from": "1085-05-31",
+	"to": "1833-11-30",
+	"point": [
+		-4.02263,
+		39.8581
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1947581"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1947581"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13534654"
+		}
+	]
+}

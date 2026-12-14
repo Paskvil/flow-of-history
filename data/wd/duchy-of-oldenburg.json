@@ -1,0 +1,23 @@
+{
+	"wd": "Q697084",
+	"name": "Duchy of Oldenburg",
+	"wiki": "Duchy_of_Oldenburg",
+	"importance": 24,
+	"from": "1774",
+	"to": "1918",
+	"point": [
+		8.213888888,
+		53.143888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q170390"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q693669"
+		}
+	]
+}

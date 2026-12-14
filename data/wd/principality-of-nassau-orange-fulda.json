@@ -1,0 +1,19 @@
+{
+	"wd": "Q3403552",
+	"name": "Principality of Nassau-Orange-Fulda",
+	"wiki": "Principality_of_Nassau-Orange-Fulda",
+	"importance": 10,
+	"from": "1803",
+	"to": "1806-10-15",
+	"point": [
+		9.67175,
+		50.554
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		}
+	]
+}

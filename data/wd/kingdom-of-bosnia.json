@@ -1,0 +1,31 @@
+{
+	"wd": "Q2980623",
+	"name": "Kingdom of Bosnia",
+	"wiki": "Kingdom_of_Bosnia",
+	"importance": 47,
+	"from": "1377-11-03",
+	"to": "1463-05",
+	"point": [
+		18.237777777,
+		44.136944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q3627069"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12628176"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q960681"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3627069"
+		}
+	]
+}

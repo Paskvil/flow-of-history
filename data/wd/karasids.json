@@ -1,0 +1,28 @@
+{
+	"wd": "Q941887",
+	"name": "Beylik of Karasi",
+	"wiki": "Karasids",
+	"importance": 16,
+	"from": "1297?",
+	"to": "1361",
+	"point": [
+		27.884166666,
+		39.651111111
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q52147334",
+			"name": "Bey of Karasi",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q714771",
+			"name": "Danishmend Gazi",
+			"wiki": "Danishmend_Gazi",
+			"office": "Q52147334"
+		}
+	]
+}

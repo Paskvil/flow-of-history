@@ -1,0 +1,115 @@
+{
+	"wd": "Q801",
+	"name": "Israel",
+	"wiki": "Israel",
+	"importance": 380,
+	"state": true,
+	"from": "1948-05-14",
+	"point": [
+		35,
+		31
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q193714"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q327948",
+			"name": "President of Israel",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q172183",
+			"name": "Chaim Weizmann",
+			"wiki": "Chaim_Weizmann",
+			"office": "Q327948",
+			"from": "1949-02-17",
+			"to": "1952-11-09"
+		},
+		{
+			"wd": "Q128894",
+			"name": "Yitzhak Ben-Zvi",
+			"wiki": "Yitzhak_Ben-Zvi",
+			"office": "Q327948",
+			"from": "1952-12-16",
+			"to": "1963-04-23"
+		},
+		{
+			"wd": "Q299100",
+			"name": "Zalman Shazar",
+			"wiki": "Zalman_Shazar",
+			"office": "Q327948",
+			"from": "1963-05-21",
+			"to": "1973-05-24"
+		},
+		{
+			"wd": "Q110330",
+			"name": "Ephraim Katzir",
+			"wiki": "Ephraim_Katzir",
+			"office": "Q327948",
+			"from": "1973-05-24",
+			"to": "1978-05-24"
+		},
+		{
+			"wd": "Q311583",
+			"name": "Isaac Navon",
+			"wiki": "Yitzhak_Navon",
+			"office": "Q327948",
+			"from": "1978-05-29",
+			"to": "1983-05-05"
+		},
+		{
+			"wd": "Q295141",
+			"name": "Chaim Herzog",
+			"wiki": "Chaim_Herzog",
+			"office": "Q327948",
+			"from": "1983-05-05",
+			"to": "1993-05-13"
+		},
+		{
+			"wd": "Q128911",
+			"name": "Ezer Weizman",
+			"wiki": "Ezer_Weizman",
+			"office": "Q327948",
+			"from": "1993-05-13",
+			"to": "2000-06-13"
+		},
+		{
+			"wd": "Q181832",
+			"name": "Moshe Katsav",
+			"wiki": "Moshe_Katsav",
+			"office": "Q327948",
+			"from": "2000-08-01",
+			"to": "2007-07-01"
+		},
+		{
+			"wd": "Q57410",
+			"name": "Shimon Peres",
+			"wiki": "Shimon_Peres",
+			"office": "Q327948",
+			"from": "2007-06-13",
+			"to": "2014-07-28"
+		},
+		{
+			"wd": "Q455854",
+			"name": "Reuven Rivlin",
+			"wiki": "Reuven_Rivlin",
+			"office": "Q327948",
+			"from": "2014-07-24",
+			"to": "2021-07-07"
+		},
+		{
+			"wd": "Q983258",
+			"name": "Isaac Herzog",
+			"wiki": "Isaac_Herzog",
+			"office": "Q327948",
+			"from": "2021-06-02"
+		}
+	]
+}

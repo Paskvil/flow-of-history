@@ -1,0 +1,169 @@
+{
+	"wd": "Q858841",
+	"name": "Kingdom of Croatia",
+	"wiki": "Kingdom_of_Croatia_(925–1102)",
+	"importance": 41,
+	"from": "925?",
+	"to": "1102",
+	"point": [
+		17.302665,
+		44.255369
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1789596"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q14550041"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2576305"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q130407442",
+			"name": "King of Dalmatia",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q84020495",
+			"name": "King of Croatia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q319638",
+			"name": "Tomislav of Croatia",
+			"wiki": "Tomislav,_King_of_Croatia",
+			"office": "Q84020495",
+			"from": "925?",
+			"to": "928?"
+		},
+		{
+			"wd": "Q1058383",
+			"name": "Krešimir I of Croatia",
+			"wiki": "Krešimir_I",
+			"office": "Q84020495",
+			"from": "935",
+			"to": "945"
+		},
+		{
+			"wd": "Q589567",
+			"name": "Michael Krešimir II of Croatia",
+			"wiki": "Michael_Krešimir_II",
+			"office": "Q84020495",
+			"from": "945",
+			"to": "969"
+		},
+		{
+			"wd": "Q1177676",
+			"name": "Miroslav of Croatia",
+			"wiki": "Miroslav,_King_of_Croatia",
+			"office": "Q84020495",
+			"from": "945",
+			"to": "949"
+		},
+		{
+			"wd": "Q370256",
+			"name": "Stephen Držislav of Croatia",
+			"wiki": "Stephen_Držislav",
+			"office": "Q84020495",
+			"from": "969",
+			"to": "997"
+		},
+		{
+			"wd": "Q1063734",
+			"name": "Svetoslav of Croatia",
+			"wiki": "Svetoslav_Suronja",
+			"office": "Q84020495",
+			"from": "997",
+			"to": "1000"
+		},
+		{
+			"wd": "Q2470425",
+			"name": "Gojslav of Croatia",
+			"wiki": "Gojslav",
+			"office": "Q84020495",
+			"from": "1000",
+			"to": "1020"
+		},
+		{
+			"wd": "Q1060473",
+			"name": "Krešimir III of Croatia",
+			"wiki": "Krešimir_III",
+			"office": "Q84020495",
+			"from": "1000",
+			"to": "1030"
+		},
+		{
+			"wd": "Q470647",
+			"name": "Demetrius Zvonimir of Croatia",
+			"wiki": "Demetrius_Zvonimir",
+			"office": "Q84020495",
+			"from": "1075",
+			"to": "1075"
+		},
+		{
+			"wd": "Q470647",
+			"name": "Demetrius Zvonimir of Croatia",
+			"wiki": "Demetrius_Zvonimir",
+			"office": "Q84020495",
+			"from": "1076",
+			"to": "1089"
+		},
+		{
+			"wd": "Q1060057",
+			"name": "Stephen II of Croatia",
+			"wiki": "Stephen_II_of_Croatia",
+			"office": "Q84020495",
+			"from": "1089",
+			"to": "1090"
+		},
+		{
+			"wd": "Q83066",
+			"name": "Coloman",
+			"wiki": "Coloman,_King_of_Hungary",
+			"office": "Q84020495",
+			"from": "1102",
+			"to": "1116-02-10"
+		},
+		{
+			"wd": "Q157092",
+			"name": "Louis II of Hungary",
+			"wiki": "Louis_II_of_Hungary",
+			"office": "Q84020495",
+			"from": "1516-03-23",
+			"to": "1526-09-08"
+		},
+		{
+			"wd": "Q470647",
+			"name": "Demetrius Zvonimir of Croatia",
+			"wiki": "Demetrius_Zvonimir",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q741354",
+			"name": "Petar Snačić",
+			"wiki": "Petar_Snačić",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q281316",
+			"name": "Peter Krešimir IV of Croatia",
+			"wiki": "Peter_Krešimir_IV",
+			"office": "Q130407442"
+		},
+		{
+			"wd": "Q1060057",
+			"name": "Stephen II of Croatia",
+			"wiki": "Stephen_II_of_Croatia",
+			"office": "Q130407442"
+		}
+	]
+}

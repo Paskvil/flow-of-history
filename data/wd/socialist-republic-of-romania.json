@@ -1,0 +1,77 @@
+{
+	"wd": "Q842794",
+	"name": "Socialist Republic of Romania",
+	"wiki": "Socialist_Republic_of_Romania",
+	"importance": 61,
+	"from": "1965-08-21",
+	"to": "1989-12-27",
+	"point": [
+		26.097777777,
+		44.413361111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2685298"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q116730140",
+			"name": "head of state of Romania",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q124704748",
+			"name": "president of the Great National Assembly",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1947-12-30",
+			"to": "1948-04-13"
+		},
+		{
+			"wd": "Q12727187",
+			"name": "Dumitru Petrescu",
+			"wiki": "Dumitru_Petrescu",
+			"office": "Q124704748",
+			"from": "1949-07-05",
+			"to": "1949-12-28"
+		},
+		{
+			"wd": "Q12727187",
+			"name": "Dumitru Petrescu",
+			"wiki": "Dumitru_Petrescu",
+			"office": "Q124704748",
+			"from": "1950-01-26",
+			"to": "1950-05-29"
+		},
+		{
+			"wd": "Q526518",
+			"name": "Mihail Sadoveanu",
+			"wiki": "Mihail_Sadoveanu",
+			"office": "Q116730140",
+			"from": "1958-01-07",
+			"to": "1958-01-11"
+		},
+		{
+			"wd": "Q12736666",
+			"name": "Nicolae Giosan",
+			"wiki": "Nicolae_Giosan",
+			"office": "Q124704748",
+			"from": "1974-07-26",
+			"to": "1989-12-12"
+		}
+	]
+}

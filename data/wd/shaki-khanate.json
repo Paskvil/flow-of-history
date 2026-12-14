@@ -1,0 +1,23 @@
+{
+	"wd": "Q1703449",
+	"name": "Shaki Khanate",
+	"wiki": "Shaki_Khanate",
+	"importance": 19,
+	"from": "1743",
+	"to": "1819",
+	"point": [
+		47.170555555,
+		41.191944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q23501399"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q23501404"
+		}
+	]
+}

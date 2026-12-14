@@ -1,0 +1,3263 @@
+{
+	"wd": "Q11768",
+	"name": "Ancient Egypt",
+	"wiki": "Ancient_Egypt",
+	"importance": 193,
+	"from": "-4000~m",
+	"to": "-29",
+	"point": [
+		31.3,
+		29.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q208520"
+		},
+		{
+			"type": "follows",
+			"wd": "Q714601"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q37110",
+			"name": "pharaoh",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q57497453",
+			"name": "Wash",
+			"wiki": "Wash_(pharaoh)",
+			"office": "Q37110",
+			"from": "-4000~m",
+			"to": "-4000~m"
+		},
+		{
+			"wd": "Q314809",
+			"name": "Iry-Hor",
+			"wiki": "Iry-Hor",
+			"office": "Q37110",
+			"from": "-3200~c",
+			"to": "-3200~c"
+		},
+		{
+			"wd": "Q189574",
+			"name": "Menes",
+			"wiki": "Menes",
+			"office": "Q37110",
+			"from": "-3199",
+			"to": "-3124"
+		},
+		{
+			"wd": "Q230548",
+			"name": "Merneith",
+			"wiki": "Merneith",
+			"office": "Q37110",
+			"from": "-2960~d",
+			"to": "-2960~d"
+		},
+		{
+			"wd": "Q111079",
+			"name": "Anedjib",
+			"wiki": "Anedjib",
+			"office": "Q37110",
+			"from": "-2929?",
+			"to": "-2919?"
+		},
+		{
+			"wd": "Q349184",
+			"name": "Neferkara I",
+			"wiki": "Neferkare_I",
+			"office": "Q37110",
+			"from": "-2749?",
+			"to": "-2747?"
+		},
+		{
+			"wd": "Q349184",
+			"name": "Neferkara I",
+			"wiki": "Neferkare_I",
+			"office": "Q37110",
+			"from": "-2749?",
+			"to": "-2747?"
+		},
+		{
+			"wd": "Q349184",
+			"name": "Neferkara I",
+			"wiki": "Neferkare_I",
+			"office": "Q37110",
+			"from": "-2723",
+			"to": "-2718"
+		},
+		{
+			"wd": "Q209397",
+			"name": "Djedefre",
+			"wiki": "Djedefre",
+			"office": "Q37110",
+			"from": "-2579?",
+			"to": "-2569?"
+		},
+		{
+			"wd": "Q199861",
+			"name": "Khafra",
+			"wiki": "Khafre",
+			"office": "Q37110",
+			"from": "-2569?",
+			"to": "-2529?"
+		},
+		{
+			"wd": "Q268614",
+			"name": "Userkaf",
+			"wiki": "Userkaf",
+			"office": "Q37110",
+			"from": "-2499?",
+			"to": "-2489?"
+		},
+		{
+			"wd": "Q243692",
+			"name": "Sahure",
+			"wiki": "Sahure",
+			"office": "Q37110",
+			"from": "-2489?",
+			"to": "-2474?"
+		},
+		{
+			"wd": "Q268576",
+			"name": "Neferirkare Kakai",
+			"wiki": "Neferirkare_Kakai",
+			"office": "Q37110",
+			"from": "-2474?",
+			"to": "-2464?"
+		},
+		{
+			"wd": "Q268601",
+			"name": "Shepseskare Isi",
+			"wiki": "Shepseskare",
+			"office": "Q37110",
+			"from": "-2464?",
+			"to": "-2459?"
+		},
+		{
+			"wd": "Q269271",
+			"name": "Neferefre",
+			"wiki": "Neferefre",
+			"office": "Q37110",
+			"from": "-2459?",
+			"to": "-2454?"
+		},
+		{
+			"wd": "Q269257",
+			"name": "Menkauhor Kaiu",
+			"wiki": "Menkauhor_Kaiu",
+			"office": "Q37110",
+			"from": "-2419?",
+			"to": "-2409?"
+		},
+		{
+			"wd": "Q269247",
+			"name": "Djedkare Isesi",
+			"wiki": "Djedkare_Isesi",
+			"office": "Q37110",
+			"from": "-2409?",
+			"to": "-2379?"
+		},
+		{
+			"wd": "Q244985",
+			"name": "Unas",
+			"wiki": "Unas",
+			"office": "Q37110",
+			"from": "-2379?",
+			"to": "-2349?"
+		},
+		{
+			"wd": "Q269285",
+			"name": "Teti",
+			"wiki": "Teti",
+			"office": "Q37110",
+			"from": "-2317?",
+			"to": "-2299?"
+		},
+		{
+			"wd": "Q269265",
+			"name": "Pepi I Meryre",
+			"wiki": "Pepi_I_Meryre",
+			"office": "Q37110",
+			"from": "-2294?",
+			"to": "-2249?"
+		},
+		{
+			"wd": "Q269209",
+			"name": "Merenre Nemtyemsaf I",
+			"wiki": "Merenre_Nemtyemsaf_I",
+			"office": "Q37110",
+			"from": "-2249?",
+			"to": "-2244?"
+		},
+		{
+			"wd": "Q6198",
+			"name": "Pepi II",
+			"wiki": "Pepi_II_Neferkare",
+			"office": "Q37110",
+			"from": "-2244",
+			"to": "-2179"
+		},
+		{
+			"wd": "Q296439",
+			"name": "Mentuhotep II",
+			"wiki": "Mentuhotep_II",
+			"office": "Q37110",
+			"from": "-2054",
+			"to": "-2003"
+		},
+		{
+			"wd": "Q310278",
+			"name": "Mentuhotep III",
+			"wiki": "Mentuhotep_III",
+			"office": "Q37110",
+			"from": "-2009",
+			"to": "-2000"
+		},
+		{
+			"wd": "Q18771",
+			"name": "Amenemhat I",
+			"wiki": "Amenemhat_I",
+			"office": "Q37110",
+			"from": "-1976-12-13",
+			"to": "-1946-01-16"
+		},
+		{
+			"wd": "Q18763",
+			"name": "Senusret I",
+			"wiki": "Senusret_I",
+			"office": "Q37110",
+			"from": "-1946",
+			"to": "-1910"
+		},
+		{
+			"wd": "Q18734",
+			"name": "Amenemhat II",
+			"wiki": "Amenemhat_II",
+			"office": "Q37110",
+			"from": "-1910",
+			"to": "-1878"
+		},
+		{
+			"wd": "Q18722",
+			"name": "Senusret II",
+			"wiki": "Senusret_II",
+			"office": "Q37110",
+			"from": "-1878",
+			"to": "-1871"
+		},
+		{
+			"wd": "Q19248",
+			"name": "Senusret III",
+			"wiki": "Senusret_III",
+			"office": "Q37110",
+			"from": "-1871",
+			"to": "-1852"
+		},
+		{
+			"wd": "Q19244",
+			"name": "Amenemhat III",
+			"wiki": "Amenemhat_III",
+			"office": "Q37110",
+			"from": "-1852",
+			"to": "-1805"
+		},
+		{
+			"wd": "Q19246",
+			"name": "Amenemhat IV",
+			"wiki": "Amenemhat_IV",
+			"office": "Q37110",
+			"from": "-1805",
+			"to": "-1797"
+		},
+		{
+			"wd": "Q228951",
+			"name": "Sobekneferu",
+			"wiki": "Sobekneferu",
+			"office": "Q37110",
+			"from": "-1797",
+			"to": "-1792-01-14"
+		},
+		{
+			"wd": "Q462378",
+			"name": "Amenemhet VI",
+			"wiki": "Amenemhat_VI",
+			"office": "Q37110",
+			"from": "-1729?",
+			"to": "-1723?"
+		},
+		{
+			"wd": "Q3782189",
+			"name": "Nebiriau II",
+			"wiki": "Nebiryraw_II",
+			"office": "Q37110",
+			"from": "-1581",
+			"to": "-1581"
+		},
+		{
+			"wd": "Q7222",
+			"name": "Ahmose I",
+			"wiki": "Ahmose_I",
+			"office": "Q37110",
+			"from": "-1544",
+			"to": "-1519"
+		},
+		{
+			"wd": "Q157962",
+			"name": "Thutmose I",
+			"wiki": "Thutmose_I",
+			"office": "Q37110",
+			"from": "-1498",
+			"to": "-1488"
+		},
+		{
+			"wd": "Q158025",
+			"name": "Thutmose II",
+			"wiki": "Thutmose_II",
+			"office": "Q37110",
+			"from": "-1488",
+			"to": "-1478"
+		},
+		{
+			"wd": "Q129234",
+			"name": "Hatshepsut",
+			"wiki": "Hatshepsut",
+			"office": "Q37110",
+			"from": "-1478",
+			"to": "-1456"
+		},
+		{
+			"wd": "Q157899",
+			"name": "Thutmose III",
+			"wiki": "Thutmose_III",
+			"office": "Q37110",
+			"from": "-1478",
+			"to": "-1424"
+		},
+		{
+			"wd": "Q158052",
+			"name": "Amenhotep II",
+			"wiki": "Amenhotep_II",
+			"office": "Q37110",
+			"from": "-1424",
+			"to": "-1398"
+		},
+		{
+			"wd": "Q157985",
+			"name": "Thutmose IV",
+			"wiki": "Thutmose_IV",
+			"office": "Q37110",
+			"from": "-1398",
+			"to": "-1388"
+		},
+		{
+			"wd": "Q42606",
+			"name": "Amenhotep III",
+			"wiki": "Amenhotep_III",
+			"office": "Q37110",
+			"from": "-1388",
+			"to": "-1348"
+		},
+		{
+			"wd": "Q81794",
+			"name": "Akhenaten",
+			"wiki": "Akhenaten",
+			"office": "Q37110",
+			"from": "-1348",
+			"to": "-1332"
+		},
+		{
+			"wd": "Q158003",
+			"name": "Smenkhkare",
+			"wiki": "Smenkhkare",
+			"office": "Q37110",
+			"from": "-1336",
+			"to": "-1335"
+		},
+		{
+			"wd": "Q157958",
+			"name": "Neferneferuaten",
+			"wiki": "Neferneferuaten",
+			"office": "Q37110",
+			"from": "-1335",
+			"to": "-1328"
+		},
+		{
+			"wd": "Q12154",
+			"name": "Tutankhamun",
+			"wiki": "Tutankhamun",
+			"office": "Q37110",
+			"from": "-1332?",
+			"to": "-1323?"
+		},
+		{
+			"wd": "Q146029",
+			"name": "Ay",
+			"wiki": "Ay_(pharaoh)",
+			"office": "Q37110",
+			"from": "-1323",
+			"to": "-1319"
+		},
+		{
+			"wd": "Q157995",
+			"name": "Horemheb",
+			"wiki": "Horemheb",
+			"office": "Q37110",
+			"from": "-1319",
+			"to": "-1290"
+		},
+		{
+			"wd": "Q1526",
+			"name": "Ramesses I",
+			"wiki": "Ramesses_I",
+			"office": "Q37110",
+			"from": "-1290",
+			"to": "-1288"
+		},
+		{
+			"wd": "Q157918",
+			"name": "Seti I",
+			"wiki": "Seti_I",
+			"office": "Q37110",
+			"from": "-1288",
+			"to": "-1278"
+		},
+		{
+			"wd": "Q1523",
+			"name": "Ramesses II",
+			"wiki": "Ramesses_II",
+			"office": "Q37110",
+			"from": "-1278-05-20",
+			"to": "-1211"
+		},
+		{
+			"wd": "Q158043",
+			"name": "Merneptah",
+			"wiki": "Merneptah",
+			"office": "Q37110",
+			"from": "-1211",
+			"to": "-1201"
+		},
+		{
+			"wd": "Q158065",
+			"name": "Amenmesse",
+			"wiki": "Amenmesse",
+			"office": "Q37110",
+			"from": "-1201",
+			"to": "-1197"
+		},
+		{
+			"wd": "Q8048",
+			"name": "Seti II",
+			"wiki": "Seti_II",
+			"office": "Q37110",
+			"from": "-1198",
+			"to": "-1192"
+		},
+		{
+			"wd": "Q158059",
+			"name": "Siptah",
+			"wiki": "Siptah",
+			"office": "Q37110",
+			"from": "-1195",
+			"to": "-1189"
+		},
+		{
+			"wd": "Q312402",
+			"name": "Setnakhte",
+			"wiki": "Setnakhte",
+			"office": "Q37110",
+			"from": "-1189",
+			"to": "-1185"
+		},
+		{
+			"wd": "Q158012",
+			"name": "Twosret",
+			"wiki": "Tausret",
+			"office": "Q37110",
+			"from": "-1189",
+			"to": "-1187"
+		},
+		{
+			"wd": "Q1528",
+			"name": "Ramesses III",
+			"wiki": "Ramesses_III",
+			"office": "Q37110",
+			"from": "-1185",
+			"to": "-1153"
+		},
+		{
+			"wd": "Q1532",
+			"name": "Ramesses IV",
+			"wiki": "Ramesses_IV",
+			"office": "Q37110",
+			"from": "-1153",
+			"to": "-1147"
+		},
+		{
+			"wd": "Q4064",
+			"name": "Ramesses V",
+			"wiki": "Ramesses_V",
+			"office": "Q37110",
+			"from": "-1147",
+			"to": "-1142"
+		},
+		{
+			"wd": "Q5167",
+			"name": "Ramesses VI",
+			"wiki": "Ramesses_VI",
+			"office": "Q37110",
+			"from": "-1142",
+			"to": "-1134"
+		},
+		{
+			"wd": "Q6215",
+			"name": "Ramesses VII",
+			"wiki": "Ramesses_VII",
+			"office": "Q37110",
+			"from": "-1134",
+			"to": "-1127"
+		},
+		{
+			"wd": "Q8045",
+			"name": "Ramesses VIII",
+			"wiki": "Ramesses_VIII",
+			"office": "Q37110",
+			"from": "-1127",
+			"to": "-1126"
+		},
+		{
+			"wd": "Q4009",
+			"name": "Ramesses IX",
+			"wiki": "Ramesses_IX",
+			"office": "Q37110",
+			"from": "-1126",
+			"to": "-1106"
+		},
+		{
+			"wd": "Q4026",
+			"name": "Ramesses X",
+			"wiki": "Ramesses_X",
+			"office": "Q37110",
+			"from": "-1106",
+			"to": "-1102"
+		},
+		{
+			"wd": "Q313121",
+			"name": "Ramesses XI",
+			"wiki": "Ramesses_XI",
+			"office": "Q37110",
+			"from": "-1102",
+			"to": "-1072"
+		},
+		{
+			"wd": "Q510515",
+			"name": "Bakenranef",
+			"wiki": "Bakenranef",
+			"office": "Q37110",
+			"from": "-717",
+			"to": "-711"
+		},
+		{
+			"wd": "Q328763",
+			"name": "Psamtik I",
+			"wiki": "Psamtik_I",
+			"office": "Q37110",
+			"from": "-663",
+			"to": "-609"
+		},
+		{
+			"wd": "Q125102",
+			"name": "Necho II",
+			"wiki": "Necho_II",
+			"office": "Q37110",
+			"from": "-609",
+			"to": "-594"
+		},
+		{
+			"wd": "Q373521",
+			"name": "Psamtik II",
+			"wiki": "Psamtik_II",
+			"office": "Q37110",
+			"from": "-594",
+			"to": "-588"
+		},
+		{
+			"wd": "Q349291",
+			"name": "Apries",
+			"wiki": "Apries",
+			"office": "Q37110",
+			"from": "-588",
+			"to": "-569"
+		},
+		{
+			"wd": "Q312045",
+			"name": "Amasis II",
+			"wiki": "Amasis_II",
+			"office": "Q37110",
+			"from": "-569",
+			"to": "-525"
+		},
+		{
+			"wd": "Q316278",
+			"name": "Psamtik III",
+			"wiki": "Psamtik_III",
+			"office": "Q37110",
+			"from": "-525",
+			"to": "-524"
+		},
+		{
+			"wd": "Q182483",
+			"name": "Cambyses II",
+			"wiki": "Cambyses_II",
+			"office": "Q37110",
+			"from": "-524",
+			"to": "-521"
+		},
+		{
+			"wd": "Q242267",
+			"name": "Bardiya",
+			"wiki": "Bardiya",
+			"office": "Q37110",
+			"from": "-521",
+			"to": "-521-09-23"
+		},
+		{
+			"wd": "Q44387",
+			"name": "Darius I",
+			"wiki": "Darius_the_Great",
+			"office": "Q37110",
+			"from": "-521-09-23",
+			"to": "-485-09-26"
+		},
+		{
+			"wd": "Q318000",
+			"name": "Amyrtaeus",
+			"wiki": "Amyrtaeus",
+			"office": "Q37110",
+			"from": "-403",
+			"to": "-398"
+		},
+		{
+			"wd": "Q360012",
+			"name": "Hakor",
+			"wiki": "Hakor",
+			"office": "Q37110",
+			"from": "-390",
+			"to": "-378"
+		},
+		{
+			"wd": "Q198688",
+			"name": "Teos of Egypt",
+			"wiki": "Teos_of_Egypt",
+			"office": "Q37110",
+			"from": "-360",
+			"to": "-358"
+		},
+		{
+			"wd": "Q102865",
+			"name": "Darius III",
+			"wiki": "Darius_III",
+			"office": "Q37110",
+			"from": "-335",
+			"to": "-331"
+		},
+		{
+			"wd": "Q8409",
+			"name": "Alexander the Great",
+			"wiki": "Alexander_the_Great",
+			"office": "Q37110",
+			"from": "-329",
+			"to": "-322"
+		},
+		{
+			"wd": "Q207847",
+			"name": "Alexander IV of Macedon",
+			"wiki": "Alexander_IV_of_Macedon",
+			"office": "Q37110",
+			"from": "-321",
+			"to": "-308"
+		},
+		{
+			"wd": "Q168261",
+			"name": "Ptolemy I Soter",
+			"wiki": "Ptolemy_I_Soter",
+			"office": "Q37110",
+			"from": "-304",
+			"to": "-282"
+		},
+		{
+			"wd": "Q40258",
+			"name": "Arsinoe III of Egypt",
+			"wiki": "Arsinoe_III",
+			"office": "Q37110",
+			"from": "-215",
+			"to": "-203"
+		},
+		{
+			"wd": "Q635",
+			"name": "Cleopatra",
+			"wiki": "Cleopatra",
+			"office": "Q37110",
+			"from": "-50-08-27",
+			"to": "-29-08-10"
+		},
+		{
+			"wd": "Q39589",
+			"name": "Caesarion",
+			"wiki": "Caesarion",
+			"office": "Q37110",
+			"from": "-43-08-31",
+			"to": "-29-08-10"
+		},
+		{
+			"wd": "Q3596368",
+			"name": "...ka I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3596370",
+			"name": "...ka II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20995366",
+			"name": "...ka Nebnanati",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3596378",
+			"name": "...ren Hepu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3596379",
+			"name": "...sa...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3596384",
+			"name": "...webenra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3801467",
+			"name": "'Apepi",
+			"wiki": "'Apepi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3603042",
+			"name": "Aahotepre",
+			"wiki": "Ammu_Aahotepre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3603039",
+			"name": "Aaka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q300993",
+			"name": "Aamu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11903658",
+			"name": "Aaneterire",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3577043",
+			"name": "Âaqen",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q97754087",
+			"name": "Abiya",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q22976573",
+			"name": "Adica",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q239678",
+			"name": "Ahhotep I",
+			"wiki": "Ahhotep_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q299616",
+			"name": "Ahhotep II",
+			"wiki": "Ahhotep_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q240256",
+			"name": "Ahmose",
+			"wiki": "Ahmose_(queen)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q7222",
+			"name": "Ahmose I",
+			"wiki": "Ahmose_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q113564932",
+			"name": "Aknamkanon",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q533610",
+			"name": "Alara of Nubia",
+			"wiki": "Alara_of_Kush",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18771",
+			"name": "Amenemhat I",
+			"wiki": "Amenemhat_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q15150319",
+			"name": "Amenemhat Sénébef",
+			"wiki": "Sekhemkare_Amenemhat_Senebef",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q434877",
+			"name": "Amenemnisu",
+			"wiki": "Amenemnisu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q462448",
+			"name": "Amenemope",
+			"wiki": "Amenemope_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q462464",
+			"name": "Ameny Qemau",
+			"wiki": "Ameny_Qemau",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q777284",
+			"name": "Ammeris",
+			"wiki": "Ammeris",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11905399",
+			"name": "Amu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4748912",
+			"name": "Amu",
+			"wiki": "Amu_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q487374",
+			"name": "Anat-her",
+			"wiki": "Anat-her",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q433946",
+			"name": "Ankhesenpepi II",
+			"wiki": "Ankhesenpepi_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18288753",
+			"name": "Ânkhkarê",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q489289",
+			"name": "Ankhmakis",
+			"wiki": "Ankhwennefer_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q592368",
+			"name": "Ankhtifi",
+			"wiki": "Ankhtifi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4778285",
+			"name": "Anysis",
+			"wiki": "Anysis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q617221",
+			"name": "Apachnas",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q322169",
+			"name": "Apepi",
+			"wiki": "Apepi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q561946",
+			"name": "Aperanat",
+			"wiki": "Aperanat",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q324480",
+			"name": "Apophis II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q260783",
+			"name": "Arses",
+			"wiki": "Arses_of_Persia",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q231668",
+			"name": "Arsinoe I",
+			"wiki": "Arsinoe_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40234",
+			"name": "Arsinoe II",
+			"wiki": "Arsinoe_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q188472",
+			"name": "Artaxerxes II",
+			"wiki": "Artaxerxes_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q192867",
+			"name": "Artaxerxes III",
+			"wiki": "Artaxerxes_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2215326",
+			"name": "Autibra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q449953",
+			"name": "Ba",
+			"wiki": "Ba_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q813519",
+			"name": "Bebiankh",
+			"wiki": "Bebiankh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3596364",
+			"name": "Bebnum",
+			"wiki": "Bebnum",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39962",
+			"name": "Berenice I of Egypt",
+			"wiki": "Berenice_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40010",
+			"name": "Berenice II",
+			"wiki": "Berenice_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220318",
+			"name": "Bikheris",
+			"wiki": "Bikheris",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q794867",
+			"name": "Bull",
+			"wiki": "Taurus_(ruler)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q791534",
+			"name": "Chancellor Bay",
+			"wiki": "Bay_(chancellor)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q434863",
+			"name": "Chatitre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q5131728",
+			"name": "Cleopatra",
+			"wiki": "Cleopatra_(Rome_character)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40003",
+			"name": "Cleopatra III of Egypt",
+			"wiki": "Cleopatra_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40242",
+			"name": "Cleopatra V of Egypt",
+			"wiki": "Cleopatra_V",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q202236",
+			"name": "Darius II",
+			"wiki": "Darius_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q349336",
+			"name": "Dedumose I",
+			"wiki": "Dedumose_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q344921",
+			"name": "Dedumose II",
+			"wiki": "Dedumose_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151822",
+			"name": "Den",
+			"wiki": "Den_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3032725",
+			"name": "Djadjay",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11917505",
+			"name": "Djakareb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3712256",
+			"name": "Djed...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3712258",
+			"name": "Djed...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3322875",
+			"name": "Djedankhre Montemsaf",
+			"wiki": "Djedankhre_Montemsaf",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q713785",
+			"name": "Djedkare Shemai",
+			"wiki": "Djedkare_Shemai",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q16829874",
+			"name": "Djedkheperew",
+			"wiki": "Djedkheperew",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2470430",
+			"name": "Djedkherura",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2116134",
+			"name": "Djedptahiefânkh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889883",
+			"name": "Djehuti",
+			"wiki": "Sekhemre_Sementawy_Djehuty",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q602454",
+			"name": "Djehutyemhat",
+			"wiki": "Djehutyemhat",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q152375",
+			"name": "Djer",
+			"wiki": "Djer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151828",
+			"name": "Djet",
+			"wiki": "Djet",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q174367",
+			"name": "Djoser",
+			"wiki": "Djoser",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3140885",
+			"name": "Double Falcon",
+			"wiki": "Double_Falcon",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q233771",
+			"name": "Eurydice of Egypt",
+			"wiki": "Eurydice_of_Egypt",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q136485746",
+			"name": "Falcon II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1417153",
+			"name": "Finger Snail",
+			"wiki": "Finger_Snail",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886030",
+			"name": "Gemenefkhonsbak",
+			"wiki": "Gemenefkhonsbak",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q537588",
+			"name": "H...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q136485749",
+			"name": "H.2",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3782314",
+			"name": "Hab",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q13144439",
+			"name": "Haba",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879138",
+			"name": "Harsiese A",
+			"wiki": "Harsiese_A",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q577451",
+			"name": "Hat Hor",
+			"wiki": "Hat-Hor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888664",
+			"name": "Hedj-Hor",
+			"wiki": "Hedju-Hor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1169377",
+			"name": "Hemptah I.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3785037",
+			"name": "Hepu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q608281",
+			"name": "Heribra",
+			"wiki": "Heribre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q558433",
+			"name": "Herihor",
+			"wiki": "Herihor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q9003334",
+			"name": "Hetepibra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q375353",
+			"name": "Hor",
+			"wiki": "Hor_Awibre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q14318621",
+			"name": "Hor II.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q797256",
+			"name": "Hor III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q106771",
+			"name": "Hor-Aha",
+			"wiki": "Hor-Aha",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q136485360",
+			"name": "Hor-Lion",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3786736",
+			"name": "Hor...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q517453",
+			"name": "Horus Bird",
+			"wiki": "Horus_Bird_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q427309",
+			"name": "Horus Crocodile",
+			"wiki": "Crocodile_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1509286",
+			"name": "Horus Sa",
+			"wiki": "Horus_Sa",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q5912304",
+			"name": "Hotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879264",
+			"name": "Hotepibre",
+			"wiki": "Hotepibre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151817",
+			"name": "Hotepsekhemwy",
+			"wiki": "Hotepsekhemwy",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268580",
+			"name": "Hsekiu",
+			"wiki": "Hsekiu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q878952",
+			"name": "Hugronaphor",
+			"wiki": "Horwennefer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220240",
+			"name": "Huni",
+			"wiki": "Huni",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3788354",
+			"name": "I...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3788356",
+			"name": "I...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888685",
+			"name": "Ibi II.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1658019",
+			"name": "Ijibchentre",
+			"wiki": "Iyibkhentre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q885988",
+			"name": "Imhotep",
+			"wiki": "Imhotep_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q641099",
+			"name": "Imyremeshaw",
+			"wiki": "Imyremeshaw",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q668956",
+			"name": "Inaros II",
+			"wiki": "Inaros_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3798414",
+			"name": "Ineb...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1662172",
+			"name": "Inek",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1097036",
+			"name": "Ineni",
+			"wiki": "Ineni",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q325744",
+			"name": "Ini",
+			"wiki": "Ini_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q310881",
+			"name": "Intef I",
+			"wiki": "Intef_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q313869",
+			"name": "Intef II",
+			"wiki": "Intef_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q316274",
+			"name": "Intef III",
+			"wiki": "Intef_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1673306",
+			"name": "Iryke-Piye-qo",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886064",
+			"name": "Isu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886060",
+			"name": "Iti",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888273",
+			"name": "Iufni",
+			"wiki": "Iufni",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q596489",
+			"name": "Iuput I",
+			"wiki": "Iuput_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q533344",
+			"name": "Iuput II",
+			"wiki": "Iuput_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889653",
+			"name": "Iytjenu",
+			"wiki": "Iytjenu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q312730",
+			"name": "Ka",
+			"wiki": "Ka_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3812538",
+			"name": "Kakemutra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q19327",
+			"name": "Kamose",
+			"wiki": "Kamose",
+			"office": "Q37110",
+			"to": "-1544"
+		},
+		{
+			"wd": "Q3511650",
+			"name": "Kaneferre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q546639",
+			"name": "Kashta",
+			"wiki": "Kashta",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3814891",
+			"name": "Kha...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220320",
+			"name": "Khaba",
+			"wiki": "Khaba",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q881240",
+			"name": "Khababash",
+			"wiki": "Khabash",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879157",
+			"name": "Khamudi",
+			"wiki": "Khamudi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18204389",
+			"name": "Khamure",
+			"wiki": "Khamure",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1034292",
+			"name": "Khasekhem",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q294266",
+			"name": "Khasekhemwy",
+			"wiki": "Khasekhemwy",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3814971",
+			"name": "Khauserra Aanu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q266668",
+			"name": "Khayu",
+			"wiki": "Khayu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q380503",
+			"name": "Khendjer",
+			"wiki": "Khendjer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268610",
+			"name": "Khentkaus I",
+			"wiki": "Khentkaus_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3814988",
+			"name": "Kheretheb Shepesu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2247544",
+			"name": "Kheti V",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q673027",
+			"name": "Khéty IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2245441",
+			"name": "Khéty VII",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q161904",
+			"name": "Khufu",
+			"wiki": "Khufu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q716021",
+			"name": "Khui",
+			"wiki": "Khui",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18204392",
+			"name": "Khuiqer",
+			"wiki": "Khuiqer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1114186",
+			"name": "Khut?hemet...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q440496",
+			"name": "Khyan",
+			"wiki": "Khyan",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3487329",
+			"name": "Maara Sobekhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q270394",
+			"name": "Mekh",
+			"wiki": "Mekh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3854587",
+			"name": "Men...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3854681",
+			"name": "Meni...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20101154",
+			"name": "Menkamin I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q513137",
+			"name": "Menkare",
+			"wiki": "Menkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q705367",
+			"name": "Menkheperre (A)",
+			"wiki": "Menkheperre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q316271",
+			"name": "Mentuhotep I",
+			"wiki": "Mentuhotep_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q313865",
+			"name": "Mentuhotep IV",
+			"wiki": "Mentuhotep_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1194918",
+			"name": "Mentuhotep VI",
+			"wiki": "Sewadjare_Mentuhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3854795",
+			"name": "Mer?en?...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q716619",
+			"name": "Merankhre Mentuhotep",
+			"wiki": "Merankhre_Mentuhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1054553",
+			"name": "Merdjefare",
+			"wiki": "Merdjefare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q550738",
+			"name": "Merenhor",
+			"wiki": "Merenhor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q320908",
+			"name": "Merenre Nemtyemsaf II",
+			"wiki": "Merenre_Nemtyemsaf_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1277728",
+			"name": "Merhotepre Ini",
+			"wiki": "Merhotepre_Ini",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3855127",
+			"name": "Meri...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1921670",
+			"name": "Meribre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q9031846",
+			"name": "Merikara I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q518143",
+			"name": "Merikare",
+			"wiki": "Merikare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q153344",
+			"name": "Meritaten",
+			"wiki": "Meritaten",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3855168",
+			"name": "Merkare",
+			"wiki": "Merkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q649566",
+			"name": "Merkawre Sobekhotep",
+			"wiki": "Merkawre_Sobekhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3306484",
+			"name": "Merkheperre",
+			"wiki": "Merkheperre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q411850",
+			"name": "Merneferre Ay",
+			"wiki": "Merneferre_Ay",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3150670",
+			"name": "Mersekhemre Ined",
+			"wiki": "Mersekhemre_Ined",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3151083",
+			"name": "Mershepsesre Ini II",
+			"wiki": "Mershepsesre_Ini_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3196220",
+			"name": "Merut",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q15978334",
+			"name": "Meryhathor",
+			"wiki": "Meryhathor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q13140741",
+			"name": "Meryibre Khety",
+			"wiki": "Meryibre_Khety",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2779215",
+			"name": "Mesochris",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q601554",
+			"name": "Muthis",
+			"wiki": "Muthis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q189582",
+			"name": "Narmer",
+			"wiki": "Narmer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2467672",
+			"name": "Nebdjefara",
+			"wiki": "Nebdjefare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889335",
+			"name": "Nebfaure",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888284",
+			"name": "Nebiryraw I",
+			"wiki": "Nebiryraw_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889891",
+			"name": "Nebka",
+			"wiki": "Nebka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1973501",
+			"name": "Nebkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q887771",
+			"name": "Nebkaure Khety",
+			"wiki": "Nebkaure_Khety",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879130",
+			"name": "Nebkaure Khety II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q322137",
+			"name": "Nebmaatre",
+			"wiki": "Nebmaatre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q152751",
+			"name": "Nebra",
+			"wiki": "Nebra_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q657532",
+			"name": "Nebsenra",
+			"wiki": "Nebsenre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20101346",
+			"name": "Nebuankhra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q175775",
+			"name": "Nectanebo I",
+			"wiki": "Nectanebo_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q313126",
+			"name": "Nectanebo II",
+			"wiki": "Nectanebo_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879296",
+			"name": "Nedjemibre",
+			"wiki": "Nedjemibre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1052959",
+			"name": "Nefer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q355429",
+			"name": "Neferhotep I",
+			"wiki": "Neferhotep_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879200",
+			"name": "Neferhotep II.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888037",
+			"name": "Neferhotep III",
+			"wiki": "Neferhotep_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3874214",
+			"name": "Neferibra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879150",
+			"name": "Neferirkare II",
+			"wiki": "Neferirkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11790452",
+			"name": "Neferka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3874224",
+			"name": "Neferka",
+			"wiki": "Neferka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q551466",
+			"name": "Neferkahor",
+			"wiki": "Neferkahor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q714851",
+			"name": "Neferkamin",
+			"wiki": "Neferkamin",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q605885",
+			"name": "Neferkamin Anu",
+			"wiki": "Neferkamin_Anu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3346954",
+			"name": "Neferkare",
+			"wiki": "Neferkare_(Tanis)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q450558",
+			"name": "Neferkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2750610",
+			"name": "Neferkare Cheti III.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q551470",
+			"name": "Neferkare II",
+			"wiki": "Neferkare_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q17051398",
+			"name": "Neferkare IV",
+			"wiki": "Neferkare_VIII",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q713777",
+			"name": "Neferkare Khendu",
+			"wiki": "Neferkare_Khendu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q551453",
+			"name": "Neferkare Neby",
+			"wiki": "Neferkare_Neby",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q551232",
+			"name": "Neferkare Pepiseneb",
+			"wiki": "Neferkare_Pepiseneb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q550736",
+			"name": "Neferkare Tereru",
+			"wiki": "Neferkare_Tereru",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q761613",
+			"name": "Neferkare, ninth dynasty",
+			"wiki": "Neferkare_VII",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q464248",
+			"name": "Neferkasokar",
+			"wiki": "Neferkasokar",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q733233",
+			"name": "Neferkauhor",
+			"wiki": "Neferkauhor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879162",
+			"name": "Neferkaure II",
+			"wiki": "Neferkaure",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q931540",
+			"name": "Nefertemra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40930",
+			"name": "Nefertiti",
+			"wiki": "Nefertiti",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q277524",
+			"name": "Neferu II",
+			"wiki": "Neferu_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q461071",
+			"name": "Neferu III",
+			"wiki": "Neferu_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1989882",
+			"name": "Neheb",
+			"wiki": "Neheb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268647",
+			"name": "Neheb",
+			"wiki": "Ny-Hor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879211",
+			"name": "Nehesy",
+			"wiki": "Nehesy",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q255585",
+			"name": "Neithotep",
+			"wiki": "Neithhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888780",
+			"name": "Nekauba",
+			"wiki": "Nekauba",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q450994",
+			"name": "Nepherites I",
+			"wiki": "Nepherites_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q504873",
+			"name": "Nepherites II",
+			"wiki": "Nepherites_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3338348",
+			"name": "Nerikare",
+			"wiki": "Nerikare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q455506",
+			"name": "Netjerkare",
+			"wiki": "Netjerkare_Siptah",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11938617",
+			"name": "Netmaatre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1057764",
+			"name": "Ni-Neith",
+			"wiki": "Ni-Neith",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3875788",
+			"name": "Nib...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q713772",
+			"name": "Nikare",
+			"wiki": "Nikare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q322163",
+			"name": "Nikare II",
+			"wiki": "Nikare_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q885992",
+			"name": "Nimlot of Hermopolis",
+			"wiki": "Nimlot_of_Hermopolis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q230774",
+			"name": "Nitocris",
+			"wiki": "Nitocris",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q953713",
+			"name": "Nubkheperre Intef",
+			"wiki": "Nubkheperre_Intef",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888290",
+			"name": "Nubnefer",
+			"wiki": "Nubnefer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11939071",
+			"name": "Nuya",
+			"wiki": "Nuya",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151824",
+			"name": "Nynetjer",
+			"wiki": "Nynetjer",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q269200",
+			"name": "Nyuserre Ini",
+			"wiki": "Nyuserre_Ini",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q515574",
+			"name": "Osorkon I",
+			"wiki": "Osorkon_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q459153",
+			"name": "Osorkon II",
+			"wiki": "Osorkon_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q515584",
+			"name": "Osorkon III",
+			"wiki": "Osorkon_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q718214",
+			"name": "Osorkon IV",
+			"wiki": "Osorkon_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q708389",
+			"name": "Osorkon the Elder",
+			"wiki": "Osorkon_the_Elder",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3360358",
+			"name": "Padinemti",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q386681",
+			"name": "Pami",
+			"wiki": "Pami",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888626",
+			"name": "Pe-Hor",
+			"wiki": "Elephant_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q548570",
+			"name": "Pedubast I",
+			"wiki": "Pedubast_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886023",
+			"name": "Peftjauawybast",
+			"wiki": "Peftjauawybast",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2311134",
+			"name": "Penamon",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q22936200",
+			"name": "Penamun",
+			"wiki": "Penamun",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3899043",
+			"name": "Penensetensetep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q563240",
+			"name": "Pepi III",
+			"wiki": "Seneferankhre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1059998",
+			"name": "Petubastis III",
+			"wiki": "Petubastis_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q23639338",
+			"name": "Petubastis III.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q141447641",
+			"name": "Pharaoh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q141453395",
+			"name": "Pharaoh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q85996794",
+			"name": "Pharaoh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q444965",
+			"name": "Pinedjem I",
+			"wiki": "Pinedjem_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q315695",
+			"name": "Piye",
+			"wiki": "Piye",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q471255",
+			"name": "Pothinus",
+			"wiki": "Pothinus",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1285804",
+			"name": "Psammetichus IV",
+			"wiki": "Psammetichus_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879122",
+			"name": "Psammuthes",
+			"wiki": "Psammuthes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q380676",
+			"name": "Psusennes I",
+			"wiki": "Psusennes_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q165989",
+			"name": "Psusennes II",
+			"wiki": "Psusennes_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888492",
+			"name": "Ptolemy Eupator",
+			"wiki": "Ptolemy_Eupator",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39576",
+			"name": "Ptolemy II Philadelphus",
+			"wiki": "Ptolemy_II_Philadelphus",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39602",
+			"name": "Ptolemy III Euergetes",
+			"wiki": "Ptolemy_III_Euergetes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39595",
+			"name": "Ptolemy IV Philopator",
+			"wiki": "Ptolemy_IV_Philopator",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3340",
+			"name": "Ptolemy IX Lathyros",
+			"wiki": "Ptolemy_IX_Soter",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39957",
+			"name": "Ptolemy V Epiphanes",
+			"wiki": "Ptolemy_V_Epiphanes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39952",
+			"name": "Ptolemy VI",
+			"wiki": "Ptolemy_VI_Philometor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39976",
+			"name": "Ptolemy VII Neos Philopator",
+			"wiki": "Ptolemy_VII_Neos_Philopator",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3350",
+			"name": "Ptolemy VIII Physcon",
+			"wiki": "Ptolemy_VIII_Physcon",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3345",
+			"name": "Ptolemy X Alexander I",
+			"wiki": "Ptolemy_X_Alexander_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39996",
+			"name": "Ptolemy XI Alexander II",
+			"wiki": "Ptolemy_XI_Alexander_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39991",
+			"name": "Ptolemy XII Auletes",
+			"wiki": "Ptolemy_XII_Auletes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q39938",
+			"name": "Ptolemy XIII Theos Philopator",
+			"wiki": "Ptolemy_XIII_Theos_Philopator",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q40017",
+			"name": "Ptolemy XIV of Egypt",
+			"wiki": "Ptolemy_XIV_Philopator",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q12191305",
+			"name": "Q12191305",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q13146255",
+			"name": "Q13146255",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1349820",
+			"name": "Q1349820",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1452894",
+			"name": "Q1452894",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q23656286",
+			"name": "Q23656286",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3333296",
+			"name": "Q3333296",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4362322",
+			"name": "Q4362322",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q6740086",
+			"name": "Q6740086",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151819",
+			"name": "Qa'a",
+			"wiki": "Qa'a",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q219917",
+			"name": "Qahedjet",
+			"wiki": "Qahedjet",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q373513",
+			"name": "Qakare Ibi",
+			"wiki": "Qakare_Ibi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q482327",
+			"name": "Qakare Ini",
+			"wiki": "Qakare_Ini",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q337893",
+			"name": "Qareh",
+			"wiki": "Qareh_Khawoserre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q136485771",
+			"name": "Qustul L2 Owner",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q508466",
+			"name": "Rahotep",
+			"wiki": "Sekhemre_Wahkhau_Rahotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q887197",
+			"name": "Renseneb",
+			"wiki": "Renseneb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879190",
+			"name": "Rudamun",
+			"wiki": "Rudamun",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3944139",
+			"name": "Sa",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q887603",
+			"name": "Sakir-Har",
+			"wiki": "Sakir-Har",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q509679",
+			"name": "Salitis",
+			"wiki": "Salitis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220244",
+			"name": "Sanakht",
+			"wiki": "Sanakht",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879181",
+			"name": "Sankhenre Sewadjtu",
+			"wiki": "Sankhenre_Sewadjtu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1722539",
+			"name": "Scharek",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2233284",
+			"name": "Schenes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q318613",
+			"name": "Scorpion I",
+			"wiki": "Scorpion_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q219809",
+			"name": "Scorpion II",
+			"wiki": "Scorpion_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q9075296",
+			"name": "Se...kara",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3953431",
+			"name": "Se...ra Kheti",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3953426",
+			"name": "Se..kara",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888892",
+			"name": "Seankhenre Mentuhotepi",
+			"wiki": "Seankhenre_Mentuhotepi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1899858",
+			"name": "Seankhibra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20735041",
+			"name": "Seankhibtawy Seankhibra",
+			"wiki": "Seankhibtawy_Seankhibra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3476830",
+			"name": "Seb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3194373",
+			"name": "Sebkay",
+			"wiki": "Sebkay",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2263569",
+			"name": "Sechet",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q462375",
+			"name": "Sedjefakare",
+			"wiki": "Sedjefakare_Kay_Amenemhat_VII",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1633800",
+			"name": "Sedjes",
+			"wiki": "Sedjes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q631694",
+			"name": "Segerseni",
+			"wiki": "Segerseni",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889024",
+			"name": "Sehebre",
+			"wiki": "Sehebre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3954574",
+			"name": "Seheqenre Sankhptahi",
+			"wiki": "Seheqenre_Sankhptahi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886043",
+			"name": "Sehetepibenre Pedubast",
+			"wiki": "Pedubast_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q729076",
+			"name": "Sehetepibre",
+			"wiki": "Sehetepibre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q551461",
+			"name": "Sehetepkare Intef",
+			"wiki": "Sehetepkare_Intef",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3954690",
+			"name": "Sekhem...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q517429",
+			"name": "Sekhemib-Perenmaat",
+			"wiki": "Sekhemib-Perenmaat",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q886037",
+			"name": "Sekhemkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889839",
+			"name": "Sekhemkare",
+			"wiki": "Sekhemkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220256",
+			"name": "Sekhemkhet",
+			"wiki": "Sekhemkhet",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3477993",
+			"name": "Sekhemrê Khoutaoui",
+			"wiki": "Pantjeny",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q324520",
+			"name": "Sekhemre Khutawy",
+			"wiki": "Sekhemrekhutawy",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q561538",
+			"name": "Sekhemre Khutawy Sobekhotep",
+			"wiki": "Sekhemre_Khutawy_Sobekhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20101777",
+			"name": "Sekhemre Kutawire",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4896582",
+			"name": "Sekhemre Shedwast",
+			"wiki": "Sekhemre_Shedwaset",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q12957571",
+			"name": "Sekhemre-Heruhirmaat Intef",
+			"wiki": "Sekhemre-Heruhirmaat_Intef",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q595022",
+			"name": "Sekhemre-Wepmaat Intef",
+			"wiki": "Sekhemre-Wepmaat_Intef",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1000926",
+			"name": "Sekhemrekhutawy Khabaw",
+			"wiki": "Sekhemrekhutawy_Khabaw",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1054629",
+			"name": "Sekhenrê",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q614816",
+			"name": "Sekheperenre",
+			"wiki": "Sekheperenre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q529918",
+			"name": "Sekhmakh",
+			"wiki": "Sekhmakh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3954995",
+			"name": "Semen...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q225517",
+			"name": "Semenkare",
+			"wiki": "Semenkare_Nebnuni",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888680",
+			"name": "Semenre",
+			"wiki": "Semenre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q151805",
+			"name": "Semerkhet",
+			"wiki": "Semerkhet",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q889591",
+			"name": "Semqen",
+			"wiki": "Semqen",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q31730",
+			"name": "Senakhtenre Ahmose",
+			"wiki": "Senakhtenre_Ahmose",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q15628499",
+			"name": "Seneb Kay",
+			"wiki": "Senebkay",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q297704",
+			"name": "Senedj",
+			"wiki": "Senedj",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3955282",
+			"name": "Senefer...ra",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q328732",
+			"name": "Senenmut",
+			"wiki": "Senenmut",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q321840",
+			"name": "Senusret IV",
+			"wiki": "Senusret_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q31526",
+			"name": "Seqenenre Tao",
+			"wiki": "Seqenenre_Tao",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q712524",
+			"name": "Seth Meribre",
+			"wiki": "Seth_Meribre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q310878",
+			"name": "Seth-Peribsen",
+			"wiki": "Seth-Peribsen",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3958280",
+			"name": "Seth...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q7456657",
+			"name": "Sethos",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3955292",
+			"name": "Setut",
+			"wiki": "Setut",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888280",
+			"name": "Sewadjkare",
+			"wiki": "Sewadjkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q563504",
+			"name": "Sewadjkare Hori",
+			"wiki": "Sewadjkare_Hori",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2001184",
+			"name": "Sewadjkare III",
+			"wiki": "Sewadjkare_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q716631",
+			"name": "Sewahenre Senebmiu",
+			"wiki": "Sewahenre_Senebmiu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q365929",
+			"name": "Shabaka",
+			"wiki": "Shabaka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q19901629",
+			"name": "Sharek",
+			"wiki": "Sharek",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q434547",
+			"name": "Shebitku",
+			"wiki": "Shebitku",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3959306",
+			"name": "Shed...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3959370",
+			"name": "Shemsu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3667120",
+			"name": "Sheneh",
+			"wiki": "Sheneh_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q17747137",
+			"name": "Shenshek",
+			"wiki": "Shenshek",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q220252",
+			"name": "Shepseskaf",
+			"wiki": "Shepseskaf",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q15639426",
+			"name": "Shesh I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q14318465",
+			"name": "Sheshi",
+			"wiki": "Sheshi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q880139",
+			"name": "Sheshi",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q708340",
+			"name": "Sheshonk II",
+			"wiki": "Shoshenq_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q781765",
+			"name": "Sheshonk IV",
+			"wiki": "Shoshenq_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q7499062",
+			"name": "Shishak",
+			"wiki": "Shishak",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q311811",
+			"name": "Shoshenq I",
+			"wiki": "Shoshenq_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q878396",
+			"name": "Shoshenq III",
+			"wiki": "Shoshenq_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q21694324",
+			"name": "Shoshenq V",
+			"wiki": "Shoshenq_V",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2016998",
+			"name": "Shoshenq VI",
+			"wiki": "Shoshenq_VI",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q366097",
+			"name": "Siamun",
+			"wiki": "Siamun",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888879",
+			"name": "Sihathor",
+			"wiki": "Sihathor",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q336395",
+			"name": "Smendes",
+			"wiki": "Smendes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q653168",
+			"name": "Snaaib",
+			"wiki": "Snaaib",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q849215",
+			"name": "Sneferka",
+			"wiki": "Sneferka",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11949972",
+			"name": "Sneferka II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q189371",
+			"name": "Sneferu",
+			"wiki": "Sneferu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q6760545",
+			"name": "So",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q563693",
+			"name": "Sobekemsaf I",
+			"wiki": "Sobekemsaf_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q12523930",
+			"name": "Sobekemsaf II",
+			"wiki": "Sobekemsaf_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18980",
+			"name": "Sobekhotep I",
+			"wiki": "Khaankhre_Sobekhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q459139",
+			"name": "Sobekhotep III",
+			"wiki": "Sobekhotep_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q373539",
+			"name": "Sobekhotep IV",
+			"wiki": "Sobekhotep_IV",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q713796",
+			"name": "Sobekhotep V",
+			"wiki": "Merhotepre_Sobekhotep",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879142",
+			"name": "Sobekhotep VI",
+			"wiki": "Khahotepre_Sobekhotep_VI",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888294",
+			"name": "Sobekhotep VIII",
+			"wiki": "Sobekhotep_VIII",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q228951",
+			"name": "Sobekneferu",
+			"wiki": "Sobekneferu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q298631",
+			"name": "Sogdianus",
+			"wiki": "Sogdianus",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q15402988",
+			"name": "Soyphis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3977110",
+			"name": "Sunu...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q315714",
+			"name": "Taharqa",
+			"wiki": "Taharqa",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q548623",
+			"name": "Takelot I",
+			"wiki": "Takelot_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q560026",
+			"name": "Takelot II",
+			"wiki": "Takelot_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879176",
+			"name": "Takelot III",
+			"wiki": "Takelot_III",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q434535",
+			"name": "Tanutamani",
+			"wiki": "Tantamani",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888600",
+			"name": "Tefnakht II",
+			"wiki": "Tefnakht_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q459201",
+			"name": "Tefnakhte",
+			"wiki": "Tefnakht",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q153154",
+			"name": "Teti I.",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q940814",
+			"name": "Tetisheri",
+			"wiki": "Tetisheri",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q204252",
+			"name": "Thamphthis",
+			"wiki": "Thamphthis",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268182",
+			"name": "Thesh",
+			"wiki": "Thesh",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268620",
+			"name": "Tiu",
+			"wiki": "Tiu_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q152230",
+			"name": "Tiye",
+			"wiki": "Tiye",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4000742",
+			"name": "Tutkheperre Shoshenq",
+			"wiki": "Tutkheperre_Shoshenq",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q258637",
+			"name": "Userkare",
+			"wiki": "Userkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q3358501",
+			"name": "Usermontu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2538806",
+			"name": "Wadjed",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2538799",
+			"name": "Wadjenes",
+			"wiki": "Wadjenes",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q887786",
+			"name": "Wadjkare",
+			"wiki": "Wadjkare",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q879206",
+			"name": "Wahibre Ibiau",
+			"wiki": "Wahibre_Ibiau",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q592925",
+			"name": "Wahkare Khety I",
+			"wiki": "Wahkare_Khety",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4017641",
+			"name": "Wazad",
+			"wiki": "Wazad",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q268593",
+			"name": "Wazner",
+			"wiki": "Wazner",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q2054453",
+			"name": "Webenra",
+			"wiki": "Webenre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q349175",
+			"name": "Wegaf",
+			"wiki": "Wegaf",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q297258",
+			"name": "Weneg",
+			"wiki": "Weneg_(pharaoh)",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1116771",
+			"name": "Wepwawetemsaf",
+			"wiki": "Wepwawetemsaf",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q4019013",
+			"name": "Werka...",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20102247",
+			"name": "Xamuqenu",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q20102251",
+			"name": "Xeixi Asehre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11955360",
+			"name": "Xenxek",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q129165",
+			"name": "Xerxes I",
+			"wiki": "Xerxes_I",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q272043",
+			"name": "Xerxes II",
+			"wiki": "Xerxes_II",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1681488",
+			"name": "Yaammu Nubwoserre",
+			"wiki": "Ya'ammu_Nubwoserre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q18204416",
+			"name": "Yakareb",
+			"wiki": "Yakareb",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1683398",
+			"name": "Yakbim Sekhaenre",
+			"wiki": "Yakbim_Sekhaenre",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q888824",
+			"name": "Yaqub-Har",
+			"wiki": "Yaqub-Har",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q517662",
+			"name": "Yuya",
+			"wiki": "Yuya",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11955543",
+			"name": "Zaket",
+			"office": "Q37110"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"wd": "Q1897860",
+	"name": "Upper Aulaqi Sultanate",
+	"wiki": "Upper_Aulaqi_Sultanate",
+	"importance": 11,
+	"to": "1967",
+	"point": [
+		46.5,
+		14.51
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479724"
+		}
+	]
+}

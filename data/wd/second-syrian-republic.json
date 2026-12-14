@@ -1,0 +1,27 @@
+{
+	"wd": "Q146885",
+	"name": "Second Syrian Republic",
+	"wiki": "Second_Syrian_Republic",
+	"importance": 35,
+	"from": "1930",
+	"to": "1963",
+	"point": [
+		38,
+		35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q131404661"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q170468"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q26234937"
+		}
+	]
+}

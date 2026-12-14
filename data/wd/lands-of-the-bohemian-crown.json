@@ -1,0 +1,19 @@
+{
+	"wd": "Q686971",
+	"name": "Lands of the Bohemian Crown",
+	"wiki": "Lands_of_the_Bohemian_Crown",
+	"importance": 30,
+	"from": "1348-04-15",
+	"to": "1918-10-28",
+	"point": [
+		14.41666667,
+		50.08333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q140359"
+		}
+	]
+}

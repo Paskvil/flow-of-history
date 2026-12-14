@@ -1,0 +1,176 @@
+{
+	"wd": "Q215530",
+	"name": "Kingdom of Ireland",
+	"wiki": "Kingdom_of_Ireland",
+	"importance": 69,
+	"from": "1542",
+	"to": "1801-01-01",
+	"point": [
+		-6.25,
+		53.333333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q174193"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3327860"
+		},
+		{
+			"type": "follows",
+			"wd": "Q844250"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q174193"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16824250"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33127325"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5327935"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q844250"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q18810066",
+			"name": "King of Ireland",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q38370",
+			"name": "Henry VIII of England",
+			"wiki": "Henry_VIII",
+			"office": "Q18810066",
+			"from": "1542-06-28",
+			"to": "1547-01-28"
+		},
+		{
+			"wd": "Q83229",
+			"name": "Edward VI of England",
+			"wiki": "Edward_VI",
+			"office": "Q18810066",
+			"from": "1547-01-28",
+			"to": "1553-07-06"
+		},
+		{
+			"wd": "Q162356",
+			"name": "Lady Jane Grey",
+			"wiki": "Lady_Jane_Grey",
+			"office": "Q18810066",
+			"from": "1553-07-20",
+			"to": "1553-07-29"
+		},
+		{
+			"wd": "Q82674",
+			"name": "Mary I",
+			"wiki": "Mary_I",
+			"office": "Q18810066",
+			"from": "1553-08-08",
+			"to": "1558-11-27"
+		},
+		{
+			"wd": "Q7207",
+			"name": "Elizabeth I of England",
+			"wiki": "Elizabeth_I",
+			"office": "Q18810066",
+			"from": "1558-11-17",
+			"to": "1603-03-24"
+		},
+		{
+			"wd": "Q79972",
+			"name": "James VI and I",
+			"wiki": "James_VI_and_I",
+			"office": "Q18810066",
+			"from": "1603-04-03",
+			"to": "1625-03-27"
+		},
+		{
+			"wd": "Q81506",
+			"name": "Charles I of England",
+			"wiki": "Charles_I_of_England",
+			"office": "Q18810066",
+			"from": "1625-03-27",
+			"to": "1649-01-30"
+		},
+		{
+			"wd": "Q122553",
+			"name": "Charles II of England",
+			"wiki": "Charles_II_of_England",
+			"office": "Q18810066",
+			"from": "1660-05-29",
+			"to": "1685-02-06"
+		},
+		{
+			"wd": "Q126188",
+			"name": "James II of England",
+			"wiki": "James_II_of_England",
+			"office": "Q18810066",
+			"from": "1685-02-06",
+			"to": "1688-12-11"
+		},
+		{
+			"wd": "Q130812",
+			"name": "Mary II of England",
+			"wiki": "Mary_II",
+			"office": "Q18810066",
+			"from": "1689-02-13",
+			"to": "1694-12-28"
+		},
+		{
+			"wd": "Q129987",
+			"name": "William III of England",
+			"wiki": "William_III_of_England",
+			"office": "Q18810066",
+			"from": "1694-12-28",
+			"to": "1702-03-08"
+		},
+		{
+			"wd": "Q119702",
+			"name": "Anne of Great Britain",
+			"wiki": "Anne,_Queen_of_Great_Britain",
+			"office": "Q18810066",
+			"from": "1702-03-19",
+			"to": "1714-08-12"
+		},
+		{
+			"wd": "Q130805",
+			"name": "George I of Great Britain",
+			"wiki": "George_I_of_Great_Britain",
+			"office": "Q18810066",
+			"from": "1714-08-12",
+			"to": "1727-06-22"
+		},
+		{
+			"wd": "Q131981",
+			"name": "George II of Great Britain",
+			"wiki": "George_II_of_Great_Britain",
+			"office": "Q18810066",
+			"from": "1727-06-22",
+			"to": "1760-10-25"
+		},
+		{
+			"wd": "Q127318",
+			"name": "George III of Great Britain",
+			"wiki": "George_III",
+			"office": "Q18810066",
+			"from": "1760-10-25",
+			"to": "1801-01-01"
+		}
+	]
+}

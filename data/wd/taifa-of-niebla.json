@@ -1,0 +1,23 @@
+{
+	"wd": "Q2668600",
+	"name": "Taifa of Niebla",
+	"wiki": "Taifa_of_Niebla",
+	"importance": 12,
+	"from": "1023",
+	"to": "1053",
+	"point": [
+		-6.66667,
+		37.35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q104192212"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		}
+	]
+}

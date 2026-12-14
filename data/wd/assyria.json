@@ -1,0 +1,23 @@
+{
+	"wd": "Q41137",
+	"name": "Assyrian Empire",
+	"wiki": "Assyria",
+	"importance": 117,
+	"from": "-2024?",
+	"to": "-608",
+	"point": [
+		43.3,
+		36
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2647882"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q770281"
+		}
+	]
+}

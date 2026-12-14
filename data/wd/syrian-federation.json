@@ -1,0 +1,40 @@
+{
+	"wd": "Q12183911",
+	"name": "Syrian Federation",
+	"wiki": "Syrian_Federation",
+	"importance": 21,
+	"from": "1922-06-28",
+	"to": "1925-01-01",
+	"point": [
+		37.15,
+		36.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q130802"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q146880"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q62960265",
+			"name": "President of the Syrian Federation",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3545202",
+			"name": "Subhi Bey Barakat",
+			"wiki": "Subhi_Bey_Barakat",
+			"office": "Q62960265",
+			"from": "1922-06-29",
+			"to": "1925-01-01"
+		}
+	]
+}

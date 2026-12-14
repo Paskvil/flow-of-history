@@ -1,0 +1,47 @@
+{
+	"wd": "Q330756",
+	"name": "Transcaucasian Democratic Federative Republic",
+	"wiki": "Transcaucasian_Democratic_Federative_Republic",
+	"importance": 49,
+	"from": "1918-04-22",
+	"to": "1918-05-26",
+	"point": [
+		44.75,
+		41.75
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q139670"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q206411"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q245160"
+		},
+		{
+			"type": "follows",
+			"wd": "Q139319"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q139670"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q206411"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q245160"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2630860"
+		}
+	]
+}

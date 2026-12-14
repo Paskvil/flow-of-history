@@ -1,0 +1,322 @@
+{
+	"wd": "Q5690",
+	"name": "Sparta",
+	"wiki": "Sparta",
+	"importance": 109,
+	"from": "-900~d",
+	"to": "-191",
+	"point": [
+		22.423611111,
+		37.081944444
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q107905",
+			"name": "king of Sparta",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q741632",
+			"name": "Agasicles",
+			"wiki": "Agasicles",
+			"office": "Q107905",
+			"from": "-574",
+			"to": "-549"
+		},
+		{
+			"wd": "Q1266372",
+			"name": "Ariston of Sparta",
+			"wiki": "Ariston_of_Sparta",
+			"office": "Q107905",
+			"from": "-559?",
+			"to": "-509?"
+		},
+		{
+			"wd": "Q44228",
+			"name": "Leonidas I",
+			"wiki": "Leonidas_I",
+			"office": "Q107905",
+			"from": "-490",
+			"to": "-479"
+		},
+		{
+			"wd": "Q313731",
+			"name": "Archidamus II",
+			"wiki": "Archidamus_II",
+			"office": "Q107905",
+			"from": "-475",
+			"to": "-426"
+		},
+		{
+			"wd": "Q371564",
+			"name": "Pleistoanax",
+			"wiki": "Pleistoanax",
+			"office": "Q107905",
+			"from": "-457",
+			"to": "-407"
+		},
+		{
+			"wd": "Q433408",
+			"name": "Pausanias",
+			"wiki": "Pausanias_(king_of_Sparta)",
+			"office": "Q107905",
+			"from": "-444",
+			"to": "-394"
+		},
+		{
+			"wd": "Q357594",
+			"name": "Agesipolis I",
+			"wiki": "Agesipolis_I",
+			"office": "Q107905",
+			"from": "-393",
+			"to": "-379"
+		},
+		{
+			"wd": "Q393079",
+			"name": "Agesipolis II",
+			"wiki": "Agesipolis_II",
+			"office": "Q107905",
+			"from": "-370",
+			"to": "-368"
+		},
+		{
+			"wd": "Q464632",
+			"name": "Cleomenes II",
+			"wiki": "Cleomenes_II",
+			"office": "Q107905",
+			"from": "-369",
+			"to": "-308"
+		},
+		{
+			"wd": "Q448580",
+			"name": "Archidamus III",
+			"wiki": "Archidamus_III",
+			"office": "Q107905",
+			"from": "-359",
+			"to": "-337"
+		},
+		{
+			"wd": "Q299479",
+			"name": "Agis IV",
+			"wiki": "Agis_IV",
+			"office": "Q107905",
+			"from": "-244",
+			"to": "-240"
+		},
+		{
+			"wd": "Q911113",
+			"name": "Eudamidas III",
+			"wiki": "Eudamidas_III",
+			"office": "Q107905",
+			"from": "-240",
+			"to": "-227"
+		},
+		{
+			"wd": "Q393082",
+			"name": "Agesipolis III",
+			"wiki": "Agesipolis_III",
+			"office": "Q107905",
+			"from": "-218",
+			"to": "-214"
+		},
+		{
+			"wd": "Q421184",
+			"name": "Acrotatus",
+			"wiki": "Acrotatus_(king_of_Sparta)",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q271850",
+			"name": "Agesilaus II",
+			"wiki": "Agesilaus_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q202826",
+			"name": "Agis II",
+			"wiki": "Agis_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q314364",
+			"name": "Agis III",
+			"wiki": "Agis_III",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q488602",
+			"name": "Anaxander",
+			"wiki": "Anaxander",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q488567",
+			"name": "Anaxandridas I",
+			"wiki": "Anaxandridas_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q349897",
+			"name": "Anaxandridas II",
+			"wiki": "Anaxandridas_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q1266225",
+			"name": "Anaxidamus",
+			"wiki": "Anaxidamus",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q12762271",
+			"name": "Anaxilaus",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q1263112",
+			"name": "Archidamus I",
+			"wiki": "Archidamus_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q456953",
+			"name": "Archidamus IV",
+			"wiki": "Archidamus_IV",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q771518",
+			"name": "Archidamus V",
+			"wiki": "Archidamus_V",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q521565",
+			"name": "Areus I",
+			"wiki": "Areus_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q643609",
+			"name": "Areus II",
+			"wiki": "Areus_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q373660",
+			"name": "Cleombrotus I",
+			"wiki": "Cleombrotus_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q887780",
+			"name": "Cleombrotus II",
+			"wiki": "Cleombrotus_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q44005",
+			"name": "Cleomenes I",
+			"wiki": "Cleomenes_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q310811",
+			"name": "Cleomenes III",
+			"wiki": "Cleomenes_III",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q334478",
+			"name": "Demaratus",
+			"wiki": "Demaratus",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q954786",
+			"name": "Eucleidas",
+			"wiki": "Eucleidas",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q604024",
+			"name": "Eudamidas I",
+			"wiki": "Eudamidas_I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q889042",
+			"name": "Eudamidas II",
+			"wiki": "Eudamidas_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q777923",
+			"name": "Eurycratides",
+			"wiki": "Eurycratides",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q173795",
+			"name": "Leonidas II",
+			"wiki": "Leonidas_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q2542457",
+			"name": "Leotychidas I",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q360151",
+			"name": "Leotychidas II",
+			"wiki": "Leotychidas_II",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q645612",
+			"name": "Lykourgos",
+			"wiki": "Lycurgus_(king_of_Sparta)",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q2537646",
+			"name": "Nicander of Sparta",
+			"wiki": "Nicander_of_Sparta",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q10336801",
+			"name": "Nicomedes",
+			"wiki": "Nicomedes_of_Sparta",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q982885",
+			"name": "Pelops of Sparta",
+			"wiki": "Pelops_of_Sparta",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q438856",
+			"name": "Pleistarchus",
+			"wiki": "Pleistarchus",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q460405",
+			"name": "Theopompus of Sparta",
+			"wiki": "Theopompus_of_Sparta",
+			"office": "Q107905"
+		},
+		{
+			"wd": "Q1266218",
+			"name": "Zeuxidamus",
+			"wiki": "Zeuxidamus",
+			"office": "Q107905"
+		}
+	]
+}

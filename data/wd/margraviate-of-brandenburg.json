@@ -1,0 +1,23 @@
+{
+	"wd": "Q148499",
+	"name": "Margraviate of Brandenburg",
+	"wiki": "Margraviate_of_Brandenburg",
+	"importance": 54,
+	"from": "1157-06-18",
+	"to": "1806",
+	"point": [
+		12.554083333,
+		52.414138888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q700264"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q700264"
+		}
+	]
+}

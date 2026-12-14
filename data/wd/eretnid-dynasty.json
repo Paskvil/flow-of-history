@@ -1,0 +1,19 @@
+{
+	"wd": "Q583057",
+	"name": "Eretnids",
+	"wiki": "Eretnid_dynasty",
+	"importance": 17,
+	"from": "1335",
+	"to": "1381",
+	"point": [
+		37.016666666,
+		39.75
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4834782"
+		}
+	]
+}

@@ -1,0 +1,25 @@
+{
+	"wd": "Q706679",
+	"name": "Duchy of Bar",
+	"wiki": "Duchy_of_Bar",
+	"importance": 29,
+	"from": "1033",
+	"to": "1766",
+	"point": [
+		5.167222222,
+		48.771666666
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q21096108",
+			"name": "Duke of Bar",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q22343611",
+			"name": "count of Bar",
+			"via": "P1001"
+		}
+	]
+}

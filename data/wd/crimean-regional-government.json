@@ -1,0 +1,23 @@
+{
+	"wd": "Q2703679",
+	"name": "Crimean Regional Government",
+	"wiki": "Crimean_Regional_Government",
+	"importance": 18,
+	"from": "1918-06-25",
+	"to": "1919-04",
+	"point": [
+		34.100039,
+		44.948376
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1842362"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2579852"
+		}
+	]
+}

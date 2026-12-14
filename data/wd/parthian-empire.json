@@ -1,0 +1,178 @@
+{
+	"wd": "Q1986139",
+	"name": "Parthian Empire",
+	"wiki": "Parthian_Empire",
+	"importance": 99,
+	"from": "-246",
+	"to": "224",
+	"point": [
+		44.58083333,
+		33.09361111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q765845"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q83891"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q93180"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q938153",
+			"name": "King of Kings",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q8423",
+			"name": "Cyrus the Great",
+			"wiki": "Cyrus_the_Great",
+			"office": "Q938153",
+			"from": "-558",
+			"to": "-529"
+		},
+		{
+			"wd": "Q182483",
+			"name": "Cambyses II",
+			"wiki": "Cambyses_II",
+			"office": "Q938153",
+			"from": "-529",
+			"to": "-521"
+		},
+		{
+			"wd": "Q242267",
+			"name": "Bardiya",
+			"wiki": "Bardiya",
+			"office": "Q938153",
+			"from": "-521",
+			"to": "-521-09-23"
+		},
+		{
+			"wd": "Q44387",
+			"name": "Darius I",
+			"wiki": "Darius_the_Great",
+			"office": "Q938153",
+			"from": "-521-09-23",
+			"to": "-485-09-26"
+		},
+		{
+			"wd": "Q129165",
+			"name": "Xerxes I",
+			"wiki": "Xerxes_I",
+			"office": "Q938153",
+			"from": "-485-10",
+			"to": "-464-08"
+		},
+		{
+			"wd": "Q298631",
+			"name": "Sogdianus",
+			"wiki": "Sogdianus",
+			"office": "Q938153",
+			"from": "-423",
+			"to": "-422"
+		},
+		{
+			"wd": "Q272043",
+			"name": "Xerxes II",
+			"wiki": "Xerxes_II",
+			"office": "Q938153",
+			"from": "-423",
+			"to": "-423"
+		},
+		{
+			"wd": "Q202236",
+			"name": "Darius II",
+			"wiki": "Darius_II",
+			"office": "Q938153",
+			"from": "-422"
+		},
+		{
+			"wd": "Q260783",
+			"name": "Arses",
+			"wiki": "Arses_of_Persia",
+			"office": "Q938153",
+			"from": "-337",
+			"to": "-335"
+		},
+		{
+			"wd": "Q102865",
+			"name": "Darius III",
+			"wiki": "Darius_III",
+			"office": "Q938153",
+			"from": "-335",
+			"to": "-329"
+		},
+		{
+			"wd": "Q467466",
+			"name": "Musa of Parthia",
+			"wiki": "Musa_of_Parthia",
+			"office": "Q938153",
+			"from": "-1",
+			"to": "4"
+		},
+		{
+			"wd": "Q1397542",
+			"name": "Gondophares",
+			"wiki": "Gondophares",
+			"office": "Q938153",
+			"from": "19",
+			"to": "49"
+		},
+		{
+			"wd": "Q244071",
+			"name": "Kavad I",
+			"wiki": "Kavad_I",
+			"office": "Q938153",
+			"from": "488",
+			"to": "496"
+		},
+		{
+			"wd": "Q244071",
+			"name": "Kavad I",
+			"wiki": "Kavad_I",
+			"office": "Q938153",
+			"from": "498",
+			"to": "531"
+		},
+		{
+			"wd": "Q189689",
+			"name": "Artaxerxes I",
+			"wiki": "Artaxerxes_I",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q188472",
+			"name": "Artaxerxes II",
+			"wiki": "Artaxerxes_II",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q192867",
+			"name": "Artaxerxes III",
+			"wiki": "Artaxerxes_III",
+			"office": "Q938153",
+			"to": "-337"
+		},
+		{
+			"wd": "Q311283",
+			"name": "Bahram Chobin",
+			"wiki": "Bahram_Chobin",
+			"office": "Q938153"
+		},
+		{
+			"wd": "Q557609",
+			"name": "Gaumata",
+			"wiki": "Gaumata",
+			"office": "Q938153"
+		}
+	]
+}

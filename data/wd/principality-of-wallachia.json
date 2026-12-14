@@ -1,0 +1,1285 @@
+{
+	"wd": "Q389004",
+	"name": "Principality of Wallachia",
+	"wiki": "Principality_of_Wallachia",
+	"importance": 33,
+	"from": "1330",
+	"to": "1859",
+	"point": [
+		26.1,
+		44.416666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q958291"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q673697",
+			"name": "lord of Wallachia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q324748",
+			"name": "Basarab I of Wallachia",
+			"wiki": "Basarab_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1330",
+			"to": "1352"
+		},
+		{
+			"wd": "Q1064030",
+			"name": "Nicholas Alexander of Wallachia",
+			"wiki": "Nicholas_Alexander_of_Wallachia",
+			"office": "Q673697",
+			"from": "1352",
+			"to": "1364-11-24"
+		},
+		{
+			"wd": "Q954147",
+			"name": "Vladislav I of Wallachia",
+			"wiki": "Vladislav_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1364-11-24",
+			"to": "1377"
+		},
+		{
+			"wd": "Q597429",
+			"name": "Radu I of Wallachia",
+			"wiki": "Radu_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1377",
+			"to": "1383"
+		},
+		{
+			"wd": "Q646772",
+			"name": "Dan I of Wallachia",
+			"wiki": "Dan_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1383",
+			"to": "1386-10-01"
+		},
+		{
+			"wd": "Q322043",
+			"name": "Mircea the  Elder",
+			"wiki": "Mircea_the_Elder",
+			"office": "Q673697",
+			"from": "1386-10-01",
+			"to": "1394-11"
+		},
+		{
+			"wd": "Q1047298",
+			"name": "Vlad I the Usurper",
+			"wiki": "Vlad_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1394-11",
+			"to": "1396-12"
+		},
+		{
+			"wd": "Q322043",
+			"name": "Mircea the  Elder",
+			"wiki": "Mircea_the_Elder",
+			"office": "Q673697",
+			"from": "1397-01",
+			"to": "1418-02-09"
+		},
+		{
+			"wd": "Q1047304",
+			"name": "Michael I of Wallachia",
+			"wiki": "Michael_I_of_Wallachia",
+			"office": "Q673697",
+			"from": "1418-02-19",
+			"to": "1420-08"
+		},
+		{
+			"wd": "Q1059969",
+			"name": "Dan II of Wallachia",
+			"wiki": "Dan_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1420-08",
+			"to": "1421-05"
+		},
+		{
+			"wd": "Q114203",
+			"name": "Radu II of Wallachia",
+			"wiki": "Radu_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1421-05",
+			"to": "1421-11"
+		},
+		{
+			"wd": "Q1059969",
+			"name": "Dan II of Wallachia",
+			"wiki": "Dan_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1421-11",
+			"to": "1423-03"
+		},
+		{
+			"wd": "Q1059969",
+			"name": "Dan II of Wallachia",
+			"wiki": "Dan_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1423",
+			"to": "1424"
+		},
+		{
+			"wd": "Q114203",
+			"name": "Radu II of Wallachia",
+			"wiki": "Radu_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1423",
+			"to": "1423"
+		},
+		{
+			"wd": "Q114203",
+			"name": "Radu II of Wallachia",
+			"wiki": "Radu_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1424",
+			"to": "1426"
+		},
+		{
+			"wd": "Q1059969",
+			"name": "Dan II of Wallachia",
+			"wiki": "Dan_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1426-05",
+			"to": "1427-01"
+		},
+		{
+			"wd": "Q114203",
+			"name": "Radu II of Wallachia",
+			"wiki": "Radu_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1427-01",
+			"to": "1427-03"
+		},
+		{
+			"wd": "Q1059969",
+			"name": "Dan II of Wallachia",
+			"wiki": "Dan_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1427-03",
+			"to": "1431-03"
+		},
+		{
+			"wd": "Q935658",
+			"name": "Alexander I Aldea",
+			"wiki": "Alexander_I_Aldea",
+			"office": "Q673697",
+			"from": "1431-03",
+			"to": "1436-12"
+		},
+		{
+			"wd": "Q957293",
+			"name": "Mircea II of Wallachia",
+			"wiki": "Mircea_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1442-09",
+			"to": "1442-12"
+		},
+		{
+			"wd": "Q809782",
+			"name": "Basarab II of Wallachia",
+			"wiki": "Basarab_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1442-12",
+			"to": "1443-03"
+		},
+		{
+			"wd": "Q670698",
+			"name": "Vladislav II of Wallachia",
+			"wiki": "Vladislav_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1447-12",
+			"to": "1448-10"
+		},
+		{
+			"wd": "Q43715",
+			"name": "Vlad the Impaler",
+			"wiki": "Vlad_the_Impaler",
+			"office": "Q673697",
+			"from": "1448-10",
+			"to": "1448-11"
+		},
+		{
+			"wd": "Q670698",
+			"name": "Vladislav II of Wallachia",
+			"wiki": "Vladislav_II_of_Wallachia",
+			"office": "Q673697",
+			"from": "1448-12",
+			"to": "1456-08-29"
+		},
+		{
+			"wd": "Q43715",
+			"name": "Vlad the Impaler",
+			"wiki": "Vlad_the_Impaler",
+			"office": "Q673697",
+			"from": "1456-08-31",
+			"to": "1462-11"
+		},
+		{
+			"wd": "Q535103",
+			"name": "Radu cel Frumos",
+			"wiki": "Radu_the_Handsome",
+			"office": "Q673697",
+			"from": "1462-08",
+			"to": "1473-11"
+		},
+		{
+			"wd": "Q2418363",
+			"name": "Basarab Laiotă cel Bătrân",
+			"wiki": "Basarab_the_Old",
+			"office": "Q673697",
+			"from": "1473-12-03",
+			"to": "1474-01-01"
+		},
+		{
+			"wd": "Q535103",
+			"name": "Radu cel Frumos",
+			"wiki": "Radu_the_Handsome",
+			"office": "Q673697",
+			"from": "1474-01-01",
+			"to": "1474-03"
+		},
+		{
+			"wd": "Q2418363",
+			"name": "Basarab Laiotă cel Bătrân",
+			"wiki": "Basarab_the_Old",
+			"office": "Q673697",
+			"from": "1474-03",
+			"to": "1474-04"
+		},
+		{
+			"wd": "Q535103",
+			"name": "Radu cel Frumos",
+			"wiki": "Radu_the_Handsome",
+			"office": "Q673697",
+			"from": "1474-03",
+			"to": "1474-09"
+		},
+		{
+			"wd": "Q2418363",
+			"name": "Basarab Laiotă cel Bătrân",
+			"wiki": "Basarab_the_Old",
+			"office": "Q673697",
+			"from": "1474-09",
+			"to": "1474-10"
+		},
+		{
+			"wd": "Q535103",
+			"name": "Radu cel Frumos",
+			"wiki": "Radu_the_Handsome",
+			"office": "Q673697",
+			"from": "1474-10",
+			"to": "1475-01"
+		},
+		{
+			"wd": "Q2418363",
+			"name": "Basarab Laiotă cel Bătrân",
+			"wiki": "Basarab_the_Old",
+			"office": "Q673697",
+			"from": "1475-01",
+			"to": "1476-11"
+		},
+		{
+			"wd": "Q43715",
+			"name": "Vlad the Impaler",
+			"wiki": "Vlad_the_Impaler",
+			"office": "Q673697",
+			"from": "1476-11-17",
+			"to": "1476-12-23"
+		},
+		{
+			"wd": "Q2418363",
+			"name": "Basarab Laiotă cel Bătrân",
+			"wiki": "Basarab_the_Old",
+			"office": "Q673697",
+			"from": "1476-12",
+			"to": "1477-11"
+		},
+		{
+			"wd": "Q777005",
+			"name": "Basarab Țepeluș cel Tânăr",
+			"wiki": "Basarab_the_Young",
+			"office": "Q673697",
+			"from": "1477-11",
+			"to": "1481-06-10"
+		},
+		{
+			"wd": "Q3315917",
+			"name": "Mircea III de Valachie",
+			"office": "Q673697",
+			"from": "1481-06",
+			"to": "1481-11-16"
+		},
+		{
+			"wd": "Q672742",
+			"name": "Vlad Călugărul",
+			"wiki": "Vlad_Călugărul",
+			"office": "Q673697",
+			"from": "1481-09",
+			"to": "1481-11-25"
+		},
+		{
+			"wd": "Q777005",
+			"name": "Basarab Țepeluș cel Tânăr",
+			"wiki": "Basarab_the_Young",
+			"office": "Q673697",
+			"from": "1481-11-25",
+			"to": "1482-04-01"
+		},
+		{
+			"wd": "Q672742",
+			"name": "Vlad Călugărul",
+			"wiki": "Vlad_Călugărul",
+			"office": "Q673697",
+			"from": "1482-04",
+			"to": "1495-09"
+		},
+		{
+			"wd": "Q1060817",
+			"name": "Radu IV the Great",
+			"wiki": "Radu_IV_the_Great",
+			"office": "Q673697",
+			"from": "1495-09",
+			"to": "1508-05-03"
+		},
+		{
+			"wd": "Q715428",
+			"name": "Mihnea cel Rău",
+			"wiki": "Mihnea_the_Bad",
+			"office": "Q673697",
+			"from": "1508-04",
+			"to": "1509-11-08"
+		},
+		{
+			"wd": "Q2625380",
+			"name": "Mircea III Dracul",
+			"wiki": "Mircea_III_Dracul",
+			"office": "Q673697",
+			"from": "1509-10",
+			"to": "1510-02"
+		},
+		{
+			"wd": "Q912154",
+			"name": "Vlad cel Tânăr",
+			"wiki": "Vlad_cel_Tânăr",
+			"office": "Q673697",
+			"from": "1510-02",
+			"to": "1512-02-02"
+		},
+		{
+			"wd": "Q644114",
+			"name": "Neagoe Basarab",
+			"wiki": "Neagoe_Basarab",
+			"office": "Q673697",
+			"from": "1512-02-02",
+			"to": "1521-09-25"
+		},
+		{
+			"wd": "Q280127",
+			"name": "Teodosie of Wallachia",
+			"wiki": "Teodosie_of_Wallachia",
+			"office": "Q673697",
+			"from": "1521-09-25",
+			"to": "1521-10-07"
+		},
+		{
+			"wd": "Q754970",
+			"name": "Vlad VI Dragomir",
+			"office": "Q673697",
+			"from": "1521-10-07",
+			"to": "1521-10"
+		},
+		{
+			"wd": "Q280127",
+			"name": "Teodosie of Wallachia",
+			"wiki": "Teodosie_of_Wallachia",
+			"office": "Q673697",
+			"from": "1521-10",
+			"to": "1521-12"
+		},
+		{
+			"wd": "Q113217",
+			"name": "Radu of Afumați",
+			"wiki": "Radu_of_Afumați",
+			"office": "Q673697",
+			"from": "1522-10",
+			"to": "1523-03-14"
+		},
+		{
+			"wd": "Q3561910",
+			"name": "Vladislav III di Valacchia",
+			"wiki": "Vladislav_III_of_Wallachia",
+			"office": "Q673697",
+			"from": "1523-04",
+			"to": "1523-11"
+		},
+		{
+			"wd": "Q3417160",
+			"name": "Radu VI Bădica",
+			"wiki": "Radu_Bădica",
+			"office": "Q673697",
+			"from": "1523-11-18",
+			"to": "1524-01-29"
+		},
+		{
+			"wd": "Q113217",
+			"name": "Radu of Afumați",
+			"wiki": "Radu_of_Afumați",
+			"office": "Q673697",
+			"from": "1524-01-29",
+			"to": "1524-06-26"
+		},
+		{
+			"wd": "Q3561910",
+			"name": "Vladislav III di Valacchia",
+			"wiki": "Vladislav_III_of_Wallachia",
+			"office": "Q673697",
+			"from": "1524-06",
+			"to": "1524-09"
+		},
+		{
+			"wd": "Q113217",
+			"name": "Radu of Afumați",
+			"wiki": "Radu_of_Afumați",
+			"office": "Q673697",
+			"from": "1524-09",
+			"to": "1525-04-29"
+		},
+		{
+			"wd": "Q3561910",
+			"name": "Vladislav III di Valacchia",
+			"wiki": "Vladislav_III_of_Wallachia",
+			"office": "Q673697",
+			"from": "1525-04-29",
+			"to": "1525-08"
+		},
+		{
+			"wd": "Q113217",
+			"name": "Radu of Afumați",
+			"wiki": "Radu_of_Afumați",
+			"office": "Q673697",
+			"from": "1525-08-28",
+			"to": "1529-01-12"
+		},
+		{
+			"wd": "Q2436680",
+			"name": "Moise of Wallachia",
+			"wiki": "Moise_of_Wallachia",
+			"office": "Q673697",
+			"from": "1529-01-12",
+			"to": "1530-09-08"
+		},
+		{
+			"wd": "Q617436",
+			"name": "Basarab VI",
+			"wiki": "Basarab_VI",
+			"office": "Q673697",
+			"from": "1529-01-16",
+			"to": "1529-02-15"
+		},
+		{
+			"wd": "Q912149",
+			"name": "Vlad VI Înecatul",
+			"wiki": "Vlad_VI_Înecatul",
+			"office": "Q673697",
+			"from": "1530-06-14",
+			"to": "1532-09-28"
+		},
+		{
+			"wd": "Q839413",
+			"name": "Vlad VII Vintilă",
+			"wiki": "Vlad_Vintilă_de_la_Slatina",
+			"office": "Q673697",
+			"from": "1532-09-28",
+			"to": "1534-09"
+		},
+		{
+			"wd": "Q2621323",
+			"name": "Radu Paisie",
+			"wiki": "Radu_Paisie",
+			"office": "Q673697",
+			"from": "1534-09",
+			"to": "1535-11"
+		},
+		{
+			"wd": "Q839413",
+			"name": "Vlad VII Vintilă",
+			"wiki": "Vlad_Vintilă_de_la_Slatina",
+			"office": "Q673697",
+			"from": "1534-11",
+			"to": "1535-06-20"
+		},
+		{
+			"wd": "Q2621323",
+			"name": "Radu Paisie",
+			"wiki": "Radu_Paisie",
+			"office": "Q673697",
+			"from": "1535-06-22",
+			"to": "1536-02"
+		},
+		{
+			"wd": "Q2621323",
+			"name": "Radu Paisie",
+			"wiki": "Radu_Paisie",
+			"office": "Q673697",
+			"from": "1536-02",
+			"to": "1539-06"
+		},
+		{
+			"wd": "Q2621323",
+			"name": "Radu Paisie",
+			"wiki": "Radu_Paisie",
+			"office": "Q673697",
+			"from": "1539-09",
+			"to": "1544-04"
+		},
+		{
+			"wd": "Q24038567",
+			"name": "Q24038567",
+			"office": "Q673697",
+			"from": "1544-04",
+			"to": "1544-06"
+		},
+		{
+			"wd": "Q2621323",
+			"name": "Radu Paisie",
+			"wiki": "Radu_Paisie",
+			"office": "Q673697",
+			"from": "1544-07",
+			"to": "1545-03-04"
+		},
+		{
+			"wd": "Q935316",
+			"name": "Mircea the Shepherd",
+			"wiki": "Mircea_the_Shepherd",
+			"office": "Q673697",
+			"from": "1545-01",
+			"to": "1552-11-26"
+		},
+		{
+			"wd": "Q1763856",
+			"name": "Radu VIII Ilias Haidăul",
+			"wiki": "Radu_Ilie_Haidăul",
+			"office": "Q673697",
+			"from": "1552-11-26",
+			"to": "1553-05-21"
+		},
+		{
+			"wd": "Q935316",
+			"name": "Mircea the Shepherd",
+			"wiki": "Mircea_the_Shepherd",
+			"office": "Q673697",
+			"from": "1553-05-21",
+			"to": "1554-03-10"
+		},
+		{
+			"wd": "Q977393",
+			"name": "Pătraşcu cel Bun",
+			"wiki": "Pătrașcu_the_Good",
+			"office": "Q673697",
+			"from": "1554-05",
+			"to": "1558-01-05"
+		},
+		{
+			"wd": "Q935316",
+			"name": "Mircea the Shepherd",
+			"wiki": "Mircea_the_Shepherd",
+			"office": "Q673697",
+			"from": "1558-01",
+			"to": "1559-10-01"
+		},
+		{
+			"wd": "Q2443197",
+			"name": "Peter the Younger",
+			"wiki": "Peter_the_Younger",
+			"office": "Q673697",
+			"from": "1559-10-01",
+			"to": "1568-06-18"
+		},
+		{
+			"wd": "Q2625355",
+			"name": "Alexandru II Mircea",
+			"wiki": "Alexander_II_Mircea",
+			"office": "Q673697",
+			"from": "1568-06-24",
+			"to": "1574-05-10"
+		},
+		{
+			"wd": "Q3560318",
+			"name": "Vintilă di Valacchia",
+			"wiki": "Vintilă_of_Wallachia",
+			"office": "Q673697",
+			"from": "1574-05-01",
+			"to": "1574-05-13"
+		},
+		{
+			"wd": "Q2625355",
+			"name": "Alexandru II Mircea",
+			"wiki": "Alexander_II_Mircea",
+			"office": "Q673697",
+			"from": "1574-05",
+			"to": "1577-09-21"
+		},
+		{
+			"wd": "Q942690",
+			"name": "Mihnea Turcitul",
+			"wiki": "Mihnea_Turcitul",
+			"office": "Q673697",
+			"from": "1577-09-21",
+			"to": "1583-07"
+		},
+		{
+			"wd": "Q684905",
+			"name": "Petru Cercel",
+			"wiki": "Petru_Cercel",
+			"office": "Q673697",
+			"from": "1583-07",
+			"to": "1585-04-06"
+		},
+		{
+			"wd": "Q942690",
+			"name": "Mihnea Turcitul",
+			"wiki": "Mihnea_Turcitul",
+			"office": "Q673697",
+			"from": "1585-04-06",
+			"to": "1589-07-19"
+		},
+		{
+			"wd": "Q137823872",
+			"name": "Vlad Vodă Miloș",
+			"office": "Q673697",
+			"from": "1589-07-19",
+			"to": "1589-08-06"
+		},
+		{
+			"wd": "Q942690",
+			"name": "Mihnea Turcitul",
+			"wiki": "Mihnea_Turcitul",
+			"office": "Q673697",
+			"from": "1589-08-06",
+			"to": "1591-05-19"
+		},
+		{
+			"wd": "Q2468346",
+			"name": "Ștefan Surdul",
+			"wiki": "Ștefan_Surdul",
+			"office": "Q673697",
+			"from": "1591-05",
+			"to": "1592-08"
+		},
+		{
+			"wd": "Q612872",
+			"name": "Alexander III the Bad",
+			"wiki": "Alexander_III_the_Bad",
+			"office": "Q673697",
+			"from": "1592-11",
+			"to": "1593-09"
+		},
+		{
+			"wd": "Q118755",
+			"name": "Michael the Brave",
+			"wiki": "Michael_the_Brave",
+			"office": "Q673697",
+			"from": "1593-09",
+			"to": "1600-09"
+		},
+		{
+			"wd": "Q969007",
+			"name": "Simion Movilă",
+			"wiki": "Simion_Movilă",
+			"office": "Q673697",
+			"from": "1600-10",
+			"to": "1601-07-03"
+		},
+		{
+			"wd": "Q969007",
+			"name": "Simion Movilă",
+			"wiki": "Simion_Movilă",
+			"office": "Q673697",
+			"from": "1601-08",
+			"to": "1602-08"
+		},
+		{
+			"wd": "Q1334276",
+			"name": "Radu Mihnea",
+			"wiki": "Radu_Mihnea",
+			"office": "Q673697",
+			"from": "1601-11",
+			"to": "1602-03"
+		},
+		{
+			"wd": "Q542661",
+			"name": "Radu Șerban",
+			"wiki": "Radu_Șerban",
+			"office": "Q673697",
+			"from": "1602-03",
+			"to": "1610-12"
+		},
+		{
+			"wd": "Q1334276",
+			"name": "Radu Mihnea",
+			"wiki": "Radu_Mihnea",
+			"office": "Q673697",
+			"from": "1611-04",
+			"to": "1611-05"
+		},
+		{
+			"wd": "Q542661",
+			"name": "Radu Șerban",
+			"wiki": "Radu_Șerban",
+			"office": "Q673697",
+			"from": "1611-07",
+			"to": "1611-09"
+		},
+		{
+			"wd": "Q1334276",
+			"name": "Radu Mihnea",
+			"wiki": "Radu_Mihnea",
+			"office": "Q673697",
+			"from": "1611-09",
+			"to": "1616-07"
+		},
+		{
+			"wd": "Q2986611",
+			"name": "Gabriel Movilă",
+			"wiki": "Gabriel_Movilă",
+			"office": "Q673697",
+			"from": "1616-08",
+			"to": "1616-09"
+		},
+		{
+			"wd": "Q2470321",
+			"name": "Alexandre Iliaș",
+			"wiki": "Alexandru_Iliaș",
+			"office": "Q673697",
+			"from": "1616-09",
+			"to": "1618-05"
+		},
+		{
+			"wd": "Q2986611",
+			"name": "Gabriel Movilă",
+			"wiki": "Gabriel_Movilă",
+			"office": "Q673697",
+			"from": "1618-06",
+			"to": "1620-07"
+		},
+		{
+			"wd": "Q1334276",
+			"name": "Radu Mihnea",
+			"wiki": "Radu_Mihnea",
+			"office": "Q673697",
+			"from": "1620-08",
+			"to": "1623-08"
+		},
+		{
+			"wd": "Q1371087",
+			"name": "Alexandru Coconul",
+			"wiki": "Alexandru_Coconul",
+			"office": "Q673697",
+			"from": "1623-08-24",
+			"to": "1627-11-13"
+		},
+		{
+			"wd": "Q2470321",
+			"name": "Alexandre Iliaș",
+			"wiki": "Alexandru_Iliaș",
+			"office": "Q673697",
+			"from": "1628-01",
+			"to": "1629-10"
+		},
+		{
+			"wd": "Q3023709",
+			"name": "Leon Tomșa",
+			"wiki": "Leon_Tomșa",
+			"office": "Q673697",
+			"from": "1629",
+			"to": "1632"
+		},
+		{
+			"wd": "Q1998178",
+			"name": "Mihnea III",
+			"wiki": "Mihnea_III",
+			"office": "Q673697",
+			"from": "1658",
+			"to": "1659"
+		},
+		{
+			"wd": "Q2657808",
+			"name": "George Ghica",
+			"wiki": "George_Ghica",
+			"office": "Q673697",
+			"from": "1659-11-30",
+			"to": "1660-09-11"
+		},
+		{
+			"wd": "Q171419",
+			"name": "Grigore I Ghica",
+			"wiki": "Grigore_I_Ghica",
+			"office": "Q673697",
+			"from": "1660-09-01",
+			"to": "1664-12"
+		},
+		{
+			"wd": "Q3417165",
+			"name": "Radu Leon",
+			"wiki": "Radu_Leon",
+			"office": "Q673697",
+			"from": "1664",
+			"to": "1669"
+		},
+		{
+			"wd": "Q2715816",
+			"name": "Antonie Vodă din Popești",
+			"wiki": "Antonie_Vodă_din_Popești",
+			"office": "Q673697",
+			"from": "1669-03",
+			"to": "1672-02"
+		},
+		{
+			"wd": "Q171419",
+			"name": "Grigore I Ghica",
+			"wiki": "Grigore_I_Ghica",
+			"office": "Q673697",
+			"from": "1672-03",
+			"to": "1673-11"
+		},
+		{
+			"wd": "Q1060439",
+			"name": "George Ducas",
+			"wiki": "George_Ducas",
+			"office": "Q673697",
+			"from": "1674-11",
+			"to": "1678-11-29"
+		},
+		{
+			"wd": "Q127422",
+			"name": "Ștefan Cantacuzino",
+			"wiki": "Ștefan_Cantacuzino",
+			"office": "Q673697",
+			"from": "1714",
+			"to": "1716"
+		},
+		{
+			"wd": "Q927783",
+			"name": "Nicholas Mavrocordatos",
+			"wiki": "Nicholas_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1715",
+			"to": "1716"
+		},
+		{
+			"wd": "Q2709447",
+			"name": "John Mavrocordatos",
+			"wiki": "John_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1716",
+			"to": "1719"
+		},
+		{
+			"wd": "Q927783",
+			"name": "Nicholas Mavrocordatos",
+			"wiki": "Nicholas_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1719",
+			"to": "1730"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1730",
+			"to": "1730"
+		},
+		{
+			"wd": "Q1377690",
+			"name": "Mihai Racoviță",
+			"wiki": "Mihai_Racoviță",
+			"office": "Q673697",
+			"from": "1730",
+			"to": "1731"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1731",
+			"to": "1733"
+		},
+		{
+			"wd": "Q684953",
+			"name": "Grigore II Ghica",
+			"wiki": "Grigore_II_Ghica",
+			"office": "Q673697",
+			"from": "1733",
+			"to": "1735"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1735",
+			"to": "1741"
+		},
+		{
+			"wd": "Q1377690",
+			"name": "Mihai Racoviță",
+			"wiki": "Mihai_Racoviță",
+			"office": "Q673697",
+			"from": "1741",
+			"to": "1744"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1744",
+			"to": "1748"
+		},
+		{
+			"wd": "Q684953",
+			"name": "Grigore II Ghica",
+			"wiki": "Grigore_II_Ghica",
+			"office": "Q673697",
+			"from": "1748",
+			"to": "1752"
+		},
+		{
+			"wd": "Q2585700",
+			"name": "Matei Ghica",
+			"wiki": "Matei_Ghica",
+			"office": "Q673697",
+			"from": "1752-09-03",
+			"to": "1753-07-03"
+		},
+		{
+			"wd": "Q614097",
+			"name": "Constantin Racoviță",
+			"wiki": "Constantin_Racoviță",
+			"office": "Q673697",
+			"from": "1753",
+			"to": "1756"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1756",
+			"to": "1758"
+		},
+		{
+			"wd": "Q2585723",
+			"name": "Scarlat Ghica",
+			"wiki": "Scarlat_Ghica",
+			"office": "Q673697",
+			"from": "1758",
+			"to": "1761"
+		},
+		{
+			"wd": "Q1051934",
+			"name": "Constantine Mavrocordatos",
+			"wiki": "Constantine_Mavrocordatos",
+			"office": "Q673697",
+			"from": "1761",
+			"to": "1763"
+		},
+		{
+			"wd": "Q614097",
+			"name": "Constantin Racoviță",
+			"wiki": "Constantin_Racoviță",
+			"office": "Q673697",
+			"from": "1763",
+			"to": "1764"
+		},
+		{
+			"wd": "Q3594596",
+			"name": "Ștefan Racoviță",
+			"wiki": "Ștefan_Racoviță",
+			"office": "Q673697",
+			"from": "1764-02-08",
+			"to": "1765-08-29"
+		},
+		{
+			"wd": "Q2585723",
+			"name": "Scarlat Ghica",
+			"wiki": "Scarlat_Ghica",
+			"office": "Q673697",
+			"from": "1765",
+			"to": "1766"
+		},
+		{
+			"wd": "Q2715830",
+			"name": "Alexandru Ghica",
+			"wiki": "Alexandru_Ghica",
+			"office": "Q673697",
+			"from": "1766",
+			"to": "1768"
+		},
+		{
+			"wd": "Q2641192",
+			"name": "Grigore III Ghica",
+			"wiki": "Grigore_III_Ghica",
+			"office": "Q673697",
+			"from": "1768",
+			"to": "1769"
+		},
+		{
+			"wd": "Q2585750",
+			"name": "Emanuel Giani Ruset",
+			"wiki": "Emanuel_Giani_Ruset",
+			"office": "Q673697",
+			"from": "1770",
+			"to": "1771"
+		},
+		{
+			"wd": "Q565628",
+			"name": "Alexander Ypsilantis",
+			"wiki": "Alexander_Ypsilantis_(1725–1805)",
+			"office": "Q673697",
+			"from": "1771",
+			"to": "1782"
+		},
+		{
+			"wd": "Q3340179",
+			"name": "Nicolae Caragea",
+			"wiki": "Nicholas_Caradja",
+			"office": "Q673697",
+			"from": "1782-01-15",
+			"to": "1783-07-17"
+		},
+		{
+			"wd": "Q743969",
+			"name": "Michael Drakos Soutzos",
+			"wiki": "Michael_Drakos_Soutzos",
+			"office": "Q673697",
+			"from": "1783-07-17",
+			"to": "1786-03-26"
+		},
+		{
+			"wd": "Q743969",
+			"name": "Michael Drakos Soutzos",
+			"wiki": "Michael_Drakos_Soutzos",
+			"office": "Q673697",
+			"from": "1791-03",
+			"to": "1793-01"
+		},
+		{
+			"wd": "Q2833904",
+			"name": "Alexander Mourousis",
+			"wiki": "Alexander_Mourouzis",
+			"office": "Q673697",
+			"from": "1793-01",
+			"to": "1796-08-28"
+		},
+		{
+			"wd": "Q565628",
+			"name": "Alexander Ypsilantis",
+			"wiki": "Alexander_Ypsilantis_(1725–1805)",
+			"office": "Q673697",
+			"from": "1796",
+			"to": "1797"
+		},
+		{
+			"wd": "Q2994983",
+			"name": "Konstantinos Hangerli",
+			"wiki": "Constantine_Hangerli",
+			"office": "Q673697",
+			"from": "1797",
+			"to": "1799"
+		},
+		{
+			"wd": "Q2833904",
+			"name": "Alexander Mourousis",
+			"wiki": "Alexander_Mourouzis",
+			"office": "Q673697",
+			"from": "1799-02-10",
+			"to": "1801-10-08"
+		},
+		{
+			"wd": "Q743969",
+			"name": "Michael Drakos Soutzos",
+			"wiki": "Michael_Drakos_Soutzos",
+			"office": "Q673697",
+			"from": "1801",
+			"to": "1802"
+		},
+		{
+			"wd": "Q2736708",
+			"name": "Alexandros Soutzos",
+			"wiki": "Alexandros_Soutzos",
+			"office": "Q673697",
+			"from": "1802-06-20",
+			"to": "1802-08-18"
+		},
+		{
+			"wd": "Q2272090",
+			"name": "Konstantinos Ypsilantis",
+			"wiki": "Constantine_Ypsilantis",
+			"office": "Q673697",
+			"from": "1806",
+			"to": "1812"
+		},
+		{
+			"wd": "Q2736708",
+			"name": "Alexandros Soutzos",
+			"wiki": "Alexandros_Soutzos",
+			"office": "Q673697",
+			"from": "1806-08-12",
+			"to": "1806-10-03"
+		},
+		{
+			"wd": "Q2736708",
+			"name": "Alexandros Soutzos",
+			"wiki": "Alexandros_Soutzos",
+			"office": "Q673697",
+			"from": "1806-12",
+			"to": "1806-12"
+		},
+		{
+			"wd": "Q1671921",
+			"name": "John Caradja",
+			"wiki": "John_Caradja",
+			"office": "Q673697",
+			"from": "1812",
+			"to": "1818"
+		},
+		{
+			"wd": "Q2736708",
+			"name": "Alexandros Soutzos",
+			"wiki": "Alexandros_Soutzos",
+			"office": "Q673697",
+			"from": "1818-07-05",
+			"to": "1821-01-19"
+		},
+		{
+			"wd": "Q2976924",
+			"name": "Scarlat Callimachi",
+			"wiki": "Scarlat_Callimachi_(hospodar)",
+			"office": "Q673697",
+			"from": "1821-01"
+		},
+		{
+			"wd": "Q319700",
+			"name": "Alexander Ypsilantis",
+			"wiki": "Alexander_Ypsilantis",
+			"office": "Q673697",
+			"from": "1821-04",
+			"to": "1821"
+		},
+		{
+			"wd": "Q1250238",
+			"name": "Stefan Bogoridi",
+			"wiki": "Stefan_Bogoridi",
+			"office": "Q673697",
+			"from": "1821",
+			"to": "1821"
+		},
+		{
+			"wd": "Q359108",
+			"name": "Tudor Vladimirescu",
+			"wiki": "Tudor_Vladimirescu",
+			"office": "Q673697",
+			"from": "1821",
+			"to": "1821"
+		},
+		{
+			"wd": "Q658120",
+			"name": "Grigore IV Ghica",
+			"wiki": "Grigore_IV_Ghica",
+			"office": "Q673697",
+			"from": "1822",
+			"to": "1828"
+		},
+		{
+			"wd": "Q2005809",
+			"name": "Alexandru II Ghica",
+			"wiki": "Alexandru_II_Ghica",
+			"office": "Q673697",
+			"from": "1834-04-02",
+			"to": "1842-10-07"
+		},
+		{
+			"wd": "Q950507",
+			"name": "Gheorghe Bibescu",
+			"wiki": "Gheorghe_Bibescu",
+			"office": "Q673697",
+			"from": "1843-01-01",
+			"to": "1848-06-25"
+		},
+		{
+			"wd": "Q790321",
+			"name": "Barbu Dimitrie Știrbei",
+			"wiki": "Barbu_Dimitrie_Știrbei",
+			"office": "Q673697",
+			"from": "1848-06-16",
+			"to": "1856-03-25"
+		},
+		{
+			"wd": "Q127379",
+			"name": "Constantin Cantacuzino",
+			"wiki": "Constantin_Cantacuzino_(died_1877)",
+			"office": "Q673697",
+			"from": "1848",
+			"to": "1849"
+		},
+		{
+			"wd": "Q2005809",
+			"name": "Alexandru II Ghica",
+			"wiki": "Alexandru_II_Ghica",
+			"office": "Q673697",
+			"from": "1856",
+			"to": "1858"
+		},
+		{
+			"wd": "Q294832",
+			"name": "Alexandru Ioan Cuza",
+			"wiki": "Alexandru_Ioan_Cuza",
+			"office": "Q673697",
+			"from": "1859-01-24",
+			"to": "1862-02-05"
+		},
+		{
+			"wd": "Q3046902",
+			"name": "Catherine Salvaresso",
+			"wiki": "Catherine_Salvaresso",
+			"office": "Q673697"
+		},
+		{
+			"wd": "Q4942711",
+			"name": "Chiajna of Moldavia",
+			"wiki": "Doamna_Chiajna",
+			"office": "Q673697"
+		},
+		{
+			"wd": "Q3013104",
+			"name": "Dan III Danicul",
+			"wiki": "Dan_III_of_Wallachia",
+			"office": "Q673697"
+		},
+		{
+			"wd": "Q439595",
+			"name": "Milica Hrebeljanović",
+			"wiki": "Princess_Milica_of_Serbia",
+			"office": "Q673697"
+		},
+		{
+			"wd": "Q3339928",
+			"name": "Nicolae II Patrascu",
+			"wiki": "Nicolae_Pătrașcu",
+			"office": "Q673697"
+		}
+	]
+}

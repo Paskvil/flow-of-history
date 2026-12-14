@@ -1,0 +1,172 @@
+{
+	"wd": "Q8575586",
+	"name": "Umayyad Caliphate",
+	"wiki": "Umayyad_Caliphate",
+	"importance": 91,
+	"from": "661",
+	"to": "750-07",
+	"point": [
+		44.366111111,
+		33.315277777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12536"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q1337854"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12490507"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12544"
+		},
+		{
+			"type": "follows",
+			"wd": "Q246737"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2940142"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12490507"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q135742262"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q246737"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q67497236",
+			"name": "Umayyad Caliph",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q181154",
+			"name": "Mu'awiya I",
+			"wiki": "Mu'awiya_I",
+			"office": "Q67497236",
+			"from": "661-07-31",
+			"to": "680-04-30"
+		},
+		{
+			"wd": "Q217442",
+			"name": "Yazid I",
+			"wiki": "Yazid_I",
+			"office": "Q67497236",
+			"from": "680-04-30",
+			"to": "683-11-14"
+		},
+		{
+			"wd": "Q264210",
+			"name": "Mu'awiya II",
+			"wiki": "Mu'awiya_II",
+			"office": "Q67497236",
+			"from": "683-11-14",
+			"to": "684-06"
+		},
+		{
+			"wd": "Q298577",
+			"name": "Marwan I",
+			"wiki": "Marwan_I",
+			"office": "Q67497236",
+			"from": "684-06",
+			"to": "685-05-10"
+		},
+		{
+			"wd": "Q36788",
+			"name": "Abd al-Malik ibn Marwan",
+			"wiki": "Abd_al-Malik_ibn_Marwan",
+			"office": "Q67497236",
+			"from": "685-04-15",
+			"to": "705-10-08"
+		},
+		{
+			"wd": "Q284003",
+			"name": "Al-Walid I",
+			"wiki": "Al-Walid_I",
+			"office": "Q67497236",
+			"from": "705-10-13",
+			"to": "715-02-27"
+		},
+		{
+			"wd": "Q284233",
+			"name": "Sulayman ibn Abd al-Malik",
+			"wiki": "Sulayman_ibn_Abd_al-Malik",
+			"office": "Q67497236",
+			"from": "715-02-27",
+			"to": "717-09-28"
+		},
+		{
+			"wd": "Q298403",
+			"name": "Umar II",
+			"wiki": "Umar_ibn_Abd_al-Aziz",
+			"office": "Q67497236",
+			"from": "717-09-28",
+			"to": "720-02-09"
+		},
+		{
+			"wd": "Q314791",
+			"name": "Yazid II",
+			"wiki": "Yazid_II",
+			"office": "Q67497236",
+			"from": "720-02-13",
+			"to": "724-02-01"
+		},
+		{
+			"wd": "Q128332",
+			"name": "Hisham ibn Abd al-Malik",
+			"wiki": "Hisham_ibn_Abd_al-Malik",
+			"office": "Q67497236",
+			"from": "724-01-30",
+			"to": "743-02-10"
+		},
+		{
+			"wd": "Q128307",
+			"name": "Al-Walid II",
+			"wiki": "Al-Walid_II",
+			"office": "Q67497236",
+			"from": "743-02-10",
+			"to": "744-04-21"
+		},
+		{
+			"wd": "Q128413",
+			"name": "Yazid III",
+			"wiki": "Yazid_III",
+			"office": "Q67497236",
+			"from": "744-04-21",
+			"to": "744-10-08"
+		},
+		{
+			"wd": "Q128416",
+			"name": "Ibrahim ibn al-Walid",
+			"wiki": "Ibrahim_ibn_al-Walid",
+			"office": "Q67497236",
+			"from": "744-10-08",
+			"to": "744-12-08"
+		},
+		{
+			"wd": "Q128371",
+			"name": "Marwan II",
+			"wiki": "Marwan_II",
+			"office": "Q67497236",
+			"from": "744-12-08",
+			"to": "750-01-29"
+		}
+	]
+}

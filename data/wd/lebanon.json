@@ -1,0 +1,231 @@
+{
+	"wd": "Q822",
+	"name": "Lebanon",
+	"wiki": "Lebanon",
+	"importance": 330,
+	"state": true,
+	"from": "1943-11-22",
+	"point": [
+		35.766667,
+		33.833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q108865218"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22001564",
+			"name": "President of Lebanon",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q881189",
+			"name": "Charles Debbas",
+			"wiki": "Charles_Debbas",
+			"office": "Q22001564",
+			"from": "1926-09-01",
+			"to": "1934-01-02"
+		},
+		{
+			"wd": "Q880705",
+			"name": "Habib Pacha Es-Saad",
+			"wiki": "Habib_Pacha_Saad",
+			"office": "Q22001564",
+			"from": "1934-01-30",
+			"to": "1936-01-20"
+		},
+		{
+			"wd": "Q275070",
+			"name": "Émile Eddé",
+			"wiki": "Émile_Eddé",
+			"office": "Q22001564",
+			"from": "1936-01-20",
+			"to": "1941-04-04"
+		},
+		{
+			"wd": "Q887821",
+			"name": "Alfred Naqqache",
+			"wiki": "Alfred_Naqqache",
+			"office": "Q22001564",
+			"from": "1941-04-09",
+			"to": "1943-03-18"
+		},
+		{
+			"wd": "Q793339",
+			"name": "Ayoub Tabet",
+			"wiki": "Ayoub_Tabet",
+			"office": "Q22001564",
+			"from": "1943-03-18",
+			"to": "1943-07-22"
+		},
+		{
+			"wd": "Q889126",
+			"name": "Petro Trad",
+			"wiki": "Petro_Trad",
+			"office": "Q22001564",
+			"from": "1943-07-22",
+			"to": "1943-09-21"
+		},
+		{
+			"wd": "Q543316",
+			"name": "Bechara El Khoury",
+			"wiki": "Bechara_El_Khoury",
+			"office": "Q22001564",
+			"from": "1943-09-21",
+			"to": "1943-11-11"
+		},
+		{
+			"wd": "Q275070",
+			"name": "Émile Eddé",
+			"wiki": "Émile_Eddé",
+			"office": "Q22001564",
+			"from": "1943-11-11",
+			"to": "1943-11-22"
+		},
+		{
+			"wd": "Q543316",
+			"name": "Bechara El Khoury",
+			"wiki": "Bechara_El_Khoury",
+			"office": "Q22001564",
+			"from": "1943-11-22",
+			"to": "1952-09-18"
+		},
+		{
+			"wd": "Q365971",
+			"name": "Camille Chamoun",
+			"wiki": "Camille_Chamoun",
+			"office": "Q22001564",
+			"from": "1952-09-23",
+			"to": "1958-09-22"
+		},
+		{
+			"wd": "Q449407",
+			"name": "Fouad Chehab",
+			"wiki": "Fouad_Chehab",
+			"office": "Q22001564",
+			"from": "1958-09-23",
+			"to": "1964-09-22"
+		},
+		{
+			"wd": "Q537224",
+			"name": "Charles Helou",
+			"wiki": "Charles_Helou",
+			"office": "Q22001564",
+			"from": "1964-09-23",
+			"to": "1970-09-22"
+		},
+		{
+			"wd": "Q548748",
+			"name": "Suleiman Frangieh",
+			"wiki": "Suleiman_Frangieh",
+			"office": "Q22001564",
+			"from": "1970-09-23",
+			"to": "1976-09-22"
+		},
+		{
+			"wd": "Q733875",
+			"name": "Elias Sarkis",
+			"wiki": "Élias_Sarkis",
+			"office": "Q22001564",
+			"from": "1976-09-23",
+			"to": "1982-09-22"
+		},
+		{
+			"wd": "Q328776",
+			"name": "Amine Gemayel",
+			"wiki": "Amine_Gemayel",
+			"office": "Q22001564",
+			"from": "1982-09-23",
+			"to": "1988-09-22"
+		},
+		{
+			"wd": "Q363392",
+			"name": "Michel Aoun",
+			"wiki": "Michel_Aoun",
+			"office": "Q22001564",
+			"from": "1988-09-22",
+			"to": "1990-10-13"
+		},
+		{
+			"wd": "Q471263",
+			"name": "René Moawad",
+			"wiki": "René_Moawad",
+			"office": "Q22001564",
+			"from": "1989-11-05",
+			"to": "1989-11-22"
+		},
+		{
+			"wd": "Q118272",
+			"name": "Elias Hrawi",
+			"wiki": "Elias_Hrawi",
+			"office": "Q22001564",
+			"from": "1989-11-24",
+			"to": "1998-11-23"
+		},
+		{
+			"wd": "Q206479",
+			"name": "Émile Lahoud",
+			"wiki": "Émile_Lahoud",
+			"office": "Q22001564",
+			"from": "1998-11-24",
+			"to": "2007-11-24"
+		},
+		{
+			"wd": "Q314263",
+			"name": "Fouad Siniora",
+			"wiki": "Fouad_Siniora",
+			"office": "Q22001564",
+			"from": "2007-11-24",
+			"to": "2008-05-25"
+		},
+		{
+			"wd": "Q57427",
+			"name": "Michel Suleiman",
+			"wiki": "Michel_Suleiman",
+			"office": "Q22001564",
+			"from": "2008-05-25",
+			"to": "2014-05-24"
+		},
+		{
+			"wd": "Q3514836",
+			"name": "Tammam Salam",
+			"wiki": "Tammam_Salam",
+			"office": "Q22001564",
+			"from": "2014-05-25",
+			"to": "2016-10-31"
+		},
+		{
+			"wd": "Q363392",
+			"name": "Michel Aoun",
+			"wiki": "Michel_Aoun",
+			"office": "Q22001564",
+			"from": "2016-10-31",
+			"to": "2022-10-30"
+		},
+		{
+			"wd": "Q29033962",
+			"name": "Joseph Aoun",
+			"wiki": "Joseph_Aoun",
+			"office": "Q22001564",
+			"from": "2025-01-09"
+		},
+		{
+			"wd": "Q3383085",
+			"name": "Pierre-Georges Arlabosse",
+			"wiki": "Pierre-Georges_Arlabosse",
+			"office": "Q22001564"
+		},
+		{
+			"wd": "Q2739169",
+			"name": "Privat-Antoine Aubouard",
+			"wiki": "Privat-Antoine_Aubouard",
+			"office": "Q22001564"
+		}
+	]
+}

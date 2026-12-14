@@ -1,0 +1,19 @@
+{
+	"wd": "Q2043564",
+	"name": "Shamkhalate of Tarki",
+	"wiki": "Shamkhalate_of_Tarki",
+	"importance": 18,
+	"from": "1200~c",
+	"to": "1867",
+	"point": [
+		47.498611,
+		42.947222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q23500515"
+		}
+	]
+}

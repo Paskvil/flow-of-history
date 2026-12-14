@@ -1,0 +1,289 @@
+{
+	"wd": "Q199442",
+	"name": "Kingdom of Aragon",
+	"wiki": "Kingdom_of_Aragon",
+	"importance": 71,
+	"from": "1035",
+	"to": "1707-06-29",
+	"point": [
+		-0.9,
+		41.65
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1235737"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1297894"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2991433"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4040"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q90398753"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1235737"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1297894"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15695801"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2991433"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3572054"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q24349189",
+			"name": "Monarch of the kingdom of Aragon",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q58631963",
+			"name": "monarch of the Crown of Aragon",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q379792",
+			"name": "Ramiro I of Aragon",
+			"wiki": "Ramiro_I_of_Aragon",
+			"office": "Q24349189",
+			"from": "1035-10-24",
+			"to": "1063-05-14"
+		},
+		{
+			"wd": "Q344802",
+			"name": "Sancho Ramírez",
+			"wiki": "Sancho_Ramírez",
+			"office": "Q24349189",
+			"from": "1063",
+			"to": "1094"
+		},
+		{
+			"wd": "Q379748",
+			"name": "Peter I of Aragon and Pamplona",
+			"wiki": "Peter_I_of_Aragon_and_Pamplona",
+			"office": "Q24349189",
+			"from": "1094",
+			"to": "1104"
+		},
+		{
+			"wd": "Q81833",
+			"name": "Alphonse the Battler",
+			"wiki": "Alfonso_the_Battler",
+			"office": "Q24349189",
+			"from": "1104",
+			"to": "1134"
+		},
+		{
+			"wd": "Q316194",
+			"name": "Ramiro II of Aragon",
+			"wiki": "Ramiro_II_of_Aragon",
+			"office": "Q24349189",
+			"from": "1134-10-06",
+			"to": "1137-11-20"
+		},
+		{
+			"wd": "Q235409",
+			"name": "Petronilla of Aragon",
+			"wiki": "Petronilla_of_Aragon",
+			"office": "Q24349189",
+			"from": "1137-11-20",
+			"to": "1164-07-25"
+		},
+		{
+			"wd": "Q299156",
+			"name": "Alfonso II of Aragon",
+			"wiki": "Alfonso_II_of_Aragon",
+			"office": "Q58631963",
+			"from": "1164-11-18",
+			"to": "1196-05-02"
+		},
+		{
+			"wd": "Q299156",
+			"name": "Alfonso II of Aragon",
+			"wiki": "Alfonso_II_of_Aragon",
+			"office": "Q24349189",
+			"from": "1164-11-18",
+			"to": "1196-05-02"
+		},
+		{
+			"wd": "Q315058",
+			"name": "Peter II of Aragon",
+			"wiki": "Peter_II_of_Aragon",
+			"office": "Q58631963",
+			"from": "1196",
+			"to": "1213"
+		},
+		{
+			"wd": "Q212052",
+			"name": "James I of Aragon",
+			"wiki": "James_I_of_Aragon",
+			"office": "Q58631963",
+			"from": "1213",
+			"to": "1276-08-03"
+		},
+		{
+			"wd": "Q336855",
+			"name": "Alfonso III of Aragon",
+			"wiki": "Alfonso_III_of_Aragon",
+			"office": "Q58631963",
+			"from": "1285",
+			"to": "1291"
+		},
+		{
+			"wd": "Q312735",
+			"name": "James II of Aragon",
+			"wiki": "James_II_of_Aragon",
+			"office": "Q58631963",
+			"from": "1291",
+			"to": "1327-11-10"
+		},
+		{
+			"wd": "Q380088",
+			"name": "Alfonso IV of Aragon",
+			"wiki": "Alfonso_IV_of_Aragon",
+			"office": "Q58631963",
+			"from": "1327-11-18",
+			"to": "1336-02-01"
+		},
+		{
+			"wd": "Q336823",
+			"name": "Peter IV of Aragon",
+			"wiki": "Peter_IV_of_Aragon",
+			"office": "Q58631963",
+			"from": "1336-02-09",
+			"to": "1387-01-13"
+		},
+		{
+			"wd": "Q358374",
+			"name": "John I of Aragon",
+			"wiki": "John_I_of_Aragon",
+			"office": "Q58631963",
+			"from": "1387-01-13",
+			"to": "1396-05-27"
+		},
+		{
+			"wd": "Q332681",
+			"name": "Martin of Aragon",
+			"wiki": "Martin_of_Aragon",
+			"office": "Q58631963",
+			"from": "1396-05-27",
+			"to": "1410-06-09"
+		},
+		{
+			"wd": "Q47412",
+			"name": "Ferdinand I of Aragon",
+			"wiki": "Ferdinand_I_of_Aragon",
+			"office": "Q58631963",
+			"from": "1412-07-07",
+			"to": "1416-04-11"
+		},
+		{
+			"wd": "Q312304",
+			"name": "Alfonso V of Aragon",
+			"wiki": "Alfonso_V_of_Aragon",
+			"office": "Q58631963",
+			"from": "1416-04-11",
+			"to": "1458-07-06"
+		},
+		{
+			"wd": "Q312328",
+			"name": "John II of Aragon",
+			"wiki": "John_II_of_Aragon",
+			"office": "Q58631963",
+			"from": "1458-07-06",
+			"to": "1479-01-29"
+		},
+		{
+			"wd": "Q12860",
+			"name": "Ferdinand II of Aragon",
+			"wiki": "Ferdinand_II_of_Aragon",
+			"office": "Q58631963",
+			"from": "1479-01-29",
+			"to": "1516-02-02"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles V, Holy Roman Emperor",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"office": "Q58631963",
+			"from": "1516-02-12",
+			"to": "1556-01-26"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q58631963",
+			"from": "1556-01-26",
+			"to": "1598-09-13"
+		},
+		{
+			"wd": "Q34464",
+			"name": "Philip III of Spain",
+			"wiki": "Philip_III_of_Spain",
+			"office": "Q58631963",
+			"from": "1598-09-13",
+			"to": "1621-03-31"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip IV of Spain",
+			"wiki": "Philip_IV_of_Spain",
+			"office": "Q58631963",
+			"from": "1621-03-31",
+			"to": "1665-09-17"
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles II of Spain",
+			"wiki": "Charles_II_of_Spain",
+			"office": "Q58631963",
+			"from": "1665-09-17",
+			"to": "1700-11-01"
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip V of Spain",
+			"wiki": "Philip_V_of_Spain",
+			"office": "Q58631963",
+			"from": "1700-11-16",
+			"to": "1706-06-29"
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles VI, Holy Roman Emperor",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"office": "Q58631963",
+			"from": "1706-06-29",
+			"to": "1714-09-07"
+		}
+	]
+}

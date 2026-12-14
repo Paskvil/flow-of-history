@@ -1,0 +1,19 @@
+{
+	"wd": "Q156111",
+	"name": "General Government",
+	"wiki": "General_Government",
+	"importance": 50,
+	"from": "1939",
+	"to": "1945",
+	"point": [
+		19.936666666,
+		50.054722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q207272"
+		}
+	]
+}

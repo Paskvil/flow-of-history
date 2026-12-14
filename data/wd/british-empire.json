@@ -1,0 +1,19 @@
+{
+	"wd": "Q8680",
+	"name": "British Empire",
+	"wiki": "British_Empire",
+	"importance": 171,
+	"from": "1583",
+	"to": "1997",
+	"point": [
+		-0.1275,
+		51.507222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q617219"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q63135869",
+	"name": "Ayyubid Sultanate",
+	"wiki": "Ayyubid_Sultanate",
+	"importance": 13,
+	"from": "1171",
+	"to": "1250-07",
+	"point": [
+		37.16,
+		36.2
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q189545"
+		}
+	]
+}

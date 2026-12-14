@@ -1,0 +1,39 @@
+{
+	"wd": "Q545205",
+	"name": "Transcaucasian Socialist Federative Soviet Republic",
+	"wiki": "Transcaucasian_Socialist_Federative_Soviet_Republic",
+	"importance": 68,
+	"from": "1922-03-12",
+	"to": "1936",
+	"point": [
+		44.783333,
+		41.716667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q140889072"
+		},
+		{
+			"type": "follows",
+			"wd": "Q55659450"
+		},
+		{
+			"type": "follows",
+			"wd": "Q90579326"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q130229"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q131337"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q132856"
+		}
+	]
+}

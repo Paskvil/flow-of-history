@@ -1,0 +1,19 @@
+{
+	"wd": "Q625649",
+	"name": "Aram-Damascus",
+	"wiki": "Aram-Damascus",
+	"importance": 32,
+	"from": "-1200~c",
+	"to": "-733",
+	"point": [
+		36.292,
+		33.513
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q163329"
+		}
+	]
+}

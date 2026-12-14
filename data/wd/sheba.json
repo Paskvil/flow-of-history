@@ -1,0 +1,19 @@
+{
+	"wd": "Q216068",
+	"name": "Sheba",
+	"wiki": "Sheba",
+	"importance": 47,
+	"from": "-999",
+	"to": "275",
+	"point": [
+		45.333333333,
+		15.45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q289577"
+		}
+	]
+}

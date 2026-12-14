@@ -1,0 +1,27 @@
+{
+	"wd": "Q467864",
+	"name": "People's Socialist Republic of Albania",
+	"wiki": "People's_Socialist_Republic_of_Albania",
+	"importance": 57,
+	"from": "1946-01-11",
+	"to": "1992-03-22",
+	"point": [
+		19.82,
+		41.33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q222"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19915237"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q777147"
+		}
+	]
+}

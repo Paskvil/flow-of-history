@@ -1,0 +1,27 @@
+{
+	"wd": "Q130229",
+	"name": "Georgian SSR",
+	"wiki": "Georgian_Soviet_Socialist_Republic",
+	"importance": 81,
+	"from": "1921-02-25",
+	"to": "1991",
+	"point": [
+		44.7833,
+		41.7167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q230"
+		},
+		{
+			"type": "follows",
+			"wd": "Q55659450"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q230"
+		}
+	]
+}

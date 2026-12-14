@@ -1,0 +1,23 @@
+{
+	"wd": "Q815731",
+	"name": "Principality of Bulgaria",
+	"wiki": "Principality_of_Bulgaria",
+	"importance": 49,
+	"from": "1878-03-03",
+	"to": "1908-09-22",
+	"point": [
+		23.33333333,
+		42.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q147909"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q147909"
+		}
+	]
+}

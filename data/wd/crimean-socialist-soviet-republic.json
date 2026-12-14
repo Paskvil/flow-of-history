@@ -1,0 +1,23 @@
+{
+	"wd": "Q1842362",
+	"name": "Crimean Socialist Soviet Republic",
+	"wiki": "Crimean_Socialist_Soviet_Republic",
+	"importance": 17,
+	"from": "1919-04-28",
+	"to": "1919-06-26",
+	"point": [
+		34.25,
+		45.25
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2703679"
+		}
+	]
+}

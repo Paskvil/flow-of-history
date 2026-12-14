@@ -1,0 +1,29 @@
+{
+	"wd": "Q2640598",
+	"name": "Kabardia",
+	"wiki": "Kabardia",
+	"importance": 24,
+	"to": "1825",
+	"point": [
+		43.616666666,
+		43.483333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1408764"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q16664206",
+			"name": "Grand Prince of Kabardia",
+			"via": "P1001"
+		}
+	]
+}

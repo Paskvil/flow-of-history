@@ -1,0 +1,17 @@
+{
+	"wd": "Q271925",
+	"name": "Sozopol",
+	"wiki": "Sozopol",
+	"importance": 56,
+	"point": [
+		27.694322,
+		42.418717
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q132106"
+		}
+	]
+}

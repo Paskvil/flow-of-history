@@ -1,0 +1,27 @@
+{
+	"wd": "Q156513",
+	"name": "Banat Republic",
+	"wiki": "Banat_Republic",
+	"importance": 32,
+	"from": "1918-11-01",
+	"to": "1918-11-15",
+	"point": [
+		21.23,
+		45.7597
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q203493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q696970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q376956"
+		}
+	]
+}

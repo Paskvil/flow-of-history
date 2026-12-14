@@ -1,0 +1,32 @@
+{
+	"wd": "Q107258515",
+	"name": "Pahlavi Iran",
+	"wiki": "Pahlavi_Iran",
+	"importance": 42,
+	"state": true,
+	"from": "1925-12-15",
+	"to": "1979-03-31",
+	"point": [
+		51.389722222,
+		35.688888888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q63158027"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3112669"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q794"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63158027"
+		}
+	]
+}

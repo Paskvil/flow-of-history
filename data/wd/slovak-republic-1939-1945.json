@@ -1,0 +1,27 @@
+{
+	"wd": "Q154401",
+	"name": "Slovak Republic",
+	"wiki": "Slovak_Republic_(1939–1945)",
+	"importance": 55,
+	"from": "1939-03-14",
+	"to": "1945",
+	"point": [
+		17.1,
+		48.13333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2454585"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2454585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12054842"
+		}
+	]
+}

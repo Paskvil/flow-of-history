@@ -1,0 +1,506 @@
+// the canvas: viewport (time <-> px), drawing, hit testing and pointer/wheel/keyboard input
+
+import { endOf, formatDate, formatYear, NOW, type Polity, type Ruler } from "./data";
+import { BAR_H, HEADER, LANE, laneY, NAME_H, type Layout } from "./layout";
+
+export const AXIS = 28; // height of the top and bottom axis strips
+export const MAX_PPY = 100; // max zoom: px per year
+export const MIN_YEAR = -3500;
+export const MAX_YEAR = Math.ceil(NOW) + 10;
+
+export interface Hit {
+	polity: Polity;
+	ruler?: Ruler;
+}
+
+export interface Hooks {
+	hue(p: Polity): number;
+	onClick(hit: Hit | null, year: number, e: MouseEvent): void;
+	onView(): void; // the visible range changed (for the URL)
+}
+
+const css = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+
+export class Timeline {
+	x0 = 0; // year at the left edge
+	ppy = 1; // px per year
+	scrollY = 0;
+	layout: Layout = { groups: [], laneOf: new Map(), height: 0 };
+	pinnedYear: number | null = null;
+	highlight: string | null = null; // polity id, e.g. from the info panel
+
+	private ctx: CanvasRenderingContext2D;
+	private w = 0;
+	private h = 0;
+	private mouse: { x: number; y: number } | null = null;
+	private hover: Hit | null = null;
+	private dirty = false;
+	private textWidths = new Map<string, number>();
+	private c = {
+		bg: css("--prussian"),
+		deep: css("--prussian-deep"),
+		rule: css("--rule"),
+		dim: css("--text-dim"),
+		text: css("--text"),
+		strong: css("--text-strong"),
+		gold: css("--gold"),
+	};
+	private font = { name: `500 11px "Martian Mono", monospace`, small: `10px "Martian Mono", monospace`, ruler: `11px "Schibsted Grotesk", sans-serif` };
+
+	constructor(
+		private canvas: HTMLCanvasElement,
+		private tip: HTMLElement,
+		private hooks: Hooks,
+	) {
+		this.ctx = canvas.getContext("2d")!;
+		new ResizeObserver(() => this.resize()).observe(canvas);
+		this.resize();
+		this.bindInput();
+		document.fonts.ready.then(() => {
+			this.textWidths.clear();
+			this.redraw();
+		});
+	}
+
+	// --- viewport ---------------------------------------------------------------
+
+	get width() {
+		return this.w;
+	}
+	X = (year: number) => (year - this.x0) * this.ppy;
+	year = (x: number) => this.x0 + x / this.ppy;
+	get range(): [number, number] {
+		return [this.x0, this.year(this.w)];
+	}
+	minPpy = () => this.w / (MAX_YEAR - MIN_YEAR);
+
+	/** shows the years [a, b] across the full width */
+	show(a: number, b: number) {
+		this.ppy = clamp(this.w / Math.max(b - a, 1e-3), this.minPpy(), MAX_PPY);
+		this.x0 = (a + b) / 2 - this.w / this.ppy / 2;
+		this.clampView();
+	}
+
+	/** zooms by `factor`, keeping the year under px `x` in place */
+	zoom(factor: number, x = this.w / 2) {
+		const at = this.year(x);
+		this.ppy = clamp(this.ppy * factor, this.minPpy(), MAX_PPY);
+		this.x0 = at - x / this.ppy;
+		this.clampView();
+	}
+
+	pan(dx: number, dy: number) {
+		this.x0 -= dx / this.ppy;
+		this.scrollY += dy;
+		this.clampView();
+	}
+
+	/** scrolls so a polity is in view (and its start, if it's off screen) */
+	reveal(p: Polity) {
+		const at = this.layout.laneOf.get(p.id);
+		if (at) {
+			const y = laneY(at.group, at.lane);
+			const plotH = this.h - 2 * AXIS;
+			if (y < this.scrollY || y + LANE > this.scrollY + plotH) this.scrollY = y - plotH / 3;
+		}
+		const [a, b] = this.range;
+		if (endOf(p) < a || p.f > b) this.x0 = p.f - (b - a) * 0.1;
+		this.clampView();
+	}
+
+	private clampView() {
+		const span = this.w / this.ppy;
+		this.x0 = clamp(this.x0, MIN_YEAR - span * 0.5, MAX_YEAR - span * 0.5);
+		this.scrollY = clamp(this.scrollY, 0, Math.max(0, this.layout.height - (this.h - 2 * AXIS) + 40));
+		this.redraw();
+		this.hooks.onView();
+	}
+
+	setLayout(l: Layout) {
+		this.layout = l;
+		this.clampView();
+	}
+
+	redraw() {
+		if (this.dirty) return;
+		this.dirty = true;
+		requestAnimationFrame(() => {
+			this.dirty = false;
+			this.draw();
+		});
+	}
+
+	private resize() {
+		const r = this.canvas.getBoundingClientRect();
+		const dpr = window.devicePixelRatio || 1;
+		const keep = this.w ? this.range : null;
+		this.w = r.width;
+		this.h = r.height;
+		this.canvas.width = Math.round(r.width * dpr);
+		this.canvas.height = Math.round(r.height * dpr);
+		this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+		if (keep) this.show(...keep);
+		else this.redraw();
+	}
+
+	// --- drawing ----------------------------------------------------------------
+
+	private draw() {
+		const { ctx, w, h, c } = this;
+		ctx.fillStyle = c.bg;
+		ctx.fillRect(0, 0, w, h);
+		const [ya, yb] = this.range;
+		const top = AXIS - this.scrollY; // content y -> screen y offset
+
+		ctx.save();
+		ctx.beginPath();
+		ctx.rect(0, AXIS, w, h - 2 * AXIS);
+		ctx.clip();
+		this.drawGrid();
+
+		const inView = (p: Polity) => endOf(p) + (p.tf ?? 0) / 2 >= ya && p.f - p.ff / 2 <= yb;
+		// connectors first, so bars cover their ends
+		for (const g of this.layout.groups)
+			for (const lane of g.lanes)
+				for (const p of lane.polities) if (p.after) this.drawConnectors(p, top);
+
+		for (const g of this.layout.groups) {
+			const gy = g.y + top;
+			if (gy > h || gy + HEADER + g.lanes.length * LANE < AXIS) continue;
+			// group header: sticky name, rule above
+			ctx.fillStyle = c.rule;
+			ctx.fillRect(0, gy + 0.5, w, 1);
+			ctx.font = this.font.small;
+			ctx.fillStyle = `hsl(${g.region.hue ?? 0} 45% 62%)`;
+			ctx.textBaseline = "middle";
+			ctx.fillText(g.region.name, 8, Math.max(gy + HEADER / 2, AXIS + HEADER / 2));
+			g.lanes.forEach((lane, i) => {
+				const ly = laneY(g, i) + top;
+				if (ly > h || ly + LANE < AXIS) return;
+				for (const p of lane.polities) if (inView(p)) this.drawPolity(p, ly);
+			});
+		}
+		this.drawCursor();
+		ctx.restore();
+
+		this.drawAxis(0, true);
+		this.drawAxis(h - AXIS, false);
+	}
+
+	private drawPolity(p: Polity, ly: number) {
+		const { ctx, c, w } = this;
+		const hue = this.hooks.hue(p);
+		const x0 = this.X(p.f - p.ff / 2);
+		const end = endOf(p);
+		const x1 = this.X(end + (p.tf ?? 0) / 2);
+		const by = ly + NAME_H;
+		const hot = this.hover?.polity === p || this.highlight === p.id;
+
+		// bar, with faded ends where the dates are uncertain
+		const fadeIn = this.X(p.f + p.ff / 2) - x0;
+		const fadeOut = x1 - this.X(end - (p.tf ?? 0) / 2);
+		const base = `hsl(${hue} 30% ${hot ? 24 : 19}%)`;
+		ctx.fillStyle = this.fill(x0, x1, base, fadeIn, fadeOut);
+		ctx.fillRect(x0, by, x1 - x0, BAR_H);
+
+		// rulers: alternating shades, overlapping terms in sub-rows
+		if (p.rulers) {
+			const rh = BAR_H / p.rows;
+			const [ya, yb] = this.range;
+			let i = 0;
+			for (const r of p.rulers) {
+				i++;
+				const re = endOf(r);
+				if (re < ya || r.f > yb || r.row >= p.rows) continue;
+				const rx0 = this.X(r.f);
+				const rx1 = Math.max(this.X(re), rx0 + 1);
+				const rhot = this.hover?.ruler === r;
+				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 46 : i % 2 ? 29 : 35}%)`;
+				const [ry, h] = r.alone ? [by, BAR_H] : [by + r.row * rh, rh];
+				ctx.fillRect(rx0, ry + 0.5, rx1 - rx0 - (rx1 - rx0 > 3 ? 1 : 0), h - 1);
+				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, c.strong);
+			}
+		}
+		if (hot) {
+			ctx.strokeStyle = c.gold;
+			ctx.lineWidth = 1;
+			ctx.strokeRect(Math.round(x0) + 0.5, by + 0.5, Math.round(x1 - x0) - 1, BAR_H - 1);
+		}
+		// name: sticks to the left edge while the bar is wider than the screen
+		const nx = Math.max(x0, 0) + 2;
+		if (x1 - nx > 24) {
+			ctx.save();
+			ctx.beginPath();
+			ctx.rect(nx, ly, Math.min(x1, w) - nx, NAME_H);
+			ctx.clip();
+			ctx.font = this.font.name;
+			ctx.textBaseline = "middle";
+			ctx.fillStyle = hot ? c.strong : `hsl(${hue} 40% 72%)`;
+			ctx.fillText(p.name, nx, ly + NAME_H / 2 + 1);
+			ctx.restore();
+		}
+	}
+
+	/** bar fill: flat, or a gradient when an uncertain end is wide enough to see */
+	private fill(x0: number, x1: number, color: string, fadeIn: number, fadeOut: number) {
+		const wdt = x1 - x0;
+		if (wdt <= 0 || (fadeIn < 2 && fadeOut < 2)) return color;
+		const g = this.ctx.createLinearGradient(x0, 0, x1, 0);
+		const clear = color.replace(")", " / 0)");
+		g.addColorStop(0, fadeIn >= 2 ? clear : color);
+		g.addColorStop(clamp(fadeIn / wdt, 0, 0.5), color);
+		g.addColorStop(clamp(1 - fadeOut / wdt, 0.5, 1), color);
+		g.addColorStop(1, fadeOut >= 2 ? clear : color);
+		return g;
+	}
+
+	/** draws text centred-left in [x0, x1] if it fits */
+	private label(text: string, x0: number, x1: number, y: number, font: string, color: string) {
+		const vx0 = Math.max(x0, 0);
+		const vx1 = Math.min(x1, this.w);
+		const tw = this.measure(text, font);
+		if (vx1 - vx0 < tw + 8) return;
+		const { ctx } = this;
+		ctx.font = font;
+		ctx.fillStyle = color;
+		ctx.textBaseline = "middle";
+		ctx.fillText(text, vx0 + 4, y + 0.5);
+	}
+
+	private measure(text: string, font: string) {
+		const key = font + text;
+		let wdt = this.textWidths.get(key);
+		if (wdt === undefined) {
+			this.ctx.font = font;
+			this.textWidths.set(key, (wdt = this.ctx.measureText(text).width));
+		}
+		return wdt;
+	}
+
+	private drawConnectors(p: Polity, top: number) {
+		const to = this.layout.laneOf.get(p.id);
+		if (!to) return;
+		const { ctx } = this;
+		for (const id of p.after!) {
+			const from = this.layout.laneOf.get(id);
+			if (!from || (from.group === to.group && from.lane === to.lane)) continue;
+			const pred = from.group.lanes[from.lane].polities.find((q) => q.id === id)!;
+			const ax = this.X(endOf(pred));
+			const bx = this.X(p.f);
+			if (Math.max(ax, bx) < 0 || Math.min(ax, bx) > this.w) continue;
+			const ay = laneY(from.group, from.lane) + top + NAME_H + BAR_H / 2;
+			const by = laneY(to.group, to.lane) + top + NAME_H + BAR_H / 2;
+			// long connectors cross everything in between: only for the polity in focus
+			const focus = [this.highlight, this.hover?.polity.id];
+			const hot = focus.includes(p.id) || focus.includes(id);
+			if (!hot && (from.group !== to.group || Math.abs(from.lane - to.lane) > 3)) continue;
+			const dx = Math.max(Math.abs(bx - ax) / 2, 12);
+			ctx.strokeStyle = hot ? this.c.gold : this.c.dim;
+			ctx.globalAlpha = hot ? 0.9 : 0.35;
+			ctx.lineWidth = 1;
+			ctx.beginPath();
+			ctx.moveTo(ax, ay);
+			ctx.bezierCurveTo(ax + dx, ay, bx - dx, by, bx, by);
+			ctx.stroke();
+			ctx.globalAlpha = 1;
+		}
+	}
+
+	/** tick step in years for the current zoom, and minor ticks per step */
+	private ticks(): [number, number] {
+		for (const [step, minor] of [[1, 1], [2, 2], [5, 5], [10, 5], [20, 4], [50, 5], [100, 5], [200, 4], [500, 5], [1000, 5]] as const)
+			if (step * this.ppy >= 72) return [step, minor];
+		return [2000, 4];
+	}
+
+	/** year values on tick marks: historical numbering, so "500 BC" sits at astronomical -499 */
+	private *tickYears(step: number) {
+		const [a, b] = this.range;
+		const hist = (y: number) => (y <= 0 ? y - 1 : y);
+		for (let v = Math.floor(hist(a) / step) * step; v <= hist(b) + step; v += step) yield { v, pos: v < 0 ? v + 1 : v === 0 ? 1 : v };
+	}
+
+	private drawGrid() {
+		const { ctx } = this;
+		const [step] = this.ticks();
+		ctx.fillStyle = this.c.rule;
+		ctx.globalAlpha = 0.45;
+		for (const { pos } of this.tickYears(step)) ctx.fillRect(Math.round(this.X(pos)), AXIS, 1, this.h - 2 * AXIS);
+		ctx.globalAlpha = 1;
+	}
+
+	private drawAxis(y: number, isTop: boolean) {
+		const { ctx, c, w } = this;
+		ctx.fillStyle = c.deep;
+		ctx.fillRect(0, y, w, AXIS);
+		ctx.fillStyle = c.rule;
+		ctx.fillRect(0, isTop ? y + AXIS - 1 : y, w, 1);
+		const [step, minor] = this.ticks();
+		ctx.font = this.font.small;
+		ctx.textBaseline = "middle";
+		const edge = isTop ? y + AXIS - 1 : y + 1;
+		const dir = isTop ? -1 : 1;
+		for (const { v, pos } of this.tickYears(step)) {
+			const x = Math.round(this.X(pos)) + 0.5;
+			ctx.fillStyle = c.dim;
+			ctx.fillRect(x - 0.5, Math.min(edge, edge + dir * 7), 1, 7);
+			if (minor > 1 && (step / minor) * this.ppy >= 8)
+				for (let k = 1; k < minor; k++) {
+					const mx = Math.round(this.X(pos + (k * step) / minor));
+					ctx.fillRect(mx, Math.min(edge, edge + dir * 3), 1, 3);
+				}
+			ctx.fillStyle = c.text;
+			ctx.fillText(v === 0 ? "AD 1" : v < 0 ? `${-v} BC` : `${v}`, x + 4, y + AXIS / 2 + (isTop ? -2 : 2));
+		}
+		// the cursor's year, on both axes
+		const cy = this.cursorYear();
+		if (cy !== null) {
+			const x = this.X(cy);
+			const text = this.yearLabel(cy);
+			const tw = this.measure(text, this.font.small) + 12;
+			const lx = clamp(x - tw / 2, 0, w - tw);
+			ctx.fillStyle = c.gold;
+			ctx.fillRect(lx, y + 4, tw, AXIS - 8);
+			ctx.fillStyle = c.deep;
+			ctx.fillText(text, lx + 6, y + AXIS / 2 + 0.5);
+		}
+	}
+
+	private cursorYear() {
+		if (this.mouse) return this.year(this.mouse.x);
+		return this.pinnedYear;
+	}
+
+	/** "1453" or "May 1453" once months are wide enough to matter */
+	yearLabel(y: number) {
+		const yr = Math.floor(y);
+		if (this.ppy < 24) return formatYear(yr);
+		const m = Math.floor((y - yr) * 12);
+		return `${["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m]} ${formatYear(yr)}`;
+	}
+
+	private drawCursor() {
+		const { ctx, c } = this;
+		const line = (year: number, alpha: number) => {
+			const x = Math.round(this.X(year)) + 0.5;
+			ctx.fillStyle = c.gold;
+			ctx.globalAlpha = alpha;
+			ctx.fillRect(x - 0.5, AXIS, 1, this.h - 2 * AXIS);
+			ctx.globalAlpha = 1;
+		};
+		if (this.pinnedYear !== null) line(this.pinnedYear, 0.5);
+		if (this.mouse) line(this.year(this.mouse.x), 0.9);
+	}
+
+	// --- hit testing ------------------------------------------------------------
+
+	hitTest(x: number, y: number): Hit | null {
+		if (y < AXIS || y > this.h - AXIS) return null;
+		const cy = y - AXIS + this.scrollY;
+		const yr = this.year(x);
+		for (const g of this.layout.groups) {
+			const lane = Math.floor((cy - g.y - HEADER) / LANE);
+			if (lane < 0 || lane >= g.lanes.length) continue;
+			const within = cy - laneY(g, lane);
+			const tol = 3 / this.ppy; // a few px of slack for thin bars
+			const p = g.lanes[lane].polities.find((q) => q.f - q.ff / 2 - tol <= yr && yr <= endOf(q) + (q.tf ?? 0) / 2 + tol);
+			if (!p) return null;
+			if (within < NAME_H || within > NAME_H + BAR_H || !p.rulers) return { polity: p };
+			const row = Math.floor(((within - NAME_H) / BAR_H) * p.rows);
+			const ruler = p.rulers.find((r) => (r.alone || r.row === row) && r.f - tol <= yr && yr <= endOf(r) + tol);
+			return { polity: p, ruler };
+		}
+		return null;
+	}
+
+	// --- input ------------------------------------------------------------------
+
+	private bindInput() {
+		const cv = this.canvas;
+		let drag: { x: number; y: number; moved: boolean } | null = null;
+
+		cv.addEventListener(
+			"wheel",
+			(e) => {
+				e.preventDefault(); // ctrl+wheel (and trackpad pinch) would zoom the page
+				const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? this.h : 1;
+				const dx = e.deltaX * unit;
+				const dy = e.deltaY * unit;
+				if (e.ctrlKey || e.metaKey) this.zoom(Math.exp(-dy * 0.0025), e.offsetX);
+				else if (e.shiftKey) this.pan(-(dy || dx), 0);
+				else this.pan(-dx, dy);
+			},
+			{ passive: false },
+		);
+		cv.addEventListener("pointerdown", (e) => {
+			if (e.button !== 0) return;
+			drag = { x: e.clientX, y: e.clientY, moved: false };
+			cv.setPointerCapture(e.pointerId);
+		});
+		cv.addEventListener("pointermove", (e) => {
+			this.mouse = { x: e.offsetX, y: e.offsetY };
+			if (drag) {
+				const dx = e.clientX - drag.x;
+				const dy = e.clientY - drag.y;
+				if (drag.moved || Math.abs(dx) + Math.abs(dy) > 3) {
+					drag.moved = true;
+					cv.classList.add("dragging");
+					this.pan(dx, -dy);
+					drag.x = e.clientX;
+					drag.y = e.clientY;
+				}
+			}
+			this.setHover(drag?.moved ? null : this.hitTest(e.offsetX, e.offsetY), e);
+			this.redraw();
+		});
+		cv.addEventListener("pointerup", (e) => {
+			const click = drag && !drag.moved;
+			drag = null;
+			cv.classList.remove("dragging");
+			if (click) this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
+		});
+		cv.addEventListener("auxclick", (e) => {
+			if (e.button === 1) this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
+		});
+		cv.addEventListener("pointerleave", () => {
+			this.mouse = null;
+			this.setHover(null);
+			this.redraw();
+		});
+		window.addEventListener("keydown", (e) => {
+			if (e.target instanceof HTMLInputElement) return;
+			if (e.key === "+" || e.key === "=") this.zoom(1.5, this.mouse?.x);
+			else if (e.key === "-" || e.key === "_") this.zoom(1 / 1.5, this.mouse?.x);
+			else if (e.key === "ArrowLeft") this.pan(this.w / 8, 0);
+			else if (e.key === "ArrowRight") this.pan(-this.w / 8, 0);
+			else if (e.key === "ArrowUp") this.pan(0, -LANE * 3);
+			else if (e.key === "ArrowDown") this.pan(0, LANE * 3);
+			else return;
+			e.preventDefault();
+		});
+	}
+
+	private setHover(hit: Hit | null, e?: PointerEvent) {
+		this.hover = hit;
+		this.canvas.classList.toggle("over", !!hit);
+		if (!hit || !e) {
+			this.tip.hidden = true;
+			return;
+		}
+		const s = hit.ruler ?? hit.polity;
+		this.tip.hidden = false;
+		this.tip.innerHTML = "";
+		const strong = document.createElement("strong");
+		strong.textContent = s.name;
+		const span = document.createElement("span");
+		span.textContent = hit.ruler ? `${hit.polity.name} · ${dateRange(hit.ruler)}` : dateRange(hit.polity);
+		this.tip.append(strong, span);
+		const r = this.canvas.getBoundingClientRect();
+		const tx = Math.min(e.offsetX + 14, r.width - this.tip.offsetWidth - 8);
+		this.tip.style.transform = `translate(${r.left + tx}px, ${r.top + e.offsetY + 18}px)`;
+	}
+}
+
+export const clamp = (x: number, a: number, b: number) => Math.min(Math.max(x, a), b);
+
+export const dateRange = (s: { from: string; to: string | null }) => `${formatDate(s.from)} – ${formatDate(s.to)}`;

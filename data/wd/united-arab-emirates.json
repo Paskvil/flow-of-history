@@ -1,0 +1,67 @@
+{
+	"wd": "Q878",
+	"name": "United Arab Emirates",
+	"wiki": "United_Arab_Emirates",
+	"importance": 319,
+	"state": true,
+	"from": "1971",
+	"point": [
+		54.3,
+		24.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1852345"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q955006",
+			"name": "President of the United Arab Emirates",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q167846",
+			"name": "Zayed bin Sultan Al Nahyan",
+			"wiki": "Zayed_bin_Sultan_Al_Nahyan",
+			"office": "Q955006",
+			"from": "1971-12-02",
+			"to": "2004-11-02"
+		},
+		{
+			"wd": "Q215477",
+			"name": "Maktoum bin Rashid Al Maktoum",
+			"wiki": "Maktoum_bin_Rashid_Al_Maktoum",
+			"office": "Q955006",
+			"from": "2004-11-02",
+			"to": "2004-11-03"
+		},
+		{
+			"wd": "Q1059948",
+			"name": "Khalifa bin Zayed Al Nahyan",
+			"wiki": "Khalifa_bin_Zayed_Al_Nahyan",
+			"office": "Q955006",
+			"from": "2004-11-03",
+			"to": "2022-05-13"
+		},
+		{
+			"wd": "Q57655",
+			"name": "Mohammed bin Rashid Al Maktoum",
+			"wiki": "Mohammed_bin_Rashid_Al_Maktoum",
+			"office": "Q955006",
+			"from": "2022-05-13",
+			"to": "2022-05-14"
+		},
+		{
+			"wd": "Q1951896",
+			"name": "Mohammed Bin Zayed Al Nahyan",
+			"wiki": "Mohamed_bin_Zayed_Al_Nahyan",
+			"office": "Q955006",
+			"from": "2022-05-14"
+		}
+	]
+}

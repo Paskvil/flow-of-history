@@ -1,0 +1,30 @@
+{
+	"wd": "Q7380487",
+	"name": "Kingdom of Pontus",
+	"wiki": "Kingdom_of_Pontus",
+	"importance": 45,
+	"from": "-280",
+	"to": "62",
+	"point": [
+		35.833333333,
+		40.65
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q100766665",
+			"name": "king of Pontus",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q373015",
+			"name": "Mithridates V of Pontus",
+			"wiki": "Mithridates_V_Euergetes",
+			"office": "Q100766665",
+			"from": "-148",
+			"to": "-118"
+		}
+	]
+}

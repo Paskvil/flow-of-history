@@ -1,0 +1,54 @@
+{
+	"wd": "Q191077",
+	"name": "Kingdom of Yugoslavia",
+	"wiki": "Kingdom_of_Yugoslavia",
+	"importance": 78,
+	"from": "1929-10-03",
+	"to": "1945-11-29",
+	"point": [
+		20.463055555,
+		44.809722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q10726489"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q153128"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q239755"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q616992"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15102440"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q153128"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q110302577",
+			"name": "monarch of Yugoslavia",
+			"via": "P1906"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"wd": "Q68678",
+	"name": "Socialist Soviet Republic of Byelorussia",
+	"wiki": "Socialist_Soviet_Republic_of_Byelorussia",
+	"importance": 17,
+	"from": "1919-01-01",
+	"to": "1919-02-27",
+	"point": [
+		32.045277777,
+		54.782777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2895"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q76236"
+		},
+		{
+			"type": "follows",
+			"wd": "Q76236"
+		},
+		{
+			"type": "follows",
+			"wd": "Q842199"
+		}
+	]
+}

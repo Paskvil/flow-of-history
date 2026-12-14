@@ -1,0 +1,467 @@
+{
+	"wd": "Q47261",
+	"name": "Duchy of Bavaria",
+	"wiki": "Duchy_of_Bavaria",
+	"importance": 44,
+	"from": "907",
+	"to": "1805",
+	"point": [
+		12.083333333,
+		49.016666666
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q23011565",
+			"name": "Duke of Bavaria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q64276",
+			"name": "Eberhard, Duke of Bavaria",
+			"wiki": "Eberhard,_Duke_of_Bavaria",
+			"office": "Q23011565",
+			"from": "937",
+			"to": "938"
+		},
+		{
+			"wd": "Q367571",
+			"name": "Henry I",
+			"wiki": "Henry_I_of_Bavaria",
+			"office": "Q23011565",
+			"from": "948",
+			"to": "955"
+		},
+		{
+			"wd": "Q697382",
+			"name": "Henry III, Duke of Bavaria",
+			"wiki": "Henry_III_of_Bavaria",
+			"office": "Q23011565",
+			"from": "983",
+			"to": "985"
+		},
+		{
+			"wd": "Q103556",
+			"name": "Henry II, Holy Roman Emperor",
+			"wiki": "Henry_II,_Holy_Roman_Emperor",
+			"office": "Q23011565",
+			"from": "995",
+			"to": "1004"
+		},
+		{
+			"wd": "Q328391",
+			"name": "Henry V, Duke of Bavaria",
+			"wiki": "Henry_V_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1004",
+			"to": "1009"
+		},
+		{
+			"wd": "Q328391",
+			"name": "Henry V, Duke of Bavaria",
+			"wiki": "Henry_V_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1017",
+			"to": "1026"
+		},
+		{
+			"wd": "Q153023",
+			"name": "Henry III",
+			"wiki": "Henry_III,_Holy_Roman_Emperor",
+			"office": "Q23011565",
+			"from": "1027",
+			"to": "1042"
+		},
+		{
+			"wd": "Q695950",
+			"name": "Conrad II, Duke of Bavaria",
+			"wiki": "Conrad_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1054",
+			"to": "1055"
+		},
+		{
+			"wd": "Q105378",
+			"name": "Henry the Lion",
+			"wiki": "Henry_the_Lion",
+			"office": "Q23011565",
+			"from": "1156",
+			"to": "1180"
+		},
+		{
+			"wd": "Q552286",
+			"name": "Louis I, Duke of Bavaria",
+			"wiki": "Louis_I,_Duke_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1183",
+			"to": "1231"
+		},
+		{
+			"wd": "Q697412",
+			"name": "Otto II Wittelsbach",
+			"wiki": "Otto_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1231",
+			"to": "1253"
+		},
+		{
+			"wd": "Q61154",
+			"name": "Henry XIII or I Duke of Bavaria",
+			"wiki": "Henry_XIII_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1253",
+			"to": "1255"
+		},
+		{
+			"wd": "Q61467",
+			"name": "Louis II, Duke of Bavaria",
+			"wiki": "Louis_II,_Duke_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1253",
+			"to": "1294"
+		},
+		{
+			"wd": "Q702205",
+			"name": "Otto V, Duke of Bavaria",
+			"wiki": "Otto_V_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1347",
+			"to": "1349"
+		},
+		{
+			"wd": "Q63178",
+			"name": "Stephen II of Bavaria",
+			"wiki": "Stephen_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1347",
+			"to": "1349"
+		},
+		{
+			"wd": "Q63178",
+			"name": "Stephen II of Bavaria",
+			"wiki": "Stephen_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1349",
+			"to": "1353"
+		},
+		{
+			"wd": "Q63178",
+			"name": "Stephen II of Bavaria",
+			"wiki": "Stephen_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1353",
+			"to": "1375"
+		},
+		{
+			"wd": "Q63178",
+			"name": "Stephen II of Bavaria",
+			"wiki": "Stephen_II_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1363",
+			"to": "1363"
+		},
+		{
+			"wd": "Q77252",
+			"name": "John III, Duke of Bavaria",
+			"wiki": "John_III_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1417",
+			"to": "1425"
+		},
+		{
+			"wd": "Q60907",
+			"name": "Albert V, Duke of Bavaria",
+			"wiki": "Albert_V_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1550-03-17",
+			"to": "1579-11-03"
+		},
+		{
+			"wd": "Q60568",
+			"name": "Wilhelm V, Duke of Bavaria",
+			"wiki": "William_V_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1579",
+			"to": "1597"
+		},
+		{
+			"wd": "Q57206",
+			"name": "Maximilian I, Elector of Bavaria",
+			"wiki": "Maximilian_I,_Elector_of_Bavaria",
+			"office": "Q23011565",
+			"from": "1597-10-15",
+			"to": "1623-02-25"
+		},
+		{
+			"wd": "Q68592",
+			"name": "Adolf, Duke of Bavaria",
+			"wiki": "Adolf,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q77253",
+			"name": "Albert I, Duke of Bavaria",
+			"wiki": "Albert_I_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q665246",
+			"name": "Albert II, Duke of Bavaria",
+			"wiki": "Albert_II_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q61796",
+			"name": "Albert III, Duke of Bavaria",
+			"wiki": "Albert_III_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q370791",
+			"name": "Arnulf, Duke of Bavaria",
+			"wiki": "Arnulf,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q221328",
+			"name": "Berthold",
+			"wiki": "Berthold,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q157084",
+			"name": "Carloman of Bavaria",
+			"wiki": "Carloman_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q3044",
+			"name": "Charlemagne",
+			"wiki": "Charlemagne",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q63322",
+			"name": "Conrad I, Duke of Bavaria",
+			"wiki": "Conrad_I_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q63163",
+			"name": "Ernest, Duke of Bavaria",
+			"wiki": "Ernest,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q694351",
+			"name": "Frederick",
+			"wiki": "Frederick,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q504276",
+			"name": "Garibald I of Bavaria",
+			"wiki": "Garibald_I_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q819560",
+			"name": "Garibald II of Bavaria",
+			"wiki": "Garibald_II_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q64254",
+			"name": "George the Rich, Duke of Bavaria",
+			"wiki": "George,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q254389",
+			"name": "Gisela of Burgundy",
+			"wiki": "Gisela_of_Burgundy",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q269169",
+			"name": "Hedwig Jagiellon, Duchess of Bavaria",
+			"wiki": "Hedwig_Jagiellon,_Duchess_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q168647",
+			"name": "Henry II",
+			"wiki": "Henry_II_of_Austria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q454304",
+			"name": "Henry II, Duke of Bavaria",
+			"wiki": "Henry_II_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q60094",
+			"name": "Henry IV",
+			"wiki": "Henry_IV,_Holy_Roman_Emperor",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q543351",
+			"name": "Henry VII, Duke of Bavaria",
+			"wiki": "Henry_VII_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q62216",
+			"name": "Henry XVI, Duke of Bavaria",
+			"wiki": "Henry_XVI_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q63291",
+			"name": "John II, Duke of Bavaria",
+			"wiki": "John_II_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q62650",
+			"name": "John IV, Duke of Bavaria",
+			"wiki": "John_IV_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q280495",
+			"name": "Leopold, Duke of Bavaria",
+			"wiki": "Leopold,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q150735",
+			"name": "Lothair I",
+			"wiki": "Lothair_I",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q60831",
+			"name": "Louis II, Elector of Brandenburg",
+			"wiki": "Louis_II_of_Brandenburg",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q57161",
+			"name": "Louis IV of Bavaria",
+			"wiki": "Louis_IV,_Holy_Roman_Emperor",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q61974",
+			"name": "Louis IX",
+			"wiki": "Louis_IX_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q43974",
+			"name": "Louis the Pious",
+			"wiki": "Louis_the_Pious",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q61473",
+			"name": "Louis V, Duke of Bavaria",
+			"wiki": "Louis_V_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q64286",
+			"name": "Louis VII, Duke of Bavaria",
+			"wiki": "Louis_VII_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q615604",
+			"name": "Louis VIII, Duke of Bavaria",
+			"wiki": "Louis_VIII_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q61496",
+			"name": "Louis X, Duke of Bavaria",
+			"wiki": "Louis_X_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q510535",
+			"name": "Luitpold, Margrave of Bavaria",
+			"wiki": "Luitpold,_Margrave_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q697165",
+			"name": "Odilo, Duke of Bavaria",
+			"wiki": "Odilo,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q60563",
+			"name": "Otto I Wittelsbach, Duke of Bavaria",
+			"wiki": "Otto_I,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q704896",
+			"name": "Otto I, Duke of Swabia and Bavaria",
+			"wiki": "Otto_I_of_Swabia_and_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q57323",
+			"name": "Otto V or III, Duke of Bavaria",
+			"wiki": "Otto_III_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q64312",
+			"name": "Sigismund, Duke of Bavaria",
+			"wiki": "Sigismund,_Duke_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q63171",
+			"name": "Stephen III, Duke of Bavaria",
+			"wiki": "Stephen_III_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q705150",
+			"name": "Tassilo I of Bavaria",
+			"wiki": "Tassilo_I_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q2417172",
+			"name": "Theodo I of Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q77244",
+			"name": "William I, Duke of Bavaria",
+			"wiki": "William_I_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q77247",
+			"name": "William II, Duke of Bavaria",
+			"wiki": "William_II_of_Bavaria",
+			"office": "Q23011565"
+		},
+		{
+			"wd": "Q63156",
+			"name": "William III, Duke of Bavaria",
+			"wiki": "William_III_of_Bavaria",
+			"office": "Q23011565"
+		}
+	]
+}

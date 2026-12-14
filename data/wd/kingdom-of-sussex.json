@@ -1,0 +1,19 @@
+{
+	"wd": "Q676184",
+	"name": "Kingdom of Sussex",
+	"wiki": "Kingdom_of_Sussex",
+	"importance": 47,
+	"from": "477",
+	"to": "825",
+	"point": [
+		-0.5,
+		50.91666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q105313"
+		}
+	]
+}

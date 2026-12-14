@@ -1,0 +1,167 @@
+{
+	"wd": "Q817",
+	"name": "Kuwait",
+	"wiki": "Kuwait",
+	"importance": 306,
+	"state": true,
+	"from": "1991-02-26",
+	"point": [
+		47.6,
+		29.166667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q21479969"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q868942"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100877419",
+			"name": "emir of Kuwait",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q26922",
+			"name": "Sabah I bin Jaber",
+			"wiki": "Sabah_I_bin_Jaber",
+			"office": "Q100877419",
+			"from": "1752",
+			"to": "1776"
+		},
+		{
+			"wd": "Q3269513",
+			"name": "Abdullah I Al-Sabah",
+			"wiki": "Abdullah_I_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1763",
+			"to": "1814-05-03"
+		},
+		{
+			"wd": "Q888268",
+			"name": "Jaber I Al-Sabah",
+			"wiki": "Jaber_I_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1814",
+			"to": "1859"
+		},
+		{
+			"wd": "Q2490214",
+			"name": "Sabah II Al-Sabah",
+			"wiki": "Sabah_II_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1859",
+			"to": "1866-11"
+		},
+		{
+			"wd": "Q3269504",
+			"name": "Abdullah II Al-Sabah",
+			"wiki": "Abdullah_II_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1866-11",
+			"to": "1892"
+		},
+		{
+			"wd": "Q26926",
+			"name": "Muhammad bin Sabah Al-Sabah",
+			"wiki": "Muhammad_bin_Sabah_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1892-05-29",
+			"to": "1896-05-07"
+		},
+		{
+			"wd": "Q388730",
+			"name": "Mubarak Al-Sabah",
+			"wiki": "Mubarak_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1896-05-08",
+			"to": "1915-11-28"
+		},
+		{
+			"wd": "Q26919",
+			"name": "Jaber II Al-Sabah",
+			"wiki": "Jaber_II_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1915-11-28",
+			"to": "1917-02-05"
+		},
+		{
+			"wd": "Q2364766",
+			"name": "Salim I of Kuwait",
+			"wiki": "Salim_Al-Mubarak_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1917-02-05",
+			"to": "1921-02-23"
+		},
+		{
+			"wd": "Q400907",
+			"name": "Ahmad Al-Jaber Al-Sabah",
+			"wiki": "Ahmad_Al-Jaber_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1921-03-29",
+			"to": "1950-01-29"
+		},
+		{
+			"wd": "Q2183167",
+			"name": "Abdullah III Al-Salim Al-Sabah",
+			"wiki": "Abdullah_Al-Salim_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1950-01-29",
+			"to": "1965-11-24"
+		},
+		{
+			"wd": "Q2074907",
+			"name": "Sabah III Al-Salim Al-Sabah",
+			"wiki": "Sabah_Al-Salim_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1965-11-24",
+			"to": "1977-12-31"
+		},
+		{
+			"wd": "Q217194",
+			"name": "Jaber al-Ahmad al-Sabah",
+			"wiki": "Jaber_Al-Ahmad_Al-Sabah",
+			"office": "Q100877419",
+			"from": "1977-12-31",
+			"to": "2006-01-15"
+		},
+		{
+			"wd": "Q313661",
+			"name": "Saad Al-Abdullah Al-Salim Al-Sabah",
+			"wiki": "Saad_Al-Salim_Al-Sabah",
+			"office": "Q100877419",
+			"from": "2006-01-15",
+			"to": "2006-01-24"
+		},
+		{
+			"wd": "Q57555",
+			"name": "Sabah Al-Ahmad Al-Jaber Al-Sabah",
+			"wiki": "Sabah_Al-Ahmad_Al-Jaber_Al-Sabah",
+			"office": "Q100877419",
+			"from": "2006-01-29",
+			"to": "2020-09-29"
+		},
+		{
+			"wd": "Q641805",
+			"name": "Nawaf Al-Ahmad Al-Jaber Al-Sabah",
+			"wiki": "Nawaf_Al-Ahmad_Al-Jaber_Al-Sabah",
+			"office": "Q100877419",
+			"from": "2020-09-29",
+			"to": "2023-12-16"
+		},
+		{
+			"wd": "Q12243161",
+			"name": "Mishal Al-Ahmad Al-Jaber Al-Sabah",
+			"wiki": "Mishal_Al-Ahmad_Al-Jaber_Al-Sabah",
+			"office": "Q100877419",
+			"from": "2023-12-16"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q284667",
+	"name": "Electorate of Mainz",
+	"wiki": "Electorate_of_Mainz",
+	"importance": 37,
+	"from": "780",
+	"to": "1803",
+	"point": [
+		8.266666666,
+		50
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1454024"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1454024"
+		}
+	]
+}

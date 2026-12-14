@@ -1,0 +1,689 @@
+{
+	"wd": "Q34",
+	"name": "Sweden",
+	"wiki": "Sweden",
+	"importance": 369,
+	"state": true,
+	"from": "900~d",
+	"point": [
+		15,
+		61
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q1268572",
+			"name": "Monarch of Sweden",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q318912",
+			"name": "Eric the Victorious",
+			"wiki": "Eric_the_Victorious",
+			"office": "Q1268572",
+			"from": "970",
+			"to": "995"
+		},
+		{
+			"wd": "Q240258",
+			"name": "Olof Björnsson",
+			"wiki": "Olof_Björnsson",
+			"office": "Q1268572",
+			"from": "970",
+			"to": "975"
+		},
+		{
+			"wd": "Q1038586",
+			"name": "Ring of Sweden",
+			"wiki": "Ring_of_Sweden",
+			"office": "Q1268572",
+			"from": "993",
+			"to": "1000~c"
+		},
+		{
+			"wd": "Q313436",
+			"name": "Olof Skötkonung",
+			"wiki": "Olof_Skötkonung",
+			"office": "Q1268572",
+			"from": "995",
+			"to": "1022"
+		},
+		{
+			"wd": "Q352133",
+			"name": "Anund Jacob",
+			"wiki": "Anund_Jacob",
+			"office": "Q1268572",
+			"from": "1022",
+			"to": "1050-10-14"
+		},
+		{
+			"wd": "Q382156",
+			"name": "Emund the Old",
+			"wiki": "Emund_the_Old",
+			"office": "Q1268572",
+			"from": "1050",
+			"to": "1060"
+		},
+		{
+			"wd": "Q362163",
+			"name": "Stenkil",
+			"wiki": "Stenkil",
+			"office": "Q1268572",
+			"from": "1060",
+			"to": "1066"
+		},
+		{
+			"wd": "Q1049817",
+			"name": "Eric Stenkilsson",
+			"wiki": "Eric_Stenkilsson",
+			"office": "Q1268572",
+			"from": "1066",
+			"to": "1067"
+		},
+		{
+			"wd": "Q1251277",
+			"name": "Eric the Pagan",
+			"wiki": "Eric_the_Pagan",
+			"office": "Q1268572",
+			"from": "1066",
+			"to": "1067"
+		},
+		{
+			"wd": "Q375664",
+			"name": "Halsten Stenkilsson",
+			"wiki": "Halsten_Stenkilsson",
+			"office": "Q1268572",
+			"from": "1067",
+			"to": "1070"
+		},
+		{
+			"wd": "Q278763",
+			"name": "Anund Gårdske",
+			"wiki": "Anund_from_Russia",
+			"office": "Q1268572",
+			"from": "1070",
+			"to": "1075"
+		},
+		{
+			"wd": "Q640407",
+			"name": "Blot-Sweyn",
+			"wiki": "Blot-Sweyn",
+			"office": "Q1268572",
+			"from": "1084",
+			"to": "1118"
+		},
+		{
+			"wd": "Q471475",
+			"name": "Inge the Younger",
+			"wiki": "Inge_the_Younger",
+			"office": "Q1268572",
+			"from": "1105",
+			"to": "1125"
+		},
+		{
+			"wd": "Q247223",
+			"name": "Philip of Sweden",
+			"wiki": "Philip_of_Sweden",
+			"office": "Q1268572",
+			"from": "1105",
+			"to": "1118"
+		},
+		{
+			"wd": "Q310152",
+			"name": "Eric IX of Sweden",
+			"wiki": "Saint_Erik",
+			"office": "Q1268572",
+			"from": "1156",
+			"to": "1160-05-25"
+		},
+		{
+			"wd": "Q856159",
+			"name": "Magnus Henriksson",
+			"wiki": "Magnus_Henriksson",
+			"office": "Q1268572",
+			"from": "1160",
+			"to": "1161"
+		},
+		{
+			"wd": "Q315055",
+			"name": "Karl Sverkersson",
+			"wiki": "Karl_Sverkersson",
+			"office": "Q1268572",
+			"from": "1161",
+			"to": "1167"
+		},
+		{
+			"wd": "Q320977",
+			"name": "Canute I of Sweden",
+			"wiki": "Knut_Eriksson",
+			"office": "Q1268572",
+			"from": "1173",
+			"to": "1196"
+		},
+		{
+			"wd": "Q320977",
+			"name": "Canute I of Sweden",
+			"wiki": "Knut_Eriksson",
+			"office": "Q1268572",
+			"from": "1173",
+			"to": "1195"
+		},
+		{
+			"wd": "Q365072",
+			"name": "Sverker II of Sweden",
+			"wiki": "Sverker_the_Younger",
+			"office": "Q1268572",
+			"from": "1195",
+			"to": "1208"
+		},
+		{
+			"wd": "Q365103",
+			"name": "Eric X of Sweden",
+			"wiki": "Erik_Knutsson",
+			"office": "Q1268572",
+			"from": "1208",
+			"to": "1216-04-17"
+		},
+		{
+			"wd": "Q320989",
+			"name": "John I of Sweden",
+			"wiki": "Johan_Sverkersson",
+			"office": "Q1268572",
+			"from": "1216",
+			"to": "1222-03-17"
+		},
+		{
+			"wd": "Q350202",
+			"name": "Eric XI of Sweden",
+			"wiki": "Erik_Eriksson",
+			"office": "Q1268572",
+			"from": "1222",
+			"to": "1229"
+		},
+		{
+			"wd": "Q463518",
+			"name": "Canute II of Sweden",
+			"wiki": "Knut_Långe",
+			"office": "Q1268572",
+			"from": "1229",
+			"to": "1234"
+		},
+		{
+			"wd": "Q350202",
+			"name": "Eric XI of Sweden",
+			"wiki": "Erik_Eriksson",
+			"office": "Q1268572",
+			"from": "1234",
+			"to": "1250-02-09"
+		},
+		{
+			"wd": "Q357200",
+			"name": "Valdemar",
+			"wiki": "Valdemar,_King_of_Sweden",
+			"office": "Q1268572",
+			"from": "1250",
+			"to": "1275"
+		},
+		{
+			"wd": "Q350220",
+			"name": "Magnus III of Sweden",
+			"wiki": "Magnus_Ladulås",
+			"office": "Q1268572",
+			"from": "1275",
+			"to": "1290-12-25"
+		},
+		{
+			"wd": "Q434782",
+			"name": "Birger, King of Sweden",
+			"wiki": "Birger,_King_of_Sweden",
+			"office": "Q1268572",
+			"from": "1290",
+			"to": "1319"
+		},
+		{
+			"wd": "Q314457",
+			"name": "Magnus IV of Sweden",
+			"wiki": "Magnus_Eriksson",
+			"office": "Q1268572",
+			"from": "1319-07-14",
+			"to": "1364-02-23"
+		},
+		{
+			"wd": "Q350330",
+			"name": "Eric XII of Sweden",
+			"wiki": "Erik_Magnusson,_King_of_Sweden",
+			"office": "Q1268572",
+			"from": "1356",
+			"to": "1359"
+		},
+		{
+			"wd": "Q313015",
+			"name": "Haakon VI of Norway",
+			"wiki": "Haakon_VI",
+			"office": "Q1268572",
+			"from": "1362",
+			"to": "1364"
+		},
+		{
+			"wd": "Q167250",
+			"name": "Albert, King of Sweden",
+			"wiki": "Albert,_King_of_Sweden",
+			"office": "Q1268572",
+			"from": "1364-02-23",
+			"to": "1389-03-04"
+		},
+		{
+			"wd": "Q202266",
+			"name": "Margaret I of Denmark",
+			"wiki": "Margaret_I_of_Denmark",
+			"office": "Q1268572",
+			"from": "1389-03-04",
+			"to": "1412-11-06"
+		},
+		{
+			"wd": "Q161958",
+			"name": "Eric of Pomerania",
+			"wiki": "Erik_of_Pomerania",
+			"office": "Q1268572",
+			"from": "1396-07-31",
+			"to": "1434-08-25"
+		},
+		{
+			"wd": "Q161958",
+			"name": "Eric of Pomerania",
+			"wiki": "Erik_of_Pomerania",
+			"office": "Q1268572",
+			"from": "1435-10-23",
+			"to": "1436-01-20"
+		},
+		{
+			"wd": "Q161958",
+			"name": "Eric of Pomerania",
+			"wiki": "Erik_of_Pomerania",
+			"office": "Q1268572",
+			"from": "1436-09-10",
+			"to": "1439"
+		},
+		{
+			"wd": "Q58056",
+			"name": "Christopher of Bavaria",
+			"wiki": "Christopher_of_Bavaria",
+			"office": "Q1268572",
+			"from": "1441-09-22",
+			"to": "1448-01-15"
+		},
+		{
+			"wd": "Q310433",
+			"name": "Karl Knutsson",
+			"wiki": "Karl_Knutsson",
+			"office": "Q1268572",
+			"from": "1448-06-29",
+			"to": "1457-03-05"
+		},
+		{
+			"wd": "Q153940",
+			"name": "Christian I of Denmark",
+			"wiki": "Christian_I_of_Denmark",
+			"office": "Q1268572",
+			"from": "1457-07-02",
+			"to": "1464-07-02"
+		},
+		{
+			"wd": "Q310433",
+			"name": "Karl Knutsson",
+			"wiki": "Karl_Knutsson",
+			"office": "Q1268572",
+			"from": "1464-08-18",
+			"to": "1465-02-08"
+		},
+		{
+			"wd": "Q157776",
+			"name": "John, King of Denmark",
+			"wiki": "Hans,_King_of_Denmark",
+			"office": "Q1268572",
+			"from": "1497-10-15",
+			"to": "1501-08-11"
+		},
+		{
+			"wd": "Q154460",
+			"name": "Christian II of Denmark",
+			"wiki": "Christian_II_of_Denmark",
+			"office": "Q1268572",
+			"from": "1520",
+			"to": "1521"
+		},
+		{
+			"wd": "Q52947",
+			"name": "Gustav I of Sweden",
+			"wiki": "Gustav_Vasa",
+			"office": "Q1268572",
+			"from": "1523-06-16",
+			"to": "1560-10-09"
+		},
+		{
+			"wd": "Q52945",
+			"name": "Eric XIV of Sweden",
+			"wiki": "Erik_XIV",
+			"office": "Q1268572",
+			"from": "1560-10-09",
+			"to": "1568-10-09"
+		},
+		{
+			"wd": "Q52944",
+			"name": "John III of Sweden",
+			"wiki": "John_III_of_Sweden",
+			"office": "Q1268572",
+			"from": "1568-10-10",
+			"to": "1592-11-17"
+		},
+		{
+			"wd": "Q52940",
+			"name": "Sigismund III Vasa",
+			"wiki": "Sigismund_III_Vasa",
+			"office": "Q1268572",
+			"from": "1592-11-17",
+			"to": "1599-07-24"
+		},
+		{
+			"wd": "Q52939",
+			"name": "Charles IX of Sweden",
+			"wiki": "Charles_IX_of_Sweden",
+			"office": "Q1268572",
+			"from": "1604-03-22",
+			"to": "1611-10-30"
+		},
+		{
+			"wd": "Q52938",
+			"name": "Gustavus Adolphus of Sweden",
+			"wiki": "Gustavus_Adolphus",
+			"office": "Q1268572",
+			"from": "1611-11-09",
+			"to": "1632-11-16"
+		},
+		{
+			"wd": "Q52937",
+			"name": "Christina of Sweden",
+			"wiki": "Christina,_Queen_of_Sweden",
+			"office": "Q1268572",
+			"from": "1632-11-16",
+			"to": "1654-06-16"
+		},
+		{
+			"wd": "Q52936",
+			"name": "Charles X Gustav of Sweden",
+			"wiki": "Charles_X_Gustav",
+			"office": "Q1268572",
+			"from": "1654-06-06",
+			"to": "1660-02-13"
+		},
+		{
+			"wd": "Q52935",
+			"name": "Charles XI of Sweden",
+			"wiki": "Charles_XI_of_Sweden",
+			"office": "Q1268572",
+			"from": "1660-02-23",
+			"to": "1697-04-15"
+		},
+		{
+			"wd": "Q52934",
+			"name": "Carl XII of Sweden",
+			"wiki": "Charles_XII_of_Sweden",
+			"office": "Q1268572",
+			"from": "1697-04-15",
+			"to": "1718-12-10"
+		},
+		{
+			"wd": "Q52933",
+			"name": "Ulrika Eleonora I of Sweden",
+			"wiki": "Ulrika_Eleonora_of_Sweden",
+			"office": "Q1268572",
+			"from": "1718-12-05",
+			"to": "1720-02-29"
+		},
+		{
+			"wd": "Q52932",
+			"name": "Frederick I of Sweden",
+			"wiki": "Frederick_I_of_Sweden",
+			"office": "Q1268572",
+			"from": "1720-03-24",
+			"to": "1751-04-05"
+		},
+		{
+			"wd": "Q52931",
+			"name": "Adolf Fredrik of Sweden",
+			"wiki": "Adolf_Frederick_of_Sweden",
+			"office": "Q1268572",
+			"from": "1751-03-25",
+			"to": "1771-02-12"
+		},
+		{
+			"wd": "Q52930",
+			"name": "Gustav III of Sweden",
+			"wiki": "Gustav_III",
+			"office": "Q1268572",
+			"from": "1771-02-12",
+			"to": "1792-03-29"
+		},
+		{
+			"wd": "Q52929",
+			"name": "Gustav IV Adolf of Sweden",
+			"wiki": "Gustav_IV_Adolf",
+			"office": "Q1268572",
+			"from": "1792-03-29",
+			"to": "1809-03-29"
+		},
+		{
+			"wd": "Q52928",
+			"name": "Charles XIII of Sweden",
+			"wiki": "Charles_XIII",
+			"office": "Q1268572",
+			"from": "1809-06-06",
+			"to": "1818-02-05"
+		},
+		{
+			"wd": "Q52927",
+			"name": "Charles XIV John of Sweden",
+			"wiki": "Charles_XIV_John",
+			"office": "Q1268572",
+			"from": "1818-02-05",
+			"to": "1844-03-08"
+		},
+		{
+			"wd": "Q52926",
+			"name": "Oscar I of Sweden",
+			"wiki": "Oscar_I_of_Sweden",
+			"office": "Q1268572",
+			"from": "1844-03-08",
+			"to": "1859-07-08"
+		},
+		{
+			"wd": "Q52925",
+			"name": "Carl XV of Sweden",
+			"wiki": "Charles_XV",
+			"office": "Q1268572",
+			"from": "1859-07-08",
+			"to": "1872-09-18"
+		},
+		{
+			"wd": "Q52924",
+			"name": "Oscar II of Sweden",
+			"wiki": "Oscar_II",
+			"office": "Q1268572",
+			"from": "1872-09-18",
+			"to": "1907-12-08"
+		},
+		{
+			"wd": "Q52890",
+			"name": "Gustaf V of Sweden",
+			"wiki": "Gustaf_V",
+			"office": "Q1268572",
+			"from": "1907-12-08",
+			"to": "1950-10-29"
+		},
+		{
+			"wd": "Q52878",
+			"name": "Gustaf VI Adolf of Sweden",
+			"wiki": "Gustaf_VI_Adolf",
+			"office": "Q1268572",
+			"from": "1950-10-29",
+			"to": "1973-09-15"
+		},
+		{
+			"wd": "Q45068",
+			"name": "Carl XVI Gustaf of Sweden",
+			"wiki": "Carl_XVI_Gustaf",
+			"office": "Q1268572",
+			"from": "1973-09-15"
+		},
+		{
+			"wd": "Q633681",
+			"name": "Björn Eriksson",
+			"wiki": "Björn_Eriksson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q879668",
+			"name": "Björn Ironside",
+			"wiki": "Björn_Ironside",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1881044",
+			"name": "Domalde",
+			"wiki": "Domalde",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q3034674",
+			"name": "Domar",
+			"wiki": "Domar",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q10480277",
+			"name": "Egil Vendilkråke",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q3053434",
+			"name": "Emund Eriksson",
+			"wiki": "Emund_Eriksson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1058209",
+			"name": "Emund I de Suède",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q529984",
+			"name": "Eric Anundsson",
+			"wiki": "Eric_Anundsson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1077695",
+			"name": "Erik Årsäll",
+			"wiki": "Erik_Årsäll",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q2600794",
+			"name": "Erik Björnsson",
+			"wiki": "Erik_Björnsson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q3591188",
+			"name": "Erik Refilsson",
+			"wiki": "Erik_Refilsson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1400410",
+			"name": "Erik Ringsson",
+			"wiki": "Erik_Ringsson",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q2727075",
+			"name": "Eysteinn Beli",
+			"wiki": "Eysteinn_Beli",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q537489",
+			"name": "Håkan the Red",
+			"wiki": "Håkan_the_Red",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1464364",
+			"name": "Herrauðr",
+			"wiki": "Herrauðr",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q375309",
+			"name": "Inge the Elder",
+			"wiki": "Inge_the_Elder",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q130896",
+			"name": "Ingjaldr",
+			"wiki": "Ingjald",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q2993092",
+			"name": "Ingvar",
+			"wiki": "Ingvar",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q642319",
+			"name": "Kol of Sweden",
+			"wiki": "Kol_of_Sweden",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q347954",
+			"name": "Magnus I of Sweden",
+			"wiki": "Magnus_the_Strong",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1402591",
+			"name": "Ohthere",
+			"wiki": "Ohthere",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q2712699",
+			"name": "Olof (I) of Sweden",
+			"wiki": "Olof_(Swedish_king_852)",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q1342231",
+			"name": "Ragnvald Knaphövde",
+			"wiki": "Ragnvald_Knaphövde",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q2498418",
+			"name": "Sigurd Hring",
+			"wiki": "Sigurd_Ring",
+			"office": "Q1268572"
+		},
+		{
+			"wd": "Q357435",
+			"name": "Sverker I of Sweden",
+			"wiki": "Sverker_the_Elder",
+			"office": "Q1268572"
+		}
+	]
+}

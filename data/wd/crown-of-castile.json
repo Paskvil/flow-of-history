@@ -1,0 +1,200 @@
+{
+	"wd": "Q217196",
+	"name": "Crown of Castile",
+	"wiki": "Crown_of_Castile",
+	"importance": 46,
+	"from": "1230",
+	"to": "1715",
+	"point": [
+		-3.715,
+		40.4175
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3399982"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q111628725"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q175276"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q200262"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q58005590",
+			"name": "Monarch of Castile and Leon",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q243122",
+			"name": "Ferdinand III of Castille",
+			"wiki": "Ferdinand_III_of_Castile",
+			"office": "Q58005590",
+			"from": "1230",
+			"to": "1252"
+		},
+		{
+			"wd": "Q47595",
+			"name": "Alfonso X of Castile and Leon",
+			"wiki": "Alfonso_X_of_Castile",
+			"office": "Q58005590",
+			"from": "1252",
+			"to": "1284"
+		},
+		{
+			"wd": "Q312110",
+			"name": "Sancho IV of León and Castile",
+			"wiki": "Sancho_IV_of_Castile",
+			"office": "Q58005590",
+			"from": "1284",
+			"to": "1295"
+		},
+		{
+			"wd": "Q316859",
+			"name": "Ferdinand IV of Castile",
+			"wiki": "Ferdinand_IV_of_Castile",
+			"office": "Q58005590",
+			"from": "1295",
+			"to": "1312"
+		},
+		{
+			"wd": "Q298808",
+			"name": "Alfonso XI of Castile and Leon",
+			"wiki": "Alfonso_XI_of_Castile",
+			"office": "Q58005590",
+			"from": "1312",
+			"to": "1350"
+		},
+		{
+			"wd": "Q310963",
+			"name": "Peter of Castile",
+			"wiki": "Peter_of_Castile",
+			"office": "Q58005590",
+			"from": "1350",
+			"to": "1369"
+		},
+		{
+			"wd": "Q262363",
+			"name": "Henry II of Castile",
+			"wiki": "Henry_II_of_Castile",
+			"office": "Q58005590",
+			"from": "1369",
+			"to": "1379"
+		},
+		{
+			"wd": "Q310421",
+			"name": "John I of Castile and Leon",
+			"wiki": "John_I_of_Castile",
+			"office": "Q58005590",
+			"from": "1379",
+			"to": "1390"
+		},
+		{
+			"wd": "Q312104",
+			"name": "Enrique III of Castile",
+			"wiki": "Henry_III_of_Castile",
+			"office": "Q58005590",
+			"from": "1390-10-17",
+			"to": "1407-01-03"
+		},
+		{
+			"wd": "Q297278",
+			"name": "John II of Castile",
+			"wiki": "John_II_of_Castile",
+			"office": "Q58005590",
+			"from": "1407-01-03",
+			"to": "1454-07-30"
+		},
+		{
+			"wd": "Q310918",
+			"name": "Henry IV of Castile",
+			"wiki": "Henry_IV_of_Castile",
+			"office": "Q58005590",
+			"from": "1454",
+			"to": "1474"
+		},
+		{
+			"wd": "Q559279",
+			"name": "Alfonso",
+			"wiki": "Alfonso,_Prince_of_Asturias_(1453–1468)",
+			"office": "Q58005590",
+			"from": "1465",
+			"to": "1468"
+		},
+		{
+			"wd": "Q45859",
+			"name": "Isabella I of Castile",
+			"wiki": "Isabella_I_of_Castile",
+			"office": "Q58005590",
+			"from": "1474-12-22",
+			"to": "1504-12-06"
+		},
+		{
+			"wd": "Q171136",
+			"name": "Juana I of Castile",
+			"wiki": "Joanna_of_Castile",
+			"office": "Q58005590",
+			"from": "1504-12-06",
+			"to": "1555-04-22"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles V, Holy Roman Emperor",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"office": "Q58005590",
+			"from": "1516",
+			"to": "1556-02-05"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip II of Spain",
+			"wiki": "Philip_II_of_Spain",
+			"office": "Q58005590",
+			"from": "1556-01-26",
+			"to": "1598-09-13"
+		},
+		{
+			"wd": "Q34464",
+			"name": "Philip III of Spain",
+			"wiki": "Philip_III_of_Spain",
+			"office": "Q58005590",
+			"from": "1598-09-13",
+			"to": "1621-03-31"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip IV of Spain",
+			"wiki": "Philip_IV_of_Spain",
+			"office": "Q58005590",
+			"from": "1621-03-31",
+			"to": "1665-09-17"
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles II of Spain",
+			"wiki": "Charles_II_of_Spain",
+			"office": "Q58005590",
+			"from": "1665-09-17",
+			"to": "1700-11-01"
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip V of Spain",
+			"wiki": "Philip_V_of_Spain",
+			"office": "Q58005590",
+			"from": "1700-11-16",
+			"to": "1714-09-07"
+		}
+	]
+}

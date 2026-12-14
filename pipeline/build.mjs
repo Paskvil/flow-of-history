@@ -1,0 +1,156 @@
+// build the app's data: data/wd/*.json + data/overrides/*.json -> public/data/ (manifest + hashed chunks)
+// usage: node pipeline/build.mjs [--min-importance N]
+import { createHash } from "node:crypto";
+import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { inBox, leafRegions, parseDate } from "./lib.mjs";
+
+const arg = (name, dflt) => {
+	const i = process.argv.indexOf(`--${name}`);
+	return i > 0 ? process.argv[i + 1] : dflt;
+};
+const MIN_IMPORTANCE = Number(arg("min-importance", 50));
+const RULER_SLACK = 25; // years a ruler's term may stick out of its polity's span (fuzzy dates)
+
+const root = new URL("../", import.meta.url);
+const readJson = async (p) => JSON.parse(await readFile(new URL(p, root), "utf8"));
+const readDir = async (dir) => {
+	try {
+		return (await readdir(new URL(dir, root))).filter((f) => f.endsWith(".json"));
+	} catch {
+		return [];
+	}
+};
+
+const regions = (await readJson("data/regions.json")).regions;
+const leaves = leafRegions(regions);
+const topOf = (leafId) => leafId.split(".")[0];
+const report = { dropped: [], rulersDropped: 0, rulersEndInferred: 0, rulersMerged: 0 };
+
+// load source files, apply overrides (top-level keys replace, "exclude": true drops the polity)
+const overrides = new Map(await Promise.all((await readDir("data/overrides/")).map(async (f) => [f.slice(0, -5), await readJson(`data/overrides/${f}`)])));
+const sources = [];
+for (const f of await readDir("data/wd/")) {
+	const id = f.slice(0, -5);
+	const src = { id, ...(await readJson(`data/wd/${f}`)), ...overrides.get(id) };
+	if (src.exclude) continue;
+	if (src.importance < MIN_IMPORTANCE && !src.keep) continue;
+	if (!src.from) {
+		report.dropped.push(`${id}: no start date`);
+		continue;
+	}
+	if (!src.to && !src.state && !src.keep) {
+		report.dropped.push(`${id}: no end date and not a current state (a city?)`);
+		continue;
+	}
+	src.regions ??= leaves.filter((l) => src.point && inBox(src.point, l.box)).map((l) => l.id);
+	if (!src.regions.length) {
+		report.dropped.push(`${id}: no region`);
+		continue;
+	}
+	sources.push(src);
+}
+const byWd = new Map(sources.map((s) => [s.wd, s]));
+
+const span = (from, to) => {
+	const f = parseDate(from);
+	const t = to ? parseDate(to) : null;
+	return { from, to: to ?? null, f: round(f.y), ff: round(f.fade), t: t && round(t.y), tf: t && round(t.fade) };
+};
+const round = (x) => Math.round(x * 1000) / 1000;
+
+const polities = [];
+const rulerChunks = new Map(); // top region -> { polityId: rulers[] }
+for (const s of sources) {
+	const sp = span(s.from, s.to);
+	if (sp.t !== null && sp.t < sp.f) {
+		report.dropped.push(`${s.id}: ends before it starts (${s.from} .. ${s.to})`);
+		continue;
+	}
+	// predecessors, from both directions of the succession links
+	const after = new Set();
+	for (const r of s.rel ?? []) if ((r.type === "replaces" || r.type === "follows") && byWd.has(r.wd)) after.add(byWd.get(r.wd).id);
+	for (const o of sources) for (const r of o.rel ?? []) if ((r.type === "replacedBy" || r.type === "followedBy") && r.wd === s.wd) after.add(o.id);
+	after.delete(s.id);
+
+	const rulers = buildRulers(s, sp);
+	const chunk = topOf(s.regions[0]);
+	polities.push({
+		id: s.id,
+		name: s.name,
+		wiki: s.wiki,
+		wd: s.wd,
+		imp: s.importance,
+		...sp,
+		regions: s.regions,
+		...(after.size && { after: [...after].sort() }),
+		...(rulers.length && { rc: chunk }),
+	});
+	if (rulers.length) (rulerChunks.get(chunk) ?? rulerChunks.set(chunk, {}).get(chunk))[s.id] = rulers;
+}
+polities.sort((a, b) => a.f - b.f || a.id.localeCompare(b.id));
+
+function buildRulers(s, sp) {
+	const lo = sp.f - RULER_SLACK;
+	const hi = (sp.t ?? new Date().getFullYear()) + RULER_SLACK;
+	const seen = new Set();
+	const terms = (s.rulers ?? [])
+		.filter((r) => r.from)
+		.filter((r) => !seen.has(`${r.wd}|${r.office}|${r.from}`) && seen.add(`${r.wd}|${r.office}|${r.from}`))
+		.map((r) => ({ ...r, f: parseDate(r.from).y }))
+		.sort((a, b) => a.f - b.f);
+	report.rulersDropped += (s.rulers?.length ?? 0) - terms.length;
+	const out = [];
+	for (const [i, r] of terms.entries()) {
+		let to = r.to;
+		if (!to) {
+			// no end: until the next holder of the same office, else (last holder) until the polity ends
+			const next = terms.slice(i + 1).find((n) => n.office === r.office && n.f > r.f);
+			to = next ? next.from : s.to;
+			if (to) report.rulersEndInferred++;
+		}
+		const rs = span(r.from, to);
+		const end = rs.t ?? hi;
+		if (end < lo || rs.f > hi || end < rs.f) {
+			report.rulersDropped++; // outside the polity (shared office) or broken dates
+			continue;
+		}
+		// the same person again (several office items, re-dated terms): merge overlapping or adjacent terms
+		const prev = out.findLast((o) => o.wd === r.wd);
+		if (prev && rs.f <= (prev.t ?? Infinity) + 1) {
+			if (prev.t !== null && (rs.t === null || rs.t > prev.t)) Object.assign(prev, { to: rs.to, t: rs.t, tf: rs.tf });
+			report.rulersMerged++;
+			continue;
+		}
+		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...rs });
+	}
+	return out.map(({ wd, ...r }) => r);
+}
+
+// write: hashed immutable chunks + an uncached manifest pointing at them
+const OUT = new URL("public/data/", root);
+// clear the old files but keep the folder (the dev server stops serving a re-created public/ subfolder)
+await mkdir(OUT, { recursive: true });
+for (const f of await readdir(OUT)) await rm(new URL(f, OUT));
+const emit = async (name, data) => {
+	const body = JSON.stringify(data);
+	const file = `${name}.${createHash("sha256").update(body).digest("hex").slice(0, 10)}.json`;
+	await writeFile(new URL(file, OUT), body);
+	return [file, body.length];
+};
+const sizes = {};
+const [polFile, polSize] = await emit("polities", polities);
+sizes[polFile] = polSize;
+const rulers = {};
+for (const [chunk, data] of [...rulerChunks].sort()) {
+	const [file, size] = await emit(`rulers.${chunk}`, data);
+	rulers[chunk] = file;
+	sizes[file] = size;
+}
+const regionsOut = regions.map(({ id, name, hue, children }) => ({ id, name, hue, children: children.map(({ id, name }) => ({ id, name })) }));
+await writeFile(new URL("manifest.json", OUT), JSON.stringify({ v: 1, built: new Date().toISOString(), regions: regionsOut, polities: polFile, rulers }));
+await writeFile(new URL(".cache/build-report.json", root), JSON.stringify(report, null, 1));
+
+const nRulers = [...rulerChunks.values()].reduce((n, c) => n + Object.values(c).reduce((m, r) => m + r.length, 0), 0);
+console.log(`importance >= ${MIN_IMPORTANCE}: ${polities.length} polities, ${polities.filter((p) => p.rc).length} with rulers, ${nRulers} ruler terms`);
+console.log(`  dropped polities: ${report.dropped.length}, ruler terms dropped: ${report.rulersDropped}, ends inferred: ${report.rulersEndInferred}, merged: ${report.rulersMerged} (see .cache/build-report.json)`);
+for (const [f, n] of Object.entries(sizes)) console.log(`  ${f}  ${(n / 1024).toFixed(0)} KB`);

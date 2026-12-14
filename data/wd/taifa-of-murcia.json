@@ -1,0 +1,19 @@
+{
+	"wd": "Q921067",
+	"name": "Taifa of Murcia",
+	"wiki": "Taifa_of_Murcia",
+	"importance": 17,
+	"from": "1011",
+	"to": "1266",
+	"point": [
+		-1.130277777,
+		37.983333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2327139"
+		}
+	]
+}

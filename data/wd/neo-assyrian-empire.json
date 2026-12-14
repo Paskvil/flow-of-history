@@ -1,0 +1,43 @@
+{
+	"wd": "Q10914393",
+	"name": "Neo-Assyrian Empire",
+	"wiki": "Neo-Assyrian_Empire",
+	"importance": 62,
+	"from": "-910",
+	"to": "-608",
+	"point": [
+		43.2625,
+		35.456666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q624887"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q662410"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q8735"
+		},
+		{
+			"type": "follows",
+			"wd": "Q12642600"
+		},
+		{
+			"type": "follows",
+			"wd": "Q128904"
+		},
+		{
+			"type": "follows",
+			"wd": "Q230407"
+		},
+		{
+			"type": "follows",
+			"wd": "Q737648"
+		}
+	]
+}

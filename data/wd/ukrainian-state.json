@@ -1,0 +1,40 @@
+{
+	"wd": "Q1508143",
+	"name": "Ukrainian State",
+	"wiki": "Ukrainian_State",
+	"importance": 38,
+	"from": "1918-04-29",
+	"to": "1918-12-14",
+	"point": [
+		30.5167,
+		50.45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q243610"
+		},
+		{
+			"type": "follows",
+			"wd": "Q243610"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5747983",
+			"name": "Hetman of Ukraine",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q435090",
+			"name": "Pavlo Skoropadsky",
+			"wiki": "Pavlo_Skoropadsky",
+			"office": "Q5747983",
+			"from": "1918-04-29",
+			"to": "1918-12-14"
+		}
+	]
+}

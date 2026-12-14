@@ -1,0 +1,31 @@
+{
+	"wd": "Q206696",
+	"name": "Helvetic Republic",
+	"wiki": "Helvetic_Republic",
+	"importance": 54,
+	"from": "1798-04-12",
+	"to": "1803-02-19",
+	"point": [
+		8.0446,
+		47.3923
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7886026"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2498804"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q351537"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q435583"
+		}
+	]
+}

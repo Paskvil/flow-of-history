@@ -1,0 +1,43 @@
+{
+	"wd": "Q1998866",
+	"name": "Czech and Slovak Federal Republic",
+	"wiki": "Czech_and_Slovak_Federative_Republic",
+	"importance": 33,
+	"from": "1990-04-23",
+	"to": "1992-12-31",
+	"point": [
+		15,
+		50
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q213"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q214"
+		},
+		{
+			"type": "follows",
+			"wd": "Q11177699"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q213"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q214"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11177699"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33946"
+		}
+	]
+}

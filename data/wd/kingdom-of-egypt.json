@@ -1,0 +1,31 @@
+{
+	"wd": "Q124943",
+	"name": "Kingdom of Egypt",
+	"wiki": "Kingdom_of_Egypt",
+	"importance": 48,
+	"from": "1922-02-28",
+	"to": "1953-06-18",
+	"point": [
+		31.216666666,
+		30.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q370173"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3087763"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q79"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q370173"
+		}
+	]
+}

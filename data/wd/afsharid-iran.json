@@ -1,0 +1,27 @@
+{
+	"wd": "Q63149558",
+	"name": "Afsharid Iran",
+	"wiki": "Afsharid_Iran",
+	"importance": 23,
+	"from": "1736-03-21",
+	"to": "1796",
+	"point": [
+		51.416666944,
+		35.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q63158027"
+		},
+		{
+			"type": "follows",
+			"wd": "Q112762672"
+		},
+		{
+			"type": "follows",
+			"wd": "Q18234383"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q1395320",
+	"name": "Duchy of Siewierz",
+	"wiki": "Duchy_of_Siewierz",
+	"importance": 13,
+	"from": "1312",
+	"to": "1795",
+	"point": [
+		19.2361,
+		50.4689
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q708159"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q708159"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q682001"
+		}
+	]
+}

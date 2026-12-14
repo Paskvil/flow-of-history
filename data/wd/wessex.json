@@ -1,0 +1,31 @@
+{
+	"wd": "Q105313",
+	"name": "Kingdom of Wessex",
+	"wiki": "Wessex",
+	"importance": 74,
+	"from": "519?",
+	"to": "927",
+	"point": [
+		-2,
+		51.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q105092"
+		},
+		{
+			"type": "follows",
+			"wd": "Q650958"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q179876"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q676184"
+		}
+	]
+}

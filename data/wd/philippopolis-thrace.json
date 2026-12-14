@@ -1,0 +1,17 @@
+{
+	"wd": "Q27047924",
+	"name": "Philippopolis",
+	"wiki": "Philippopolis_(Thrace)",
+	"importance": 10,
+	"point": [
+		24.749842,
+		42.143739
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q459"
+		}
+	]
+}

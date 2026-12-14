@@ -1,0 +1,27 @@
+{
+	"wd": "Q13474305",
+	"name": "Francoist Spain",
+	"wiki": "Francoist_Spain",
+	"importance": 57,
+	"from": "1939-04-01",
+	"to": "1975-11-20",
+	"point": [
+		-3.775,
+		40.521388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3404034"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q874209"
+		},
+		{
+			"type": "follows",
+			"wd": "Q178038"
+		}
+	]
+}

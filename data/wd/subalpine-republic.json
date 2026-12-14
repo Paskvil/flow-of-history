@@ -1,0 +1,35 @@
+{
+	"wd": "Q302454",
+	"name": "Subalpine Republic",
+	"wiki": "Subalpine_Republic",
+	"importance": 20,
+	"from": "1800-06-20",
+	"to": "1802-09-11",
+	"point": [
+		7.7,
+		45.0667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1234961"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2527360"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q723118"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q165154"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q11951926",
+	"name": "Tium",
+	"wiki": "Tium",
+	"importance": 10,
+	"point": [
+		32.023112,
+		41.561257
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q5449284"
+		}
+	]
+}

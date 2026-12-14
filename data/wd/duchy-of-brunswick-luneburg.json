@@ -1,0 +1,60 @@
+{
+	"wd": "Q556263",
+	"name": "Brunswick-Lüneburg",
+	"wiki": "Duchy_of_Brunswick-Lüneburg",
+	"importance": 40,
+	"from": "1235",
+	"to": "1806",
+	"point": [
+		10.521111111,
+		52.269166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q326029"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q706018"
+		},
+		{
+			"type": "follows",
+			"wd": "Q164092"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q54854376",
+			"name": "Duke of Brunswick-Lüneburg",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q130805",
+			"name": "George I of Great Britain",
+			"wiki": "George_I_of_Great_Britain",
+			"office": "Q54854376",
+			"from": "1698-02-02",
+			"to": "1727-06-22"
+		},
+		{
+			"wd": "Q131981",
+			"name": "George II of Great Britain",
+			"wiki": "George_II_of_Great_Britain",
+			"office": "Q54854376",
+			"from": "1727-06-22",
+			"to": "1760-10-25"
+		},
+		{
+			"wd": "Q127318",
+			"name": "George III of Great Britain",
+			"wiki": "George_III",
+			"office": "Q54854376",
+			"from": "1760-10-25",
+			"to": "1814-10-12"
+		}
+	]
+}

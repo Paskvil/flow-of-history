@@ -1,0 +1,23 @@
+{
+	"wd": "Q625380",
+	"name": "Eastern Hungarian Kingdom",
+	"wiki": "Eastern_Hungarian_Kingdom",
+	"importance": 28,
+	"from": "1526-11-21",
+	"to": "1570-08-26",
+	"point": [
+		21.691388888,
+		46.089444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q655621"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16056854"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q707767",
+	"name": "Prince-Bishopric of Utrecht",
+	"wiki": "Prince-Bishopric_of_Utrecht",
+	"importance": 24,
+	"from": "1024",
+	"to": "1528",
+	"point": [
+		5.121666666,
+		52.090833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2679365"
+		}
+	]
+}

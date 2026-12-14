@@ -1,0 +1,104 @@
+{
+	"wd": "Q426025",
+	"name": "Duchy of Savoy",
+	"wiki": "Duchy_of_Savoy",
+	"importance": 47,
+	"from": "1416",
+	"to": "1860-04-23",
+	"point": [
+		5.920833333,
+		45.566388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q165154"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2577303"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1232887"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q3715903",
+			"name": "Duke of Savoy",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q318091",
+			"name": "Carlo Emanuele I, Duke of Savoy",
+			"wiki": "Charles_Emmanuel_I",
+			"office": "Q3715903",
+			"from": "1580-09-09",
+			"to": "1630-07-26"
+		},
+		{
+			"wd": "Q356145",
+			"name": "Victor Amadeus I of Savoy",
+			"wiki": "Victor_Amadeus_I",
+			"office": "Q3715903",
+			"from": "1630-07-26",
+			"to": "1637-10-07"
+		},
+		{
+			"wd": "Q355755",
+			"name": "Charles Emmanuel II of Savoy",
+			"wiki": "Charles_Emmanuel_II",
+			"office": "Q3715903",
+			"from": "1638-10-04",
+			"to": "1675-06-12"
+		},
+		{
+			"wd": "Q209579",
+			"name": "Victor Amadeus II of Savoy",
+			"wiki": "Victor_Amadeus_II",
+			"office": "Q3715903",
+			"from": "1675-06-12",
+			"to": "1730-09-03"
+		},
+		{
+			"wd": "Q373236",
+			"name": "Amadeus IX, Duke of Savoy",
+			"wiki": "Amadeus_IX_of_Savoy",
+			"office": "Q3715903"
+		},
+		{
+			"wd": "Q444189",
+			"name": "Carlo II, Duke of Savoy",
+			"wiki": "Charles_III_of_Savoy",
+			"office": "Q3715903"
+		},
+		{
+			"wd": "Q520508",
+			"name": "Charles II, Duke of Savoy",
+			"wiki": "Charles_II_of_Savoy",
+			"office": "Q3715903"
+		},
+		{
+			"wd": "Q472186",
+			"name": "Francis Hyacinth of Savoy",
+			"wiki": "Francis_Hyacinth,_Duke_of_Savoy",
+			"office": "Q3715903"
+		},
+		{
+			"wd": "Q2551159",
+			"name": "Françoise Madeleine d'Orléans",
+			"wiki": "Françoise_Madeleine_d'Orléans",
+			"office": "Q3715903"
+		},
+		{
+			"wd": "Q221263",
+			"name": "Philibert II, Duke of Savoy",
+			"wiki": "Philibert_II_of_Savoy",
+			"office": "Q3715903"
+		}
+	]
+}

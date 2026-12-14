@@ -1,0 +1,151 @@
+{
+	"wd": "Q37",
+	"name": "Lithuania",
+	"wiki": "Lithuania",
+	"importance": 351,
+	"state": true,
+	"from": "1990-03-11",
+	"point": [
+		24,
+		55.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q173761"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q878222",
+			"name": "President of the Republic of Lithuania",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q296950",
+			"name": "Antanas Smetona",
+			"wiki": "Antanas_Smetona",
+			"office": "Q878222",
+			"from": "1919-04-04",
+			"to": "1920-04-19"
+		},
+		{
+			"wd": "Q380985",
+			"name": "Aleksandras Stulginskis",
+			"wiki": "Aleksandras_Stulginskis",
+			"office": "Q878222",
+			"from": "1920-06-19",
+			"to": "1926-06-07"
+		},
+		{
+			"wd": "Q356670",
+			"name": "Kazys Grinius",
+			"wiki": "Kazys_Grinius",
+			"office": "Q878222",
+			"from": "1926-06-07",
+			"to": "1926-12-17"
+		},
+		{
+			"wd": "Q540268",
+			"name": "Jonas Staugaitis",
+			"wiki": "Jonas_Staugaitis",
+			"office": "Q878222",
+			"from": "1926-12-18",
+			"to": "1926-12-19"
+		},
+		{
+			"wd": "Q296950",
+			"name": "Antanas Smetona",
+			"wiki": "Antanas_Smetona",
+			"office": "Q878222",
+			"from": "1926-12-19",
+			"to": "1940-06-15"
+		},
+		{
+			"wd": "Q571011",
+			"name": "Antanas Merkys",
+			"wiki": "Antanas_Merkys",
+			"office": "Q878222",
+			"from": "1940-06-15",
+			"to": "1940-06-17"
+		},
+		{
+			"wd": "Q1285663",
+			"name": "Justas Paleckis",
+			"wiki": "Justas_Paleckis",
+			"office": "Q878222",
+			"from": "1940-06-17",
+			"to": "1940-08-24"
+		},
+		{
+			"wd": "Q887802",
+			"name": "Jonas Žemaitis",
+			"wiki": "Jonas_Žemaitis",
+			"office": "Q878222",
+			"from": "1949-02-16",
+			"to": "1954-11-26"
+		},
+		{
+			"wd": "Q212751",
+			"name": "Algirdas Brazauskas",
+			"wiki": "Algirdas_Brazauskas",
+			"office": "Q878222",
+			"from": "1993-02-25",
+			"to": "1998-02-25"
+		},
+		{
+			"wd": "Q153167",
+			"name": "Valdas Adamkus",
+			"wiki": "Valdas_Adamkus",
+			"office": "Q878222",
+			"from": "1998-02-26",
+			"to": "2003-02-26"
+		},
+		{
+			"wd": "Q296956",
+			"name": "Rolandas Paksas",
+			"wiki": "Rolandas_Paksas",
+			"office": "Q878222",
+			"from": "2003-02-26",
+			"to": "2004-04-06"
+		},
+		{
+			"wd": "Q356704",
+			"name": "Artūras Paulauskas",
+			"wiki": "Artūras_Paulauskas",
+			"office": "Q878222",
+			"from": "2004-04-06",
+			"to": "2004-07-12"
+		},
+		{
+			"wd": "Q153167",
+			"name": "Valdas Adamkus",
+			"wiki": "Valdas_Adamkus",
+			"office": "Q878222",
+			"from": "2004-07-12",
+			"to": "2009-07-12"
+		},
+		{
+			"wd": "Q57379",
+			"name": "Dalia Grybauskaitė",
+			"wiki": "Dalia_Grybauskaitė",
+			"office": "Q878222",
+			"from": "2009-07-12",
+			"to": "2019-07-12"
+		},
+		{
+			"wd": "Q9268379",
+			"name": "Gitanas Nausėda",
+			"wiki": "Gitanas_Nausėda",
+			"office": "Q878222",
+			"from": "2019-07-12"
+		}
+	]
+}

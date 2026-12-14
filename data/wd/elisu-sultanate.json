@@ -1,0 +1,23 @@
+{
+	"wd": "Q4199295",
+	"name": "Elisu Sultanate",
+	"wiki": "Elisu_Sultanate",
+	"importance": 12,
+	"from": "1604",
+	"to": "1844",
+	"point": [
+		47.053641279,
+		41.467988327
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34266"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4503364"
+		}
+	]
+}

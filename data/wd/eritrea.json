@@ -1,0 +1,29 @@
+{
+	"wd": "Q986",
+	"name": "Eritrea",
+	"wiki": "Eritrea",
+	"importance": 309,
+	"state": true,
+	"from": "1993-05-24",
+	"point": [
+		38.25,
+		15.483333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q19108193",
+			"name": "President of Eritrea",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q57348",
+			"name": "Isaias Afwerki",
+			"wiki": "Isaias_Afwerki",
+			"office": "Q19108193",
+			"from": "1993-05-19"
+		}
+	]
+}

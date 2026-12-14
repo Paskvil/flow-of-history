@@ -1,0 +1,23 @@
+{
+	"wd": "Q956451",
+	"name": "Kingdom of Dyfed",
+	"wiki": "Kingdom_of_Dyfed",
+	"importance": 21,
+	"from": "410~d",
+	"to": "920",
+	"point": [
+		-4.7,
+		51.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q837136"
+		},
+		{
+			"type": "follows",
+			"wd": "Q185103"
+		}
+	]
+}

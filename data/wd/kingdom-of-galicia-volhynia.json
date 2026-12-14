@@ -1,0 +1,20 @@
+{
+	"wd": "Q239502",
+	"name": "Principality of Galicia–Volhynia",
+	"wiki": "Kingdom_of_Galicia–Volhynia",
+	"importance": 53,
+	"from": "1199",
+	"to": "1349",
+	"point": [
+		24.960939,
+		49.90525
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q100709508",
+			"name": "Duke of Galicia-Volhynia",
+			"via": "P1001"
+		}
+	]
+}

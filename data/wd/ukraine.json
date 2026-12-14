@@ -1,0 +1,104 @@
+{
+	"wd": "Q212",
+	"name": "Ukraine",
+	"wiki": "Ukraine",
+	"importance": 389,
+	"state": true,
+	"from": "1991-08-24",
+	"point": [
+		32,
+		49
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q133356"
+		},
+		{
+			"type": "follows",
+			"wd": "Q243610"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q133356"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q243610"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q579677",
+			"name": "President of Ukraine",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q189732",
+			"name": "Leonid Kravchuk",
+			"wiki": "Leonid_Kravchuk",
+			"office": "Q579677",
+			"from": "1991-12-05",
+			"to": "1994-07-19"
+		},
+		{
+			"wd": "Q629702",
+			"name": "Leonid Kuchma",
+			"wiki": "Leonid_Kuchma",
+			"office": "Q579677",
+			"from": "1994-07-19",
+			"to": "2005-01-23"
+		},
+		{
+			"wd": "Q1459699",
+			"name": "Viktor Yushchenko",
+			"wiki": "Viktor_Yushchenko",
+			"office": "Q579677",
+			"from": "2005-01-23",
+			"to": "2010-02-25"
+		},
+		{
+			"wd": "Q1459658",
+			"name": "Viktor Yanukovych",
+			"wiki": "Viktor_Yanukovych",
+			"office": "Q579677",
+			"from": "2010-02-25",
+			"to": "2014-02-22"
+		},
+		{
+			"wd": "Q15850",
+			"name": "Oleksandr Turchynov",
+			"wiki": "Oleksandr_Turchynov",
+			"office": "Q579677",
+			"from": "2014-02-23",
+			"to": "2014-06-07"
+		},
+		{
+			"wd": "Q58077",
+			"name": "Petro Poroshenko",
+			"wiki": "Petro_Poroshenko",
+			"office": "Q579677",
+			"from": "2014-06-07",
+			"to": "2019-05-20"
+		},
+		{
+			"wd": "Q3874799",
+			"name": "Volodymyr Zelenskyy",
+			"wiki": "Volodymyr_Zelenskyy",
+			"office": "Q579677",
+			"from": "2019-05-20"
+		},
+		{
+			"wd": "Q114042732",
+			"name": "Vasily Petrovych Goloborodko",
+			"office": "Q579677"
+		}
+	]
+}

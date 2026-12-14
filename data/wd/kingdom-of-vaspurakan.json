@@ -1,0 +1,23 @@
+{
+	"wd": "Q5228183",
+	"name": "Kingdom of Vaspurakan",
+	"wiki": "Kingdom_of_Vaspurakan",
+	"importance": 23,
+	"from": "908",
+	"to": "1021",
+	"point": [
+		44,
+		38.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12544"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2622868"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q186537",
+	"name": "Khanate of Qazan",
+	"wiki": "Khanate_of_Kazan",
+	"importance": 70,
+	"from": "1438",
+	"to": "1552",
+	"point": [
+		49.15,
+		55.78333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16656928"
+		}
+	]
+}

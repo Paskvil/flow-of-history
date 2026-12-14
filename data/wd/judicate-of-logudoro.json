@@ -1,0 +1,19 @@
+{
+	"wd": "Q1761381",
+	"name": "Giudicato of Logudoro",
+	"wiki": "Judicate_of_Logudoro",
+	"importance": 14,
+	"from": "800~c",
+	"to": "1259",
+	"point": [
+		8.401388888,
+		40.836944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q55599391"
+		}
+	]
+}

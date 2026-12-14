@@ -1,0 +1,17 @@
+{
+	"wd": "Q2068130",
+	"name": "Pellene",
+	"wiki": "Pellene",
+	"importance": 11,
+	"point": [
+		22.548344,
+		38.043207
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q21591196"
+		}
+	]
+}

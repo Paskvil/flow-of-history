@@ -1,0 +1,20 @@
+{
+	"wd": "Q2620668",
+	"name": "Kingdom of Viguera",
+	"wiki": "Kingdom_of_Viguera",
+	"importance": 10,
+	"from": "970",
+	"to": "1005",
+	"point": [
+		-2.53334,
+		42.30934
+	],
+	"pointFrom": "capital",
+	"offices": [
+		{
+			"wd": "Q62476420",
+			"name": "king of Viguera",
+			"via": "P1906"
+		}
+	]
+}

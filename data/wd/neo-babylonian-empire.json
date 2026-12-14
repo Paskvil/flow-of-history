@@ -1,0 +1,23 @@
+{
+	"wd": "Q624887",
+	"name": "Neo-Babylonian Empire",
+	"wiki": "Neo-Babylonian_Empire",
+	"importance": 59,
+	"from": "-625",
+	"to": "-538",
+	"point": [
+		44.421111111,
+		32.5425
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q389688"
+		},
+		{
+			"type": "follows",
+			"wd": "Q10914393"
+		}
+	]
+}

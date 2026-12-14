@@ -1,0 +1,34 @@
+{
+	"wd": "Q152115",
+	"name": "Duchy of Warsaw",
+	"wiki": "Duchy_of_Warsaw",
+	"importance": 63,
+	"from": "1807",
+	"to": "1815",
+	"point": [
+		21.016666666,
+		52.243055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1783098"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q221457"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q172107"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q100437710",
+			"name": "Duke of Warsaw",
+			"via": "P1001"
+		}
+	]
+}

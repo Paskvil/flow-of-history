@@ -1,0 +1,19 @@
+{
+	"wd": "Q870517",
+	"name": "Odrysian kingdom",
+	"wiki": "Odrysian_kingdom",
+	"importance": 37,
+	"from": "-459",
+	"to": "46",
+	"point": [
+		25.71,
+		41.98
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q635058"
+		}
+	]
+}

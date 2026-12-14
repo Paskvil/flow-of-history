@@ -1,0 +1,19 @@
+{
+	"wd": "Q146720",
+	"name": "Mandatory Iraq",
+	"wiki": "Mandatory_Iraq",
+	"importance": 36,
+	"from": "1920",
+	"to": "1932",
+	"point": [
+		44.38333333,
+		33.33333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q149805"
+		}
+	]
+}

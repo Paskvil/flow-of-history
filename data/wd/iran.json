@@ -1,0 +1,107 @@
+{
+	"wd": "Q794",
+	"name": "Iran",
+	"wiki": "Iran",
+	"importance": 378,
+	"state": true,
+	"from": "1979-04-01",
+	"point": [
+		53,
+		32
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q107258515"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q838380",
+			"name": "President of Iran",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q273866",
+			"name": "Abolhassan Banisadr",
+			"wiki": "Abolhassan_Banisadr",
+			"office": "Q838380",
+			"from": "1980-02-05",
+			"to": "1981-06-22"
+		},
+		{
+			"wd": "Q310592",
+			"name": "Mohammad-Ali Rajai",
+			"wiki": "Mohammad-Ali_Rajai",
+			"office": "Q838380",
+			"from": "1981-08-02",
+			"to": "1981-08-30"
+		},
+		{
+			"wd": "Q57336",
+			"name": "Ali Khamenei",
+			"wiki": "Ali_Khamenei",
+			"office": "Q838380",
+			"from": "1981-10-09",
+			"to": "1989-08-16"
+		},
+		{
+			"wd": "Q186111",
+			"name": "Akbar Hashemi Rafsanjani",
+			"wiki": "Akbar_Hashemi_Rafsanjani",
+			"office": "Q838380",
+			"from": "1989-08-17",
+			"to": "1997-08-02"
+		},
+		{
+			"wd": "Q180795",
+			"name": "Mohammad Khatami",
+			"wiki": "Mohammad_Khatami",
+			"office": "Q838380",
+			"from": "1997-08-02",
+			"to": "2005-08-03"
+		},
+		{
+			"wd": "Q34448",
+			"name": "Mahmoud Ahmadinejad",
+			"wiki": "Mahmoud_Ahmadinejad",
+			"office": "Q838380",
+			"from": "2005-08-03",
+			"to": "2013-08-03"
+		},
+		{
+			"wd": "Q348144",
+			"name": "Hassan Rouhani",
+			"wiki": "Hassan_Rouhani",
+			"office": "Q838380",
+			"from": "2013-08-03",
+			"to": "2021-08-03"
+		},
+		{
+			"wd": "Q5947347",
+			"name": "Ebrahim Raisi",
+			"wiki": "Ebrahim_Raisi",
+			"office": "Q838380",
+			"from": "2021-08-03",
+			"to": "2024-05-19"
+		},
+		{
+			"wd": "Q5703610",
+			"name": "Mohammad Mokhber",
+			"wiki": "Mohammad_Mokhber",
+			"office": "Q838380",
+			"from": "2024-05-19",
+			"to": "2024-07-28"
+		},
+		{
+			"wd": "Q5933752",
+			"name": "Masoud Pezeshkian",
+			"wiki": "Masoud_Pezeshkian",
+			"office": "Q838380",
+			"from": "2024-07-28"
+		}
+	]
+}

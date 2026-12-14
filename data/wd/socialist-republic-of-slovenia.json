@@ -1,0 +1,27 @@
+{
+	"wd": "Q211092",
+	"name": "Socialist Republic of Slovenia",
+	"wiki": "Socialist_Republic_of_Slovenia",
+	"importance": 50,
+	"from": "1945-11-29",
+	"to": "1991-06-25",
+	"point": [
+		14.506111111,
+		46.051388888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1256012"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q215"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q246373"
+		}
+	]
+}

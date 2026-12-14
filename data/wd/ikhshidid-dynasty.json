@@ -1,0 +1,23 @@
+{
+	"wd": "Q828665",
+	"name": "Ikhshidid dynasty",
+	"wiki": "Ikhshidid_dynasty",
+	"importance": 41,
+	"from": "935",
+	"to": "969",
+	"point": [
+		31.2375,
+		30.005
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q160307"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q160307"
+		}
+	]
+}

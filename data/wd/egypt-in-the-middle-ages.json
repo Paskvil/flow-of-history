@@ -1,0 +1,26 @@
+{
+	"wd": "Q11696332",
+	"name": "Medieval Egypt",
+	"wiki": "Egypt_in_the_Middle_Ages",
+	"importance": 22,
+	"from": "641",
+	"point": [
+		31.2375,
+		30.005
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q79"
+		},
+		{
+			"type": "follows",
+			"wd": "Q11768"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q202311"
+		}
+	]
+}

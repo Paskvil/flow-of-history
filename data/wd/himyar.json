@@ -1,0 +1,19 @@
+{
+	"wd": "Q289577",
+	"name": "Himyarite kingdom",
+	"wiki": "Himyar",
+	"importance": 49,
+	"from": "-109?",
+	"to": "525?",
+	"point": [
+		44.40287441,
+		14.21389794
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q4497789"
+		}
+	]
+}

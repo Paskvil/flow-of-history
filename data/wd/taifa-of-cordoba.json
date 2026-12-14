@@ -1,0 +1,19 @@
+{
+	"wd": "Q2285679",
+	"name": "Taifa of Córdoba",
+	"wiki": "Taifa_of_Córdoba",
+	"importance": 18,
+	"from": "1031",
+	"to": "1070",
+	"point": [
+		-4.766666666,
+		37.883333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q276951"
+		}
+	]
+}

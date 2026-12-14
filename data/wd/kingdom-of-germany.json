@@ -1,0 +1,19 @@
+{
+	"wd": "Q175211",
+	"name": "Kingdom of Germany",
+	"wiki": "Kingdom_of_Germany",
+	"importance": 44,
+	"from": "843",
+	"to": "1806",
+	"point": [
+		9.528352,
+		50.454636
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12548"
+		}
+	]
+}

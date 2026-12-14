@@ -1,0 +1,23 @@
+{
+	"wd": "Q71092",
+	"name": "Second French Empire",
+	"wiki": "Second_French_Empire",
+	"importance": 75,
+	"from": "1852-12-02",
+	"to": "1870-09-04",
+	"point": [
+		2.352222222,
+		48.856388888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q70802"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q58326"
+		}
+	]
+}

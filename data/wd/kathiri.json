@@ -1,0 +1,19 @@
+{
+	"wd": "Q1296908",
+	"name": "Kathiri Sultanate",
+	"wiki": "Kathiri",
+	"importance": 21,
+	"from": "1379",
+	"to": "1967-10-02",
+	"point": [
+		50.25,
+		17.166666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		}
+	]
+}

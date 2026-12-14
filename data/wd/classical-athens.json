@@ -1,0 +1,22 @@
+{
+	"wd": "Q844930",
+	"name": "Classical Athens",
+	"wiki": "Classical_Athens",
+	"importance": 56,
+	"from": "-507",
+	"point": [
+		23.722222222,
+		37.972222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1524"
+		},
+		{
+			"type": "follows",
+			"wd": "Q13534153"
+		}
+	]
+}

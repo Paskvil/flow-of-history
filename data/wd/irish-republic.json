@@ -1,0 +1,81 @@
+{
+	"wd": "Q1140152",
+	"name": "Irish Republic",
+	"wiki": "Irish_Republic",
+	"importance": 40,
+	"from": "1919-01-21",
+	"to": "1922-12-06",
+	"point": [
+		-6.260277777,
+		53.349722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q174193"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q31747"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q174193"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q7241266",
+			"name": "President of Dáil Éireann",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q7241329",
+			"name": "President of the Irish Republic",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q560482",
+			"name": "Cathal Brugha",
+			"wiki": "Cathal_Brugha",
+			"office": "Q7241266",
+			"from": "1919-01-22",
+			"to": "1919-04-01"
+		},
+		{
+			"wd": "Q173347",
+			"name": "Éamon de Valera",
+			"wiki": "Éamon_de_Valera",
+			"office": "Q7241266",
+			"from": "1919-04-01",
+			"to": "1922-01-09"
+		},
+		{
+			"wd": "Q173347",
+			"name": "Éamon de Valera",
+			"wiki": "Éamon_de_Valera",
+			"office": "Q7241329",
+			"from": "1921-08-26",
+			"to": "1922-01-09"
+		},
+		{
+			"wd": "Q342765",
+			"name": "Arthur Griffith",
+			"wiki": "Arthur_Griffith",
+			"office": "Q7241266",
+			"from": "1922-01-10",
+			"to": "1922-08-12"
+		},
+		{
+			"wd": "Q465770",
+			"name": "W. T. Cosgrave",
+			"wiki": "W._T._Cosgrave",
+			"office": "Q7241266",
+			"from": "1922-09-09",
+			"to": "1922-12-06"
+		}
+	]
+}

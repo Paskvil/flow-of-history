@@ -1,0 +1,23 @@
+{
+	"wd": "Q770281",
+	"name": "Neo-Hittite states",
+	"wiki": "Neo-Hittite_states",
+	"importance": 26,
+	"from": "-1200~c",
+	"to": "-700~c",
+	"point": [
+		34.615277777,
+		40.019722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q41137"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4496560"
+		}
+	]
+}

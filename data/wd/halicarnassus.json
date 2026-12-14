@@ -1,0 +1,18 @@
+{
+	"wd": "Q5843680",
+	"name": "Halicarnassus",
+	"wiki": "Halicarnassus",
+	"importance": 52,
+	"from": "-1099",
+	"point": [
+		27.424167,
+		37.037778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q172267"
+		}
+	]
+}

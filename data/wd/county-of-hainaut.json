@@ -1,0 +1,23 @@
+{
+	"wd": "Q309460",
+	"name": "County of Hainaut",
+	"wiki": "County_of_Hainaut",
+	"importance": 40,
+	"from": "1071",
+	"to": "1794",
+	"point": [
+		3.949266,
+		50.454325
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1861346"
+		}
+	]
+}

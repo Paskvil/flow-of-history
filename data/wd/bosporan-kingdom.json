@@ -1,0 +1,23 @@
+{
+	"wd": "Q321371",
+	"name": "Bosporan Kingdom",
+	"wiki": "Bosporan_Kingdom",
+	"importance": 53,
+	"from": "-436",
+	"to": "370",
+	"point": [
+		37.04,
+		45.26
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q18236771"
+		},
+		{
+			"type": "follows",
+			"wd": "Q828047"
+		}
+	]
+}

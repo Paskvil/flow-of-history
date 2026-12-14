@@ -1,0 +1,19 @@
+{
+	"wd": "Q1139807",
+	"name": "County of Portugal",
+	"wiki": "County_of_Portugal",
+	"importance": 36,
+	"from": "868",
+	"to": "1143-10-12",
+	"point": [
+		-8.42,
+		41.53
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q45670"
+		}
+	]
+}

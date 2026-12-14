@@ -1,0 +1,19 @@
+{
+	"wd": "Q1796196",
+	"name": "Kingdom of the Algarve",
+	"wiki": "Kingdom_of_the_Algarve",
+	"importance": 23,
+	"from": "1242",
+	"to": "1910",
+	"point": [
+		-8.433333,
+		37.183333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q903779"
+		}
+	]
+}

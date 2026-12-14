@@ -1,0 +1,18 @@
+{
+	"wd": "Q39971",
+	"name": "Gela",
+	"wiki": "Gela",
+	"importance": 102,
+	"from": "-688",
+	"point": [
+		14.25,
+		37.066666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q58008539"
+		}
+	]
+}

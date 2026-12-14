@@ -1,0 +1,19 @@
+{
+	"wd": "Q566639",
+	"name": "Duchy of Opava",
+	"wiki": "Duchy_of_Troppau",
+	"importance": 17,
+	"from": "1269",
+	"to": "1918",
+	"point": [
+		17.9,
+		49.933333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q95674736"
+		}
+	]
+}

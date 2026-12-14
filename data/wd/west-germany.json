@@ -1,0 +1,31 @@
+{
+	"wd": "Q713750",
+	"name": "West Germany",
+	"wiki": "West_Germany",
+	"importance": 120,
+	"from": "1949-05-23",
+	"to": "1990-10-03",
+	"point": [
+		7.099722222,
+		50.733888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q183"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1206012"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q569998"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q698099"
+		}
+	]
+}

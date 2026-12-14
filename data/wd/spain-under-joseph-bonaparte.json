@@ -1,0 +1,23 @@
+{
+	"wd": "Q1709185",
+	"name": "Spain under Joseph Bonaparte",
+	"wiki": "Spain_under_Joseph_Bonaparte",
+	"importance": 22,
+	"from": "1808-06-06",
+	"to": "1813-12-11",
+	"point": [
+		-3.703333333,
+		40.416944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q15238138"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3399982"
+		}
+	]
+}

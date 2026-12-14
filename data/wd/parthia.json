@@ -1,0 +1,17 @@
+{
+	"wd": "Q1645483",
+	"name": "Parthia",
+	"wiki": "Parthia",
+	"importance": 48,
+	"point": [
+		44.58083333,
+		33.09361111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2352322"
+		}
+	]
+}

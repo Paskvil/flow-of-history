@@ -1,0 +1,19 @@
+{
+	"wd": "Q2253783",
+	"name": "Kingdom of Glywysing",
+	"wiki": "Glywysing",
+	"importance": 12,
+	"from": "500~c",
+	"to": "1063",
+	"point": [
+		-3.4,
+		51.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q21005050"
+		}
+	]
+}

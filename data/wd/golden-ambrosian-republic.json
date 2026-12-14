@@ -1,0 +1,23 @@
+{
+	"wd": "Q746443",
+	"name": "Golden Ambrosian Republic",
+	"wiki": "Golden_Ambrosian_Republic",
+	"importance": 22,
+	"from": "1447-08-23",
+	"to": "1450-04-03",
+	"point": [
+		9.166666666,
+		45.466666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q153529"
+		},
+		{
+			"type": "follows",
+			"wd": "Q153529"
+		}
+	]
+}

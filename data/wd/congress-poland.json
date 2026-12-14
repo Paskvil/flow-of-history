@@ -1,0 +1,31 @@
+{
+	"wd": "Q221457",
+	"name": "Congress Poland",
+	"wiki": "Congress_Poland",
+	"importance": 62,
+	"from": "1815-06-09",
+	"to": "1915",
+	"point": [
+		21.016667,
+		52.233333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2068091"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11750128"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q152115"
+		}
+	]
+}

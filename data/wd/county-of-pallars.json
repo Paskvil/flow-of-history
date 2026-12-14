@@ -1,0 +1,122 @@
+{
+	"wd": "Q1541787",
+	"name": "County of Pallars",
+	"wiki": "County_of_Pallars",
+	"importance": 14,
+	"from": "870",
+	"to": "1011",
+	"point": [
+		1.128661,
+		42.410086
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2068891"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2069303"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q663258"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q51129545",
+			"name": "count of Pallars",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q763220",
+			"name": "Berengar the Wise",
+			"wiki": "Berengar_the_Wise",
+			"office": "Q51129545",
+			"from": "816",
+			"to": "833"
+		},
+		{
+			"wd": "Q2040593",
+			"name": "Galindo Aznárez I",
+			"wiki": "Galindo_Aznárez_I",
+			"office": "Q51129545",
+			"from": "834",
+			"to": "844"
+		},
+		{
+			"wd": "Q1452693",
+			"name": "Fredelo, Count of Toulouse",
+			"wiki": "Fredelo",
+			"office": "Q51129545",
+			"from": "844",
+			"to": "852"
+		},
+		{
+			"wd": "Q2663389",
+			"name": "Raymond I, Count of Pallars and Ribagorza",
+			"wiki": "Raymond_I_of_Ribagorza",
+			"office": "Q51129545",
+			"from": "872",
+			"to": "920"
+		},
+		{
+			"wd": "Q2067377",
+			"name": "Isarn, Count of Pallars",
+			"wiki": "Isarn,_Count_of_Pallars",
+			"office": "Q51129545",
+			"from": "920",
+			"to": "948"
+		},
+		{
+			"wd": "Q9023677",
+			"name": "Llop I de Pallars",
+			"wiki": "Lope_I_of_Pallars",
+			"office": "Q51129545",
+			"from": "920",
+			"to": "948"
+		},
+		{
+			"wd": "Q5483414",
+			"name": "Borrell I de Pallars",
+			"wiki": "Borrell_I_of_Pallars",
+			"office": "Q51129545",
+			"from": "948",
+			"to": "995"
+		},
+		{
+			"wd": "Q4389778",
+			"name": "Ramon III de Pallars",
+			"office": "Q51129545",
+			"from": "948",
+			"to": "995"
+		},
+		{
+			"wd": "Q796443",
+			"name": "Sunyer I de Pallars",
+			"wiki": "Sunyer_I_of_Pallars",
+			"office": "Q51129545",
+			"from": "948",
+			"to": "995"
+		},
+		{
+			"wd": "Q8777033",
+			"name": "Ermengol I de Pallars",
+			"office": "Q51129545",
+			"from": "995",
+			"to": "1010"
+		},
+		{
+			"wd": "Q796443",
+			"name": "Sunyer I de Pallars",
+			"wiki": "Sunyer_I_of_Pallars",
+			"office": "Q51129545",
+			"from": "995",
+			"to": "1010"
+		}
+	]
+}

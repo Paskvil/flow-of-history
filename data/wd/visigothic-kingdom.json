@@ -1,0 +1,324 @@
+{
+	"wd": "Q126936",
+	"name": "Visigothic Kingdom",
+	"wiki": "Visigothic_Kingdom",
+	"importance": 68,
+	"from": "476",
+	"to": "718",
+	"point": [
+		1.443333333,
+		43.604444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q123559"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1048918"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22953238",
+			"name": "king of Wisigoths",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q102371",
+			"name": "Alaric I",
+			"wiki": "Alaric_I",
+			"office": "Q22953238",
+			"from": "395",
+			"to": "410-12"
+		},
+		{
+			"wd": "Q159716",
+			"name": "Ataulf",
+			"wiki": "Athaulf",
+			"office": "Q22953238",
+			"from": "410",
+			"to": "415-09-09"
+		},
+		{
+			"wd": "Q313552",
+			"name": "Sigeric",
+			"wiki": "Sigeric",
+			"office": "Q22953238",
+			"from": "415-08",
+			"to": "415-09"
+		},
+		{
+			"wd": "Q1463732",
+			"name": "Wallia",
+			"wiki": "Wallia",
+			"office": "Q22953238",
+			"from": "415-09",
+			"to": "418"
+		},
+		{
+			"wd": "Q110892",
+			"name": "Theodoric I",
+			"wiki": "Theodoric_I",
+			"office": "Q22953238",
+			"from": "419",
+			"to": "451"
+		},
+		{
+			"wd": "Q313079",
+			"name": "Thorismund",
+			"wiki": "Thorismund",
+			"office": "Q22953238",
+			"from": "451",
+			"to": "453"
+		},
+		{
+			"wd": "Q195443",
+			"name": "Theodoric II",
+			"wiki": "Theodoric_II",
+			"office": "Q22953238",
+			"from": "453",
+			"to": "466"
+		},
+		{
+			"wd": "Q217620",
+			"name": "Euric",
+			"wiki": "Euric",
+			"office": "Q22953238",
+			"from": "466",
+			"to": "484"
+		},
+		{
+			"wd": "Q110884",
+			"name": "Alaric II",
+			"wiki": "Alaric_II",
+			"office": "Q22953238",
+			"from": "484",
+			"to": "507-08"
+		},
+		{
+			"wd": "Q452673",
+			"name": "Amalaric",
+			"wiki": "Amalaric",
+			"office": "Q22953238",
+			"from": "510",
+			"to": "531"
+		},
+		{
+			"wd": "Q81171",
+			"name": "Theudis",
+			"wiki": "Theudis",
+			"office": "Q22953238",
+			"from": "531",
+			"to": "548"
+		},
+		{
+			"wd": "Q315444",
+			"name": "Theudigisel",
+			"wiki": "Theudigisel",
+			"office": "Q22953238",
+			"from": "548",
+			"to": "549"
+		},
+		{
+			"wd": "Q334791",
+			"name": "Agila I",
+			"wiki": "Agila_I",
+			"office": "Q22953238",
+			"from": "549",
+			"to": "555"
+		},
+		{
+			"wd": "Q313197",
+			"name": "Athanagild",
+			"wiki": "Athanagild",
+			"office": "Q22953238",
+			"from": "555",
+			"to": "567"
+		},
+		{
+			"wd": "Q334801",
+			"name": "Liuva I",
+			"wiki": "Liuva_I",
+			"office": "Q22953238",
+			"from": "567",
+			"to": "572"
+		},
+		{
+			"wd": "Q313065",
+			"name": "Liuvigild",
+			"wiki": "Liuvigild",
+			"office": "Q22953238",
+			"from": "568",
+			"to": "586"
+		},
+		{
+			"wd": "Q313057",
+			"name": "Reccared I",
+			"wiki": "Reccared_I",
+			"office": "Q22953238",
+			"from": "586",
+			"to": "601"
+		},
+		{
+			"wd": "Q378355",
+			"name": "Liuva II",
+			"wiki": "Liuva_II",
+			"office": "Q22953238",
+			"from": "601",
+			"to": "603"
+		},
+		{
+			"wd": "Q366966",
+			"name": "Witteric",
+			"wiki": "Witteric",
+			"office": "Q22953238",
+			"from": "603",
+			"to": "610"
+		},
+		{
+			"wd": "Q334783",
+			"name": "Gundemar",
+			"wiki": "Gundemar",
+			"office": "Q22953238",
+			"from": "610",
+			"to": "612"
+		},
+		{
+			"wd": "Q350656",
+			"name": "Sisebut",
+			"wiki": "Sisebut",
+			"office": "Q22953238",
+			"from": "612",
+			"to": "621"
+		},
+		{
+			"wd": "Q334770",
+			"name": "Reccared II",
+			"wiki": "Reccared_II",
+			"office": "Q22953238",
+			"from": "621",
+			"to": "621"
+		},
+		{
+			"wd": "Q312913",
+			"name": "Suintila",
+			"wiki": "Suintila",
+			"office": "Q22953238",
+			"from": "621",
+			"to": "631"
+		},
+		{
+			"wd": "Q11945561",
+			"name": "Recimir",
+			"wiki": "Reccimer",
+			"office": "Q22953238",
+			"from": "625",
+			"to": "631"
+		},
+		{
+			"wd": "Q334811",
+			"name": "Sisenand",
+			"wiki": "Sisenand",
+			"office": "Q22953238",
+			"from": "631",
+			"to": "636"
+		},
+		{
+			"wd": "Q334766",
+			"name": "Chintila",
+			"wiki": "Chintila",
+			"office": "Q22953238",
+			"from": "636",
+			"to": "639"
+		},
+		{
+			"wd": "Q378364",
+			"name": "Tulga",
+			"wiki": "Tulga",
+			"office": "Q22953238",
+			"from": "639",
+			"to": "642"
+		},
+		{
+			"wd": "Q334796",
+			"name": "Chindasuinth",
+			"wiki": "Chindasuinth",
+			"office": "Q22953238",
+			"from": "642",
+			"to": "653"
+		},
+		{
+			"wd": "Q315447",
+			"name": "Recceswinth",
+			"wiki": "Recceswinth",
+			"office": "Q22953238",
+			"from": "653",
+			"to": "672"
+		},
+		{
+			"wd": "Q312600",
+			"name": "Wamba",
+			"wiki": "Wamba_(king)",
+			"office": "Q22953238",
+			"from": "672",
+			"to": "680"
+		},
+		{
+			"wd": "Q318645",
+			"name": "Erwig",
+			"wiki": "Erwig",
+			"office": "Q22953238",
+			"from": "680",
+			"to": "687"
+		},
+		{
+			"wd": "Q318276",
+			"name": "Egica",
+			"wiki": "Egica",
+			"office": "Q22953238",
+			"from": "687",
+			"to": "702"
+		},
+		{
+			"wd": "Q350672",
+			"name": "Wittiza",
+			"wiki": "Wittiza",
+			"office": "Q22953238",
+			"from": "700",
+			"to": "710"
+		},
+		{
+			"wd": "Q393730",
+			"name": "Achila II",
+			"wiki": "Achila_II",
+			"office": "Q22953238",
+			"from": "710",
+			"to": "713"
+		},
+		{
+			"wd": "Q243573",
+			"name": "Roderic",
+			"wiki": "Roderic",
+			"office": "Q22953238",
+			"from": "710",
+			"to": "711"
+		},
+		{
+			"wd": "Q639737",
+			"name": "Ardo",
+			"wiki": "Ardo",
+			"office": "Q22953238",
+			"from": "713",
+			"to": "720"
+		}
+	]
+}

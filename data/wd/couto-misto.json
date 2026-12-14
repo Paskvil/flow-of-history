@@ -1,0 +1,27 @@
+{
+	"wd": "Q953432",
+	"name": "Couto Misto",
+	"wiki": "Couto_Misto",
+	"importance": 22,
+	"from": "1000~c",
+	"to": "1868-06-23",
+	"point": [
+		-7.8315,
+		41.9015
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2638796"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q45670"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q303421"
+		}
+	]
+}

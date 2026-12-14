@@ -1,0 +1,35 @@
+{
+	"wd": "Q153015",
+	"name": "Kingdom of Saxony",
+	"wiki": "Kingdom_of_Saxony",
+	"importance": 56,
+	"from": "1806-12-20",
+	"to": "1918-11-11",
+	"point": [
+		13.73333333,
+		51.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "follows",
+			"wd": "Q156199"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1206012"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q41304"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q156199"
+		}
+	]
+}

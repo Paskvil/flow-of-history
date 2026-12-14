@@ -1,0 +1,19 @@
+{
+	"wd": "Q1247508",
+	"name": "Romain-Gaul domain of Soissons",
+	"wiki": "Kingdom_of_Soissons",
+	"importance": 38,
+	"from": "457",
+	"to": "486",
+	"point": [
+		3.3225,
+		49.381111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q42834"
+		}
+	]
+}

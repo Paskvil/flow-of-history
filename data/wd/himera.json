@@ -1,0 +1,19 @@
+{
+	"wd": "Q1111219",
+	"name": "Himera",
+	"wiki": "Himera",
+	"importance": 31,
+	"from": "-647",
+	"to": "-408",
+	"point": [
+		13.821666666,
+		37.968055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q61465927"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q61385",
+	"name": "Galician Soviet Socialist Republic",
+	"wiki": "Galician_Soviet_Socialist_Republic",
+	"importance": 28,
+	"from": "1920-07-15",
+	"to": "1920-09-21",
+	"point": [
+		25.6,
+		49.566666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q207272"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q457167"
+		}
+	]
+}

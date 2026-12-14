@@ -1,0 +1,62 @@
+{
+	"wd": "Q1796239",
+	"name": "Kingdom of Seville",
+	"wiki": "Kingdom_of_Seville",
+	"importance": 11,
+	"from": "1248",
+	"to": "1833",
+	"point": [
+		-6.116666666,
+		37.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1410"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q81803"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q81978"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q95028"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q95088"
+		},
+		{
+			"type": "follows",
+			"wd": "Q199688"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q107148192"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5783"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q81803"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199688"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q61802360",
+			"name": "King of Seville",
+			"via": "P1001"
+		}
+	]
+}

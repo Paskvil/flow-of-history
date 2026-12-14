@@ -1,0 +1,93 @@
+{
+	"wd": "Q221",
+	"name": "North Macedonia",
+	"wiki": "North_Macedonia",
+	"importance": 327,
+	"state": true,
+	"from": "1991",
+	"point": [
+		21.716667,
+		41.65
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q240592"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83286"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q678492",
+			"name": "President of North Macedonia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q153381",
+			"name": "Kiro Gligorov",
+			"wiki": "Kiro_Gligorov",
+			"office": "Q678492",
+			"from": "1991-01-27",
+			"to": "1999-11-19"
+		},
+		{
+			"wd": "Q237782",
+			"name": "Boris Trajkovski",
+			"wiki": "Boris_Trajkovski",
+			"office": "Q678492",
+			"from": "1999-12-15",
+			"to": "2004-02-26"
+		},
+		{
+			"wd": "Q1363047",
+			"name": "Ljupčo Jordanovski",
+			"wiki": "Ljupčo_Jordanovski",
+			"office": "Q678492",
+			"from": "2004-02-26",
+			"to": "2004-05-12"
+		},
+		{
+			"wd": "Q157111",
+			"name": "Branko Crvenkovski",
+			"wiki": "Branko_Crvenkovski",
+			"office": "Q678492",
+			"from": "2004-05-12",
+			"to": "2009-05-12"
+		},
+		{
+			"wd": "Q57436",
+			"name": "Gjorge Ivanov",
+			"wiki": "Gjorge_Ivanov",
+			"office": "Q678492",
+			"from": "2009-05-12",
+			"to": "2019-05-12"
+		},
+		{
+			"wd": "Q15967423",
+			"name": "Stevo Pendarovski",
+			"wiki": "Stevo_Pendarovski",
+			"office": "Q678492",
+			"from": "2019-05-12",
+			"to": "2024-05-12"
+		},
+		{
+			"wd": "Q12277168",
+			"name": "Gordana Siljanovska-Davkova",
+			"wiki": "Gordana_Siljanovska-Davkova",
+			"office": "Q678492",
+			"from": "2024-05-12"
+		},
+		{
+			"wd": "Q2625112",
+			"name": "Metodija Andonov-Čento",
+			"wiki": "Metodija_Andonov-Čento",
+			"office": "Q678492"
+		}
+	]
+}

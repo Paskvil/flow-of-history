@@ -1,0 +1,238 @@
+{
+	"wd": "Q83286",
+	"name": "Socialist Federal Republic of Yugoslavia",
+	"wiki": "Socialist_Federal_Republic_of_Yugoslavia",
+	"importance": 92,
+	"from": "1946-01",
+	"to": "1992-04-26",
+	"point": [
+		20.4275,
+		44.82
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1290149"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q215"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q221"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q224"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q225"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q838261"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1277557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q777147"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q16761225",
+			"name": "President of the Presidency of Yugoslavia",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q24944203",
+			"name": "President of Yugoslavia",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q61039224",
+			"name": "President of the Federal Republic of Yugoslavia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q9161",
+			"name": "Josip Broz Tito",
+			"wiki": "Josip_Broz_Tito",
+			"office": "Q24944203",
+			"from": "1953-01-14",
+			"to": "1980-05-04"
+		},
+		{
+			"wd": "Q470687",
+			"name": "Lazar Koliševski",
+			"wiki": "Lazar_Koliševski",
+			"office": "Q16761225",
+			"from": "1980-05-04",
+			"to": "1980-05-15"
+		},
+		{
+			"wd": "Q641686",
+			"name": "Cvijetin Mijatović",
+			"wiki": "Cvijetin_Mijatović",
+			"office": "Q16761225",
+			"from": "1980-05-15",
+			"to": "1981-05-15"
+		},
+		{
+			"wd": "Q984291",
+			"name": "Sergej Kraigher",
+			"wiki": "Sergej_Kraigher",
+			"office": "Q16761225",
+			"from": "1981-05-15",
+			"to": "1982-05-15"
+		},
+		{
+			"wd": "Q115471",
+			"name": "Petar Stambolić",
+			"wiki": "Petar_Stambolić",
+			"office": "Q16761225",
+			"from": "1982-05-15",
+			"to": "1983-05-15"
+		},
+		{
+			"wd": "Q718148",
+			"name": "Mika Špiljak",
+			"wiki": "Mika_Špiljak",
+			"office": "Q16761225",
+			"from": "1983-05-15",
+			"to": "1984-05-15"
+		},
+		{
+			"wd": "Q641395",
+			"name": "Veselin Đuranović",
+			"wiki": "Veselin_Đuranović",
+			"office": "Q16761225",
+			"from": "1984-05-15",
+			"to": "1985-05-15"
+		},
+		{
+			"wd": "Q641506",
+			"name": "Radovan Vlajković",
+			"wiki": "Radovan_Vlajković",
+			"office": "Q16761225",
+			"from": "1985-05-15",
+			"to": "1986-05-15"
+		},
+		{
+			"wd": "Q641575",
+			"name": "Sinan Hasani",
+			"wiki": "Sinan_Hasani",
+			"office": "Q16761225",
+			"from": "1986-05-15",
+			"to": "1987-05-15"
+		},
+		{
+			"wd": "Q641582",
+			"name": "Lazar Mojsov",
+			"wiki": "Lazar_Mojsov",
+			"office": "Q16761225",
+			"from": "1987-05-15",
+			"to": "1988-05-15"
+		},
+		{
+			"wd": "Q1282352",
+			"name": "Raif Dizdarević",
+			"wiki": "Raif_Dizdarević",
+			"office": "Q16761225",
+			"from": "1988-05-15",
+			"to": "1989-05-15"
+		},
+		{
+			"wd": "Q171228",
+			"name": "Janez Drnovšek",
+			"wiki": "Janez_Drnovšek",
+			"office": "Q16761225",
+			"from": "1989-05-15",
+			"to": "1990-05-15"
+		},
+		{
+			"wd": "Q893817",
+			"name": "Borisav Jović",
+			"wiki": "Borisav_Jović",
+			"office": "Q61039224",
+			"from": "1990-05-15",
+			"to": "1991-05-15"
+		},
+		{
+			"wd": "Q893817",
+			"name": "Borisav Jović",
+			"wiki": "Borisav_Jović",
+			"office": "Q16761225",
+			"from": "1990-05-15",
+			"to": "1991-05-15"
+		},
+		{
+			"wd": "Q7447073",
+			"name": "Sejdo Bajramović",
+			"wiki": "Sejdo_Bajramović",
+			"office": "Q16761225",
+			"from": "1991-05-16",
+			"to": "1991-06-30"
+		},
+		{
+			"wd": "Q146496",
+			"name": "Stjepan Mesić",
+			"wiki": "Stjepan_Mesić",
+			"office": "Q16761225",
+			"from": "1991-06-30",
+			"to": "1991-12-05"
+		},
+		{
+			"wd": "Q898687",
+			"name": "Branko Kostić",
+			"wiki": "Branko_Kostić",
+			"office": "Q16761225",
+			"from": "1991-12-05",
+			"to": "1992-06-15"
+		},
+		{
+			"wd": "Q369612",
+			"name": "Dobrica Ćosić",
+			"wiki": "Dobrica_Ćosić",
+			"office": "Q24944203",
+			"from": "1992-06-15",
+			"to": "1993-06-01"
+		},
+		{
+			"wd": "Q220533",
+			"name": "Zoran Lilić",
+			"wiki": "Zoran_Lilić",
+			"office": "Q61039224",
+			"from": "1993-06-25",
+			"to": "1997-06-25"
+		},
+		{
+			"wd": "Q47139",
+			"name": "Slobodan Milošević",
+			"wiki": "Slobodan_Milošević",
+			"office": "Q24944203",
+			"from": "1997-07-23",
+			"to": "2000-10-07"
+		},
+		{
+			"wd": "Q33031",
+			"name": "Vojislav Koštunica",
+			"wiki": "Vojislav_Koštunica",
+			"office": "Q61039224",
+			"from": "2000-10-07",
+			"to": "2003-03-07"
+		}
+	]
+}

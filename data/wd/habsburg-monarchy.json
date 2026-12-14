@@ -1,0 +1,19 @@
+{
+	"wd": "Q153136",
+	"name": "Habsburg monarchy",
+	"wiki": "Habsburg_monarchy",
+	"importance": 76,
+	"from": "1526-09-08",
+	"to": "1918-11-12",
+	"point": [
+		16.36666667,
+		48.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q131964"
+		}
+	]
+}

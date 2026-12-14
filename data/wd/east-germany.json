@@ -1,0 +1,110 @@
+{
+	"wd": "Q16957",
+	"name": "East Germany",
+	"wiki": "East_Germany",
+	"importance": 159,
+	"from": "1949-10-07",
+	"to": "1990-10-03",
+	"point": [
+		12.389,
+		52.052
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q183"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q675430"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1206012"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55300"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q698099"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2114953",
+			"name": "President of East Germany",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q62569716",
+			"name": "President of the Volkskammer",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q889294",
+			"name": "Chairman of the State Council",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q65917",
+			"name": "Wilhelm Pieck",
+			"wiki": "Wilhelm_Pieck",
+			"office": "Q2114953",
+			"from": "1949-10-11",
+			"to": "1960-09-07"
+		},
+		{
+			"wd": "Q2628",
+			"name": "Walter Ulbricht",
+			"wiki": "Walter_Ulbricht",
+			"office": "Q889294",
+			"from": "1960-09-12",
+			"to": "1973-08-01"
+		},
+		{
+			"wd": "Q61659",
+			"name": "Friedrich Ebert Jr.",
+			"wiki": "Friedrich_Ebert_Jr.",
+			"office": "Q889294",
+			"from": "1973-08-01",
+			"to": "1973-10-03"
+		},
+		{
+			"wd": "Q2610",
+			"name": "Willi Stoph",
+			"wiki": "Willi_Stoph",
+			"office": "Q889294",
+			"from": "1973-10-03",
+			"to": "1976-10-26"
+		},
+		{
+			"wd": "Q2607",
+			"name": "Erich Honecker",
+			"wiki": "Erich_Honecker",
+			"office": "Q889294",
+			"from": "1976-10-29",
+			"to": "1989-10-24"
+		},
+		{
+			"wd": "Q2602",
+			"name": "Egon Krenz",
+			"wiki": "Egon_Krenz",
+			"office": "Q889294",
+			"from": "1989-10-17",
+			"to": "1989-12-06"
+		},
+		{
+			"wd": "Q2601",
+			"name": "Manfred Gerlach",
+			"wiki": "Manfred_Gerlach",
+			"office": "Q889294",
+			"from": "1989-12-06",
+			"to": "1990-04-05"
+		}
+	]
+}

@@ -1,0 +1,218 @@
+{
+	"wd": "Q172579",
+	"name": "Kingdom of Italy",
+	"wiki": "Kingdom_of_Italy",
+	"importance": 96,
+	"from": "1861-03-17",
+	"to": "1946-06-18",
+	"point": [
+		12.5,
+		41.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q38"
+		},
+		{
+			"type": "follows",
+			"wd": "Q131964"
+		},
+		{
+			"type": "follows",
+			"wd": "Q165154"
+		},
+		{
+			"type": "follows",
+			"wd": "Q170174"
+		},
+		{
+			"type": "follows",
+			"wd": "Q180393"
+		},
+		{
+			"type": "follows",
+			"wd": "Q209857"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q38"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q180393"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2577303"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q268970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q548114"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6006584"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q117403413",
+			"name": "King's prosecutor",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q135994706",
+			"name": "King of Italy",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q14554538",
+			"name": "President of the Chamber of Deputies of the Kingdom of Italy",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q332626",
+			"name": "Francesco Crispi",
+			"wiki": "Francesco_Crispi",
+			"office": "Q14554538",
+			"from": "1876-11-26",
+			"to": "1877-12-26"
+		},
+		{
+			"wd": "Q3560902",
+			"name": "Nicolò Gallo",
+			"wiki": "Nicolò_Gallo",
+			"office": "Q14554538",
+			"from": "1900-06-16",
+			"to": "1900-06-24"
+		},
+		{
+			"wd": "Q1245",
+			"name": "Enrico de Nicola",
+			"wiki": "Enrico_De_Nicola",
+			"office": "Q14554538",
+			"from": "1920-06-26",
+			"to": "1924-01-25"
+		},
+		{
+			"wd": "Q3605743",
+			"name": "Adriano Mari",
+			"wiki": "Adriano_Mari",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q2719599",
+			"name": "Alfredo Rocco",
+			"wiki": "Alfredo_Rocco",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q654664",
+			"name": "Antonio Casertano",
+			"wiki": "Antonio_Casertano",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q284294",
+			"name": "Benedetto Cairoli",
+			"wiki": "Benedetto_Cairoli",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q615685",
+			"name": "Costanzo Ciano",
+			"wiki": "Costanzo_Ciano",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3713023",
+			"name": "Domenico Farini",
+			"wiki": "Domenico_Farini",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3766620",
+			"name": "Giovanni Battista Cassinis",
+			"wiki": "Giovanni_Battista_Cassinis",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q329190",
+			"name": "Giovanni Giuriati",
+			"wiki": "Giovanni_Giuriati",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q674128",
+			"name": "Giovanni Lanza",
+			"wiki": "Giovanni_Lanza",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3770120",
+			"name": "Giuseppe Biancheri",
+			"wiki": "Giuseppe_Biancheri",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3770337",
+			"name": "Giuseppe Colombo",
+			"wiki": "Giuseppe_Colombo_(engineer)",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3770902",
+			"name": "Giuseppe Marcora",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q552220",
+			"name": "Giuseppe Zanardelli",
+			"wiki": "Giuseppe_Zanardelli",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q3839487",
+			"name": "Luigi Chinaglia",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q2246942",
+			"name": "Michele Coppino",
+			"wiki": "Michele_Coppino",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q1054296",
+			"name": "Sebastiano Tecchio",
+			"wiki": "Sebastiano_Tecchio",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q563023",
+			"name": "Tommaso Villa",
+			"wiki": "Tommaso_Villa",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q449387",
+			"name": "Urbano Rattazzi",
+			"wiki": "Urbano_Rattazzi",
+			"office": "Q14554538"
+		},
+		{
+			"wd": "Q297793",
+			"name": "Vittorio Emanuele Orlando",
+			"wiki": "Vittorio_Emanuele_Orlando",
+			"office": "Q14554538"
+		}
+	]
+}

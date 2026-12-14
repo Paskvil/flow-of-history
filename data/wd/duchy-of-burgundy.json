@@ -1,0 +1,36 @@
+{
+	"wd": "Q4712",
+	"name": "Duchy of Burgundy",
+	"wiki": "Duchy_of_Burgundy",
+	"importance": 58,
+	"from": "880",
+	"to": "1477",
+	"point": [
+		5.041111111,
+		47.321944444
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q16145107",
+			"name": "Duke of Burgundy",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q150726",
+			"name": "Maximilian I",
+			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
+			"office": "Q16145107",
+			"from": "1477",
+			"to": "1519-01-22"
+		},
+		{
+			"wd": "Q298892",
+			"name": "Philip the Bold",
+			"wiki": "Philip_the_Bold",
+			"office": "Q16145107"
+		}
+	]
+}

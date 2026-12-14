@@ -1,0 +1,23 @@
+{
+	"wd": "Q310293",
+	"name": "Saar Protectorate",
+	"wiki": "Saar_Protectorate",
+	"importance": 37,
+	"from": "1947-12-17",
+	"to": "1956-12-31",
+	"point": [
+		6.883333333,
+		49.383333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1201"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q27069436"
+		}
+	]
+}

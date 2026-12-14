@@ -1,0 +1,17 @@
+{
+	"wd": "Q379652",
+	"name": "Philippi",
+	"wiki": "Philippi",
+	"importance": 51,
+	"point": [
+		24.286389,
+		41.013056
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q6436756"
+		}
+	]
+}

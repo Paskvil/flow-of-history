@@ -1,0 +1,152 @@
+{
+	"wd": "Q2719360",
+	"name": "Duchy of Luxembourg",
+	"wiki": "Duchy_of_Luxembourg",
+	"importance": 33,
+	"from": "1353",
+	"to": "1795",
+	"point": [
+		6.13,
+		49.61
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q378004"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2485101"
+		},
+		{
+			"type": "follows",
+			"wd": "Q5177890"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q113956811",
+			"name": "Monarch of Luxembourg",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q95976929",
+			"name": "Duke of Luxemburg",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q658785",
+			"name": "Wenceslaus I, Duke of Luxembourg",
+			"wiki": "Wenceslaus_I_of_Luxembourg",
+			"office": "Q95976929",
+			"from": "1354",
+			"to": "1383"
+		},
+		{
+			"wd": "Q152148",
+			"name": "Wenceslaus IV of Bohemia",
+			"wiki": "Wenceslaus_IV_of_Bohemia",
+			"office": "Q95976929",
+			"from": "1383",
+			"to": "1388"
+		},
+		{
+			"wd": "Q266265",
+			"name": "Elisabeth, Duchess of Luxembourg",
+			"wiki": "Elizabeth_of_Görlitz",
+			"office": "Q95976929",
+			"from": "1411",
+			"to": "1443"
+		},
+		{
+			"wd": "Q57124",
+			"name": "Sigismund",
+			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"office": "Q95976929",
+			"from": "1419",
+			"to": "1437"
+		},
+		{
+			"wd": "Q154287",
+			"name": "William II of the Netherlands",
+			"wiki": "William_II_of_the_Netherlands",
+			"office": "Q113956811",
+			"from": "1840-10-07",
+			"to": "1849-03-17"
+		},
+		{
+			"wd": "Q57302",
+			"name": "Adolphe, Grand Duke of Luxembourg",
+			"wiki": "Adolphe,_Grand_Duke_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "1890-11-23",
+			"to": "1905-11-17"
+		},
+		{
+			"wd": "Q158235",
+			"name": "William IV, Grand Duke of Luxembourg",
+			"wiki": "William_IV_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "1905-11-17",
+			"to": "1912-02-25"
+		},
+		{
+			"wd": "Q159075",
+			"name": "Marie-Adélaïde, Grand Duchess of Luxembourg",
+			"wiki": "Marie-Adélaïde,_Grand_Duchess_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "1912-02-25",
+			"to": "1919-01-14"
+		},
+		{
+			"wd": "Q155608",
+			"name": "Charlotte, Grand Duchess of Luxembourg",
+			"wiki": "Charlotte,_Grand_Duchess_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "1919-01-14",
+			"to": "1964-11-12"
+		},
+		{
+			"wd": "Q15988",
+			"name": "Jean, Grand Duke of Luxembourg",
+			"wiki": "Jean,_Grand_Duke_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "1964-11-12",
+			"to": "2000-10-07"
+		},
+		{
+			"wd": "Q16004",
+			"name": "Henri I, Grand Duke of Luxembourg",
+			"wiki": "Henri,_Grand_Duke_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "2000-10-07",
+			"to": "2025-10-03"
+		},
+		{
+			"wd": "Q161319",
+			"name": "Guillaume V, Grand Duke of Luxembourg",
+			"wiki": "Guillaume_V_of_Luxembourg",
+			"office": "Q113956811",
+			"from": "2025-10-03"
+		},
+		{
+			"wd": "Q270234",
+			"name": "Duchess Anna I, Duchess of Luxembourg",
+			"wiki": "Anne_of_Austria,_Landgravine_of_Thuringia",
+			"office": "Q113956811"
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold II, Holy Roman Emperor",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"office": "Q95976929"
+		}
+	]
+}

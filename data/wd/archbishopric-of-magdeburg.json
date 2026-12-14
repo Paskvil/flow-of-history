@@ -1,0 +1,19 @@
+{
+	"wd": "Q636389",
+	"name": "Archbishopric of Magdeburg",
+	"wiki": "Archbishopric_of_Magdeburg",
+	"importance": 17,
+	"from": "1180",
+	"to": "1680",
+	"point": [
+		11.96666667,
+		51.46666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q702012"
+		}
+	]
+}

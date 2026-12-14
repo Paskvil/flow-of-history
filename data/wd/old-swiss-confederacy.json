@@ -1,0 +1,19 @@
+{
+	"wd": "Q435583",
+	"name": "Old Swiss Confederacy",
+	"wiki": "Old_Swiss_Confederacy",
+	"importance": 54,
+	"from": "1291-08",
+	"to": "1798-03-05",
+	"point": [
+		7.920113,
+		47.056806
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q206696"
+		}
+	]
+}

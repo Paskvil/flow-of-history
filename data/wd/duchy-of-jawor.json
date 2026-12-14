@@ -1,0 +1,19 @@
+{
+	"wd": "Q561204",
+	"name": "Duchy of Jawor",
+	"wiki": "Duchy_of_Jawor",
+	"importance": 14,
+	"from": "1274",
+	"to": "1392",
+	"point": [
+		16.2,
+		51.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q9292981"
+		}
+	]
+}

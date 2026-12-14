@@ -1,0 +1,31 @@
+{
+	"wd": "Q245160",
+	"name": "Democratic Republic of Georgia",
+	"wiki": "Democratic_Republic_of_Georgia",
+	"importance": 55,
+	"from": "1918-05-26",
+	"to": "1921-03-18",
+	"point": [
+		44.783333333,
+		41.716666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q55659450"
+		},
+		{
+			"type": "follows",
+			"wd": "Q330756"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q55659450"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q330756"
+		}
+	]
+}

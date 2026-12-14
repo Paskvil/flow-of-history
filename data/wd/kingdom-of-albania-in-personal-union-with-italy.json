@@ -1,0 +1,23 @@
+{
+	"wd": "Q1448131",
+	"name": "Kingdom of Albania in personal union with Italy",
+	"wiki": "Kingdom_of_Albania_in_personal_union_with_Italy",
+	"importance": 36,
+	"from": "1939-04-07",
+	"to": "1943-09-08",
+	"point": [
+		19.81999969,
+		41.53499985
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q777147"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1048340"
+		}
+	]
+}

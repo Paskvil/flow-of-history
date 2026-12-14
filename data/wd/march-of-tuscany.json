@@ -1,0 +1,26 @@
+{
+	"wd": "Q1867844",
+	"name": "March of Tuscany",
+	"wiki": "March_of_Tuscany",
+	"importance": 30,
+	"from": "846",
+	"to": "1197",
+	"point": [
+		10.516666666,
+		43.85
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q148540"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q113816252",
+			"name": "Margrave of Tuscany",
+			"via": "P1001"
+		}
+	]
+}

@@ -1,0 +1,18 @@
+{
+	"wd": "Q13378",
+	"name": "Arezzo",
+	"wiki": "Arezzo",
+	"importance": 116,
+	"from": "-900~c",
+	"point": [
+		11.878055555,
+		43.463055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q9160295"
+		}
+	]
+}

@@ -1,0 +1,51 @@
+{
+	"wd": "Q376778",
+	"name": "United Baltic Duchy",
+	"wiki": "United_Baltic_Duchy",
+	"importance": 35,
+	"from": "1918-04-12",
+	"to": "1918-11-28",
+	"point": [
+		24.106388888,
+		56.948888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q191"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q211"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2182946"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2300296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11040572"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1419584"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1991540"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2502503"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q570767"
+		}
+	]
+}

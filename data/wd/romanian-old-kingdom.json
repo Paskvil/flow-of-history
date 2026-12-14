@@ -1,0 +1,80 @@
+{
+	"wd": "Q444912",
+	"name": "Romanian Old Kingdom",
+	"wiki": "Romanian_Old_Kingdom",
+	"importance": 16,
+	"from": "1881-03-15",
+	"to": "1918",
+	"point": [
+		26.097777777,
+		44.413361111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q581325"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12560"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q147909"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q958291"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1788734",
+			"name": "King of Romania",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q57146",
+			"name": "Carol I of Romania",
+			"wiki": "Carol_I_of_Romania",
+			"office": "Q1788734",
+			"from": "1881-03-15",
+			"to": "1914-10-10"
+		},
+		{
+			"wd": "Q57165",
+			"name": "Ferdinand I of Romania",
+			"wiki": "Ferdinand_I_of_Romania",
+			"office": "Q1788734",
+			"from": "1914-10-10",
+			"to": "1927-07-20"
+		},
+		{
+			"wd": "Q930013",
+			"name": "Michael I of Romania",
+			"wiki": "Michael_I_of_Romania",
+			"office": "Q1788734",
+			"from": "1927-07-20",
+			"to": "1930-06-08"
+		},
+		{
+			"wd": "Q212897",
+			"name": "Carol II of Romania",
+			"wiki": "Carol_II_of_Romania",
+			"office": "Q1788734",
+			"from": "1930-06-08",
+			"to": "1940-09-06"
+		},
+		{
+			"wd": "Q930013",
+			"name": "Michael I of Romania",
+			"wiki": "Michael_I_of_Romania",
+			"office": "Q1788734",
+			"from": "1940-09-06",
+			"to": "1947-12-30"
+		}
+	]
+}

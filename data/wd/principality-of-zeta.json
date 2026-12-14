@@ -1,0 +1,19 @@
+{
+	"wd": "Q178085",
+	"name": "Principality of Zeta",
+	"wiki": "Principality_of_Zeta",
+	"importance": 31,
+	"from": "1360",
+	"to": "1516",
+	"point": [
+		19.5,
+		42.07
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1252942"
+		}
+	]
+}

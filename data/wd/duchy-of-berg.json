@@ -1,0 +1,23 @@
+{
+	"wd": "Q151095",
+	"name": "Duchy of Berg",
+	"wiki": "Duchy_of_Berg",
+	"importance": 36,
+	"from": "1380-06-01",
+	"to": "1806",
+	"point": [
+		6.8125,
+		51.207222222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q249428"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q21011805"
+		}
+	]
+}

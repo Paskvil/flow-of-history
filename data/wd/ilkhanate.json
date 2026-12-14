@@ -1,0 +1,19 @@
+{
+	"wd": "Q178084",
+	"name": "Ilkhanate",
+	"wiki": "Ilkhanate",
+	"importance": 76,
+	"from": "1256",
+	"to": "1335",
+	"point": [
+		44.366111111,
+		33.315277777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12536"
+		}
+	]
+}

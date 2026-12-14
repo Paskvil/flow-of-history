@@ -1,0 +1,31 @@
+{
+	"wd": "Q147909",
+	"name": "Kingdom of Bulgaria",
+	"wiki": "Kingdom_of_Bulgaria",
+	"importance": 57,
+	"from": "1908",
+	"to": "1946-09-15",
+	"point": [
+		23.31666667,
+		42.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q121932"
+		},
+		{
+			"type": "follows",
+			"wd": "Q203493"
+		},
+		{
+			"type": "follows",
+			"wd": "Q815731"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q815731"
+		}
+	]
+}

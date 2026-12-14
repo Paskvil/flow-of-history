@@ -1,0 +1,19 @@
+{
+	"wd": "Q235030",
+	"name": "Principality of Antioch",
+	"wiki": "Principality_of_Antioch",
+	"importance": 51,
+	"from": "1098",
+	"to": "1268",
+	"point": [
+		36.15,
+		36.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		}
+	]
+}

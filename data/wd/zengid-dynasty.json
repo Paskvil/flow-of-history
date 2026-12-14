@@ -1,0 +1,19 @@
+{
+	"wd": "Q189545",
+	"name": "Zengid dynasty",
+	"wiki": "Zengid_dynasty",
+	"importance": 47,
+	"from": "1127",
+	"to": "1250",
+	"point": [
+		43.129166666,
+		36.341666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q160307"
+		}
+	]
+}

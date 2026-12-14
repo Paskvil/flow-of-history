@@ -1,0 +1,23 @@
+{
+	"wd": "Q696913",
+	"name": "Banat of Temeswar",
+	"wiki": "Banat_of_Temeswar",
+	"importance": 19,
+	"from": "1718-07-12",
+	"to": "1778-06-06",
+	"point": [
+		21.23,
+		45.759722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q221242"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3083571"
+		}
+	]
+}

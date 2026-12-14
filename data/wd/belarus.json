@@ -1,0 +1,39 @@
+{
+	"wd": "Q184",
+	"name": "Belarus",
+	"wiki": "Belarus",
+	"importance": 360,
+	"state": true,
+	"from": "1991-08-25",
+	"point": [
+		28.046666666,
+		53.528333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2895"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1049659",
+			"name": "President of Belarus",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2866",
+			"name": "Alexander Lukashenka",
+			"wiki": "Alexander_Lukashenko",
+			"office": "Q1049659",
+			"from": "1994-07-20"
+		}
+	]
+}

@@ -1,0 +1,39 @@
+{
+	"wd": "Q2895",
+	"name": "Byelorussian Soviet Socialist Republic",
+	"wiki": "Byelorussian_Soviet_Socialist_Republic",
+	"importance": 84,
+	"from": "1919-01-01",
+	"to": "1991-08-25",
+	"point": [
+		29,
+		54
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q15180"
+		},
+		{
+			"type": "follows",
+			"wd": "Q68678"
+		},
+		{
+			"type": "follows",
+			"wd": "Q76236"
+		},
+		{
+			"type": "follows",
+			"wd": "Q842199"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2984204"
+		}
+	]
+}

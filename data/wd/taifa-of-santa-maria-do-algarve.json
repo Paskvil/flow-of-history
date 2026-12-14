@@ -1,0 +1,23 @@
+{
+	"wd": "Q2077765",
+	"name": "Taifa of Santa Maria do Algarve",
+	"wiki": "Taifa_of_Santa_Maria_do_Algarve",
+	"importance": 11,
+	"from": "1018",
+	"to": "1051",
+	"point": [
+		-7.91666667,
+		37.03333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q276951"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q171740"
+		}
+	]
+}

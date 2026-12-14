@@ -1,0 +1,18 @@
+{
+	"wd": "Q617",
+	"name": "Padua",
+	"wiki": "Padua",
+	"importance": 135,
+	"from": "-1182",
+	"point": [
+		11.873333333,
+		45.407777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q65415418"
+		}
+	]
+}

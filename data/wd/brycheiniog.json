@@ -1,0 +1,27 @@
+{
+	"wd": "Q954585",
+	"name": "Kingdom of Brycheiniog",
+	"wiki": "Brycheiniog",
+	"importance": 14,
+	"from": "450~d",
+	"to": "1045~d",
+	"point": [
+		-3.390833333,
+		51.946666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16949002"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q837136"
+		},
+		{
+			"type": "follows",
+			"wd": "Q185103"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"wd": "Q23725",
+	"name": "Byzantium",
+	"wiki": "Byzantium",
+	"importance": 78,
+	"from": "-666",
+	"to": "330",
+	"point": [
+		28.983638888,
+		41.013416666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q13089982"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q16869"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q13089982"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q16869"
+		}
+	]
+}

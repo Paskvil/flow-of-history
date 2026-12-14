@@ -1,0 +1,31 @@
+{
+	"wd": "Q170072",
+	"name": "Dutch Republic",
+	"wiki": "Dutch_Republic",
+	"importance": 82,
+	"from": "1581-08-05",
+	"to": "1795-01-19",
+	"point": [
+		4.3,
+		52.08
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q188553"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1031430"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q188553"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q330533"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q33061",
+	"name": "Taifa of Zaragoza",
+	"wiki": "Taifa_of_Zaragoza",
+	"importance": 26,
+	"from": "1018",
+	"to": "1110",
+	"point": [
+		-0.877563649,
+		41.654366145
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q252323"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q61961332"
+		}
+	]
+}

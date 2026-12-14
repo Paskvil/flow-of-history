@@ -1,0 +1,23 @@
+{
+	"wd": "Q131404661",
+	"name": "Ba'athist Syria",
+	"wiki": "Ba'athist_Syria",
+	"importance": 37,
+	"from": "1963-03-08",
+	"to": "2024-12-08",
+	"point": [
+		36.291944444,
+		33.513055555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q858"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q146885"
+		}
+	]
+}

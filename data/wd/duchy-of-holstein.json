@@ -1,0 +1,23 @@
+{
+	"wd": "Q704288",
+	"name": "Duchy of Holstein",
+	"wiki": "Duchy_of_Holstein",
+	"importance": 35,
+	"from": "1474",
+	"to": "1867-10-30",
+	"point": [
+		9.421944444,
+		53.791666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12548"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q286977"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q2578706",
+	"name": "Kingdom of Ceredigion",
+	"wiki": "Kingdom_of_Ceredigion",
+	"importance": 15,
+	"from": "500~c",
+	"to": "680",
+	"point": [
+		-4.0166,
+		53.2333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2456191"
+		},
+		{
+			"type": "follows",
+			"wd": "Q185103"
+		}
+	]
+}

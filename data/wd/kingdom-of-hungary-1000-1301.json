@@ -1,0 +1,23 @@
+{
+	"wd": "Q1470101",
+	"name": "Kingdom of Hungary (1000–1301)",
+	"wiki": "Kingdom_of_Hungary_(1000–1301)",
+	"importance": 16,
+	"from": "1000-12-31",
+	"to": "1301-01-22",
+	"point": [
+		19.05,
+		47.466666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16056854"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2899771"
+		}
+	]
+}

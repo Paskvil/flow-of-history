@@ -1,0 +1,96 @@
+{
+	"wd": "Q131964",
+	"name": "Austrian Empire",
+	"wiki": "Austrian_Empire",
+	"importance": 105,
+	"from": "1804-08-11",
+	"to": "1867-06-08",
+	"point": [
+		16.35,
+		48.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q28513"
+		},
+		{
+			"type": "follows",
+			"wd": "Q253094"
+		},
+		{
+			"type": "follows",
+			"wd": "Q42585"
+		},
+		{
+			"type": "follows",
+			"wd": "Q4948"
+		},
+		{
+			"type": "follows",
+			"wd": "Q623573"
+		},
+		{
+			"type": "follows",
+			"wd": "Q699964"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q28513"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q153136"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q699964"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q166877",
+			"name": "Emperor of Austria",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q130834",
+			"name": "Francis II, Holy Roman Emperor",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"office": "Q166877",
+			"from": "1804-08-11",
+			"to": "1835-03-02"
+		},
+		{
+			"wd": "Q183579",
+			"name": "Ferdinand I of Austria",
+			"wiki": "Ferdinand_I_of_Austria",
+			"office": "Q166877",
+			"from": "1835-03-02",
+			"to": "1848-12-02"
+		},
+		{
+			"wd": "Q51056",
+			"name": "Franz Joseph I of Austria",
+			"wiki": "Franz_Joseph_I",
+			"office": "Q166877",
+			"from": "1848-12-02",
+			"to": "1916-11-21"
+		},
+		{
+			"wd": "Q51068",
+			"name": "Charles I of Austria",
+			"wiki": "Charles_I_of_Austria",
+			"office": "Q166877",
+			"from": "1916-11-21",
+			"to": "1918-11-12"
+		}
+	]
+}

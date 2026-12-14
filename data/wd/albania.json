@@ -1,0 +1,139 @@
+{
+	"wd": "Q222",
+	"name": "Albania",
+	"wiki": "Albania",
+	"importance": 388,
+	"state": true,
+	"from": "1912-11-28",
+	"point": [
+		20,
+		41
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q467864"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1625960",
+			"name": "President of Albania",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q60699",
+			"name": "Zog I of Albania",
+			"wiki": "Zog_I",
+			"office": "Q1625960",
+			"from": "1925-02-01",
+			"to": "1928-09-01"
+		},
+		{
+			"wd": "Q560630",
+			"name": "Omer Nishani",
+			"wiki": "Omer_Nishani",
+			"office": "Q1625960",
+			"from": "1946-03-16",
+			"to": "1953-08-01"
+		},
+		{
+			"wd": "Q212666",
+			"name": "Haxhi Lleshi",
+			"wiki": "Haxhi_Lleshi",
+			"office": "Q1625960",
+			"from": "1953-08-01",
+			"to": "1982-11-22"
+		},
+		{
+			"wd": "Q156833",
+			"name": "Ramiz Alia",
+			"wiki": "Ramiz_Alia",
+			"office": "Q1625960",
+			"from": "1991-04-30",
+			"to": "1992-04-03"
+		},
+		{
+			"wd": "Q1722312",
+			"name": "Kastriot Islami",
+			"wiki": "Kastriot_Islami",
+			"office": "Q1625960",
+			"from": "1992-04-03",
+			"to": "1992-04-06"
+		},
+		{
+			"wd": "Q733779",
+			"name": "Pjetër Arbnori",
+			"wiki": "Pjetër_Arbnori",
+			"office": "Q1625960",
+			"from": "1992-04-06",
+			"to": "1992-04-09"
+		},
+		{
+			"wd": "Q57625",
+			"name": "Sali Berisha",
+			"wiki": "Sali_Berisha",
+			"office": "Q1625960",
+			"from": "1992-04-09",
+			"to": "1997-07-24"
+		},
+		{
+			"wd": "Q294250",
+			"name": "Rexhep Meidani",
+			"wiki": "Rexhep_Meidani",
+			"office": "Q1625960",
+			"from": "1997-07-24",
+			"to": "2002-07-24"
+		},
+		{
+			"wd": "Q3108905",
+			"name": "Skënder Gjinushi",
+			"wiki": "Skënder_Gjinushi",
+			"office": "Q1625960",
+			"from": "1997-07-24",
+			"to": "1997-07-24"
+		},
+		{
+			"wd": "Q190889",
+			"name": "Alfred Moisiu",
+			"wiki": "Alfred_Moisiu",
+			"office": "Q1625960",
+			"from": "2002-07-24",
+			"to": "2007-07-24"
+		},
+		{
+			"wd": "Q57300",
+			"name": "Bamir Topi",
+			"wiki": "Bamir_Topi",
+			"office": "Q1625960",
+			"from": "2007-07-24",
+			"to": "2012-07-24"
+		},
+		{
+			"wd": "Q57526",
+			"name": "Bujar Nishani",
+			"wiki": "Bujar_Nishani",
+			"office": "Q1625960",
+			"from": "2012-07-24",
+			"to": "2017-07-24"
+		},
+		{
+			"wd": "Q727132",
+			"name": "Ilir Meta",
+			"wiki": "Ilir_Meta",
+			"office": "Q1625960",
+			"from": "2017-07-24",
+			"to": "2022-07-24"
+		},
+		{
+			"wd": "Q107422711",
+			"name": "Bajram Begaj",
+			"wiki": "Bajram_Begaj",
+			"office": "Q1625960",
+			"from": "2022-07-24"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q660702",
+	"name": "Further Austria",
+	"wiki": "Further_Austria",
+	"importance": 31,
+	"from": "1278",
+	"to": "1805-12-26",
+	"point": [
+		8.913607,
+		47.418359
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q637238"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q693980"
+		}
+	]
+}

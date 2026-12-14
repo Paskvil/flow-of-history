@@ -1,0 +1,19 @@
+{
+	"wd": "Q131434",
+	"name": "Noricum",
+	"wiki": "Noricum",
+	"importance": 52,
+	"from": "-15",
+	"to": "476",
+	"point": [
+		14.365,
+		46.6992
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q105409982"
+		}
+	]
+}

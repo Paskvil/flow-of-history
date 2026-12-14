@@ -1,0 +1,19 @@
+{
+	"wd": "Q2596884",
+	"name": "Principality of Drutsk",
+	"wiki": "Principality_of_Drutsk",
+	"importance": 10,
+	"from": "1101",
+	"to": "1565",
+	"point": [
+		29.75,
+		54.3333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q49683"
+		}
+	]
+}

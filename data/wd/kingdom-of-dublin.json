@@ -1,0 +1,23 @@
+{
+	"wd": "Q436994",
+	"name": "Kingdom of Dublin",
+	"wiki": "Kingdom_of_Dublin",
+	"importance": 30,
+	"from": "839",
+	"to": "1171",
+	"point": [
+		-6.260277777,
+		53.349722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q844250"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q60744215"
+		}
+	]
+}

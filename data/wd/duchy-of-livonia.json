@@ -1,0 +1,27 @@
+{
+	"wd": "Q1352878",
+	"name": "Duchy of Livonia",
+	"wiki": "Duchy_of_Livonia",
+	"importance": 32,
+	"from": "1561",
+	"to": "1621",
+	"point": [
+		25.6,
+		58.36666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q739032"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2458532"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4124689"
+		}
+	]
+}

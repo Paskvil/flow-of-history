@@ -1,0 +1,203 @@
+{
+	"wd": "Q45",
+	"name": "Portugal",
+	"wiki": "Portugal",
+	"importance": 372,
+	"state": true,
+	"from": "1128-07-01",
+	"point": [
+		-9.183333333,
+		38.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q45670"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q200464"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q45670"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q322459",
+			"name": "President of Portugal",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q286764",
+			"name": "Manuel de Arriaga",
+			"wiki": "Manuel_de_Arriaga",
+			"office": "Q322459",
+			"from": "1911-08-24",
+			"to": "1915-05-26"
+		},
+		{
+			"wd": "Q345926",
+			"name": "Teófilo Braga",
+			"wiki": "Teófilo_Braga",
+			"office": "Q322459",
+			"from": "1915-05-29",
+			"to": "1915-10-05"
+		},
+		{
+			"wd": "Q455317",
+			"name": "Bernardino Machado",
+			"wiki": "Bernardino_Machado",
+			"office": "Q322459",
+			"from": "1915-10-05",
+			"to": "1917-12-05"
+		},
+		{
+			"wd": "Q356691",
+			"name": "Sidónio Pais",
+			"wiki": "Sidónio_Pais",
+			"office": "Q322459",
+			"from": "1918-04-28",
+			"to": "1918-12-14"
+		},
+		{
+			"wd": "Q878572",
+			"name": "João do Canto e Castro",
+			"wiki": "João_do_Canto_e_Castro",
+			"office": "Q322459",
+			"from": "1918-12-16",
+			"to": "1919-10-05"
+		},
+		{
+			"wd": "Q551542",
+			"name": "António José de Almeida",
+			"wiki": "António_José_de_Almeida",
+			"office": "Q322459",
+			"from": "1919-10-05",
+			"to": "1923-10-05"
+		},
+		{
+			"wd": "Q878532",
+			"name": "Manuel Teixeira Gomes",
+			"wiki": "Manuel_Teixeira_Gomes",
+			"office": "Q322459",
+			"from": "1923-10-06",
+			"to": "1925-12-11"
+		},
+		{
+			"wd": "Q455317",
+			"name": "Bernardino Machado",
+			"wiki": "Bernardino_Machado",
+			"office": "Q322459",
+			"from": "1925-12-11",
+			"to": "1926-05-31"
+		},
+		{
+			"wd": "Q470926",
+			"name": "José Mendes Cabeçadas",
+			"wiki": "José_Mendes_Cabeçadas",
+			"office": "Q322459",
+			"from": "1926-05-31",
+			"to": "1926-06-17"
+		},
+		{
+			"wd": "Q470961",
+			"name": "Manuel Gomes da Costa",
+			"wiki": "Manuel_Gomes_da_Costa",
+			"office": "Q322459",
+			"from": "1926-06-29",
+			"to": "1926-07-09"
+		},
+		{
+			"wd": "Q314022",
+			"name": "Óscar Carmona",
+			"wiki": "Óscar_Carmona",
+			"office": "Q322459",
+			"from": "1926-11-16",
+			"to": "1951-04-18"
+		},
+		{
+			"wd": "Q359362",
+			"name": "Francisco Craveiro Lopes",
+			"wiki": "Francisco_Craveiro_Lopes",
+			"office": "Q322459",
+			"from": "1951-08-09",
+			"to": "1958-08-09"
+		},
+		{
+			"wd": "Q371840",
+			"name": "Américo Tomás",
+			"wiki": "Américo_Tomás",
+			"office": "Q322459",
+			"from": "1958-08-09",
+			"to": "1974-04-25"
+		},
+		{
+			"wd": "Q336884",
+			"name": "António de Spínola",
+			"wiki": "António_de_Spínola",
+			"office": "Q322459",
+			"from": "1974-05-15",
+			"to": "1974-09-30"
+		},
+		{
+			"wd": "Q348880",
+			"name": "Francisco da Costa Gomes",
+			"wiki": "Francisco_da_Costa_Gomes",
+			"office": "Q322459",
+			"from": "1974-09-30",
+			"to": "1976-07-13"
+		},
+		{
+			"wd": "Q60114",
+			"name": "António Ramalho Eanes",
+			"wiki": "António_Ramalho_Eanes",
+			"office": "Q322459",
+			"from": "1976-07-14",
+			"to": "1986-03-09"
+		},
+		{
+			"wd": "Q156781",
+			"name": "Mário Soares",
+			"wiki": "Mário_Soares",
+			"office": "Q322459",
+			"from": "1986-03-09",
+			"to": "1996-03-09"
+		},
+		{
+			"wd": "Q156780",
+			"name": "Jorge Sampaio",
+			"wiki": "Jorge_Sampaio",
+			"office": "Q322459",
+			"from": "1996-03-09",
+			"to": "2006-03-09"
+		},
+		{
+			"wd": "Q57398",
+			"name": "Aníbal Cavaco Silva",
+			"wiki": "Aníbal_Cavaco_Silva",
+			"office": "Q322459",
+			"from": "2006-03-09",
+			"to": "2016-03-09"
+		},
+		{
+			"wd": "Q6756617",
+			"name": "Marcelo Rebelo de Sousa",
+			"wiki": "Marcelo_Rebelo_de_Sousa",
+			"office": "Q322459",
+			"from": "2016-03-09",
+			"to": "2026-03-09"
+		},
+		{
+			"wd": "Q1580316",
+			"name": "António José Seguro",
+			"wiki": "António_José_Seguro",
+			"office": "Q322459",
+			"from": "2026-03-09"
+		}
+	]
+}

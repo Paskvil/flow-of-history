@@ -1,0 +1,23 @@
+{
+	"wd": "Q26167",
+	"name": "Duchy of Schleswig",
+	"wiki": "Duchy_of_Schleswig",
+	"importance": 45,
+	"from": "1058",
+	"to": "1866",
+	"point": [
+		9.25,
+		55.166666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q27306"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q286977"
+		}
+	]
+}

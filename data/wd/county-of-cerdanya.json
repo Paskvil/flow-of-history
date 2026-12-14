@@ -1,0 +1,179 @@
+{
+	"wd": "Q652275",
+	"name": "County of Cerdanya",
+	"wiki": "County_of_Cerdanya",
+	"importance": 14,
+	"from": "798",
+	"to": "1403",
+	"point": [
+		1.928333333,
+		42.431666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q15581"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q657448"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q663258"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q26295432",
+			"name": "Count of Cerdagne",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q2358732",
+			"name": "Borrell, Count of Ausona",
+			"wiki": "Borrell,_Count_of_Osona",
+			"office": "Q26295432",
+			"from": "798",
+			"to": "820"
+		},
+		{
+			"wd": "Q816018",
+			"name": "Bello of Carcassonne",
+			"wiki": "Bello_of_Carcassonne",
+			"office": "Q26295432",
+			"from": "800",
+			"to": "812"
+		},
+		{
+			"wd": "Q768306",
+			"name": "Aznar Galíndez I",
+			"wiki": "Aznar_Galíndez_I",
+			"office": "Q26295432",
+			"from": "820",
+			"to": "824"
+		},
+		{
+			"wd": "Q2040593",
+			"name": "Galindo Aznárez I",
+			"wiki": "Galindo_Aznárez_I",
+			"office": "Q26295432",
+			"from": "824",
+			"to": "834"
+		},
+		{
+			"wd": "Q1342360",
+			"name": "Sunifred, Count of Barcelona",
+			"wiki": "Sunifred_of_Barcelona",
+			"office": "Q26295432",
+			"from": "834",
+			"to": "848"
+		},
+		{
+			"wd": "Q2043165",
+			"name": "Solomon, Count of Cerdanya and Urgell",
+			"wiki": "Solomon_of_Urgell",
+			"office": "Q26295432",
+			"from": "848",
+			"to": "869"
+		},
+		{
+			"wd": "Q504283",
+			"name": "Guifré el Pilós",
+			"wiki": "Wilfred_the_Hairy",
+			"office": "Q26295432",
+			"from": "870",
+			"to": "897-08-15"
+		},
+		{
+			"wd": "Q949640",
+			"name": "Miró II of Cerdanya",
+			"wiki": "Miró_II_of_Cerdanya",
+			"office": "Q26295432",
+			"from": "897",
+			"to": "927"
+		},
+		{
+			"wd": "Q2043842",
+			"name": "Sunifred II of Cerdanya",
+			"wiki": "Sunifred_II_of_Cerdanya",
+			"office": "Q26295432",
+			"from": "927",
+			"to": "968"
+		},
+		{
+			"wd": "Q2044232",
+			"name": "Miró III of Cerdanya",
+			"wiki": "Miró_III_of_Cerdanya",
+			"office": "Q26295432",
+			"from": "968",
+			"to": "984"
+		},
+		{
+			"wd": "Q2499376",
+			"name": "Oliba Cabreta",
+			"wiki": "Oliba_Cabreta",
+			"office": "Q26295432",
+			"from": "968",
+			"to": "988"
+		},
+		{
+			"wd": "Q4892864",
+			"name": "Bernard, Count of Cerdanya",
+			"wiki": "Bernard,_Count_of_Cerdanya",
+			"office": "Q26295432",
+			"from": "1109",
+			"to": "1117"
+		},
+		{
+			"wd": "Q367001",
+			"name": "Ramon Berenguer III",
+			"wiki": "Ramon_Berenguer_III_of_Barcelona",
+			"office": "Q26295432",
+			"from": "1117"
+		},
+		{
+			"wd": "Q918950",
+			"name": "Ramon Berenguer III, Count of Provence",
+			"wiki": "Ramon_Berenguer_III_of_Provence",
+			"office": "Q26295432",
+			"from": "1162-08-13",
+			"to": "1168"
+		},
+		{
+			"wd": "Q940156",
+			"name": "Sancho, Count of Provence",
+			"wiki": "Sancho_of_Provence",
+			"office": "Q26295432",
+			"from": "1168",
+			"to": "1212"
+		},
+		{
+			"wd": "Q1361481",
+			"name": "Nuño Sánchez",
+			"wiki": "Nuño_Sánchez",
+			"office": "Q26295432",
+			"from": "1212",
+			"to": "1242"
+		},
+		{
+			"wd": "Q878340",
+			"name": "Sancho of Majorca",
+			"wiki": "Sancho_of_Majorca",
+			"office": "Q26295432",
+			"from": "1311-06-06",
+			"to": "1324-09-12"
+		},
+		{
+			"wd": "Q727402",
+			"name": "James III of Majorca",
+			"wiki": "James_III_of_Majorca",
+			"office": "Q26295432",
+			"from": "1324-09-12",
+			"to": "1344-07-30"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q523380",
+	"name": "Republic of Central Lithuania",
+	"wiki": "Republic_of_Central_Lithuania",
+	"importance": 37,
+	"from": "1920-10-12",
+	"to": "1922-03-24",
+	"point": [
+		25.75,
+		54.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q76236"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q9391101"
+		}
+	]
+}

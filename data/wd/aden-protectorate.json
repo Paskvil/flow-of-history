@@ -1,0 +1,23 @@
+{
+	"wd": "Q1865132",
+	"name": "Aden Protectorate",
+	"wiki": "Aden_Protectorate",
+	"importance": 30,
+	"from": "1869",
+	"to": "1963-01-18",
+	"point": [
+		47.4682844,
+		15.620741184
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1517772"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3503550"
+		}
+	]
+}

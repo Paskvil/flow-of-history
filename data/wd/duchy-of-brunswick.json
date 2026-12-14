@@ -1,0 +1,23 @@
+{
+	"wd": "Q326029",
+	"name": "Duchy of Brunswick",
+	"wiki": "Duchy_of_Brunswick",
+	"importance": 39,
+	"from": "1815",
+	"to": "1918",
+	"point": [
+		10.521111,
+		52.269167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q648297"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q830084"
+		}
+	]
+}

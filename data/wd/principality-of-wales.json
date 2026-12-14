@@ -1,0 +1,27 @@
+{
+	"wd": "Q1483510",
+	"name": "Principality of Wales",
+	"wiki": "Principality_of_Wales",
+	"importance": 26,
+	"from": "1216",
+	"to": "1542",
+	"point": [
+		-3.6,
+		52.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q816814"
+		},
+		{
+			"type": "follows",
+			"wd": "Q837136"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q179876"
+		}
+	]
+}

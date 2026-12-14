@@ -1,0 +1,23 @@
+{
+	"wd": "Q905131",
+	"name": "Kingdom of Breifne",
+	"wiki": "Kingdom_of_Breifne",
+	"importance": 13,
+	"from": "700~c",
+	"to": "1256",
+	"point": [
+		-8.3,
+		54.233
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16824250"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5327935"
+		}
+	]
+}
