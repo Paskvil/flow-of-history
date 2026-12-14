@@ -31,6 +31,7 @@ export interface Polity extends Span {
 	rc?: string; // rulers chunk
 	rulers?: Ruler[];
 	rows: number; // number of ruler sub-rows
+	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
 }
 
 export interface Region {
@@ -70,7 +71,9 @@ export function loadRulers(manifest: Manifest, chunk: string, byId: Map<string, 
 				.then((data: Record<string, Ruler[]>) => {
 					for (const [id, rulers] of Object.entries(data)) {
 						const p = byId.get(id);
-						if (p) p.rows = packRows((p.rulers = rulers));
+						if (!p) continue;
+						p.rows = packRows((p.rulers = rulers));
+						p.reach = [Math.min(p.f - p.ff / 2, ...rulers.map((r) => r.f)), Math.max(endOf(p) + (p.tf ?? 0) / 2, ...rulers.map(endOf))];
 					}
 				}),
 		);

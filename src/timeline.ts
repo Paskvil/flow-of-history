@@ -176,7 +176,10 @@ export class Timeline {
 		this.drawGrid();
 		ctx.restore();
 
-		const inView = (p: Polity) => endOf(p) + (p.tf ?? 0) / 2 >= ya && p.f - p.ff / 2 <= yb;
+		const inView = (p: Polity) => {
+			const [a, b] = p.reach ?? [p.f - p.ff / 2, endOf(p) + (p.tf ?? 0) / 2];
+			return b >= ya && a <= yb;
+		};
 		const area = (groups: Group[], y0: number, y1: number) => {
 			ctx.save();
 			ctx.beginPath();
@@ -450,12 +453,17 @@ export class Timeline {
 			if (lane < 0 || lane >= g.lanes.length) continue;
 			const within = cy - laneY(g, lane);
 			const tol = 3 / this.ppy; // a few px of slack for thin bars
-			const p = g.lanes[lane].polities.find((q) => q.f - q.ff / 2 - tol <= yr && yr <= endOf(q) + (q.tf ?? 0) / 2 + tol);
-			if (!p) return null;
-			if (within < NAME_H || within > NAME_H + BAR_H || !p.rulers) return { polity: p };
-			const row = Math.floor(((within - NAME_H) / BAR_H) * p.rows);
-			const ruler = p.rulers.find((r) => (r.alone || r.row === row) && r.f - tol <= yr && yr <= endOf(r) + tol);
-			return { polity: p, ruler };
+			const polities = g.lanes[lane].polities;
+			// a ruler term first, topmost (drawn last) first: terms can stick out over a neighbour's bar
+			if (within >= NAME_H && within <= NAME_H + BAR_H)
+				for (let i = polities.length - 1; i >= 0; i--) {
+					const q = polities[i];
+					const row = Math.floor(((within - NAME_H) / BAR_H) * q.rows);
+					const ruler = q.rulers?.find((r) => (r.alone || (r.row === row && r.row < q.rows)) && r.f - tol <= yr && yr <= endOf(r) + tol);
+					if (ruler) return { polity: q, ruler };
+				}
+			const p = polities.find((q) => q.f - q.ff / 2 - tol <= yr && yr <= endOf(q) + (q.tf ?? 0) / 2 + tol);
+			return p ? { polity: p } : null;
 		}
 		return null;
 	}
