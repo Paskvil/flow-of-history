@@ -10,6 +10,15 @@ export interface Hit {
 	polity: Polity;
 	ruler?: Ruler;
 	event?: HistEvent;
+	cluster?: HistEvent; // a badge of several events (style b): its first event, `events` holds them all
+	events?: HistEvent[];
+}
+
+interface Marker {
+	x: number;
+	x1?: number; // set for a war bracket
+	y: number;
+	events: HistEvent[];
 }
 
 export interface Hooks {
@@ -30,6 +39,7 @@ export class Timeline {
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
 	matches = new Set<Polity | Ruler>(); // search matches, outlined
+	eventStyle: "a" | "b" | "c" = "a"; // temporary: comparing marker designs (`es=` in the URL)
 	focusEvent: HistEvent | null = null; // the event in the panel: its participants stay linked
 	partName: (id: string) => string = (id) => id;
 	private evBy = new Map<string, HistEvent[]>(); // polity id -> its events that are shown
@@ -51,7 +61,7 @@ export class Timeline {
 		strong: css("--text-strong"),
 		gold: css("--gold"),
 	};
-	private font = { name: `600 12px "Schibsted Grotesk", sans-serif`, small: `500 11px "Schibsted Grotesk", sans-serif`, ruler: `11.5px "Schibsted Grotesk", sans-serif` };
+	private font = { name: `600 12px "Schibsted Grotesk", sans-serif`, small: `500 11px "Schibsted Grotesk", sans-serif`, ruler: `11.5px "Schibsted Grotesk", sans-serif`, badge: `700 10px "Schibsted Grotesk", sans-serif` };
 	private static BAND_BG = "hsl(345 50% 7%)"; // muted burgundy at about the lightness of --prussian
 	private static PINNED_LABEL = "pinned ×";
 
@@ -148,7 +158,7 @@ export class Timeline {
 		this.evBy.clear();
 		for (const e of events) for (const id of e.parts) (this.evBy.get(id) ?? this.evBy.set(id, []).get(id)!).push(e);
 		// wars first, so their battles draw on top
-		for (const list of this.evBy.values()) list.sort((a, b) => (a.kind === "war" ? 0 : 1) - (b.kind === "war" ? 0 : 1));
+		for (const list of this.evBy.values()) list.sort((a, b) => (a.kind === "war" ? 0 : 1) - (b.kind === "war" ? 0 : 1) || a.f - b.f);
 		this.redraw();
 	}
 
@@ -314,36 +324,93 @@ export class Timeline {
 		}
 	}
 
-	/** a polity's events on the top edge of its bar: wars as a bracket over their years, the rest as diamonds */
-	private drawEvents(p: Polity, ly: number) {
-		const { ctx, c } = this;
+	/**
+	 * a polity's event markers in screen coordinates - shared by drawing and hit testing.
+	 * styles (being compared): a = big diamonds in the name row, b = clusters of nearby events as a numbered badge,
+	 * c = a thin line through the bar under each diamond (the whole bar height is clickable near it)
+	 */
+	private markers(p: Polity, ly: number): Marker[] {
 		const y = ly + NAME_H;
+		const out: Marker[] = [];
+		const dots: Marker[] = [];
+		const rows: number[] = []; // overlapping wars stack upwards, 4 px apart
 		for (const e of this.evBy.get(p.id)!) {
-			const hot = this.hover?.event === e || this.focusEvent === e;
 			const x = this.X(e.f);
 			if (e.kind === "war") {
 				const x1 = Math.max(this.X(e.t ?? e.f), x + 2);
-				if (x1 < 0 || x > this.w) continue;
-				ctx.fillStyle = hot ? c.gold : c.strong;
+				let row = rows.findIndex((end) => end < x - 2);
+				if (row < 0) row = rows.push(0) - 1;
+				rows[row] = x1;
+				if (x1 >= 0 && x <= this.w && row < 3) out.push({ x, x1, y: y - row * 4, events: [e] });
+			} else if (x >= -8 && x <= this.w + 8) dots.push({ x, y, events: [e] });
+		}
+		if (this.eventStyle === "b") {
+			// nearby events merge into one badge
+			dots.sort((m, n) => m.x - n.x);
+			for (const d of dots) {
+				const last = out.at(-1);
+				if (last && last.x1 === undefined && d.x - last.x < 14) {
+					last.events.push(...d.events);
+					last.x = (last.x * (last.events.length - 1) + d.x) / last.events.length;
+				} else out.push(d);
+			}
+			return out;
+		}
+		return out.concat(dots);
+	}
+
+	private drawEvents(p: Polity, ly: number) {
+		const { ctx, c } = this;
+		const style = this.eventStyle;
+		for (const m of this.markers(p, ly)) {
+			const hot = m.events.some((e) => this.hover?.event === e || this.focusEvent === e) || (this.hover?.cluster && this.hover.cluster === m.events[0]);
+			const color = hot ? c.gold : c.strong;
+			if (m.x1 !== undefined) {
+				// war: a bracket over its years
+				ctx.fillStyle = color;
 				ctx.globalAlpha = hot ? 1 : 0.55;
-				ctx.fillRect(x, y - 2, x1 - x, 2);
-				ctx.fillRect(x, y - 5, 1, 5);
-				ctx.fillRect(x1 - 1, y - 5, 1, 5);
+				ctx.fillRect(m.x, m.y - 2, m.x1 - m.x, 2);
+				ctx.fillRect(m.x, m.y - 5, 1, 5);
+				ctx.fillRect(m.x1 - 1, m.y - 5, 1, 5);
 				ctx.globalAlpha = 1;
 				continue;
 			}
-			if (x < -6 || x > this.w + 6) continue;
-			const r = hot ? 5 : 3.5;
+			if (style === "c") {
+				// a stripe through the bar: the whole bar height is the target
+				ctx.fillStyle = color;
+				ctx.globalAlpha = hot ? 0.7 : 0.3;
+				ctx.fillRect(Math.round(m.x) - 2, m.y, 5, BAR_H);
+				ctx.globalAlpha = 1;
+			}
+			if (style === "b" && m.events.length > 1) {
+				const label = String(m.events.length);
+				ctx.font = this.font.badge;
+				const r = Math.max(7, this.measure(label, this.font.badge) / 2 + 3);
+				ctx.beginPath();
+				ctx.arc(m.x, m.y, r, 0, Math.PI * 2);
+				ctx.fillStyle = color;
+				ctx.fill();
+				ctx.strokeStyle = c.deep;
+				ctx.lineWidth = 1.5;
+				ctx.stroke();
+				ctx.fillStyle = c.deep;
+				ctx.textAlign = "center";
+				ctx.textBaseline = "middle";
+				ctx.fillText(label, m.x, m.y + 0.5);
+				ctx.textAlign = "left";
+				continue;
+			}
+			const r = (style === "a" ? 6.5 : 4) + (hot ? 1.5 : 0);
 			ctx.beginPath();
-			ctx.moveTo(x, y - r);
-			ctx.lineTo(x + r, y);
-			ctx.lineTo(x, y + r);
-			ctx.lineTo(x - r, y);
+			ctx.moveTo(m.x, m.y - r);
+			ctx.lineTo(m.x + r, m.y);
+			ctx.lineTo(m.x, m.y + r);
+			ctx.lineTo(m.x - r, m.y);
 			ctx.closePath();
-			ctx.fillStyle = hot ? c.gold : c.strong;
+			ctx.fillStyle = color;
 			ctx.fill();
 			ctx.strokeStyle = c.deep;
-			ctx.lineWidth = 1;
+			ctx.lineWidth = 1.5;
 			ctx.stroke();
 		}
 	}
@@ -541,17 +608,28 @@ export class Timeline {
 			const within = cy - laneY(g, lane);
 			const tol = 3 / this.ppy; // a few px of slack for thin bars
 			const polities = g.lanes[lane].polities;
-			// event markers on the bar's top edge first: diamonds, then the shortest war bracket
-			if (within >= NAME_H - 7 && within <= NAME_H + 5) {
-				let best: Hit | null = null;
-				let bestW = Infinity;
-				for (const q of polities)
-					for (const e of this.evBy.get(q.id) ?? []) {
-						const ex = this.X(e.f);
-						const w = e.kind === "war" ? Math.max(this.X(e.t ?? e.f) - ex, 2) : 0;
-						if (x >= ex - 5 && x <= ex + w + 5 && w < bestW) [best, bestW] = [{ polity: q, event: e }, w];
+			// event markers first: the nearest within a few px wins, a diamond/badge over a war bracket
+			{
+				const ly = laneY(g, lane) + this.areaTop(g);
+				const top = this.eventStyle === "c" ? NAME_H + BAR_H : NAME_H + 6;
+				if (within >= NAME_H - 14 && within <= top) {
+					let best: Hit | null = null;
+					let bestD = Infinity;
+					for (const q of polities) {
+						if (!this.evBy.has(q.id)) continue;
+						for (const m of this.markers(q, ly)) {
+							let d: number;
+							if (m.x1 !== undefined) d = Math.abs(within - (m.y - ly) + 1) <= 3 && x >= m.x - 3 && x <= m.x1 + 3 ? 8 + (m.x1 - m.x) / 1e4 : Infinity; // wars lose to dots, shorter wars first
+							else d = Math.abs(x - m.x);
+							const reach = this.eventStyle === "b" && m.events.length > 1 ? 9 : 7;
+							if (d <= (m.x1 !== undefined ? 9 : reach) && d < bestD) {
+								bestD = d;
+								best = m.events.length > 1 ? { polity: q, cluster: m.events[0], events: m.events } : { polity: q, event: m.events[0] };
+							}
+						}
 					}
-				if (best) return best;
+					if (best) return best;
+				}
 			}
 			// a ruler term first, topmost (drawn last) first: terms can stick out over a neighbour's bar
 			if (within >= NAME_H && within <= NAME_H + BAR_H)
@@ -652,6 +730,18 @@ export class Timeline {
 		this.canvas.classList.toggle("over", !!hit);
 		if (!hit || !e) {
 			this.tip.hidden = true;
+			return;
+		}
+		if (hit.events) {
+			this.tip.hidden = false;
+			this.tip.innerHTML = "";
+			const strong = document.createElement("strong");
+			strong.textContent = `${hit.events.length} events - click to zoom in`;
+			const span = document.createElement("span");
+			span.textContent = hit.events.slice(0, 6).map((e) => `${eventDates(e)} ${e.name}`).join(" · ") + (hit.events.length > 6 ? " …" : "");
+			this.tip.append(strong, span);
+			const r = this.canvas.getBoundingClientRect();
+			this.tip.style.transform = `translate(${r.left + Math.min(e.offsetX + 14, r.width - this.tip.offsetWidth - 8)}px, ${r.top + e.offsetY + 18}px)`;
 			return;
 		}
 		const s = hit.event ?? hit.ruler ?? hit.polity;

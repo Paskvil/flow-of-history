@@ -541,3 +541,21 @@ button:focus-visible {
 #panel .events li.current a {
 	color: var(--gold);
 }
+
+/* dates never get cut: the name wraps instead (the "alive" list keeps its ellipsis for long ruler lists) */
+#panel :is(.rulers, .reigns, .events) small {
+	flex-shrink: 0;
+	overflow: visible;
+}
+
+#panel li.more {
+	justify-content: flex-start;
+}
+
+#panel li.more a {
+	color: var(--text-dim);
+}
+
+#panel li[hidden] {
+	display: none;
+}

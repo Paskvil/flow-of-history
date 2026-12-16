@@ -54,6 +54,8 @@ const timeline = new Timeline($("#timeline"), $("#tip"), {
 	onView: () => saveHash(),
 });
 timeline.partName = (id) => byId.get(id)?.name ?? id;
+const es = hash.get("es");
+if (es === "a" || es === "b" || es === "c") timeline.eventStyle = es;
 
 let saveTimer = 0;
 let selected: string | null = null;
@@ -70,6 +72,7 @@ function saveHash() {
 		if (!fullRange()) h.set("tr", range.join(","));
 		if (selected) h.set("p", selected);
 		if (focused) h.set("ev", focused.id);
+		if (timeline.eventStyle !== "a") h.set("es", timeline.eventStyle);
 		if (timeline.pinnedYear !== null) h.set("y", timeline.pinnedYear.toFixed(2));
 		history.replaceState(null, "", "#" + h.toString().replaceAll("%2C", ","));
 	}, 250);
@@ -220,7 +223,12 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 		else if (hit.event) window.open(`https://www.wikidata.org/wiki/${hit.event.id}`, "_blank", "noopener");
 		return;
 	}
-	if (hit?.event) showEvent(hit.event);
+	if (hit?.events) {
+		// a badge of several events: zoom in until they separate
+		const ys = hit.events.map((x) => x.f);
+		const pad = Math.max(Math.max(...ys) - Math.min(...ys), 2);
+		timeline.show(Math.min(...ys) - pad, Math.max(...ys) + pad);
+	} else if (hit?.event) showEvent(hit.event);
 	else if (hit && e.shiftKey) togglePin(hit.polity);
 	else if (hit?.ruler) ensureIndex().then(() => showPolity(hit.polity, hit.ruler)); // a ruler's reigns can be in any chunk
 	else if (hit) showPolity(hit.polity);
@@ -251,7 +259,7 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 			if (r === ruler) li.className = "current";
 			list.append(li);
 		}
-		parts.push(el("h4", { textContent: `rulers (${p.rulers.length})` }), list);
+		parts.push(el("h4", { textContent: `rulers (${p.rulers.length})` }), capped(list));
 		requestAnimationFrame(() => list.querySelector(".current")?.scrollIntoView({ block: "center" }));
 	}
 	const evs = eventsOf(p).sort((a, b) => a.f - b.f);
@@ -262,6 +270,24 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 function eventList(evs: HistEvent[]) {
 	const list = el("ol", { className: "events" });
 	for (const e of evs) list.append(el("li", { className: e === focused ? "current" : "" }, eventLink(e), el("small", { textContent: `${e.kind} · ${eventDates(e)}` })));
+	return capped(list);
+}
+
+/** shows the first `n` items and a "+ show N more" / "− show less" row (open from the start if the current item is further down) */
+function capped(list: HTMLElement, n = 5) {
+	const items = [...list.children] as HTMLElement[];
+	if (items.length <= n + 1) return list;
+	const link = el("a", { href: "#" });
+	const set = (open: boolean) => {
+		items.forEach((li, i) => (li.hidden = !open && i >= n));
+		link.textContent = open ? "− show less" : `+ show ${items.length - n} more`;
+	};
+	link.addEventListener("click", (e) => {
+		e.preventDefault();
+		set(items[n].hidden === true);
+	});
+	list.append(el("li", { className: "more" }, link));
+	set(items.findIndex((li) => li.classList.contains("current")) >= n);
 	return list;
 }
 
