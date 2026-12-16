@@ -195,7 +195,7 @@ function closePanel() {
 }
 
 const wikiUrl = (title: string) => `https://en.wikipedia.org/wiki/${encodeURIComponent(title)}`;
-const wikiLink = (title?: string) => (title ? el("a", { href: wikiUrl(title), target: "_blank", rel: "noopener", textContent: "wikipedia ↗" }) : "");
+const wikiLink = (title?: string) => (title ? el("a", { href: wikiUrl(title), target: "_blank", rel: "noopener", textContent: "wikipedia\u00a0↗" }) : "");
 const action = (text: string, fn: () => void) => {
 	const a = el("a", { href: "#", textContent: text });
 	a.addEventListener("click", (e) => {
@@ -333,7 +333,7 @@ function showEvent(e: HistEvent) {
 		el(
 			"p",
 			{ className: "links" },
-			e.wiki ? wikiLink(e.wiki) : el("a", { href: `https://www.wikidata.org/wiki/${e.id}`, target: "_blank", rel: "noopener", textContent: "wikidata ↗" }),
+			e.wiki ? wikiLink(e.wiki) : el("a", { href: `https://www.wikidata.org/wiki/${e.id}`, target: "_blank", rel: "noopener", textContent: "wikidata\u00a0↗" }),
 			back ? action(`← ${back.name}`, () => showPolity(back, undefined, true)) : "",
 		),
 		el("p", { className: "rel" }, "participants: ", ...join(e.parts.map((id) => polityLink(byId.get(id)!)))),
