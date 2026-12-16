@@ -22,8 +22,13 @@
 		{ "label": "first Olympics", "name": "first Olympic Games", "wiki": "Ancient_Olympic_Games", "at": "-775" },
 		{ "label": "Caesar murdered", "name": "assassination of Julius Caesar", "wiki": "Assassination_of_Julius_Caesar", "at": "-43" },
 		{ "label": "fall of Rome", "name": "fall of the Western Roman Empire", "wiki": "Fall_of_the_Western_Roman_Empire", "at": "476" },
+		{ "label": "Great Schism", "name": "East–West Schism", "wiki": "East–West_Schism", "at": "1054" },
+		{ "label": "Black Death", "name": "Black Death reaches Europe", "wiki": "Black_Death", "at": "1347" },
+		{ "label": "fall of Constantinople", "name": "fall of Constantinople", "wiki": "Fall_of_Constantinople", "at": "1453" },
 		{ "label": "Columbus", "name": "Columbus reaches the Americas", "wiki": "Voyages_of_Christopher_Columbus", "at": "1492" },
+		{ "label": "French Revolution", "name": "storming of the Bastille, French Revolution", "wiki": "French_Revolution", "at": "1789-07-14" },
 		{ "label": "Great Depression", "name": "Wall Street crash, Great Depression begins", "wiki": "Great_Depression", "at": "1929" },
+		{ "label": "Moon landing", "name": "Apollo 11 Moon landing", "wiki": "Apollo_11", "at": "1969-07-20" },
 		{ "label": "Berlin Wall falls", "name": "fall of the Berlin Wall", "wiki": "Fall_of_the_Berlin_Wall", "at": "1989-11-09" }
 	]
 }

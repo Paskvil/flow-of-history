@@ -6,7 +6,7 @@ import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRu
 import { layout, topRegion } from "./layout";
 import { lineage } from "./lineage";
 import { buildIndex, search, type Entry } from "./search";
-import { dateRange, Timeline, type Hit } from "./timeline";
+import { dateRange, MAX_PPY, Timeline, type Hit } from "./timeline";
 
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector(sel) as T;
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, props: Record<string, unknown> = {}, ...kids: (Node | string)[]) => {
@@ -223,10 +223,12 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 		return;
 	}
 	if (hit?.events) {
-		// a badge of several events: zoom in until they separate
+		// a badge of several events: zoom in until they separate - too close for that (same month or so)? also list the year
 		const ys = hit.events.map((x) => x.f);
-		const pad = Math.max(Math.max(...ys) - Math.min(...ys), 2);
-		timeline.show(Math.min(...ys) - pad, Math.max(...ys) + pad);
+		const [a, b] = [Math.min(...ys), Math.max(...ys)];
+		const pad = Math.max(b - a, 2);
+		timeline.show(a - pad, b + pad);
+		if ((b - a) * MAX_PPY < 16) showYear((a + b) / 2);
 	} else if (hit?.event) showEvent(hit.event);
 	else if (hit && e.shiftKey) togglePin(hit.polity);
 	else if (hit?.ruler) ensureIndex().then(() => showPolity(hit.polity, hit.ruler)); // a ruler's reigns can be in any chunk
@@ -278,7 +280,10 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		requestAnimationFrame(() => list.querySelector(".current")?.scrollIntoView({ block: "center" }));
 	}
 	const evs = eventsOf(p).sort((a, b) => a.f - b.f);
-	if (evs.length) parts.push(el("h4", { textContent: `events (${evs.length})` }), eventList(evs));
+	const wars = evs.filter((e) => e.kind === "war");
+	const rest = evs.filter((e) => e.kind !== "war");
+	if (wars.length) parts.push(el("h4", { textContent: `wars (${wars.length})` }), eventList(wars));
+	if (rest.length) parts.push(el("h4", { textContent: `battles, sieges, treaties (${rest.length})` }), eventList(rest));
 	openPanel(parts);
 }
 
@@ -361,11 +366,28 @@ function rulerSection(ruler: Ruler) {
 	);
 }
 
+/** who existed (and ruled) in a year, after the events of that calendar year and the wars going on in it */
 function showYear(year: number) {
 	selected = null;
+	focused = null;
+	syncEvents();
 	timeline.highlight = null;
 	timeline.pinnedYear = year;
 	const parts: (Node | string)[] = [el("h2", { textContent: `in ${timeline.yearLabel(year)}` })];
+	if (!events)
+		loadEvents(manifest).then((list) => {
+			if (events) return;
+			events = list;
+			for (const e of list) evById.set(e.id, e);
+			if (timeline.pinnedYear === year && !selected && !panel.hidden) showYear(year); // now with the events
+		});
+	const y = Math.floor(year);
+	const inYear = (events ?? []).filter((e) => e.imp >= EVENT_DETAIL[detail] && Math.floor(e.f) <= y && y <= Math.floor(e.t ?? e.f)).sort((a, b) => a.f - b.f);
+	const happened = inYear.filter((e) => e.kind !== "war");
+	const wars = inYear.filter((e) => e.kind === "war");
+	if (happened.length) parts.push(el("h4", { textContent: `events (${happened.length})` }), eventList(happened));
+	if (wars.length) parts.push(el("h4", { textContent: `wars (${wars.length})` }), eventList(wars));
+	const empty = parts.length;
 	const groups = [...(timeline.layout.band ? [timeline.layout.band] : []), ...timeline.layout.groups];
 	for (const g of groups) {
 		const alive = g.lanes.flatMap((l) => l.polities).filter((p) => p.f - p.ff / 2 <= year && year <= endOf(p) + (p.tf ?? 0) / 2);
@@ -377,7 +399,7 @@ function showYear(year: number) {
 		}
 		parts.push(el("h4", { textContent: `${g.region.name} (${alive.length})` }), list);
 	}
-	if (parts.length === 1) parts.push(el("p", { className: "dates", textContent: "nothing shown exists in this year" }));
+	if (parts.length === empty) parts.push(el("p", { className: "dates", textContent: "nothing shown exists in this year" }));
 	openPanel(parts);
 }
 
