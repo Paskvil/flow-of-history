@@ -27,5 +27,12 @@
 			"type": "replaces",
 			"wd": "Q330756"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q4371262",
+			"name": "Polish–Georgian alliance",
+			"wiki": "Georgian–Polish_alliance"
+		}
 	]
 }

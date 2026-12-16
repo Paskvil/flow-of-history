@@ -9,5 +9,12 @@
 		12.084444,
 		51.968056
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	]
 }

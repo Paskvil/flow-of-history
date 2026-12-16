@@ -1,0 +1,19 @@
+{
+	"wd": "Q157109",
+	"name": "Burgundian Netherlands",
+	"wiki": "Burgundian_Netherlands",
+	"importance": 41,
+	"from": "1384-02-07",
+	"to": "1482-04-05",
+	"point": [
+		5,
+		52
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1031430"
+		}
+	]
+}

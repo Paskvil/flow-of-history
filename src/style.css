@@ -542,7 +542,7 @@ button:focus-visible {
 }
 
 /* dates never get cut: the name wraps instead (the "alive" list keeps its ellipsis for long ruler lists) */
-#panel :is(.rulers, .reigns, .events) small {
+#panel :is(.rulers, .reigns, .events, .members) small {
 	flex-shrink: 0;
 	overflow: visible;
 }

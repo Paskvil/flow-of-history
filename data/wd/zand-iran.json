@@ -9,5 +9,14 @@
 		53,
 		32
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q83311",
+			"name": "Persian Empire",
+			"wiki": "Persian_Empire",
+			"from": "1751",
+			"to": "1794"
+		}
+	]
 }

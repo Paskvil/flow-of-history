@@ -24,6 +24,13 @@
 			"wd": "Q695322"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q22722",
@@ -129,7 +136,7 @@
 			"name": "Bertold von Henneberg-Römhild",
 			"wiki": "Berthold_von_Henneberg",
 			"importance": 11,
-			"born": "1441",
+			"born": "1442",
 			"died": "1504-12-31",
 			"office": "Q22722",
 			"from": "1484"
@@ -548,7 +555,7 @@
 			"name": "Count Palatine Francis Louis of Neuburg",
 			"wiki": "Francis_Louis_of_Palatinate-Neuburg",
 			"importance": 17,
-			"born": "1664-07-24",
+			"born": "1664-07-18",
 			"died": "1732-04-06",
 			"office": "Q22722"
 		},
@@ -818,7 +825,7 @@
 			"name": "Gebhard Truchsess of Waldburg",
 			"wiki": "Gebhard_Truchsess_von_Waldburg",
 			"importance": 17,
-			"born": "1547-11-10",
+			"born": "1547-11-20",
 			"died": "1601-05-21",
 			"office": "Q22722"
 		},
@@ -862,7 +869,7 @@
 			"name": "Henry III of Virneburg",
 			"wiki": "Heinrich_von_Virneburg",
 			"importance": 7,
-			"born": "1295",
+			"born": "1280",
 			"died": "1353-12-29",
 			"office": "Q22722"
 		},
@@ -933,7 +940,7 @@
 			"name": "Joachim I Nestor, Elector of Brandenburg",
 			"wiki": "Joachim_I_Nestor_of_Brandenburg",
 			"importance": 26,
-			"born": "1484-03-04",
+			"born": "1484-02-21",
 			"died": "1535-07-11",
 			"office": "Q22722"
 		},
@@ -1302,7 +1309,7 @@
 			"wiki": "Louis_VI,_Elector_Palatine",
 			"importance": 26,
 			"born": "1539-07-14",
-			"died": "1583-10-22",
+			"died": "1583-10-12",
 			"office": "Q22722"
 		},
 		{
@@ -1523,7 +1530,7 @@
 			"wiki": "Rudolf_I_of_Bohemia",
 			"importance": 37,
 			"born": "1281",
-			"died": "1307-07-11",
+			"died": "1307-07-04",
 			"office": "Q22722"
 		},
 		{
@@ -1540,8 +1547,8 @@
 			"name": "Rupert",
 			"wiki": "Rupert,_King_of_the_Romans",
 			"importance": 41,
-			"born": "1352-05-13",
-			"died": "1410-05-18",
+			"born": "1352-05-05",
+			"died": "1410-05-27",
 			"office": "Q22722"
 		},
 		{
@@ -1647,7 +1654,7 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
-			"born": "1289-10-13",
+			"born": "1289-10-06",
 			"died": "1306-08-12",
 			"office": "Q22722"
 		},

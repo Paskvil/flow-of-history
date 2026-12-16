@@ -9,5 +9,12 @@
 		9.93333333,
 		49.78333333
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q731814",
+			"name": "Catholic League",
+			"wiki": "Catholic_League_(German)"
+		}
+	]
 }

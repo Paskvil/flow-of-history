@@ -60,6 +60,23 @@
 			"wd": "Q6006584"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		},
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		},
+		{
+			"wd": "Q153867",
+			"name": "Triple Alliance",
+			"wiki": "Triple_Alliance_(1882)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q117403413",

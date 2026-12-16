@@ -23,5 +23,28 @@
 			"type": "replaces",
 			"wd": "Q316124"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"from": "1576",
+			"to": "1806-08-06"
+		},
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806-07-12",
+			"to": "1813-10-19"
+		},
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation",
+			"from": "1815-06-08",
+			"to": "1850-03"
+		}
 	]
 }

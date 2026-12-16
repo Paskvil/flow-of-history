@@ -183,7 +183,8 @@
 		"from": "914-01-29",
 		"to": "915-05",
 		"parts": [
-			"abbasid-caliphate"
+			"abbasid-caliphate",
+			"fatimid-caliphate"
 		]
 	},
 	{
@@ -240,7 +241,8 @@
 		"from": "919-04-10",
 		"to": "921-07-06",
 		"parts": [
-			"abbasid-caliphate"
+			"abbasid-caliphate",
+			"fatimid-caliphate"
 		]
 	},
 	{
@@ -304,6 +306,7 @@
 		"kind": "battle",
 		"from": "929-09-09",
 		"parts": [
+			"duchy-of-saxony",
 			"east-francia"
 		]
 	},
@@ -471,7 +474,8 @@
 		"kind": "siege",
 		"from": "962",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"fatimid-caliphate"
 		]
 	},
 	{
@@ -498,7 +502,8 @@
 		"from": "963",
 		"to": "965-05",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"fatimid-caliphate"
 		],
 		"partOf": [
 			"Q29100"
@@ -512,7 +517,8 @@
 		"kind": "battle",
 		"from": "965",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"fatimid-caliphate"
 		],
 		"partOf": [
 			"Q29100"
@@ -547,7 +553,7 @@
 		"wd": "Q42533899",
 		"name": "Siege of Antioch",
 		"wiki": "Siege_of_Antioch_(968–969)",
-		"importance": 10,
+		"importance": 11,
 		"kind": "siege",
 		"from": "968-11",
 		"to": "969-11-02",
@@ -569,6 +575,7 @@
 		"to": "969-07-14",
 		"parts": [
 			"abbasid-caliphate",
+			"fatimid-caliphate",
 			"ikhshidid-dynasty"
 		]
 	},
@@ -623,10 +630,23 @@
 		"kind": "battle",
 		"from": "971",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"fatimid-caliphate"
 		],
 		"partOf": [
 			"Q29100"
+		]
+	},
+	{
+		"wd": "Q126366737",
+		"name": "First Qarmatian invasion of Egypt",
+		"wiki": "First_Qarmatian_invasion_of_Egypt",
+		"importance": 5,
+		"kind": "war",
+		"from": "971-08",
+		"to": "971-12",
+		"parts": [
+			"fatimid-caliphate"
 		]
 	},
 	{
@@ -761,6 +781,7 @@
 		"to": "995-04",
 		"parts": [
 			"byzantine-empire",
+			"fatimid-caliphate",
 			"hamdanid-dynasty"
 		],
 		"partOf": [
@@ -777,6 +798,7 @@
 		"to": "998-05",
 		"parts": [
 			"byzantine-empire",
+			"fatimid-caliphate",
 			"tyre-lebanon"
 		],
 		"partOf": [
@@ -806,7 +828,8 @@
 		"kind": "battle",
 		"from": "998-07-24",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"fatimid-caliphate"
 		],
 		"partOf": [
 			"Q29100"

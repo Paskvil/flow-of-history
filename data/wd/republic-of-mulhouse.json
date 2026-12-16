@@ -23,5 +23,21 @@
 			"type": "replacedBy",
 			"wd": "Q58296"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q184646",
+			"name": "Décapole",
+			"wiki": "Décapole",
+			"from": "1354",
+			"to": "1515"
+		},
+		{
+			"wd": "Q184646",
+			"name": "Décapole",
+			"wiki": "Décapole",
+			"from": "1354-10-01",
+			"to": "1515-01-29"
+		}
 	]
 }

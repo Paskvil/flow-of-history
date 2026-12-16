@@ -1,0 +1,19 @@
+{
+	"wd": "Q700102",
+	"name": "County of Hohenlohe-Langenburg",
+	"wiki": "Hohenlohe-Langenburg",
+	"importance": 11,
+	"from": "1701",
+	"to": "1806",
+	"point": [
+		9.041111111,
+		48.537777777
+	],
+	"pointFrom": "admin",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q159631"
+		}
+	]
+}

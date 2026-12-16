@@ -15,5 +15,33 @@
 			"type": "replacedBy",
 			"wd": "Q979756"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1808-02-18"
+		},
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation"
+		},
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich"
+		},
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		},
+		{
+			"wd": "Q150981",
+			"name": "North German Confederation",
+			"wiki": "North_German_Confederation"
+		}
 	]
 }

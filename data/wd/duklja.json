@@ -1,0 +1,19 @@
+{
+	"wd": "Q1252942",
+	"name": "Duklja",
+	"wiki": "Duklja",
+	"importance": 32,
+	"from": "854",
+	"to": "1252",
+	"point": [
+		20,
+		41
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q178085"
+		}
+	]
+}

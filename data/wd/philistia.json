@@ -1,0 +1,19 @@
+{
+	"wd": "Q7185566",
+	"name": "Philistia",
+	"wiki": "Philistia",
+	"importance": 30,
+	"from": "-1174",
+	"to": "-603",
+	"point": [
+		35,
+		31
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q163329"
+		}
+	]
+}

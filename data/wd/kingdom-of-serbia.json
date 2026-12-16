@@ -20,6 +20,18 @@
 			"wd": "Q684030"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q239225",
+			"name": "Balkan League",
+			"wiki": "Balkan_League"
+		},
+		{
+			"wd": "Q177859",
+			"name": "Triple Entente",
+			"wiki": "Triple_Entente"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q121199695",

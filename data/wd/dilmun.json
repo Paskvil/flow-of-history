@@ -1,0 +1,13 @@
+{
+	"wd": "Q748846",
+	"name": "Dilmun",
+	"wiki": "Dilmun",
+	"importance": 44,
+	"from": "-3000~m",
+	"to": "-500~c",
+	"point": [
+		50.550842,
+		26.035808
+	],
+	"pointFrom": "location"
+}

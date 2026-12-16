@@ -3,6 +3,8 @@
 	"name": "Catuvellauni",
 	"wiki": "Catuvellauni",
 	"importance": 22,
+	"from": "-99",
+	"to": "500",
 	"point": [
 		0.06,
 		51.78

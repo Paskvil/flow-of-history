@@ -1,0 +1,23 @@
+{
+	"wd": "Q2460755",
+	"name": "Kingdom of Sweden",
+	"wiki": "History_of_Sweden_(800–1521)",
+	"importance": 12,
+	"from": "800",
+	"to": "1521",
+	"point": [
+		15,
+		61
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q10497488"
+		},
+		{
+			"type": "follows",
+			"wd": "Q17103746"
+		}
+	]
+}

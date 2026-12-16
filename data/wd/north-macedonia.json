@@ -20,6 +20,14 @@
 			"wd": "Q83286"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2020-03-27"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q678492",

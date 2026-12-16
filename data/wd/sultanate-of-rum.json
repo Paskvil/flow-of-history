@@ -6,8 +6,8 @@
 	"from": "1077",
 	"to": "1307",
 	"point": [
-		29.7195,
-		40.429
+		32.5161,
+		37.847054
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -175,7 +175,7 @@
 			"name": "Kayqubad baraa I",
 			"wiki": "Kayqubad_I",
 			"importance": 35,
-			"born": "1190",
+			"born": "1188",
 			"died": "1237",
 			"office": "Q28478595",
 			"from": "1220",

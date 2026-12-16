@@ -1,0 +1,23 @@
+{
+	"wd": "Q2579852",
+	"name": "Taurida Soviet Socialist Republic",
+	"wiki": "Taurida_Soviet_Socialist_Republic",
+	"importance": 20,
+	"from": "1918-03-19",
+	"to": "1918-04-30",
+	"point": [
+		34,
+		45
+	],
+	"pointFrom": "terrain",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2703679"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1419681"
+		}
+	]
+}

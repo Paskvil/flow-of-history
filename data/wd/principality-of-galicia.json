@@ -20,6 +20,27 @@
 			"wd": "Q680530"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "1124",
+			"to": "1199"
+		},
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "1205",
+			"to": "1238"
+		},
+		{
+			"wd": "Q239502",
+			"name": "Principality of Galicia–Volhynia",
+			"wiki": "Kingdom_of_Galicia–Volhynia"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q100709407",
@@ -45,7 +66,7 @@
 			"wiki": "Coloman_of_Galicia",
 			"importance": 18,
 			"born": "1208",
-			"died": "1241-06",
+			"died": "1241-05",
 			"office": "Q100709407"
 		}
 	]

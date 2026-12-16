@@ -9,5 +9,14 @@
 		12.083333333,
 		49.016666666
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806-07-12",
+			"to": "1810-05-22"
+		}
+	]
 }

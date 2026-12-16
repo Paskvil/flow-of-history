@@ -28,6 +28,13 @@
 			"wd": "Q706018"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q16852400",
@@ -77,7 +84,19 @@
 			"born": "1771-06-05",
 			"died": "1851-11-18",
 			"office": "Q16852400",
-			"from": "1837-06-20"
+			"from": "1837-06-20",
+			"to": "1851"
+		},
+		{
+			"wd": "Q57428",
+			"name": "Georg V of Hanover",
+			"wiki": "George_V_of_Hanover",
+			"importance": 41,
+			"born": "1819-05-27",
+			"died": "1878-06-12",
+			"office": "Q16852400",
+			"from": "1851",
+			"to": "1866"
 		}
 	]
 }

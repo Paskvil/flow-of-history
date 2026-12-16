@@ -1,0 +1,17 @@
+{
+	"wd": "Q464319",
+	"name": "House of Palatinate-Neumarkt",
+	"wiki": "House_of_Palatinate-Neumarkt",
+	"importance": 11,
+	"point": [
+		10,
+		51
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q317836"
+		}
+	]
+}

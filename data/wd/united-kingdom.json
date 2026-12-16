@@ -20,6 +20,57 @@
 			"wd": "Q174193"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1973-01-01",
+			"to": "2020-01-31"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q2625543",
+			"name": "ANZUK",
+			"wiki": "ANZUK"
+		},
+		{
+			"wd": "Q379850",
+			"name": "Central Treaty Organization",
+			"wiki": "Central_Treaty_Organization"
+		},
+		{
+			"wd": "Q15978258",
+			"name": "Five Eyes",
+			"wiki": "Five_Eyes"
+		},
+		{
+			"wd": "Q277252",
+			"name": "Southeast Asia Treaty Organization",
+			"wiki": "Southeast_Asia_Treaty_Organization"
+		},
+		{
+			"wd": "Q132456883",
+			"name": "Weimar+",
+			"wiki": "Weimar+"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q9134365",

@@ -16,6 +16,42 @@
 			"wd": "Q15864"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1957-03-25"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		},
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q13592862",

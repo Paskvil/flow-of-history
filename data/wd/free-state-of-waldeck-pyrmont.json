@@ -15,5 +15,12 @@
 			"type": "replaces",
 			"wd": "Q136802438"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q41304",
+			"name": "Weimar Republic",
+			"wiki": "Weimar_Republic"
+		}
 	]
 }

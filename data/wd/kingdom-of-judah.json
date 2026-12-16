@@ -287,7 +287,7 @@
 		{
 			"wd": "Q3503776",
 			"name": "Assina",
-			"importance": 4,
+			"importance": 5,
 			"born": "-550~c",
 			"died": "-521",
 			"office": "Q12097",
@@ -297,7 +297,7 @@
 		{
 			"wd": "Q4492282",
 			"name": "Frada",
-			"importance": 2,
+			"importance": 3,
 			"born": "-500~c",
 			"died": "-520",
 			"office": "Q12097",
@@ -1246,6 +1246,17 @@
 			"to": "632"
 		},
 		{
+			"wd": "Q1283070",
+			"name": "Al-Nu'man III ibn al-Mundhir",
+			"wiki": "Al-Nu'man_III_ibn_al-Mundhir",
+			"importance": 20,
+			"born": "552",
+			"died": "609",
+			"office": "Q12097",
+			"from": "580",
+			"to": "602"
+		},
+		{
 			"wd": "Q3405075",
 			"name": "Meurig ap Tewdrig",
 			"wiki": "Meurig_ap_Tewdrig",
@@ -1935,7 +1946,7 @@
 			"name": "Ælfweard of Wessex",
 			"wiki": "Ælfweard_of_Wessex",
 			"importance": 45,
-			"born": "900",
+			"born": "904",
 			"died": "924-08-07",
 			"office": "Q12097",
 			"from": "924-07-22",
@@ -2515,7 +2526,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1166",
+			"born": "1165",
 			"died": "1228",
 			"office": "Q12097",
 			"from": "1217",
@@ -3489,7 +3500,7 @@
 			"name": "Levan of Kartli",
 			"wiki": "Prince_Levan_of_Kartli",
 			"importance": 10,
-			"born": "1653",
+			"born": "1660",
 			"died": "1709-07-13",
 			"office": "Q12097",
 			"from": "1709",
@@ -3759,7 +3770,7 @@
 			"name": "Shaka Zulu",
 			"wiki": "Shaka",
 			"importance": 100,
-			"born": "1787-07",
+			"born": "1786",
 			"died": "1828-09-22",
 			"office": "Q12097",
 			"from": "1816",
@@ -6339,7 +6350,7 @@
 			"name": "Lobengula",
 			"wiki": "Lobengula",
 			"importance": 21,
-			"born": "1833",
+			"born": "1845",
 			"died": "1894",
 			"office": "Q12097"
 		},
@@ -6577,7 +6588,7 @@
 			"name": "Mohammed Shah I",
 			"wiki": "Mohammed_Shah_I",
 			"importance": 9,
-			"born": "1350~c",
+			"born": "1358~c",
 			"died": "1375",
 			"office": "Q12097"
 		},
@@ -7537,7 +7548,7 @@
 			"wd": "Q4128812",
 			"name": "Suhita",
 			"wiki": "Suhita",
-			"importance": 14,
+			"importance": 15,
 			"born": "1450~c",
 			"died": "1447",
 			"office": "Q12097"
@@ -8073,7 +8084,7 @@
 			"wd": "Q1997841",
 			"name": "Zuko",
 			"wiki": "Zuko",
-			"importance": 28,
+			"importance": 27,
 			"office": "Q12097"
 		},
 		{

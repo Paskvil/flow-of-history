@@ -1,0 +1,19 @@
+{
+	"wd": "Q5296194",
+	"name": "Donji Kraji",
+	"wiki": "Donji_Kraji",
+	"importance": 11,
+	"from": "1230",
+	"to": "1463",
+	"point": [
+		18,
+		44
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12628176"
+		}
+	]
+}

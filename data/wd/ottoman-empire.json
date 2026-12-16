@@ -60,6 +60,13 @@
 			"wd": "Q6874824"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q152283",
+			"name": "Central Powers",
+			"wiki": "Central_Powers"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q15315411",
@@ -74,7 +81,7 @@
 			"wiki": "Osman_I",
 			"importance": 103,
 			"born": "1258-08-30",
-			"died": "1326-08-09",
+			"died": "1324",
 			"office": "Q15315411",
 			"from": "1299-10-04",
 			"to": "1324-08-29"
@@ -238,7 +245,7 @@
 			"name": "Ahmed I",
 			"wiki": "Ahmed_I",
 			"importance": 74,
-			"born": "1590-04-18",
+			"born": "1589",
 			"died": "1617-11-22",
 			"office": "Q15315411",
 			"from": "1603",

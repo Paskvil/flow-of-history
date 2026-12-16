@@ -6,8 +6,8 @@
 	"from": "1416",
 	"to": "1860-04-23",
 	"point": [
-		5.920833333,
-		45.566388888
+		7.676111111,
+		45.079166666
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -22,6 +22,13 @@
 		{
 			"type": "replaces",
 			"wd": "Q1232887"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
 		}
 	],
 	"offices": [

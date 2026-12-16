@@ -10,6 +10,15 @@
 		54.782777777
 	],
 	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "988",
+			"to": "1240"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q112152621",

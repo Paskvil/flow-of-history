@@ -20,6 +20,23 @@
 			"wd": "Q106841551"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q244796",
+			"name": "Achaean League",
+			"wiki": "Achaean_League"
+		},
+		{
+			"wd": "Q332337",
+			"name": "League of Corinth",
+			"wiki": "League_of_Corinth"
+		},
+		{
+			"wd": "Q208742",
+			"name": "Peloponnesian League",
+			"wiki": "Peloponnesian_League"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q27925170",

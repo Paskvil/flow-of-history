@@ -1,0 +1,19 @@
+{
+	"wd": "Q302132",
+	"name": "Danish colonial empire",
+	"wiki": "Danish_overseas_colonies",
+	"importance": 46,
+	"from": "1536",
+	"to": "1953",
+	"point": [
+		10,
+		56
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q756617"
+		}
+	]
+}

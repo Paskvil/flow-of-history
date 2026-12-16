@@ -6,8 +6,8 @@
 	"from": "1296",
 	"to": "1876",
 	"point": [
-		10.558888888,
-		53.375833333
+		10.756666666,
+		53.701666666
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -18,6 +18,13 @@
 		{
 			"type": "follows",
 			"wd": "Q164092"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
 		}
 	],
 	"offices": [

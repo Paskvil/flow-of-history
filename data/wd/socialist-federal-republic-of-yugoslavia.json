@@ -48,6 +48,15 @@
 			"wd": "Q777147"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q36704",
+			"name": "Yugoslavia",
+			"wiki": "Yugoslavia",
+			"from": "1943",
+			"to": "1992"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q16761225",
@@ -160,7 +169,7 @@
 			"wiki": "Sinan_Hasani",
 			"importance": 19,
 			"born": "1922-05-14",
-			"died": "2010-08-29",
+			"died": "2010-08-28",
 			"office": "Q16761225",
 			"from": "1986-05-15",
 			"to": "1987-05-15"
@@ -205,7 +214,7 @@
 			"importance": 31,
 			"born": "1928-10-19",
 			"died": "2021-09-13",
-			"office": "Q61039224",
+			"office": "Q16761225",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
 		},
@@ -216,7 +225,7 @@
 			"importance": 31,
 			"born": "1928-10-19",
 			"died": "2021-09-13",
-			"office": "Q16761225",
+			"office": "Q61039224",
 			"from": "1990-05-15",
 			"to": "1991-05-15"
 		},
@@ -277,7 +286,7 @@
 			"wd": "Q47139",
 			"name": "Slobodan Milošević",
 			"wiki": "Slobodan_Milošević",
-			"importance": 105,
+			"importance": 106,
 			"born": "1941-08-29",
 			"died": "2006-03-11",
 			"office": "Q24944203",

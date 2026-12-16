@@ -9,5 +9,12 @@
 		12.63333333,
 		43.71666667
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
+		}
+	]
 }

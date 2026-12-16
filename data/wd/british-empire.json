@@ -15,5 +15,12 @@
 			"type": "replaces",
 			"wd": "Q617219"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q541195",
+			"name": "Anglo-Japanese Alliance",
+			"wiki": "Anglo-Japanese_Alliance"
+		}
 	]
 }

@@ -1,0 +1,17 @@
+{
+	"wd": "Q518617",
+	"name": "Third Reich",
+	"wiki": "Third_Reich",
+	"importance": 17,
+	"point": [
+		13.375,
+		52.52
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2415901"
+		}
+	]
+}

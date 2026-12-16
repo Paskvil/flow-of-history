@@ -100,6 +100,10 @@ for (const s of sources) {
 		regions: s.regions,
 		...(after.size && { after: [...after].sort() }),
 		...(rulers.length && { rc: chunk }),
+		// leagues, alliances, confederations (and polities we have) it belonged to - `id` when the organisation is one of ours
+		...(s.memberOf?.length && {
+			memberOf: s.memberOf.map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
+		}),
 	});
 	if (rulers.length) (rulerChunks.get(chunk) ?? rulerChunks.set(chunk, {}).get(chunk))[s.id] = rulers;
 }

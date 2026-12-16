@@ -88,6 +88,31 @@
 			"wd": "Q164079"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q150981",
+			"name": "North German Confederation",
+			"wiki": "North_German_Confederation",
+			"from": "1867",
+			"to": "1871"
+		},
+		{
+			"wd": "Q43287",
+			"name": "German Empire",
+			"wiki": "German_Empire",
+			"from": "1871"
+		},
+		{
+			"wd": "Q154640",
+			"name": "Holy Alliance",
+			"wiki": "Holy_Alliance"
+		},
+		{
+			"wd": "Q38872",
+			"name": "Prussia",
+			"wiki": "Prussia"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3240735",

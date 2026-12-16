@@ -32,6 +32,26 @@
 			"wd": "Q698099"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-05-14",
+			"to": "1990-09-24"
+		},
+		{
+			"wd": "Q2595976",
+			"name": "Economic, Monetary and Social Union",
+			"wiki": "Treaty_Establishing_a_Monetary,_Economic_and_Social_Union_between_the_German_Democratic_Republic_and_the_Federal_Republic_of_Germany",
+			"from": "1990-07-01",
+			"to": "1990-10-02"
+		},
+		{
+			"wd": "Q59496738",
+			"name": "Anti-imperialist and democratic camp"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q2114953",

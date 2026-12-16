@@ -20,6 +20,20 @@
 			"wd": "Q2895"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		},
+		{
+			"wd": "Q166110",
+			"name": "Union State",
+			"wiki": "Union_State",
+			"from": "1996"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1049659",

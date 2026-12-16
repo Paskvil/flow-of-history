@@ -1,0 +1,23 @@
+{
+	"wd": "Q259511",
+	"name": "Prince-Bishopric of Freising",
+	"wiki": "Prince-Bishopric_of_Freising",
+	"importance": 12,
+	"from": "1294",
+	"to": "1803",
+	"point": [
+		10,
+		51
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q131964"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q1793177"
+		}
+	]
+}

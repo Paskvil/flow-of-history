@@ -1,0 +1,23 @@
+{
+	"wd": "Q848383",
+	"name": "Duchy of Rome",
+	"wiki": "Duchy_of_Rome",
+	"importance": 22,
+	"from": "590",
+	"to": "754",
+	"point": [
+		28.98,
+		41.0125
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q170174"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q583038"
+		}
+	]
+}

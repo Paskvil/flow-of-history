@@ -28,6 +28,26 @@
 			"wd": "Q3496420"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2004-03-29"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "2004-05-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "2009-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q6468838",
@@ -51,7 +71,7 @@
 			"wd": "Q356990",
 			"name": "Michal Kováč",
 			"wiki": "Michal_Kováč",
-			"importance": 40,
+			"importance": 41,
 			"born": "1930-08-03",
 			"died": "2016-10-05",
 			"office": "Q6468838",

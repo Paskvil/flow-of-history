@@ -1,0 +1,30 @@
+{
+	"wd": "Q2751106",
+	"name": "Duchy of Mecklenburg-Strelitz",
+	"wiki": "Duchy_of_Mecklenburg-Strelitz",
+	"importance": 16,
+	"from": "1701-03-08",
+	"to": "1815",
+	"point": [
+		11.471111111,
+		53.837222222
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q109252949"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q161215"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	]
+}

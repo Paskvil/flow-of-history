@@ -20,6 +20,19 @@
 			"wd": "Q3591815"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q62651",
+			"name": "Denmark–Norway",
+			"wiki": "Denmark–Norway"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q18341329",
@@ -159,7 +172,7 @@
 			"wiki": "Harald_Bluetooth",
 			"importance": 57,
 			"born": "911",
-			"died": "986-11-06",
+			"died": "985-11-06",
 			"office": "Q18341329",
 			"from": "962",
 			"to": "985"
@@ -191,7 +204,7 @@
 			"name": "Harald II of Denmark",
 			"wiki": "Harald_II_of_Denmark",
 			"importance": 43,
-			"born": "994",
+			"born": "989",
 			"died": "1018",
 			"office": "Q18341329",
 			"from": "1014",
@@ -256,7 +269,7 @@
 			"wd": "Q212284",
 			"name": "Canute IV of Denmark",
 			"wiki": "Canute_IV_of_Denmark",
-			"importance": 45,
+			"importance": 46,
 			"born": "1043",
 			"died": "1086-07-16",
 			"office": "Q18341329",
@@ -522,7 +535,7 @@
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
 			"born": "1416-02-26",
-			"died": "1448-01-05",
+			"died": "1448-01-15",
 			"office": "Q18341329",
 			"from": "1440-04-18",
 			"to": "1448-01-14"

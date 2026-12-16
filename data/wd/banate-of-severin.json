@@ -1,0 +1,17 @@
+{
+	"wd": "Q845524",
+	"name": "Banat of Severin",
+	"wiki": "Banate_of_Severin",
+	"importance": 14,
+	"point": [
+		19,
+		47
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q171393"
+		}
+	]
+}

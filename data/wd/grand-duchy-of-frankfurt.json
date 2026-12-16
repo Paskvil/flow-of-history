@@ -9,5 +9,12 @@
 		8.683333333,
 		50.116666666
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine"
+		}
+	]
 }

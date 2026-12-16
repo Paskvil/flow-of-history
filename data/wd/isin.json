@@ -3,6 +3,8 @@
 	"name": "Isin",
 	"wiki": "Isin",
 	"importance": 46,
+	"from": "-4000~m",
+	"to": "-1000~m",
 	"point": [
 		45.28520718,
 		31.93351249

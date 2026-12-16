@@ -1097,7 +1097,7 @@
 			"name": "Pierre Dugua, Sieur de Mons",
 			"wiki": "Pierre_Dugua,_Sieur_de_Mons",
 			"importance": 12,
-			"born": "1558",
+			"born": "1560",
 			"died": "1628-02-22",
 			"office": "Q132050",
 			"from": "1610",
@@ -1499,7 +1499,7 @@
 			"wd": "Q118705700",
 			"name": "Jacques de Boisseret de Téméricourt",
 			"born": "1641",
-			"died": "1672",
+			"died": "1678",
 			"office": "Q132050",
 			"from": "1665-02-10"
 		},
@@ -1615,16 +1615,6 @@
 			"office": "Q132050",
 			"from": "1676",
 			"to": "1679"
-		},
-		{
-			"wd": "Q94842575",
-			"name": "Carel Hartsinck",
-			"importance": 1,
-			"born": "1628-07-12",
-			"died": "1689-06-22",
-			"office": "Q132050",
-			"from": "1679",
-			"to": "1681"
 		},
 		{
 			"wd": "Q49104619",
@@ -2422,7 +2412,7 @@
 			"wd": "Q16617433",
 			"name": "Pedro Garrido y Durán",
 			"importance": 1,
-			"born": "1800~c",
+			"born": "1738~d",
 			"died": "1810-02-13",
 			"office": "Q132050",
 			"from": "1787-10-30",
@@ -2506,7 +2496,7 @@
 			"wd": "Q5602672",
 			"name": "Carl Carlheim-Gyllensköld",
 			"importance": 1,
-			"born": "1768",
+			"born": "1768-04-23",
 			"died": "1819-02-18",
 			"office": "Q132050",
 			"from": "1798",
@@ -2697,7 +2687,7 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
-			"born": "1761-10-03",
+			"born": "1761-10-11",
 			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1813-06-17",
@@ -2718,7 +2708,7 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
-			"born": "1761-10-03",
+			"born": "1761-10-11",
 			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1815",
@@ -2828,6 +2818,17 @@
 			"died": "1825-09-12",
 			"office": "Q132050",
 			"from": "1823"
+		},
+		{
+			"wd": "Q2790744",
+			"name": "Leonard du Bus de Gisignies",
+			"wiki": "Leonard_du_Bus_de_Gisignies",
+			"importance": 8,
+			"born": "1780-02-28",
+			"died": "1849-05-31",
+			"office": "Q132050",
+			"from": "1823",
+			"to": "1825"
 		},
 		{
 			"wd": "Q28500706",
@@ -3402,7 +3403,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-28",
+			"born": "1812-09-29",
 			"died": "1899-11-28",
 			"office": "Q132050",
 			"from": "1872-06-11",
@@ -3801,7 +3802,7 @@
 			"wiki": "Mahmud_Shevket_Pasha",
 			"importance": 29,
 			"born": "1856",
-			"died": "1913",
+			"died": "1913-06-11",
 			"office": "Q132050",
 			"from": "1905-04",
 			"to": "1908-08"
@@ -3930,16 +3931,6 @@
 			"office": "Q132050",
 			"from": "1911-09-17",
 			"to": "1915-06-06"
-		},
-		{
-			"wd": "Q10325439",
-			"name": "Marcos Franco Rabelo",
-			"importance": 3,
-			"born": "1851-04-25",
-			"died": "1940-04-29",
-			"office": "Q132050",
-			"from": "1912",
-			"to": "1914"
 		},
 		{
 			"wd": "Q5858445",
@@ -4228,7 +4219,7 @@
 			"wiki": "Otto_Wächter",
 			"importance": 19,
 			"born": "1901-07-08",
-			"died": "1949-07-14",
+			"died": "1949-07-13",
 			"office": "Q132050",
 			"from": "1939-10-26",
 			"to": "1942-01-22"
@@ -4247,7 +4238,7 @@
 			"wiki": "Otto_Wächter",
 			"importance": 19,
 			"born": "1901-07-08",
-			"died": "1949-07-14",
+			"died": "1949-07-13",
 			"office": "Q132050",
 			"from": "1942-01-22",
 			"to": "1944-08"
@@ -4491,7 +4482,7 @@
 			"wd": "Q470024",
 			"name": "Bounnhang Vorachit",
 			"wiki": "Bounnhang_Vorachit",
-			"importance": 52,
+			"importance": 53,
 			"born": "1937-08-15",
 			"office": "Q132050",
 			"from": "1981",
@@ -5829,7 +5820,7 @@
 			"wd": "Q75420950",
 			"name": "Cadwallader Blayney, 7th Lord Blayney, Baron of Monaghan",
 			"born": "1693-04-21",
-			"died": "1733",
+			"died": "1732-03-19",
 			"office": "Q132050"
 		},
 		{
@@ -6227,7 +6218,7 @@
 			"name": "Étienne Pézard de la Tousche Champlain",
 			"wiki": "Étienne_Pézard_de_la_Tousche_Champlain",
 			"importance": 2,
-			"born": "1621-05-31",
+			"born": "1624",
 			"died": "1696",
 			"office": "Q132050"
 		},
@@ -6863,7 +6854,7 @@
 			"name": "Ivan Bogdanovich Zeidler",
 			"importance": 1,
 			"born": "1777",
-			"died": "1853-03-10",
+			"died": "1852-03-11",
 			"office": "Q132050"
 		},
 		{
@@ -7386,6 +7377,15 @@
 			"importance": 4,
 			"born": "1320",
 			"died": "1390",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q1808157",
+			"name": "Laurens Gorrevod",
+			"wiki": "Laurent_de_Gorrevod",
+			"importance": 8,
+			"born": "1470",
+			"died": "1529-08-16",
 			"office": "Q132050"
 		},
 		{

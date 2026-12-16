@@ -20,6 +20,18 @@
 			"wd": "Q659312"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q682631",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1538)"
+		},
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3712541",

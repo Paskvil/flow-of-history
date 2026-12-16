@@ -52,6 +52,27 @@
 			"wd": "Q699964"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"from": "1804",
+			"to": "1806"
+		},
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation",
+			"from": "1815",
+			"to": "1866"
+		},
+		{
+			"wd": "Q154640",
+			"name": "Holy Alliance",
+			"wiki": "Holy_Alliance"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q166877",

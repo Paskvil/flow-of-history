@@ -1,0 +1,13 @@
+{
+	"wd": "Q5311389",
+	"name": "Duchy of Thuringia",
+	"wiki": "Duchy_of_Thuringia",
+	"importance": 21,
+	"from": "631",
+	"to": "1440",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "country"
+}

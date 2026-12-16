@@ -28,6 +28,20 @@
 			"wd": "Q3496079"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1999-03-12"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "2004-05-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1819381",
@@ -62,7 +76,7 @@
 			"name": "Miloš Zeman",
 			"wiki": "Miloš_Zeman",
 			"importance": 91,
-			"born": "1944-01-29",
+			"born": "1944-09-28",
 			"office": "Q1819381",
 			"from": "2013-03-08",
 			"to": "2023-03-08"

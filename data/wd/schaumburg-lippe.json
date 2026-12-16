@@ -15,5 +15,12 @@
 			"type": "replacedBy",
 			"wd": "Q427703"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
 	]
 }

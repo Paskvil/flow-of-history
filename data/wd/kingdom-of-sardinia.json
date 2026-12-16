@@ -6,8 +6,8 @@
 	"from": "1324",
 	"to": "1861",
 	"point": [
-		9.116666666,
-		39.216666666
+		7.676111111,
+		45.079166666
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -194,7 +194,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q58006791",

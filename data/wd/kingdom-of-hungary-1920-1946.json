@@ -32,6 +32,18 @@
 			"wd": "Q696970"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		},
+		{
+			"wd": "Q171150",
+			"name": "Kingdom of Hungary",
+			"wiki": "Kingdom_of_Hungary"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q16931742",

@@ -293,7 +293,7 @@
 		{
 			"wd": "Q3503776",
 			"name": "Assina",
-			"importance": 4,
+			"importance": 5,
 			"born": "-550~c",
 			"died": "-521",
 			"office": "Q12097",
@@ -303,7 +303,7 @@
 		{
 			"wd": "Q4492282",
 			"name": "Frada",
-			"importance": 2,
+			"importance": 3,
 			"born": "-500~c",
 			"died": "-520",
 			"office": "Q12097",
@@ -324,7 +324,7 @@
 			"wd": "Q783824",
 			"name": "Joshua",
 			"wiki": "Joshua_the_High_Priest",
-			"importance": 24,
+			"importance": 25,
 			"office": "Q51677",
 			"from": "-514",
 			"to": "-489"
@@ -1742,6 +1742,17 @@
 			"to": "632"
 		},
 		{
+			"wd": "Q1283070",
+			"name": "Al-Nu'man III ibn al-Mundhir",
+			"wiki": "Al-Nu'man_III_ibn_al-Mundhir",
+			"importance": 20,
+			"born": "552",
+			"died": "609",
+			"office": "Q12097",
+			"from": "580",
+			"to": "602"
+		},
+		{
 			"wd": "Q3405075",
 			"name": "Meurig ap Tewdrig",
 			"wiki": "Meurig_ap_Tewdrig",
@@ -2431,7 +2442,7 @@
 			"name": "Ælfweard of Wessex",
 			"wiki": "Ælfweard_of_Wessex",
 			"importance": 45,
-			"born": "900",
+			"born": "904",
 			"died": "924-08-07",
 			"office": "Q12097",
 			"from": "924-07-22",
@@ -3011,7 +3022,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1166",
+			"born": "1165",
 			"died": "1228",
 			"office": "Q12097",
 			"from": "1217",
@@ -4063,7 +4074,7 @@
 			"name": "Levan of Kartli",
 			"wiki": "Prince_Levan_of_Kartli",
 			"importance": 10,
-			"born": "1653",
+			"born": "1660",
 			"died": "1709-07-13",
 			"office": "Q12097",
 			"from": "1709",
@@ -4348,7 +4359,7 @@
 			"wiki": "Franciszek_Ksawery_Niesiołowski",
 			"importance": 5,
 			"born": "1771-12-18",
-			"died": "1845-09-15",
+			"died": "1843-09-15",
 			"office": "Q11247470",
 			"from": "1788-01"
 		},
@@ -4405,7 +4416,7 @@
 			"wd": "Q15810682",
 			"name": "Friedrich Wilhelm Felix von Schwerin",
 			"importance": 1,
-			"born": "1740-05-01",
+			"born": "1740-05-06",
 			"died": "1809-05-12",
 			"office": "Q11247470",
 			"from": "1796-01-29"
@@ -4508,7 +4519,7 @@
 			"name": "Shaka Zulu",
 			"wiki": "Shaka",
 			"importance": 100,
-			"born": "1787-07",
+			"born": "1786",
 			"died": "1828-09-22",
 			"office": "Q12097",
 			"from": "1816",
@@ -4877,7 +4888,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-28",
+			"born": "1812-09-29",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1860-05-08",
@@ -5119,7 +5130,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-28",
+			"born": "1812-09-29",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1864-11-21",
@@ -5274,7 +5285,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-28",
+			"born": "1812-09-29",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1867-08-10",
@@ -8005,7 +8016,7 @@
 			"name": "Jan Klán",
 			"wiki": "Jan_Klán",
 			"importance": 3,
-			"born": "1911-01-28",
+			"born": "1911-01-22",
 			"died": "1986-12-10",
 			"office": "Q11247470",
 			"from": "1945-10-28",
@@ -8950,6 +8961,16 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1979-02",
+			"to": "1998"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1979-02",
 			"to": "1980-02"
 		},
 		{
@@ -8991,16 +9012,6 @@
 			"office": "Q11247470",
 			"from": "1979-02",
 			"to": "1984-03"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1979-02",
-			"to": "1998"
 		},
 		{
 			"wd": "Q21587458",
@@ -9203,6 +9214,16 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1982-02",
+			"to": "1980-02"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1982-02",
 			"to": "1979-02"
 		},
 		{
@@ -9214,16 +9235,6 @@
 			"office": "Q11247470",
 			"from": "1982-02",
 			"to": "1989"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1982-02",
-			"to": "1980-02"
 		},
 		{
 			"wd": "Q137835093",
@@ -12353,7 +12364,7 @@
 			"name": "Alireza Tangsiri",
 			"wiki": "Alireza_Tangsiri",
 			"importance": 23,
-			"born": "1962",
+			"born": "1963-08-27",
 			"died": "2026-03-26",
 			"office": "Q11247470"
 		},
@@ -12593,7 +12604,7 @@
 			"name": "Ariel Sharon",
 			"wiki": "Ariel_Sharon",
 			"importance": 119,
-			"born": "1928-02-26",
+			"born": "1928-02-27",
 			"died": "2014-01-11",
 			"office": "Q11247470"
 		},
@@ -15066,7 +15077,7 @@
 			"name": "Lobengula",
 			"wiki": "Lobengula",
 			"importance": 21,
-			"born": "1833",
+			"born": "1845",
 			"died": "1894",
 			"office": "Q12097"
 		},
@@ -15436,7 +15447,7 @@
 			"name": "Mohammed Shah I",
 			"wiki": "Mohammed_Shah_I",
 			"importance": 9,
-			"born": "1350~c",
+			"born": "1358~c",
 			"died": "1375",
 			"office": "Q12097"
 		},
@@ -16133,6 +16144,13 @@
 			"office": "Q11247470"
 		},
 		{
+			"wd": "Q139633917",
+			"name": "Q139633917",
+			"born": "1889-08-25",
+			"died": "1969-09-08",
+			"office": "Q11247470"
+		},
+		{
 			"wd": "Q140312616",
 			"name": "Q140312616",
 			"importance": 1,
@@ -16770,7 +16788,7 @@
 			"wd": "Q4128812",
 			"name": "Suhita",
 			"wiki": "Suhita",
-			"importance": 14,
+			"importance": 15,
 			"born": "1450~c",
 			"died": "1447",
 			"office": "Q12097"
@@ -17509,7 +17527,7 @@
 			"wd": "Q1997841",
 			"name": "Zuko",
 			"wiki": "Zuko",
-			"importance": 28,
+			"importance": 27,
 			"office": "Q12097"
 		},
 		{

@@ -28,6 +28,14 @@
 			"wd": "Q170895"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q326816",
+			"name": "GUAM Organization for Democracy and Economic Development",
+			"wiki": "GUAM_Organization_for_Democracy_and_Economic_Development",
+			"from": "1997"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q312271",

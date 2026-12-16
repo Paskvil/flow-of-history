@@ -1,0 +1,19 @@
+{
+	"wd": "Q208742",
+	"name": "Peloponnesian League",
+	"wiki": "Peloponnesian_League",
+	"importance": 44,
+	"from": "-549?",
+	"to": "-365",
+	"point": [
+		22.430937,
+		37.073678
+	],
+	"pointFrom": "location",
+	"memberOf": [
+		{
+			"wd": "Q386893",
+			"name": "Hellenic League"
+		}
+	]
+}

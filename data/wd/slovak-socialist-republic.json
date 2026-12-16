@@ -15,5 +15,13 @@
 			"type": "replacedBy",
 			"wd": "Q3496420"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q853348",
+			"name": "Czechoslovak Socialist Republic",
+			"wiki": "Czechoslovak_Socialist_Republic",
+			"from": "1969-01-01"
+		}
 	]
 }

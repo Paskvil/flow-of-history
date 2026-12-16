@@ -56,6 +56,12 @@
 			"wd": "Q63021609"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q47014250",
+			"name": "League of Cognac"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q18384454",
@@ -96,7 +102,7 @@
 			"name": "Louis IX of France",
 			"wiki": "Louis_IX_of_France",
 			"importance": 94,
-			"born": "1214-05-02",
+			"born": "1215-05-02",
 			"died": "1270-09-01",
 			"office": "Q18384454",
 			"from": "1226-11-15",

@@ -19,5 +19,14 @@
 			"type": "replaces",
 			"wd": "Q83286"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q36704",
+			"name": "Yugoslavia",
+			"wiki": "Yugoslavia",
+			"from": "1992",
+			"to": "2003"
+		}
 	]
 }

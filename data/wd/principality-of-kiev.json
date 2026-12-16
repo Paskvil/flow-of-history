@@ -10,6 +10,15 @@
 		50.45
 	],
 	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "882",
+			"to": "1240"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q26943762",
@@ -295,7 +304,7 @@
 			"wd": "Q58607",
 			"name": "Daniel of Galicia",
 			"wiki": "Daniel_of_Galicia",
-			"importance": 36,
+			"importance": 37,
 			"born": "1201",
 			"died": "1264",
 			"office": "Q26943762"

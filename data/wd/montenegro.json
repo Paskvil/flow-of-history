@@ -20,6 +20,14 @@
 			"wd": "Q37024"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2017-06-05"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1149153",

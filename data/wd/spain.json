@@ -32,6 +32,36 @@
 			"wd": "Q80702"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1982-05-30"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1986-01-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		},
+		{
+			"wd": "Q80702",
+			"name": "Spanish Empire",
+			"wiki": "Spanish_Empire"
+		},
+		{
+			"wd": "Q132456883",
+			"name": "Weimar+",
+			"wiki": "Weimar+"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3847454",
@@ -44,7 +74,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q3847454",
@@ -66,7 +96,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q3847454",

@@ -19,5 +19,12 @@
 			"type": "replaces",
 			"wd": "Q516160"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q171150",
+			"name": "Kingdom of Hungary",
+			"wiki": "Kingdom_of_Hungary"
+		}
 	]
 }

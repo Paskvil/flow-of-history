@@ -28,6 +28,61 @@
 			"wd": "Q713750"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q189946",
+			"name": "Western European Union",
+			"wiki": "Western_European_Union",
+			"from": "1954",
+			"to": "2011"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1955-05-09"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1958-01-01"
+		},
+		{
+			"wd": "Q2595976",
+			"name": "Economic, Monetary and Social Union",
+			"wiki": "Treaty_Establishing_a_Monetary,_Economic_and_Social_Union_between_the_German_Democratic_Republic_and_the_Federal_Republic_of_Germany",
+			"from": "1990-07-01",
+			"to": "1990-10-02"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1990-10-03"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		},
+		{
+			"wd": "Q838116",
+			"name": "G4 nations",
+			"wiki": "G4_nations"
+		},
+		{
+			"wd": "Q95229872",
+			"name": "Maximator",
+			"wiki": "Maximator_(intelligence_alliance)"
+		},
+		{
+			"wd": "Q132456883",
+			"name": "Weimar+",
+			"wiki": "Weimar+"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q25223",

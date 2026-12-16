@@ -13,5 +13,12 @@
 			"type": "replacedBy",
 			"wd": "Q543895"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q833665",
+			"name": "Boeotian confederation",
+			"wiki": "Boeotian_confederation"
+		}
 	]
 }

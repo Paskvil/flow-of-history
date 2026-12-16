@@ -28,6 +28,23 @@
 			"wd": "Q730163"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q239225",
+			"name": "Balkan League",
+			"wiki": "Balkan_League"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q87071077",
@@ -40,7 +57,7 @@
 			"wd": "Q77067",
 			"name": "Otto of Greece",
 			"wiki": "Otto_of_Greece",
-			"importance": 60,
+			"importance": 61,
 			"born": "1815-06-01",
 			"died": "1867-07-26",
 			"office": "Q87071077",

@@ -6,8 +6,8 @@
 	"from": "1000-12-31",
 	"to": "1301-01-22",
 	"point": [
-		19.05,
-		47.466666666
+		18.740277777,
+		47.785555555
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -18,6 +18,13 @@
 		{
 			"type": "replaces",
 			"wd": "Q2899771"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q171150",
+			"name": "Kingdom of Hungary",
+			"wiki": "Kingdom_of_Hungary"
 		}
 	]
 }

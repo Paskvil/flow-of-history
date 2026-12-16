@@ -24,6 +24,23 @@
 			"wd": "Q369692"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q217196",
+			"name": "Crown of Castile",
+			"wiki": "Crown_of_Castile"
+		},
+		{
+			"wd": "Q766543",
+			"name": "Hispanic Monarchy",
+			"wiki": "Hispanic_Monarchy_(political_entity)"
+		},
+		{
+			"wd": "Q175276",
+			"name": "Kingdom of Leon",
+			"wiki": "Kingdom_of_León"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q58008017",
@@ -131,7 +148,7 @@
 			"wiki": "García_II_of_Galicia",
 			"importance": 30,
 			"born": "1042",
-			"died": "1090-03-22",
+			"died": "1095",
 			"office": "Q58802148",
 			"from": "1065",
 			"to": "1071"
@@ -153,7 +170,7 @@
 			"wiki": "García_II_of_Galicia",
 			"importance": 30,
 			"born": "1042",
-			"died": "1090-03-22",
+			"died": "1095",
 			"office": "Q58802148",
 			"from": "1072",
 			"to": "1073"

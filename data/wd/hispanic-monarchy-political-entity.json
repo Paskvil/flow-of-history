@@ -24,6 +24,18 @@
 			"wd": "Q21088788"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q682631",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1538)"
+		},
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3847454",
@@ -36,7 +48,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q3847454",
@@ -58,7 +70,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q3847454",

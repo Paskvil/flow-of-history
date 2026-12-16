@@ -28,6 +28,13 @@
 			"wd": "Q2899771"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q6412254",
@@ -95,7 +102,7 @@
 			"wd": "Q311351",
 			"name": "Béla I of Hungary",
 			"wiki": "Béla_I_of_Hungary",
-			"importance": 46,
+			"importance": 47,
 			"born": "1016",
 			"died": "1063-09-17",
 			"office": "Q6412254",
@@ -228,7 +235,7 @@
 			"name": "Ladislaus III of Hungary",
 			"wiki": "Ladislaus_III_of_Hungary",
 			"importance": 46,
-			"born": "1199",
+			"born": "1201",
 			"died": "1205-05-14",
 			"office": "Q6412254",
 			"from": "1204",
@@ -294,7 +301,7 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
-			"born": "1289-10-13",
+			"born": "1289-10-06",
 			"died": "1306-08-12",
 			"office": "Q6412254",
 			"from": "1301",
@@ -394,7 +401,7 @@
 			"wiki": "Matthias_Corvinus",
 			"importance": 73,
 			"born": "1443-03-04",
-			"died": "1490-04-15",
+			"died": "1490-04-16",
 			"office": "Q6412254",
 			"from": "1458-02-02",
 			"to": "1490-04-15"

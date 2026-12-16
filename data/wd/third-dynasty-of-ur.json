@@ -1,0 +1,19 @@
+{
+	"wd": "Q723587",
+	"name": "Third Dynasty of Ur",
+	"wiki": "Third_Dynasty_of_Ur",
+	"importance": 49,
+	"from": "-2111",
+	"to": "-2003",
+	"point": [
+		43.5,
+		33.7
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q733897"
+		}
+	]
+}

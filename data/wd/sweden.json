@@ -10,6 +10,45 @@
 		61
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q62623",
+			"name": "Kalmar Union",
+			"wiki": "Kalmar_Union",
+			"from": "1397",
+			"to": "1523-06-16"
+		},
+		{
+			"wd": "Q62589",
+			"name": "Union between Sweden and Norway",
+			"wiki": "Union_between_Sweden_and_Norway",
+			"from": "1814-11-04",
+			"to": "1905-06-07"
+		},
+		{
+			"wd": "Q146165",
+			"name": "Nordic Council",
+			"wiki": "Nordic_Council",
+			"from": "1952-03-16"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1995-01-01"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2024-03-07"
+		},
+		{
+			"wd": "Q95229872",
+			"name": "Maximator",
+			"wiki": "Maximator_(intelligence_alliance)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1268572",
@@ -417,7 +456,7 @@
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
 			"born": "1416-02-26",
-			"died": "1448-01-05",
+			"died": "1448-01-15",
 			"office": "Q1268572",
 			"from": "1441-09-22",
 			"to": "1448-01-15"
@@ -930,7 +969,7 @@
 			"wiki": "Sverker_the_Elder",
 			"importance": 35,
 			"born": "1100",
-			"died": "1157-01-01",
+			"died": "1156",
 			"office": "Q1268572"
 		}
 	]

@@ -9,5 +9,13 @@
 		7.815833333,
 		51.673611111
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q157367",
+			"name": "Brandenburg-Prussia",
+			"wiki": "Brandenburg–Prussia",
+			"to": "1815"
+		}
+	]
 }

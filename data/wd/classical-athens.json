@@ -18,5 +18,23 @@
 			"type": "follows",
 			"wd": "Q13534153"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q193235",
+			"name": "Delian League",
+			"wiki": "Delian_League",
+			"from": "-476",
+			"to": "-403"
+		},
+		{
+			"wd": "Q386893",
+			"name": "Hellenic League"
+		},
+		{
+			"wd": "Q332337",
+			"name": "League of Corinth",
+			"wiki": "League_of_Corinth"
+		}
 	]
 }

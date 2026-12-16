@@ -1,0 +1,78 @@
+{
+	"wd": "Q693980",
+	"name": "Duchy of Swabia",
+	"wiki": "Duchy_of_Swabia",
+	"importance": 39,
+	"from": "917~c",
+	"to": "1313",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1154377"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q131545583"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2082254"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q21077045"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2112681"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2991474"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q3456410"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q435583"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q474421"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q58942549"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q660702"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q97940738"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2208978"
+		},
+		{
+			"type": "follows",
+			"wd": "Q95950649"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q175211",
+			"name": "Kingdom of Germany",
+			"wiki": "Kingdom_of_Germany"
+		}
+	]
+}

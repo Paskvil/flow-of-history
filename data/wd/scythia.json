@@ -4,9 +4,124 @@
 	"wiki": "Scythia",
 	"importance": 54,
 	"from": "-800~c",
+	"to": "-399",
 	"point": [
 		34.12056,
 		44.94278
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q27926938",
+			"name": "king of Scythia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q12872915",
+			"name": "Agaetes",
+			"importance": 1,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q11906626",
+			"name": "Arpoxais",
+			"importance": 4,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q1663351",
+			"name": "Colaxes",
+			"wiki": "Colaxes_(mythology)",
+			"importance": 5,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q58299980",
+			"name": "Dardanus (Scythian king)",
+			"wiki": "Dardanus_(mythological_king)",
+			"importance": 4,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q12096330",
+			"name": "Gnourus",
+			"importance": 6,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q12876795",
+			"name": "Hekataios",
+			"wiki": "Hecataeus_of_the_Sindi",
+			"importance": 5,
+			"died": "-301~c",
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q18340488",
+			"name": "Indus",
+			"importance": 1,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q12880246",
+			"name": "Lipoxais",
+			"importance": 3,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q610197",
+			"name": "Lyncus",
+			"wiki": "Lyncus",
+			"importance": 11,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q46991555",
+			"name": "Oktamasades",
+			"wiki": "Octamasades",
+			"importance": 3,
+			"died": "-301~c",
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q12883953",
+			"name": "Protothyes",
+			"importance": 1,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q4404430",
+			"name": "Sagylus",
+			"importance": 2,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q16328529",
+			"name": "Scyles",
+			"importance": 1,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q2293438",
+			"name": "Scythes",
+			"importance": 7,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q2361827",
+			"name": "Targitaus",
+			"wiki": "Targitaos",
+			"importance": 14,
+			"office": "Q27926938"
+		},
+		{
+			"wd": "Q3558416",
+			"name": "Tirgatao",
+			"wiki": "Tirgatao",
+			"importance": 7,
+			"office": "Q27926938"
+		}
+	]
 }

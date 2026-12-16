@@ -27,5 +27,14 @@
 			"type": "replaces",
 			"wd": "Q698099"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1955-05-06",
+			"to": "1990-10-03"
+		}
 	]
 }

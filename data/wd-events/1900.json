@@ -5565,7 +5565,7 @@
 		"wd": "Q2632944",
 		"name": "Second London Naval Treaty",
 		"wiki": "Second_London_Naval_Treaty",
-		"importance": 15,
+		"importance": 16,
 		"kind": "treaty",
 		"from": "1936",
 		"parts": [
@@ -8124,7 +8124,8 @@
 		"from": "1944-08-01",
 		"to": "1944-10-02",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"polish-underground-state"
 		],
 		"partOf": [
 			"Q362"
@@ -8966,7 +8967,7 @@
 		"wd": "Q49097",
 		"name": "1948 Palestine war",
 		"wiki": "1948_Palestine_war",
-		"importance": 67,
+		"importance": 68,
 		"kind": "war",
 		"from": "1947-11-30",
 		"to": "1949-07-20",
@@ -9725,7 +9726,7 @@
 		"wd": "Q49077",
 		"name": "Six-Day War",
 		"wiki": "Six-Day_War",
-		"importance": 109,
+		"importance": 110,
 		"kind": "war",
 		"from": "1967-06-05",
 		"to": "1967-06-10",
@@ -10270,7 +10271,7 @@
 	},
 	{
 		"wd": "Q22948406",
-		"name": "Iran–Saudi Arabia proxy conflict",
+		"name": "Iran–Saudi Arabia proxy war",
 		"wiki": "Iran–Saudi_Arabia_proxy_war",
 		"importance": 34,
 		"kind": "war",

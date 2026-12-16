@@ -10,6 +10,15 @@
 		52.366666666
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q678524",
+			"name": "Netherlands-Indonesia Union",
+			"wiki": "Netherlands-Indonesia_Union",
+			"from": "1949-12-27",
+			"to": "1956"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q2045066",

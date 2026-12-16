@@ -22,6 +22,7 @@
 		"parts": [
 			"achaemenid-empire",
 			"ancient-corinth",
+			"peloponnesian-league",
 			"sparta"
 		]
 	},
@@ -102,6 +103,18 @@
 		]
 	},
 	{
+		"wd": "Q499229",
+		"name": "Boeotian War",
+		"wiki": "Boeotian_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "-378-12",
+		"to": "-370",
+		"parts": [
+			"peloponnesian-league"
+		]
+	},
+	{
 		"wd": "Q461599",
 		"name": "Battle of Leuctra",
 		"wiki": "Battle_of_Leuctra",
@@ -110,6 +123,9 @@
 		"from": "-370-07-01",
 		"parts": [
 			"sparta"
+		],
+		"partOf": [
+			"Q499229"
 		]
 	},
 	{
@@ -231,6 +247,7 @@
 		"to": "-337",
 		"parts": [
 			"ancient-rome",
+			"latin-league",
 			"roman-republic"
 		],
 		"partOf": [
@@ -271,6 +288,7 @@
 		"kind": "battle",
 		"from": "-339",
 		"parts": [
+			"latin-league",
 			"roman-republic"
 		],
 		"partOf": [
@@ -296,7 +314,7 @@
 		"wd": "Q200716",
 		"name": "Battle of Chaeronea",
 		"wiki": "Battle_of_Chaeronea_(338_BC)",
-		"importance": 51,
+		"importance": 52,
 		"kind": "battle",
 		"from": "-337-08",
 		"parts": [
@@ -319,6 +337,7 @@
 		"to": "-322",
 		"parts": [
 			"achaemenid-empire",
+			"league-of-corinth",
 			"macedonia-ancient-kingdom"
 		]
 	},
@@ -345,6 +364,7 @@
 		"kind": "battle",
 		"from": "-334",
 		"parts": [
+			"league-of-corinth",
 			"macedonia-ancient-kingdom"
 		],
 		"partOf": [
@@ -359,7 +379,8 @@
 		"kind": "battle",
 		"from": "-333-05",
 		"parts": [
-			"achaemenid-empire"
+			"achaemenid-empire",
+			"league-of-corinth"
 		],
 		"partOf": [
 			"Q551888"
@@ -375,7 +396,8 @@
 		"to": "-331-07",
 		"parts": [
 			"achaemenid-empire",
-			"ancient-carthage"
+			"ancient-carthage",
+			"league-of-corinth"
 		],
 		"partOf": [
 			"Q551888"
@@ -390,6 +412,7 @@
 		"from": "-330-09-26",
 		"parts": [
 			"achaemenid-empire",
+			"league-of-corinth",
 			"macedonia-ancient-kingdom"
 		],
 		"partOf": [
@@ -404,10 +427,40 @@
 		"kind": "battle",
 		"from": "-329-01-15",
 		"parts": [
-			"achaemenid-empire"
+			"achaemenid-empire",
+			"league-of-corinth"
 		],
 		"partOf": [
 			"Q551888"
+		]
+	},
+	{
+		"wd": "Q4200795",
+		"name": "Indian campaign of Alexander the Great",
+		"wiki": "Indian_campaign_of_Alexander_the_Great",
+		"importance": 18,
+		"kind": "war",
+		"from": "-326",
+		"to": "-324",
+		"parts": [
+			"league-of-corinth"
+		],
+		"partOf": [
+			"Q551888"
+		]
+	},
+	{
+		"wd": "Q213074",
+		"name": "Battle of the Hydaspes",
+		"wiki": "Battle_of_the_Hydaspes",
+		"importance": 50,
+		"kind": "battle",
+		"from": "-325-05",
+		"parts": [
+			"league-of-corinth"
+		],
+		"partOf": [
+			"Q4200795"
 		]
 	},
 	{
@@ -434,7 +487,11 @@
 		"from": "-325-11",
 		"to": "-324-02",
 		"parts": [
+			"league-of-corinth",
 			"macedonia-ancient-kingdom"
+		],
+		"partOf": [
+			"Q4200795"
 		]
 	},
 	{
@@ -446,6 +503,7 @@
 		"from": "-322",
 		"to": "-321",
 		"parts": [
+			"aetolian-league",
 			"classical-athens",
 			"macedonia-ancient-kingdom"
 		]
@@ -473,6 +531,7 @@
 		"kind": "battle",
 		"from": "-321-08",
 		"parts": [
+			"aetolian-league",
 			"classical-athens",
 			"macedonia-ancient-kingdom"
 		],

@@ -44,6 +44,20 @@
 			"wd": "Q8272919"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich",
+			"from": "1933",
+			"to": "1945"
+		},
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1312424",

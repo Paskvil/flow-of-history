@@ -19,5 +19,12 @@
 			"type": "replaces",
 			"wd": "Q25432445"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q177859",
+			"name": "Triple Entente",
+			"wiki": "Triple_Entente"
+		}
 	]
 }

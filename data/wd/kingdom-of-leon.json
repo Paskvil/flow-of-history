@@ -32,6 +32,13 @@
 			"wd": "Q231392"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q217196",
+			"name": "Crown of Castile",
+			"wiki": "Crown_of_Castile"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q55502624",
@@ -101,7 +108,7 @@
 			"wiki": "Alfonso_IV_of_León",
 			"importance": 34,
 			"born": "899",
-			"died": "931",
+			"died": "933-08",
 			"office": "Q55502624",
 			"from": "926",
 			"to": "931"
@@ -123,7 +130,7 @@
 			"wiki": "Ordoño_III_of_León",
 			"importance": 32,
 			"born": "925",
-			"died": "956-11",
+			"died": "956-09",
 			"office": "Q55502624",
 			"from": "951",
 			"to": "956"

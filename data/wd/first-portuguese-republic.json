@@ -19,5 +19,12 @@
 			"type": "replaces",
 			"wd": "Q45670"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		}
 	]
 }

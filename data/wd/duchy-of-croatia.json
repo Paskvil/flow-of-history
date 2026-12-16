@@ -1,0 +1,42 @@
+{
+	"wd": "Q2576305",
+	"name": "Duchy of Croatia",
+	"wiki": "Duchy_of_Croatia",
+	"importance": 28,
+	"from": "700~c",
+	"to": "925",
+	"point": [
+		15.466667,
+		45.25
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q858841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1190905"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q87243527",
+			"name": "duke of Croatia",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q319638",
+			"name": "Tomislav of Croatia",
+			"wiki": "Tomislav,_King_of_Croatia",
+			"importance": 41,
+			"died": "928",
+			"office": "Q87243527",
+			"from": "910?",
+			"to": "925?"
+		}
+	]
+}

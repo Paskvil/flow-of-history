@@ -569,7 +569,7 @@
 		"wd": "Q2628926",
 		"name": "Tyre raid",
 		"wiki": "Tyre_raid",
-		"importance": 9,
+		"importance": 10,
 		"kind": "war",
 		"from": "2006-08-05",
 		"parts": [
@@ -1577,7 +1577,7 @@
 		"wd": "Q110999040",
 		"name": "full-scale Russo-Ukrainian war",
 		"wiki": "Russo-Ukrainian_war_(2022–present)",
-		"importance": 176,
+		"importance": 177,
 		"kind": "war",
 		"from": "2022-02-24",
 		"parts": [
@@ -1614,7 +1614,7 @@
 		"wd": "Q113295397",
 		"name": "Black Sea Grain Initiative",
 		"wiki": "Black_Sea_Grain_Initiative",
-		"importance": 26,
+		"importance": 27,
 		"kind": "treaty",
 		"from": "2022-07-22",
 		"parts": [
@@ -1626,7 +1626,7 @@
 		"wd": "Q113865480",
 		"name": "2022 Kharkiv counteroffensive",
 		"wiki": "2022_Kharkiv_counteroffensive",
-		"importance": 24,
+		"importance": 25,
 		"kind": "war",
 		"from": "2022-09-06",
 		"to": "2022-10-02",

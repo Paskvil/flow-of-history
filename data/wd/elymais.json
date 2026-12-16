@@ -15,5 +15,12 @@
 			"type": "replacedBy",
 			"wd": "Q83891"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q1986139",
+			"name": "Parthian Empire",
+			"wiki": "Parthian_Empire"
+		}
 	]
 }

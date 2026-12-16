@@ -9,5 +9,12 @@
 		11.901388888,
 		50.968055555
 	],
-	"pointFrom": "capital"
+	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	]
 }

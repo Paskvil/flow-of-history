@@ -9,5 +9,14 @@
 		32,
 		51.5
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "1024",
+			"to": "1240"
+		}
+	]
 }

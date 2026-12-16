@@ -24,6 +24,26 @@
 			"wd": "Q83286"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2004-03-29"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "2004-05-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "2007-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q495877",

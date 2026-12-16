@@ -112,6 +112,13 @@
 			"wd": "Q175211"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q702316",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1684)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q181765",
@@ -345,7 +352,7 @@
 			"name": "Louis IV of Bavaria",
 			"wiki": "Louis_IV,_Holy_Roman_Emperor",
 			"importance": 58,
-			"born": "1282-04-08",
+			"born": "1286",
 			"died": "1347-10-19",
 			"office": "Q181765",
 			"from": "1328",

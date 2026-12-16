@@ -2,7 +2,7 @@ import "paskvil-design/fonts.css";
 import "paskvil-design/tokens.css";
 import "./style.css";
 
-import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type AxisItem, type HistEvent, type Polity, type Ruler } from "./data";
+import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type AxisItem, type HistEvent, type Membership, type Polity, type Ruler } from "./data";
 import { layout, topRegion } from "./layout";
 import { lineage } from "./lineage";
 import { buildIndex, search, type Entry } from "./search";
@@ -269,6 +269,21 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	);
 	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
 	if (succ.length) parts.push(el("p", { className: "rel" }, "succeeded by: ", ...join(succ.map(polityLink))));
+	if (p.memberOf?.length) {
+		const list = el("ul", { className: "members" });
+		for (const m of p.memberOf) {
+			const org = m.id ? byId.get(m.id) : undefined;
+			const name = org ? polityLink(org) : m.wiki ? el("a", { href: wikiUrl(m.wiki), target: "_blank", rel: "noopener", textContent: `${m.name}\u00a0↗` }) : (m.name ?? m.wd);
+			list.append(el("li", {}, name, el("small", { textContent: membershipDates(m) })));
+		}
+		parts.push(el("h4", { textContent: "member of" }), capped(list));
+	}
+	const members = polities.filter((q) => q.memberOf?.some((m) => m.wd === p.wd)).sort((a, b) => a.f - b.f);
+	if (members.length) {
+		const list = el("ul", { className: "members" });
+		for (const q of members) list.append(el("li", {}, polityLink(q), el("small", { textContent: membershipDates(q.memberOf!.find((m) => m.wd === p.wd)!) })));
+		parts.push(el("h4", { textContent: `members (${members.length})` }), capped(list));
+	}
 	if (p.rulers?.length) {
 		const list = el("ol", { className: "rulers" });
 		for (const r of p.rulers) {
@@ -285,6 +300,15 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	if (wars.length) parts.push(el("h4", { textContent: `wars (${wars.length})` }), eventList(wars));
 	if (rest.length) parts.push(el("h4", { textContent: `battles, sieges, treaties (${rest.length})` }), eventList(rest));
 	openPanel(parts);
+}
+
+/** "1806 – 1813", "from 1815", "" (Wikidata often has no dates on a membership) */
+function membershipDates(m: Membership) {
+	const y = (s: string) => formatDate(s.replace(/^(-?\d+)-\d\d(-\d\d)?/, "$1")); // years are enough here ("-50" stays 51 BC)
+	if (m.from && m.to) return `${y(m.from)} – ${y(m.to)}`;
+	if (m.from) return `from ${y(m.from)}`;
+	if (m.to) return `until ${y(m.to)}`;
+	return "";
 }
 
 function eventList(evs: HistEvent[]) {

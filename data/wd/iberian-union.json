@@ -1,0 +1,32 @@
+{
+	"wd": "Q377350",
+	"name": "Iberian Union",
+	"wiki": "Iberian_Union",
+	"importance": 32,
+	"from": "1580-09-22",
+	"to": "1640-12-01",
+	"point": [
+		-3.5,
+		40.2
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1501724"
+		},
+		{
+			"type": "follows",
+			"wd": "Q3298746"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q766543",
+			"name": "Hispanic Monarchy",
+			"wiki": "Hispanic_Monarchy_(political_entity)",
+			"from": "1580",
+			"to": "1640"
+		}
+	]
+}

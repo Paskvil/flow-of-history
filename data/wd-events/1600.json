@@ -586,6 +586,7 @@
 		"to": "1924",
 		"parts": [
 			"british-empire",
+			"danish-overseas-colonies",
 			"dutch-colonial-empire",
 			"kingdom-of-england",
 			"kingdom-of-france",
@@ -1268,6 +1269,21 @@
 		]
 	},
 	{
+		"wd": "Q704333",
+		"name": "Battle of Macau",
+		"wiki": "Battle_of_Macau",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1622-06-22",
+		"to": "1622-06-24",
+		"parts": [
+			"iberian-union"
+		],
+		"partOf": [
+			"Q164432"
+		]
+	},
+	{
 		"wd": "Q15094110",
 		"name": "Abaza rebellion",
 		"wiki": "Abaza_rebellion",
@@ -1834,7 +1850,8 @@
 		"kind": "battle",
 		"from": "1631-09-12",
 		"parts": [
-			"dutch-republic"
+			"dutch-republic",
+			"iberian-union"
 		]
 	},
 	{
@@ -6005,6 +6022,22 @@
 		]
 	},
 	{
+		"wd": "Q113006045",
+		"name": "Siege of Belgrade",
+		"wiki": "Siege_of_Belgrade_(1693)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1693-07-31",
+		"to": "1693-09-17",
+		"parts": [
+			"habsburg-monarchy",
+			"ottoman-empire"
+		],
+		"partOf": [
+			"Q74623"
+		]
+	},
+	{
 		"wd": "Q2701128",
 		"name": "Battle of Torroella",
 		"wiki": "Battle_of_Torroella",
@@ -6173,6 +6206,7 @@
 		"from": "1696-03-13",
 		"to": "1698-12-13",
 		"parts": [
+			"omani-empire",
 			"portuguese-empire"
 		]
 	},

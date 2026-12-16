@@ -6,8 +6,8 @@
 	"from": "476",
 	"to": "718",
 	"point": [
-		1.443333333,
-		43.604444444
+		2.176944444,
+		41.3825
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -81,7 +81,7 @@
 			"wiki": "Theodoric_I",
 			"importance": 57,
 			"born": "393",
-			"died": "451-07-16",
+			"died": "451-06-21",
 			"office": "Q22953238",
 			"from": "419",
 			"to": "451"
@@ -177,7 +177,7 @@
 			"wd": "Q313197",
 			"name": "Athanagild",
 			"wiki": "Athanagild",
-			"importance": 36,
+			"importance": 37,
 			"died": "567-06-05",
 			"office": "Q22953238",
 			"from": "555",

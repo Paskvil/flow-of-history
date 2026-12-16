@@ -60,6 +60,15 @@
 			"wd": "Q662410"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q83311",
+			"name": "Persian Empire",
+			"wiki": "Persian_Empire",
+			"from": "-529",
+			"to": "-329"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q938153",

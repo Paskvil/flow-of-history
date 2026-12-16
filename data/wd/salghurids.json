@@ -1,0 +1,19 @@
+{
+	"wd": "Q1889679",
+	"name": "Salghurids",
+	"wiki": "Salghurids",
+	"importance": 18,
+	"from": "1148",
+	"to": "1282",
+	"point": [
+		52,
+		30
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q12229205"
+		}
+	]
+}

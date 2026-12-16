@@ -19,5 +19,12 @@
 			"type": "replacedBy",
 			"wd": "Q27306"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q38872",
+			"name": "Prussia",
+			"wiki": "Prussia"
+		}
 	]
 }

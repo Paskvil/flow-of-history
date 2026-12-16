@@ -3,6 +3,8 @@
 	"name": "Larsa",
 	"wiki": "Larsa",
 	"importance": 47,
+	"from": "-4000~m",
+	"to": "-100~c",
 	"point": [
 		45.853611111,
 		31.285833333

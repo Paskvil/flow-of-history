@@ -44,6 +44,20 @@
 			"wd": "Q2069303"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon",
+			"from": "1162",
+			"to": "1714-09-18"
+		},
+		{
+			"wd": "Q766543",
+			"name": "Hispanic Monarchy",
+			"wiki": "Hispanic_Monarchy_(political_entity)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q2747456",
@@ -477,7 +491,7 @@
 			"wd": "Q577552",
 			"name": "Antilochus",
 			"wiki": "Antilochus",
-			"importance": 32,
+			"importance": 33,
 			"office": "Q2747456"
 		},
 		{
@@ -641,7 +655,7 @@
 			"wiki": "Edwin_of_Tegeingl",
 			"importance": 1,
 			"born": "1017",
-			"died": "1073",
+			"died": "1104",
 			"office": "Q2747456"
 		},
 		{
@@ -1072,7 +1086,7 @@
 			"wd": "Q1997841",
 			"name": "Zuko",
 			"wiki": "Zuko",
-			"importance": 28,
+			"importance": 27,
 			"office": "Q2747456"
 		}
 	]

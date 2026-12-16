@@ -1,0 +1,71 @@
+{
+	"wd": "Q473353",
+	"name": "Ammon",
+	"wiki": "Ammon",
+	"importance": 20,
+	"from": "-1029",
+	"to": "-109",
+	"point": [
+		36.5,
+		31.2
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q163329"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q137563636",
+			"name": "King of Ammon",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q104586577",
+			"name": "Baalis",
+			"wiki": "Baalis",
+			"importance": 7,
+			"office": "Q137563636"
+		},
+		{
+			"wd": "Q4837185",
+			"name": "Baasha ben Ruhubi",
+			"wiki": "Baasha_of_Ammon",
+			"importance": 2,
+			"office": "Q137563636"
+		},
+		{
+			"wd": "Q3334052",
+			"name": "Hanun",
+			"wiki": "Hanun",
+			"importance": 6,
+			"died": "-979",
+			"office": "Q137563636"
+		},
+		{
+			"wd": "Q6959218",
+			"name": "Nahash",
+			"wiki": "Nahash_of_Ammon",
+			"importance": 4,
+			"office": "Q137563636"
+		},
+		{
+			"wd": "Q7123889",
+			"name": "Pado'el",
+			"wiki": "Peduel_of_Ammon",
+			"importance": 1,
+			"office": "Q137563636"
+		},
+		{
+			"wd": "Q7488651",
+			"name": "Shanip",
+			"wiki": "Shanip",
+			"importance": 2,
+			"office": "Q137563636"
+		}
+	]
+}

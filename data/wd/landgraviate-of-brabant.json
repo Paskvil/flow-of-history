@@ -1,0 +1,19 @@
+{
+	"wd": "Q751868",
+	"name": "Landgraviate of Brabant",
+	"wiki": "Landgraviate_of_Brabant",
+	"importance": 12,
+	"from": "1085",
+	"to": "1183",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q159856"
+		}
+	]
+}

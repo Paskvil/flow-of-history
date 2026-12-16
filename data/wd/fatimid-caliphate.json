@@ -1,0 +1,246 @@
+{
+	"wd": "Q160307",
+	"name": "Fatimid Caliphate",
+	"wiki": "Fatimid_Caliphate",
+	"importance": 82,
+	"from": "909",
+	"to": "1171",
+	"point": [
+		31.235833333,
+		30.044444444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q12536"
+		},
+		{
+			"type": "follows",
+			"wd": "Q207600"
+		},
+		{
+			"type": "follows",
+			"wd": "Q828665"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1250763"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q189545"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q205718"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q232806"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q235030"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q272033"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q55502"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q588672"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q63135869"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12536"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q207600"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q431575"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q828665"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q940123"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q14979753",
+			"name": "Fatimid Caliph",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q307629",
+			"name": "Abdullah al-Mahdi Billah",
+			"wiki": "Abd_Allah_al-Mahdi_Billah",
+			"importance": 36,
+			"born": "873",
+			"died": "934",
+			"office": "Q14979753",
+			"from": "909-12-13",
+			"to": "934-04-08"
+		},
+		{
+			"wd": "Q293549",
+			"name": "Al-Qa'im Bi-Amrillah",
+			"wiki": "Al-Qa'im_(Fatimid_caliph)",
+			"importance": 31,
+			"born": "891",
+			"died": "946-05-23",
+			"office": "Q14979753",
+			"from": "934-03-09",
+			"to": "946-05-22"
+		},
+		{
+			"wd": "Q982704",
+			"name": "Al-Mansur Billah",
+			"wiki": "Al-Mansur_Billah",
+			"importance": 28,
+			"born": "913-02",
+			"died": "953",
+			"office": "Q14979753",
+			"from": "946",
+			"to": "953"
+		},
+		{
+			"wd": "Q335443",
+			"name": "Al-Mu'izz li-Din Allah",
+			"wiki": "Al-Mu'izz_li-Din_Allah",
+			"importance": 34,
+			"born": "931-10-01",
+			"died": "975-12-24",
+			"office": "Q14979753",
+			"from": "953-03-24",
+			"to": "975-12-26"
+		},
+		{
+			"wd": "Q286542",
+			"name": "Al-Aziz Billah",
+			"wiki": "Al-Aziz_Billah",
+			"importance": 29,
+			"born": "955-05-10",
+			"died": "996-10-15",
+			"office": "Q14979753",
+			"from": "975-12-23",
+			"to": "996-10-18"
+		},
+		{
+			"wd": "Q342137",
+			"name": "Al-Hakim bi-Amr Allah",
+			"wiki": "Al-Hakim_bi-Amr_Allah",
+			"importance": 46,
+			"born": "985",
+			"died": "1021",
+			"office": "Q14979753",
+			"from": "996-10-24",
+			"to": "1021-02-25"
+		},
+		{
+			"wd": "Q1740272",
+			"name": "Ali az-Zahir",
+			"wiki": "Al-Zahir_li-I'zaz_Din_Allah",
+			"importance": 28,
+			"born": "1005-06-20",
+			"died": "1036-06-13",
+			"office": "Q14979753",
+			"from": "1021",
+			"to": "1036-06-19"
+		},
+		{
+			"wd": "Q284619",
+			"name": "Al-Mustansir",
+			"wiki": "Al-Mustansir_Billah",
+			"importance": 32,
+			"born": "1029-07-11",
+			"died": "1094-01-16",
+			"office": "Q14979753",
+			"from": "1036-06-19",
+			"to": "1095-01-12"
+		},
+		{
+			"wd": "Q285668",
+			"name": "Al-Musta'li",
+			"wiki": "Al-Musta'li",
+			"importance": 32,
+			"born": "1075",
+			"died": "1101",
+			"office": "Q14979753",
+			"from": "1094",
+			"to": "1101"
+		},
+		{
+			"wd": "Q285678",
+			"name": "Al-Amir bi-Ahkam Allah",
+			"wiki": "Al-Amir_bi-Ahkam_Allah",
+			"importance": 26,
+			"born": "1096-12-31",
+			"died": "1130",
+			"office": "Q14979753",
+			"from": "1101",
+			"to": "1130"
+		},
+		{
+			"wd": "Q285731",
+			"name": "Al-Hafiz",
+			"wiki": "Al-Hafiz",
+			"importance": 29,
+			"born": "1074-09",
+			"died": "1149-10-17",
+			"office": "Q14979753",
+			"from": "1132-01-30",
+			"to": "1149-10-17"
+		},
+		{
+			"wd": "Q285953",
+			"name": "Al-Zafir",
+			"wiki": "Al-Zafir",
+			"importance": 25,
+			"born": "1133-03-02",
+			"died": "1154-04-22",
+			"office": "Q14979753",
+			"from": "1149",
+			"to": "1154"
+		},
+		{
+			"wd": "Q285947",
+			"name": "Al-Faiz",
+			"wiki": "Al-Fa'iz_bi-Nasr_Allah",
+			"importance": 26,
+			"born": "1149",
+			"died": "1160-07-30",
+			"office": "Q14979753",
+			"from": "1154",
+			"to": "1160"
+		},
+		{
+			"wd": "Q286460",
+			"name": "Al-Adid",
+			"wiki": "Al-Adid",
+			"importance": 31,
+			"born": "1149",
+			"died": "1171",
+			"office": "Q14979753",
+			"from": "1160-07-30",
+			"to": "1171-09-20"
+		}
+	]
+}

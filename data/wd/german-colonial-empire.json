@@ -9,5 +9,19 @@
 		13.383333333,
 		52.516666666
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich",
+			"from": "1884",
+			"to": "1919"
+		},
+		{
+			"wd": "Q43287",
+			"name": "German Empire",
+			"wiki": "German_Empire"
+		}
+	]
 }

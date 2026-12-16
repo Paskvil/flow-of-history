@@ -6,8 +6,15 @@
 	"from": "1826",
 	"to": "1918",
 	"point": [
-		10.957869444,
-		50.258469444
+		10.701388888,
+		50.949444444
 	],
-	"pointFrom": "capital"
+	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation"
+		}
+	]
 }

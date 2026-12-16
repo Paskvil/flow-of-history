@@ -1,0 +1,30 @@
+{
+	"wd": "Q11024667",
+	"name": "Duchy of Mecklenburg-Schwerin",
+	"wiki": "Duchy_of_Mecklenburg-Schwerin",
+	"importance": 23,
+	"from": "1701-03-08",
+	"to": "1815",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "admin",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q109252949"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q158445"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	]
+}

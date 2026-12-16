@@ -1,0 +1,19 @@
+{
+	"wd": "Q538677",
+	"name": "Angevin Empire",
+	"wiki": "Angevin_Empire",
+	"importance": 43,
+	"from": "1154",
+	"to": "1242",
+	"point": [
+		-1,
+		53
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q70972"
+		}
+	]
+}

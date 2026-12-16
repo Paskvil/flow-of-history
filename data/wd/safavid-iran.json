@@ -48,6 +48,15 @@
 			"wd": "Q6845343"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q83311",
+			"name": "Persian Empire",
+			"wiki": "Persian_Empire",
+			"from": "1501",
+			"to": "1736-03-08"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q20110796",

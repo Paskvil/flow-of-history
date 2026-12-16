@@ -56,6 +56,13 @@
 			"wd": "Q215530"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q177859",
+			"name": "Triple Entente",
+			"wiki": "Triple_Entente"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q111722535",

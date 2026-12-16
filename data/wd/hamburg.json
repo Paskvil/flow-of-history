@@ -25,5 +25,17 @@
 			"type": "replaces",
 			"wd": "Q62572079"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q1500919",
+			"name": "Common Library Network",
+			"wiki": "Common_Library_Network_(Germany)"
+		},
+		{
+			"wd": "Q42908",
+			"name": "Hanseatic League",
+			"wiki": "Hanseatic_League"
+		}
 	]
 }

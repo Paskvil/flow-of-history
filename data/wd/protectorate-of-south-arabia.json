@@ -1,0 +1,23 @@
+{
+	"wd": "Q1517772",
+	"name": "Protectorate of South Arabia",
+	"wiki": "Protectorate_of_South_Arabia",
+	"importance": 29,
+	"from": "1963-01-18",
+	"to": "1967-11-30",
+	"point": [
+		48,
+		15.5
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q199841"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1865132"
+		}
+	]
+}

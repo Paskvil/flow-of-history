@@ -8,5 +8,17 @@
 		22.711145,
 		37.984104
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q244796",
+			"name": "Achaean League",
+			"wiki": "Achaean_League"
+		},
+		{
+			"wd": "Q208742",
+			"name": "Peloponnesian League",
+			"wiki": "Peloponnesian_League"
+		}
+	]
 }

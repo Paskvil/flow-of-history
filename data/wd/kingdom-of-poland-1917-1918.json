@@ -23,5 +23,12 @@
 			"type": "replacedBy",
 			"wd": "Q207272"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q43287",
+			"name": "German Empire",
+			"wiki": "German_Empire"
+		}
 	]
 }

@@ -9,5 +9,12 @@
 		42.741111111,
 		13.007777777
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	]
 }

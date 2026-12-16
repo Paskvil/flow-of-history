@@ -24,6 +24,32 @@
 			"wd": "Q45670"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1986-01-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q322459",
@@ -92,7 +118,7 @@
 			"name": "António José de Almeida",
 			"wiki": "António_José_de_Almeida",
 			"importance": 26,
-			"born": "1866-07-27",
+			"born": "1866-07-17",
 			"died": "1929-10-31",
 			"office": "Q322459",
 			"from": "1919-10-05",

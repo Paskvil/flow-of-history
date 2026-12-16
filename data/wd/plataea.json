@@ -7,5 +7,11 @@
 		23.27388,
 		38.22136
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q386893",
+			"name": "Hellenic League"
+		}
+	]
 }

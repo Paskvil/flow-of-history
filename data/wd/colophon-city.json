@@ -9,5 +9,12 @@
 		27.14222222,
 		38.11555556
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q193235",
+			"name": "Delian League",
+			"wiki": "Delian_League"
+		}
+	]
 }

@@ -9,5 +9,12 @@
 		6.083788,
 		50.776207
 	],
-	"pointFrom": "capital"
+	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q175211",
+			"name": "Kingdom of Germany",
+			"wiki": "Kingdom_of_Germany"
+		}
+	]
 }

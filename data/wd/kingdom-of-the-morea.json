@@ -1,0 +1,23 @@
+{
+	"wd": "Q16958904",
+	"name": "Kingdom of the Morea",
+	"wiki": "Kingdom_of_the_Morea",
+	"importance": 12,
+	"from": "1685",
+	"to": "1715-09",
+	"point": [
+		22.3,
+		37.4
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3568317"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3568317"
+		}
+	]
+}

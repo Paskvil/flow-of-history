@@ -7,6 +7,7 @@
 		"kind": "battle",
 		"from": "1300-06-22",
 		"parts": [
+			"angevin-empire",
 			"crown-of-aragon"
 		],
 		"partOf": [
@@ -1650,7 +1651,7 @@
 		"wd": "Q5722976",
 		"name": "Battle of Shiraz",
 		"wiki": "Battle_of_Shiraz_(1393)",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1393-04-06",
 		"parts": [

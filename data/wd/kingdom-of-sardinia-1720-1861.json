@@ -1,0 +1,135 @@
+{
+	"wd": "Q2577303",
+	"name": "Kingdom of Sardinia",
+	"wiki": "Kingdom_of_Sardinia_(1720–1861)",
+	"importance": 20,
+	"from": "1720-08-24",
+	"to": "1861-03-17",
+	"point": [
+		9,
+		40
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q172579"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3932080"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3937987"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q426025"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q165154",
+			"name": "Kingdom of Sardinia",
+			"wiki": "Kingdom_of_Sardinia"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q111730452",
+			"name": "King of Sardinia and Duke of Savoy",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q209579",
+			"name": "Victor Amadeus II of Savoy",
+			"wiki": "Victor_Amadeus_II",
+			"importance": 51,
+			"born": "1666-05-14",
+			"died": "1732-10-31",
+			"office": "Q111730452",
+			"from": "1720-02-20",
+			"to": "1730-09-03"
+		},
+		{
+			"wd": "Q312670",
+			"name": "Carlo Emanuele III of Sardinia",
+			"wiki": "Charles_Emmanuel_III",
+			"importance": 50,
+			"born": "1701-04-27",
+			"died": "1773-02-20",
+			"office": "Q111730452",
+			"from": "1730-09-03",
+			"to": "1773-02-20"
+		},
+		{
+			"wd": "Q312681",
+			"name": "Vittorio Amadeo III of Sardinia",
+			"wiki": "Victor_Amadeus_III",
+			"importance": 46,
+			"born": "1726-06-26",
+			"died": "1796-10-16",
+			"office": "Q111730452",
+			"from": "1773-02-20",
+			"to": "1796-10-16"
+		},
+		{
+			"wd": "Q175544",
+			"name": "Carlo Emanuele IV of Sardinia",
+			"wiki": "Charles_Emmanuel_IV",
+			"importance": 43,
+			"born": "1751-05-24",
+			"died": "1819-10-06",
+			"office": "Q111730452",
+			"from": "1796-10-16",
+			"to": "1802-06-04"
+		},
+		{
+			"wd": "Q175250",
+			"name": "Vittorio Emanuele I of Sardinia",
+			"wiki": "Victor_Emmanuel_I",
+			"importance": 42,
+			"born": "1759-07-24",
+			"died": "1824-01-10",
+			"office": "Q111730452",
+			"from": "1802-06-04",
+			"to": "1821-03-12"
+		},
+		{
+			"wd": "Q312683",
+			"name": "Carlo Felice I of Sardinia",
+			"wiki": "Charles_Felix_of_Sardinia",
+			"importance": 44,
+			"born": "1765-04-06",
+			"died": "1831-04-27",
+			"office": "Q111730452",
+			"from": "1821-03-12",
+			"to": "1831-04-27"
+		},
+		{
+			"wd": "Q181261",
+			"name": "Carlo Alberto I of Sardinia",
+			"wiki": "Charles_Albert_of_Sardinia",
+			"importance": 49,
+			"born": "1798-10-02",
+			"died": "1849-07-28",
+			"office": "Q111730452",
+			"from": "1831-04-27",
+			"to": "1849-03-23"
+		},
+		{
+			"wd": "Q168691",
+			"name": "Victor Emmanuel II of Italy",
+			"wiki": "Victor_Emmanuel_II",
+			"importance": 81,
+			"born": "1820-03-14",
+			"died": "1878-01-09",
+			"office": "Q111730452",
+			"from": "1839-03-23",
+			"to": "1861-03-17"
+		}
+	]
+}

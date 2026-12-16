@@ -10,6 +10,35 @@
 		56
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1973-01-01"
+		},
+		{
+			"wd": "Q62623",
+			"name": "Kalmar Union",
+			"wiki": "Kalmar_Union"
+		},
+		{
+			"wd": "Q95229872",
+			"name": "Maximator",
+			"wiki": "Maximator_(intelligence_alliance)"
+		},
+		{
+			"wd": "Q146165",
+			"name": "Nordic Council",
+			"wiki": "Nordic_Council"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q18341329",
@@ -149,7 +178,7 @@
 			"wiki": "Harald_Bluetooth",
 			"importance": 57,
 			"born": "911",
-			"died": "986-11-06",
+			"died": "985-11-06",
 			"office": "Q18341329",
 			"from": "962",
 			"to": "985"
@@ -181,7 +210,7 @@
 			"name": "Harald II of Denmark",
 			"wiki": "Harald_II_of_Denmark",
 			"importance": 43,
-			"born": "994",
+			"born": "989",
 			"died": "1018",
 			"office": "Q18341329",
 			"from": "1014",
@@ -246,7 +275,7 @@
 			"wd": "Q212284",
 			"name": "Canute IV of Denmark",
 			"wiki": "Canute_IV_of_Denmark",
-			"importance": 45,
+			"importance": 46,
 			"born": "1043",
 			"died": "1086-07-16",
 			"office": "Q18341329",
@@ -512,7 +541,7 @@
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
 			"born": "1416-02-26",
-			"died": "1448-01-05",
+			"died": "1448-01-15",
 			"office": "Q18341329",
 			"from": "1440-04-18",
 			"to": "1448-01-14"

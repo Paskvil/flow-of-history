@@ -8,8 +8,10 @@
 		"from": "-199",
 		"to": "-196",
 		"parts": [
+			"aetolian-league",
 			"ancient-rome",
 			"classical-athens",
+			"kingdom-of-dardania",
 			"macedonia-ancient-kingdom",
 			"rhodes"
 		],
@@ -25,6 +27,8 @@
 		"kind": "war",
 		"from": "-194",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"ancient-rome",
 			"macedonia-ancient-kingdom",
 			"pergamon",
@@ -40,6 +44,7 @@
 		"kind": "battle",
 		"from": "-194",
 		"parts": [
+			"achaean-league",
 			"kingdom-of-pergamon",
 			"macedonia-ancient-kingdom",
 			"roman-republic",
@@ -58,6 +63,8 @@
 		"from": "-191",
 		"to": "-187",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"ancient-rome",
 			"macedonia-ancient-kingdom",
 			"pergamon",
@@ -77,6 +84,8 @@
 		"from": "-190",
 		"to": "-188",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"ancient-rome",
 			"macedonia-ancient-kingdom"
 		]
@@ -190,7 +199,9 @@
 		"from": "-170",
 		"to": "-167",
 		"parts": [
+			"achaean-league",
 			"ancient-rome",
+			"epirus-ancient-state",
 			"macedonia-ancient-kingdom",
 			"odrysian-kingdom"
 		],
@@ -485,6 +496,7 @@
 		"kind": "war",
 		"from": "-145",
 		"parts": [
+			"achaean-league",
 			"ancient-rome"
 		]
 	},
@@ -496,6 +508,7 @@
 		"kind": "battle",
 		"from": "-145",
 		"parts": [
+			"achaean-league",
 			"roman-republic"
 		],
 		"partOf": [

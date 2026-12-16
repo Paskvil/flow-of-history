@@ -1,0 +1,79 @@
+{
+	"wd": "Q11266977",
+	"name": "Epirus",
+	"wiki": "Epirus_(ancient_state)",
+	"importance": 31,
+	"from": "-500~c",
+	"to": "-145",
+	"point": [
+		20.704,
+		39.737
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q207497"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q24200123",
+			"name": "king of Epirus",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q172353",
+			"name": "Pyrrhus",
+			"wiki": "Pyrrhus_of_Epirus",
+			"importance": 83,
+			"born": "-317",
+			"died": "-271",
+			"office": "Q24200123",
+			"from": "-306",
+			"to": "-301"
+		},
+		{
+			"wd": "Q172353",
+			"name": "Pyrrhus",
+			"wiki": "Pyrrhus_of_Epirus",
+			"importance": 83,
+			"born": "-317",
+			"died": "-271",
+			"office": "Q24200123",
+			"from": "-297",
+			"to": "-271"
+		},
+		{
+			"wd": "Q2993209",
+			"name": "Deidamia II of Epirus",
+			"wiki": "Deidamia_II_of_Epirus",
+			"importance": 19,
+			"born": "-300~c",
+			"died": "-300~c",
+			"office": "Q24200123",
+			"from": "-233",
+			"to": "-231"
+		},
+		{
+			"wd": "Q195601",
+			"name": "Admetus of Epirus",
+			"wiki": "Admetus_of_Epirus",
+			"importance": 15,
+			"born": "-450~c",
+			"died": "-500~c",
+			"office": "Q24200123"
+		},
+		{
+			"wd": "Q335658",
+			"name": "Alexandros I of Epirus",
+			"wiki": "Alexander_I_of_Epirus",
+			"importance": 30,
+			"born": "-361",
+			"died": "-330",
+			"office": "Q24200123"
+		}
+	]
+}

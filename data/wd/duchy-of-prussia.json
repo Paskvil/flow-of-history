@@ -27,5 +27,19 @@
 			"type": "replacedBy",
 			"wd": "Q27306"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q157367",
+			"name": "Brandenburg-Prussia",
+			"wiki": "Brandenburg–Prussia",
+			"from": "1614",
+			"to": "1806"
+		},
+		{
+			"wd": "Q38872",
+			"name": "Prussia",
+			"wiki": "Prussia"
+		}
 	]
 }

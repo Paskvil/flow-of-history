@@ -19,5 +19,12 @@
 			"type": "replaces",
 			"wd": "Q98853318"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q18234383",
+			"name": "Safavid Iran",
+			"wiki": "Safavid_Iran"
+		}
 	]
 }

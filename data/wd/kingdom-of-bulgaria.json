@@ -27,5 +27,22 @@
 			"type": "replaces",
 			"wd": "Q815731"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		},
+		{
+			"wd": "Q239225",
+			"name": "Balkan League",
+			"wiki": "Balkan_League"
+		},
+		{
+			"wd": "Q152283",
+			"name": "Central Powers",
+			"wiki": "Central_Powers"
+		}
 	]
 }

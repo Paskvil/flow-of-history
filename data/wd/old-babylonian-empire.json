@@ -6,8 +6,8 @@
 	"from": "-1829",
 	"to": "-1749",
 	"point": [
-		44.421111111,
-		32.5425
+		44.42415,
+		32.522907
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -18,6 +18,13 @@
 		{
 			"type": "follows",
 			"wd": "Q723587"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q47690",
+			"name": "Babylonia",
+			"wiki": "Babylonia"
 		}
 	]
 }

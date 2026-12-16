@@ -9,5 +9,12 @@
 		21.374444444,
 		37.892222222
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q208742",
+			"name": "Peloponnesian League",
+			"wiki": "Peloponnesian_League"
+		}
+	]
 }

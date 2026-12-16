@@ -20,6 +20,14 @@
 			"wd": "Q132856"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q4283840",
@@ -82,7 +90,7 @@
 			"wd": "Q3553274",
 			"name": "Vahagn Khachatryan",
 			"wiki": "Vahagn_Khachaturyan",
-			"importance": 59,
+			"importance": 60,
 			"born": "1959-04-22",
 			"office": "Q4283840",
 			"from": "2022-03-13"

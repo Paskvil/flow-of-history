@@ -13,5 +13,12 @@
 			"type": "replacedBy",
 			"wd": "Q21591196"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q244796",
+			"name": "Achaean League",
+			"wiki": "Achaean_League"
+		}
 	]
 }

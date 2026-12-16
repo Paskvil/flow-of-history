@@ -1,0 +1,19 @@
+{
+	"wd": "Q16155815",
+	"name": "Principality of Anhalt",
+	"wiki": "Principality_of_Anhalt",
+	"importance": 14,
+	"from": "1212",
+	"to": "1806",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16550783"
+		}
+	]
+}

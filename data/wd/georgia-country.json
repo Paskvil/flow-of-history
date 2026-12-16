@@ -20,6 +20,21 @@
 			"wd": "Q130229"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994",
+			"to": "1999"
+		},
+		{
+			"wd": "Q326816",
+			"name": "GUAM Organization for Democracy and Economic Development",
+			"wiki": "GUAM_Organization_for_Democracy_and_Economic_Development",
+			"from": "1997-10-10"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q843405",

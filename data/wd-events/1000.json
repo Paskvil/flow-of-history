@@ -298,6 +298,17 @@
 		]
 	},
 	{
+		"wd": "Q116148546",
+		"name": "Battle of al-Uqhuwana",
+		"wiki": "Battle_of_al-Uqhuwana",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1029-05",
+		"parts": [
+			"fatimid-caliphate"
+		]
+	},
+	{
 		"wd": "Q2887924",
 		"name": "Battle of Azaz",
 		"wiki": "Battle_of_Azaz_(1030)",
@@ -306,7 +317,8 @@
 		"from": "1030-08-14",
 		"to": "1030-08-16",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"mirdasid-dynasty"
 		],
 		"partOf": [
 			"Q29100"
@@ -422,7 +434,8 @@
 		"kind": "battle",
 		"from": "1042-10-13",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"duklja"
 		]
 	},
 	{
@@ -509,6 +522,18 @@
 		]
 	},
 	{
+		"wd": "Q130693551",
+		"name": "Battle of al-Funaydiq",
+		"wiki": "Battle_of_al-Funaydiq",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1060-09-05",
+		"parts": [
+			"fatimid-caliphate",
+			"mirdasid-dynasty"
+		]
+	},
+	{
 		"wd": "Q3353388",
 		"name": "Battle of Niså",
 		"wiki": "Battle_of_Niså",
@@ -544,8 +569,7 @@
 		"kind": "battle",
 		"from": "1063-06",
 		"parts": [
-			"county-of-apulia-and-calabria",
-			"zirid-dynasty"
+			"county-of-apulia-and-calabria"
 		]
 	},
 	{
@@ -592,7 +616,9 @@
 		"kind": "battle",
 		"from": "1066-09-26",
 		"parts": [
-			"kingdom-of-england"
+			"earldom-of-orkney",
+			"kingdom-of-england",
+			"kingdom-of-norway-872-1397"
 		]
 	},
 	{
@@ -655,8 +681,7 @@
 		"kind": "battle",
 		"from": "1068",
 		"parts": [
-			"county-of-apulia-and-calabria",
-			"zirid-dynasty"
+			"county-of-apulia-and-calabria"
 		]
 	},
 	{
@@ -683,7 +708,8 @@
 		"kind": "battle",
 		"from": "1069",
 		"parts": [
-			"byzantine-empire"
+			"byzantine-empire",
+			"seljuk-dynasty"
 		]
 	},
 	{
@@ -842,8 +868,7 @@
 		"parts": [
 			"duchy-of-amalfi",
 			"republic-of-genoa",
-			"republic-of-pisa",
-			"zirid-dynasty"
+			"republic-of-pisa"
 		]
 	},
 	{
@@ -895,6 +920,7 @@
 			"danishmendids",
 			"duchy-of-brittany",
 			"duchy-of-normandy",
+			"fatimid-caliphate",
 			"lower-lotharingia",
 			"principality-of-taranto",
 			"republic-of-genoa",
@@ -964,6 +990,7 @@
 		"from": "1099-10",
 		"to": "1099-12",
 		"parts": [
+			"fatimid-caliphate",
 			"kingdom-of-jerusalem"
 		]
 	}

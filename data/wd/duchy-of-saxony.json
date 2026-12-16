@@ -1,0 +1,43 @@
+{
+	"wd": "Q164092",
+	"name": "Duchy of Saxony",
+	"wiki": "Duchy_of_Saxony",
+	"importance": 46,
+	"from": "804",
+	"to": "1296",
+	"point": [
+		13.458333333,
+		50.929444444
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q170390"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q313175"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q527527"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q693562"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		},
+		{
+			"wd": "Q175211",
+			"name": "Kingdom of Germany",
+			"wiki": "Kingdom_of_Germany"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q4148098",
+	"name": "Norwegian Jarldom of Orkney",
+	"wiki": "Earldom_of_Orkney",
+	"importance": 11,
+	"from": "892?",
+	"to": "1471",
+	"point": [
+		10.683333333,
+		59.933333333
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q96323897"
+		}
+	]
+}

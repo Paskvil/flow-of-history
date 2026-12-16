@@ -6,10 +6,22 @@
 	"from": "907",
 	"to": "1805",
 	"point": [
-		12.083333333,
-		49.016666666
+		11.575,
+		48.1375
 	],
 	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q731814",
+			"name": "Catholic League",
+			"wiki": "Catholic_League_(German)"
+		},
+		{
+			"wd": "Q175211",
+			"name": "Kingdom of Germany",
+			"wiki": "Kingdom_of_Germany"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q23011565",
@@ -479,7 +491,7 @@
 			"wd": "Q150735",
 			"name": "Lothair I",
 			"wiki": "Lothair_I",
-			"importance": 67,
+			"importance": 68,
 			"born": "795",
 			"died": "855-10-03",
 			"office": "Q23011565"
@@ -498,7 +510,7 @@
 			"name": "Louis IV of Bavaria",
 			"wiki": "Louis_IV,_Holy_Roman_Emperor",
 			"importance": 58,
-			"born": "1282-04-08",
+			"born": "1286",
 			"died": "1347-10-19",
 			"office": "Q23011565"
 		},
@@ -517,7 +529,7 @@
 			"wiki": "Louis_the_Pious",
 			"importance": 86,
 			"born": "778-09",
-			"died": "840-06-28",
+			"died": "840-06-24",
 			"office": "Q23011565"
 		},
 		{

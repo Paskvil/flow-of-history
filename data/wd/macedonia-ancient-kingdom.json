@@ -10,6 +10,13 @@
 		40.477965805
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q332337",
+			"name": "League of Corinth",
+			"wiki": "League_of_Corinth"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q622602",

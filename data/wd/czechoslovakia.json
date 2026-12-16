@@ -20,6 +20,24 @@
 			"wd": "Q42585"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-05-14",
+			"to": "1991-07-01"
+		},
+		{
+			"wd": "Q59496738",
+			"name": "Anti-imperialist and democratic camp"
+		},
+		{
+			"wd": "Q660833",
+			"name": "Polish-Czechoslovak confederation",
+			"wiki": "Polish–Czechoslovak_confederation"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q15233311",

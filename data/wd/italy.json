@@ -20,6 +20,43 @@
 			"wd": "Q172579"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1957-03-25"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		},
+		{
+			"wd": "Q132456883",
+			"name": "Weimar+",
+			"wiki": "Weimar+"
+		},
+		{
+			"wd": "Q189946",
+			"name": "Western European Union",
+			"wiki": "Western_European_Union",
+			"to": "2011"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q332711",

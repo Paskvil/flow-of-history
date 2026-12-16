@@ -15,5 +15,12 @@
 			"type": "replacedBy",
 			"wd": "Q45"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q377350",
+			"name": "Iberian Union",
+			"wiki": "Iberian_Union"
+		}
 	]
 }

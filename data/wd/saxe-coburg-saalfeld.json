@@ -6,10 +6,17 @@
 	"from": "1699",
 	"to": "1825-08-06",
 	"point": [
-		11.354166666,
-		50.650555555
+		10.957869444,
+		50.258469444
 	],
 	"pointFrom": "capital",
+	"memberOf": [
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q123011608",

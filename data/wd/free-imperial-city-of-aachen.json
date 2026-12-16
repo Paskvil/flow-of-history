@@ -1,0 +1,19 @@
+{
+	"wd": "Q2629137",
+	"name": "Free Imperial City of Aachen",
+	"wiki": "Free_Imperial_City_of_Aachen",
+	"importance": 18,
+	"from": "1306",
+	"to": "1801",
+	"point": [
+		10,
+		50
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q58296"
+		}
+	]
+}

@@ -10,6 +10,45 @@
 		59.933333333
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-04-04"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q62651",
+			"name": "Denmark–Norway",
+			"wiki": "Denmark–Norway"
+		},
+		{
+			"wd": "Q62623",
+			"name": "Kalmar Union",
+			"wiki": "Kalmar_Union"
+		},
+		{
+			"wd": "Q146165",
+			"name": "Nordic Council",
+			"wiki": "Nordic_Council"
+		},
+		{
+			"wd": "Q62589",
+			"name": "Union between Sweden and Norway",
+			"wiki": "Union_between_Sweden_and_Norway"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1294765",
@@ -319,7 +358,7 @@
 			"wd": "Q316039",
 			"name": "Haakon IV of Norway",
 			"wiki": "Haakon_IV",
-			"importance": 46,
+			"importance": 47,
 			"born": "1204",
 			"died": "1263-12-23",
 			"office": "Q1294765",
@@ -420,7 +459,7 @@
 			"wiki": "Christopher_of_Bavaria",
 			"importance": 45,
 			"born": "1416-02-26",
-			"died": "1448-01-05",
+			"died": "1448-01-15",
 			"office": "Q1294765",
 			"from": "1442-06",
 			"to": "1448-01"

@@ -20,6 +20,20 @@
 			"wd": "Q31747"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1973-01-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q213702",

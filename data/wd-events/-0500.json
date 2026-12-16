@@ -38,6 +38,7 @@
 		"from": "-497",
 		"to": "-492",
 		"parts": [
+			"latin-league",
 			"roman-republic"
 		],
 		"partOf": [
@@ -63,7 +64,8 @@
 		"kind": "battle",
 		"from": "-496~d",
 		"parts": [
-			"ancient-rome"
+			"ancient-rome",
+			"latin-league"
 		],
 		"partOf": [
 			"Q12356285"
@@ -175,7 +177,8 @@
 		"kind": "siege",
 		"from": "-477",
 		"parts": [
-			"achaemenid-empire"
+			"achaemenid-empire",
+			"delian-league"
 		],
 		"partOf": [
 			"Q76026"
@@ -233,7 +236,8 @@
 		"kind": "battle",
 		"from": "-449",
 		"parts": [
-			"achaemenid-empire"
+			"achaemenid-empire",
+			"delian-league"
 		]
 	},
 	{
@@ -258,6 +262,7 @@
 		"kind": "treaty",
 		"from": "-448",
 		"parts": [
+			"delian-league",
 			"persian-empire"
 		]
 	},
@@ -311,7 +316,9 @@
 		"from": "-430",
 		"to": "-403-04-20",
 		"parts": [
-			"achaemenid-empire"
+			"achaemenid-empire",
+			"delian-league",
+			"peloponnesian-league"
 		]
 	},
 	{
@@ -322,7 +329,8 @@
 		"kind": "battle",
 		"from": "-423",
 		"parts": [
-			"classical-athens"
+			"classical-athens",
+			"peloponnesian-league"
 		],
 		"partOf": [
 			"Q33745"

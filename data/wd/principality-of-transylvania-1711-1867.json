@@ -1,0 +1,23 @@
+{
+	"wd": "Q3113481",
+	"name": "Principality of Transylvania",
+	"wiki": "Principality_of_Transylvania_(1711–1867)",
+	"importance": 23,
+	"from": "1711",
+	"to": "1867",
+	"point": [
+		16.35,
+		48.2
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q655621"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q25395037"
+		}
+	]
+}

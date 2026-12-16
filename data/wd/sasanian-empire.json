@@ -48,6 +48,15 @@
 			"wd": "Q1986139"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q83311",
+			"name": "Persian Empire",
+			"wiki": "Persian_Empire",
+			"from": "224",
+			"to": "651"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q28108903",
@@ -299,7 +308,7 @@
 			"name": "Shapur II",
 			"wiki": "Shapur_II",
 			"importance": 62,
-			"born": "309",
+			"born": "310-03",
 			"died": "379",
 			"office": "Q28108903",
 			"from": "309",

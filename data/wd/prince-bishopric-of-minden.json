@@ -15,5 +15,14 @@
 			"type": "followedBy",
 			"wd": "Q876546"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q157367",
+			"name": "Brandenburg-Prussia",
+			"wiki": "Brandenburg–Prussia",
+			"from": "1648",
+			"to": "1814"
+		}
 	]
 }

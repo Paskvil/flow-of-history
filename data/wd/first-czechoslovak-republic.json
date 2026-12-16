@@ -43,5 +43,12 @@
 			"type": "replaces",
 			"wd": "Q696970"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q33946",
+			"name": "Czechoslovakia",
+			"wiki": "Czechoslovakia"
+		}
 	]
 }

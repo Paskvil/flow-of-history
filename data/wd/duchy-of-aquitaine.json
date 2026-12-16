@@ -106,21 +106,23 @@
 			"to": "1204"
 		},
 		{
-			"wd": "Q102140",
-			"name": "Henry II of England",
-			"wiki": "Henry_II_of_England",
-			"importance": 85,
-			"born": "1133-03-12",
-			"died": "1189-07-13",
-			"office": "Q21096233"
-		},
-		{
 			"wd": "Q160337",
 			"name": "Henry VI of England",
 			"wiki": "Henry_VI_of_England",
 			"importance": 76,
 			"born": "1421-12-15",
 			"died": "1471-05-30",
+			"office": "Q21096233",
+			"from": "1422-09-10",
+			"to": "1453-10-28"
+		},
+		{
+			"wd": "Q102140",
+			"name": "Henry II of England",
+			"wiki": "Henry_II_of_England",
+			"importance": 85,
+			"born": "1133-03-12",
+			"died": "1189-07-13",
 			"office": "Q21096233"
 		},
 		{

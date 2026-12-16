@@ -44,6 +44,25 @@
 			"wd": "Q153128"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q36704",
+			"name": "Yugoslavia",
+			"wiki": "Yugoslavia",
+			"from": "1929",
+			"to": "1945"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q110302577",

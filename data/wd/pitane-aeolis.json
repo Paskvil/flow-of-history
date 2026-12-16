@@ -7,5 +7,17 @@
 		26.933333333,
 		38.933333333
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q124517950",
+			"name": "Aeolian dodecapolis",
+			"wiki": "Aeolian_dodecapolis"
+		},
+		{
+			"wd": "Q193235",
+			"name": "Delian League",
+			"wiki": "Delian_League"
+		}
+	]
 }

@@ -32,6 +32,46 @@
 			"wd": "Q9301958"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-05-14",
+			"to": "1991-07-01"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1999-03-12"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "2004-05-01"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q59496738",
+			"name": "Anti-imperialist and democratic camp"
+		},
+		{
+			"wd": "Q660833",
+			"name": "Polish-Czechoslovak confederation",
+			"wiki": "Polish–Czechoslovak_confederation"
+		},
+		{
+			"wd": "Q132456883",
+			"name": "Weimar+",
+			"wiki": "Weimar+"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1054799",
@@ -100,7 +140,7 @@
 			"name": "Władysław Raczkiewicz",
 			"wiki": "Władysław_Raczkiewicz",
 			"importance": 37,
-			"born": "1885-01-23",
+			"born": "1885-01-28",
 			"died": "1947-06-06",
 			"office": "Q1054799",
 			"from": "1939-09-30",

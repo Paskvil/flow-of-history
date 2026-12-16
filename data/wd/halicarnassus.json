@@ -14,5 +14,12 @@
 			"type": "replacedBy",
 			"wd": "Q172267"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q193235",
+			"name": "Delian League",
+			"wiki": "Delian_League"
+		}
 	]
 }

@@ -24,6 +24,13 @@
 			"wd": "Q663258"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q26295432",
@@ -81,7 +88,7 @@
 			"name": "Sunifred, Count of Barcelona",
 			"wiki": "Sunifred_of_Barcelona",
 			"importance": 17,
-			"born": "810",
+			"born": "805",
 			"died": "848",
 			"office": "Q26295432",
 			"from": "834",

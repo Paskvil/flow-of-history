@@ -71,5 +71,27 @@
 			"type": "replaces",
 			"wd": "Q848383"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q682631",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1538)"
+		},
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
+		},
+		{
+			"wd": "Q702316",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1684)"
+		},
+		{
+			"wd": "Q97516098",
+			"name": "Holy League of 1332",
+			"wiki": "Holy_League_(1332)"
+		}
 	]
 }

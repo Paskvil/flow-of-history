@@ -7,5 +7,12 @@
 		23.096388888,
 		38.318333333
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q833665",
+			"name": "Boeotian confederation",
+			"wiki": "Boeotian_confederation"
+		}
+	]
 }

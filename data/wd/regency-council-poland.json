@@ -1,0 +1,23 @@
+{
+	"wd": "Q7308003",
+	"name": "Regency Council",
+	"wiki": "Regency_Council_(Poland)",
+	"importance": 11,
+	"from": "1917-11-26",
+	"to": "1918-11-22",
+	"point": [
+		19,
+		52
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q207272"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q36"
+		}
+	]
+}

@@ -10,6 +10,13 @@
 		37.081944444
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q208742",
+			"name": "Peloponnesian League",
+			"wiki": "Peloponnesian_League"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q107905",
@@ -54,7 +61,7 @@
 			"wd": "Q313731",
 			"name": "Archidamus II",
 			"wiki": "Archidamus_II",
-			"importance": 36,
+			"importance": 37,
 			"born": "-450~c",
 			"died": "-420~d",
 			"office": "Q107905",

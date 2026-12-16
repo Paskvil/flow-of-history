@@ -1,0 +1,18 @@
+{
+	"wd": "Q1483451",
+	"name": "Principality of Muzaka",
+	"wiki": "Principality_of_Muzaka",
+	"importance": 16,
+	"point": [
+		20,
+		41
+	],
+	"pointFrom": "country",
+	"offices": [
+		{
+			"wd": "Q1956199",
+			"name": "Muzaka family",
+			"via": "P1906"
+		}
+	]
+}

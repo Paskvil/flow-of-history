@@ -23,5 +23,12 @@
 			"type": "replaces",
 			"wd": "Q12054842"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
 	]
 }

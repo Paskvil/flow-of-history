@@ -15,5 +15,19 @@
 			"type": "follows",
 			"wd": "Q100594799"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1807-04-11"
+		},
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1807-11-15"
+		}
 	]
 }

@@ -1,0 +1,17 @@
+{
+	"wd": "Q2253818",
+	"name": "Ergyng",
+	"wiki": "Ergyng",
+	"importance": 11,
+	"point": [
+		-3.633333333,
+		52.35
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q15187222"
+		}
+	]
+}

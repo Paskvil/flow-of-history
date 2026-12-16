@@ -1,0 +1,263 @@
+{
+	"wd": "Q2991084",
+	"name": "county of Anjou",
+	"wiki": "County_of_Anjou",
+	"importance": 14,
+	"from": "930",
+	"to": "1360",
+	"point": [
+		-0.55,
+		47.466666666
+	],
+	"pointFrom": "admin",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3040803"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q21099923",
+			"name": "Count of Anjou",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q363800",
+			"name": "Arthur I",
+			"wiki": "Arthur_I_of_Brittany",
+			"importance": 28,
+			"born": "1187-04-05",
+			"died": "1203-04-10",
+			"office": "Q21099923",
+			"from": "1199-04-13",
+			"to": "1203-04-10"
+		},
+		{
+			"wd": "Q203829",
+			"name": "Charles I of Naples",
+			"wiki": "Charles_I_of_Anjou",
+			"importance": 61,
+			"born": "1226-03-21",
+			"died": "1285-01-14",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q314331",
+			"name": "Charles II of Naples",
+			"wiki": "Charles_II_of_Naples",
+			"importance": 40,
+			"born": "1254",
+			"died": "1309-05-13",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q270438",
+			"name": "Charles of Valois",
+			"wiki": "Charles,_Count_of_Valois",
+			"importance": 44,
+			"born": "1270-03-19",
+			"died": "1325-12-24",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q526100",
+			"name": "Fulk I, Count of Anjou",
+			"wiki": "Fulk_I_of_Anjou",
+			"importance": 21,
+			"born": "870",
+			"died": "942",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q472561",
+			"name": "Fulk II, Count of Anjou",
+			"wiki": "Fulk_II_of_Anjou",
+			"importance": 20,
+			"born": "920",
+			"died": "960-11-11",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q454017",
+			"name": "Fulk III, Count of Anjou",
+			"wiki": "Fulk_III_of_Anjou",
+			"importance": 26,
+			"born": "970",
+			"died": "1040-06-27",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q48115",
+			"name": "Fulk IV of Anjou",
+			"wiki": "Fulk_IV_of_Anjou",
+			"importance": 28,
+			"born": "1043",
+			"died": "1109-04-21",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q312904",
+			"name": "Fulk, King of Jerusalem",
+			"wiki": "Fulk_V_of_Anjou",
+			"importance": 44,
+			"born": "1092",
+			"died": "1143-11-20",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q712580",
+			"name": "Geoffrey I, Count of Anjou",
+			"wiki": "Geoffrey_I_of_Anjou",
+			"importance": 19,
+			"born": "938",
+			"died": "987-07-26",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q526815",
+			"name": "Geoffrey II, Count of Anjou",
+			"wiki": "Geoffrey_II_of_Anjou",
+			"importance": 21,
+			"born": "1006-10-20",
+			"died": "1060-11-20",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q964335",
+			"name": "Geoffrey III of Anjou",
+			"wiki": "Geoffrey_III_of_Anjou",
+			"importance": 19,
+			"born": "1040",
+			"died": "1097",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q739482",
+			"name": "Geoffrey IV, Count of Anjou",
+			"wiki": "Geoffrey_IV_of_Anjou",
+			"importance": 16,
+			"born": "1073",
+			"died": "1106-05-26",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q111490",
+			"name": "Geoffrey Plantagenet, Count of Anjou",
+			"wiki": "Geoffrey_V_of_Anjou",
+			"importance": 53,
+			"born": "1113-08-31",
+			"died": "1151-09-14",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q102140",
+			"name": "Henry II of England",
+			"wiki": "Henry_II_of_England",
+			"importance": 85,
+			"born": "1133-03-12",
+			"died": "1189-07-13",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q235238",
+			"name": "Henry the Young King",
+			"wiki": "Henry_the_Young_King",
+			"importance": 52,
+			"born": "1155-03-07",
+			"died": "1183-06-18",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q169992",
+			"name": "John II of France",
+			"wiki": "John_II_of_France",
+			"importance": 67,
+			"born": "1319-05-04",
+			"died": "1364-04-16",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q129308",
+			"name": "John, King of England",
+			"wiki": "John,_King_of_England",
+			"importance": 93,
+			"born": "1166-12-31",
+			"died": "1216-10-26",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q6543407",
+			"name": "Licinius of Angers",
+			"wiki": "Licinius_of_Angers",
+			"importance": 10,
+			"born": "540",
+			"died": "609-02-13",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q348961",
+			"name": "Louis I of Anjou",
+			"wiki": "Louis_I_of_Anjou",
+			"importance": 34,
+			"born": "1339-07-31",
+			"died": "1384-09-28",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q241350",
+			"name": "Margaret, Countess of Anjou",
+			"wiki": "Margaret,_Countess_of_Anjou",
+			"importance": 28,
+			"born": "1273",
+			"died": "1300-01-07",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q1345866",
+			"name": "Odo I, Count of Orléans",
+			"wiki": "Odo_of_Orléans",
+			"importance": 20,
+			"born": "780",
+			"died": "834",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q208086",
+			"name": "Odo of France",
+			"wiki": "Odo_of_France",
+			"importance": 51,
+			"died": "898-01-07",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q170586",
+			"name": "Philip VI of France",
+			"wiki": "Philip_VI_of_France",
+			"importance": 69,
+			"born": "1293-11-24",
+			"died": "1350-08-30",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q468187",
+			"name": "Ragenfrid",
+			"wiki": "Ragenfrid",
+			"importance": 23,
+			"born": "700~c",
+			"died": "731",
+			"office": "Q21099923"
+		},
+		{
+			"wd": "Q42305",
+			"name": "Richard I of England",
+			"wiki": "Richard_I_of_England",
+			"importance": 113,
+			"born": "1157-09-15",
+			"died": "1199-04-13",
+			"office": "Q21099923"
+		}
+	]
+}

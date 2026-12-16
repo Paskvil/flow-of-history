@@ -9,5 +9,12 @@
 		9.17944,
 		48.7786
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich"
+		}
+	]
 }

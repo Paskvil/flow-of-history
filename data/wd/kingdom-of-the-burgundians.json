@@ -15,5 +15,12 @@
 			"type": "replaces",
 			"wd": "Q42834"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q530670",
+			"name": "Kingdom of Burgundy",
+			"wiki": "Kingdom_of_Burgundy"
+		}
 	]
 }

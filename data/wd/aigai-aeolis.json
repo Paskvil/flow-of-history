@@ -7,5 +7,12 @@
 		27.18861111,
 		38.83111111
 	],
-	"pointFrom": "own"
+	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q124517950",
+			"name": "Aeolian dodecapolis",
+			"wiki": "Aeolian_dodecapolis"
+		}
+	]
 }

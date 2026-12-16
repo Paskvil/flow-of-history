@@ -15,5 +15,12 @@
 			"type": "replacedBy",
 			"wd": "Q903779"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q45670",
+			"name": "Kingdom of Portugal",
+			"wiki": "Kingdom_of_Portugal"
+		}
 	]
 }

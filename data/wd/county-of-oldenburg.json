@@ -19,5 +19,12 @@
 			"type": "follows",
 			"wd": "Q164092"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q19831559",
+			"name": "Oldenburg",
+			"wiki": "Oldenburg_(state)"
+		}
 	]
 }

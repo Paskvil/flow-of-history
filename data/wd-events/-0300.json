@@ -119,6 +119,7 @@
 		"parts": [
 			"ancient-rome",
 			"carthage",
+			"epirus-ancient-state",
 			"taranto"
 		]
 	},
@@ -130,7 +131,8 @@
 		"kind": "battle",
 		"from": "-279",
 		"parts": [
-			"ancient-rome"
+			"ancient-rome",
+			"epirus-ancient-state"
 		],
 		"partOf": [
 			"Q596373"
@@ -144,6 +146,7 @@
 		"kind": "battle",
 		"from": "-278",
 		"parts": [
+			"epirus-ancient-state",
 			"roman-republic"
 		],
 		"partOf": [
@@ -158,7 +161,8 @@
 		"kind": "siege",
 		"from": "-277",
 		"parts": [
-			"ancient-carthage"
+			"ancient-carthage",
+			"epirus-ancient-state"
 		]
 	},
 	{
@@ -194,7 +198,8 @@
 		"kind": "siege",
 		"from": "-276",
 		"parts": [
-			"ancient-carthage"
+			"ancient-carthage",
+			"epirus-ancient-state"
 		]
 	},
 	{
@@ -286,6 +291,7 @@
 		"kind": "siege",
 		"from": "-271",
 		"parts": [
+			"epirus-ancient-state",
 			"macedonia-ancient-kingdom",
 			"sparta"
 		]
@@ -530,6 +536,7 @@
 		"from": "-228",
 		"to": "-221",
 		"parts": [
+			"achaean-league",
 			"elis-city",
 			"macedonia-ancient-kingdom",
 			"sparta"
@@ -554,6 +561,8 @@
 		"kind": "battle",
 		"from": "-227",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"illyria"
 		]
 	},
@@ -617,6 +626,8 @@
 		"from": "-220",
 		"to": "-218",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"gortyna",
 			"knossos",
 			"kydonia",
@@ -634,6 +645,8 @@
 		"from": "-219",
 		"to": "-216",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"macedonia-ancient-kingdom",
 			"messene",
 			"sparta"
@@ -704,6 +717,7 @@
 		"from": "-217",
 		"to": "-200",
 		"parts": [
+			"aetolian-league",
 			"ancient-carthage",
 			"macedonia-ancient-kingdom",
 			"pergamon",
@@ -813,6 +827,8 @@
 		"from": "-213",
 		"to": "-204",
 		"parts": [
+			"achaean-league",
+			"aetolian-league",
 			"ancient-rome",
 			"macedonia-ancient-kingdom",
 			"messenia-ancient-region",
@@ -940,6 +956,7 @@
 		"kind": "battle",
 		"from": "-206",
 		"parts": [
+			"achaean-league",
 			"sparta"
 		],
 		"partOf": [
@@ -1012,6 +1029,7 @@
 		"from": "-204",
 		"to": "-199",
 		"parts": [
+			"aetolian-league",
 			"athens",
 			"byzantium",
 			"cyzicus",

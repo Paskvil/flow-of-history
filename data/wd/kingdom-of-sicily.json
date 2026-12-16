@@ -10,6 +10,13 @@
 		38.591944444
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3930923",

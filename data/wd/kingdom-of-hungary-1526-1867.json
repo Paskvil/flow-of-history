@@ -6,8 +6,8 @@
 	"from": "1526-11-21",
 	"to": "1867",
 	"point": [
-		19.05,
-		47.466666666
+		17.1093063,
+		48.1516988
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -26,6 +26,13 @@
 		{
 			"type": "replaces",
 			"wd": "Q18331029"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q171150",
+			"name": "Kingdom of Hungary",
+			"wiki": "Kingdom_of_Hungary"
 		}
 	]
 }

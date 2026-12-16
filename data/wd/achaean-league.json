@@ -1,0 +1,19 @@
+{
+	"wd": "Q244796",
+	"name": "Achaean League",
+	"wiki": "Achaean_League",
+	"importance": 50,
+	"from": "-279",
+	"to": "-145",
+	"point": [
+		22.081111111,
+		38.250555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q204772"
+		}
+	]
+}

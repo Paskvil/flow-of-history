@@ -20,6 +20,26 @@
 			"wd": "Q173761"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2004-03-29"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "2004-05-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "2015-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q878222",
@@ -182,7 +202,7 @@
 			"name": "Gitanas Nausėda",
 			"wiki": "Gitanas_Nausėda",
 			"importance": 73,
-			"born": "1964-05-19",
+			"born": "1964-04-19",
 			"office": "Q878222",
 			"from": "2019-07-12"
 		}

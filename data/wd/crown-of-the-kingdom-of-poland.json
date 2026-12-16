@@ -6,8 +6,8 @@
 	"from": "1386",
 	"to": "1795",
 	"point": [
-		19.937222222,
-		50.061388888
+		21.011111111,
+		52.23
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -18,6 +18,13 @@
 		{
 			"type": "replacedBy",
 			"wd": "Q2253235"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q172107",
+			"name": "Polish–Lithuanian Commonwealth",
+			"wiki": "Polish–Lithuanian_Commonwealth"
 		}
 	],
 	"offices": [
@@ -99,7 +106,7 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
-			"born": "1289-10-13",
+			"born": "1289-10-06",
 			"died": "1306-08-12",
 			"office": "Q3273712",
 			"from": "1305",
@@ -122,7 +129,7 @@
 			"wiki": "Rudolf_I_of_Bohemia",
 			"importance": 37,
 			"born": "1281",
-			"died": "1307-07-11",
+			"died": "1307-07-04",
 			"office": "Q3273712",
 			"from": "1306",
 			"to": "1307-07-03"
@@ -449,7 +456,7 @@
 			"name": "Bolesław IV the Curly",
 			"wiki": "Bolesław_IV_the_Curly",
 			"importance": 31,
-			"born": "1120",
+			"born": "1122",
 			"died": "1173-01-12",
 			"office": "Q3273712"
 		},
@@ -566,7 +573,7 @@
 			"wiki": "Zbigniew_(duke_of_Poland)",
 			"importance": 27,
 			"born": "1070",
-			"died": "1112",
+			"died": "1107",
 			"office": "Q3273712"
 		}
 	]

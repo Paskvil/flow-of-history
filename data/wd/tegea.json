@@ -13,5 +13,12 @@
 			"type": "replacedBy",
 			"wd": "Q105076661"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q208742",
+			"name": "Peloponnesian League",
+			"wiki": "Peloponnesian_League"
+		}
 	]
 }

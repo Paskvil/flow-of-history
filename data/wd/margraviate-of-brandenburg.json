@@ -6,8 +6,8 @@
 	"from": "1157-06-18",
 	"to": "1806",
 	"point": [
-		12.554083333,
-		52.414138888
+		13.383333333,
+		52.516666666
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -18,6 +18,20 @@
 		{
 			"type": "replacedBy",
 			"wd": "Q700264"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q157367",
+			"name": "Brandenburg-Prussia",
+			"wiki": "Brandenburg–Prussia",
+			"from": "1614",
+			"to": "1806"
+		},
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire"
 		}
 	]
 }

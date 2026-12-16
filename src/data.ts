@@ -29,6 +29,7 @@ export interface Polity extends Span {
 	regions: string[];
 	after?: string[]; // predecessors
 	rc?: string; // rulers chunk
+	memberOf?: Membership[];
 	rulers?: Ruler[];
 	rows: number; // number of ruler sub-rows
 	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
@@ -47,6 +48,16 @@ export interface HistEvent {
 	tf?: number;
 	parts: string[]; // polity ids, no sides (Wikidata only lists participants)
 	of?: string; // the war a battle belongs to
+}
+
+/** a league, alliance or confederation a polity belonged to (or a polity of ours, e.g. the Holy Roman Empire) */
+export interface Membership {
+	wd: string;
+	id?: string; // set when the organisation is one of our polities
+	name?: string; // otherwise its name and article
+	wiki?: string;
+	from?: string;
+	to?: string;
 }
 
 export interface Region {

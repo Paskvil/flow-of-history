@@ -44,6 +44,12 @@
 			"wd": "Q1483510"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q47014250",
+			"name": "League of Cognac"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q18810062",
@@ -80,7 +86,7 @@
 			"wiki": "Æthelstan",
 			"importance": 74,
 			"born": "895",
-			"died": "939-11-01",
+			"died": "939-10-31",
 			"office": "Q18810062",
 			"from": "927",
 			"to": "939-11-01"
@@ -189,7 +195,7 @@
 			"name": "Edmund II of England",
 			"wiki": "Edmund_Ironside",
 			"importance": 59,
-			"born": "988",
+			"born": "980",
 			"died": "1016-11-30",
 			"office": "Q18810062",
 			"from": "1016",
@@ -254,7 +260,7 @@
 			"name": "William II of England",
 			"wiki": "William_II_of_England",
 			"importance": 73,
-			"born": "1057",
+			"born": "1056",
 			"died": "1100-08-02",
 			"office": "Q18810062",
 			"from": "1087-10-02",
@@ -451,7 +457,7 @@
 			"wd": "Q170470",
 			"name": "Edward V of England",
 			"wiki": "Edward_V",
-			"importance": 69,
+			"importance": 70,
 			"born": "1470-11-11",
 			"died": "1483-07",
 			"office": "Q18810062",
@@ -496,7 +502,7 @@
 			"name": "Edward VI of England",
 			"wiki": "Edward_VI",
 			"importance": 95,
-			"born": "1537-10-12",
+			"born": "1537-10-22",
 			"died": "1553-07-16",
 			"office": "Q18810062",
 			"from": "1547-02-07",
@@ -607,7 +613,7 @@
 			"wiki": "Anne,_Queen_of_Great_Britain",
 			"importance": 94,
 			"born": "1665-02-06",
-			"died": "1714-08-01",
+			"died": "1714-08-12",
 			"office": "Q18810062",
 			"from": "1702-03-19",
 			"to": "1707-05-12"

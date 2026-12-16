@@ -16,6 +16,19 @@
 			"wd": "Q12560"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1952-02-18"
+		},
+		{
+			"wd": "Q379850",
+			"name": "Central Treaty Organization",
+			"wiki": "Central_Treaty_Organization"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1922067",
@@ -62,7 +75,7 @@
 			"name": "Cemal Gürsel",
 			"wiki": "Cemal_Gürsel",
 			"importance": 75,
-			"born": "1895-06-10",
+			"born": "1895-10-13",
 			"died": "1966-09-14",
 			"office": "Q1922067",
 			"from": "1961-11-10",

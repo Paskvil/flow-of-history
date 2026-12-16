@@ -1,0 +1,127 @@
+{
+	"wd": "Q2196956",
+	"name": "Kingdom of Norway",
+	"wiki": "Kingdom_of_Norway_(872–1397)",
+	"importance": 30,
+	"from": "872",
+	"to": "1397",
+	"point": [
+		10.683333333,
+		59.933333333
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q101103316"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q101104073"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14944091"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16673773"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17355515"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17355516"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2008127"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2084425"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q21004047"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2568218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3050626"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3050652"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446182"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446192"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446219"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446220"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446235"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3446236"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56026172"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q598153"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q60496120"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6104743"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63341339"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63341810"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63341813"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63341830"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q63341831"
+		}
+	]
+}

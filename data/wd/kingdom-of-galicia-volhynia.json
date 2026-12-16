@@ -10,6 +10,22 @@
 		49.90525
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "1199",
+			"to": "1205"
+		},
+		{
+			"wd": "Q1108445",
+			"name": "Kievan Rus'",
+			"wiki": "Kievan_Rus'",
+			"from": "1238",
+			"to": "1240"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q100709508",

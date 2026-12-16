@@ -15,5 +15,12 @@
 			"type": "replaces",
 			"wd": "Q4533605"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q116170270",
+			"name": "Starobilsk agreement",
+			"wiki": "Starobilsk_agreement"
+		}
 	]
 }

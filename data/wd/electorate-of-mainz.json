@@ -19,5 +19,12 @@
 			"type": "follows",
 			"wd": "Q1454024"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q731814",
+			"name": "Catholic League",
+			"wiki": "Catholic_League_(German)"
+		}
 	]
 }

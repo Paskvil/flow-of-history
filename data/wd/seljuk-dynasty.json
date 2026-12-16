@@ -1,0 +1,19 @@
+{
+	"wd": "Q3708255",
+	"name": "Seljuk dynasty",
+	"wiki": "Seljuk_dynasty",
+	"importance": 79,
+	"from": "1000~c",
+	"to": "1308",
+	"point": [
+		47.6,
+		29.166667
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q193383"
+		}
+	]
+}

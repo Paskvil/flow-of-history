@@ -23,5 +23,14 @@
 			"type": "replacedBy",
 			"wd": "Q107258515"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q83311",
+			"name": "Persian Empire",
+			"wiki": "Persian_Empire",
+			"from": "1785",
+			"to": "1925"
+		}
 	]
 }

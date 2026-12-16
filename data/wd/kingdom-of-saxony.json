@@ -31,5 +31,13 @@
 			"type": "replaces",
 			"wd": "Q156199"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806-12-11"
+		}
 	]
 }

@@ -20,6 +20,20 @@
 			"wd": "Q5720"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon",
+			"from": "1238",
+			"to": "1707-06-29"
+		},
+		{
+			"wd": "Q766543",
+			"name": "Hispanic Monarchy",
+			"wiki": "Hispanic_Monarchy_(political_entity)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q58006132",

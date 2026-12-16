@@ -20,6 +20,15 @@
 			"wd": "Q940741"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-05-14",
+			"to": "1991-07-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q2535193",

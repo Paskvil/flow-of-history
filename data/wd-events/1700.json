@@ -564,6 +564,21 @@
 		]
 	},
 	{
+		"wd": "Q46992489",
+		"name": "Siege of Hagenau",
+		"wiki": "Siege_of_Haguenau_(1705)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1705-09-27",
+		"to": "1705-10-05",
+		"parts": [
+			"holy-roman-empire"
+		],
+		"partOf": [
+			"Q150701"
+		]
+	},
+	{
 		"wd": "Q27957773",
 		"name": "Siege of Badajoz",
 		"wiki": "Siege_of_Badajoz_(1705)",
@@ -758,7 +773,7 @@
 		"wd": "Q3133556",
 		"name": "Capture of Minorca",
 		"wiki": "Capture_of_Minorca_(1708)",
-		"importance": 10,
+		"importance": 11,
 		"kind": "war",
 		"from": "1708-09-14",
 		"to": "1708-09-21",
@@ -1004,7 +1019,7 @@
 		"wd": "Q1075264",
 		"name": "Siege of Bouchain",
 		"wiki": "Siege_of_Bouchain_(1711)",
-		"importance": 10,
+		"importance": 11,
 		"kind": "siege",
 		"from": "1711-08-05",
 		"to": "1711-09-12",
@@ -1383,6 +1398,7 @@
 		"kind": "war",
 		"from": "1717",
 		"parts": [
+			"omani-empire",
 			"safavid-iran"
 		]
 	},
@@ -2060,7 +2076,7 @@
 		"wd": "Q5036987",
 		"name": "Capture of Belgrade",
 		"wiki": "Siege_of_Belgrade_(1739)",
-		"importance": 7,
+		"importance": 8,
 		"kind": "siege",
 		"from": "1739-07",
 		"to": "1739-09-18",
@@ -3175,7 +3191,7 @@
 		"wd": "Q313435",
 		"name": "Battle of Leuthen",
 		"wiki": "Battle_of_Leuthen",
-		"importance": 27,
+		"importance": 28,
 		"kind": "battle",
 		"from": "1757-12-05",
 		"parts": [
@@ -4157,7 +4173,8 @@
 		"parts": [
 			"kingdom-of-imereti",
 			"kingdom-of-kartli-kakheti",
-			"ottoman-empire"
+			"ottoman-empire",
+			"ottoman-greece"
 		]
 	},
 	{
@@ -6071,6 +6088,17 @@
 		]
 	},
 	{
+		"wd": "Q16935425",
+		"name": "Oman–Zanzibar war",
+		"wiki": "Oman–Zanzibar_war",
+		"importance": 5,
+		"kind": "war",
+		"from": "1784",
+		"parts": [
+			"omani-empire"
+		]
+	},
+	{
 		"wd": "Q4940494",
 		"name": "Bombardment of Algiers",
 		"wiki": "Bombardment_of_Algiers_(1784)",
@@ -6728,7 +6756,8 @@
 		"from": "1792-12-21",
 		"to": "1793-05-25",
 		"parts": [
-			"french-first-republic"
+			"french-first-republic",
+			"kingdom-of-sardinia-1720-1861"
 		],
 		"partOf": [
 			"Q324438"
@@ -6822,6 +6851,7 @@
 			"french-first-republic",
 			"kingdom-of-great-britain",
 			"kingdom-of-naples",
+			"kingdom-of-sardinia-1720-1861",
 			"kingdom-of-sicily"
 		]
 	},
@@ -7251,7 +7281,7 @@
 		"wd": "Q2113036",
 		"name": "Expédition d'Irlande",
 		"wiki": "French_expedition_to_Ireland_(1796)",
-		"importance": 13,
+		"importance": 14,
 		"kind": "battle",
 		"from": "1796-12-15",
 		"to": "1796-12-30",
@@ -7471,8 +7501,10 @@
 			"grand-duchy-of-tuscany",
 			"helvetic-republic",
 			"holy-roman-empire",
+			"hospitaller-malta",
 			"kingdom-of-naples",
 			"kingdom-of-portugal",
+			"kingdom-of-sardinia-1720-1861",
 			"ligurian-republic",
 			"ottoman-empire",
 			"united-kingdom-of-great-britain-and-ireland"

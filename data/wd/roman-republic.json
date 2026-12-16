@@ -51,5 +51,12 @@
 			"type": "replaces",
 			"wd": "Q201038"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q1747689",
+			"name": "Ancient Rome",
+			"wiki": "Ancient_Rome"
+		}
 	]
 }

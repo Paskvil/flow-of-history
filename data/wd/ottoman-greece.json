@@ -1,0 +1,19 @@
+{
+	"wd": "Q871792",
+	"name": "Ottoman Greece",
+	"wiki": "Ottoman_Greece",
+	"importance": 38,
+	"from": "1453",
+	"to": "1833",
+	"point": [
+		23,
+		38.5
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1197995"
+		}
+	]
+}

@@ -80,6 +80,13 @@
 			"wd": "Q42834"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q1747689",
+			"name": "Ancient Rome",
+			"wiki": "Ancient_Rome"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q18577504",
@@ -345,7 +352,7 @@
 			"name": "Theodora",
 			"wiki": "Theodora_(wife_of_Justinian_I)",
 			"importance": 65,
-			"born": "500",
+			"born": "497",
 			"died": "548-06-30",
 			"office": "Q18577504",
 			"from": "527-08-11",
@@ -771,7 +778,7 @@
 			"wd": "Q41608",
 			"name": "Konstantinos VII",
 			"wiki": "Constantine_VII",
-			"importance": 70,
+			"importance": 71,
 			"born": "905-05-23",
 			"died": "959-11-14",
 			"office": "Q18577504",
@@ -784,7 +791,7 @@
 			"wiki": "Romanos_I_Lekapenos",
 			"importance": 52,
 			"born": "870",
-			"died": "948-06-15",
+			"died": "948-03-15",
 			"office": "Q18577504",
 			"from": "920",
 			"to": "944"
@@ -1574,15 +1581,6 @@
 			"office": "Q18577504"
 		},
 		{
-			"wd": "Q366707",
-			"name": "Tiberius",
-			"wiki": "Tiberius_(son_of_Maurice)",
-			"importance": 11,
-			"born": "600~c",
-			"died": "602-11-27",
-			"office": "Q18577504"
-		},
-		{
 			"wd": "Q7800372",
 			"name": "Tiberius",
 			"wiki": "Tiberius_(son_of_Justinian_II)",
@@ -1597,6 +1595,15 @@
 			"wiki": "Tiberius_(son_of_Constans_II)",
 			"importance": 16,
 			"born": "650~d",
+			"office": "Q18577504"
+		},
+		{
+			"wd": "Q366707",
+			"name": "Tiberius",
+			"wiki": "Tiberius_(son_of_Maurice)",
+			"importance": 11,
+			"born": "600~c",
+			"died": "602-11-27",
 			"office": "Q18577504"
 		}
 	]

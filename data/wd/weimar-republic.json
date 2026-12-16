@@ -32,6 +32,15 @@
 			"wd": "Q55633633"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich",
+			"from": "1918",
+			"to": "1933"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q157740",

@@ -20,6 +20,13 @@
 			"wd": "Q12544"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q61793446",

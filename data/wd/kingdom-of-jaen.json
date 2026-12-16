@@ -6,8 +6,8 @@
 	"from": "1246",
 	"to": "1833-11-30",
 	"point": [
-		-3.79028,
-		37.76922
+		-3.7903594,
+		37.7651913
 	],
 	"pointFrom": "capital",
 	"rel": [
@@ -26,6 +26,13 @@
 		{
 			"type": "replacedBy",
 			"wd": "Q5783"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q217196",
+			"name": "Crown of Castile",
+			"wiki": "Crown_of_Castile"
 		}
 	],
 	"offices": [

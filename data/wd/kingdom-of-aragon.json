@@ -56,6 +56,20 @@
 			"wd": "Q3572054"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon",
+			"from": "1162",
+			"to": "1707-06-29"
+		},
+		{
+			"wd": "Q766543",
+			"name": "Hispanic Monarchy",
+			"wiki": "Hispanic_Monarchy_(political_entity)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q24349189",
@@ -348,7 +362,7 @@
 			"wd": "Q170467",
 			"name": "Philip V of Spain",
 			"wiki": "Philip_V_of_Spain",
-			"importance": 79,
+			"importance": 80,
 			"born": "1683-12-19",
 			"died": "1746-07-09",
 			"office": "Q58631963",

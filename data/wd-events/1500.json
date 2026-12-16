@@ -1222,6 +1222,7 @@
 		"parts": [
 			"duchy-of-mantua",
 			"holy-roman-empire",
+			"hospitaller-malta",
 			"moldavia",
 			"ottoman-empire",
 			"polish-lithuanian-commonwealth",
@@ -2955,6 +2956,7 @@
 		"parts": [
 			"county-of-nassau",
 			"dutch-republic",
+			"iberian-union",
 			"kingdom-of-england",
 			"kingdom-of-france",
 			"kingdom-of-scotland",
@@ -3723,6 +3725,7 @@
 		"from": "1587-04-12",
 		"to": "1587-07-06",
 		"parts": [
+			"iberian-union",
 			"kingdom-of-england"
 		]
 	},
@@ -3759,7 +3762,7 @@
 		"wd": "Q1236849",
 		"name": "Battle of Byczyna",
 		"wiki": "Battle_of_Byczyna",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1588-01-24",
 		"parts": [
@@ -3789,6 +3792,7 @@
 		"to": "1589-07",
 		"parts": [
 			"dutch-republic",
+			"iberian-union",
 			"kingdom-of-england"
 		]
 	},
@@ -3801,6 +3805,7 @@
 		"from": "1589-08",
 		"to": "1589-09",
 		"parts": [
+			"iberian-union",
 			"kingdom-of-england"
 		]
 	},
@@ -3934,6 +3939,7 @@
 		"from": "1592-05-20",
 		"to": "1592-08-13",
 		"parts": [
+			"iberian-union",
 			"kingdom-of-england"
 		]
 	},

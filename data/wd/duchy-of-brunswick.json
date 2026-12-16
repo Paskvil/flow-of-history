@@ -19,5 +19,12 @@
 			"type": "replaces",
 			"wd": "Q830084"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation"
+		}
 	]
 }

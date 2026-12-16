@@ -6,7 +6,7 @@ import { inBox, leafRegions, parseDate, parsePoint, slugify, wdDate } from "./li
 
 const MIN_SITELINKS = 10; // fetch floor - the build applies its own (higher) cut
 const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q1250464"]; // historical country, sovereign state, empire, kingdom, city-state, realm
-const EXTRA_CLASSES = ["Q154547", "Q208500", "Q6256"]; // duchy, principality, country
+const EXTRA_CLASSES = ["Q154547", "Q208500", "Q6256", "Q1778834"]; // duchy, principality, country, koinon (Greek leagues)
 // P1001 offices of a historical polity: keep only head-of-state-like ones (the rest are MPs, parishes, ...)
 const HEAD_OF_STATE =
 	/^(the )?(king|queen|emperor|empress|sultan|caliph|shah|khan|khagan|tsar|czar|doge|duke|grand duke|grand prince|prince|pharaoh|monarch|president|head of state|emir|basileus|despot|voivode|captains? regent|tetrarch|count|margrave|landgrave|archduke|stadtholder|ruler|lord|sovereign|grand master|co-prince|exarch|prince-bishop|bey|dey|hetman)s?\b|\b(monarch|emperor|king|sultan|caliph|doge|shah|khan) of\b|byzantine emperor|roman emperor/i;
@@ -35,16 +35,24 @@ const named = await batched([...sitelinks.keys()], 800, (v) => `SELECT ?item ?la
 const polities = new Map(named.map((r) => [r.item, { wd: r.item, name: r.label ?? r.title, wiki: r.title.replaceAll(" ", "_"), importance: sitelinks.get(r.item) }]));
 log(`  ${polities.size} (of ${sitelinks.size} with >= ${MIN_SITELINKS} sitelinks)`);
 
-// 3. placement: own point, else the capital's; keep only polities inside our region boxes
+// 3. placement: own point, else the capital's, else (Delian League, Khazars, Angevin Empire ...) the point of its
+// location, terrain feature, administrative entity, country or headquarters; keep only polities inside our region boxes
 log("places");
 const ids = [...polities.keys()];
 const own = await batched(ids, 1000, (v) => `SELECT ?item ?c WHERE { VALUES ?item { ${v} } ?item wdt:P625 ?c }`);
-const cap = await batched(ids, 1000, (v) => `SELECT ?item ?c WHERE { VALUES ?item { ${v} } ?item wdt:P36 ?cap . ?cap wdt:P625 ?c }`);
-for (const [rows, via] of [[cap, "capital"], [own, "own"]]) // own last, so it wins
-	for (const r of rows) {
+const via = (prop) => batched(ids, 1000, (v) => `SELECT ?item ?c WHERE { VALUES ?item { ${v} } ?item wdt:${prop} ?o . ?o wdt:P625 ?c }`);
+// weakest first: later ones win
+const FALLBACKS = [["P159", "headquarters"], ["P17", "country"], ["P131", "admin"], ["P706", "terrain"], ["P276", "location"], ["P36", "capital"]];
+for (const [prop, name] of FALLBACKS)
+	for (const r of await via(prop)) {
 		const p = parsePoint(r.c);
-		if (p) Object.assign(polities.get(r.item), { point: p, pointFrom: via });
+		const q = polities.get(r.item);
+		if (p && q.pointFrom !== name) Object.assign(q, { point: p, pointFrom: name }); // several values: the first one
 	}
+for (const r of own) {
+	const p = parsePoint(r.c);
+	if (p) Object.assign(polities.get(r.item), { point: p, pointFrom: "own" });
+}
 const unplaced = [];
 for (const [id, p] of polities) {
 	if (!p.point) unplaced.push(p);
@@ -55,14 +63,16 @@ await writeFile(new URL("../.cache/unplaced.json", import.meta.url), JSON.string
 const scope = [...polities.keys()];
 
 // 4. start/end dates with precision (preferred rank wins, deprecated ones are skipped)
+// inception/dissolved first, start/end time (P580/P582) as a fallback - the Roman Empire only has those
 log("dates");
 const dates = await batched(scope, 800, (v) => `SELECT ?item ?which ?t ?prec ?rank ?circa WHERE { VALUES ?item { ${v} }
-	VALUES (?prop ?psv ?which) { (p:P571 psv:P571 "from") (p:P576 psv:P576 "to") }
+	VALUES (?prop ?psv ?which) { (p:P571 psv:P571 "from") (p:P576 psv:P576 "to") (p:P580 psv:P580 "from2") (p:P582 psv:P582 "to2") }
 	?item ?prop ?st . ?st ?psv ?v ; wikibase:rank ?rank . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
 	FILTER(?rank != wikibase:DeprecatedRank) OPTIONAL { ?st pq:P1480 ?circa } }`);
 for (const [id, rows] of group(dates, "item")) {
 	for (const which of ["from", "to"]) {
-		const cands = rows.filter((r) => r.which === which);
+		let cands = rows.filter((r) => r.which === which);
+		if (!cands.length) cands = rows.filter((r) => r.which === which + "2");
 		const pref = cands.filter((r) => r.rank.endsWith("PreferredRank"));
 		const pool = pref.length ? pref : cands;
 		if (!pool.length) continue;
@@ -150,6 +160,46 @@ for (const h of holders) {
 }
 log(`  ${holders.length} terms, ${people.length} people`);
 
+// 7b. memberships: member of (P463), and the reverse has part(s) (P527) - only of leagues, alliances and
+// confederations, or of polities we have (Holy Roman Empire, Soviet Union); the UN agencies would drown the rest
+log("memberships");
+const ALLIANCES = ["Q170156", "Q1778834", "Q878249", "Q1127126", "Q100906234"]; // confederation, koinon, alliance, military alliance, multinational military coalition
+const allianceCls = new Set(
+	(await query(`SELECT DISTINCT ?c WHERE { VALUES ?r { ${ALLIANCES.map((c) => `wd:${c}`).join(" ")} } ?c wdt:P279* ?r }`)).map((r) => r.c),
+);
+const links = await batched(scope, 400, (v) => `SELECT ?item ?org ?start ?sprec ?end ?eprec WHERE { VALUES ?item { ${v} }
+	{ ?item p:P463 ?st . ?st ps:P463 ?org } UNION { ?org p:P527 ?st . ?st ps:P527 ?item }
+	OPTIONAL { ?st pqv:P580 ?sv . ?sv wikibase:timeValue ?start ; wikibase:timePrecision ?sprec }
+	OPTIONAL { ?st pqv:P582 ?ev . ?ev wikibase:timeValue ?end ; wikibase:timePrecision ?eprec } }`);
+const orgIds = [...new Set(links.map((r) => r.org))];
+const orgInfo = new Map();
+for (const r of await batched(orgIds, 800, (v) => `SELECT ?org ?cls ?label ?title WHERE { VALUES ?org { ${v} } OPTIONAL { ?org wdt:P31 ?cls }
+	OPTIONAL { ?org rdfs:label ?label FILTER(LANG(?label) = "en") }
+	OPTIONAL { ?w schema:about ?org ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`)) {
+	const o = orgInfo.get(r.org) ?? orgInfo.set(r.org, { ok: polities.has(r.org) }).get(r.org);
+	if (allianceCls.has(r.cls)) o.ok = true;
+	o.name ??= r.label ?? r.title;
+	if (r.title) o.wiki = r.title.replaceAll(" ", "_");
+}
+let nMember = 0;
+for (const r of links) {
+	const o = orgInfo.get(r.org);
+	if (!o?.ok || !o.name || r.org === r.item) continue;
+	const p = polities.get(r.item);
+	const list = (p.memberOf ??= []);
+	const from = r.start ? wdDate(r.start, r.sprec) : undefined;
+	const to = r.end ? wdDate(r.end, r.eprec) : undefined;
+	const prev = list.find((m) => m.wd === r.org && (!m.from || !from || m.from === from));
+	if (prev) {
+		prev.from ??= from;
+		prev.to ??= to;
+		continue;
+	}
+	list.push({ wd: r.org, name: o.name, ...(o.wiki && { wiki: o.wiki }), ...(from && { from }), ...(to && { to }) });
+	nMember++;
+}
+log(`  ${nMember} memberships`);
+
 // 8. write one file per polity, stable order so diffs stay readable
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
@@ -159,8 +209,9 @@ for (const p of polities.values()) {
 	p.rulers?.sort(byStart);
 	p.rel?.sort((a, b) => a.type.localeCompare(b.type) || a.wd.localeCompare(b.wd));
 	p.offices?.sort((a, b) => a.wd.localeCompare(b.wd));
-	const { wd, name, wiki, importance, state, from, to, point, pointFrom, offices: o, rel: r, rulers } = p;
-	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, rel: r, offices: o, rulers };
+	p.memberOf?.sort((a, b) => yearOf(a.from) - yearOf(b.from) || a.name.localeCompare(b.name));
+	const { wd, name, wiki, importance, state, from, to, point, pointFrom, offices: o, rel: r, memberOf, rulers } = p;
+	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, rel: r, memberOf, offices: o, rulers };
 	await writeFile(new URL(`${slugify(wiki)}.json`, OUT), JSON.stringify(doc, null, "\t") + "\n");
 }
 log(`wrote ${polities.size} polities to data/wd/`);

@@ -16,6 +16,37 @@
 			"wd": "Q615902"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q146165",
+			"name": "Nordic Council",
+			"wiki": "Nordic_Council",
+			"from": "1955"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1995-01-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "1999-01-01"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2023-04-04"
+		},
+		{
+			"wd": "Q62623",
+			"name": "Kalmar Union",
+			"wiki": "Kalmar_Union"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q29558",

@@ -39,6 +39,18 @@
 		]
 	},
 	{
+		"wd": "Q131612152",
+		"name": "Battle of Elevard",
+		"wiki": "Battle_of_Elevard",
+		"importance": 5,
+		"kind": "battle",
+		"from": "604",
+		"parts": [
+			"byzantine-empire",
+			"sasanian-empire"
+		]
+	},
+	{
 		"wd": "Q2563105",
 		"name": "Hephthalite–Gokturk raids of 614–616",
 		"wiki": "Hephthalite–Göktürk_raids_of_614–616",
@@ -210,10 +222,12 @@
 			"byzantine-empire",
 			"emirate-of-bari",
 			"emirate-of-crete",
+			"fatimid-caliphate",
 			"first-bulgarian-empire",
 			"ghassanids",
 			"hamdanid-dynasty",
 			"kingdom-of-italy-holy-roman-empire",
+			"mirdasid-dynasty",
 			"muslim-sicily",
 			"rashidun-caliphate",
 			"umayyad-caliphate"
@@ -636,6 +650,7 @@
 		"to": "744",
 		"parts": [
 			"byzantine-empire",
+			"khazaria",
 			"rashidun-caliphate",
 			"umayyad-caliphate"
 		]
@@ -650,6 +665,7 @@
 		"to": "799",
 		"parts": [
 			"abbasid-caliphate",
+			"khazaria",
 			"rashidun-caliphate",
 			"umayyad-caliphate"
 		]
@@ -723,7 +739,7 @@
 		"wd": "Q925960",
 		"name": "Muslim conquest of the Maghreb",
 		"wiki": "Muslim_conquest_of_the_Maghreb",
-		"importance": 33,
+		"importance": 34,
 		"kind": "war",
 		"from": "647",
 		"to": "709",

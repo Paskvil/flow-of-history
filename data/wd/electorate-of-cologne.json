@@ -10,6 +10,13 @@
 		51
 	],
 	"pointFrom": "own",
+	"memberOf": [
+		{
+			"wd": "Q731814",
+			"name": "Catholic League",
+			"wiki": "Catholic_League_(German)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q105070728",
@@ -59,9 +66,9 @@
 			"wd": "Q897146",
 			"name": "Gunther",
 			"wiki": "Gunther_(archbishop_of_Cologne)",
-			"importance": 11,
+			"importance": 12,
 			"born": "900~c",
-			"died": "873-07-12",
+			"died": "871",
 			"office": "Q105070728",
 			"from": "850?"
 		},
@@ -240,7 +247,7 @@
 			"name": "Bruno II von Berg",
 			"wiki": "Bruno_II_von_Berg",
 			"importance": 8,
-			"born": "1100",
+			"born": "1102",
 			"died": "1137-06-05",
 			"office": "Q105070728",
 			"from": "1132-01-01"
@@ -706,7 +713,7 @@
 			"wd": "Q63988",
 			"name": "Anton Hubert Fischer",
 			"wiki": "Anton_Hubert_Fischer",
-			"importance": 15,
+			"importance": 16,
 			"born": "1840-05-30",
 			"died": "1912-07-30",
 			"office": "Q105070728",

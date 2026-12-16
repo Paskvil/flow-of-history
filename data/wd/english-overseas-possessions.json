@@ -1,0 +1,18 @@
+{
+	"wd": "Q617219",
+	"name": "English overseas possession",
+	"wiki": "English_overseas_possessions",
+	"importance": 14,
+	"from": "1580~d",
+	"point": [
+		-1.316666666,
+		52.066666666
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q8680"
+		}
+	]
+}

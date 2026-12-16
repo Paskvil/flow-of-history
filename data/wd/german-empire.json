@@ -20,6 +20,30 @@
 			"wd": "Q150981"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich",
+			"from": "1871",
+			"to": "1918"
+		},
+		{
+			"wd": "Q152283",
+			"name": "Central Powers",
+			"wiki": "Central_Powers"
+		},
+		{
+			"wd": "Q232388",
+			"name": "Dual Alliance",
+			"wiki": "Dual_Alliance_(1879)"
+		},
+		{
+			"wd": "Q153867",
+			"name": "Triple Alliance",
+			"wiki": "Triple_Alliance_(1882)"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3240735",

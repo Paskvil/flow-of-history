@@ -16,6 +16,25 @@
 			"wd": "Q467864"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-06-04",
+			"to": "1968-09-13"
+		},
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "2009-04-01"
+		},
+		{
+			"wd": "Q59496738",
+			"name": "Anti-imperialist and democratic camp"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q1625960",

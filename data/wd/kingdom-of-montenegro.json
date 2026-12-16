@@ -15,5 +15,17 @@
 			"type": "replacedBy",
 			"wd": "Q15102440"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		},
+		{
+			"wd": "Q239225",
+			"name": "Balkan League",
+			"wiki": "Balkan_League"
+		}
 	]
 }

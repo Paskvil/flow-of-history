@@ -1,0 +1,13 @@
+{
+	"wd": "Q200969",
+	"name": "Chaldea",
+	"wiki": "Chaldea",
+	"importance": 60,
+	"from": "-1000~c",
+	"to": "-650~d",
+	"point": [
+		43.5,
+		33.7
+	],
+	"pointFrom": "location"
+}

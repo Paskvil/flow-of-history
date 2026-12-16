@@ -607,6 +607,7 @@
 			"ayyubid-sultanate",
 			"empire-of-trebizond",
 			"khwarazmian-empire",
+			"seljuk-dynasty",
 			"sultanate-of-rum"
 		]
 	},
@@ -1243,6 +1244,7 @@
 		"from": "1262",
 		"to": "1266",
 		"parts": [
+			"kingdom-of-norway-872-1397",
 			"kingdom-of-scotland"
 		]
 	},

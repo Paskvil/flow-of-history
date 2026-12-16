@@ -28,6 +28,14 @@
 			"wd": "Q151624"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806-07-12"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q137218128",

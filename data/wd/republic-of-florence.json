@@ -23,5 +23,11 @@
 			"type": "replaces",
 			"wd": "Q3393334"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q47014250",
+			"name": "League of Cognac"
+		}
 	]
 }

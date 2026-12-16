@@ -35,5 +35,34 @@
 			"type": "replaces",
 			"wd": "Q700102"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806",
+			"to": "1813"
+		},
+		{
+			"wd": "Q154741",
+			"name": "Confederation of the Rhine",
+			"wiki": "Confederation_of_the_Rhine",
+			"from": "1806-07-12"
+		},
+		{
+			"wd": "Q151624",
+			"name": "German Confederation",
+			"wiki": "German_Confederation",
+			"from": "1815",
+			"to": "1866"
+		},
+		{
+			"wd": "Q1206012",
+			"name": "German Reich",
+			"wiki": "German_Reich",
+			"from": "1871",
+			"to": "1945"
+		}
 	]
 }

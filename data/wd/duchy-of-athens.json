@@ -16,6 +16,13 @@
 			"wd": "Q12560"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q204920",
+			"name": "Crown of Aragon",
+			"wiki": "Crown_of_Aragon"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q51071208",
@@ -83,7 +90,7 @@
 			"name": "Walter V, Count of Brienne",
 			"wiki": "Walter_V_of_Brienne",
 			"importance": 18,
-			"born": "1275",
+			"born": "1278",
 			"died": "1311-03-23",
 			"office": "Q51071208",
 			"from": "1308",

@@ -1,0 +1,81 @@
+{
+	"wd": "Q877619",
+	"name": "French Consulate",
+	"wiki": "French_Consulate",
+	"importance": 50,
+	"from": "1799-11-09",
+	"to": "1804-05-18",
+	"point": [
+		2,
+		47
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q71084"
+		},
+		{
+			"type": "follows",
+			"wd": "Q219817"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1131971",
+			"name": "First Consul",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q11916439",
+			"name": "consul",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
+			"office": "Q1131971",
+			"from": "1799-11-10",
+			"to": "1804-05-18"
+		},
+		{
+			"wd": "Q1663883",
+			"name": "Roger Ducos",
+			"wiki": "Roger_Ducos",
+			"importance": 25,
+			"born": "1747-07-25",
+			"died": "1816-03-16",
+			"office": "Q11916439",
+			"from": "1799-11-10",
+			"to": "1799-12-13"
+		},
+		{
+			"wd": "Q707712",
+			"name": "Charles-François Lebrun, duc de Plaisance",
+			"wiki": "Charles-François_Lebrun",
+			"importance": 24,
+			"born": "1739-03-19",
+			"died": "1824-06-16",
+			"office": "Q11916439",
+			"from": "1799-12-12",
+			"to": "1804-05-18"
+		},
+		{
+			"wd": "Q290045",
+			"name": "Jean Jacques Régis de Cambacérès",
+			"wiki": "Jean-Jacques-Régis_de_Cambacérès",
+			"importance": 28,
+			"born": "1753-10-18",
+			"died": "1824-03-08",
+			"office": "Q11916439",
+			"from": "1799-12-13",
+			"to": "1804-05-18"
+		}
+	]
+}

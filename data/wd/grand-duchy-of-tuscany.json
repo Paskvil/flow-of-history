@@ -23,5 +23,12 @@
 			"type": "replaces",
 			"wd": "Q2393278"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q698215",
+			"name": "Holy League",
+			"wiki": "Holy_League_(1571)"
+		}
 	]
 }

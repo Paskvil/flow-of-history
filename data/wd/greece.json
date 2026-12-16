@@ -16,6 +16,26 @@
 			"wd": "Q17765809"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1952-02-18"
+		},
+		{
+			"wd": "Q458",
+			"name": "European Union",
+			"wiki": "European_Union",
+			"from": "1981-01-01"
+		},
+		{
+			"wd": "Q8268",
+			"name": "eurozone",
+			"wiki": "Eurozone",
+			"from": "2001-01-01"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q3409203",

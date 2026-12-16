@@ -1934,7 +1934,7 @@
 			"wd": "Q596489",
 			"name": "Iuput I",
 			"wiki": "Iuput_I",
-			"importance": 15,
+			"importance": 16,
 			"born": "-900~c",
 			"died": "-900~c",
 			"office": "Q37110"
@@ -2196,7 +2196,7 @@
 		},
 		{
 			"wd": "Q705367",
-			"name": "Menkheperre (A)",
+			"name": "Menkheperre",
 			"wiki": "Menkheperre",
 			"importance": 23,
 			"born": "-1100~c",
@@ -2965,7 +2965,7 @@
 			"wd": "Q718214",
 			"name": "Osorkon IV",
 			"wiki": "Osorkon_IV",
-			"importance": 25,
+			"importance": 26,
 			"born": "-800~c",
 			"died": "-800~c",
 			"office": "Q37110"
@@ -2989,7 +2989,7 @@
 			"wd": "Q386681",
 			"name": "Pami",
 			"wiki": "Pami",
-			"importance": 25,
+			"importance": 26,
 			"born": "-900~c",
 			"died": "-800~c",
 			"office": "Q37110"
@@ -3971,20 +3971,20 @@
 			"office": "Q37110"
 		},
 		{
+			"wd": "Q880139",
+			"name": "Sheshi",
+			"importance": 4,
+			"born": "-1700~c",
+			"died": "-1700~c",
+			"office": "Q37110"
+		},
+		{
 			"wd": "Q14318465",
 			"name": "Sheshi",
 			"wiki": "Sheshi",
 			"importance": 25,
 			"born": "-1700~c",
 			"died": "-1600~c",
-			"office": "Q37110"
-		},
-		{
-			"wd": "Q880139",
-			"name": "Sheshi",
-			"importance": 4,
-			"born": "-1700~c",
-			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{
@@ -4000,7 +4000,7 @@
 			"wd": "Q781765",
 			"name": "Sheshonk IV",
 			"wiki": "Shoshenq_IV",
-			"importance": 22,
+			"importance": 23,
 			"born": "-900~c",
 			"died": "-784",
 			"office": "Q37110"
@@ -4025,7 +4025,7 @@
 			"wd": "Q878396",
 			"name": "Shoshenq III",
 			"wiki": "Shoshenq_III",
-			"importance": 27,
+			"importance": 28,
 			"born": "-900~c",
 			"died": "-797",
 			"office": "Q37110"
@@ -4034,7 +4034,7 @@
 			"wd": "Q21694324",
 			"name": "Shoshenq V",
 			"wiki": "Shoshenq_V",
-			"importance": 24,
+			"importance": 25,
 			"born": "-850~c",
 			"died": "-730~d",
 			"office": "Q37110"
@@ -4043,7 +4043,7 @@
 			"wd": "Q2016998",
 			"name": "Shoshenq VI",
 			"wiki": "Shoshenq_VI",
-			"importance": 21,
+			"importance": 22,
 			"died": "-786",
 			"office": "Q37110"
 		},
@@ -4331,7 +4331,7 @@
 			"wd": "Q4000742",
 			"name": "Tutkheperre Shoshenq",
 			"wiki": "Tutkheperre_Shoshenq",
-			"importance": 6,
+			"importance": 7,
 			"died": "-716~m",
 			"office": "Q37110"
 		},
