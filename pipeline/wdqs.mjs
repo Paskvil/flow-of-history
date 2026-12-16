@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 
 const ENDPOINT = "https://query.wikidata.org/sparql";
-const USER_AGENT = "flow-of-history/0.1 (open source history timeline; data pipeline)";
+const USER_AGENT = "flow-of-history/0.1 (https://github.com/Paskvil/flow-of-history)"; // Wikimedia asks for a contact in the UA
 const CACHE = new URL("../.cache/wdqs/", import.meta.url);
 const ENTITY = "http://www.wikidata.org/entity/";
 
