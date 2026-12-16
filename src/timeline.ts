@@ -16,6 +16,12 @@ export interface Hit {
 	events?: HistEvent[];
 }
 
+interface Pill {
+	d: Axis["dates"][number];
+	x: number;
+	tw: number;
+}
+
 interface Marker {
 	x: number;
 	x1?: number; // set for a war bracket
@@ -263,13 +269,14 @@ export class Timeline {
 		ctx.rect(0, AXIS, w, h - 2 * AXIS);
 		ctx.clip();
 		this.drawEventLinks();
-		this.drawDateLabels();
 		this.drawCursor();
 		ctx.restore();
 
 		this.axisRects = [];
 		this.drawAxis(0, true);
-		this.drawEras(TICKS);
+		const pills = this.datePills();
+		this.drawEras(TICKS, pills);
+		this.drawDateLabels(TICKS, pills);
 		this.drawEras(h - AXIS);
 		this.drawAxis(h - TICKS, false);
 	}
@@ -546,7 +553,7 @@ export class Timeline {
 	}
 
 	/** an era strip: each era as a bar with its name, overlapping ones (Eighty / Thirty Years' War) in two half rows */
-	private drawEras(y: number) {
+	private drawEras(y: number, pills: Pill[] = []) {
 		const { ctx, c, w } = this;
 		ctx.fillStyle = c.deep;
 		ctx.fillRect(0, y, w, ERAS);
@@ -561,7 +568,10 @@ export class Timeline {
 			ctx.fillStyle = hot ? "hsl(40 50% 36%)" : "hsl(40 38% 22%)";
 			ctx.fillRect(x0, ey, x1 - x0, eh);
 			this.axisRects.push({ x0, x1, y0: ey, y1: ey + eh, item: e });
-			if (eh >= 10) this.label(e.name, x0, x1, ey + eh / 2, this.font.era, hot ? c.strong : "hsl(40 60% 78%)");
+			// the name starts after any date label in its way
+			let lx = Math.max(x0, 0);
+			for (const p of pills) if (p.x <= lx + this.measure(e.name, this.font.era) + 8 && p.x + p.tw >= lx) lx = Math.max(lx, p.x + p.tw);
+			if (eh >= 10) this.label(e.name, lx, x1, ey + eh / 2, this.font.era, hot ? c.strong : "hsl(40 60% 78%)");
 		});
 		for (const d of this.axis.dates) {
 			const x = Math.round(this.X(d.f));
@@ -572,26 +582,32 @@ export class Timeline {
 		}
 	}
 
-	/** key dates: a small label at the top of the chart, next to its line */
-	private drawDateLabels() {
-		const { ctx, c } = this;
-		ctx.font = this.font.small;
-		ctx.textBaseline = "middle";
+	/** where the key-date labels go: right of their line, skipping those that would overlap the previous one */
+	private datePills(): Pill[] {
+		const out: Pill[] = [];
 		let free = -Infinity;
 		for (const d of [...this.axis.dates].sort((a, b) => a.f - b.f)) {
 			const x = Math.round(this.X(d.f));
 			const tw = this.measure(d.label, this.font.small) + 10;
 			if (x + tw < 0 || x > this.w || x < free) continue;
-			const y = AXIS + 3;
+			out.push({ d, x, tw });
+			free = x + tw + 4;
+		}
+		return out;
+	}
+
+	/** key dates: a label in the top era strip, right of its line (the chart's top row holds the "pinned ×" and region names) */
+	private drawDateLabels(y: number, pills: Pill[]) {
+		const { ctx, c } = this;
+		ctx.font = this.font.small;
+		ctx.textBaseline = "middle";
+		for (const { d, x, tw } of pills) {
 			const hot = this.axisHover === d;
 			ctx.fillStyle = hot ? c.gold : c.deep;
-			ctx.globalAlpha = hot ? 1 : 0.85;
-			ctx.fillRect(x, y, tw, 15);
-			ctx.globalAlpha = 1;
+			ctx.fillRect(x, y + 1, tw, ERAS - 2);
 			ctx.fillStyle = hot ? c.deep : c.gold;
-			ctx.fillText(d.label, x + 5, y + 8);
-			this.axisRects.push({ x0: x, x1: x + tw, y0: y, y1: y + 15, item: d });
-			free = x + tw + 4;
+			ctx.fillText(d.label, x + 5, y + ERAS / 2 + 0.5);
+			this.axisRects.push({ x0: x, x1: x + tw, y0: y, y1: y + ERAS, item: d });
 		}
 	}
 
