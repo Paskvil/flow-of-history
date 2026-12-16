@@ -22,9 +22,12 @@ export interface Layout {
 }
 
 export const HEADER = 26; // group header height
-export const LANE = 36; // lane height: name line + bar
-export const NAME_H = 13; // name line above the bar
+export const NAME_H = 13; // name line at the top of a lane
+export const WARS_H = 15; // between name and bar: up to 3 rows of war bars (the selected polity's events)
+export const BAR_Y = NAME_H + WARS_H; // bar top, relative to the lane
 export const BAR_H = 19;
+export const WAR_PITCH = 5; // a war row: 4 px bar + 1 px gap
+export const LANE = BAR_Y + BAR_H + 3; // lane height
 const GAP_YEARS = 2; // minimum gap between two polities in one lane
 
 const PINNED: Region = { id: "pinned", name: "pinned" };

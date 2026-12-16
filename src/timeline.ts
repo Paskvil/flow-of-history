@@ -1,9 +1,11 @@
 // the canvas: viewport (time <-> px), drawing, hit testing and pointer/wheel/keyboard input
 
-import { endOf, eventDates, formatDate, formatYear, NOW, type HistEvent, type Polity, type Ruler } from "./data";
-import { BAR_H, groupHeight, HEADER, LANE, laneY, NAME_H, type Group, type Layout } from "./layout";
+import { endOf, eventDates, formatDate, formatYear, NOW, type Axis, type AxisItem, type HistEvent, type Polity, type Ruler } from "./data";
+import { BAR_H, BAR_Y, groupHeight, HEADER, LANE, laneY, NAME_H, WAR_PITCH, type Group, type Layout } from "./layout";
 
-export const AXIS = 28; // height of the top and bottom axis strips
+const TICKS = 28; // the year labels
+const ERAS = 16; // the era strip, between the year labels and the chart
+export const AXIS = TICKS + ERAS; // height of the top and bottom axis strips
 export const MAX_PPY = 100; // max zoom: px per year
 
 export interface Hit {
@@ -25,6 +27,7 @@ export interface Hooks {
 	hue(p: Polity): number;
 	onClick(hit: Hit | null, year: number, e: MouseEvent): void;
 	onView(): void; // the visible range changed (for the URL)
+	onAxis(item: AxisItem, e: MouseEvent): void; // an era or a key date was clicked
 }
 
 const css = (name: string) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
@@ -39,7 +42,9 @@ export class Timeline {
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
 	matches = new Set<Polity | Ruler>(); // search matches, outlined
-	eventStyle: "a" | "b" | "c" = "a"; // temporary: comparing marker designs (`es=` in the URL)
+	axis: Axis = { eras: [], dates: [] };
+	private axisRects: { x0: number; x1: number; y0: number; y1: number; item: AxisItem }[] = [];
+	private axisHover: AxisItem | null = null;
 	focusEvent: HistEvent | null = null; // the event in the panel: its participants stay linked
 	partName: (id: string) => string = (id) => id;
 	private evBy = new Map<string, HistEvent[]>(); // polity id -> its events that are shown
@@ -61,7 +66,7 @@ export class Timeline {
 		strong: css("--text-strong"),
 		gold: css("--gold"),
 	};
-	private font = { name: `600 12px "Schibsted Grotesk", sans-serif`, small: `500 11px "Schibsted Grotesk", sans-serif`, ruler: `11.5px "Schibsted Grotesk", sans-serif`, badge: `700 10px "Schibsted Grotesk", sans-serif` };
+	private font = { name: `600 12px "Schibsted Grotesk", sans-serif`, small: `500 11px "Schibsted Grotesk", sans-serif`, ruler: `11.5px "Schibsted Grotesk", sans-serif`, badge: `700 10px "Schibsted Grotesk", sans-serif`, era: `600 10.5px "Schibsted Grotesk", sans-serif` };
 	private static BAND_BG = "hsl(345 50% 7%)"; // muted burgundy at about the lightness of --prussian
 	private static PINNED_LABEL = "pinned ×";
 
@@ -202,6 +207,7 @@ export class Timeline {
 		ctx.rect(0, AXIS, w, h - 2 * AXIS);
 		ctx.clip();
 		this.drawGrid();
+		this.drawEraStripes();
 		ctx.restore();
 
 		const inView = (p: Polity) => {
@@ -257,11 +263,15 @@ export class Timeline {
 		ctx.rect(0, AXIS, w, h - 2 * AXIS);
 		ctx.clip();
 		this.drawEventLinks();
+		this.drawDateLabels();
 		this.drawCursor();
 		ctx.restore();
 
+		this.axisRects = [];
 		this.drawAxis(0, true);
-		this.drawAxis(h - AXIS, false);
+		this.drawEras(TICKS);
+		this.drawEras(h - AXIS);
+		this.drawAxis(h - TICKS, false);
 	}
 
 	private drawPolity(p: Polity, ly: number) {
@@ -270,7 +280,7 @@ export class Timeline {
 		const x0 = this.X(p.f - p.ff / 2);
 		const end = endOf(p);
 		const x1 = this.X(end + (p.tf ?? 0) / 2);
-		const by = ly + NAME_H;
+		const by = ly + BAR_Y;
 		const hot = this.hover?.polity === p || this.highlight === p.id;
 
 		// bar, with faded ends where the dates are uncertain
@@ -326,66 +336,52 @@ export class Timeline {
 
 	/**
 	 * a polity's event markers in screen coordinates - shared by drawing and hit testing.
-	 * styles (being compared): a = big diamonds in the name row, b = clusters of nearby events as a numbered badge,
-	 * c = a thin line through the bar under each diamond (the whole bar height is clickable near it)
+	 * wars: bars in up to 3 rows between the name and the bar (more overlapping ones share the top row),
+	 * the rest: diamonds on the bar's top edge, nearby ones merged into a numbered badge
 	 */
 	private markers(p: Polity, ly: number): Marker[] {
-		const y = ly + NAME_H;
+		const y = ly + BAR_Y;
 		const out: Marker[] = [];
 		const dots: Marker[] = [];
-		const rows: number[] = []; // overlapping wars stack upwards, 4 px apart
+		const rows: number[] = [];
 		for (const e of this.evBy.get(p.id)!) {
 			const x = this.X(e.f);
 			if (e.kind === "war") {
-				const x1 = Math.max(this.X(e.t ?? e.f), x + 2);
+				const x1 = Math.max(this.X(e.t ?? e.f), x + 3);
 				let row = rows.findIndex((end) => end < x - 2);
 				if (row < 0) row = rows.push(0) - 1;
 				rows[row] = x1;
-				if (x1 >= 0 && x <= this.w && row < 3) out.push({ x, x1, y: y - row * 4, events: [e] });
+				if (x1 >= 0 && x <= this.w) out.push({ x, x1, y: y - (Math.min(row, 2) + 1) * WAR_PITCH, events: [e] });
 			} else if (x >= -8 && x <= this.w + 8) dots.push({ x, y, events: [e] });
 		}
-		if (this.eventStyle === "b") {
-			// nearby events merge into one badge
-			dots.sort((m, n) => m.x - n.x);
-			for (const d of dots) {
-				const last = out.at(-1);
-				if (last && last.x1 === undefined && d.x - last.x < 14) {
-					last.events.push(...d.events);
-					last.x = (last.x * (last.events.length - 1) + d.x) / last.events.length;
-				} else out.push(d);
-			}
-			return out;
+		dots.sort((m, n) => m.x - n.x);
+		let last: Marker | null = null;
+		for (const d of dots) {
+			if (last && d.x - last.x < 14) {
+				last.events.push(...d.events);
+				last.x = (last.x * (last.events.length - 1) + d.x) / last.events.length;
+			} else out.push((last = d));
 		}
-		return out.concat(dots);
+		return out;
 	}
 
 	private drawEvents(p: Polity, ly: number) {
 		const { ctx, c } = this;
-		const style = this.eventStyle;
 		for (const m of this.markers(p, ly)) {
-			const hot = m.events.some((e) => this.hover?.event === e || this.focusEvent === e) || (this.hover?.cluster && this.hover.cluster === m.events[0]);
+			const hot = m.events.some((e) => this.hover?.event === e || this.focusEvent === e) || (!!this.hover?.cluster && this.hover.cluster === m.events[0]);
 			const color = hot ? c.gold : c.strong;
 			if (m.x1 !== undefined) {
-				// war: a bracket over its years
+				// war: a bar over its years, with end caps
 				ctx.fillStyle = color;
-				ctx.globalAlpha = hot ? 1 : 0.55;
-				ctx.fillRect(m.x, m.y - 2, m.x1 - m.x, 2);
-				ctx.fillRect(m.x, m.y - 5, 1, 5);
-				ctx.fillRect(m.x1 - 1, m.y - 5, 1, 5);
+				ctx.globalAlpha = hot ? 1 : 0.6;
+				ctx.fillRect(m.x, m.y, m.x1 - m.x, WAR_PITCH - 1);
 				ctx.globalAlpha = 1;
 				continue;
 			}
-			if (style === "c") {
-				// a stripe through the bar: the whole bar height is the target
-				ctx.fillStyle = color;
-				ctx.globalAlpha = hot ? 0.7 : 0.3;
-				ctx.fillRect(Math.round(m.x) - 2, m.y, 5, BAR_H);
-				ctx.globalAlpha = 1;
-			}
-			if (style === "b" && m.events.length > 1) {
+			if (m.events.length > 1) {
 				const label = String(m.events.length);
 				ctx.font = this.font.badge;
-				const r = Math.max(7, this.measure(label, this.font.badge) / 2 + 3);
+				const r = Math.max(7.5, this.measure(label, this.font.badge) / 2 + 3.5);
 				ctx.beginPath();
 				ctx.arc(m.x, m.y, r, 0, Math.PI * 2);
 				ctx.fillStyle = color;
@@ -400,7 +396,7 @@ export class Timeline {
 				ctx.textAlign = "left";
 				continue;
 			}
-			const r = (style === "a" ? 6.5 : 4) + (hot ? 1.5 : 0);
+			const r = 6.5 + (hot ? 1.5 : 0);
 			ctx.beginPath();
 			ctx.moveTo(m.x, m.y - r);
 			ctx.lineTo(m.x + r, m.y);
@@ -426,7 +422,7 @@ export class Timeline {
 				if (!at) continue;
 				const top = at.group.pinned ? AXIS : this.plotTop;
 				const bottom = at.group.pinned ? this.plotTop : this.h - AXIS;
-				ys.push(clamp(laneY(at.group, at.lane) + this.areaTop(at.group) + NAME_H, top, bottom));
+				ys.push(clamp(laneY(at.group, at.lane) + this.areaTop(at.group) + BAR_Y, top, bottom));
 			}
 			if (ys.length < 2) continue;
 			const x = Math.round(this.X(e.f)) + 0.5;
@@ -490,8 +486,8 @@ export class Timeline {
 			const ax = this.X(endOf(pred));
 			const bx = this.X(p.f);
 			if (Math.max(ax, bx) < 0 || Math.min(ax, bx) > this.w) continue;
-			const ay = laneY(from.group, from.lane) + this.areaTop(from.group) + NAME_H + BAR_H / 2;
-			const by = laneY(to.group, to.lane) + this.areaTop(to.group) + NAME_H + BAR_H / 2;
+			const ay = laneY(from.group, from.lane) + this.areaTop(from.group) + BAR_Y + BAR_H / 2;
+			const by = laneY(to.group, to.lane) + this.areaTop(to.group) + BAR_Y + BAR_H / 2;
 			// long connectors cross everything in between: only for the polity in focus
 			const focus = [this.highlight, this.hover?.polity.id];
 			const hot = focus.includes(p.id) || focus.includes(id);
@@ -531,8 +527,86 @@ export class Timeline {
 		ctx.globalAlpha = 1;
 	}
 
+	/** behind the lanes: a faint stripe over each era, a faint line at each key date */
+	private drawEraStripes() {
+		const { ctx, c } = this;
+		ctx.fillStyle = c.gold;
+		for (const e of this.axis.eras) {
+			const x0 = this.X(e.f);
+			const x1 = this.X(endOf(e));
+			if (x1 < 0 || x0 > this.w) continue;
+			ctx.globalAlpha = this.axisHover === e ? 0.09 : 0.045;
+			ctx.fillRect(x0, AXIS, x1 - x0, this.h - 2 * AXIS);
+		}
+		for (const d of this.axis.dates) {
+			ctx.globalAlpha = this.axisHover === d ? 0.8 : 0.35;
+			ctx.fillRect(Math.round(this.X(d.f)), AXIS, 1, this.h - 2 * AXIS);
+		}
+		ctx.globalAlpha = 1;
+	}
+
+	/** an era strip: each era as a bar with its name, overlapping ones (Eighty / Thirty Years' War) in two half rows */
+	private drawEras(y: number) {
+		const { ctx, c, w } = this;
+		ctx.fillStyle = c.deep;
+		ctx.fillRect(0, y, w, ERAS);
+		const eras = this.axis.eras;
+		eras.forEach((e, i) => {
+			const x0 = this.X(e.f);
+			const x1 = Math.max(this.X(endOf(e)), x0 + 2);
+			if (x1 < 0 || x0 > w) return;
+			const clash = eras.findIndex((o, j) => j !== i && o.f < endOf(e) && e.f < endOf(o));
+			const [ey, eh] = clash < 0 ? [y + 2, ERAS - 4] : [y + 2 + (clash < i ? (ERAS - 4) / 2 : 0), (ERAS - 4) / 2 - 1];
+			const hot = this.axisHover === e;
+			ctx.fillStyle = hot ? "hsl(40 50% 36%)" : "hsl(40 38% 22%)";
+			ctx.fillRect(x0, ey, x1 - x0, eh);
+			this.axisRects.push({ x0, x1, y0: ey, y1: ey + eh, item: e });
+			if (eh >= 10) this.label(e.name, x0, x1, ey + eh / 2, this.font.era, hot ? c.strong : "hsl(40 60% 78%)");
+		});
+		for (const d of this.axis.dates) {
+			const x = Math.round(this.X(d.f));
+			if (x < -4 || x > w + 4) continue;
+			ctx.fillStyle = c.gold;
+			ctx.fillRect(x, y, 1, ERAS);
+			this.axisRects.push({ x0: x - 4, x1: x + 4, y0: y, y1: y + ERAS, item: d });
+		}
+	}
+
+	/** key dates: a small label at the top of the chart, next to its line */
+	private drawDateLabels() {
+		const { ctx, c } = this;
+		ctx.font = this.font.small;
+		ctx.textBaseline = "middle";
+		let free = -Infinity;
+		for (const d of [...this.axis.dates].sort((a, b) => a.f - b.f)) {
+			const x = Math.round(this.X(d.f));
+			const tw = this.measure(d.label, this.font.small) + 10;
+			if (x + tw < 0 || x > this.w || x < free) continue;
+			const y = AXIS + 3;
+			const hot = this.axisHover === d;
+			ctx.fillStyle = hot ? c.gold : c.deep;
+			ctx.globalAlpha = hot ? 1 : 0.85;
+			ctx.fillRect(x, y, tw, 15);
+			ctx.globalAlpha = 1;
+			ctx.fillStyle = hot ? c.deep : c.gold;
+			ctx.fillText(d.label, x + 5, y + 8);
+			this.axisRects.push({ x0: x, x1: x + tw, y0: y, y1: y + 15, item: d });
+			free = x + tw + 4;
+		}
+	}
+
+	/** an era or key date at (x, y) */
+	axisHit(x: number, y: number) {
+		for (let i = this.axisRects.length - 1; i >= 0; i--) {
+			const r = this.axisRects[i];
+			if (x >= r.x0 && x <= r.x1 && y >= r.y0 && y <= r.y1) return r.item;
+		}
+		return null;
+	}
+
 	private drawAxis(y: number, isTop: boolean) {
 		const { ctx, c, w } = this;
+		const AXIS = TICKS; // the year-label strip only
 		ctx.fillStyle = c.deep;
 		ctx.fillRect(0, y, w, AXIS);
 		ctx.fillStyle = c.rule;
@@ -608,34 +682,35 @@ export class Timeline {
 			const within = cy - laneY(g, lane);
 			const tol = 3 / this.ppy; // a few px of slack for thin bars
 			const polities = g.lanes[lane].polities;
-			// event markers first: the nearest within a few px wins, a diamond/badge over a war bracket
-			{
+			// event markers first: diamonds/badges within a few px win, then the war bar under the pointer (the shortest)
+			if (within >= NAME_H - 1 && within <= BAR_Y + 7) {
 				const ly = laneY(g, lane) + this.areaTop(g);
-				const top = this.eventStyle === "c" ? NAME_H + BAR_H : NAME_H + 6;
-				if (within >= NAME_H - 14 && within <= top) {
-					let best: Hit | null = null;
-					let bestD = Infinity;
-					for (const q of polities) {
-						if (!this.evBy.has(q.id)) continue;
-						for (const m of this.markers(q, ly)) {
-							let d: number;
-							if (m.x1 !== undefined) d = Math.abs(within - (m.y - ly) + 1) <= 3 && x >= m.x - 3 && x <= m.x1 + 3 ? 8 + (m.x1 - m.x) / 1e4 : Infinity; // wars lose to dots, shorter wars first
-							else d = Math.abs(x - m.x);
-							const reach = this.eventStyle === "b" && m.events.length > 1 ? 9 : 7;
-							if (d <= (m.x1 !== undefined ? 9 : reach) && d < bestD) {
-								bestD = d;
-								best = m.events.length > 1 ? { polity: q, cluster: m.events[0], events: m.events } : { polity: q, event: m.events[0] };
-							}
+				let best: Hit | null = null;
+				let bestD = Infinity;
+				for (const q of polities) {
+					if (!this.evBy.has(q.id)) continue;
+					for (const m of this.markers(q, ly)) {
+						const d =
+							m.x1 !== undefined
+								? y >= m.y - 0.5 && y < m.y + WAR_PITCH + 0.5 && x >= m.x - 2 && x <= m.x1 + 2
+									? 9 + (m.x1 - m.x) / 1e5
+									: Infinity
+								: Math.abs(x - m.x) <= 8 && Math.abs(y - m.y) <= 9
+									? Math.abs(x - m.x)
+									: Infinity;
+						if (d < bestD) {
+							bestD = d;
+							best = m.events.length > 1 ? { polity: q, cluster: m.events[0], events: m.events } : { polity: q, event: m.events[0] };
 						}
 					}
-					if (best) return best;
 				}
+				if (best) return best;
 			}
 			// a ruler term first, topmost (drawn last) first: terms can stick out over a neighbour's bar
-			if (within >= NAME_H && within <= NAME_H + BAR_H)
+			if (within >= BAR_Y && within <= BAR_Y + BAR_H)
 				for (let i = polities.length - 1; i >= 0; i--) {
 					const q = polities[i];
-					const row = Math.floor(((within - NAME_H) / BAR_H) * q.rows);
+					const row = Math.floor(((within - BAR_Y) / BAR_H) * q.rows);
 					const ruler = q.rulers?.find((r) => (r.alone || (r.row === row && r.row < q.rows)) && r.f - tol <= yr && yr <= endOf(r) + tol);
 					if (ruler) return { polity: q, ruler };
 				}
@@ -692,7 +767,10 @@ export class Timeline {
 					drag.y = e.clientY;
 				}
 			}
-			this.setHover(drag?.moved ? null : this.hitTest(e.offsetX, e.offsetY), e);
+			const item = drag?.moved ? null : this.axisHit(e.offsetX, e.offsetY);
+			this.axisHover = item;
+			this.setHover(drag?.moved || item ? null : this.hitTest(e.offsetX, e.offsetY), e);
+			if (item) this.showAxisTip(item, e);
 			if (!drag?.moved && this.onPinnedLabel(e.offsetX, e.offsetY)) this.canvas.classList.add("over");
 			this.redraw();
 		});
@@ -700,13 +778,20 @@ export class Timeline {
 			const click = drag && !drag.moved;
 			drag = null;
 			cv.classList.remove("dragging");
-			if (click) this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
+			if (!click) return;
+			const item = this.axisHit(e.offsetX, e.offsetY);
+			if (item) this.hooks.onAxis(item, e);
+			else this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
 		});
 		cv.addEventListener("auxclick", (e) => {
-			if (e.button === 1) this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
+			if (e.button !== 1) return;
+			const item = this.axisHit(e.offsetX, e.offsetY);
+			if (item) this.hooks.onAxis(item, e);
+			else this.hooks.onClick(this.hitTest(e.offsetX, e.offsetY), this.year(e.offsetX), e);
 		});
 		cv.addEventListener("pointerleave", () => {
 			this.mouse = null;
+			this.axisHover = null;
 			this.setHover(null);
 			this.redraw();
 		});
@@ -723,6 +808,19 @@ export class Timeline {
 			else return;
 			e.preventDefault();
 		});
+	}
+
+	private showAxisTip(item: AxisItem, e: PointerEvent) {
+		this.canvas.classList.add("over");
+		this.tip.hidden = false;
+		this.tip.innerHTML = "";
+		const strong = document.createElement("strong");
+		strong.textContent = item.name;
+		const span = document.createElement("span");
+		span.textContent = "label" in item ? `${formatDate(item.from)} · click: who was there` : dateRange(item);
+		this.tip.append(strong, span);
+		const r = this.canvas.getBoundingClientRect();
+		this.tip.style.transform = `translate(${r.left + Math.min(e.offsetX + 14, r.width - this.tip.offsetWidth - 8)}px, ${r.top + e.offsetY + 18}px)`;
 	}
 
 	private setHover(hit: Hit | null, e?: PointerEvent) {

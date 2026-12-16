@@ -2,7 +2,7 @@ import "paskvil-design/fonts.css";
 import "paskvil-design/tokens.css";
 import "./style.css";
 
-import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type HistEvent, type Polity, type Ruler } from "./data";
+import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type AxisItem, type HistEvent, type Polity, type Ruler } from "./data";
 import { layout, topRegion } from "./layout";
 import { lineage } from "./lineage";
 import { buildIndex, search, type Entry } from "./search";
@@ -52,10 +52,10 @@ const timeline = new Timeline($("#timeline"), $("#tip"), {
 	hue: (p) => hues.get(topRegion(p)) ?? 0,
 	onClick,
 	onView: () => saveHash(),
+	onAxis,
 });
+if (manifest.axis) timeline.axis = manifest.axis;
 timeline.partName = (id) => byId.get(id)?.name ?? id;
-const es = hash.get("es");
-if (es === "a" || es === "b" || es === "c") timeline.eventStyle = es;
 
 let saveTimer = 0;
 let selected: string | null = null;
@@ -72,7 +72,6 @@ function saveHash() {
 		if (!fullRange()) h.set("tr", range.join(","));
 		if (selected) h.set("p", selected);
 		if (focused) h.set("ev", focused.id);
-		if (timeline.eventStyle !== "a") h.set("es", timeline.eventStyle);
 		if (timeline.pinnedYear !== null) h.set("y", timeline.pinnedYear.toFixed(2));
 		history.replaceState(null, "", "#" + h.toString().replaceAll("%2C", ","));
 	}, 250);
@@ -233,6 +232,22 @@ function onClick(hit: Hit | null, year: number, e: MouseEvent) {
 	else if (hit?.ruler) ensureIndex().then(() => showPolity(hit.polity, hit.ruler)); // a ruler's reigns can be in any chunk
 	else if (hit) showPolity(hit.polity);
 	else showYear(year);
+}
+
+/** an era: its event panel if we have it, else Wikipedia. a key date: who was there that year. ctrl/middle: Wikipedia */
+function onAxis(item: AxisItem, e: MouseEvent) {
+	const wiki = () => window.open(wikiUrl(item.wiki), "_blank", "noopener");
+	if (e.ctrlKey || e.metaKey || e.button === 1) return wiki();
+	if ("label" in item) return showYear(item.f);
+	loadEvents(manifest).then((list) => {
+		const ev = list.find((x) => x.wiki === item.wiki);
+		if (!ev) return wiki();
+		if (!events) {
+			events = list;
+			for (const x of list) evById.set(x.id, x);
+		}
+		showEvent(ev);
+	});
 }
 
 function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {

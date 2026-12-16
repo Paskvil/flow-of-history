@@ -61,7 +61,6 @@ button:focus-visible {
 }
 
 .wordmark span {
-	margin-left: 0.5ch;
 	color: var(--text-dim);
 	font-weight: 400;
 }

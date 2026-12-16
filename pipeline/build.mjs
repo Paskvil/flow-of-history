@@ -157,6 +157,13 @@ for (const f of await readDir("data/wd-events/"))
 	}
 events.sort((a, b) => a.f - b.f);
 
+// the time axes: era-defining wars and key dates, hand-curated
+const axisSrc = await readJson("data/curated/axis.json");
+const axis = {
+	eras: axisSrc.eras.map((e) => ({ name: e.name, wiki: e.wiki, ...span(e.from, e.to) })),
+	dates: axisSrc.dates.map((d) => ({ label: d.label, name: d.name, wiki: d.wiki, ...span(d.at, null) })),
+};
+
 // write: hashed immutable chunks + an uncached manifest pointing at them
 const OUT = new URL("public/data/", root);
 // clear the old files but keep the folder (the dev server stops serving a re-created public/ subfolder)
@@ -180,7 +187,7 @@ for (const [chunk, data] of [...rulerChunks].sort()) {
 	sizes[file] = size;
 }
 const regionsOut = regions.map(({ id, name, hue, children }) => ({ id, name, hue, children: children.map(({ id, name }) => ({ id, name })) }));
-await writeFile(new URL("manifest.json", OUT), JSON.stringify({ v: 1, built: new Date().toISOString(), regions: regionsOut, polities: polFile, rulers, events: evFile }));
+await writeFile(new URL("manifest.json", OUT), JSON.stringify({ v: 1, built: new Date().toISOString(), regions: regionsOut, polities: polFile, rulers, events: evFile, axis }));
 await writeFile(new URL(".cache/build-report.json", root), JSON.stringify(report, null, 1));
 
 const nRulers = [...rulerChunks.values()].reduce((n, c) => n + Object.values(c).reduce((m, r) => m + r.length, 0), 0);

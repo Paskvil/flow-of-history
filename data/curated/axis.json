@@ -1,0 +1,29 @@
+{
+	"eras": [
+		{ "name": "Greco-Persian Wars", "wiki": "Greco-Persian_Wars", "from": "-498", "to": "-448" },
+		{ "name": "Peloponnesian War", "wiki": "Peloponnesian_War", "from": "-430", "to": "-403" },
+		{ "name": "Alexander's conquest of Persia", "wiki": "Wars_of_Alexander_the_Great", "from": "-333", "to": "-329" },
+		{ "name": "Punic Wars", "wiki": "Punic_Wars", "from": "-263", "to": "-145" },
+		{ "name": "Gallic Wars", "wiki": "Gallic_Wars", "from": "-57", "to": "-49" },
+		{ "name": "Crusades", "wiki": "Crusades", "from": "1096", "to": "1291" },
+		{ "name": "Hundred Years' War", "wiki": "Hundred_Years'_War", "from": "1337", "to": "1453" },
+		{ "name": "Eighty Years' War", "wiki": "Eighty_Years'_War", "from": "1568", "to": "1648" },
+		{ "name": "Thirty Years' War", "wiki": "Thirty_Years'_War", "from": "1618", "to": "1648" },
+		{ "name": "Great Northern War", "wiki": "Great_Northern_War", "from": "1700", "to": "1721" },
+		{ "name": "War of the Spanish Succession", "wiki": "War_of_the_Spanish_Succession", "from": "1701", "to": "1714" },
+		{ "name": "Seven Years' War", "wiki": "Seven_Years'_War", "from": "1756", "to": "1763" },
+		{ "name": "Napoleonic Wars", "wiki": "Napoleonic_Wars", "from": "1803", "to": "1815" },
+		{ "name": "World War I", "wiki": "World_War_I", "from": "1914-07-28", "to": "1918-11-11" },
+		{ "name": "World War II", "wiki": "World_War_II", "from": "1939-09-01", "to": "1945-09-02" },
+		{ "name": "Cold War", "wiki": "Cold_War", "from": "1947", "to": "1991" }
+	],
+	"dates": [
+		{ "label": "Great Pyramid", "name": "Great Pyramid of Giza built", "wiki": "Great_Pyramid_of_Giza", "at": "-2559?" },
+		{ "label": "first Olympics", "name": "first Olympic Games", "wiki": "Ancient_Olympic_Games", "at": "-775" },
+		{ "label": "Caesar murdered", "name": "assassination of Julius Caesar", "wiki": "Assassination_of_Julius_Caesar", "at": "-43" },
+		{ "label": "fall of Rome", "name": "fall of the Western Roman Empire", "wiki": "Fall_of_the_Western_Roman_Empire", "at": "476" },
+		{ "label": "Columbus", "name": "Columbus reaches the Americas", "wiki": "Voyages_of_Christopher_Columbus", "at": "1492" },
+		{ "label": "Great Depression", "name": "Wall Street crash, Great Depression begins", "wiki": "Great_Depression", "at": "1929" },
+		{ "label": "Berlin Wall falls", "name": "fall of the Berlin Wall", "wiki": "Fall_of_the_Berlin_Wall", "at": "1989-11-09" }
+	]
+}

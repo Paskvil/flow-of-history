@@ -61,7 +61,15 @@ interface Manifest {
 	polities: string;
 	rulers: Record<string, string>;
 	events?: string;
+	axis?: Axis;
 }
+
+/** the time axes: era-defining wars (with a stripe through the chart) and key dates, hand-curated */
+export interface Axis {
+	eras: (Span & { name: string; wiki: string })[];
+	dates: (Span & { label: string; name: string; wiki: string })[];
+}
+export type AxisItem = Axis["eras"][number] | Axis["dates"][number];
 
 const BASE = "/data/";
 
