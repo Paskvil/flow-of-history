@@ -1,0 +1,806 @@
+{
+	"rulers": [
+		{
+			"wd": "Q44387",
+			"name": "Darius I",
+			"wiki": "Darius_I",
+			"from": "-515",
+			"to": "-515",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Persian"
+			}
+		},
+		{
+			"wd": "Q44387",
+			"name": "Darius I",
+			"wiki": "Darius_I",
+			"from": "-491",
+			"to": "-491",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Persian"
+			}
+		},
+		{
+			"wd": "Q129165",
+			"name": "Xerxes I",
+			"wiki": "Xerxes_I",
+			"from": "-485",
+			"to": "-478",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Persian"
+			}
+		},
+		{
+			"wd": "Q554861",
+			"name": "Dromichaetes",
+			"wiki": "Dromichaetes",
+			"from": "-299",
+			"to": "-299",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Tribal kings"
+			}
+		},
+		{
+			"wd": "Q3499958",
+			"name": "Pleuratus",
+			"wiki": "Pleuratus",
+			"from": "-212",
+			"to": "-207",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Tribal kings"
+			}
+		},
+		{
+			"wd": "Q3027476",
+			"name": "Diegylis",
+			"wiki": "Diegylis",
+			"from": "-144",
+			"to": "-144",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Tribal kings"
+			}
+		},
+		{
+			"wd": "Q12881404",
+			"name": "Mostis",
+			"wiki": "Mostis",
+			"from": "-129",
+			"to": "-89",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Tribal kings"
+			}
+		},
+		{
+			"wd": "Q8065539",
+			"name": "Zalmodegicus",
+			"wiki": "Zalmodegicus",
+			"from": "-199",
+			"to": "-199",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q3429312",
+			"name": "Rhemaxos",
+			"wiki": "Rhemaxos",
+			"from": "-199",
+			"to": "-199",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q7376178",
+			"name": "Rubobostes",
+			"wiki": "Rubobostes",
+			"from": "-199",
+			"to": "-199",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q3575706",
+			"name": "Zoltes",
+			"wiki": "Zoltes",
+			"from": "-199",
+			"to": "-199",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q5273877",
+			"name": "Dicomes",
+			"wiki": "Dicomes",
+			"from": "1",
+			"to": "10",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q7321270",
+			"name": "Rholes",
+			"wiki": "Rholes",
+			"from": "1",
+			"to": "10",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q5221823",
+			"name": "Dapyx",
+			"wiki": "Dapyx",
+			"from": "1",
+			"to": "10",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q8075954",
+			"name": "Zyraxes",
+			"wiki": "Zyraxes",
+			"from": "1",
+			"to": "10",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q309869",
+			"name": "Burebista",
+			"wiki": "Burebista",
+			"from": "-43",
+			"to": "-43",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q15091905",
+			"name": "Deceneus",
+			"wiki": "Deceneus",
+			"from": "-43",
+			"to": "-26",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"name": "Thiamarkos",
+			"from": "1",
+			"to": "10",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q241597",
+			"name": "Cotiso",
+			"wiki": "Cotiso",
+			"from": "-39?",
+			"to": "-8?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q5155232",
+			"name": "Comosicus",
+			"wiki": "Comosicus",
+			"from": "-8",
+			"to": "30",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q12740540",
+			"name": "Scorilo",
+			"wiki": "Scorilo",
+			"from": "70",
+			"to": "70",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q28928",
+			"name": "Decebalus",
+			"wiki": "Decebalus",
+			"from": "106",
+			"to": "106",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
+			"wd": "Q15824079",
+			"name": "Comontorius",
+			"wiki": "Comontorius",
+			"from": "-276?",
+			"to": "-276?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Celtic rulers in Thrace / Celtic rulers of Tylis in Thrace"
+			}
+		},
+		{
+			"wd": "Q5054871",
+			"name": "Cavarus",
+			"wiki": "Cavarus",
+			"from": "-211",
+			"to": "-211",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Celtic rulers in Thrace / Celtic rulers of Tylis in Thrace"
+			}
+		},
+		{
+			"wd": "Q130650",
+			"name": "Philip II of Macedon",
+			"wiki": "Philip_II_of_Macedon",
+			"from": "-340",
+			"to": "-335",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Greek-Macedonian"
+			}
+		},
+		{
+			"wd": "Q8409",
+			"name": "Alexander the Great",
+			"wiki": "Alexander_the_Great",
+			"from": "-334",
+			"to": "-322",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Greek-Macedonian"
+			}
+		},
+		{
+			"wd": "Q32133",
+			"name": "Lysimachus",
+			"wiki": "Lysimachus",
+			"from": "-322",
+			"to": "-280",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Greek-Macedonian"
+			}
+		},
+		{
+			"wd": "Q1172765",
+			"name": "Teres I",
+			"wiki": "Teres_I",
+			"from": "-479",
+			"to": "-429",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q2671359",
+			"name": "Sparatocus",
+			"wiki": "Sparatocos",
+			"from": "-464?",
+			"to": "-430",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q1263300",
+			"name": "Sitalces",
+			"wiki": "Sitalces",
+			"from": "-430",
+			"to": "-423",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q705260",
+			"name": "Seuthes I",
+			"wiki": "Seuthes_I",
+			"from": "-423",
+			"to": "-395",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q1266318",
+			"name": "Hebryzelmis",
+			"wiki": "Hebryzelmis",
+			"from": "-385?",
+			"to": "-385?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q1263290",
+			"name": "Cotys I",
+			"wiki": "Cotys_I_(Odrysian)",
+			"from": "-383",
+			"to": "-359",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q887051",
+			"name": "Cersobleptes",
+			"wiki": "Cersobleptes",
+			"from": "-359",
+			"to": "-358",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q3555333",
+			"name": "Cetriporis",
+			"wiki": "Cetriporis",
+			"from": "-357",
+			"to": "-346",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom"
+			}
+		},
+		{
+			"wd": "Q2998631",
+			"name": "Cotys II",
+			"wiki": "Cotys_II_(Odrysian)",
+			"from": "-329",
+			"to": "-329",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers in eastern Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q5175909",
+			"name": "Cotys III",
+			"wiki": "Cotys_III_(Odrysian)",
+			"from": "-269?",
+			"to": "-269?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers in eastern Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q7320430",
+			"name": "Rhescuporis I",
+			"wiki": "Rhescuporis_I_(Odrysian)",
+			"from": "-211",
+			"to": "-211",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers in eastern Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"name": "Teres IV",
+			"from": "-294?",
+			"to": "-294?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"name": "Teres V",
+			"from": "-254?",
+			"to": "-254?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q4740618",
+			"name": "Amadocus III",
+			"wiki": "Amatokos_III",
+			"from": "-183?",
+			"to": "-183?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q4894298",
+			"name": "Cotys IV",
+			"wiki": "Cotys_IV",
+			"from": "166",
+			"to": "171",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q7702078",
+			"name": "Teres VI",
+			"wiki": "Teres_III",
+			"from": "-147?",
+			"to": "-147?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"wd": "Q3625079",
+			"name": "Beithys",
+			"wiki": "Beithys",
+			"from": "-145?",
+			"to": "-145?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odrysian rulers originally in inner Thrace (hypothetical reconstruction)"
+			}
+		},
+		{
+			"name": "Spartocus",
+			"from": "-294?",
+			"to": "-294?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various Thracian local rulers attested in the Third Century BC"
+			}
+		},
+		{
+			"name": "Scostocus",
+			"from": "-279?",
+			"to": "-272",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various Thracian local rulers attested in the Third Century BC"
+			}
+		},
+		{
+			"name": "Sadalas",
+			"from": "-274?",
+			"to": "-274?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various Thracian local rulers attested in the Third Century BC"
+			}
+		},
+		{
+			"name": "Odoroes",
+			"from": "-279?",
+			"to": "-272",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various Thracian local rulers attested in the Third Century BC"
+			}
+		},
+		{
+			"name": "Adaeus",
+			"from": "-259?",
+			"to": "-239?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various Thracian local rulers attested in the Third Century BC"
+			}
+		},
+		{
+			"name": "Abrupolis of the Sapaeans",
+			"from": "-196",
+			"to": "-171",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various non-Odrysian rulers in Thrace"
+			}
+		},
+		{
+			"name": "Autlesbis of the ? Caeni",
+			"from": "-167?",
+			"to": "-167?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various non-Odrysian rulers in Thrace"
+			}
+		},
+		{
+			"name": "Diegylis of the Caeni",
+			"from": "-149",
+			"to": "-143",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various non-Odrysian rulers in Thrace"
+			}
+		},
+		{
+			"wd": "Q2387335",
+			"name": "Zibelmius",
+			"wiki": "Ziselmius",
+			"from": "-140?",
+			"to": "-140?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Various non-Odrysian rulers in Thrace"
+			}
+		},
+		{
+			"wd": "Q7204742",
+			"name": "Pleuratus I",
+			"wiki": "Pleuratus_II",
+			"from": "-249?",
+			"to": "-249?",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"wd": "Q397382",
+			"name": "Agron",
+			"wiki": "Agron_of_Illyria",
+			"from": "-249?",
+			"to": "-229",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"wd": "Q1288969",
+			"name": "Pinnes",
+			"wiki": "Pinnes",
+			"from": "-229",
+			"to": "-211",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"wd": "Q1280599",
+			"name": "Scerdilaidas",
+			"wiki": "Scerdilaidas",
+			"from": "-211",
+			"to": "-205",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"wd": "Q3545714",
+			"name": "Pleuratus II",
+			"wiki": "Pleuratus_III",
+			"from": "-211",
+			"to": "-205",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"wd": "Q380555",
+			"name": "Gentius",
+			"wiki": "Gentius",
+			"from": "-179",
+			"to": "-167",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Illyrian rulers"
+			}
+		},
+		{
+			"name": "Cotys V",
+			"from": "-86",
+			"to": "-86",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"wd": "Q2709464",
+			"name": "Sadalas I",
+			"wiki": "Sadalas_I",
+			"from": "-78",
+			"to": "-78",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"wd": "Q5175916",
+			"name": "Cotys VI",
+			"wiki": "Cotys_VI",
+			"from": "-47",
+			"to": "-47",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"wd": "Q3461086",
+			"name": "Sadalas II",
+			"wiki": "Sadalas_II",
+			"from": "-41",
+			"to": "-41",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"wd": "Q3461087",
+			"name": "Sadalas III",
+			"wiki": "Sadalas_III",
+			"from": "-30",
+			"to": "-30",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"name": "Cotys VII",
+			"from": "-17",
+			"to": "-17",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Odryso- Astaean Kingdom"
+			}
+		},
+		{
+			"wd": "Q5175913",
+			"name": "Cotys I",
+			"wiki": "Cotys_I_(Sapaean)",
+			"from": "-47",
+			"to": "-47",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Sapaean Kingdom and unified Thrace"
+			}
+		},
+		{
+			"wd": "Q2713411",
+			"name": "Rhescuporis I",
+			"wiki": "Rhescuporis_I_(Sapaean)",
+			"from": "-47",
+			"to": "-40",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Sapaean Kingdom and unified Thrace"
+			}
+		},
+		{
+			"wd": "Q15483438",
+			"name": "Cotys II",
+			"wiki": "Cotys_II_(Sapaean)",
+			"from": "-41",
+			"to": "-30",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Sapaean Kingdom and unified Thrace"
+			}
+		},
+		{
+			"wd": "Q2713422",
+			"name": "Rhoemetalces I",
+			"wiki": "Rhoemetalces_I",
+			"from": "-30",
+			"to": "12",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Sapaean Kingdom and unified Thrace"
+			}
+		}
+	]
+}

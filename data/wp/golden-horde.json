@@ -1,0 +1,1032 @@
+{
+	"rulers": [
+		{
+			"wd": "Q175138",
+			"name": "Batu Khan",
+			"wiki": "Batu_Khan",
+			"from": "1227",
+			"to": "1255",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q19489",
+			"name": "Sartaq",
+			"wiki": "Sartaq_Khan",
+			"from": "1255",
+			"to": "1255",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q982456",
+			"name": "Ulaghchi",
+			"wiki": "Ulaghchi",
+			"from": "1257",
+			"to": "1257",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q314056",
+			"name": "Berke",
+			"wiki": "Berke",
+			"from": "1257",
+			"to": "1266",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q448095",
+			"name": "Mengu-Timur",
+			"wiki": "Mengu-Timur",
+			"from": "1266",
+			"to": "1282",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1196160",
+			"name": "Tuda Mengu",
+			"wiki": "Tuda_Mengu",
+			"from": "1282",
+			"to": "1287",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q427920",
+			"name": "Talabuga",
+			"wiki": "Talabuga",
+			"from": "1287",
+			"to": "1291",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q470312",
+			"name": "Toqta",
+			"wiki": "Toqta",
+			"from": "1291",
+			"to": "1312",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q335097",
+			"name": "Uzbeg Khan",
+			"wiki": "Uzbeg_Khan",
+			"from": "1312",
+			"to": "1341",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1333759",
+			"name": "Tini Beg",
+			"wiki": "Tini_Beg",
+			"from": "1341",
+			"to": "1342",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q735288",
+			"name": "Jani Beg",
+			"wiki": "Jani_Beg",
+			"from": "1342",
+			"to": "1357",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1367194",
+			"name": "Berdi Beg",
+			"wiki": "Berdi_Beg",
+			"from": "1357",
+			"to": "1361",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2570880",
+			"name": "Qulpa",
+			"wiki": "Qulpa",
+			"from": "1359",
+			"to": "1360",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2450470",
+			"name": "Nawruz Beg",
+			"wiki": "Nawruz_Beg",
+			"from": "1360",
+			"to": "1361",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q222332",
+			"name": "Khidr",
+			"wiki": "Khidr_(Khan_of_Golden_Horde)",
+			"from": "1361",
+			"to": "1362",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Timur Khwaja",
+			"from": "1362",
+			"to": "1362",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Abdallah",
+			"from": "1362",
+			"to": "1370",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Murad",
+			"from": "1362",
+			"to": "1367",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Aziz",
+			"from": "1367",
+			"to": "1369",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Jani Beg II",
+			"from": "1369",
+			"to": "1370",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Muhammad Bolak",
+			"from": "1370",
+			"to": "1379",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q4465191",
+			"name": "Tulun Beg Khanum",
+			"wiki": "Tulun_Beg_Khanum",
+			"from": "1370",
+			"to": "1373",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Aig Beg",
+			"from": "1373",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Arab Shaykh",
+			"from": "1376",
+			"to": "1379",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Kagan Beg",
+			"from": "1375",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Ilbani",
+			"from": "1373",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q142221879",
+			"name": "Ḥājjī Cherkes",
+			"wiki": "Ḥājjī_Cherkes",
+			"from": "1375",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1374159",
+			"name": "Urus Khan",
+			"wiki": "Urus_Khan",
+			"from": "1376",
+			"to": "1378",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Muhammad Bolaq",
+			"from": "1375",
+			"to": "1375",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Ghiyath-ud-din Khaqan Beg",
+			"from": "1375",
+			"to": "1377",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2306479",
+			"name": "Toqtaqiya",
+			"wiki": "Toqtaqiya",
+			"from": "1377",
+			"to": "1377",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Arab Shah Muzaffar",
+			"from": "1377",
+			"to": "1380",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1054878",
+			"name": "Timur-Malik",
+			"wiki": "Timur-Malik",
+			"from": "1377",
+			"to": "1378",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Ghiyath-ud-din Khaqan Beg",
+			"from": "1375",
+			"to": "1377",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q309585",
+			"name": "Tokhtamysh",
+			"wiki": "Tokhtamysh",
+			"from": "1380",
+			"to": "1395",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2477899",
+			"name": "Temür Qutlugh",
+			"wiki": "Temür_Qutlugh",
+			"from": "1396",
+			"to": "1401",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q3817840",
+			"name": "Shadi Beg",
+			"wiki": "Shadi_Beg",
+			"from": "1399",
+			"to": "1407",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q3817462",
+			"name": "Pulad",
+			"wiki": "Pulad",
+			"from": "1407",
+			"to": "1410",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Temür",
+			"from": "1410",
+			"to": "1412",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q912011",
+			"name": "Jalal ad-Din khan",
+			"wiki": "Jalal_al-Din_Khan_ibn_Tokhtamysh",
+			"from": "1411",
+			"to": "1412",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Feicüs al-Doste",
+			"from": "1413",
+			"to": "1414",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q8052564",
+			"name": "Jabbar Berdi",
+			"wiki": "Jabbar_Berdi",
+			"from": "1417",
+			"to": "1419",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2039445",
+			"name": "Olugh Mokhammad",
+			"wiki": "Olugh_Mokhammad_of_Kazan",
+			"from": "1419",
+			"to": "1421",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q2576772",
+			"name": "Dawlat Berdi",
+			"wiki": "Dawlat_Berdi",
+			"from": "1419",
+			"to": "1421",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q1067312",
+			"name": "Baraq",
+			"wiki": "Baraq_(Khan_of_Golden_Horde)",
+			"from": "1422",
+			"to": "1427",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q4405184",
+			"name": "Seyid Akhmed",
+			"wiki": "Sayid_Ahmad_I",
+			"from": "1433",
+			"to": "1435",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q4222578",
+			"name": "Küchük Muhammad",
+			"wiki": "Küchük_Muhammad",
+			"from": "1435",
+			"to": "1459",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q541678",
+			"name": "Mahmud",
+			"wiki": "Mahmud_bin_Küchük",
+			"from": "1459",
+			"to": "1465",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q417715",
+			"name": "Ahmed",
+			"wiki": "Ahmed_Khan_bin_Küchük",
+			"from": "1465",
+			"to": "1481",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"name": "Shayk Ahmad",
+			"from": "1481",
+			"to": "1498",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q16279864",
+			"name": "Murtada",
+			"wiki": "Murtada",
+			"from": "1498",
+			"to": "1499",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde"
+			}
+		},
+		{
+			"wd": "Q380393",
+			"name": "Orda",
+			"wiki": "Orda_Khan",
+			"from": "1226",
+			"to": "1251",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q7272790",
+			"name": "Qun Quran",
+			"wiki": "Qun_Quran",
+			"from": "1251",
+			"to": "1280?",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q3816090",
+			"name": "Köchü",
+			"wiki": "Köchü",
+			"from": "1280?",
+			"to": "1302",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q3271404",
+			"name": "Buyan (Bayan)",
+			"wiki": "Bayan_(khan)",
+			"from": "1302",
+			"to": "1309",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q3818324",
+			"name": "Sasibuqa",
+			"wiki": "Sasibuqa",
+			"from": "1309",
+			"to": "1315",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q3817813",
+			"name": "Ilbasan",
+			"wiki": "Ilbasan",
+			"from": "1315",
+			"to": "1320",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q1067190",
+			"name": "Mubarak Khwaja",
+			"wiki": "Mubarak_Khwaja",
+			"from": "1320",
+			"to": "1344",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q659611",
+			"name": "Chimtay",
+			"wiki": "Chimtay",
+			"from": "1344",
+			"to": "1374",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q1374159",
+			"name": "Urus",
+			"wiki": "Urus_Khan",
+			"from": "1374",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q2306479",
+			"name": "Toqtaqiya",
+			"wiki": "Toqtaqiya",
+			"from": "1376",
+			"to": "1376",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q1054878",
+			"name": "Timur-Malik",
+			"wiki": "Timur-Malik",
+			"from": "1377",
+			"to": "1377",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q309585",
+			"name": "Tokhtamysh",
+			"wiki": "Tokhtamysh",
+			"from": "1377",
+			"to": "1378",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"name": "Koiruchik",
+			"from": "1378",
+			"to": "1399",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q1067312",
+			"name": "Baraq",
+			"wiki": "Baraq_(Khan_of_Golden_Horde)",
+			"from": "1423",
+			"to": "1428",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"name": "Muhammed",
+			"from": "1428",
+			"to": "1431",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"name": "Mustafa",
+			"from": "1431",
+			"to": "1446",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Left wing (White Horde)"
+			}
+		},
+		{
+			"wd": "Q175138",
+			"name": "Batu Khan",
+			"wiki": "Batu_Khan",
+			"from": "1227",
+			"to": "1255",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q19489",
+			"name": "Sartaq Khan",
+			"wiki": "Sartaq_Khan",
+			"from": "1256",
+			"to": "1257",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q982456",
+			"name": "Ulaghchi",
+			"wiki": "Ulaghchi",
+			"from": "1257",
+			"to": "1257",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q314056",
+			"name": "Berke Khan",
+			"wiki": "Berke_Khan",
+			"from": "1257",
+			"to": "1266",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q448095",
+			"name": "Mengu-Timur",
+			"wiki": "Mengu-Timur",
+			"from": "1266",
+			"to": "1280",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q1196160",
+			"name": "Tode Mongke",
+			"wiki": "Tode_Mongke",
+			"from": "1280",
+			"to": "1287",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q427920",
+			"name": "Talabuga",
+			"wiki": "Talabuga",
+			"from": "1287",
+			"to": "1291",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q470312",
+			"name": "Toqta",
+			"wiki": "Toqta",
+			"from": "1291",
+			"to": "1312",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q335097",
+			"name": "Özbeg Khan",
+			"wiki": "Özbeg_Khan",
+			"from": "1313",
+			"to": "1341",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q1333759",
+			"name": "Tini Beg",
+			"wiki": "Tini_Beg",
+			"from": "1341",
+			"to": "1342",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q735288",
+			"name": "Jani Beg",
+			"wiki": "Jani_Beg",
+			"from": "1342",
+			"to": "1357",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q1367194",
+			"name": "Berdi Beg",
+			"wiki": "Berdi_Beg",
+			"from": "1357",
+			"to": "1359",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q2570880",
+			"name": "Qulpa",
+			"wiki": "Qulpa",
+			"from": "1359",
+			"to": "1360",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q2450470",
+			"name": "Nawruz Beg",
+			"wiki": "Nawruz_Beg",
+			"from": "1360",
+			"to": "1360",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q3820811",
+			"name": "Khiḍr Khan",
+			"wiki": "Khiḍr_Khan",
+			"from": "1360",
+			"to": "1361",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q3820495",
+			"name": "Timur Khwaja",
+			"wiki": "Timur_Khwaja",
+			"from": "1361",
+			"to": "1361",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q4336105",
+			"name": "Ordu Malik",
+			"wiki": "Ordu_Malik",
+			"from": "1361",
+			"to": "1361",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q4220584",
+			"name": "Kildi Beg",
+			"wiki": "Kildi_Beg",
+			"from": "1361",
+			"to": "1362",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q3820837",
+			"name": "Abdallāh",
+			"wiki": "Abdallāh_(Golden_Horde)",
+			"from": "1361",
+			"to": "1370",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q4465191",
+			"name": "Tulun Beg Khanum",
+			"wiki": "Tulun_Beg_Khanum",
+			"from": "1370",
+			"to": "1371",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q4098712",
+			"name": "Muhammad Sultan",
+			"wiki": "Muhammad_Sultan_(Golden_Horde)",
+			"from": "1370",
+			"to": "1379",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		},
+		{
+			"wd": "Q110720775",
+			"name": "Tulak",
+			"wiki": "Tulak_(Golden_Horde)",
+			"from": "1379",
+			"to": "1380",
+			"src": {
+				"page": "List_of_Mongol_rulers",
+				"rev": 1386900618,
+				"section": "Mongol Empire (1206–1368) / Golden Horde / Right wing (Blue Horde)"
+			}
+		}
+	]
+}

@@ -1,0 +1,281 @@
+// Wikipedia API (cached, slow on purpose) and the parsing of ruler lists: tables, sections, infobox reigns
+import { createHash } from "node:crypto";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
+
+const API = "https://en.wikipedia.org/w/api.php";
+const USER_AGENT = "flow-of-history/0.1 (https://github.com/Paskvil/flow-of-history)"; // Wikimedia asks for a contact
+const CACHE = new URL("../.cache/wp/", import.meta.url);
+const PAUSE = Number(process.env.WP_PAUSE ?? 2000); // ms between requests - we're in no hurry, runs may take days
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** one API call, cached on disk; errors ("search too busy", 429) are waited out and never cached */
+export async function api(params) {
+	const url = `${API}?${new URLSearchParams({ format: "json", formatversion: "2", ...params })}`;
+	const file = new URL(`${createHash("sha1").update(url).digest("hex")}.json`, CACHE);
+	try {
+		return JSON.parse(await readFile(file, "utf8"));
+	} catch {}
+	for (let attempt = 0; attempt < 8; attempt++) {
+		try {
+			const res = await fetch(url, { headers: { "User-Agent": USER_AGENT }, signal: AbortSignal.timeout(60_000) });
+			if (res.status === 429 || res.status >= 500) {
+				const wait = Number(res.headers.get("retry-after")) || 30 * (attempt + 1);
+				console.warn(`  HTTP ${res.status}, waiting ${wait}s`);
+				await sleep(wait * 1000);
+				continue;
+			}
+			const data = await res.json();
+			if (data.error) {
+				console.warn(`  API error ${data.error.code}, waiting`);
+				await sleep(20_000 * (attempt + 1));
+				continue;
+			}
+			await mkdir(CACHE, { recursive: true });
+			await writeFile(file, JSON.stringify(data));
+			await sleep(PAUSE);
+			return data;
+		} catch (e) {
+			console.warn(`  ${e.message}, retrying`);
+			await sleep(10_000 * (attempt + 1));
+		}
+	}
+	throw new Error(`giving up on ${url}`);
+}
+
+/** which of these titles exist -> Map(asked title -> final title, redirects followed) */
+export async function existing(titles) {
+	const out = new Map();
+	for (let i = 0; i < titles.length; i += 50) {
+		const chunk = titles.slice(i, i + 50);
+		const q = (await api({ action: "query", titles: chunk.join("|"), redirects: "1" })).query;
+		const norm = new Map((q.normalized ?? []).map((x) => [x.from, x.to]));
+		const redir = new Map((q.redirects ?? []).map((x) => [x.from, x.to]));
+		const ok = new Set(q.pages.filter((p) => !p.missing && !p.invalid).map((p) => p.title));
+		for (const t of chunk) {
+			const n = norm.get(t) ?? t;
+			const f = redir.get(n) ?? n;
+			if (ok.has(f)) out.set(t, f);
+		}
+	}
+	return out;
+}
+
+/** Wikidata items of articles -> Map(title with underscores -> Q id), redirects followed */
+export async function wikidataIds(titles) {
+	const out = new Map();
+	const uniq = [...new Set(titles)];
+	for (let i = 0; i < uniq.length; i += 50) {
+		const chunk = uniq.slice(i, i + 50);
+		const q = (await api({ action: "query", prop: "pageprops", ppprop: "wikibase_item", titles: chunk.map((t) => t.replaceAll("_", " ")).join("|"), redirects: "1" })).query;
+		const back = new Map(); // final title -> asked titles
+		const step = (m) => new Map((m ?? []).map((x) => [x.from, x.to]));
+		const norm = step(q.normalized);
+		const redir = step(q.redirects);
+		for (const t of chunk) {
+			const n = norm.get(t.replaceAll("_", " ")) ?? t.replaceAll("_", " ");
+			const f = redir.get(n) ?? n;
+			(back.get(f) ?? back.set(f, []).get(f)).push(t);
+		}
+		for (const pg of q.pages) if (pg.pageprops?.wikibase_item) for (const t of back.get(pg.title) ?? []) out.set(t, pg.pageprops.wikibase_item);
+	}
+	return out;
+}
+
+export const parsePage = async (title) => (await api({ action: "parse", page: title, prop: "text|revid", redirects: "1" })).parse;
+export const pageWikitext = async (title) => (await api({ action: "parse", page: title, prop: "wikitext|revid", redirects: "1" })).parse;
+
+// --- html -> text -----------------------------------------------------------------
+const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—", thinsp: " " };
+const decode = (s) =>
+	s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) =>
+		e[0] === "#" ? String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : Number(e.slice(1))) : (ENTITIES[e] ?? m),
+	);
+export const text = (html) =>
+	decode(
+		html
+			.replace(/<sup[^>]*class="[^"]*reference[^"]*"[^>]*>[\s\S]*?<\/sup>/g, "") // footnote markers
+			.replace(/<(style|script)[^>]*>[\s\S]*?<\/\1>/g, "")
+			.replace(/<br\s*\/?>/g, "\n")
+			.replace(/<[^>]+>/g, " "),
+	)
+		.replace(/[ \t  ]+/g, " ")
+		.replace(/ *\n */g, "\n")
+		.trim();
+
+/** the first article link in a cell -> { wiki, name } */
+function link(html) {
+	for (const m of html.matchAll(/<a [^>]*href="\/wiki\/([^"#]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
+		const wiki = decodeURIComponent(m[1]);
+		if (/^(File|Category|Help|Wikipedia|Template|Special):/.test(wiki)) continue;
+		return { wiki, name: text(m[2]) };
+	}
+	return null;
+}
+
+// --- years ------------------------------------------------------------------------
+const YEAR = /(c\.|ca\.|circa|fl\.)?\s*(AD|CE)?\s*(\d{1,4})(s)?(?:\/\d{1,4})?\s*(BCE|BC|CE|AD)?/g;
+
+/**
+ * "c. 1250 – 1230 BC" -> { from: "-1249?", to: "-1229" } in our source date format (astronomical years, "?" = circa),
+ * "1230s BC" -> the decade, an era written once at the end applies to both ends. null if no year is found
+ */
+export function reign(s) {
+	const t = s.replace(/[–—−]/g, "-").replace(/\[[^\]]*\]/g, "");
+	const found = [...t.matchAll(YEAR)].filter((m) => m[3].length > 2 || m[2] || m[5] || m[4]); // a bare "12" is a day
+	if (!found.length) return null;
+	const era = [...found].reverse().find((m) => m[5])?.[5];
+	const ends = found.slice(0, 2).map((m) => {
+		const bc = /^BC/.test(m[5] ?? (m[2] ? "AD" : era) ?? "");
+		const y = Number(m[3]);
+		const circa = !!m[1];
+		if (m[4]) return { lo: bc ? 1 - (y + 9) : y, hi: bc ? 1 - y : y + 9, circa }; // a decade
+		const a = bc ? 1 - y : y;
+		return { lo: a, hi: a, circa };
+	});
+	const a = ends[0];
+	const b = ends[1] ?? ends[0];
+	const [first, last] = a.lo <= b.hi ? [a, b] : [b, a];
+	const fmt = (y, circa) => `${y}${circa ? "?" : ""}`;
+	return { from: fmt(first.lo, first.circa), to: fmt(last.hi, last.circa) };
+}
+
+// --- tables -----------------------------------------------------------------------
+const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign)/i;
+const REIGN_HEAD = /(reign|ruled|term|tenure|dates|years|period)/i;
+const FROM_HEAD = /(from|start|began|accession|since)/i;
+const UNTIL_HEAD = /(until|\bto\b|end|death)/i;
+const NOTES_HEAD = /(note|status|remark|comment|description|event|succession|relation|ref)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
+
+/** a table as a grid of { html, text } cells, rowspan/colspan expanded */
+function grid(tableHtml) {
+	const rows = [];
+	const carry = []; // column -> { cell, left } from a rowspan above
+	for (const tr of tableHtml.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)) {
+		const row = [];
+		let col = 0;
+		const cells = [...tr[1].matchAll(/<(t[hd])([^>]*)>([\s\S]*?)(?=<t[hd][\s>]|$)/g)];
+		const take = () => {
+			while (carry[col]?.left > 0) {
+				row[col] = carry[col].cell;
+				carry[col].left--;
+				col++;
+			}
+		};
+		for (const c of cells) {
+			take();
+			const attrs = c[2];
+			const span = Number(/colspan="?(\d+)/.exec(attrs)?.[1] ?? 1);
+			const down = Number(/rowspan="?(\d+)/.exec(attrs)?.[1] ?? 1);
+			const cell = { head: c[1] === "th", html: c[3], text: text(c[3]), span };
+			for (let k = 0; k < span; k++) {
+				row[col] = cell;
+				if (down > 1) carry[col] = { cell, left: down - 1 };
+				col++;
+			}
+		}
+		take();
+		if (row.length) rows.push(row);
+	}
+	return rows;
+}
+
+/** the page split into sections: [{ path: ["Golden Horde"], html }] (h2/h3 titles above each part) */
+function sections(html) {
+	const out = [];
+	const path = [];
+	let last = 0;
+	let current = [];
+	const re = /<div class="mw-heading mw-heading([2-4])"[^>]*>\s*<h\d[^>]*>([\s\S]*?)<\/h\d>/g;
+	for (const m of html.matchAll(re)) {
+		out.push({ path: current, html: html.slice(last, m.index) });
+		const level = Number(m[1]);
+		path.length = level - 2;
+		path[level - 2] = text(m[2]);
+		current = [...path];
+		last = m.index + m[0].length;
+	}
+	out.push({ path: current, html: html.slice(last) });
+	return out;
+}
+
+/** does a section path match one of the filters (prefix match on any level)? */
+const inSections = (path, filters) =>
+	!filters?.length || path.some((p) => filters.some((f) => p.toLowerCase().startsWith(f.toLowerCase()) && !/[\p{L}\p{N}]/u.test(p[f.length] ?? ""))); // "Dynasty I" isn't "Dynasty IX"
+
+const NOT_RULERS = /^(references|sources|bibliography|see also|further reading|external links|notes|citations|footnotes|literature)/i;
+
+/** bullet lists ("Ziaelas 254–228 BC", "Hülëgü (1256–1265)"): a name first, then its reign */
+function rulersFromList(html) {
+	const out = [];
+	html = html.split(/<div[^>]*class="[^"]*(?:navbox|reflist)|<ol class="references"/)[0];
+	for (const m of html.matchAll(/<li(?:\s[^>]*)?>([\s\S]*?)<\/li>/g)) {
+		const item = m[1].replace(/<ul[\s\S]*$/, ""); // nested lists are their own items
+		const t = text(item).replace(/\n/g, " ");
+		const at = t.search(/\d/);
+		if (at < 2 || at > 70) continue;
+		const span = reign(t.slice(at - 6 < 0 ? 0 : at - 6, at + 60));
+		if (!span) continue;
+		const l = link(item);
+		const head = t.slice(0, at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
+		const name = l && t.startsWith(l.name) ? l.name : head;
+		if (!name || name.length > 60 || /^(unknown|interregnum)/i.test(name)) continue;
+		out.push({ name, ...(l && t.startsWith(l.name) && { wiki: l.wiki }), ...span });
+	}
+	return out;
+}
+
+/** rulers from the wikitables of a page (optionally only some sections), bullet lists where a section has no table rows: [{ name, wiki?, from, to, section }] */
+export function rulersFromPage(html, filters) {
+	const out = [];
+	for (const sec of sections(html)) {
+		if (!inSections(sec.path, filters) || NOT_RULERS.test(sec.path.at(-1) ?? "")) continue;
+		const before = out.length;
+		for (const t of sec.html.matchAll(/<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>([\s\S]*?)<\/table>/g)) {
+			const rows = grid(t[1]);
+			const headRow = rows.find((r) => r.every((c) => c.head)) ?? [];
+			const body = rows.filter((r) => !r.every((c) => c.head) && new Set(r).size > 1); // a full-width cell is a dynasty caption
+			if (!body.length) continue;
+			const width = Math.max(...body.map((r) => r.length));
+			// columns: by header, else by content (name = most cells with a link, reign = most cells with a year span)
+			const score = (fn) => [...Array(width).keys()].map((i) => body.filter((r) => r[i] && fn(r[i])).length);
+			let ni = headRow.findIndex((c) => NAME_HEAD.test(c.text));
+			let ri = headRow.findIndex((c, i) => i !== ni && REIGN_HEAD.test(c.text));
+			// "Reigned from" + "Reigned until" in two columns
+			const fi = headRow.findIndex((c) => FROM_HEAD.test(c.text));
+			const ti = headRow.findIndex((c, i) => i > fi && UNTIL_HEAD.test(c.text));
+			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
+			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) ? -1 : v));
+			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
+			if (ni < 0) {
+				const linkScore = score((c) => !!link(c.html) && !reign(c.text));
+				ni = linkScore.indexOf(Math.max(...linkScore));
+			}
+			for (const r of body) {
+				const nc = r[ni];
+				const rc = r[ri];
+				if (!nc || !rc || nc === rc) continue;
+				let span = reign(rc.text);
+				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
+				const l = link(nc.html);
+				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").trim();
+				if (!span || !name || name.length > 80) continue;
+				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
+			}
+		}
+		if (out.length === before) for (const r of rulersFromList(sec.html)) out.push({ ...r, section: sec.path.join(" / ") });
+	}
+	return out;
+}
+
+/** the "reign" field of an infobox, as plain text */
+export function infoboxReign(wikitext) {
+	const m = /\|\s*reign\s*=\s*([^\n]*)/.exec(wikitext);
+	if (!m) return null;
+	return m[1]
+		.replace(/\{\{(?:circa|c\.)\|?([^}|]*)[^}]*\}\}/gi, "c. $1")
+		.replace(/\{\{[^}]*\}\}/g, " ")
+		.replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, "$1")
+		.replace(/<[^>]+>/g, " ")
+		.replace(/'''?/g, "")
+		.trim();
+}

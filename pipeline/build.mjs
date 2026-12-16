@@ -1,4 +1,4 @@
-// build the app's data: data/wd/*.json + data/overrides/*.json -> public/data/ (manifest + hashed chunks)
+// build the app's data: data/wd/*.json + data/wp/*.json + data/overrides/*.json -> public/data/ (manifest + hashed chunks)
 // usage: node pipeline/build.mjs [--min-importance N]
 import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -28,10 +28,14 @@ const report = { dropped: [], rulersDropped: 0, rulersEndInferred: 0, rulersMerg
 
 // load source files, apply overrides (top-level keys replace, "exclude": true drops the polity)
 const overrides = new Map(await Promise.all((await readDir("data/overrides/")).map(async (f) => [f.slice(0, -5), await readJson(`data/overrides/${f}`)])));
+const wpRulers = new Map(await Promise.all((await readDir("data/wp/")).map(async (f) => [f.slice(0, -5), (await readJson(`data/wp/${f}`)).rulers])));
 const sources = [];
 for (const f of await readDir("data/wd/")) {
 	const id = f.slice(0, -5);
-	const src = { id, ...(await readJson(`data/wd/${f}`)), ...overrides.get(id) };
+	const wd = await readJson(`data/wd/${f}`);
+	// Wikipedia rulers (data/wp/) only fill polities Wikidata has none for; a ruler without an article gets a local id
+	const wp = !wd.rulers?.length && wpRulers.get(id)?.map((r) => ({ ...r, wd: r.wd ?? `wp:${id}/${r.name}` }));
+	const src = { id, ...wd, ...(wp && { rulers: wp }), ...overrides.get(id) };
 	if (src.exclude) continue;
 	if (src.importance < MIN_IMPORTANCE && !src.keep) continue;
 	if (!src.from) {

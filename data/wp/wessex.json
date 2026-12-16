@@ -1,0 +1,326 @@
+{
+	"rulers": [
+		{
+			"wd": "Q366048",
+			"name": "Cerdic",
+			"wiki": "Cerdic_of_Wessex",
+			"from": "519",
+			"to": "534",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q454047",
+			"name": "Cynric",
+			"wiki": "Cynric",
+			"from": "534",
+			"to": "560",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q363849",
+			"name": "Ceawlin",
+			"wiki": "Ceawlin_of_Wessex",
+			"from": "560",
+			"to": "591",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q545437",
+			"name": "Ceol",
+			"wiki": "Ceol_of_Wessex",
+			"from": "591",
+			"to": "597",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q514878",
+			"name": "Ceolwulf",
+			"wiki": "Ceolwulf_of_Wessex",
+			"from": "597",
+			"to": "611",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q503057",
+			"name": "Cynegils",
+			"wiki": "Cynegils_of_Wessex",
+			"from": "611",
+			"to": "643",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q744806",
+			"name": "Cwichelm",
+			"wiki": "Cwichelm_of_Wessex",
+			"from": "626?",
+			"to": "636",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q544106",
+			"name": "Cenwalh",
+			"wiki": "Cenwalh_of_Wessex",
+			"from": "643",
+			"to": "645",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q332123",
+			"name": "Penda",
+			"wiki": "Penda_of_Mercia",
+			"from": "645",
+			"to": "648",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q544106",
+			"name": "Cenwalh",
+			"wiki": "Cenwalh_of_Wessex",
+			"from": "648",
+			"to": "672",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q3476862",
+			"name": "Seaxburh",
+			"wiki": "Seaxburh_of_Wessex",
+			"from": "672",
+			"to": "674",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"name": "Cenfus",
+			"from": "674",
+			"to": "674",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272142",
+			"name": "Æscwine",
+			"wiki": "Æscwine_of_Wessex",
+			"from": "674",
+			"to": "676",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q545010",
+			"name": "Centwine",
+			"wiki": "Centwine_of_Wessex",
+			"from": "676",
+			"to": "685",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q545062",
+			"name": "Cædwalla",
+			"wiki": "Cædwalla",
+			"from": "685",
+			"to": "688",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q451580",
+			"name": "Ine",
+			"wiki": "Ine_of_Wessex",
+			"from": "688",
+			"to": "726",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272197",
+			"name": "Æthelheard",
+			"wiki": "Æthelheard_of_Wessex",
+			"from": "726",
+			"to": "740",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q465506",
+			"name": "Cuthred",
+			"wiki": "Cuthred_of_Wessex",
+			"from": "740",
+			"to": "756",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q468184",
+			"name": "Sigeberht",
+			"wiki": "Sigeberht_of_Wessex",
+			"from": "756",
+			"to": "757",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q465515",
+			"name": "Cynewulf",
+			"wiki": "Cynewulf_of_Wessex",
+			"from": "757",
+			"to": "786",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q470860",
+			"name": "Beorhtric",
+			"wiki": "Beorhtric_of_Wessex",
+			"from": "786",
+			"to": "802",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q154934",
+			"name": "Ecgberht",
+			"wiki": "Ecgberht,_King_of_Wessex",
+			"from": "802",
+			"to": "839",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272326",
+			"name": "Æthelwulf",
+			"wiki": "Æthelwulf,_King_of_Wessex",
+			"from": "839",
+			"to": "858",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272157",
+			"name": "Æthelbald",
+			"wiki": "Æthelbald_of_Wessex",
+			"from": "858",
+			"to": "860",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272177",
+			"name": "Æthelberht",
+			"wiki": "Æthelberht_of_Wessex",
+			"from": "860",
+			"to": "865",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q272233",
+			"name": "Æthelred I",
+			"wiki": "Æthelred_I,_King_of_Wessex",
+			"from": "865",
+			"to": "871",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q83476",
+			"name": "Alfred the Great",
+			"wiki": "Alfred_the_Great",
+			"from": "871",
+			"to": "886",
+			"src": {
+				"page": "List_of_monarchs_of_Wessex",
+				"rev": 1390699351,
+				"section": "List"
+			}
+		}
+	]
+}

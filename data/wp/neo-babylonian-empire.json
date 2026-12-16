@@ -1,0 +1,76 @@
+{
+	"rulers": [
+		{
+			"wd": "Q273514",
+			"name": "Nabopolassar",
+			"wiki": "Nabopolassar",
+			"from": "-625",
+			"to": "-604",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q12591",
+			"name": "Nebuchadnezzar II",
+			"wiki": "Nebuchadnezzar_II",
+			"from": "-604",
+			"to": "-561",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q313234",
+			"name": "Amel-Marduk",
+			"wiki": "Amel-Marduk",
+			"from": "-561",
+			"to": "-559",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q379716",
+			"name": "Neriglissar",
+			"wiki": "Neriglissar",
+			"from": "-559",
+			"to": "-555",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q906677",
+			"name": "Labashi-Marduk",
+			"wiki": "Labashi-Marduk",
+			"from": "-555",
+			"to": "-555",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q239414",
+			"name": "Nabonidus",
+			"wiki": "Nabonidus",
+			"from": "-555",
+			"to": "-538",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		}
+	]
+}

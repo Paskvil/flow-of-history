@@ -1,0 +1,2128 @@
+{
+	"rulers": [
+		{
+			"wd": "Q42377974",
+			"name": "Hadugato",
+			"wiki": "Hadugato",
+			"from": "531?",
+			"to": "531?",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Old Saxony / Independent Saxony"
+			}
+		},
+		{
+			"wd": "Q4895561",
+			"name": "Berthoald",
+			"wiki": "Berthoald,_Duke_of_Saxony",
+			"from": "622?",
+			"to": "622?",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Old Saxony / Independent Saxony"
+			}
+		},
+		{
+			"wd": "Q3983855",
+			"name": "Theoderic",
+			"wiki": "Theoderic,_Duke_of_Saxony",
+			"from": "743?",
+			"to": "744",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Old Saxony / Independent Saxony"
+			}
+		},
+		{
+			"wd": "Q320348",
+			"name": "Widukind",
+			"wiki": "Widukind",
+			"from": "777?",
+			"to": "785",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Old Saxony / Independent Saxony"
+			}
+		},
+		{
+			"wd": "Q873164",
+			"name": "Albion",
+			"wiki": "Albion_(Saxon)",
+			"from": "785?",
+			"to": "811",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Old Saxony / Independent Saxony"
+			}
+		},
+		{
+			"wd": "Q565737",
+			"name": "Bernard III",
+			"wiki": "Bernhard,_Count_of_Anhalt",
+			"from": "1180",
+			"to": "1212",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q674931",
+			"name": "Albert I",
+			"wiki": "Albert_I,_Duke_of_Saxony",
+			"from": "1212",
+			"to": "1260",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q661181",
+			"name": "Albert II",
+			"wiki": "Albert_II,_Duke_of_Saxony",
+			"from": "1260",
+			"to": "1296",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q661181",
+			"name": "Albert II",
+			"wiki": "Albert_II,_Duke_of_Saxony",
+			"from": "1296",
+			"to": "1298",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q567387",
+			"name": "John I",
+			"wiki": "John_I,_Duke_of_Saxony",
+			"from": "1260",
+			"to": "1282",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q474236",
+			"name": "John II",
+			"wiki": "John_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1296",
+			"to": "1303",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q474236",
+			"name": "John II",
+			"wiki": "John_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1303",
+			"to": "1322",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68679",
+			"name": "Eric I",
+			"wiki": "Eric_I,_Duke_of_Saxe-Lauenburg",
+			"from": "1296",
+			"to": "1303",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68679",
+			"name": "Eric I",
+			"wiki": "Eric_I,_Duke_of_Saxe-Lauenburg",
+			"from": "1303",
+			"to": "1338",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q2084639",
+			"name": "Albert III",
+			"wiki": "Albert_III,_Duke_of_Saxe-Lauenburg",
+			"from": "1296",
+			"to": "1303",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q2084639",
+			"name": "Albert III",
+			"wiki": "Albert_III,_Duke_of_Saxe-Lauenburg",
+			"from": "1303",
+			"to": "1308",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q2298199",
+			"name": "Margaret of Brandenburg-Salzwedel",
+			"wiki": "Margaret_of_Brandenburg",
+			"from": "1308",
+			"to": "1315",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q699820",
+			"name": "Rudolph I",
+			"wiki": "Rudolf_I,_Duke_of_Saxe-Wittenberg",
+			"from": "1298",
+			"to": "1356",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q75477",
+			"name": "Albert IV",
+			"wiki": "Albert_IV,_Duke_of_Saxe-Lauenburg",
+			"from": "1322",
+			"to": "1343",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q72219",
+			"name": "Eric II",
+			"wiki": "Eric_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1338",
+			"to": "1368",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q86503",
+			"name": "John III",
+			"wiki": "John_III,_Duke_of_Saxe-Lauenburg",
+			"from": "1343",
+			"to": "1356",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q91492",
+			"name": "Albert V",
+			"wiki": "Albert_V,_Duke_of_Saxe-Lauenburg",
+			"from": "1356",
+			"to": "1370",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q566714",
+			"name": "Rudolph II the Blind",
+			"wiki": "Rudolf_II,_Duke_of_Saxe-Wittenberg",
+			"from": "1356",
+			"to": "1370",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q598379",
+			"name": "Wenceslaus I",
+			"wiki": "Wenceslaus_I,_Duke_of_Saxe-Wittenberg",
+			"from": "1370",
+			"to": "1388",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q90959",
+			"name": "Eric III",
+			"wiki": "Eric_III,_Duke_of_Saxe-Lauenburg",
+			"from": "1370",
+			"to": "1401",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q651948",
+			"name": "Rudolph III",
+			"wiki": "Rudolf_III,_Duke_of_Saxe-Wittenberg",
+			"from": "1388",
+			"to": "1419",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q72255",
+			"name": "Eric IV",
+			"wiki": "Eric_IV,_Duke_of_Saxe-Lauenburg",
+			"from": "1368",
+			"to": "1401",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q72255",
+			"name": "Eric IV",
+			"wiki": "Eric_IV,_Duke_of_Saxe-Lauenburg",
+			"from": "1401",
+			"to": "1411",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q466948",
+			"name": "Eric V",
+			"wiki": "Eric_V,_Duke_of_Saxe-Lauenburg",
+			"from": "1411",
+			"to": "1436",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q5132307",
+			"name": "John IV",
+			"wiki": "John_IV,_Duke_of_Saxe-Lauenburg",
+			"from": "1411",
+			"to": "1414",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q651898",
+			"name": "Albert IV",
+			"wiki": "Albert_III,_Duke_of_Saxe-Wittenberg",
+			"from": "1419",
+			"to": "1422",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q480262",
+			"name": "Bernard IV",
+			"wiki": "Bernard_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1436",
+			"to": "1463",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69242",
+			"name": "John V",
+			"wiki": "John_V,_Duke_of_Saxe-Lauenburg",
+			"from": "1463",
+			"to": "1507",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q567378",
+			"name": "Magnus I",
+			"wiki": "Magnus_I,_Duke_of_Saxe-Lauenburg",
+			"from": "1507",
+			"to": "1543",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q553550",
+			"name": "Francis I",
+			"wiki": "Francis_I,_Duke_of_Saxe-Lauenburg",
+			"from": "1543",
+			"to": "1571",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q328024",
+			"name": "Magnus II",
+			"wiki": "Magnus_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1571",
+			"to": "1573",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q553550",
+			"name": "Francis I",
+			"wiki": "Francis_I,_Duke_of_Saxe-Lauenburg",
+			"from": "1573",
+			"to": "1581",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q479538",
+			"name": "Francis II",
+			"wiki": "Francis_II,_Duke_of_Saxe-Lauenburg",
+			"from": "1581",
+			"to": "1619",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q328009",
+			"name": "Maurice",
+			"wiki": "Maurice,_Duke_of_Saxe-Lauenburg",
+			"from": "1581",
+			"to": "1612",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q479429",
+			"name": "Augustus",
+			"wiki": "Augustus,_Duke_of_Saxe-Lauenburg",
+			"from": "1619",
+			"to": "1656",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q558253",
+			"name": "Julius Henry",
+			"wiki": "Julius_Henry,_Duke_of_Saxe-Lauenburg",
+			"from": "1656",
+			"to": "1665",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q249112",
+			"name": "Francis Erdmann",
+			"wiki": "Francis_Erdmann,_Duke_of_Saxe-Lauenburg",
+			"from": "1665",
+			"to": "1666",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64737",
+			"name": "Julius Francis",
+			"wiki": "Julius_Francis,_Duke_of_Saxe-Lauenburg",
+			"from": "1666",
+			"to": "1689",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q704939",
+			"name": "Frederick I the Warlike",
+			"wiki": "Frederick_I,_Elector_of_Saxony",
+			"from": "1423",
+			"to": "1428",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q702602",
+			"name": "Frederick II the Gentle",
+			"wiki": "Frederick_II,_Elector_of_Saxony",
+			"from": "1428",
+			"to": "1464",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q682736",
+			"name": "Ernest I",
+			"wiki": "Ernest,_Elector_of_Saxony",
+			"from": "1464",
+			"to": "1486",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q560806",
+			"name": "Albert III the Bold",
+			"wiki": "Albert_III,_Duke_of_Saxony",
+			"from": "1464",
+			"to": "1500",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q77233",
+			"name": "Frederick III the Wise",
+			"wiki": "Frederick_III,_Elector_of_Saxony",
+			"from": "1486",
+			"to": "1525",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q719626",
+			"name": "George I the Bearded",
+			"wiki": "George,_Duke_of_Saxony",
+			"from": "1500",
+			"to": "1539",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61277",
+			"name": "John I the Steadfast",
+			"wiki": "John,_Elector_of_Saxony",
+			"from": "1525",
+			"to": "1532",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q506182",
+			"name": "John Frederick I the Magnanimous",
+			"wiki": "John_Frederick_I,_Elector_of_Saxony",
+			"from": "1532",
+			"to": "1547",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q506182",
+			"name": "John Frederick I the Magnanimous",
+			"wiki": "John_Frederick_I,_Elector_of_Saxony",
+			"from": "1547",
+			"to": "1554",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q86376",
+			"name": "John Ernest I",
+			"wiki": "John_Ernest,_Duke_of_Saxe-Coburg",
+			"from": "1532",
+			"to": "1553",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q719501",
+			"name": "Henry IV the Pious",
+			"wiki": "Henry_IV,_Duke_of_Saxony",
+			"from": "1539",
+			"to": "1541",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q317710",
+			"name": "Maurice I",
+			"wiki": "Maurice,_Elector_of_Saxony",
+			"from": "1541",
+			"to": "1547",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q317710",
+			"name": "Maurice I",
+			"wiki": "Maurice,_Elector_of_Saxony",
+			"from": "1547",
+			"to": "1553",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q435016",
+			"name": "Augustus I",
+			"wiki": "Augustus_I,_Elector_of_Saxony",
+			"from": "1553",
+			"to": "1586",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q563316",
+			"name": "John Frederick II",
+			"wiki": "John_Frederick_II,_Duke_of_Saxony",
+			"from": "1554",
+			"to": "1565",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q563316",
+			"name": "John Frederick II",
+			"wiki": "John_Frederick_II,_Duke_of_Saxony",
+			"from": "1565",
+			"to": "1566",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q832421",
+			"name": "John Frederick III the Younger",
+			"wiki": "John_Frederick_III,_Duke_of_Saxony",
+			"from": "1554",
+			"to": "1565",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q566403",
+			"name": "John William I",
+			"wiki": "Johann_Wilhelm,_Duke_of_Saxe-Weimar",
+			"from": "1554",
+			"to": "1566",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q566403",
+			"name": "John William I",
+			"wiki": "Johann_Wilhelm,_Duke_of_Saxe-Weimar",
+			"from": "1566",
+			"to": "1572",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q566403",
+			"name": "John William I",
+			"wiki": "Johann_Wilhelm,_Duke_of_Saxe-Weimar",
+			"from": "1572",
+			"to": "1573",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q542773",
+			"name": "John Casimir",
+			"wiki": "John_Casimir,_Duke_of_Saxe-Coburg",
+			"from": "1572",
+			"to": "1596",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q542773",
+			"name": "John Casimir",
+			"wiki": "John_Casimir,_Duke_of_Saxe-Coburg",
+			"from": "1596",
+			"to": "1633",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68666",
+			"name": "John Ernest I",
+			"wiki": "John_Ernest,_Duke_of_Saxe-Eisenach",
+			"from": "1572",
+			"to": "1596",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68666",
+			"name": "John Ernest I",
+			"wiki": "John_Ernest,_Duke_of_Saxe-Eisenach",
+			"from": "1596",
+			"to": "1633",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68666",
+			"name": "John Ernest I",
+			"wiki": "John_Ernest,_Duke_of_Saxe-Eisenach",
+			"from": "1633",
+			"to": "1638",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64215",
+			"name": "Frederick William I",
+			"wiki": "Frederick_Wilhelm_I,_Duke_of_Saxe-Weimar",
+			"from": "1573",
+			"to": "1602",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q705358",
+			"name": "Christian I",
+			"wiki": "Christian_I,_Elector_of_Saxony",
+			"from": "1586",
+			"to": "1591",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q695210",
+			"name": "Christian II",
+			"wiki": "Christian_II,_Elector_of_Saxony",
+			"from": "1591",
+			"to": "1611",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68238",
+			"name": "John II",
+			"wiki": "Johann_II,_Duke_of_Saxe-Weimar",
+			"from": "1602",
+			"to": "1605",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q569335",
+			"name": "John Philip",
+			"wiki": "Johann_Philipp,_Duke_of_Saxe-Altenburg",
+			"from": "1603",
+			"to": "1639",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q326680",
+			"name": "Frederick",
+			"wiki": "Duke_Friedrich_of_Saxe-Altenburg",
+			"from": "1603",
+			"to": "1625",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q825015",
+			"name": "John William",
+			"wiki": "Duke_Johann_Wilhelm_of_Saxe-Altenburg",
+			"from": "1603",
+			"to": "1632",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69449",
+			"name": "John Ernest I",
+			"wiki": "John_Ernest_I,_Duke_of_Saxe-Weimar",
+			"from": "1605",
+			"to": "1626",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65133",
+			"name": "William I the Great",
+			"wiki": "William,_Duke_of_Saxe-Weimar",
+			"from": "1626",
+			"to": "1644",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65133",
+			"name": "William I the Great",
+			"wiki": "William,_Duke_of_Saxe-Weimar",
+			"from": "1644",
+			"to": "1662",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69468",
+			"name": "Albert IV",
+			"wiki": "Albert_IV,_Duke_of_Saxe-Eisenach",
+			"from": "1605",
+			"to": "1640",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69468",
+			"name": "Albert IV",
+			"wiki": "Albert_IV,_Duke_of_Saxe-Eisenach",
+			"from": "1640",
+			"to": "1644",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62282",
+			"name": "Ernest I the Pious",
+			"wiki": "Ernest_I,_Duke_of_Saxe-Gotha",
+			"from": "1605",
+			"to": "1640",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62282",
+			"name": "Ernest I the Pious",
+			"wiki": "Ernest_I,_Duke_of_Saxe-Gotha",
+			"from": "1640",
+			"to": "1672",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62282",
+			"name": "Ernest I the Pious",
+			"wiki": "Ernest_I,_Duke_of_Saxe-Gotha",
+			"from": "1672",
+			"to": "1675",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q366652",
+			"name": "John George I",
+			"wiki": "John_George_I,_Elector_of_Saxony",
+			"from": "1611",
+			"to": "1656",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64193",
+			"name": "Frederick William II",
+			"wiki": "Friedrich_Wilhelm_II,_Duke_of_Saxe-Altenburg",
+			"from": "1639",
+			"to": "1669",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q505548",
+			"name": "John George II",
+			"wiki": "John_George_II,_Elector_of_Saxony",
+			"from": "1656",
+			"to": "1680",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q680131",
+			"name": "Augustus I",
+			"wiki": "Augustus,_Duke_of_Saxe-Weissenfels",
+			"from": "1656",
+			"to": "1680",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68262",
+			"name": "Christian I",
+			"wiki": "Christian_I,_Duke_of_Saxe-Merseburg",
+			"from": "1656",
+			"to": "1691",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q565445",
+			"name": "Maurice I",
+			"wiki": "Maurice,_Duke_of_Saxe-Zeitz",
+			"from": "1662",
+			"to": "1681",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q56689",
+			"name": "Bernard II",
+			"wiki": "Bernhard_II,_Duke_of_Saxe-Jena",
+			"from": "1662",
+			"to": "1678",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69962",
+			"name": "John Ernest II",
+			"wiki": "John_Ernest_II,_Duke_of_Saxe-Weimar",
+			"from": "1662",
+			"to": "1683",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69459",
+			"name": "Adolf William",
+			"wiki": "Adolf_William,_Duke_of_Saxe-Eisenach",
+			"from": "1662",
+			"to": "1668",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q1149564",
+			"name": "William August",
+			"wiki": "William_August,_Duke_of_Saxe-Eisenach",
+			"from": "1668",
+			"to": "1671",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q698672",
+			"name": "John George I",
+			"wiki": "John_George_I,_Duke_of_Saxe-Eisenach",
+			"from": "1662",
+			"to": "1671",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q698672",
+			"name": "John George I",
+			"wiki": "John_George_I,_Duke_of_Saxe-Eisenach",
+			"from": "1671",
+			"to": "1686",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68461",
+			"name": "Frederick William III",
+			"wiki": "Friedrich_Wilhelm_III,_Duke_of_Saxe-Altenburg",
+			"from": "1669",
+			"to": "1672",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q63770",
+			"name": "Frederick I",
+			"wiki": "Frederick_I,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1675",
+			"to": "1691",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69249",
+			"name": "Albert V",
+			"wiki": "Albert_V,_Duke_of_Saxe-Coburg",
+			"from": "1675",
+			"to": "1699",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q63240",
+			"name": "Bernard I",
+			"wiki": "Bernhard_I,_Duke_of_Saxe-Meiningen",
+			"from": "1675",
+			"to": "1706",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q68922",
+			"name": "Henry",
+			"wiki": "Henry,_Duke_of_Saxe-Römhild",
+			"from": "1675",
+			"to": "1710",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q132455",
+			"name": "Christian",
+			"wiki": "Christian,_Duke_of_Saxe-Eisenberg",
+			"from": "1675",
+			"to": "1707",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q657591",
+			"name": "Ernest I",
+			"wiki": "Ernest,_Duke_of_Saxe-Hildburghausen",
+			"from": "1675",
+			"to": "1715",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q63769",
+			"name": "John Ernest",
+			"wiki": "John_Ernest_IV,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1675",
+			"to": "1699",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q63769",
+			"name": "John Ernest",
+			"wiki": "John_Ernest_IV,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1699",
+			"to": "1729",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q67865",
+			"name": "John William",
+			"wiki": "Johann_Wilhelm,_Duke_of_Saxe-Jena",
+			"from": "1678",
+			"to": "1690",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q454483",
+			"name": "John George III",
+			"wiki": "John_George_III,_Elector_of_Saxony",
+			"from": "1680",
+			"to": "1691",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q67779",
+			"name": "John Adolph I",
+			"wiki": "Johann_Adolf_I,_Duke_of_Saxe-Weissenfels",
+			"from": "1680",
+			"to": "1697",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q832336",
+			"name": "Henry",
+			"wiki": "Heinrich_of_Saxe-Weissenfels,_Count_of_Barby",
+			"from": "1680",
+			"to": "1728",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q528965",
+			"name": "Maurice William",
+			"wiki": "Moritz_Wilhelm,_Duke_of_Saxe-Zeitz",
+			"from": "1681",
+			"to": "1718",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62659",
+			"name": "William Ernest I",
+			"wiki": "William_Ernest,_Duke_of_Saxe-Weimar",
+			"from": "1683",
+			"to": "1728",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61972",
+			"name": "John Ernest III",
+			"wiki": "Johann_Ernst_III,_Duke_of_Saxe-Weimar",
+			"from": "1683",
+			"to": "1707",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q830110",
+			"name": "Philip",
+			"wiki": "Philipp,_Duke_of_Saxe-Merseburg-Lauchstädt",
+			"from": "1684",
+			"to": "1690",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64495",
+			"name": "John George II",
+			"wiki": "John_George_II,_Duke_of_Saxe-Eisenach",
+			"from": "1686",
+			"to": "1698",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61093",
+			"name": "John George IV",
+			"wiki": "John_George_IV,_Elector_of_Saxony",
+			"from": "1691",
+			"to": "1694",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q323784",
+			"name": "Christian II",
+			"wiki": "Christian_II,_Duke_of_Saxe-Merseburg",
+			"from": "1691",
+			"to": "1694",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q88549",
+			"name": "Augustus",
+			"wiki": "August,_Duke_of_Saxe-Merseburg-Zörbig",
+			"from": "1691",
+			"to": "1715",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61447",
+			"name": "Frederick II",
+			"wiki": "Frederick_II,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1691",
+			"to": "1732",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q53437",
+			"name": "Frederick Augustus I the Strong",
+			"wiki": "Augustus_II_the_Strong",
+			"from": "1694",
+			"to": "1733",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q86114",
+			"name": "Christian III Maurice",
+			"wiki": "Christian_III_Maurice,_Duke_of_Saxe-Merseburg",
+			"from": "1694",
+			"to": "1694",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q70213",
+			"name": "Maurice William",
+			"wiki": "Maurice_Wilhelm,_Duke_of_Saxe-Merseburg",
+			"from": "1694",
+			"to": "1731",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q474437",
+			"name": "Henry",
+			"wiki": "Heinrich,_Duke_of_Saxe-Merseburg",
+			"from": "1694",
+			"to": "1731",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q474437",
+			"name": "Henry",
+			"wiki": "Heinrich,_Duke_of_Saxe-Merseburg",
+			"from": "1731",
+			"to": "1738",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q67952",
+			"name": "John George",
+			"wiki": "Johann_Georg,_Duke_of_Saxe-Weissenfels",
+			"from": "1697",
+			"to": "1712",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62529",
+			"name": "John William III",
+			"wiki": "John_William_III,_Duke_of_Saxe-Eisenach",
+			"from": "1698",
+			"to": "1729",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q96767",
+			"name": "Frederick Henry",
+			"wiki": "Frederick_Henry,_Duke_of_Saxe-Zeitz-Pegau-Neustadt",
+			"from": "1699",
+			"to": "1713",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q63279",
+			"name": "Ernest Louis I",
+			"wiki": "Ernst_Ludwig_I,_Duke_of_Saxe-Meiningen",
+			"from": "1706",
+			"to": "1724",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q1457964",
+			"name": "Frederick",
+			"wiki": "Frederick,_Duke_of_Saxe-Weissenfels-Dahme",
+			"from": "1711",
+			"to": "1715",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q552887",
+			"name": "Christian",
+			"wiki": "Christian,_Duke_of_Saxe-Weissenfels",
+			"from": "1712",
+			"to": "1736",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q169080",
+			"name": "Ernest Frederick I",
+			"wiki": "Ernest_Frederick_I,_Duke_of_Saxe-Hildburghausen",
+			"from": "1715",
+			"to": "1724",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64765",
+			"name": "Ernest Louis II",
+			"wiki": "Ernst_Ludwig_II,_Duke_of_Saxe-Meiningen",
+			"from": "1724",
+			"to": "1729",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q570512",
+			"name": "Ernest Frederick II",
+			"wiki": "Ernest_Frederick_II,_Duke_of_Saxe-Hildburghausen",
+			"from": "1724",
+			"to": "1745",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q95301",
+			"name": "George Albert",
+			"wiki": "Georg_Albrecht_of_Saxe-Weissenfels,_Count_of_Barby",
+			"from": "1728",
+			"to": "1739",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q70971",
+			"name": "William Henry",
+			"wiki": "Wilhelm_Heinrich,_Duke_of_Saxe-Eisenach",
+			"from": "1729",
+			"to": "1741",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65885",
+			"name": "Ernest Augustus I",
+			"wiki": "Ernest_Augustus_I,_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1728",
+			"to": "1741",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65885",
+			"name": "Ernest Augustus I",
+			"wiki": "Ernest_Augustus_I,_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1741",
+			"to": "1748",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q26043",
+			"name": "Christian Ernest",
+			"wiki": "Christian_Ernest_II,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1729",
+			"to": "1745",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213842",
+			"name": "Charles Frederick I",
+			"wiki": "Karl_Friedrich,_Duke_of_Saxe-Meiningen",
+			"from": "1729",
+			"to": "1743",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65038",
+			"name": "Frederick III",
+			"wiki": "Frederick_III,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1732",
+			"to": "1772",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q53438",
+			"name": "Frederick Augustus II the Fat",
+			"wiki": "Augustus_III_of_Poland",
+			"from": "1733",
+			"to": "1763",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q67087",
+			"name": "John Adolph II",
+			"wiki": "Johann_Adolf_II,_Duke_of_Saxe-Weissenfels",
+			"from": "1736",
+			"to": "1746",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q67877",
+			"name": "Frederick William IV",
+			"wiki": "Friedrich_Wilhelm,_Duke_of_Saxe-Meiningen",
+			"from": "1743",
+			"to": "1746",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q699476",
+			"name": "Ernest Frederick III",
+			"wiki": "Ernest_Frederick_III,_Duke_of_Saxe-Hildburghausen",
+			"from": "1745",
+			"to": "1780",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62273",
+			"name": "Francis Josias",
+			"wiki": "Francis_Josias,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1745",
+			"to": "1764",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q65025",
+			"name": "Anthony Ulrich",
+			"wiki": "Anton_Ulrich,_Duke_of_Saxe-Meiningen",
+			"from": "1746",
+			"to": "1763",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q64169",
+			"name": "Ernest Augustus II",
+			"wiki": "Ernest_Augustus_II,_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1748",
+			"to": "1758",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213533",
+			"name": "Charles Augustus",
+			"wiki": "Karl_August,_Grand_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1758",
+			"to": "1828",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q58020",
+			"name": "Frederick Christian",
+			"wiki": "Frederick_Christian,_Elector_of_Saxony",
+			"from": "1763",
+			"to": "1763",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213846",
+			"name": "Charles William",
+			"wiki": "Karl_Wilhelm,_Duke_of_Saxe-Meiningen",
+			"from": "1763",
+			"to": "1782",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q53444",
+			"name": "Frederick Augustus III the Just",
+			"wiki": "Frederick_Augustus_I_of_Saxony",
+			"from": "1763",
+			"to": "1806",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61431",
+			"name": "Ernest Frederick",
+			"wiki": "Ernest_Frederick,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1764",
+			"to": "1800",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213698",
+			"name": "Ernest II",
+			"wiki": "Ernest_II,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1772",
+			"to": "1804",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q215880",
+			"name": "George I",
+			"wiki": "Georg_I,_Duke_of_Saxe-Meiningen",
+			"from": "1782",
+			"to": "1803",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q455554",
+			"name": "Francis",
+			"wiki": "Francis,_Duke_of_Saxe-Coburg-Saalfeld",
+			"from": "1800",
+			"to": "1806",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q702910",
+			"name": "Bernard II",
+			"wiki": "Bernhard_II,_Duke_of_Saxe-Meiningen",
+			"from": "1803",
+			"to": "1866",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q62262",
+			"name": "Augustus",
+			"wiki": "Augustus,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1804",
+			"to": "1822",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q58770",
+			"name": "Ernest I",
+			"wiki": "Ernest_I,_Duke_of_Saxe-Coburg_and_Gotha",
+			"from": "1806",
+			"to": "1844",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q649856",
+			"name": "Frederick IV",
+			"wiki": "Frederick_IV,_Duke_of_Saxe-Gotha-Altenburg",
+			"from": "1822",
+			"to": "1825",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q215903",
+			"name": "Frederick",
+			"wiki": "Frederick,_Duke_of_Saxe-Altenburg",
+			"from": "1780",
+			"to": "1834",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q60631",
+			"name": "Charles Frederick",
+			"wiki": "Charles_Frederick,_Grand_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1828",
+			"to": "1853",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213716",
+			"name": "Joseph",
+			"wiki": "Joseph,_Duke_of_Saxe-Altenburg",
+			"from": "1834",
+			"to": "1848",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213630",
+			"name": "Ernest II",
+			"wiki": "Ernest_II,_Duke_of_Saxe-Coburg_and_Gotha",
+			"from": "1844",
+			"to": "1893",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q213696",
+			"name": "George",
+			"wiki": "Georg,_Duke_of_Saxe-Altenburg",
+			"from": "1848",
+			"to": "1853",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q60743",
+			"name": "Charles Alexander",
+			"wiki": "Charles_Alexander,_Grand_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1853",
+			"to": "1901",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61208",
+			"name": "Ernest I",
+			"wiki": "Ernst_I,_Duke_of_Saxe-Altenburg",
+			"from": "1853",
+			"to": "1908",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q702749",
+			"name": "George II",
+			"wiki": "Georg_II,_Duke_of_Saxe-Meiningen",
+			"from": "1866",
+			"to": "1914",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q158143",
+			"name": "Alfred",
+			"wiki": "Alfred,_Duke_of_Saxe-Coburg_and_Gotha",
+			"from": "1893",
+			"to": "1900",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q160467",
+			"name": "Charles Edward",
+			"wiki": "Charles_Edward,_Duke_of_Saxe-Coburg_and_Gotha",
+			"from": "1900",
+			"to": "1918",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q58037",
+			"name": "William Ernest",
+			"wiki": "William_Ernest,_Grand_Duke_of_Saxe-Weimar-Eisenach",
+			"from": "1901",
+			"to": "1918",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61787",
+			"name": "Ernest II",
+			"wiki": "Ernst_II,_Duke_of_Saxe-Altenburg",
+			"from": "1908",
+			"to": "1918",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q61104",
+			"name": "Bernard III",
+			"wiki": "Bernhard_III,_Duke_of_Saxe-Meiningen",
+			"from": "1914",
+			"to": "1918",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "The Younger Saxony: The Duchy and the Electorate / House of Wettin / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q53444",
+			"name": "Frederick Augustus I the Just",
+			"wiki": "Frederick_Augustus_I_of_Saxony",
+			"from": "1806",
+			"to": "1827",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q60727",
+			"name": "Anthony the Kind",
+			"wiki": "Anthony_of_Saxony",
+			"from": "1827",
+			"to": "1836",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q57986",
+			"name": "Frederick Augustus II",
+			"wiki": "Frederick_Augustus_II_of_Saxony",
+			"from": "1836",
+			"to": "1854",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q57538",
+			"name": "John",
+			"wiki": "John,_King_of_Saxony",
+			"from": "1854",
+			"to": "1873",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q168657",
+			"name": "Albert the Good",
+			"wiki": "Albert,_King_of_Saxony",
+			"from": "1873",
+			"to": "1902",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q276578",
+			"name": "George",
+			"wiki": "George,_King_of_Saxony",
+			"from": "1902",
+			"to": "1904",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		},
+		{
+			"wd": "Q57320",
+			"name": "Frederick Augustus III",
+			"wiki": "Frederick_Augustus_III_of_Saxony",
+			"from": "1904",
+			"to": "1918",
+			"src": {
+				"page": "List_of_rulers_of_Saxony",
+				"rev": 1389471458,
+				"section": "Kingdom of Saxony"
+			}
+		}
+	]
+}

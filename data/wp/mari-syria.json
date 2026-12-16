@@ -1,0 +1,516 @@
+{
+	"rulers": [
+		{
+			"name": "Anbu",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"name": "Anba",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"wd": "Q116550264",
+			"name": "Bazi",
+			"wiki": "Bazi_(king)",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"name": "Zizi",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"name": "Limer",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"name": "Sharrum-iter",
+			"from": "-2549?",
+			"to": "-2549?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "First kingdom"
+			}
+		},
+		{
+			"wd": "Q27957604",
+			"name": "Ikun-Mari",
+			"wiki": "Ikun-Mari",
+			"from": "-2499?",
+			"to": "-2499?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q27957599",
+			"name": "Ikun-Shamash",
+			"wiki": "Ikun-Shamash",
+			"from": "-2499?",
+			"to": "-2499?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q92550845",
+			"name": "Iku-Shamagan",
+			"wiki": "Iku-Shamagan",
+			"from": "-2499?",
+			"to": "-2499?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q19901859",
+			"name": "Ansud",
+			"wiki": "Ansud",
+			"from": "-2422?",
+			"to": "-2415?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q11947859",
+			"name": "Sa'umu",
+			"wiki": "Sa'umu",
+			"from": "-2415?",
+			"to": "-2399?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q19838097",
+			"name": "Ishtup-Ishar",
+			"wiki": "Ishtup-Ishar",
+			"from": "-2399?",
+			"to": "-2399?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q4202987",
+			"name": "Iblul-Il",
+			"wiki": "Iblul-Il",
+			"from": "-2379?",
+			"to": "-2379?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"name": "Nizi",
+			"from": "-2359?",
+			"to": "-2359?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"name": "Enna-Dagan",
+			"from": "-2354?",
+			"to": "-2354?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"wd": "Q3826457",
+			"name": "Ishqi-Mari",
+			"wiki": "Ishqi-Mari",
+			"from": "-2349?",
+			"to": "-2329?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"name": "Ikun-Ishar",
+			"from": "-2319?",
+			"to": "-2319?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"name": "Hidar",
+			"from": "-2299?",
+			"to": "-2299?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Second kingdom"
+			}
+		},
+		{
+			"name": "Ididish",
+			"from": "-2265?",
+			"to": "-2205?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Shu-Dagan",
+			"from": "-2205?",
+			"to": "-2199?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96382913",
+			"name": "Ishma-Dagan",
+			"wiki": "Ishma-Dagan",
+			"from": "-2199?",
+			"to": "-2153?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96396993",
+			"name": "Nûr-Mêr",
+			"wiki": "Nûr-Mêr",
+			"from": "-2153?",
+			"to": "-2147?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q14627231",
+			"name": "Ishtup-Ilum",
+			"wiki": "Ishtup-Ilum",
+			"from": "-2147?",
+			"to": "-2135?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96382912",
+			"name": "Ishgum-Addu",
+			"wiki": "Ishgum-Addu",
+			"from": "-2135?",
+			"to": "-2126?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96372247",
+			"name": "Apil-kin",
+			"wiki": "Apil-kin",
+			"from": "-2126?",
+			"to": "-2090?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q15639388",
+			"name": "Iddi-ilum",
+			"wiki": "Iddi-ilum",
+			"from": "-2090?",
+			"to": "-2084?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96381957",
+			"name": "Ili-Ishar",
+			"wiki": "Ili-Ishar",
+			"from": "-2084?",
+			"to": "-2071?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96411349",
+			"name": "Tura-Dagan",
+			"wiki": "Tura-Dagan",
+			"from": "-2071?",
+			"to": "-2049?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q15639382",
+			"name": "Puzur-Ishtar",
+			"wiki": "Puzur-Ishtar",
+			"from": "-2049?",
+			"to": "-2024?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q96389583",
+			"name": "Hitlal-Erra",
+			"wiki": "Hitlal-Erra",
+			"from": "-2024?",
+			"to": "-2016?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q19902346",
+			"name": "Hanun-Dagan",
+			"wiki": "Hanun-Dagan",
+			"from": "-2016?",
+			"to": "-2007?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Isi-Dagan",
+			"from": "-1999?",
+			"to": "-1999?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Ennin-Dagan",
+			"from": "-1899?",
+			"to": "-1899?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Itur-",
+			"from": "-1899?",
+			"to": "-1899?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Amer-Nunu",
+			"from": "-1899?",
+			"to": "-1899?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Tir-Dagan",
+			"from": "-1899?",
+			"to": "-1899?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Dagan-",
+			"from": "-1899?",
+			"to": "-1899?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q546232",
+			"name": "Yaggid-Lim",
+			"wiki": "Yaggid-Lim",
+			"from": "-1829?",
+			"to": "-1819?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q76965",
+			"name": "Yahdun-Lim",
+			"wiki": "Yahdun-Lim",
+			"from": "-1819?",
+			"to": "-1796?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Sumu-Yamam",
+			"from": "-1796?",
+			"to": "-1795?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q76974",
+			"name": "Yasmah-Adad",
+			"wiki": "Yasmah-Adad",
+			"from": "-1795?",
+			"to": "-1775?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Ishar-Lim",
+			"from": "-1775?",
+			"to": "-1774?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"wd": "Q203969",
+			"name": "Zimri-Lim",
+			"wiki": "Zimri-Lim",
+			"from": "-1774?",
+			"to": "-1759?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Third kingdom"
+			}
+		},
+		{
+			"name": "Statue of Iku-Shamagan",
+			"from": "-2452?",
+			"to": "-2452?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Gallery"
+			}
+		},
+		{
+			"wd": "Q14627231",
+			"name": "Ishtup-Ilum",
+			"wiki": "Ishtup-Ilum",
+			"from": "-2149?",
+			"to": "-2149?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Gallery"
+			}
+		},
+		{
+			"wd": "Q15639382",
+			"name": "Puzur-Ishtar",
+			"wiki": "Puzur-Ishtar",
+			"from": "-2049?",
+			"to": "-2049?",
+			"src": {
+				"page": "List_of_kings_of_Mari",
+				"rev": 1347808234,
+				"section": "Gallery"
+			}
+		}
+	]
+}

@@ -1,0 +1,100 @@
+{
+	"rulers": [
+		{
+			"wd": "Q30315298",
+			"name": "Ammittamru I",
+			"wiki": "Ammittamru_I",
+			"from": "-1349?",
+			"to": "-1349?",
+			"src": {
+				"page": "Ammittamru_I",
+				"rev": 1390170384,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q329149",
+			"name": "Ammittamru II",
+			"wiki": "Ammittamru_II",
+			"from": "-1238",
+			"to": "-1229",
+			"src": {
+				"page": "Ammittamru_II",
+				"rev": 1353698308,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q11513",
+			"name": "Ammurapi",
+			"wiki": "Ammurapi",
+			"from": "-1214",
+			"to": "-1189",
+			"src": {
+				"page": "Ammurapi",
+				"rev": 1390660655,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q30315299",
+			"name": "Arhalba",
+			"wiki": "Arhalba",
+			"from": "-1314?",
+			"to": "-1312?",
+			"src": {
+				"page": "Arhalba",
+				"rev": 1390174732,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q888868",
+			"name": "Ibiranu",
+			"wiki": "Ibiranu",
+			"from": "-1229?",
+			"to": "-1219",
+			"src": {
+				"page": "Ibiranu",
+				"rev": 1366559048,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q365876",
+			"name": "Niqmaddu II",
+			"wiki": "Niqmaddu_II",
+			"from": "-1349?",
+			"to": "-1314?",
+			"src": {
+				"page": "Niqmaddu_II",
+				"rev": 1390171665,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q30315297",
+			"name": "Niqmaddu III",
+			"wiki": "Niqmaddu_III",
+			"from": "-1224",
+			"to": "-1209",
+			"src": {
+				"page": "Niqmaddu_III",
+				"rev": 1366600462,
+				"via": "infobox"
+			}
+		},
+		{
+			"wd": "Q365686",
+			"name": "Niqmepa",
+			"wiki": "Niqmepa",
+			"from": "-1319",
+			"to": "-1269",
+			"src": {
+				"page": "Niqmepa",
+				"rev": 1373691595,
+				"via": "infobox"
+			}
+		}
+	]
+}

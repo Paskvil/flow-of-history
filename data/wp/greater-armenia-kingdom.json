@@ -1,0 +1,2080 @@
+{
+	"rulers": [
+		{
+			"wd": "Q711577",
+			"name": "Orontes I",
+			"wiki": "Orontes_I",
+			"from": "-400?",
+			"to": "-343",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q1382490",
+			"name": "Orontes II",
+			"wiki": "Orontes_II",
+			"from": "-343?",
+			"to": "-330",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q1491305",
+			"name": "Mithrenes",
+			"wiki": "Mithrenes",
+			"from": "-330?",
+			"to": "-316",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q723192",
+			"name": "Neoptolemus",
+			"wiki": "Neoptolemus_(general)",
+			"from": "-322",
+			"to": "-320",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q1342141",
+			"name": "Orontes III",
+			"wiki": "Orontes_III",
+			"from": "-316?",
+			"to": "-259",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q261592",
+			"name": "Sames",
+			"wiki": "Sames_I",
+			"from": "-259?",
+			"to": "-259?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q1290772",
+			"name": "Arsames",
+			"wiki": "Arsames_I",
+			"from": "-259?",
+			"to": "-227",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q744212",
+			"name": "Xerxes",
+			"wiki": "Xerxes_of_Sophene",
+			"from": "-227?",
+			"to": "-211",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q1382437",
+			"name": "Orontes IV",
+			"wiki": "Orontes_IV",
+			"from": "-211?",
+			"to": "-199",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Orontid dynasty (401–200 BC)"
+			}
+		},
+		{
+			"wd": "Q319478",
+			"name": "Artaxias I",
+			"wiki": "Artaxias_I",
+			"from": "-189?",
+			"to": "-129",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q1265161",
+			"name": "Artavasdes",
+			"wiki": "Artavasdes_I_of_Armenia",
+			"from": "-159?",
+			"to": "-114",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q598373",
+			"name": "Tigranes I",
+			"wiki": "Tigranes_I",
+			"from": "-119?",
+			"to": "-94",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q201303",
+			"name": "Tigranes II",
+			"wiki": "Tigranes_the_Great",
+			"from": "-54",
+			"to": "-54",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q363394",
+			"name": "Artavasdes II",
+			"wiki": "Artavasdes_II_of_Armenia",
+			"from": "-33",
+			"to": "-33",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q442772",
+			"name": "Artaxias II",
+			"wiki": "Artaxias_II",
+			"from": "-19",
+			"to": "-19",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q561316",
+			"name": "Tigranes III",
+			"wiki": "Tigranes_III",
+			"from": "-7",
+			"to": "-7",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q2357126",
+			"name": "Tigranes IV",
+			"wiki": "Tigranes_IV",
+			"from": "-4",
+			"to": "-1",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q2357160",
+			"name": "Erato",
+			"wiki": "Erato_of_Armenia",
+			"from": "-4",
+			"to": "-1",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q2864795",
+			"name": "Artavasdes III",
+			"wiki": "Artavasdes_III_of_Armenia_(5–2_BC)",
+			"from": "-1",
+			"to": "-1",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Artaxiad dynasty (200 BC–AD 2/12)"
+			}
+		},
+		{
+			"wd": "Q2607687",
+			"name": "Sanatruk",
+			"wiki": "Sanatruk",
+			"from": "110?",
+			"to": "110?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2660531",
+			"name": "Axidares",
+			"wiki": "Axidares_of_Armenia",
+			"from": "110?",
+			"to": "112?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2382597",
+			"name": "Parthamasiris",
+			"wiki": "Parthamasiris_of_Armenia",
+			"from": "112?",
+			"to": "114?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2635895",
+			"name": "Vologases I",
+			"wiki": "Vologases_I_of_Armenia",
+			"from": "117",
+			"to": "144",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2983181",
+			"name": "Sohaemus",
+			"wiki": "Sohaemus_of_Armenia",
+			"from": "144",
+			"to": "160",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2606498",
+			"name": "Aurelius Pacorus",
+			"wiki": "Pacorus_of_Armenia",
+			"from": "160",
+			"to": "163",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"name": "Sohaemus",
+			"from": "164",
+			"to": "180?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q313920",
+			"name": "Vologases II",
+			"wiki": "Vologases_V",
+			"from": "180?",
+			"to": "190",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2689762",
+			"name": "Khosrov I",
+			"wiki": "Khosrov_I_of_Armenia",
+			"from": "190?",
+			"to": "214",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2546020",
+			"name": "Tiridates II",
+			"wiki": "Tiridates_II_of_Armenia",
+			"from": "217",
+			"to": "252",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q310287",
+			"name": "Hormizd-Ardashir",
+			"wiki": "Hormizd_I",
+			"from": "252",
+			"to": "270?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q264903",
+			"name": "Narseh",
+			"wiki": "Narseh",
+			"from": "270?",
+			"to": "293",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2206497",
+			"name": "Khosrov II",
+			"wiki": "Khosrov_II_of_Armenia",
+			"from": "279",
+			"to": "287",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"name": "Tiridates",
+			"from": "287",
+			"to": "298",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q172520",
+			"name": "Tiridates III",
+			"wiki": "Tiridates_III_of_Armenia",
+			"from": "298",
+			"to": "330",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2015048",
+			"name": "Khosrov III",
+			"wiki": "Khosrov_III_the_Small",
+			"from": "330",
+			"to": "338",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2664936",
+			"name": "Tiran",
+			"wiki": "Tiran_of_Armenia",
+			"from": "338",
+			"to": "350",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q568082",
+			"name": "Arshak II",
+			"wiki": "Arshak_II",
+			"from": "350",
+			"to": "368",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q936761",
+			"name": "Pap",
+			"wiki": "Pap_of_Armenia",
+			"from": "368",
+			"to": "374",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q24374",
+			"name": "Varazdat",
+			"wiki": "Varazdat",
+			"from": "374",
+			"to": "378",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"wd": "Q2636025",
+			"name": "Arshak III",
+			"wiki": "Arshak_III",
+			"from": "378?",
+			"to": "387",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
+			"name": "Arshak III",
+			"from": "387",
+			"to": "389?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Western Armenia (387–389)"
+			}
+		},
+		{
+			"wd": "Q2388558",
+			"name": "Khosrov IV",
+			"wiki": "Khosrov_IV_of_Armenia",
+			"from": "384",
+			"to": "389",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Eastern Armenia (384–428)"
+			}
+		},
+		{
+			"wd": "Q196217",
+			"name": "Vramshapuh",
+			"wiki": "Vramshapuh",
+			"from": "389",
+			"to": "417",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Eastern Armenia (384–428)"
+			}
+		},
+		{
+			"name": "Khosrov V",
+			"from": "417",
+			"to": "418",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Eastern Armenia (384–428)"
+			}
+		},
+		{
+			"wd": "Q1985912",
+			"name": "Shapur",
+			"wiki": "Shapur_IV",
+			"from": "418",
+			"to": "422",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Eastern Armenia (384–428)"
+			}
+		},
+		{
+			"wd": "Q2632689",
+			"name": "Artaxias IV",
+			"wiki": "Artaxias_IV",
+			"from": "422",
+			"to": "428",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428) / Eastern Armenia (384–428)"
+			}
+		},
+		{
+			"wd": "Q115887",
+			"name": "Veh Mihr Shapur",
+			"wiki": "Veh_Mihr_Shapur",
+			"from": "428",
+			"to": "442",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q2633351",
+			"name": "Vasak Siwni",
+			"wiki": "Vasak_Siwni",
+			"from": "442?",
+			"to": "451",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"name": "Adhur Hormizd",
+			"from": "452?",
+			"to": "465",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q112955",
+			"name": "Adhur Gushnasp",
+			"wiki": "Adhur_Gushnasp",
+			"from": "465",
+			"to": "482",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q3461482",
+			"name": "Sahak II Bagratuni",
+			"wiki": "Sahak_II_Bagratuni",
+			"from": "482",
+			"to": "483",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q2085338",
+			"name": "Vahan I Mamikonian",
+			"wiki": "Vahan_I_Mamikonian",
+			"from": "485",
+			"to": "505",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q3554694",
+			"name": "Vard Mamikonian",
+			"wiki": "Vard_Mamikonian",
+			"from": "505",
+			"to": "509",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q115826",
+			"name": "Mjej I Gnuni",
+			"wiki": "Mjej_I_Gnuni",
+			"from": "518",
+			"to": "548",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"name": "Philip Siwni",
+			"from": "574",
+			"to": "576",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q421746",
+			"name": "Mushegh II Mamikonian",
+			"wiki": "Mushegh_II_Mamikonian",
+			"from": "591",
+			"to": "591",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q2744294",
+			"name": "Varaztirots II Bagratuni",
+			"wiki": "Varaztirots_II_Bagratuni",
+			"from": "628",
+			"to": "631",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Marzbāns in Sasanian Armenia (428–646)"
+			}
+		},
+		{
+			"wd": "Q4897495",
+			"name": "Mjej II Gnuni",
+			"wiki": "Mjej_II_Gnuni",
+			"from": "628",
+			"to": "635",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q4896112",
+			"name": "David Saharuni",
+			"wiki": "David_Saharuni",
+			"from": "635",
+			"to": "638",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q1841706",
+			"name": "Theodore Rshtuni",
+			"wiki": "Theodore_Rshtuni",
+			"from": "638",
+			"to": "645?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2744294",
+			"name": "Varaztirots II Bagratuni",
+			"wiki": "Varaztirots_II_Bagratuni",
+			"from": "645?",
+			"to": "645?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"name": "Theodore Rshtuni",
+			"from": "645",
+			"to": "653",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"name": "Mushegh IV Mamikonian",
+			"from": "654",
+			"to": "654",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2746520",
+			"name": "Hamazasp Mamikonian",
+			"wiki": "Hamazasp_IV_Mamikonian",
+			"from": "655",
+			"to": "657",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2716088",
+			"name": "Grigor I Mamikonian",
+			"wiki": "Grigor_I_Mamikonian",
+			"from": "662",
+			"to": "684",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2478997",
+			"name": "Ashot II Bagratuni",
+			"wiki": "Ashot_II_Bagratuni",
+			"from": "686",
+			"to": "689",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q6546393",
+			"name": "Nerseh Kamsarakan",
+			"wiki": "Nerses_Kamsarakan",
+			"from": "689",
+			"to": "691",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q3110004",
+			"name": "Smbat VI Bagratuni",
+			"wiki": "Smbat_VI_Bagratuni",
+			"from": "691",
+			"to": "697",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2823151",
+			"name": "Ashot III Bagratuni",
+			"wiki": "Ashot_III_Bagratuni",
+			"from": "732",
+			"to": "748",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"name": "Grigor II Mamikonian",
+			"from": "748",
+			"to": "750",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q6658947",
+			"name": "Mushegh VI Mamikonian",
+			"wiki": "Mushegh_VI_Mamikonian",
+			"from": "750?",
+			"to": "750?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q3461480",
+			"name": "Sahak III Bagratuni",
+			"wiki": "Sahak_III_Bagratuni",
+			"from": "755?",
+			"to": "761",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q3486933",
+			"name": "Smbat VII Bagratuni",
+			"wiki": "Smbat_VII_Bagratuni",
+			"from": "761",
+			"to": "772",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q112938",
+			"name": "Tatzates Andzevatsi",
+			"wiki": "Tatzates",
+			"from": "780",
+			"to": "782",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2823149",
+			"name": "Ashot IV Bagratuni",
+			"wiki": "Ashot_Msaker",
+			"from": "806",
+			"to": "826",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q3486934",
+			"name": "Smbat VIII Bagratuni",
+			"wiki": "Smbat_VIII_Bagratuni",
+			"from": "826",
+			"to": "855",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q2879192",
+			"name": "Bagrat II Bagratuni",
+			"wiki": "Bagrat_II_Bagratuni",
+			"from": "830",
+			"to": "852",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q463419",
+			"name": "Ashot V Bagratuni",
+			"wiki": "Ashot_I_of_Armenia",
+			"from": "856",
+			"to": "884",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Vassal lords and princes (428–884) / Presiding princes of Armenia (628–884)"
+			}
+		},
+		{
+			"wd": "Q463419",
+			"name": "Ashot I",
+			"wiki": "Ashot_I_of_Armenia",
+			"from": "884",
+			"to": "890",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2299858",
+			"name": "Smbat I",
+			"wiki": "Smbat_I_of_Armenia",
+			"from": "890",
+			"to": "913",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q951503",
+			"name": "Ashot II",
+			"wiki": "Ashot_II_of_Armenia",
+			"from": "914",
+			"to": "928",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q1281235",
+			"name": "Abas I",
+			"wiki": "Abas_I_of_Armenia",
+			"from": "928",
+			"to": "953",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2304974",
+			"name": "Ashot III",
+			"wiki": "Ashot_III_of_Armenia",
+			"from": "953",
+			"to": "977",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q666206",
+			"name": "Smbat II",
+			"wiki": "Smbat_II_of_Armenia",
+			"from": "977",
+			"to": "989",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2412339",
+			"name": "Gagik I",
+			"wiki": "Gagik_I_of_Armenia",
+			"from": "989",
+			"to": "1017",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2403773",
+			"name": "Hovhannes- Smbat III",
+			"wiki": "Hovhannes-Smbat_III_of_Armenia",
+			"from": "1017",
+			"to": "1040",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2633027",
+			"name": "Ashot IV",
+			"wiki": "Ashot_IV_of_Armenia",
+			"from": "1017",
+			"to": "1040",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"name": "Gargis of Ani",
+			"from": "1040",
+			"to": "1042",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q2527044",
+			"name": "Gagik II",
+			"wiki": "Gagik_II_of_Armenia",
+			"from": "1042",
+			"to": "1045",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Bagratuni dynasty (884–1045)"
+			}
+		},
+		{
+			"wd": "Q882866",
+			"name": "Gagik Artsruni",
+			"wiki": "Gagik_I_Artsruni",
+			"from": "908",
+			"to": "937",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"wd": "Q3045030",
+			"name": "Derenik-Ashot Artsruni",
+			"wiki": "Derenik-Ashot_of_Vaspurakan",
+			"from": "937",
+			"to": "953",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"wd": "Q131048388",
+			"name": "Abusahl-Hamazasp Artsruni",
+			"wiki": "Abusahl-Hamazasp_of_Vaspurakan",
+			"from": "953",
+			"to": "969",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"wd": "Q2823144",
+			"name": "Ashot-Sahak Artsruni",
+			"wiki": "Ashot-Sahak_of_Vaspurakan",
+			"from": "969",
+			"to": "991",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"wd": "Q3111714",
+			"name": "Gurgen-Khachik Artsruni",
+			"wiki": "Gurgen-Khachik_of_Vaspurakan",
+			"from": "991",
+			"to": "1003",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"wd": "Q650229",
+			"name": "Senekerim-Hovhannes Artsruni",
+			"wiki": "Senekerim-Hovhannes_Artsruni",
+			"from": "1003",
+			"to": "1021",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vaspurakan, Artsruni dynasty (908–1021)"
+			}
+		},
+		{
+			"name": "Mushegh",
+			"from": "961",
+			"to": "984",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vanand, Bagratuni dynasty (961–1065)"
+			}
+		},
+		{
+			"wd": "Q2362432",
+			"name": "Abas I",
+			"wiki": "Abas_Bagratuni",
+			"from": "984",
+			"to": "1029",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vanand, Bagratuni dynasty (961–1065)"
+			}
+		},
+		{
+			"wd": "Q3094323",
+			"name": "Gagik- Abas II",
+			"wiki": "Gagik-Abas_II_of_Kars",
+			"from": "1029",
+			"to": "1065",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Vanand, Bagratuni dynasty (961–1065)"
+			}
+		},
+		{
+			"wd": "Q126636",
+			"name": "Kiurike I",
+			"wiki": "Kiurike_I",
+			"from": "982",
+			"to": "989",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"wd": "Q2632695",
+			"name": "David I",
+			"wiki": "David_I_Anhoghin",
+			"from": "989",
+			"to": "1046",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"wd": "Q2337327",
+			"name": "Kiurike II",
+			"wiki": "Kiurike_II_of_Lori",
+			"from": "1046",
+			"to": "1081",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"wd": "Q5235322",
+			"name": "David II",
+			"wiki": "David_II_of_Lori",
+			"from": "1089?",
+			"to": "1145?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Kiurike III",
+			"from": "1145?",
+			"to": "1185?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Abbas II",
+			"from": "1185?",
+			"to": "1192?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Agsartan",
+			"from": "1192?",
+			"to": "1236?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Kiurike IV",
+			"from": "1232?",
+			"to": "1236?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Pahlavan",
+			"from": "1236?",
+			"to": "1256?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Taqiaddin",
+			"from": "1256?",
+			"to": "1259?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Tashir-Dzoraget, Kiurikian dynasty (982–c. 1145)"
+			}
+		},
+		{
+			"name": "Smbat I Sahak",
+			"from": "970",
+			"to": "998",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Vasak",
+			"from": "998",
+			"to": "1019",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Smbat II",
+			"from": "1019",
+			"to": "1044",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Grigor I",
+			"from": "1044",
+			"to": "1084",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Senekerim Sevadian",
+			"from": "1084",
+			"to": "1094",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Grigor II",
+			"from": "1094",
+			"to": "1166",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"name": "Hasan of Gerakar",
+			"from": "1166",
+			"to": "1170",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Restored kingdom (884–1045) / Lesser medieval Armenian kingdoms / Syunik, Siunia dynasty (970–1170)"
+			}
+		},
+		{
+			"wd": "Q20988517",
+			"name": "Sökmen I",
+			"wiki": "Sökmen_I",
+			"from": "1100",
+			"to": "1111",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Shah-i Armen s (1100–1185; 1420–1437) / Ahlat Shah-i Armen s (1100–1185)"
+			}
+		},
+		{
+			"name": "Zahireddin Ibrahim",
+			"from": "1111",
+			"to": "1127",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Shah-i Armen s (1100–1185; 1420–1437) / Ahlat Shah-i Armen s (1100–1185)"
+			}
+		},
+		{
+			"name": "Ahmed",
+			"from": "1127",
+			"to": "1127",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Shah-i Armen s (1100–1185; 1420–1437) / Ahlat Shah-i Armen s (1100–1185)"
+			}
+		},
+		{
+			"wd": "Q23617862",
+			"name": "Sökmen II",
+			"wiki": "Sökmen_II",
+			"from": "1128",
+			"to": "1185",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Shah-i Armen s (1100–1185; 1420–1437) / Ahlat Shah-i Armen s (1100–1185)"
+			}
+		},
+		{
+			"wd": "Q1763700",
+			"name": "Qara Iskander",
+			"wiki": "Iskandar_(Qara_Qoyunlu)",
+			"from": "1420",
+			"to": "1437",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Shah-i Armen s (1100–1185; 1420–1437) / Qara Qoyunlu (1420–1437)"
+			}
+		},
+		{
+			"wd": "Q2299851",
+			"name": "Ruben I",
+			"wiki": "Ruben_I,_Prince_of_Armenia",
+			"from": "1080",
+			"to": "1095",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q2299869",
+			"name": "Constantine I",
+			"wiki": "Constantine_I,_Prince_of_Armenia",
+			"from": "1095",
+			"to": "1099",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q2422946",
+			"name": "Thoros I",
+			"wiki": "Thoros_I,_Prince_of_Armenia",
+			"from": "1100",
+			"to": "1129",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q2299801",
+			"name": "Leo I",
+			"wiki": "Leo_I,_Prince_of_Armenia",
+			"from": "1129",
+			"to": "1138",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q960183",
+			"name": "Thoros II",
+			"wiki": "Thoros_II,_Prince_of_Armenia",
+			"from": "1145",
+			"to": "1169",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q614187",
+			"name": "Ruben II",
+			"wiki": "Ruben_II,_Prince_of_Armenia",
+			"from": "1169",
+			"to": "1170",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q962744",
+			"name": "Mleh",
+			"wiki": "Mleh,_Prince_of_Armenia",
+			"from": "1170",
+			"to": "1175",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q992945",
+			"name": "Ruben III",
+			"wiki": "Ruben_III,_Prince_of_Armenia",
+			"from": "1175",
+			"to": "1186",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q541848",
+			"name": "Leo I",
+			"wiki": "Leo_I,_King_of_Armenia",
+			"from": "1186",
+			"to": "1198",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q4924",
+			"name": "Isabella",
+			"wiki": "Isabella,_Queen_of_Armenia",
+			"from": "1219",
+			"to": "1252",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q888108",
+			"name": "Philip of Antioch",
+			"wiki": "Philip_of_Antioch",
+			"from": "1222",
+			"to": "1224",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q733854",
+			"name": "Hethum I",
+			"wiki": "Hethum_I_of_Armenia",
+			"from": "1226",
+			"to": "1269",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q743783",
+			"name": "Leo II",
+			"wiki": "Leo_II,_King_of_Armenia",
+			"from": "1269",
+			"to": "1289",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q887899",
+			"name": "Hethum II",
+			"wiki": "Hethum_II_of_Armenia",
+			"from": "1289",
+			"to": "1293",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q888141",
+			"name": "Thoros",
+			"wiki": "Thoros_III_of_Armenia",
+			"from": "1293",
+			"to": "1294",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"name": "Hethum II",
+			"from": "1294",
+			"to": "1296",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q888135",
+			"name": "Smbat IV",
+			"wiki": "Smbat_I_Hetumian",
+			"from": "1296",
+			"to": "1298",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q888130",
+			"name": "Constantine I",
+			"wiki": "Constantine_I,_King_of_Armenia",
+			"from": "1298",
+			"to": "1299",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"name": "Hethum II",
+			"from": "1299",
+			"to": "1305",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q888092",
+			"name": "Leo III",
+			"wiki": "Leo_III_of_Armenia",
+			"from": "1305",
+			"to": "1308",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q628509",
+			"name": "Oshin",
+			"wiki": "Oshin,_King_of_Armenia",
+			"from": "1308",
+			"to": "1320",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q777333",
+			"name": "Leo IV",
+			"wiki": "Leo_IV_of_Armenia",
+			"from": "1320",
+			"to": "1341",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q735233",
+			"name": "Constantine II",
+			"wiki": "Constantine_II,_King_of_Armenia",
+			"from": "1342",
+			"to": "1344",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q888123",
+			"name": "Constantine III",
+			"wiki": "Constantine_III_of_Armenia",
+			"from": "1344",
+			"to": "1363",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q117007781",
+			"name": "Leo ( V )",
+			"wiki": "Leo_the_Usurper",
+			"from": "1363",
+			"to": "1365",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q248781",
+			"name": "Constantine IV",
+			"wiki": "Constantine_IV_of_Armenia",
+			"from": "1365",
+			"to": "1373",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q285840",
+			"name": "Marie of Korikos",
+			"wiki": "Marie_of_Korikos",
+			"from": "1373",
+			"to": "1374",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q718640",
+			"name": "Leo V",
+			"wiki": "Leo_V_of_Armenia",
+			"from": "1374",
+			"to": "1375",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"name": "Leo V",
+			"from": "1375",
+			"to": "1393",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q546626",
+			"name": "James I of Cyprus",
+			"wiki": "James_I_of_Cyprus",
+			"from": "1393",
+			"to": "1398",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q878345",
+			"name": "Janus of Cyprus",
+			"wiki": "Janus,_King_of_Cyprus",
+			"from": "1398",
+			"to": "1432",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q878962",
+			"name": "John II of Cyprus",
+			"wiki": "John_II_of_Cyprus",
+			"from": "1432",
+			"to": "1458",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q261847",
+			"name": "Charlotte of Cyprus",
+			"wiki": "Charlotte,_Queen_of_Cyprus",
+			"from": "1458",
+			"to": "1464",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q878977",
+			"name": "James II of Cyprus",
+			"wiki": "James_II_of_Cyprus",
+			"from": "1464",
+			"to": "1473",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q592506",
+			"name": "James III of Cyprus",
+			"wiki": "James_III_of_Cyprus",
+			"from": "1473",
+			"to": "1474",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"wd": "Q149192",
+			"name": "Catherine Cornaro",
+			"wiki": "Catherine_Cornaro",
+			"from": "1474",
+			"to": "1489",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Lusignan claimants (1375–1489)"
+			}
+		},
+		{
+			"name": "Charlotte of Cyprus",
+			"from": "1464",
+			"to": "1485",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q460215",
+			"name": "Charles I, Duke of Savoy",
+			"wiki": "Charles_I,_Duke_of_Savoy",
+			"from": "1485",
+			"to": "1490",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q520508",
+			"name": "Charles II, Duke of Savoy",
+			"wiki": "Charles_II,_Duke_of_Savoy",
+			"from": "1490",
+			"to": "1496",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q461667",
+			"name": "Philip II, Duke of Savoy",
+			"wiki": "Philip_II,_Duke_of_Savoy",
+			"from": "1496",
+			"to": "1497",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q221263",
+			"name": "Philibert II, Duke of Savoy",
+			"wiki": "Philibert_II,_Duke_of_Savoy",
+			"from": "1497",
+			"to": "1504",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q444189",
+			"name": "Charles III, Duke of Savoy",
+			"wiki": "Charles_III,_Duke_of_Savoy",
+			"from": "1504",
+			"to": "1553",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q76508",
+			"name": "Emmanuel Philibert, Duke of Savoy",
+			"wiki": "Emmanuel_Philibert,_Duke_of_Savoy",
+			"from": "1553",
+			"to": "1580",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q318091",
+			"name": "Charles Emmanuel I, Duke of Savoy",
+			"wiki": "Charles_Emmanuel_I,_Duke_of_Savoy",
+			"from": "1580",
+			"to": "1630",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q356145",
+			"name": "Victor Amadeus I, Duke of Savoy",
+			"wiki": "Victor_Amadeus_I,_Duke_of_Savoy",
+			"from": "1630",
+			"to": "1637",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q472186",
+			"name": "Francis Hyacinth, Duke of Savoy",
+			"wiki": "Francis_Hyacinth,_Duke_of_Savoy",
+			"from": "1637",
+			"to": "1638",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q355755",
+			"name": "Charles Emmanuel II, Duke of Savoy",
+			"wiki": "Charles_Emmanuel_II,_Duke_of_Savoy",
+			"from": "1638",
+			"to": "1675",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q209579",
+			"name": "Victor Amadeus II of Sardinia",
+			"wiki": "Victor_Amadeus_II_of_Sardinia",
+			"from": "1675",
+			"to": "1730",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q312670",
+			"name": "Charles Emmanuel III of Sardinia",
+			"wiki": "Charles_Emmanuel_III_of_Sardinia",
+			"from": "1730",
+			"to": "1773",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q312681",
+			"name": "Victor Amadeus III of Sardinia",
+			"wiki": "Victor_Amadeus_III_of_Sardinia",
+			"from": "1773",
+			"to": "1796",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q175544",
+			"name": "Charles Emmanuel IV of Sardinia",
+			"wiki": "Charles_Emmanuel_IV_of_Sardinia",
+			"from": "1796",
+			"to": "1802",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q175250",
+			"name": "Victor Emmanuel I of Sardinia",
+			"wiki": "Victor_Emmanuel_I_of_Sardinia",
+			"from": "1802",
+			"to": "1821",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q312683",
+			"name": "Charles Felix of Sardinia",
+			"wiki": "Charles_Felix_of_Sardinia",
+			"from": "1821",
+			"to": "1831",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q181261",
+			"name": "Charles Albert of Sardinia",
+			"wiki": "Charles_Albert_of_Sardinia",
+			"from": "1831",
+			"to": "1849",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q168691",
+			"name": "Victor Emmanuel II of Italy",
+			"wiki": "Victor_Emmanuel_II_of_Italy",
+			"from": "1849",
+			"to": "1878",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q153688",
+			"name": "Umberto I of Italy",
+			"wiki": "Umberto_I_of_Italy",
+			"from": "1878",
+			"to": "1900",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q150642",
+			"name": "Victor Emmanuel III of Italy",
+			"wiki": "Victor_Emmanuel_III_of_Italy",
+			"from": "1900",
+			"to": "1946",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		},
+		{
+			"wd": "Q187149",
+			"name": "Umberto II of Italy",
+			"wiki": "Umberto_II_of_Italy",
+			"from": "1946",
+			"to": "1946",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Later claimants / Savoyard claimants (1485–1946)"
+			}
+		}
+	]
+}
