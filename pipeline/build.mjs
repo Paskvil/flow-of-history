@@ -54,7 +54,23 @@ for (const f of await readDir("data/wd/")) {
 	}
 	sources.push(src);
 }
+// periods of another polity (Francoist Spain of Spain, `periodOf` in an override or `period` in wp-sources.json): folded
+// into it - their rulers join its track, links, events and memberships point to it, they get no lane of their own
+const wpSources = await readJson("data/curated/wp-sources.json").catch(() => ({}));
+const folded = new Map(); // period id -> the polity it belongs to
+for (const s of sources) {
+	const of = s.periodOf ?? wpSources[s.id]?.period;
+	const parent = of && sources.find((p) => p.id === of);
+	if (of && !parent) report.dropped.push(`${s.id}: period of ${of}, which isn't built - kept as its own polity`);
+	if (!parent) continue;
+	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? [])];
+	parent.memberOf = [...(parent.memberOf ?? []), ...(s.memberOf ?? [])];
+	parent.periods = [...(parent.periods ?? []), { name: s.name, ...(s.wiki && { wiki: s.wiki }), wd: s.wd, from: s.from, ...(s.to && { to: s.to }) }];
+	folded.set(s.id, parent);
+}
+for (const id of folded.keys()) sources.splice(sources.findIndex((s) => s.id === id), 1);
 const byWd = new Map(sources.map((s) => [s.wd, s]));
+for (const p of sources) for (const per of p.periods ?? []) byWd.set(per.wd, p);
 
 // a current state whose Wikidata inception claims continuity with its own predecessors (Hungary "1000",
 // next to the Kingdom of Hungary) starts when the first of those predecessors ends
@@ -105,6 +121,8 @@ for (const s of sources) {
 		regions: s.regions,
 		...(after.size && { after: [...after].sort() }),
 		...(rulers.length && { rc: chunk }),
+		// folded periods (Francoist Spain in Spain), kept for display later
+		...(s.periods && { periods: s.periods.map(({ wd, ...per }) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),
 		// leagues, alliances, confederations (and polities we have) it belonged to - `id` when the organisation is one of ours
 		...(s.memberOf?.length && {
 			memberOf: s.memberOf.map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
@@ -160,7 +178,7 @@ const events = [];
 for (const f of await readDir("data/wd-events/"))
 	for (const e of await readJson(`data/wd-events/${f}`)) {
 		if (e.importance < MIN_EVENT_IMPORTANCE) continue;
-		const parts = e.parts.filter((id) => emitted.has(id));
+		const parts = [...new Set(e.parts.map((id) => folded.get(id)?.id ?? id))].filter((id) => emitted.has(id));
 		if (!parts.length) continue;
 		const sp = span(e.from, e.to);
 		if (sp.t !== null && sp.t < sp.f) continue;

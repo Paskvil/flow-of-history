@@ -30,6 +30,7 @@ export interface Polity extends Span {
 	after?: string[]; // predecessors
 	rc?: string; // rulers chunk
 	memberOf?: Membership[];
+	periods?: { name: string; wiki?: string; from: string; to?: string; f: number; t: number | null }[]; // folded periods (Francoist Spain in Spain), not drawn yet
 	rulers?: Ruler[];
 	rows: number; // number of ruler sub-rows
 	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
