@@ -38,14 +38,16 @@
 			"wiki": "Lothair_I"
 		},
 		{
-			"name": "Louis II",
+			"wd": "Q215204",
+			"name": "Louis II of Italy",
 			"from": "855",
 			"to": "875",
 			"src": {
 				"page": "",
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
-			}
+			},
+			"wiki": "Louis_II_of_Italy"
 		},
 		{
 			"wd": "Q71231",

@@ -14,14 +14,16 @@
 			"wiki": "Louis_XVIII"
 		},
 		{
-			"name": "Charles X",
+			"wd": "Q7758",
+			"name": "Charles X of France",
 			"from": "1824",
 			"to": "1830",
 			"src": {
 				"page": "",
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
-			}
+			},
+			"wiki": "Charles_X_of_France"
 		}
 	]
 }

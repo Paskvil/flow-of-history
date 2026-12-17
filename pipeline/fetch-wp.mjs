@@ -161,17 +161,19 @@ function handEnd(s) {
 	return { d: m[1] && Number(m[1]), m: mi || undefined, y: m[3] && Number(m[3]), alt };
 }
 
+const fmtEnd = ({ y, m, d }) => `${y}${m ? `-${String(m).padStart(2, "0")}` : ""}${m && d ? `-${String(d).padStart(2, "0")}` : ""}`;
+
 /** "6-12 Apr 1919", "Dec 949-26 Mar 983", "983-988/9", "1187" -> { from, to } in our date format */
 function handRange(s) {
 	const [a, b = a] = s.replace(/[–—−]/g, "-").split(/\s*-\s*/);
-	const to = handEnd(b);
 	const from = handEnd(a);
+	if (from?.y && /-\s*$/.test(s.replace(/[–—−]/g, "-")) && !b.trim()) return { from: fmtEnd(from), to: "ongoing" }; // "17 nov 2026-"
+	const to = handEnd(b);
 	if (!to?.y || !from) return null;
 	if (from.y && !from.m && !from.d && to.d && from.y <= 31) [from.d, from.y] = [from.y, undefined]; // "6-12 Apr 1919": 6 is a day
 	from.y ??= to.y; // the start borrows the end's month and year
 	if (from.y === to.y && !from.m && from.d) from.m = to.m;
-	const fmt = ({ y, m, d }) => `${y}${m ? `-${String(m).padStart(2, "0")}` : ""}${m && d ? `-${String(d).padStart(2, "0")}` : ""}`;
-	return { from: fmt(from), to: fmt({ ...to, y: Math.max(to.y, to.alt ?? 0) }) };
+	return { from: fmtEnd(from), to: fmtEnd({ ...to, y: Math.max(to.y, to.alt ?? 0) }) };
 }
 
 /** rulers written into a note by hand: "Name: dates, Name: dates" or "Name (dates), Name (dates)", after any lead-in ("... -- ", "... - ") */
@@ -218,6 +220,7 @@ async function exportCsv() {
 function handDate(s, end) {
 	s = s.trim();
 	if (!s) return undefined;
+	if (end && /^(ongoing|-)$/i.test(s)) return "ongoing";
 	if (/^-?\d+(-\d\d){0,2}(~[dcm])?\??$/.test(s)) return s;
 	const r = reign(s);
 	if (!r) throw new Error(`can't read the date "${s}"`);
@@ -238,7 +241,8 @@ async function importCsv() {
 			skipped++; // not filled in yet
 			continue;
 		}
-		ruler.to ??= ruler.from;
+		ruler.to ??= ruler.from; // a single date: that year
+		if (ruler.to === "ongoing") delete ruler.to; // still in office: the build runs it to today
 		ruler.src = { page: get("source_page"), via: "manual", ...(get("note") && { note: get("note") }) };
 		(byPolity.get(get("polity_id")) ?? byPolity.set(get("polity_id"), []).get(get("polity_id"))).push(ruler);
 	}

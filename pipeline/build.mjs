@@ -9,6 +9,7 @@ const arg = (name, dflt) => {
 	return i > 0 ? process.argv[i + 1] : dflt;
 };
 const MIN_IMPORTANCE = Number(arg("min-importance", 10)); // the app filters further ("detail": 50 / 30 / 10)
+const NOW = new Date().getFullYear() + (new Date().getMonth() + 1) / 12; // fractional, so a term that began this November still counts
 const RULER_SLACK = 25; // years a ruler's term may stick out of its polity's span (fuzzy dates)
 
 const root = new URL("../", import.meta.url);
@@ -117,7 +118,7 @@ function buildRulers(s, sp) {
 	// Wikipedia lists often cover more than the polity (all presidents of Czechoslovakia): there only overlapping terms count
 	const slack = s.rulersFrom === "wp" ? 0 : RULER_SLACK;
 	const lo = sp.f - slack;
-	const hi = (sp.t ?? new Date().getFullYear()) + slack;
+	const hi = (sp.t ?? NOW) + slack;
 	const seen = new Set();
 	const terms = (s.rulers ?? [])
 		.filter((r) => r.from)

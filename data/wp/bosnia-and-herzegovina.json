@@ -1,400 +1,386 @@
 {
+	"manual": true,
 	"rulers": [
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "1996",
-			"to": "1998",
+			"wd": "Q183848",
+			"name": "Alija Izetbegović",
+			"from": "1996-10-13",
+			"to": "1998-10-12",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alija_Izetbegović"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "1996",
-			"to": "1998",
+			"wd": "Q26776",
+			"name": "Momčilo Krajišnik",
+			"from": "1996-10-13",
+			"to": "1998-10-12",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Momčilo_Krajišnik"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "1996",
-			"to": "1998",
+			"wd": "Q3437194",
+			"name": "Krešimir Zubak",
+			"from": "1996-10-13",
+			"to": "1998-10-12",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Krešimir_Zubak"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q4808727",
+			"name": "Živko Radišić",
+			"from": "1998-10-13",
+			"to": "2002-10-28",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Živko_Radišić"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q183848",
+			"name": "Alija Izetbegović",
+			"from": "1998-10-13",
+			"to": "2000-10",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alija_Izetbegović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q27999462",
+			"name": "Halid Genjac",
+			"from": "2000-10",
+			"to": "2001-03",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Halid_Genjac"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q4891938",
+			"name": "Beriz Belkić",
+			"from": "2001-03",
+			"to": "2002-10-28",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Beriz_Belkić"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q355737",
+			"name": "Ante Jelavić",
+			"from": "1998-10-13",
+			"to": "2001-03",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ante_Jelavić"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "1998",
-			"to": "2002",
+			"wd": "Q2665070",
+			"name": "Jozo Križanović",
+			"from": "2001-03",
+			"to": "2002-10-28",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Jozo_Križanović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2002",
-			"to": "2006",
+			"wd": "Q361173",
+			"name": "Sulejman Tihić",
+			"from": "2002-10-29",
+			"to": "2006-11-06",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sulejman_Tihić"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2002",
-			"to": "2006",
+			"wd": "Q2444338",
+			"name": "Mirko Šarović",
+			"from": "2002-10-29",
+			"to": "2003-04",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mirko_Šarović"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2002",
-			"to": "2006",
+			"wd": "Q470649",
+			"name": "Borislav Paravac",
+			"from": "2003-04",
+			"to": "2006-11-06",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Borislav_Paravac"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2002",
-			"to": "2006",
+			"wd": "Q559756",
+			"name": "Dragan Čović",
+			"from": "2002-10-29",
+			"to": "2005-05",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Dragan_Čović"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2002",
-			"to": "2006",
+			"wd": "Q560051",
+			"name": "Ivo Miro Jović",
+			"from": "2005-05",
+			"to": "2006-11-06",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ivo_Miro_Jović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2006",
-			"to": "2010",
+			"wd": "Q57381",
+			"name": "Haris Silajdžić",
+			"from": "2006-11-07",
+			"to": "2010-11-10",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Haris_Silajdžić"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2006",
-			"to": "2010",
+			"wd": "Q310136",
+			"name": "Nebojša Radmanović",
+			"from": "2006-11-07",
+			"to": "2010-11-10",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nebojša_Radmanović"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2006",
-			"to": "2010",
+			"wd": "Q297825",
+			"name": "Željko Komšić",
+			"from": "2006-11-07",
+			"to": "2010-11-10",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željko_Komšić"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2010",
-			"to": "2014",
+			"wd": "Q312355",
+			"name": "Bakir Izetbegović",
+			"from": "2010-11-11",
+			"to": "2014-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Bakir_Izetbegović"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2010",
-			"to": "2014",
+			"wd": "Q310136",
+			"name": "Nebojša Radmanović",
+			"from": "2010-11-11",
+			"to": "2014-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nebojša_Radmanović"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2010",
-			"to": "2014",
+			"wd": "Q297825",
+			"name": "Željko Komšić",
+			"from": "2010-11-11",
+			"to": "2014-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željko_Komšić"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2010",
-			"to": "2014",
+			"wd": "Q312355",
+			"name": "Bakir Izetbegović",
+			"from": "2014-11-18",
+			"to": "2018-11-20",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Bakir_Izetbegović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2014",
-			"to": "2018",
+			"wd": "Q944643",
+			"name": "Mladen Ivanić",
+			"from": "2014-11-18",
+			"to": "2018-11-20",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mladen_Ivanić"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2014",
-			"to": "2018",
+			"wd": "Q559756",
+			"name": "Dragan Čović",
+			"from": "2014-11-18",
+			"to": "2018-11-20",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Dragan_Čović"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2014",
-			"to": "2018",
+			"wd": "Q20525169",
+			"name": "Šefik Džaferović",
+			"from": "2018-11-21",
+			"to": "2022-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Šefik_Džaferović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2018",
-			"to": "2022",
+			"wd": "Q335688",
+			"name": "Milorad Dodik",
+			"from": "2018-11-21",
+			"to": "2022-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Milorad_Dodik"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2018",
-			"to": "2022",
+			"wd": "Q297825",
+			"name": "Željko Komšić",
+			"from": "2018-11-21",
+			"to": "2022-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željko_Komšić"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2018",
-			"to": "2022",
+			"wd": "Q13081568",
+			"name": "Denis Bećirović",
+			"from": "2022-11-17",
+			"to": "2026-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Denis_Bećirović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2022",
-			"to": "2026",
+			"wd": "Q5528031",
+			"name": "Željka Cvijanović",
+			"from": "2022-11-17",
+			"to": "2026-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željka_Cvijanović"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2022",
-			"to": "2026",
+			"wd": "Q297825",
+			"name": "Željko Komšić",
+			"from": "2022-11-17",
+			"to": "2026-11-16",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željko_Komšić"
 		},
 		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2022",
-			"to": "2026",
+			"wd": "Q13081568",
+			"name": "Denis Bećirović",
+			"from": "2026-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Denis_Bećirović"
 		},
 		{
-			"wd": "Q940348",
-			"name": "Bosniak",
-			"wiki": "Bosniaks",
-			"from": "2026",
-			"to": "2026",
+			"wd": "Q5528031",
+			"name": "Željka Cvijanović",
+			"from": "2026-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Željka_Cvijanović"
 		},
 		{
-			"wd": "Q1064662",
-			"name": "Serb",
-			"wiki": "Serbs_of_Bosnia_and_Herzegovina",
-			"from": "2026",
-			"to": "2026",
+			"wd": "Q133294385",
+			"name": "Darijana Filipović",
+			"from": "2026-11-17",
 			"src": {
 				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
-		},
-		{
-			"wd": "Q1431089",
-			"name": "Croat",
-			"wiki": "Croats_of_Bosnia_and_Herzegovina",
-			"from": "2026",
-			"to": "2026",
-			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"rev": 1388571018,
-				"section": "List of members"
-			}
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Darijana_Filipović"
 		}
 	]
 }
