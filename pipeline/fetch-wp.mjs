@@ -176,9 +176,18 @@ function handRange(s) {
 	return { from: fmtEnd(from), to: fmtEnd({ ...to, y: Math.max(to.y, to.alt ?? 0) }) };
 }
 
-/** rulers written into a note by hand: "Name: dates, Name: dates" or "Name (dates), Name (dates)", after any lead-in ("... -- ", "... - ") */
+/** rulers written into a note by hand: "Name: dates, Name: dates" or "Name (dates), Name (dates)" (";" between entries if names hold commas), after any lead-in ("... -- ", "... - ") */
 export function noteRulers(note = "") {
 	const out = [];
+	// entries separated by ";" may keep commas in their names ("Maurice, Prince of Orange (1585–1625); ...")
+	if (note.includes(";")) {
+		for (const part of note.split(/\s*;\s*/)) {
+			const m = /^(.*?)\s*\(([^()]*\d[^()]*)\)\s*$/.exec(part) ?? /^(.*?):\s*([^:]*\d[^:]*)$/.exec(part);
+			const r = m && handRange(m[2]);
+			if (r) out.push({ name: m[1].split(/\s+--?\s+/).at(-1).trim(), ...r });
+		}
+		return out;
+	}
 	const name = (s) => s.split(/\s+--?\s+/).at(-1).replace(/^[,;\s]+/, "").trim();
 	for (const m of note.matchAll(/([^,()]+?)\s*\(([^()]*\d[^()]*)\)/g)) {
 		const r = handRange(m[2]);
