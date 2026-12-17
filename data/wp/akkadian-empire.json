@@ -1,0 +1,240 @@
+{
+	"rulers": [
+		{
+			"wd": "Q199461",
+			"name": "Sargon",
+			"wiki": "Sargon_of_Akkad",
+			"from": "-2334?",
+			"to": "-2278?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q313856",
+			"name": "Rimush",
+			"wiki": "Rimush",
+			"from": "-2278?",
+			"to": "-2269?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q61054",
+			"name": "Manishtushu",
+			"wiki": "Manishtushu",
+			"from": "-2269?",
+			"to": "-2254?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q297506",
+			"name": "Naram-Sin",
+			"wiki": "Naram-Sin_of_Akkad",
+			"from": "-2254?",
+			"to": "-2217?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q349653",
+			"name": "Shar-Kali-Sharri",
+			"wiki": "Shar-Kali-Sharri",
+			"from": "-2217?",
+			"to": "-2192?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q557735",
+			"name": "Igigi",
+			"wiki": "Igigi_of_Akkad",
+			"from": "-2192?",
+			"to": "-2191?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q1275509",
+			"name": "Imi",
+			"wiki": "Imi",
+			"from": "-2191?",
+			"to": "-2190?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q3312994",
+			"name": "Nanum",
+			"wiki": "Nanum_of_Akkad",
+			"from": "-2190?",
+			"to": "-2189?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q6001268",
+			"name": "Ilulu",
+			"wiki": "Ilulu",
+			"from": "-2189?",
+			"to": "-2188?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q560137",
+			"name": "Dudu",
+			"wiki": "Dudu_of_Akkad",
+			"from": "-2188?",
+			"to": "-2167?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q627980",
+			"name": "Shu-turul",
+			"wiki": "Shu-turul",
+			"from": "-2167?",
+			"to": "-2153?",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"name": "Da Riva",
+			"from": "2013",
+			"to": "2013",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"wd": "Q21592378",
+			"name": "Dalley, Stephanie",
+			"wiki": "Stephanie_Dalley",
+			"from": "2008",
+			"to": "2008",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Foster",
+			"from": "2019",
+			"to": "2019",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Hallo",
+			"from": "1980",
+			"to": "1980",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Maeda",
+			"from": "1981",
+			"to": "1981",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Michalowski",
+			"from": "2008",
+			"to": "2008",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Porter",
+			"from": "1993",
+			"to": "1993",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Stiebing",
+			"from": "2009",
+			"to": "2009",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"wd": "Q280912",
+			"name": "Van de Mieroop, Marc",
+			"wiki": "Marc_Van_De_Mieroop",
+			"from": "-2999",
+			"to": "-2006",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		},
+		{
+			"name": "Zettler",
+			"from": "2003",
+			"to": "2003",
+			"src": {
+				"page": "List_of_kings_of_Akkad",
+				"rev": 1387188076,
+				"section": "References / Cited sources"
+			}
+		}
+	]
+}

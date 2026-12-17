@@ -1,0 +1,64 @@
+{
+	"rulers": [
+		{
+			"wd": "Q316892",
+			"name": "Sigebert III",
+			"wiki": "Sigebert_III",
+			"from": "633",
+			"to": "656",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		},
+		{
+			"wd": "Q304688",
+			"name": "Childebert III \"the Adopted\"",
+			"wiki": "Childebert_the_Adopted",
+			"from": "656",
+			"to": "662",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		},
+		{
+			"wd": "Q309909",
+			"name": "Childeric II",
+			"wiki": "Childeric_II",
+			"from": "662",
+			"to": "675",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		},
+		{
+			"wd": "Q595053",
+			"name": "Clovis III",
+			"wiki": "Clovis_III",
+			"from": "675",
+			"to": "676",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		},
+		{
+			"wd": "Q316874",
+			"name": "Dagobert II",
+			"wiki": "Dagobert_II",
+			"from": "676",
+			"to": "679",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		}
+	]
+}

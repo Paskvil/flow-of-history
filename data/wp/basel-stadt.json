@@ -1,0 +1,620 @@
+{
+	"rulers": [
+		{
+			"name": "Adalbero II",
+			"from": "999",
+			"to": "1025",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Rudolf III",
+			"from": "1021",
+			"to": "1025",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Adalbert III.",
+			"from": "1025",
+			"to": "1025",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Ulrich II",
+			"from": "1025",
+			"to": "1040",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Bruno ?",
+			"from": "1040",
+			"to": "1040",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Theodorich",
+			"from": "1041",
+			"to": "1055",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Berengar von Wetterau",
+			"from": "1055",
+			"to": "1072",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1016522",
+			"name": "Burchard of Basle",
+			"wiki": "Burchard_of_Basle",
+			"from": "1072",
+			"to": "1105",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Rudolf IV von Homburg",
+			"from": "1107",
+			"to": "1122",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Berthold von Neuenburg",
+			"from": "1122",
+			"to": "1133",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Adalbert IV. von Froburg",
+			"from": "1133",
+			"to": "1137",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Ortlieb von Froburg",
+			"from": "1138",
+			"to": "1164",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Ludwig Garewart",
+			"from": "1164",
+			"to": "1179",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1635959",
+			"name": "Hugo von Hasenburg",
+			"wiki": "Hugo_von_Hasenburg",
+			"from": "1180",
+			"to": "1180",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Heinrich I von Horburg",
+			"from": "1180",
+			"to": "1191",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Leuthold I von Rotheln",
+			"from": "1192",
+			"to": "1213",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Walther von Rotheln",
+			"from": "1213",
+			"to": "1215",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Heinrich II von Thun",
+			"from": "1216",
+			"to": "1238",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Leuthold II von Arburg",
+			"from": "1238",
+			"to": "1249",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Berthold II von Pfirt",
+			"from": "1250",
+			"to": "1262",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Heinrich III von Neuenburg-Erguel",
+			"from": "1262",
+			"to": "1274",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Heinrich IV Knoderer",
+			"from": "1275",
+			"to": "1286",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Peter I Reich von Reichenstein",
+			"from": "1286",
+			"to": "1296",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q66386",
+			"name": "Peter von Aspelt",
+			"wiki": "Peter_von_Aspelt",
+			"from": "1297",
+			"to": "1306",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Eudes de Granson",
+			"from": "1306",
+			"to": "1309",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Gerhard von Wippingen",
+			"from": "1309",
+			"to": "1325",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1587686",
+			"name": "Hartung Münch",
+			"wiki": "Hartung_Münch",
+			"from": "1325",
+			"to": "1332",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Jean I Arley",
+			"from": "1332",
+			"to": "1335",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Johann II von Munsingen",
+			"from": "1335",
+			"to": "1365",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1575771",
+			"name": "Jean III de Vienne",
+			"wiki": "Jean_III_de_Vienne",
+			"from": "1365",
+			"to": "1382",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Imer von Ramstein",
+			"from": "1382",
+			"to": "1391",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q682430",
+			"name": "Friedrich von Blankenheim",
+			"wiki": "Friedrich_von_Blankenheim",
+			"from": "1392",
+			"to": "1392",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Konrad Munch von Landskron",
+			"from": "1393",
+			"to": "1395",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Humbrecht von Neuenburg",
+			"from": "1399",
+			"to": "1418",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Hartmann II von Munchenstein",
+			"from": "1418",
+			"to": "1423",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Johann IV von Fleckenstein",
+			"from": "1423",
+			"to": "1436",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Friedrich von der Pfalz",
+			"from": "1437",
+			"to": "1451",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Arnold von Rothburg",
+			"from": "1451",
+			"to": "1458",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Johann V von Venningen",
+			"from": "1458",
+			"to": "1478",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"name": "Caspar von Mühlhausen",
+			"from": "1479",
+			"to": "1502",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1086255",
+			"name": "Christoph von Utenheim",
+			"wiki": "Christoph_von_Utenheim",
+			"from": "1502",
+			"to": "1527",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q2087379",
+			"name": "Philippe von Gundelsheim",
+			"wiki": "Philippe_von_Gundelsheim",
+			"from": "1527",
+			"to": "1553",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1257824",
+			"name": "Melchior von Lichtenfels",
+			"wiki": "Melchior_von_Lichtenfels",
+			"from": "1554",
+			"to": "1575",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q116949",
+			"name": "Jakob Christoph Blarer von Wartensee",
+			"wiki": "Jakob_Christoph_Blarer_von_Wartensee",
+			"from": "1575",
+			"to": "1608",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q13527905",
+			"name": "Wilhelm Rink von Baldenstein",
+			"wiki": "Wilhelm_Rink_von_Baldenstein",
+			"from": "1608",
+			"to": "1628",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1694544",
+			"name": "Johann Heinrich von Ostheim",
+			"wiki": "Johann_Heinrich_von_Ostheim",
+			"from": "1628",
+			"to": "1646",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q4876909",
+			"name": "Beat Albrecht von Ramstein",
+			"wiki": "Beat_Albrecht_von_Ramstein",
+			"from": "1646",
+			"to": "1651",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1693479",
+			"name": "Johann Franz von Schönau-Zell",
+			"wiki": "Johann_Franz_von_Schönau-Zell",
+			"from": "1651",
+			"to": "1656",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q6216068",
+			"name": "Johann Konrad von Roggenbach",
+			"wiki": "Johann_Konrad_von_Roggenbach",
+			"from": "1656",
+			"to": "1693",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q8002208",
+			"name": "Wilhelm Jakob Rink von Baldenstein",
+			"wiki": "Wilhelm_Jakob_Rink_von_Baldenstein",
+			"from": "1693",
+			"to": "1705",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1695193",
+			"name": "Johann Konrad von Reinach-Hirtzbach",
+			"wiki": "Johann_Konrad_von_Reinach-Hirtzbach",
+			"from": "1705",
+			"to": "1737",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q1534390",
+			"name": "Jakob Sigismund von Reinach-Steinbrunn",
+			"wiki": "Jakob_Sigismund_von_Reinach-Steinbrunn",
+			"from": "1737",
+			"to": "1743",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q6280258",
+			"name": "Josef Wilhelm Rinck von Baldenstein",
+			"wiki": "Joseph_Wilhelm_Rinck_von_Baldenstein_(prince-bishop)",
+			"from": "1744",
+			"to": "1762",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q7519439",
+			"name": "Simon Nikolaus Euseb von Montjoye-Hirsingen",
+			"wiki": "Simon_Nikolaus_Euseb_von_Montjoye-Hirsingen",
+			"from": "1762",
+			"to": "1775",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q5503871",
+			"name": "Friedrich Ludwig Franz von Wangen zu Geroldseck",
+			"wiki": "Friedrich_Ludwig_Franz_von_Wangen_zu_Geroldseck",
+			"from": "1775",
+			"to": "1782",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q2284832",
+			"name": "Franz Joseph Sigismund von Roggenbach",
+			"wiki": "Franz_Joseph_Sigismund_von_Roggenbach",
+			"from": "1782",
+			"to": "1794",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		},
+		{
+			"wd": "Q5493016",
+			"name": "Franz Xaver von Neveu",
+			"wiki": "Franz_Xaver_von_Neveu",
+			"from": "1794",
+			"to": "1828",
+			"src": {
+				"page": "List_of_bishops_of_Basel",
+				"rev": 1382131466,
+				"section": "Prince-bishops"
+			}
+		}
+	]
+}

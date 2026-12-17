@@ -1,0 +1,101 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q912259",
+			"name": "Imad al-Dawla",
+			"from": "934",
+			"to": "949",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Imad_al-Dawla"
+		},
+		{
+			"wd": "Q506243",
+			"name": "'Adud al-Dawla",
+			"from": "949-12",
+			"to": "983-03-26",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "'Adud_al-Dawla"
+		},
+		{
+			"wd": "Q601951",
+			"name": "Sharaf al-Dawla",
+			"from": "983",
+			"to": "989",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sharaf_al-Dawla"
+		},
+		{
+			"wd": "Q1294572",
+			"name": "Samsam al-Dawla",
+			"from": "988",
+			"to": "998",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Samsam_al-Dawla"
+		},
+		{
+			"wd": "Q753399",
+			"name": "Baha al-Dawla",
+			"from": "998",
+			"to": "1012",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baha_al-Dawla"
+		},
+		{
+			"wd": "Q659354",
+			"name": "Sultan al-Dawla",
+			"from": "1012",
+			"to": "1024",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sultan_al-Dawla"
+		},
+		{
+			"wd": "Q288822",
+			"name": "Abu Kalijar",
+			"from": "1024",
+			"to": "1048",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abu_Kalijar"
+		},
+		{
+			"wd": "Q371378",
+			"name": "Abu Mansur Fulad Sutun",
+			"from": "1048",
+			"to": "1062",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abu_Mansur_Fulad_Sutun"
+		}
+	]
+}

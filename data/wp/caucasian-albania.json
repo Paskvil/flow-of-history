@@ -1,0 +1,116 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7907984",
+			"name": "Vachagan the Brave",
+			"wiki": "Vachagan_I",
+			"from": "300?",
+			"to": "336",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"wd": "Q7907997",
+			"name": "Vache I",
+			"wiki": "Vache_I_of_Albania",
+			"from": "336?",
+			"to": "350",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"wd": "Q7900773",
+			"name": "Urnayr",
+			"wiki": "Urnayr",
+			"from": "350?",
+			"to": "375",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"name": "Vachagan II",
+			"from": "375?",
+			"to": "385",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"name": "Merkhavan",
+			"from": "385?",
+			"to": "395",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"name": "Sato",
+			"from": "395?",
+			"to": "405",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"name": "Asay",
+			"from": "405?",
+			"to": "415",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"wd": "Q2276858",
+			"name": "Aswagen",
+			"wiki": "Aswagen",
+			"from": "415?",
+			"to": "440",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"wd": "Q7907996",
+			"name": "Vache II",
+			"wiki": "Vache_II_of_Albania",
+			"from": "440?",
+			"to": "462",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		},
+		{
+			"wd": "Q1809709",
+			"name": "Vachagan III the Pious",
+			"wiki": "Vachagan_III",
+			"from": "485?",
+			"to": "510",
+			"src": {
+				"page": "Arsacid_dynasty_of_Caucasian_Albania",
+				"rev": 1384519308,
+				"section": "Arsacid kings of Caucasian Albania"
+			}
+		}
+	]
+}

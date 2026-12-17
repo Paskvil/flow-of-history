@@ -1,0 +1,1010 @@
+{
+	"rulers": [
+		{
+			"wd": "Q720814",
+			"name": "Erishum I",
+			"wiki": "Erishum_I",
+			"from": "-1973?",
+			"to": "-1934",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q2329103",
+			"name": "Ikunum",
+			"wiki": "Ikunum",
+			"from": "-1933?",
+			"to": "-1920",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q182749",
+			"name": "Sargon I",
+			"wiki": "Sargon_I",
+			"from": "-1919?",
+			"to": "-1880",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q2619565",
+			"name": "Puzur-Ashur II",
+			"wiki": "Puzur-Ashur_II",
+			"from": "-1879?",
+			"to": "-1872",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q1976930",
+			"name": "Naram-Sin",
+			"wiki": "Naram-Sin_of_Assyria",
+			"from": "-1871?",
+			"to": "-1828",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q2625417",
+			"name": "Erishum II",
+			"wiki": "Erishum_II",
+			"from": "-1827?",
+			"to": "-1808",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
+			}
+		},
+		{
+			"wd": "Q254523",
+			"name": "Shamshi-Adad I",
+			"wiki": "Shamshi-Adad_I",
+			"from": "-1807?",
+			"to": "-1775",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Shamshi-Adad dynasty (1808–1736 BC)"
+			}
+		},
+		{
+			"wd": "Q458377",
+			"name": "Ishme-Dagan I",
+			"wiki": "Ishme-Dagan_I",
+			"from": "-1774?",
+			"to": "-1764",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Shamshi-Adad dynasty (1808–1736 BC)"
+			}
+		},
+		{
+			"wd": "Q4881698",
+			"name": "Bel-bani",
+			"wiki": "Bel-bani",
+			"from": "-1699?",
+			"to": "-1690",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q9022172",
+			"name": "Libaya",
+			"wiki": "Libaya",
+			"from": "-1689?",
+			"to": "-1673",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q391232",
+			"name": "Sharma-Adad I",
+			"wiki": "Sharma-Adad_I",
+			"from": "-1672?",
+			"to": "-1661",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q887833",
+			"name": "Iptar-Sin",
+			"wiki": "Iptar-Sin",
+			"from": "-1660?",
+			"to": "-1649",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q366585",
+			"name": "Bazaya",
+			"wiki": "Bazaya",
+			"from": "-1648?",
+			"to": "-1621",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q139443",
+			"name": "Lullaya",
+			"wiki": "Lullaya",
+			"from": "-1620?",
+			"to": "-1615",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q392620",
+			"name": "Shu-Ninua",
+			"wiki": "Shu-Ninua",
+			"from": "-1614?",
+			"to": "-1601",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q217762",
+			"name": "Sharma-Adad II",
+			"wiki": "Sharma-Adad_II",
+			"from": "-1600?",
+			"to": "-1598",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q217762",
+			"name": "Erishum III",
+			"wiki": "Erishum_III",
+			"from": "-1597?",
+			"to": "-1585",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q391078",
+			"name": "Shamshi-Adad II",
+			"wiki": "Shamshi-Adad_II",
+			"from": "-1584?",
+			"to": "-1579",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q267966",
+			"name": "Ishme-Dagan II",
+			"wiki": "Ishme-Dagan_II",
+			"from": "-1578?",
+			"to": "-1563",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q391075",
+			"name": "Shamshi-Adad III",
+			"wiki": "Shamshi-Adad_III",
+			"from": "-1562?",
+			"to": "-1547",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q794880",
+			"name": "Ashur-nirari I",
+			"wiki": "Ashur-nirari_I",
+			"from": "-1546?",
+			"to": "-1521",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q704046",
+			"name": "Puzur-Ashur III",
+			"wiki": "Puzur-Ashur_III",
+			"from": "-1520?",
+			"to": "-1497",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q721199",
+			"name": "Enlil-nasir I",
+			"wiki": "Enlil-nasir_I",
+			"from": "-1496?",
+			"to": "-1484",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q548972",
+			"name": "Nur-ili",
+			"wiki": "Nur-ili",
+			"from": "-1483?",
+			"to": "-1472",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q649222",
+			"name": "Ashur-shaduni",
+			"wiki": "Ashur-shaduni",
+			"from": "-1472?",
+			"to": "-1472?",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q794893",
+			"name": "Ashur-rabi I",
+			"wiki": "Ashur-rabi_I",
+			"from": "-1471?",
+			"to": "-1452",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q794874",
+			"name": "Ashur-nadin-ahhe I",
+			"wiki": "Ashur-nadin-ahhe_I",
+			"from": "-1451?",
+			"to": "-1430",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q879839",
+			"name": "Enlil-nasir II",
+			"wiki": "Enlil-Nasir_II",
+			"from": "-1429?",
+			"to": "-1424",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q794883",
+			"name": "Ashur-nirari II",
+			"wiki": "Ashur-nirari_II",
+			"from": "-1423?",
+			"to": "-1417",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q598059",
+			"name": "Ashur-bel-nisheshu",
+			"wiki": "Ashur-bel-nisheshu",
+			"from": "-1416?",
+			"to": "-1408",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q661455",
+			"name": "Ashur-rim-nisheshu",
+			"wiki": "Ashur-rim-nisheshu",
+			"from": "-1407?",
+			"to": "-1400",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q378842",
+			"name": "Ashur-nadin-ahhe II",
+			"wiki": "Ashur-nadin-ahhe_II",
+			"from": "-1399?",
+			"to": "-1390",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q359204",
+			"name": "Eriba-Adad I",
+			"wiki": "Eriba-Adad_I",
+			"from": "-1389?",
+			"to": "-1363",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q299468",
+			"name": "Ashur-uballit I",
+			"wiki": "Ashur-uballit_I",
+			"from": "-1362?",
+			"to": "-1327",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q374590",
+			"name": "Enlil-nirari",
+			"wiki": "Enlil-nirari",
+			"from": "-1326?",
+			"to": "-1317",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q336173",
+			"name": "Arik-den-ili",
+			"wiki": "Arik-den-ili",
+			"from": "-1316?",
+			"to": "-1305",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q295194",
+			"name": "Adad-nirari I",
+			"wiki": "Adad-nirari_I",
+			"from": "-1304?",
+			"to": "-1273",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q310142",
+			"name": "Shalmaneser I",
+			"wiki": "Shalmaneser_I",
+			"from": "-1272?",
+			"to": "-1243",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q299013",
+			"name": "Tukulti-Ninurta I",
+			"wiki": "Tukulti-Ninurta_I",
+			"from": "-1242?",
+			"to": "-1206",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q372511",
+			"name": "Ashur-nadin-apli",
+			"wiki": "Ashur-nadin-apli",
+			"from": "-1205?",
+			"to": "-1202",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q442921",
+			"name": "Ashur-nirari III",
+			"wiki": "Ashur-nirari_III",
+			"from": "-1201?",
+			"to": "-1196",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q442885",
+			"name": "Enlil-kudurri-usur",
+			"wiki": "Enlil-kudurri-usur",
+			"from": "-1195?",
+			"to": "-1191",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q379890",
+			"name": "Ninurta-apal-Ekur",
+			"wiki": "Ninurta-apal-Ekur",
+			"from": "-1190?",
+			"to": "-1178",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q374567",
+			"name": "Ashur-dan I",
+			"wiki": "Ashur-dan_I",
+			"from": "-1177?",
+			"to": "-1132",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q665583",
+			"name": "Ninurta-tukulti-Ashur",
+			"wiki": "Ninurta-tukulti-Ashur",
+			"from": "-1131?",
+			"to": "-1131?",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q720826",
+			"name": "Mutakkil-Nusku",
+			"wiki": "Mutakkil-Nusku",
+			"from": "-1131?",
+			"to": "-1131?",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q521473",
+			"name": "Ashur-resh-ishi I",
+			"wiki": "Ashur-resh-ishi_I",
+			"from": "-1131",
+			"to": "-1114",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q296295",
+			"name": "Tiglath-Pileser I",
+			"wiki": "Tiglath-Pileser_I",
+			"from": "-1113",
+			"to": "-1075",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q472542",
+			"name": "Asharid-apal-Ekur",
+			"wiki": "Asharid-apal-Ekur",
+			"from": "-1074",
+			"to": "-1073",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q362675",
+			"name": "Ashur-bel-kala",
+			"wiki": "Ashur-bel-kala",
+			"from": "-1072",
+			"to": "-1055",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q536201",
+			"name": "Eriba-Adad II",
+			"wiki": "Eriba-Adad_II",
+			"from": "-1054",
+			"to": "-1053",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q391097",
+			"name": "Shamshi-Adad IV",
+			"wiki": "Shamshi-Adad_IV",
+			"from": "-1052",
+			"to": "-1049",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q352931",
+			"name": "Ashurnasirpal I",
+			"wiki": "Ashurnasirpal_I",
+			"from": "-1048",
+			"to": "-1030",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q392650",
+			"name": "Shalmaneser II",
+			"wiki": "Shalmaneser_II",
+			"from": "-1029",
+			"to": "-1018",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q709708",
+			"name": "Ashur-nirari IV",
+			"wiki": "Ashur-nirari_IV",
+			"from": "-1017",
+			"to": "-1012",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q447053",
+			"name": "Ashur-rabi II",
+			"wiki": "Ashur-rabi_II",
+			"from": "-1011",
+			"to": "-971",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q181721",
+			"name": "Ashur-resh-ishi II",
+			"wiki": "Ashur-resh-ishi_II",
+			"from": "-970",
+			"to": "-966",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q347908",
+			"name": "Tiglath-Pileser II",
+			"wiki": "Tiglath-Pileser_II",
+			"from": "-965",
+			"to": "-934",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q466990",
+			"name": "Ashur-dan II",
+			"wiki": "Ashur-dan_II",
+			"from": "-933",
+			"to": "-911",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q311573",
+			"name": "Adad-nirari II",
+			"wiki": "Adad-nirari_II",
+			"from": "-910",
+			"to": "-890",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q283560",
+			"name": "Tukulti-Ninurta II",
+			"wiki": "Tukulti-Ninurta_II",
+			"from": "-889",
+			"to": "-883",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q193290",
+			"name": "Ashurnasirpal II",
+			"wiki": "Ashurnasirpal_II",
+			"from": "-883",
+			"to": "-858",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q211928",
+			"name": "Shalmaneser III",
+			"wiki": "Shalmaneser_III",
+			"from": "-858",
+			"to": "-823",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q315465",
+			"name": "Shamshi-Adad V",
+			"wiki": "Shamshi-Adad_V",
+			"from": "-823",
+			"to": "-810",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q313127",
+			"name": "Adad-nirari III",
+			"wiki": "Adad-nirari_III",
+			"from": "-810",
+			"to": "-782",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q179468",
+			"name": "Shalmaneser IV",
+			"wiki": "Shalmaneser_IV",
+			"from": "-782",
+			"to": "-772",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q446412",
+			"name": "Ashur-dan III",
+			"wiki": "Ashur-dan_III",
+			"from": "-772",
+			"to": "-754",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q352925",
+			"name": "Ashur-nirari V",
+			"wiki": "Ashur-nirari_V",
+			"from": "-754",
+			"to": "-744",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q210074",
+			"name": "Tiglath-Pileser III",
+			"wiki": "Tiglath-Pileser_III",
+			"from": "-744",
+			"to": "-726",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q310640",
+			"name": "Shalmaneser V",
+			"wiki": "Shalmaneser_V",
+			"from": "-726",
+			"to": "-721",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
+			}
+		},
+		{
+			"wd": "Q208336",
+			"name": "Sargon II",
+			"wiki": "Sargon_II",
+			"from": "-721",
+			"to": "-704",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q207140",
+			"name": "Sennacherib",
+			"wiki": "Sennacherib",
+			"from": "-704",
+			"to": "-680",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q193912",
+			"name": "Esarhaddon",
+			"wiki": "Esarhaddon",
+			"from": "-680",
+			"to": "-668",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q171191",
+			"name": "Ashurbanipal",
+			"wiki": "Ashurbanipal",
+			"from": "-668",
+			"to": "-630",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q362680",
+			"name": "Aššur-etil-ilāni",
+			"wiki": "Aššur-etil-ilāni",
+			"from": "-630",
+			"to": "-626",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q729114",
+			"name": "Sîn-šumu-līšir",
+			"wiki": "Sîn-šumu-līšir",
+			"from": "-625",
+			"to": "-625",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q318708",
+			"name": "Sîn-šar-iškun",
+			"wiki": "Sîn-šar-iškun",
+			"from": "-626",
+			"to": "-611",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"wd": "Q316221",
+			"name": "Aššur-uballiṭ II",
+			"wiki": "Aššur-uballiṭ_II",
+			"from": "-611",
+			"to": "-608",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
+			}
+		},
+		{
+			"name": "Highcock",
+			"from": "2000?",
+			"to": "2017",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "\"Introducing the Assyrians\" . The British Museum Blog .",
+			"from": "2018",
+			"to": "2019",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "Lendering",
+			"from": "2006",
+			"to": "2006",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "Lendering",
+			"from": "2006",
+			"to": "2006",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "Radner",
+			"from": "-2011",
+			"to": "-725",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "Radner",
+			"from": "-2011",
+			"to": "-720",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		},
+		{
+			"name": "Radner",
+			"from": "2013",
+			"to": "2013",
+			"src": {
+				"page": "List_of_Assyrian_kings",
+				"rev": 1391359544,
+				"section": "References / Web sources"
+			}
+		}
+	]
+}

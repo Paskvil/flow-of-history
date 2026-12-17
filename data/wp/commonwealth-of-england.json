@@ -1,0 +1,29 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q44279",
+			"name": "Oliver Cromwell",
+			"from": "1653",
+			"to": "1658",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Oliver_Cromwell"
+		},
+		{
+			"wd": "Q203980",
+			"name": "Richard Cromwell",
+			"from": "1658",
+			"to": "1659",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Richard_Cromwell"
+		}
+	]
+}

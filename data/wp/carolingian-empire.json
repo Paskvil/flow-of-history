@@ -1,0 +1,75 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q3044",
+			"name": "Charlemagne",
+			"from": "800",
+			"to": "814",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charlemagne"
+		},
+		{
+			"wd": "Q43974",
+			"name": "Louis the Pious",
+			"from": "814",
+			"to": "840",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Louis_the_Pious"
+		},
+		{
+			"wd": "Q150735",
+			"name": "Lothair I",
+			"from": "840",
+			"to": "855",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Lothair_I"
+		},
+		{
+			"name": "Louis II",
+			"from": "855",
+			"to": "875",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q71231",
+			"name": "Charles the Bald",
+			"from": "875",
+			"to": "877",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charles_the_Bald"
+		},
+		{
+			"wd": "Q150712",
+			"name": "Charles the Fat",
+			"from": "881",
+			"to": "887",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charles_the_Fat"
+		}
+	]
+}

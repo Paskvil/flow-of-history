@@ -1,0 +1,208 @@
+{
+	"rulers": [
+		{
+			"wd": "Q500739",
+			"name": "Cecrops I",
+			"wiki": "Cecrops_I",
+			"from": "-1555",
+			"to": "-1505",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q928411",
+			"name": "Cranaus",
+			"wiki": "Cranaus",
+			"from": "-1505",
+			"to": "-1496",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q474854",
+			"name": "Amphictyon",
+			"wiki": "Amphictyon",
+			"from": "-1496",
+			"to": "-1486",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q644921",
+			"name": "Erichthonius",
+			"wiki": "Erichthonius_of_Athens",
+			"from": "-1486",
+			"to": "-1436",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q865111",
+			"name": "Pandion I",
+			"wiki": "Pandion_I",
+			"from": "-1436",
+			"to": "-1396",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q301219",
+			"name": "Erechtheus",
+			"wiki": "Erechtheus",
+			"from": "-1396",
+			"to": "-1346",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q974346",
+			"name": "Cecrops II",
+			"wiki": "Cecrops_II",
+			"from": "-1346",
+			"to": "-1306",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q1076578",
+			"name": "Pandion II",
+			"wiki": "Pandion_II",
+			"from": "-1306",
+			"to": "-1281",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q191725",
+			"name": "Aegeus",
+			"wiki": "Aegeus",
+			"from": "-1281",
+			"to": "-1233",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q1320718",
+			"name": "Theseus",
+			"wiki": "Theseus",
+			"from": "-1233",
+			"to": "-1204",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q781867",
+			"name": "Menestheus",
+			"wiki": "Menestheus",
+			"from": "-1204",
+			"to": "-1182",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q912376",
+			"name": "Demophon",
+			"wiki": "Demophon_of_Athens",
+			"from": "-1182",
+			"to": "-1149",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q1144291",
+			"name": "Oxyntes",
+			"wiki": "Oxyntes",
+			"from": "-1149",
+			"to": "-1135",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q29628111",
+			"name": "Apheidas",
+			"wiki": "Apheidas",
+			"from": "-1135",
+			"to": "-1134",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q10382552",
+			"name": "Thymoetes",
+			"wiki": "Thymoetes",
+			"from": "-1134",
+			"to": "-1126",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Erechtheid dynasty"
+			}
+		},
+		{
+			"wd": "Q1255043",
+			"name": "Melanthus",
+			"wiki": "Melanthus",
+			"from": "-1125",
+			"to": "-1088",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Melanthid dynasty"
+			}
+		},
+		{
+			"wd": "Q1052888",
+			"name": "Codrus",
+			"wiki": "Codrus",
+			"from": "-1088",
+			"to": "-1067",
+			"src": {
+				"page": "List_of_kings_of_Athens",
+				"rev": 1386869493,
+				"section": "Melanthid dynasty"
+			}
+		}
+	]
+}

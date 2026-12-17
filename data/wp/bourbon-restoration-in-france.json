@@ -1,0 +1,27 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q7750",
+			"name": "Louis XVIII",
+			"from": "1815",
+			"to": "1824",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Louis_XVIII"
+		},
+		{
+			"name": "Charles X",
+			"from": "1824",
+			"to": "1830",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		}
+	]
+}

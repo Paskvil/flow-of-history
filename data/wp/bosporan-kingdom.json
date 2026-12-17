@@ -1,0 +1,524 @@
+{
+	"rulers": [
+		{
+			"wd": "Q12272394",
+			"name": "Archaeanax",
+			"wiki": "Archaeanax",
+			"from": "-479?",
+			"to": "-479?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Archaeanactid dynasty (c. 480–438 BC)"
+			}
+		},
+		{
+			"wd": "Q2662891",
+			"name": "Spartokos I",
+			"wiki": "Spartokos_I",
+			"from": "-437",
+			"to": "-432",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q1058530",
+			"name": "Satyros I",
+			"wiki": "Satyros_I",
+			"from": "-432",
+			"to": "-388",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q878546",
+			"name": "Leukon I",
+			"wiki": "Leukon_I",
+			"from": "-388",
+			"to": "-348",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q2086854",
+			"name": "Paerisades I",
+			"wiki": "Paerisades_I",
+			"from": "-348",
+			"to": "-310",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q845045",
+			"name": "Satyros II",
+			"wiki": "Satyros_II",
+			"from": "-310",
+			"to": "-309",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3072487",
+			"name": "Prytanis",
+			"wiki": "Prytanis_of_Bosporus",
+			"from": "-309",
+			"to": "-308",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q2077747",
+			"name": "Eumelos",
+			"wiki": "Eumelos_of_Bosporus",
+			"from": "-308",
+			"to": "-303",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3071303",
+			"name": "Spartokos III",
+			"wiki": "Spartokos_III",
+			"from": "-303",
+			"to": "-283",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3072504",
+			"name": "Paerisades II",
+			"wiki": "Paerisades_II",
+			"from": "-283",
+			"to": "-249?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3492757",
+			"name": "Spartokos IV",
+			"wiki": "Spartokos_IV",
+			"from": "-249?",
+			"to": "-239?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3237090",
+			"name": "Leukon II",
+			"wiki": "Leukon_II",
+			"from": "-239?",
+			"to": "-209",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3143845",
+			"name": "Hygiainon",
+			"wiki": "Hygiainon",
+			"from": "-209?",
+			"to": "-199?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"name": "Spartokos V",
+			"from": "-199?",
+			"to": "-179?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3192334",
+			"name": "Kamasarye",
+			"wiki": "Kamasarye_Philoteknos",
+			"from": "-179?",
+			"to": "-159?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q3360638",
+			"name": "Paerisades IV",
+			"wiki": "Paerisades_IV_Philometor",
+			"from": "-169?",
+			"to": "-149?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"name": "Spartokos VI",
+			"from": "-149?",
+			"to": "-139?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"wd": "Q2589830",
+			"name": "Paerisades V",
+			"wiki": "Paerisades_V",
+			"from": "-139?",
+			"to": "-110",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Spartocid dynasty (438–111 BC)"
+			}
+		},
+		{
+			"name": "Saumakos",
+			"from": "110",
+			"to": "111",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Scythian rule (111–110 BC)"
+			}
+		},
+		{
+			"wd": "Q185126",
+			"name": "Mithridates I",
+			"wiki": "Mithridates_VI_Eupator",
+			"from": "-109",
+			"to": "-62",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q313052",
+			"name": "Pharnaces",
+			"wiki": "Pharnaces_II_of_Pontus",
+			"from": "-47",
+			"to": "-47",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q273612",
+			"name": "Dynamis",
+			"wiki": "Dynamis_(Bosporan_queen)",
+			"from": "-46",
+			"to": "-46",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q878437",
+			"name": "Mithridates II",
+			"wiki": "Mithridates_II_of_the_Bosporus",
+			"from": "-46",
+			"to": "-43",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q273612",
+			"name": "Dynamis",
+			"wiki": "Dynamis_(Bosporan_queen)",
+			"from": "-43",
+			"to": "7?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q325921",
+			"name": "Polemon I",
+			"wiki": "Polemon_I_of_Pontus",
+			"from": "-7",
+			"to": "-7",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
+			"wd": "Q2866901",
+			"name": "Aspurgus",
+			"wiki": "Tiberius_Julius_Aspurgus",
+			"from": "38",
+			"to": "38",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2708906",
+			"name": "Sauromates I",
+			"wiki": "Tiberius_Julius_Sauromates_I",
+			"from": "123",
+			"to": "123",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2998634",
+			"name": "Cotys II",
+			"wiki": "Tiberius_Julius_Cotys_II",
+			"from": "123",
+			"to": "131",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3071926",
+			"name": "Rhoemetalces",
+			"wiki": "Tiberius_Julius_Rhoemetalces",
+			"from": "131",
+			"to": "153",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3060389",
+			"name": "Eupator",
+			"wiki": "Tiberius_Julius_Eupator",
+			"from": "154",
+			"to": "170",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3133991",
+			"name": "Sauromates II",
+			"wiki": "Tiberius_Julius_Sauromates_II",
+			"from": "172",
+			"to": "210",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3429319",
+			"name": "Rhescuporis III",
+			"wiki": "Tiberius_Julius_Rhescuporis_III",
+			"from": "211",
+			"to": "228",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2998633",
+			"name": "Cotys III",
+			"wiki": "Tiberius_Julius_Cotys_III",
+			"from": "228",
+			"to": "234",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3530990",
+			"name": "Rhescuporis IV",
+			"wiki": "Tiberius_Julius_Rhescuporis_IV",
+			"from": "233",
+			"to": "234",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q9189367",
+			"name": "Chedosbios",
+			"wiki": "Tiberius_Julius_Chedosbios",
+			"from": "233",
+			"to": "234",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3072469",
+			"name": "Ininthimeus",
+			"wiki": "Tiberius_Julius_Ininthimeus",
+			"from": "234",
+			"to": "239",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3072458",
+			"name": "Rhescuporis V",
+			"wiki": "Tiberius_Julius_Rhescuporis_V",
+			"from": "240",
+			"to": "276",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3072173",
+			"name": "Teiranes",
+			"wiki": "Tiberius_Julius_Teiranes",
+			"from": "276",
+			"to": "278",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2612071",
+			"name": "Theothorses",
+			"wiki": "Tiberius_Julius_Theothorses",
+			"from": "279",
+			"to": "309",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3071835",
+			"name": "Rhadamsades",
+			"wiki": "Tiberius_Julius_Rhadamsades",
+			"from": "309",
+			"to": "322",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q3429323",
+			"name": "Rhescuporis VI",
+			"wiki": "Tiberius_Julius_Rhescuporis_VI",
+			"from": "314",
+			"to": "341",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"name": "Douptounos",
+			"from": "483?",
+			"to": "483?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Later rulers (341–527)"
+			}
+		},
+		{
+			"wd": "Q8014570",
+			"name": "Gordas",
+			"wiki": "Gordas",
+			"from": "527?",
+			"to": "527?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Later rulers (341–527)"
+			}
+		},
+		{
+			"wd": "Q6932107",
+			"name": "Mugel",
+			"wiki": "Mugel",
+			"from": "527?",
+			"to": "527?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Later rulers (341–527)"
+			}
+		}
+	]
+}

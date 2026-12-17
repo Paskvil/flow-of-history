@@ -1,0 +1,208 @@
+{
+	"rulers": [
+		{
+			"wd": "Q78492",
+			"name": "Tomáš Masaryk",
+			"wiki": "Tomáš_Masaryk",
+			"from": "1918",
+			"to": "1935",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q152274",
+			"name": "Edvard Beneš",
+			"wiki": "Edvard_Beneš",
+			"from": "1935",
+			"to": "1938",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q156502",
+			"name": "Emil Hácha",
+			"wiki": "Emil_Hácha",
+			"from": "1938",
+			"to": "1939",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q152274",
+			"name": "Edvard Beneš",
+			"wiki": "Edvard_Beneš",
+			"from": "1939",
+			"to": "1945",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q152274",
+			"name": "Edvard Beneš",
+			"wiki": "Edvard_Beneš",
+			"from": "1945",
+			"to": "1948",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q296054",
+			"name": "Klement Gottwald",
+			"wiki": "Klement_Gottwald",
+			"from": "1948",
+			"to": "1953",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q371854",
+			"name": "Antonín Zápotocký",
+			"wiki": "Antonín_Zápotocký",
+			"from": "1953",
+			"to": "1957",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q156494",
+			"name": "Antonín Novotný",
+			"wiki": "Antonín_Novotný",
+			"from": "1957",
+			"to": "1968",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q310000",
+			"name": "Ludvík Svoboda",
+			"wiki": "Ludvík_Svoboda",
+			"from": "1968",
+			"to": "1975",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q157651",
+			"name": "Gustáv Husák",
+			"wiki": "Gustáv_Husák",
+			"from": "1975",
+			"to": "1989",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q36233",
+			"name": "Václav Havel",
+			"wiki": "Václav_Havel",
+			"from": "1989",
+			"to": "1992",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "Presidents of Czechoslovakia (1918–1992)"
+			}
+		},
+		{
+			"wd": "Q296054",
+			"name": "Klement Gottwald",
+			"wiki": "Klement_Gottwald",
+			"from": "1948",
+			"to": "1953",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		},
+		{
+			"wd": "Q156494",
+			"name": "Antonín Novotný",
+			"wiki": "Antonín_Novotný",
+			"from": "1953",
+			"to": "1968",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		},
+		{
+			"wd": "Q150543",
+			"name": "Alexander Dubček",
+			"wiki": "Alexander_Dubček",
+			"from": "1968",
+			"to": "1969",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		},
+		{
+			"wd": "Q157651",
+			"name": "Gustáv Husák",
+			"wiki": "Gustáv_Husák",
+			"from": "1969",
+			"to": "1987",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		},
+		{
+			"wd": "Q551665",
+			"name": "Miloš Jakeš",
+			"wiki": "Miloš_Jakeš",
+			"from": "1987",
+			"to": "1989",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		},
+		{
+			"wd": "Q939404",
+			"name": "Karel Urbánek",
+			"wiki": "Karel_Urbánek",
+			"from": "1989",
+			"to": "1989",
+			"src": {
+				"page": "List_of_presidents_of_Czechoslovakia",
+				"rev": 1389518799,
+				"section": "General secretaries of the Communist Party of Czechoslovakia (1948–1989)"
+			}
+		}
+	]
+}

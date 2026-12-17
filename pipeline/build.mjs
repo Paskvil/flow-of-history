@@ -35,7 +35,7 @@ for (const f of await readDir("data/wd/")) {
 	const wd = await readJson(`data/wd/${f}`);
 	// Wikipedia rulers (data/wp/) only fill polities Wikidata has none for; a ruler without an article gets a local id
 	const wp = !wd.rulers?.length && wpRulers.get(id)?.map((r) => ({ ...r, wd: r.wd ?? `wp:${id}/${r.name}` }));
-	const src = { id, ...wd, ...(wp && { rulers: wp }), ...overrides.get(id) };
+	const src = { id, ...wd, ...(wp && { rulers: wp, rulersFrom: "wp" }), ...overrides.get(id) };
 	if (src.exclude) continue;
 	if (src.importance < MIN_IMPORTANCE && !src.keep) continue;
 	if (!src.from) {
@@ -114,8 +114,10 @@ for (const s of sources) {
 polities.sort((a, b) => a.f - b.f || a.id.localeCompare(b.id));
 
 function buildRulers(s, sp) {
-	const lo = sp.f - RULER_SLACK;
-	const hi = (sp.t ?? new Date().getFullYear()) + RULER_SLACK;
+	// Wikipedia lists often cover more than the polity (all presidents of Czechoslovakia): there only overlapping terms count
+	const slack = s.rulersFrom === "wp" ? 0 : RULER_SLACK;
+	const lo = sp.f - slack;
+	const hi = (sp.t ?? new Date().getFullYear()) + slack;
 	const seen = new Set();
 	const terms = (s.rulers ?? [])
 		.filter((r) => r.from)

@@ -1,0 +1,29 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q57266",
+			"name": "Ernst Toller",
+			"from": "1919-04-06",
+			"to": "1919-04-12",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ernst_Toller"
+		},
+		{
+			"wd": "Q67207",
+			"name": "Eugen Leviné",
+			"from": "1919-04-12",
+			"to": "1919-05-03",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Eugen_Leviné"
+		}
+	]
+}

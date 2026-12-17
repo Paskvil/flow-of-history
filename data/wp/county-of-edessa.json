@@ -1,0 +1,53 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q51717",
+			"name": "Baldwin I of Jerusalem",
+			"from": "1098",
+			"to": "1100",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_I_of_Jerusalem"
+		},
+		{
+			"wd": "Q51718",
+			"name": "Baldwin II of Jerusalem",
+			"from": "1100",
+			"to": "1118",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_II_of_Jerusalem"
+		},
+		{
+			"wd": "Q51719",
+			"name": "Joscelin I of Edessa",
+			"from": "1119",
+			"to": "1131",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Joscelin_I_of_Edessa"
+		},
+		{
+			"wd": "Q55503",
+			"name": "Joscelin II of Edessa",
+			"from": "1131",
+			"to": "1150",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Joscelin_II_of_Edessa"
+		}
+	]
+}

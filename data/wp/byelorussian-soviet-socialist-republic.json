@@ -1,0 +1,255 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q2987264",
+			"name": "Vilhelm Knorin",
+			"from": "1920",
+			"to": "1922",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Vilhelm_Knorin"
+		},
+		{
+			"wd": "Q1250790",
+			"name": "Waclaw Bogucki",
+			"from": "1922",
+			"to": "1924",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Waclaw_Bogucki"
+		},
+		{
+			"wd": "Q3917952",
+			"name": "Aleksandr Osatkin-Vladimirsky",
+			"from": "1924",
+			"to": "1924",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Aleksandr_Osatkin-Vladimirsky"
+		},
+		{
+			"wd": "Q2510791",
+			"name": "Alexander Krinitsky",
+			"from": "1924",
+			"to": "1925",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alexander_Krinitsky"
+		},
+		{
+			"wd": "Q2663685",
+			"name": "Nikolay Goloded",
+			"from": "1925",
+			"to": "1927",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolay_Goloded"
+		},
+		{
+			"wd": "Q2987264",
+			"name": "Vilhelm Knorin",
+			"from": "1927",
+			"to": "1928",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Vilhelm_Knorin"
+		},
+		{
+			"wd": "Q723290",
+			"name": "Yan Gamarnik",
+			"from": "1928",
+			"to": "1930",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Yan_Gamarnik"
+		},
+		{
+			"wd": "Q2628234",
+			"name": "Konstantin Gey",
+			"from": "1930",
+			"to": "1932",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Konstantin_Gey"
+		},
+		{
+			"wd": "Q983512",
+			"name": "Nikolay Gikalo",
+			"from": "1932",
+			"to": "1937-03",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolay_Gikalo"
+		},
+		{
+			"wd": "Q977669",
+			"name": "Vasily Sharangovich",
+			"from": "1937-03",
+			"to": "1937-07",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Vasily_Sharangovich"
+		},
+		{
+			"wd": "Q503657",
+			"name": "Yakov Yakovlev",
+			"from": "1937-07",
+			"to": "1937-08",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Yakov_Yakovlev"
+		},
+		{
+			"name": "Aleksei Volkov",
+			"from": "1937-08",
+			"to": "1938",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q941748",
+			"name": "Panteleimon Ponomarenko",
+			"from": "1938",
+			"to": "1947",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Panteleimon_Ponomarenko"
+		},
+		{
+			"wd": "Q2465358",
+			"name": "Nikolai Gusarov",
+			"from": "1947",
+			"to": "1950",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolai_Gusarov"
+		},
+		{
+			"wd": "Q660993",
+			"name": "Nikolai Patolichev",
+			"from": "1950",
+			"to": "1956",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolai_Patolichev"
+		},
+		{
+			"wd": "Q773309",
+			"name": "Kirill Mazurov",
+			"from": "1956",
+			"to": "1965",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Kirill_Mazurov"
+		},
+		{
+			"wd": "Q704477",
+			"name": "Pyotr Masherov",
+			"from": "1965",
+			"to": "1980",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Pyotr_Masherov"
+		},
+		{
+			"wd": "Q2991182",
+			"name": "Tikhon Kiselyov",
+			"from": "1980",
+			"to": "1983",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tikhon_Kiselyov"
+		},
+		{
+			"wd": "Q1990932",
+			"name": "Nikolay Slyunkov",
+			"from": "1983",
+			"to": "1987",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolay_Slyunkov"
+		},
+		{
+			"wd": "Q2024014",
+			"name": "Yefrem Sokolov",
+			"from": "1987",
+			"to": "1990",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Yefrem_Sokolov"
+		},
+		{
+			"wd": "Q487868",
+			"name": "Anatoly Malofeyev",
+			"from": "1990",
+			"to": "1991",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Anatoly_Malofeyev"
+		}
+	]
+}

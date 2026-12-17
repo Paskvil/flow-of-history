@@ -60,13 +60,13 @@ export async function existing(titles) {
 	return out;
 }
 
-/** Wikidata items of articles -> Map(title with underscores -> Q id), redirects followed */
+/** Wikidata items of articles -> Map(title as asked -> Q id), redirects followed, disambiguation pages left out */
 export async function wikidataIds(titles) {
 	const out = new Map();
 	const uniq = [...new Set(titles)];
 	for (let i = 0; i < uniq.length; i += 50) {
 		const chunk = uniq.slice(i, i + 50);
-		const q = (await api({ action: "query", prop: "pageprops", ppprop: "wikibase_item", titles: chunk.map((t) => t.replaceAll("_", " ")).join("|"), redirects: "1" })).query;
+		const q = (await api({ action: "query", prop: "pageprops", ppprop: "wikibase_item|disambiguation", titles: chunk.map((t) => t.replaceAll("_", " ")).join("|"), redirects: "1" })).query;
 		const back = new Map(); // final title -> asked titles
 		const step = (m) => new Map((m ?? []).map((x) => [x.from, x.to]));
 		const norm = step(q.normalized);
@@ -76,7 +76,7 @@ export async function wikidataIds(titles) {
 			const f = redir.get(n) ?? n;
 			(back.get(f) ?? back.set(f, []).get(f)).push(t);
 		}
-		for (const pg of q.pages) if (pg.pageprops?.wikibase_item) for (const t of back.get(pg.title) ?? []) out.set(t, pg.pageprops.wikibase_item);
+		for (const pg of q.pages) if (pg.pageprops?.wikibase_item && !("disambiguation" in pg.pageprops)) for (const t of back.get(pg.title) ?? []) out.set(t, pg.pageprops.wikibase_item);
 	}
 	return out;
 }
@@ -142,8 +142,8 @@ export function reign(s) {
 // --- tables -----------------------------------------------------------------------
 const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign)/i;
 const REIGN_HEAD = /(reign|ruled|term|tenure|dates|years|period)/i;
-const FROM_HEAD = /(from|start|began|accession|since)/i;
-const UNTIL_HEAD = /(until|\bto\b|end|death)/i;
+const FROM_HEAD = /(from|start|began|accession|since|took office|assumed office|entered office)/i;
+const UNTIL_HEAD = /(until|\bto\b|end|death|left office)/i;
 const NOTES_HEAD = /(note|status|remark|comment|description|event|succession|relation|ref)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
 
 /** a table as a grid of { html, text } cells, rowspan/colspan expanded */
@@ -230,9 +230,12 @@ export function rulersFromPage(html, filters) {
 	for (const sec of sections(html)) {
 		if (!inSections(sec.path, filters) || NOT_RULERS.test(sec.path.at(-1) ?? "")) continue;
 		const before = out.length;
-		for (const t of sec.html.matchAll(/<table[^>]*class="[^"]*wikitable[^"]*"[^>]*>([\s\S]*?)<\/table>/g)) {
+		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes
+		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>([\s\S]*?)<\/table>/g)) {
 			const rows = grid(t[1]);
-			const headRow = rows.find((r) => r.every((c) => c.head)) ?? [];
+			// header rows on top of each other ("Term of office" over "Took office" / "Left office") read as one per column
+			const heads = rows.filter((r) => r.every((c) => c.head) && new Set(r).size > 1);
+			const headRow = heads.length ? [...Array(Math.max(...heads.map((r) => r.length))).keys()].map((i) => ({ text: heads.map((r) => r[i]?.text ?? "").join(" ") })) : [];
 			const body = rows.filter((r) => !r.every((c) => c.head) && new Set(r).size > 1); // a full-width cell is a dynasty caption
 			if (!body.length) continue;
 			const width = Math.max(...body.map((r) => r.length));
@@ -244,7 +247,7 @@ export function rulersFromPage(html, filters) {
 			const fi = headRow.findIndex((c) => FROM_HEAD.test(c.text));
 			const ti = headRow.findIndex((c, i) => i > fi && UNTIL_HEAD.test(c.text));
 			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
-			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) ? -1 : v));
+			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
 			if (ni < 0) {
 				const linkScore = score((c) => !!link(c.html) && !reign(c.text));

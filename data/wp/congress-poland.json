@@ -1,0 +1,57 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"name": "Alexander I",
+			"from": "1815",
+			"to": "1825",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Nicholas I",
+			"from": "1825",
+			"to": "1855",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Alexander II",
+			"from": "1855",
+			"to": "1881",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Alexander III",
+			"from": "1881",
+			"to": "1894",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q40787",
+			"name": "Nicholas II",
+			"from": "1894",
+			"to": "1915",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nicholas_II"
+		}
+	]
+}

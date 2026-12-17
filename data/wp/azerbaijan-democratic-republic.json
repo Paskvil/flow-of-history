@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q740271",
+			"name": "Musavat",
+			"wiki": "Musavat",
+			"from": "1918",
+			"to": "1918",
+			"src": {
+				"page": "List_of_heads_of_state_of_Azerbaijan",
+				"rev": 1382254437,
+				"section": "Leaders of Azerbaijan since 1918 / Azerbaijan Democratic Republic (1918–1920) / Chairman of the Azerbaijani National Council"
+			}
+		},
+		{
+			"wd": "Q2477875",
+			"name": "Ittifaq al-Muslimin",
+			"wiki": "Ittifaq_al-Muslimin",
+			"from": "1918",
+			"to": "1920",
+			"src": {
+				"page": "List_of_heads_of_state_of_Azerbaijan",
+				"rev": 1382254437,
+				"section": "Leaders of Azerbaijan since 1918 / Azerbaijan Democratic Republic (1918–1920) / Chairman of Parliament"
+			}
+		}
+	]
+}

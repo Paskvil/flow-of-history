@@ -1,0 +1,1178 @@
+{
+	"rulers": [
+		{
+			"wd": "Q363563",
+			"name": "Sumu-abum",
+			"wiki": "Sumu-abum",
+			"from": "-1893?",
+			"to": "-1880?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q518914",
+			"name": "Sumu-la-El",
+			"wiki": "Sumu-la-El",
+			"from": "-1879?",
+			"to": "-1844?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q518330",
+			"name": "Sabium",
+			"wiki": "Sabium",
+			"from": "-1843?",
+			"to": "-1830?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q519005",
+			"name": "Apil-Sin",
+			"wiki": "Apil-Sin",
+			"from": "-1829?",
+			"to": "-1812?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q374546",
+			"name": "Sin-Muballit",
+			"wiki": "Sin-Muballit",
+			"from": "-1811?",
+			"to": "-1792?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q36359",
+			"name": "Hammurabi",
+			"wiki": "Hammurabi",
+			"from": "-1791?",
+			"to": "-1749?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q325917",
+			"name": "Samsu-iluna",
+			"wiki": "Samsu-iluna",
+			"from": "-1748?",
+			"to": "-1711?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q1778286",
+			"name": "Abi-Eshuh",
+			"wiki": "Abi-Eshuh",
+			"from": "-1710?",
+			"to": "-1683?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q2416493",
+			"name": "Ammi-Ditana",
+			"wiki": "Ammi-Ditana",
+			"from": "-1682?",
+			"to": "-1646?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q441344",
+			"name": "Ammi-Saduqa",
+			"wiki": "Ammi-Saduqa",
+			"from": "-1645?",
+			"to": "-1625?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q391117",
+			"name": "Samsu-Ditana",
+			"wiki": "Samsu-Ditana",
+			"from": "-1624?",
+			"to": "-1594?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty I (Amorite), 1894–1595 BC"
+			}
+		},
+		{
+			"wd": "Q7440601",
+			"name": "Ilum-ma-ili",
+			"wiki": "Ilum-ma-ili",
+			"from": "-1724?",
+			"to": "-1724?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q64245027",
+			"name": "Peshgaldaramesh",
+			"wiki": "Peshgaldaramesh",
+			"from": "-1598?",
+			"to": "-1548?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q7440601",
+			"name": "Ayadaragalama",
+			"wiki": "Ayadaragalama",
+			"from": "-1547?",
+			"to": "-1519?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q7440601",
+			"name": "Akurduana",
+			"wiki": "Akurduana",
+			"from": "-1518?",
+			"to": "-1492?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q7440601",
+			"name": "Melamkurkurra",
+			"wiki": "Melamkurkurra",
+			"from": "-1491?",
+			"to": "-1484?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q7440601",
+			"name": "Ea-gamil",
+			"wiki": "Ea-gamil",
+			"from": "-1483?",
+			"to": "-1474?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty II (First Sealand), 1725–1475 BC"
+			}
+		},
+		{
+			"wd": "Q16630263",
+			"name": "Gandash",
+			"wiki": "Gandash",
+			"from": "-1728?",
+			"to": "-1703?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q16630263",
+			"name": "Agum I",
+			"wiki": "Agum_I",
+			"from": "-1702?",
+			"to": "-1681?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q16630263",
+			"name": "Kashtiliash I",
+			"wiki": "Kashtiliash_I",
+			"from": "-1680?",
+			"to": "-1659?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"name": "...",
+			"from": "-1658?",
+			"to": "-1658?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q764929",
+			"name": "Burnaburiash I",
+			"wiki": "Burnaburiash_I",
+			"from": "-1529?",
+			"to": "-1499?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q471335",
+			"name": "Kadashman-Enlil I",
+			"wiki": "Kadashman-Enlil_I",
+			"from": "-1373?",
+			"to": "-1359?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q707687",
+			"name": "Burnaburiash II",
+			"wiki": "Burna-Buriash_II",
+			"from": "-1358?",
+			"to": "-1332?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q594973",
+			"name": "Kara-hardash",
+			"wiki": "Kara-hardash",
+			"from": "-1332?",
+			"to": "-1332?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q707687",
+			"name": "Nazi-Bugash",
+			"wiki": "Nazi-Bugash",
+			"from": "-1332?",
+			"to": "-1332?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q521577",
+			"name": "Kurigalzu II",
+			"wiki": "Kurigalzu_II",
+			"from": "-1331?",
+			"to": "-1307?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q722291",
+			"name": "Nazi-Maruttash",
+			"wiki": "Nazi-Maruttash",
+			"from": "-1306?",
+			"to": "-1281?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q879886",
+			"name": "Kadashman-Turgu",
+			"wiki": "Kadashman-Turgu",
+			"from": "-1280?",
+			"to": "-1263?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q879421",
+			"name": "Kadashman-Enlil II",
+			"wiki": "Kadashman-Enlil_II",
+			"from": "-1262?",
+			"to": "-1254?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q879843",
+			"name": "Kudur-Enlil",
+			"wiki": "Kudur-Enlil",
+			"from": "-1253?",
+			"to": "-1245?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q390928",
+			"name": "Shagarakti-Shuriash",
+			"wiki": "Shagarakti-Shuriash",
+			"from": "-1244?",
+			"to": "-1232?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q736190",
+			"name": "Kashtiliash IV",
+			"wiki": "Kashtiliash_IV",
+			"from": "-1231?",
+			"to": "-1224?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q2620220",
+			"name": "Enlil-nadin-shumi",
+			"wiki": "Enlil-nadin-shumi",
+			"from": "-1223?",
+			"to": "-1223?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q887027",
+			"name": "Kadashman-Harbe II",
+			"wiki": "Kadashman-Harbe_II",
+			"from": "-1222?",
+			"to": "-1222?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q346620",
+			"name": "Adad-shuma-iddina",
+			"wiki": "Adad-shuma-iddina",
+			"from": "-1221?",
+			"to": "-1216?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q346642",
+			"name": "Adad-shuma-usur",
+			"wiki": "Adad-shuma-usur",
+			"from": "-1215?",
+			"to": "-1186?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q723181",
+			"name": "Meli-Shipak",
+			"wiki": "Meli-Shipak_II",
+			"from": "-1185?",
+			"to": "-1171?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q708745",
+			"name": "Marduk-apla-iddina I",
+			"wiki": "Marduk-apla-iddina_I",
+			"from": "-1170?",
+			"to": "-1158?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q136691",
+			"name": "Zababa-shuma-iddin",
+			"wiki": "Zababa-shuma-iddin",
+			"from": "-1157?",
+			"to": "-1157?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q879862",
+			"name": "Enlil-nadin-ahi",
+			"wiki": "Enlil-nadin-ahi",
+			"from": "-1156?",
+			"to": "-1154?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty III (Kassite), 1729–1155 BC"
+			}
+		},
+		{
+			"wd": "Q2997574",
+			"name": "Marduk-kabit-ahheshu",
+			"wiki": "Marduk-kabit-ahheshu",
+			"from": "-1152?",
+			"to": "-1135?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q144318",
+			"name": "Itti-Marduk-balatu",
+			"wiki": "Itti-Marduk-balatu_(king)",
+			"from": "-1134?",
+			"to": "-1127?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q2997561",
+			"name": "Ninurta-nadin-shumi",
+			"wiki": "Ninurta-nadin-shumi",
+			"from": "-1126?",
+			"to": "-1121?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q12610",
+			"name": "Nebuchadnezzar I",
+			"wiki": "Nebuchadnezzar_I",
+			"from": "-1120?",
+			"to": "-1099?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q2619561",
+			"name": "Enlil-nadin-apli",
+			"wiki": "Enlil-nadin-apli",
+			"from": "-1098?",
+			"to": "-1095?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q887294",
+			"name": "Marduk-nadin-ahhe",
+			"wiki": "Marduk-nadin-ahhe",
+			"from": "-1094?",
+			"to": "-1077?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q2641728",
+			"name": "Marduk-shapik-zeri",
+			"wiki": "Marduk-shapik-zeri",
+			"from": "-1076?",
+			"to": "-1064?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q346530",
+			"name": "Adad-apla-iddina",
+			"wiki": "Adad-apla-iddina",
+			"from": "-1063?",
+			"to": "-1042?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q2395408",
+			"name": "Marduk-ahhe-eriba",
+			"wiki": "Marduk-ahhe-eriba",
+			"from": "-1041?",
+			"to": "-1041?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q3039606",
+			"name": "Marduk-zer-X",
+			"wiki": "Marduk-zer-X",
+			"from": "-1040?",
+			"to": "-1029?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q2641667",
+			"name": "Nabu-shum-libur",
+			"wiki": "Nabu-shum-libur",
+			"from": "-1028?",
+			"to": "-1021?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IV (Second Isin), 1153–1022 BC"
+			}
+		},
+		{
+			"wd": "Q185774",
+			"name": "Simbar-shipak",
+			"wiki": "Simbar-shipak",
+			"from": "-1020?",
+			"to": "-1003?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty V (Second Sealand dynasty), 1021–1001 BC"
+			}
+		},
+		{
+			"wd": "Q1276663",
+			"name": "Ea-mukin-zeri",
+			"wiki": "Ea-mukin-zeri",
+			"from": "-1003?",
+			"to": "-1003?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty V (Second Sealand dynasty), 1021–1001 BC"
+			}
+		},
+		{
+			"wd": "Q1978227",
+			"name": "Kashshu-nadin-ahi",
+			"wiki": "Kashshu-nadin-ahi",
+			"from": "-1002?",
+			"to": "-1000?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty V (Second Sealand dynasty), 1021–1001 BC"
+			}
+		},
+		{
+			"wd": "Q1980785",
+			"name": "Eulmash-shakin-shumi",
+			"wiki": "Eulmash-shakin-shumi",
+			"from": "-999?",
+			"to": "-983?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VI (Bazi), 1000–981 BC"
+			}
+		},
+		{
+			"wd": "Q2395447",
+			"name": "Ninurta-kudurri-usur I",
+			"wiki": "Ninurta-kudurri-usur_I",
+			"from": "-982?",
+			"to": "-980?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VI (Bazi), 1000–981 BC"
+			}
+		},
+		{
+			"wd": "Q2395327",
+			"name": "Shirikti-shuqamuna",
+			"wiki": "Shirikti-shuqamuna",
+			"from": "-980?",
+			"to": "-980?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VI (Bazi), 1000–981 BC"
+			}
+		},
+		{
+			"wd": "Q2997566",
+			"name": "Mar-biti-apla-usur",
+			"wiki": "Mar-biti-apla-usur",
+			"from": "-979?",
+			"to": "-974?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VII (Elamite), 980–975 BC"
+			}
+		},
+		{
+			"wd": "Q2395421",
+			"name": "Nabu-mukin-apli",
+			"wiki": "Nabû-mukin-apli",
+			"from": "-973?",
+			"to": "-938?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2395355",
+			"name": "Ninurta-kudurri-usur II",
+			"wiki": "Ninurta-kudurri-usur_II",
+			"from": "-938?",
+			"to": "-938?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2350975",
+			"name": "Mar-biti-ahhe-iddina",
+			"wiki": "Mar-biti-ahhe-iddina",
+			"from": "-937?",
+			"to": "-937?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2641695",
+			"name": "Nabu-shuma-ukin I",
+			"wiki": "Nabu-shuma-ukin_I",
+			"from": "-899?",
+			"to": "-886?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2386532",
+			"name": "Nabu-apla-iddina",
+			"wiki": "Nabu-apla-iddina",
+			"from": "-885?",
+			"to": "-852?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2715734",
+			"name": "Marduk-zakir-shumi I",
+			"wiki": "Marduk-zakir-shumi_I",
+			"from": "-851?",
+			"to": "-824?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2391563",
+			"name": "Marduk-balassu-iqbi",
+			"wiki": "Marduk-balassu-iqbi",
+			"from": "-823?",
+			"to": "-812",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q797534",
+			"name": "Baba-aha-iddina",
+			"wiki": "Baba-aha-iddina",
+			"from": "-812",
+			"to": "-811",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q880648",
+			"name": "Eriba-Marduk",
+			"wiki": "Eriba-Marduk",
+			"from": "-768?",
+			"to": "-759?",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q2482727",
+			"name": "Nabu-shuma-ishkun",
+			"wiki": "Nabu-shuma-ishkun",
+			"from": "-759?",
+			"to": "-747",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q443902",
+			"name": "Nabonassar",
+			"wiki": "Nabonassar",
+			"from": "-747",
+			"to": "-733",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q887298",
+			"name": "Nabu-nadin-zeri",
+			"wiki": "Nabu-nadin-zeri",
+			"from": "-733",
+			"to": "-731",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q477801",
+			"name": "Nabu-shuma-ukin II",
+			"wiki": "Nabu-suma-ukin_II",
+			"from": "-731",
+			"to": "-731",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty VIII (E), 974–732 BC"
+			}
+		},
+		{
+			"wd": "Q726959",
+			"name": "Nabu-mukin-zeri",
+			"wiki": "Nabu-mukin-zeri",
+			"from": "-731",
+			"to": "-728",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q210074",
+			"name": "Tiglath-Pileser III",
+			"wiki": "Tiglath-Pileser_III",
+			"from": "-728",
+			"to": "-726",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q310640",
+			"name": "Shalmaneser V",
+			"wiki": "Shalmaneser_V",
+			"from": "-726",
+			"to": "-721",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q356505",
+			"name": "Marduk-apla-iddina II",
+			"wiki": "Marduk-apla-iddina_II",
+			"from": "-721",
+			"to": "-709",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q208336",
+			"name": "Sargon II",
+			"wiki": "Sargon_II",
+			"from": "-709",
+			"to": "-704",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q207140",
+			"name": "Sennacherib",
+			"wiki": "Sennacherib",
+			"from": "-704",
+			"to": "-702",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q253292",
+			"name": "Marduk-zakir-shumi II",
+			"wiki": "Marduk-zakir-shumi_II",
+			"from": "-702",
+			"to": "-702",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q356505",
+			"name": "Marduk-apla-iddina II",
+			"wiki": "Marduk-apla-iddina_II",
+			"from": "-702",
+			"to": "-702",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q815059",
+			"name": "Bel-ibni",
+			"wiki": "Bel-ibni",
+			"from": "-702",
+			"to": "-699",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q726871",
+			"name": "Aššur-nādin-šumi",
+			"wiki": "Aššur-nādin-šumi",
+			"from": "-699",
+			"to": "-693",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q878844",
+			"name": "Nergal-ushezib",
+			"wiki": "Nergal-ushezib",
+			"from": "-693",
+			"to": "-692",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q878782",
+			"name": "Mushezib-Marduk",
+			"wiki": "Mushezib-Marduk",
+			"from": "-692",
+			"to": "-688",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q207140",
+			"name": "Sennacherib",
+			"wiki": "Sennacherib",
+			"from": "-688",
+			"to": "-680",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q193912",
+			"name": "Esarhaddon",
+			"wiki": "Esarhaddon",
+			"from": "-680",
+			"to": "-668",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q171191",
+			"name": "Ashurbanipal",
+			"wiki": "Ashurbanipal",
+			"from": "-668",
+			"to": "-667",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q391038",
+			"name": "Šamaš-šuma-ukin",
+			"wiki": "Šamaš-šuma-ukin",
+			"from": "-667",
+			"to": "-647",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q171191",
+			"name": "Ashurbanipal",
+			"wiki": "Ashurbanipal",
+			"from": "-647",
+			"to": "-645",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q516329",
+			"name": "Kandalanu",
+			"wiki": "Kandalanu",
+			"from": "-646",
+			"to": "-626",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q729114",
+			"name": "Sin-shumu-lishir",
+			"wiki": "Sin-shumu-lishir",
+			"from": "-625",
+			"to": "-625",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q318708",
+			"name": "Sinsharishkun",
+			"wiki": "Sinsharishkun",
+			"from": "-625",
+			"to": "-625",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty IX (Assyrian), 732–626 BC"
+			}
+		},
+		{
+			"wd": "Q273514",
+			"name": "Nabopolassar",
+			"wiki": "Nabopolassar",
+			"from": "-625",
+			"to": "-604",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q12591",
+			"name": "Nebuchadnezzar II",
+			"wiki": "Nebuchadnezzar_II",
+			"from": "-604",
+			"to": "-561",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q313234",
+			"name": "Amel-Marduk",
+			"wiki": "Amel-Marduk",
+			"from": "-561",
+			"to": "-559",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q379716",
+			"name": "Neriglissar",
+			"wiki": "Neriglissar",
+			"from": "-559",
+			"to": "-555",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q906677",
+			"name": "Labashi-Marduk",
+			"wiki": "Labashi-Marduk",
+			"from": "-555",
+			"to": "-555",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		},
+		{
+			"wd": "Q239414",
+			"name": "Nabonidus",
+			"wiki": "Nabonidus",
+			"from": "-555",
+			"to": "-538",
+			"src": {
+				"page": "List_of_kings_of_Babylon",
+				"rev": 1391767373,
+				"section": "Dynasty X (Chaldean), 626–539 BC"
+			}
+		}
+	]
+}

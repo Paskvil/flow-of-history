@@ -148,6 +148,49 @@ function parseCsv(text) {
 	return rows.filter((r) => r.some((c) => c.trim()));
 }
 
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+
+/** one end of a hand-written range: "26 Mar 983", "Dec 949", "988/9", "1919" -> { d?, m?, y?, alt? } */
+function handEnd(s) {
+	const m = /^(?:(\d{1,2})\s+)?(?:([a-z]{3})[a-z]*\.?\s*)?(?:(\d{1,4})(?:\/(\d{1,4}))?)?$/i.exec(s.trim());
+	if (!m || !(m[1] || m[2] || m[3])) return null;
+	const mi = m[2] ? MONTHS.indexOf(m[2].toLowerCase()) + 1 : 0;
+	if (m[2] && !mi) return null;
+	// "988/9" = 988 or 989: the alternative takes the earlier year's leading digits
+	const alt = m[4] && Number(m[3].slice(0, m[3].length - m[4].length) + m[4]);
+	return { d: m[1] && Number(m[1]), m: mi || undefined, y: m[3] && Number(m[3]), alt };
+}
+
+/** "6-12 Apr 1919", "Dec 949-26 Mar 983", "983-988/9", "1187" -> { from, to } in our date format */
+function handRange(s) {
+	const [a, b = a] = s.replace(/[–—−]/g, "-").split(/\s*-\s*/);
+	const to = handEnd(b);
+	const from = handEnd(a);
+	if (!to?.y || !from) return null;
+	if (from.y && !from.m && !from.d && to.d && from.y <= 31) [from.d, from.y] = [from.y, undefined]; // "6-12 Apr 1919": 6 is a day
+	from.y ??= to.y; // the start borrows the end's month and year
+	if (from.y === to.y && !from.m && from.d) from.m = to.m;
+	const fmt = ({ y, m, d }) => `${y}${m ? `-${String(m).padStart(2, "0")}` : ""}${m && d ? `-${String(d).padStart(2, "0")}` : ""}`;
+	return { from: fmt(from), to: fmt({ ...to, y: Math.max(to.y, to.alt ?? 0) }) };
+}
+
+/** rulers written into a note by hand: "Name: dates, Name: dates" or "Name (dates), Name (dates)", after any lead-in ("... -- ", "... - ") */
+export function noteRulers(note = "") {
+	const out = [];
+	const name = (s) => s.split(/\s+--?\s+/).at(-1).replace(/^[,;\s]+/, "").trim();
+	for (const m of note.matchAll(/([^,()]+?)\s*\(([^()]*\d[^()]*)\)/g)) {
+		const r = handRange(m[2]);
+		if (r) out.push({ name: name(m[1]), ...r });
+	}
+	if (out.length) return out;
+	for (const part of note.split(/,\s+(?=[^,]*:)/)) {
+		const m = /^(.*?):\s*(.+)$/.exec(part);
+		const r = m && handRange(m[2]);
+		if (r) out.push({ name: name(m[1]), ...r });
+	}
+	return out;
+}
+
 async function exportCsv() {
 	const sources = await readJson(SOURCES, {});
 	const names = new Map((await gaps(0)).map((p) => [p.id, p.name]));
@@ -155,7 +198,12 @@ async function exportCsv() {
 	for (const [id, s] of Object.entries(sources)) {
 		if (s.status !== "manual") continue;
 		const row = (name = "", wiki = "", note = "") => lines.push([id, names.get(id) ?? "", s.page ?? s.category ?? "", name, wiki, "", "", note].map(csvCell).join(","));
-		// names pre-filled from the page where the parser finds some (dates left for the reader), else one empty row
+		// rulers written into the note are taken as they are; else names pre-filled from the page (dates left for the reader), else one empty row
+		const listed = noteRulers(s.note);
+		if (listed.length) {
+			for (const r of listed) lines.push([id, names.get(id) ?? "", s.page ?? "", r.name, "", r.from, r.to, "from the note in wp-sources.json"].map(csvCell).join(","));
+			continue;
+		}
 		const found = s.page ? rulersFromPage((await parsePage(s.page)).text, s.sections) : [];
 		if (!found.length) row("", "", s.note);
 		for (const [i, r] of found.entries()) row(r.name, r.wiki, i ? "" : s.note);
@@ -163,7 +211,7 @@ async function exportCsv() {
 	const file = process.argv[3] ? new URL(process.argv[3], `file://${process.cwd()}/`) : CSV;
 	await mkdir(new URL(".", file), { recursive: true });
 	await writeFile(file, lines.join("\n") + "\n");
-	console.log(`${lines.length - 1} polities to fill in: ${file.pathname}`);
+	console.log(`${new Set(lines.slice(1).map((l) => l.split(",")[0])).size} polities, ${lines.length - 1} rows: ${file.pathname}`);
 }
 
 /** a date as written by hand: our format ("-549?", "1100~d") or plain ("c. 550 BC", "1230s") */
@@ -181,17 +229,26 @@ async function importCsv() {
 	const [head, ...rows] = parseCsv(await readFile(file, "utf8"));
 	const col = Object.fromEntries(head.map((h, i) => [h.trim(), i]));
 	const byPolity = new Map();
+	let skipped = 0;
 	for (const r of rows) {
 		const get = (k) => (r[col[k]] ?? "").trim();
 		if (!get("ruler_name")) continue;
 		const ruler = { name: get("ruler_name"), ...(get("ruler_wiki") && { wiki: get("ruler_wiki").replaceAll(" ", "_") }), from: handDate(get("from"), false), to: handDate(get("to"), true) };
-		if (!ruler.from) throw new Error(`${get("polity_id")} / ${ruler.name}: no start date`);
+		if (!ruler.from) {
+			skipped++; // not filled in yet
+			continue;
+		}
 		ruler.to ??= ruler.from;
 		ruler.src = { page: get("source_page"), via: "manual", ...(get("note") && { note: get("note") }) };
 		(byPolity.get(get("polity_id")) ?? byPolity.set(get("polity_id"), []).get(get("polity_id"))).push(ruler);
 	}
+	// rows without an article: try the name itself as a title ("Baldwin II of Jerusalem"), never a disambiguation page ("Louis II")
+	const bare = [...byPolity.values()].flat().filter((r) => !r.wiki);
+	const byName = await wikidataIds(bare.map((r) => r.name));
+	for (const r of bare) if (byName.has(r.name)) r.wiki = r.name.replaceAll(" ", "_");
 	await mkdir(OUT, { recursive: true });
 	for (const [id, rulers] of byPolity) await withWikidata(rulers), await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ manual: true, rulers }, null, "\t") + "\n");
+	if (skipped) console.log(`${skipped} rows without dates skipped`);
 	console.log(`imported ${[...byPolity.values()].reduce((n, r) => n + r.length, 0)} rulers for ${byPolity.size} polities`);
 }
 
