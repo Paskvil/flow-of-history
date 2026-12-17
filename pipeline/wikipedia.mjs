@@ -142,9 +142,10 @@ export function reign(s) {
 // --- tables -----------------------------------------------------------------------
 const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign)/i;
 const REIGN_HEAD = /(reign|ruled|term|tenure|dates|years|period)/i;
+const TITLE_ONLY = /^(bey|beg|khan|sultan|shah|king|queen|emperor|duke|prince|emir|caliph|tsar|regent|president)$/i; // a title column, not a name
 const FROM_HEAD = /(from|start|began|accession|since|took office|assumed office|entered office)/i;
-const UNTIL_HEAD = /(until|\bto\b|end|death|left office)/i;
-const NOTES_HEAD = /(note|status|remark|comment|description|event|succession|relation|ref)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
+const UNTIL_HEAD = /(until|\bto\b|end|left office)/i;
+const NOTES_HEAD = /(note|status|remark|comment|description|event|succession|relation|ref|birth|born|death|died|marriage|spouse|consort|issue)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
 
 /** a table as a grid of { html, text } cells, rowspan/colspan expanded */
 function grid(tableHtml) {
@@ -249,6 +250,10 @@ export function rulersFromPage(html, filters) {
 			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
+			// "Pier Luigi / 16 September 1545 – 10 September 1547": the reign in the name cell, no other column has it
+			const afterName = (c) => c.text.split("\n").slice(1).join(" ");
+			const inName = ni >= 0 && body.filter((r) => r[ni] && /\d.*[-–—].*\d/.test(afterName(r[ni])) && reign(afterName(r[ni]))).length;
+			if ((ri < 0 || yearScore[ri] < body.length / 3) && inName >= body.length / 3) ri = ni;
 			if (ni < 0) {
 				const linkScore = score((c) => !!link(c.html) && !reign(c.text));
 				ni = linkScore.indexOf(Math.max(...linkScore));
@@ -256,12 +261,12 @@ export function rulersFromPage(html, filters) {
 			for (const r of body) {
 				const nc = r[ni];
 				const rc = r[ri];
-				if (!nc || !rc || nc === rc) continue;
-				let span = reign(rc.text);
+				if (!nc || !rc || (nc === rc && ri !== ni)) continue;
+				let span = reign(ri === ni ? afterName(nc) : rc.text);
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
 				const l = link(nc.html);
 				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").trim();
-				if (!span || !name || name.length > 80) continue;
+				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
 				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
 			}
 		}

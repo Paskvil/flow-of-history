@@ -1,0 +1,125 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q154998",
+			"name": "Christian III of Denmark",
+			"from": "1537-08-12",
+			"to": "1559-01-01",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Christian_III_of_Denmark"
+		},
+		{
+			"wd": "Q154041",
+			"name": "Frederick II of Denmark",
+			"from": "1559-01-01",
+			"to": "1588-04-04",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_II_of_Denmark"
+		},
+		{
+			"wd": "Q153586",
+			"name": "Christian IV of Denmark",
+			"from": "1588-04-04",
+			"to": "1648-02-28",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Christian_IV_of_Denmark"
+		},
+		{
+			"wd": "Q157812",
+			"name": "Frederick III of Denmark",
+			"from": "1648-07-06",
+			"to": "1670-02-09",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_III_of_Denmark"
+		},
+		{
+			"wd": "Q157793",
+			"name": "Christian V of Denmark",
+			"from": "1670-02-09",
+			"to": "1699-08-25",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Christian_V_of_Denmark"
+		},
+		{
+			"wd": "Q161059",
+			"name": "Frederick IV of Denmark",
+			"from": "1699-08-25",
+			"to": "1730-10-12",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_IV_of_Denmark"
+		},
+		{
+			"wd": "Q154993",
+			"name": "Christian VI",
+			"from": "1730-10-12",
+			"to": "1746-08-06",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Christian_VI"
+		},
+		{
+			"wd": "Q156187",
+			"name": "Frederick V of Denmark",
+			"from": "1746-08-06",
+			"to": "1766-01-14",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_V_of_Denmark"
+		},
+		{
+			"wd": "Q156572",
+			"name": "Christian VII",
+			"from": "1766-01-14",
+			"to": "1808-03-13",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Christian_VII"
+		},
+		{
+			"wd": "Q155002",
+			"name": "Frederick VI of Denmark",
+			"from": "1808-03-13",
+			"to": "1814-02-07",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_VI_of_Denmark"
+		}
+	]
+}

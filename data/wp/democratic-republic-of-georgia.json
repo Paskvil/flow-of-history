@@ -1,0 +1,29 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q969782",
+			"name": "Noe Ramishvili",
+			"from": "1918-05-26",
+			"to": "1918-06-24",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Noe_Ramishvili"
+		},
+		{
+			"wd": "Q379627",
+			"name": "Noe Zhordania",
+			"from": "1918-06-24",
+			"to": "1921-03-18",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Noe_Zhordania"
+		}
+	]
+}

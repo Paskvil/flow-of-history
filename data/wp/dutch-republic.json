@@ -1,0 +1,77 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q164062",
+			"name": "Maurice, Prince of Orange",
+			"from": "1585-11-14",
+			"to": "1625-04-23",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Maurice,_Prince_of_Orange"
+		},
+		{
+			"wd": "Q167236",
+			"name": "Frederick Henry, Prince of Orange",
+			"from": "1625-04-23",
+			"to": "1647-03-14",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_Henry,_Prince_of_Orange"
+		},
+		{
+			"wd": "Q311455",
+			"name": "William II of Orange",
+			"from": "1647-03-14",
+			"to": "1650-11-06",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_II_of_Orange"
+		},
+		{
+			"wd": "Q129987",
+			"name": "William III of England",
+			"from": "1672-07-04",
+			"to": "1702-03-08",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_III_of_England"
+		},
+		{
+			"wd": "Q380949",
+			"name": "William IV, Prince of Orange",
+			"from": "1747-05-04",
+			"to": "1751-10-22",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_IV,_Prince_of_Orange"
+		},
+		{
+			"wd": "Q312215",
+			"name": "William V, Prince of Orange",
+			"from": "1751-10-22",
+			"to": "1795-02-23",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_V,_Prince_of_Orange"
+		}
+	]
+}

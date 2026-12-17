@@ -1,0 +1,52 @@
+{
+	"rulers": [
+		{
+			"wd": "Q312325",
+			"name": "Ferdinand I",
+			"wiki": "Ferdinand_I_of_the_Two_Sicilies",
+			"from": "1816",
+			"to": "1825",
+			"src": {
+				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
+				"rev": 1387190344,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q312305",
+			"name": "Francis I",
+			"wiki": "Francis_I_of_the_Two_Sicilies",
+			"from": "1825",
+			"to": "1830",
+			"src": {
+				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
+				"rev": 1387190344,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q332717",
+			"name": "Ferdinand II",
+			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
+			"from": "1830",
+			"to": "1859",
+			"src": {
+				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
+				"rev": 1387190344,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q206223",
+			"name": "Francis II",
+			"wiki": "Francis_II_of_the_Two_Sicilies",
+			"from": "1859",
+			"to": "1861",
+			"src": {
+				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
+				"rev": 1387190344,
+				"section": "List of kings"
+			}
+		}
+	]
+}

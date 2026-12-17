@@ -1,0 +1,160 @@
+{
+	"rulers": [
+		{
+			"wd": "Q150726",
+			"name": "Maximilian",
+			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
+			"from": "1482",
+			"to": "1494",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q157098",
+			"name": "Philip III",
+			"wiki": "Philip_I_of_Castile",
+			"from": "1494",
+			"to": "1506",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles II",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"from": "1506",
+			"to": "1555",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip IV",
+			"wiki": "Philip_II_of_Spain",
+			"from": "1555",
+			"to": "1598",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q158256",
+			"name": "Isabella Clara Eugenia",
+			"wiki": "Isabella_Clara_Eugenia",
+			"from": "1598",
+			"to": "1621",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip V",
+			"wiki": "Philip_IV_of_Spain",
+			"from": "1621",
+			"to": "1665",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles III",
+			"wiki": "Charles_II_of_Spain",
+			"from": "1665",
+			"to": "1700",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip VI",
+			"wiki": "Philip_V_of_Spain",
+			"from": "1700",
+			"to": "1706",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Bourbon"
+			}
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles IV",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"from": "1706",
+			"to": "1740",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg and Habsburg-Lorraine"
+			}
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa",
+			"wiki": "Maria_Theresa_of_Austria",
+			"from": "1740",
+			"to": "1780",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg and Habsburg-Lorraine"
+			}
+		},
+		{
+			"wd": "Q76555",
+			"name": "Joseph",
+			"wiki": "Joseph_II,_Holy_Roman_Emperor",
+			"from": "1780",
+			"to": "1789",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg and Habsburg-Lorraine"
+			}
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"from": "1790",
+			"to": "1792",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg and Habsburg-Lorraine"
+			}
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis I",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1792",
+			"to": "1794",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Habsburg and Habsburg-Lorraine"
+			}
+		}
+	]
+}
