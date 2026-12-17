@@ -1,0 +1,16 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7721",
+			"name": "Louis-Napoléon Bonaparte",
+			"wiki": "Napoleon_III",
+			"from": "1848",
+			"to": "1852",
+			"src": {
+				"page": "List_of_presidents_of_France_by_tenure",
+				"rev": 1391740090,
+				"section": "By Republic / French Second Republic (1848–1852)"
+			}
+		}
+	]
+}

@@ -1,0 +1,98 @@
+{
+	"rulers": [
+		{
+			"wd": "Q334990",
+			"name": "Bernard Freyberg",
+			"wiki": "Bernard_Freyberg,_1st_Baron_Freyberg",
+			"from": "1945",
+			"to": "1945",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone A / Military commander"
+			}
+		},
+		{
+			"wd": "Q4722475",
+			"name": "Alfred Connor Bowman",
+			"wiki": "Alfred_Connor_Bowman",
+			"from": "1945",
+			"to": "1947",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone A / Military commander"
+			}
+		},
+		{
+			"wd": "Q6136854",
+			"name": "James Jewett Carnes",
+			"wiki": "James_Jewett_Carnes",
+			"from": "1947",
+			"to": "1947",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone A / Military commander"
+			}
+		},
+		{
+			"wd": "Q732886",
+			"name": "Sir Terence Airey",
+			"wiki": "Terence_Airey",
+			"from": "1947",
+			"to": "1951",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone A / Military commander"
+			}
+		},
+		{
+			"wd": "Q3990740",
+			"name": "Sir John Winterton",
+			"wiki": "John_Winterton",
+			"from": "1951",
+			"to": "1954",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone A / Military commander"
+			}
+		},
+		{
+			"wd": "Q13566412",
+			"name": "Dušan Kveder",
+			"wiki": "Dušan_Kveder",
+			"from": "1945",
+			"to": "1947",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone B / Military commander"
+			}
+		},
+		{
+			"name": "Mirko Lenac",
+			"from": "1947",
+			"to": "1951",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone B / Military commander"
+			}
+		},
+		{
+			"wd": "Q108801956",
+			"name": "Miloš Stamatović",
+			"wiki": "Miloš_Stamatović",
+			"from": "1951",
+			"to": "1954",
+			"src": {
+				"page": "Free_Territory_of_Trieste",
+				"rev": 1382869702,
+				"section": "Governors of the territory / Zone B / Military commander"
+			}
+		}
+	]
+}

@@ -140,7 +140,7 @@ export function reign(s) {
 }
 
 // --- tables -----------------------------------------------------------------------
-const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign)/i;
+const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign|governor|president|chairman|leader|secretary|stadtholder|regent)/i;
 const REIGN_HEAD = /(reign|ruled|term|tenure|dates|years|period)/i;
 const TITLE_ONLY = /^(bey|beg|khan|sultan|shah|king|queen|emperor|duke|prince|emir|caliph|tsar|regent|president)$/i; // a title column, not a name
 const FROM_HEAD = /(from|start|began|accession|since|took office|assumed office|entered office)/i;
@@ -242,7 +242,9 @@ export function rulersFromPage(html, filters) {
 			const width = Math.max(...body.map((r) => r.length));
 			// columns: by header, else by content (name = most cells with a link, reign = most cells with a year span)
 			const score = (fn) => [...Array(width).keys()].map((i) => body.filter((r) => r[i] && fn(r[i])).length);
-			let ni = headRow.findIndex((c) => NAME_HEAD.test(c.text));
+			// a column headed "Name" wins over a title ("President" can span the portrait and the name)
+			let ni = headRow.findIndex((c) => /\bname\b/i.test(c.text) && !/portrait|picture|image|titular|title/i.test(c.text));
+			if (ni < 0) ni = headRow.findIndex((c) => NAME_HEAD.test(c.text) && !/portrait|picture|image|titular|title/i.test(c.text));
 			let ri = headRow.findIndex((c, i) => i !== ni && REIGN_HEAD.test(c.text));
 			// "Reigned from" + "Reigned until" in two columns
 			const fi = headRow.findIndex((c) => FROM_HEAD.test(c.text));

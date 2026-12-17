@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q158772",
+			"name": "Vincent Auriol",
+			"wiki": "Vincent_Auriol",
+			"from": "1947",
+			"to": "1954",
+			"src": {
+				"page": "List_of_presidents_of_France_by_tenure",
+				"rev": 1391740090,
+				"section": "By Republic / French Fourth Republic (1946–1958)"
+			}
+		},
+		{
+			"wd": "Q158768",
+			"name": "René Coty",
+			"wiki": "René_Coty",
+			"from": "1954",
+			"to": "1959",
+			"src": {
+				"page": "List_of_presidents_of_France_by_tenure",
+				"rev": 1391740090,
+				"section": "By Republic / French Fourth Republic (1946–1958)"
+			}
+		}
+	]
+}

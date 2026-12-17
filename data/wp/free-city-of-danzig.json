@@ -1,0 +1,53 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q215275",
+			"name": "Heinrich Sahm",
+			"from": "1920-12-06",
+			"to": "1931-01-10",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Heinrich_Sahm"
+		},
+		{
+			"wd": "Q89594",
+			"name": "Ernst Ziehm",
+			"from": "1931-01-10",
+			"to": "1933-06-20",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ernst_Ziehm"
+		},
+		{
+			"wd": "Q213809",
+			"name": "Hermann Rauschning",
+			"from": "1933-06-20",
+			"to": "1934-11-23",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hermann_Rauschning"
+		},
+		{
+			"wd": "Q704305",
+			"name": "Albert Forster",
+			"from": "1939-08-23",
+			"to": "1939-09-01",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Albert_Forster"
+		}
+	]
+}

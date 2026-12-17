@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q29179",
+			"name": "Francisco Franco",
+			"from": "1936-10-01",
+			"to": "1975-11-20",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Francisco_Franco"
+		}
+	]
+}

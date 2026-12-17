@@ -1,0 +1,182 @@
+{
+	"rulers": [
+		{
+			"wd": "Q192104",
+			"name": "Krum",
+			"wiki": "Krum",
+			"from": "803?",
+			"to": "814",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q9212883",
+			"name": "Dukum",
+			"wiki": "Dukum",
+			"from": "814",
+			"to": "814",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"name": "Ditzeng",
+			"from": "814",
+			"to": "815",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q276527",
+			"name": "Omurtag",
+			"wiki": "Omurtag_of_Bulgaria",
+			"from": "814",
+			"to": "831",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q462772",
+			"name": "Malamir",
+			"wiki": "Malamir_of_Bulgaria",
+			"from": "831",
+			"to": "836",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q380263",
+			"name": "Presian I",
+			"wiki": "Presian_I_of_Bulgaria",
+			"from": "836",
+			"to": "852",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q311057",
+			"name": "Boris I",
+			"wiki": "Boris_I_of_Bulgaria",
+			"from": "852",
+			"to": "889",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q324251",
+			"name": "Vladimir",
+			"wiki": "Vladimir_of_Bulgaria",
+			"from": "889",
+			"to": "893",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q192264",
+			"name": "Simeon I",
+			"wiki": "Simeon_I_of_Bulgaria",
+			"from": "893",
+			"to": "927",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q334283",
+			"name": "Peter I",
+			"wiki": "Peter_I_of_Bulgaria",
+			"from": "927",
+			"to": "969",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q441182",
+			"name": "Boris II",
+			"wiki": "Boris_II_of_Bulgaria",
+			"from": "969",
+			"to": "977",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q561539",
+			"name": "Roman",
+			"wiki": "Roman_of_Bulgaria",
+			"from": "977",
+			"to": "997",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Krum (803–997)"
+			}
+		},
+		{
+			"wd": "Q270740",
+			"name": "Samuel",
+			"wiki": "Samuel_of_Bulgaria",
+			"from": "997",
+			"to": "1014",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Cometopuli (997–1018)"
+			}
+		},
+		{
+			"wd": "Q137632",
+			"name": "Gavril Radomir",
+			"wiki": "Gavril_Radomir_of_Bulgaria",
+			"from": "1014",
+			"to": "1015",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Cometopuli (997–1018)"
+			}
+		},
+		{
+			"wd": "Q381288",
+			"name": "Ivan Vladislav",
+			"wiki": "Ivan_Vladislav_of_Bulgaria",
+			"from": "1015",
+			"to": "1018",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "First Bulgarian Empire (c. 680–1018) / House of Cometopuli (997–1018)"
+			}
+		}
+	]
+}
