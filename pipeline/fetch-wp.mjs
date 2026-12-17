@@ -165,6 +165,18 @@ const fmtEnd = ({ y, m, d }) => `${y}${m ? `-${String(m).padStart(2, "0")}` : ""
 
 /** "6-12 Apr 1919", "Dec 949-26 Mar 983", "983-988/9", "1187" -> { from, to } in our date format */
 function handRange(s) {
+	// our own format: "-679? - -629?" (astronomical years, "?" = circa)
+	const own = /^\s*(-?\d+(?:~[dcm])?\??)\s*(?:[-–—−]\s*(-?\d+(?:~[dcm])?\??))?\s*$/.exec(s);
+	if (own && own[1].startsWith("-")) return { from: own[1], to: own[2] ?? own[1] };
+	// as Wikipedia writes it: "c. 680 – 630 BC", "27 BC – AD 14"
+	if (/\b(BC|BCE|AD|CE)\b|c\.|\?/.test(s)) {
+		const r = reign(s.replace(/\?/g, ""));
+		const circa = (x) => (/c\.|\?/.test(x) ? "?" : "");
+		if (r) {
+			const [a, b = ""] = s.split(/\s+[-–—−]\s+|(?<=\d\??)\s*[-–—]\s*(?=c\.|\d|AD|CE)/);
+			return { from: r.from.replace(/\?$/, "") + circa(a), to: r.to.replace(/\?$/, "") + circa(b || a) };
+		}
+	}
 	const [a, b = a] = s.replace(/[–—−]/g, "-").split(/\s*-\s*/);
 	const from = handEnd(a);
 	if (from?.y && /-\s*$/.test(s.replace(/[–—−]/g, "-")) && !b.trim()) return { from: fmtEnd(from), to: "ongoing" }; // "17 nov 2026-"
