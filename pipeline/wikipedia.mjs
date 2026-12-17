@@ -120,7 +120,11 @@ const YEAR = /(c\.|ca\.|circa|fl\.)?\s*(AD|CE)?\s*(\d{1,4})(s)?(?:\/\d{1,4})?\s*
  * "1230s BC" -> the decade, an era written once at the end applies to both ends. null if no year is found
  */
 export function reign(s) {
-	const t = s.replace(/[–—−]/g, "-").replace(/\[[^\]]*\]/g, "");
+	const t = s
+		.replace(/[–—−]/g, "-")
+		.replace(/\[[^\]]*\]/g, "")
+		.replace(/\(?\s*(c\.\s*)?\d+\s+(years?|months?|days?)\)?/gi, "") // "(c. 21 years)" is a duration
+		.replace(/\b(\d{1,2})(\s*-\s*\d{1,4}\s*(BCE|BC|CE|AD)\b)/g, "$1 $3$2"); // "55-34 BC", "6-12 AD": the short start is a year too
 	const found = [...t.matchAll(YEAR)].filter((m) => m[3].length > 2 || m[2] || m[5] || m[4]); // a bare "12" is a day
 	if (!found.length) return null;
 	const era = [...found].reverse().find((m) => m[5])?.[5];

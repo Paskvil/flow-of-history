@@ -1,0 +1,160 @@
+{
+	"rulers": [
+		{
+			"wd": "Q48547",
+			"name": "Cosimo I de' Medici",
+			"wiki": "Cosimo_I_de'_Medici",
+			"from": "1569",
+			"to": "1574",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q299675",
+			"name": "Francesco I de' Medici",
+			"wiki": "Francesco_I_de'_Medici",
+			"from": "1574",
+			"to": "1587",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q297483",
+			"name": "Ferdinando I de' Medici",
+			"wiki": "Ferdinando_I_de'_Medici",
+			"from": "1587",
+			"to": "1609",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q312297",
+			"name": "Cosimo II de' Medici",
+			"wiki": "Cosimo_II_de'_Medici",
+			"from": "1609",
+			"to": "1621",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q314558",
+			"name": "Ferdinando II de' Medici",
+			"wiki": "Ferdinando_II_de'_Medici",
+			"from": "1621",
+			"to": "1670",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q47292",
+			"name": "Cosimo III de' Medici",
+			"wiki": "Cosimo_III_de'_Medici",
+			"from": "1670",
+			"to": "1723",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q256580",
+			"name": "Gian Gastone de' Medici",
+			"wiki": "Gian_Gastone_de'_Medici",
+			"from": "1723",
+			"to": "1737",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Medici grand dukes of Tuscany, 1569–1737"
+			}
+		},
+		{
+			"wd": "Q151075",
+			"name": "Francesco II Stefano",
+			"wiki": "Francis_I,_Holy_Roman_Emperor",
+			"from": "1737",
+			"to": "1765",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1737–1801"
+			}
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopoldo I",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"from": "1765",
+			"to": "1790",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1737–1801"
+			}
+		},
+		{
+			"wd": "Q309605",
+			"name": "Ferdinando III",
+			"wiki": "Ferdinand_III,_Grand_Duke_of_Tuscany",
+			"from": "1790",
+			"to": "1801",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1737–1801"
+			}
+		},
+		{
+			"wd": "Q309605",
+			"name": "Ferdinando III",
+			"wiki": "Ferdinand_III,_Grand_Duke_of_Tuscany",
+			"from": "1814",
+			"to": "1824",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1814–1860"
+			}
+		},
+		{
+			"wd": "Q313169",
+			"name": "Leopoldo II",
+			"wiki": "Leopold_II,_Grand_Duke_of_Tuscany",
+			"from": "1824",
+			"to": "1859",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1814–1860"
+			}
+		},
+		{
+			"wd": "Q313167",
+			"name": "Ferdinando IV",
+			"wiki": "Ferdinand_IV,_Grand_Duke_of_Tuscany",
+			"from": "1859",
+			"to": "1860",
+			"src": {
+				"page": "List_of_grand_dukes_of_Tuscany",
+				"rev": 1387473956,
+				"section": "Habsburg-Lorraine grand dukes of Tuscany, 1814–1860"
+			}
+		}
+	]
+}

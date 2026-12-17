@@ -1,0 +1,312 @@
+{
+	"rulers": [
+		{
+			"wd": "Q12205634",
+			"name": "Jafnah I ibn Amr",
+			"wiki": "Jafnah_ibn_Amr",
+			"from": "220",
+			"to": "265",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q20420156",
+			"name": "Amr I ibn Jafnah",
+			"wiki": "Amr_ibn_Jafnah",
+			"from": "265",
+			"to": "270",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q22686607",
+			"name": "Tha'labah ibn Amr",
+			"wiki": "Tha'laba_ibn_Amr",
+			"from": "270",
+			"to": "287",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Harith I ibn Tha'labah",
+			"from": "287",
+			"to": "307",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Jabalah I ibn al-Harith I",
+			"from": "307",
+			"to": "317",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Harith II ibn Jabalah 'ibn Maria'",
+			"from": "317",
+			"to": "327",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Mundhir I Senior ibn al-Harith II",
+			"from": "327",
+			"to": "330",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Ayham ibn al-Harith II",
+			"from": "327",
+			"to": "330",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Mundhir II Junior ibn al-Harith II",
+			"from": "327",
+			"to": "340",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Nu'man I ibn al-Harith II",
+			"from": "327",
+			"to": "342",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Amr II ibn al-Harith II",
+			"from": "330",
+			"to": "356",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Jabalah II ibn al-Harith II",
+			"from": "327",
+			"to": "361",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Jafnah II ibn al-Mundhir I",
+			"from": "361",
+			"to": "391",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Nu'man II ibn al-Mundhir I",
+			"from": "361",
+			"to": "362",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Nu'man III ibn Amr ibn al-Mundhir I",
+			"from": "391",
+			"to": "418",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Jabalah III ibn al-Nu'man",
+			"from": "418",
+			"to": "434",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Nu'man IV ibn al-Ayham",
+			"from": "434",
+			"to": "455",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Harith III ibn al-Ayham",
+			"from": "434",
+			"to": "456",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Nu'man V ibn al-Harith",
+			"from": "434",
+			"to": "453",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Mundhir II ibn al-Nu'man",
+			"from": "453",
+			"to": "472",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Amr III ibn al-Nu'man",
+			"from": "453",
+			"to": "486",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "Hijr ibn al-Nu'man",
+			"from": "453",
+			"to": "465",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "al-Harith IV ibn Hijr",
+			"from": "486",
+			"to": "512",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q3157010",
+			"name": "Jabalah IV ibn al-Harith",
+			"wiki": "Jabalah_IV_ibn_al-Harith",
+			"from": "512",
+			"to": "529",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q643275",
+			"name": "al-Harith V ibn Jabalah",
+			"wiki": "Al-Harith_ibn_Jabalah",
+			"from": "529",
+			"to": "569",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q2829247",
+			"name": "al-Mundhir III ibn al-Harith",
+			"wiki": "Al-Mundhir_III_ibn_al-Harith",
+			"from": "569",
+			"to": "581",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q2829262",
+			"name": "al-Nu'man VI ibn al-Mundhir",
+			"wiki": "Al-Nu'man_VI_ibn_al-Mundhir",
+			"from": "581",
+			"to": "583",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q138641806",
+			"name": "Jafnah (587–591)",
+			"wiki": "Jafnah_(587–591)",
+			"from": "587",
+			"to": "591",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q2083483",
+			"name": "Jabalah ibn al-Ayham",
+			"wiki": "Jabala_ibn_al-Ayham",
+			"from": "632",
+			"to": "638",
+			"src": {
+				"page": "Ghassanids",
+				"rev": 1389234366,
+				"section": "List of kings"
+			}
+		}
+	]
+}

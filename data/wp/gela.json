@@ -1,0 +1,65 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q1381636",
+			"name": "Cleander of Gela",
+			"from": "-504",
+			"to": "-497",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cleander_of_Gela"
+		},
+		{
+			"wd": "Q707894",
+			"name": "Hippocrates of Gela",
+			"from": "-497",
+			"to": "-490",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hippocrates_of_Gela"
+		},
+		{
+			"wd": "Q468608",
+			"name": "Gelon",
+			"from": "-490",
+			"to": "-484",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Gelon"
+		},
+		{
+			"wd": "Q335634",
+			"name": "Hiero I of Syracuse",
+			"from": "-484",
+			"to": "-477",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hiero_I_of_Syracuse"
+		},
+		{
+			"wd": "Q141454837",
+			"name": "Polyzalus",
+			"from": "-477",
+			"to": "-473",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Polyzalus"
+		}
+	]
+}
