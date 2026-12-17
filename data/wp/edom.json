@@ -1,0 +1,41 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q6378910",
+			"name": "Kaus-malaka",
+			"from": "-744?",
+			"to": "-726?",
+			"src": {
+				"page": "List_of_rulers_of_Edom",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Kaus-malaka"
+		},
+		{
+			"wd": "Q16866695",
+			"name": "Aya-ramu",
+			"from": "-704?",
+			"to": "-680?",
+			"src": {
+				"page": "List_of_rulers_of_Edom",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Aya-ramu"
+		},
+		{
+			"wd": "Q6378909",
+			"name": "Kaus-gabri",
+			"from": "-680?",
+			"to": "-630?",
+			"src": {
+				"page": "List_of_rulers_of_Edom",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Kaus-gabri"
+		}
+	]
+}
