@@ -1,6 +1,234 @@
 {
 	"rulers": [
 		{
+			"wd": "Q967088",
+			"name": "Henry III",
+			"wiki": "Henry_III_of_Leuven",
+			"from": "1085",
+			"to": "1095",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q126237",
+			"name": "Godfrey I",
+			"wiki": "Godfrey_I_of_Leuven",
+			"from": "1095",
+			"to": "1095",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q126237",
+			"name": "Godfrey I",
+			"wiki": "Godfrey_I_of_Leuven",
+			"from": "1106",
+			"to": "1139",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q1060010",
+			"name": "Godfrey II",
+			"wiki": "Godfrey_II_of_Leuven",
+			"from": "1139",
+			"to": "1142",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q280016",
+			"name": "Godfrey III",
+			"wiki": "Godfrey_III_of_Leuven",
+			"from": "1142",
+			"to": "1190",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q461045",
+			"name": "Henry I",
+			"wiki": "Henry_I,_Duke_of_Brabant",
+			"from": "1190",
+			"to": "1235",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q533353",
+			"name": "Henry II",
+			"wiki": "Henry_II,_Duke_of_Brabant",
+			"from": "1235",
+			"to": "1248",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q703296",
+			"name": "Henry III",
+			"wiki": "Henry_III,_Duke_of_Brabant",
+			"from": "1248",
+			"to": "1261",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q520568",
+			"name": "Henry IV",
+			"wiki": "Henry_IV,_Duke_of_Brabant",
+			"from": "1261",
+			"to": "1267",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q545424",
+			"name": "John I",
+			"wiki": "John_I,_Duke_of_Brabant",
+			"from": "1267",
+			"to": "1294",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q703470",
+			"name": "John II",
+			"wiki": "John_II,_Duke_of_Brabant",
+			"from": "1294",
+			"to": "1312",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q541658",
+			"name": "John III",
+			"wiki": "John_III,_Duke_of_Brabant",
+			"from": "1312",
+			"to": "1355",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q271908",
+			"name": "Joanna",
+			"wiki": "Joanna,_Duchess_of_Brabant",
+			"from": "1355",
+			"to": "1406",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Reginar (House of Leuven)"
+			}
+		},
+		{
+			"wd": "Q470800",
+			"name": "Anthony, Duke of Brabant",
+			"wiki": "Anthony,_Duke_of_Brabant",
+			"from": "1406",
+			"to": "1415",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
+			"wd": "Q1335790",
+			"name": "John IV, Duke of Brabant",
+			"wiki": "John_IV,_Duke_of_Brabant",
+			"from": "1415",
+			"to": "1427",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
+			"wd": "Q1346475",
+			"name": "Philip I of Saint-Pol",
+			"wiki": "Philip_I,_Duke_of_Brabant",
+			"from": "1427",
+			"to": "1430",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
+			"wd": "Q239337",
+			"name": "Philip II the Good",
+			"wiki": "Philip_III,_Duke_of_Burgundy",
+			"from": "1430",
+			"to": "1467",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
+			"wd": "Q151120",
+			"name": "Charles I the Bold",
+			"wiki": "Charles,_Duke_of_Burgundy",
+			"from": "1467",
+			"to": "1477",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
+			"wd": "Q157073",
+			"name": "Mary",
+			"wiki": "Mary_of_Burgundy",
+			"from": "1477",
+			"to": "1482",
+			"src": {
+				"page": "Duke_of_Brabant",
+				"rev": 1384854875,
+				"section": "House of Burgundy"
+			}
+		},
+		{
 			"wd": "Q150726",
 			"name": "Maximilian",
 			"wiki": "Maximilian_I,_Holy_Roman_Emperor",

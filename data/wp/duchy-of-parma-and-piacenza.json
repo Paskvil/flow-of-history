@@ -1,51 +1,207 @@
 {
 	"rulers": [
 		{
-			"wd": "Q312325",
-			"name": "Ferdinand I",
-			"wiki": "Ferdinand_I_of_the_Two_Sicilies",
-			"from": "1816",
-			"to": "1825",
+			"wd": "Q364023",
+			"name": "Pier Luigi",
+			"wiki": "Pier_Luigi_Farnese,_Duke_of_Parma",
+			"from": "1545",
+			"to": "1547",
 			"src": {
-				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
-				"rev": 1387190344,
-				"section": "List of kings"
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
 			}
 		},
 		{
-			"wd": "Q312305",
-			"name": "Francis I",
-			"wiki": "Francis_I_of_the_Two_Sicilies",
-			"from": "1825",
-			"to": "1830",
+			"wd": "Q442497",
+			"name": "Ottavio",
+			"wiki": "Ottavio_Farnese,_Duke_of_Parma",
+			"from": "1549",
+			"to": "1586",
 			"src": {
-				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
-				"rev": 1387190344,
-				"section": "List of kings"
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
 			}
 		},
 		{
-			"wd": "Q332717",
-			"name": "Ferdinand II",
-			"wiki": "Ferdinand_II_of_the_Two_Sicilies",
-			"from": "1830",
+			"wd": "Q312903",
+			"name": "Alessandro",
+			"wiki": "Alexander_Farnese,_Duke_of_Parma",
+			"from": "1586",
+			"to": "1592",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q544873",
+			"name": "Ranuccio I",
+			"wiki": "Ranuccio_I_Farnese,_Duke_of_Parma",
+			"from": "1592",
+			"to": "1622",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q506507",
+			"name": "Odoardo",
+			"wiki": "Odoardo_Farnese,_Duke_of_Parma",
+			"from": "1622",
+			"to": "1646",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q555008",
+			"name": "Ranuccio II",
+			"wiki": "Ranuccio_II_Farnese,_Duke_of_Parma",
+			"from": "1646",
+			"to": "1694",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q555354",
+			"name": "Francesco",
+			"wiki": "Francesco_Farnese,_Duke_of_Parma",
+			"from": "1694",
+			"to": "1727",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q548485",
+			"name": "Antonio",
+			"wiki": "Antonio_Farnese,_Duke_of_Parma",
+			"from": "1727",
+			"to": "1731",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Farnese 1545–1731"
+			}
+		},
+		{
+			"wd": "Q36234",
+			"name": "Charles I",
+			"wiki": "Charles_III_of_Spain",
+			"from": "1731",
+			"to": "1735",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Bourbon 1731–1735"
+			}
+		},
+		{
+			"wd": "Q150665",
+			"name": "Emperor Charles VI",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"from": "1735",
+			"to": "1740",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Habsburg 1735–1748"
+			}
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa",
+			"wiki": "Maria_Theresa_of_Austria",
+			"from": "1740",
+			"to": "1748",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Habsburg 1735–1748"
+			}
+		},
+		{
+			"wd": "Q223293",
+			"name": "Philip",
+			"wiki": "Philip,_Duke_of_Parma",
+			"from": "1748",
+			"to": "1765",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Bourbon-Parma 1748–1802"
+			}
+		},
+		{
+			"wd": "Q343990",
+			"name": "Ferdinand",
+			"wiki": "Ferdinand,_Duke_of_Parma",
+			"from": "1765",
+			"to": "1802",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma and Piacenza (1545–1802) / House of Bourbon-Parma 1748–1802"
+			}
+		},
+		{
+			"wd": "Q157491",
+			"name": "Marie Louise",
+			"wiki": "Marie_Louise,_Duchess_of_Parma",
+			"from": "1814",
+			"to": "1847",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma (1814–1859) / House of Habsburg-Lorraine, 1814–1847"
+			}
+		},
+		{
+			"wd": "Q352200",
+			"name": "Charles II",
+			"wiki": "Charles_II,_Duke_of_Parma",
+			"from": "1847",
+			"to": "1849",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma (1814–1859) / House of Bourbon-Parma, 1847–1859"
+			}
+		},
+		{
+			"wd": "Q360469",
+			"name": "Charles III",
+			"wiki": "Charles_III,_Duke_of_Parma",
+			"from": "1849",
+			"to": "1854",
+			"src": {
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma (1814–1859) / House of Bourbon-Parma, 1847–1859"
+			}
+		},
+		{
+			"wd": "Q314577",
+			"name": "Robert I",
+			"wiki": "Robert_I,_Duke_of_Parma",
+			"from": "1854",
 			"to": "1859",
 			"src": {
-				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
-				"rev": 1387190344,
-				"section": "List of kings"
-			}
-		},
-		{
-			"wd": "Q206223",
-			"name": "Francis II",
-			"wiki": "Francis_II_of_the_Two_Sicilies",
-			"from": "1859",
-			"to": "1861",
-			"src": {
-				"page": "List_of_monarchs_of_the_Kingdom_of_the_Two_Sicilies",
-				"rev": 1387190344,
-				"section": "List of kings"
+				"page": "Duke_of_Parma",
+				"rev": 1387188142,
+				"section": "Reigning Dukes of Parma (1814–1859) / House of Bourbon-Parma, 1847–1859"
 			}
 		}
 	]
