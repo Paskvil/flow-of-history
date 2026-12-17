@@ -38,6 +38,18 @@
 			"wiki": "Hermann_Rauschning"
 		},
 		{
+			"wd": "Q213826",
+			"name": "Arthur Greiser",
+			"from": "1934-11-23",
+			"to": "1939-08-23",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Arthur_Greiser"
+		},
+		{
 			"wd": "Q704305",
 			"name": "Albert Forster",
 			"from": "1939-08-23",
