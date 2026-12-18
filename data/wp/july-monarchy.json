@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q7771",
+			"name": "Louis Philippe I",
+			"from": "1830-08-09",
+			"to": "1848-02-24",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Louis_Philippe_I"
+		}
+	]
+}

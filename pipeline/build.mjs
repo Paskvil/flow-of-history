@@ -63,6 +63,12 @@ for (const s of sources) {
 	const parent = of && sources.find((p) => p.id === of);
 	if (of && !parent) report.dropped.push(`${s.id}: period of ${of}, which isn't built - kept as its own polity`);
 	if (!parent) continue;
+	// a period outside its polity's bar (Italian Social Republic before the Republic of Italy) would hang out of it: keep its lane
+	const end = (x) => (x.to ? parseDate(x.to).y : Infinity);
+	if (end(s) <= parseDate(parent.from).y || parseDate(s.from).y >= end(parent)) {
+		report.periodsOutside = [...(report.periodsOutside ?? []), `${s.id}: outside ${of} (${parent.from} .. ${parent.to ?? ""}) - kept as its own polity`];
+		continue;
+	}
 	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? [])];
 	parent.memberOf = [...(parent.memberOf ?? []), ...(s.memberOf ?? [])];
 	parent.periods = [...(parent.periods ?? []), { name: s.name, ...(s.wiki && { wiki: s.wiki }), wd: s.wd, from: s.from, ...(s.to && { to: s.to }) }];
