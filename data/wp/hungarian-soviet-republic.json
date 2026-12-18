@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q704445",
+			"name": "Sándor Garbai",
+			"wiki": "Sándor_Garbai",
+			"from": "1919-03-21",
+			"to": "1919-08-01",
+			"src": {
+				"page": "List_of_heads_of_state_of_Hungary",
+				"rev": 1392225424,
+				"section": "Hungarian Soviet Republic (1919)"
+			}
+		},
+		{
+			"wd": "Q151646",
+			"name": "Béla Kun",
+			"wiki": "Béla_Kun",
+			"from": "1919-03-21",
+			"to": "1919-08-01",
+			"src": {
+				"page": "List_of_heads_of_state_of_Hungary",
+				"rev": 1392225424,
+				"section": "Hungarian Soviet Republic (1919) / Leader of the Party of Communists in Hungary"
+			}
+		}
+	]
+}

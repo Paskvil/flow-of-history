@@ -112,6 +112,8 @@ function link(html) {
 	return null;
 }
 
+const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+
 // --- years ------------------------------------------------------------------------
 const YEAR = /(c\.|ca\.|circa|fl\.)?\s*(AD|CE)?\s*(\d{1,4})(s)?(?:\/\d{1,4})?\s*(BCE|BC|CE|AD)?/g;
 
@@ -134,13 +136,25 @@ export function reign(s) {
 		const circa = !!m[1];
 		if (m[4]) return { lo: bc ? 1 - (y + 9) : y, hi: bc ? 1 - y : y + 9, circa }; // a decade
 		const a = bc ? 1 - y : y;
-		return { lo: a, hi: a, circa };
+		// "21 March 1919", "March 21, 1919", "March 1919": keep the day and month (AD only)
+		const before = t.slice(Math.max(0, m.index - 24), m.index + m[0].indexOf(m[3]));
+		const eu = /(\d{1,2})\s+\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s*$/i.exec(before); // "21 March"
+		const us = /\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(\d{1,2}),?\s*$/i.exec(before); // "March 21,"
+		const day = bc ? null : eu ? [eu[1], eu[2]] : us ? [us[2], us[1]] : null;
+		const mon = (x) => MONTHS.indexOf(x.slice(0, 3).toLowerCase()) + 1;
+		let exact = "";
+		if (day && mon(day[1])) exact = `-${String(mon(day[1])).padStart(2, "0")}-${String(day[0]).padStart(2, "0")}`;
+		else if (!bc) {
+			const mo = /\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s*$/i.exec(before);
+			if (mo && mon(mo[1]) && !/\d\s*$/.test(before)) exact = `-${String(mon(mo[1])).padStart(2, "0")}`;
+		}
+		return { lo: a, hi: a, circa, exact };
 	});
 	const a = ends[0];
 	const b = ends[1] ?? ends[0];
 	const [first, last] = a.lo <= b.hi ? [a, b] : [b, a];
-	const fmt = (y, circa) => `${y}${circa ? "?" : ""}`;
-	return { from: fmt(first.lo, first.circa), to: fmt(last.hi, last.circa) };
+	const fmt = (y, circa, exact = "") => `${y}${exact}${circa ? "?" : ""}`;
+	return { from: fmt(first.lo, first.circa, first.exact), to: fmt(last.hi, last.circa, last.exact) };
 }
 
 // --- tables -----------------------------------------------------------------------

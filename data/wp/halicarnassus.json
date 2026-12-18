@@ -1,0 +1,149 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q3443403",
+			"name": "Lygdamis I of Halicarnassus",
+			"from": "-519?",
+			"to": "-483",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Lygdamis_I_of_Halicarnassus"
+		},
+		{
+			"wd": "Q232128",
+			"name": "Artemisia I of Caria",
+			"from": "-483",
+			"to": "-459",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Artemisia_I_of_Caria"
+		},
+		{
+			"wd": "Q11014160",
+			"name": "Pisindelis",
+			"from": "-459",
+			"to": "-453",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Pisindelis"
+		},
+		{
+			"wd": "Q3509052",
+			"name": "Lygdamis II of Halicarnassus",
+			"from": "-453",
+			"to": "-449",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Lygdamis_II_of_Halicarnassus"
+		},
+		{
+			"wd": "Q1370645",
+			"name": "Hecatomnus",
+			"from": "-394",
+			"to": "-376",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hecatomnus"
+		},
+		{
+			"wd": "Q296857",
+			"name": "Mausolus",
+			"from": "-376",
+			"to": "-352",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mausolus"
+		},
+		{
+			"wd": "Q231851",
+			"name": "Artemisia II of Caria",
+			"from": "-352",
+			"to": "-350",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Artemisia_II_of_Caria"
+		},
+		{
+			"wd": "Q887410",
+			"name": "Idrieus",
+			"from": "-350",
+			"to": "-343",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Idrieus"
+		},
+		{
+			"wd": "Q235788",
+			"name": "Ada of Caria",
+			"from": "-343",
+			"to": "-339",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ada_of_Caria"
+		},
+		{
+			"wd": "Q930824",
+			"name": "Pixodarus",
+			"from": "-339",
+			"to": "-333",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Pixodarus"
+		},
+		{
+			"wd": "Q961005",
+			"name": "Orontobates",
+			"from": "-334",
+			"to": "-333",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Orontobates"
+		},
+		{
+			"wd": "Q235788",
+			"name": "Ada of Caria",
+			"from": "-333",
+			"to": "-325",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ada_of_Caria"
+		}
+	]
+}
