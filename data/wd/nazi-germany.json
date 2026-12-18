@@ -60,39 +60,12 @@
 	],
 	"offices": [
 		{
-			"wd": "Q1312424",
-			"name": "President of the Reichstag",
-			"via": "P1001"
-		},
-		{
 			"wd": "Q157740",
 			"name": "president of Germany",
 			"via": "P1001"
 		}
 	],
 	"rulers": [
-		{
-			"wd": "Q95696",
-			"name": "Albert von Levetzow",
-			"wiki": "Albert_von_Levetzow",
-			"importance": 7,
-			"born": "1827-09-12",
-			"died": "1903-08-12",
-			"office": "Q1312424",
-			"from": "1881",
-			"to": "1884"
-		},
-		{
-			"wd": "Q95696",
-			"name": "Albert von Levetzow",
-			"wiki": "Albert_von_Levetzow",
-			"importance": 7,
-			"born": "1827-09-12",
-			"died": "1903-08-12",
-			"office": "Q1312424",
-			"from": "1888",
-			"to": "1895"
-		},
 		{
 			"wd": "Q2646",
 			"name": "Friedrich Ebert",

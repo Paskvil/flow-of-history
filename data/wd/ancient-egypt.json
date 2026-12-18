@@ -2071,7 +2071,7 @@
 			"wd": "Q380503",
 			"name": "Khendjer",
 			"wiki": "Khendjer",
-			"importance": 32,
+			"importance": 33,
 			"born": "-1800~c",
 			"died": "-1800~c",
 			"office": "Q37110"
@@ -3387,7 +3387,7 @@
 			"wd": "Q879190",
 			"name": "Rudamun",
 			"wiki": "Rudamun",
-			"importance": 26,
+			"importance": 27,
 			"born": "-800~c",
 			"died": "-753",
 			"office": "Q37110"
@@ -3971,20 +3971,20 @@
 			"office": "Q37110"
 		},
 		{
-			"wd": "Q880139",
-			"name": "Sheshi",
-			"importance": 4,
-			"born": "-1700~c",
-			"died": "-1700~c",
-			"office": "Q37110"
-		},
-		{
 			"wd": "Q14318465",
 			"name": "Sheshi",
 			"wiki": "Sheshi",
 			"importance": 25,
 			"born": "-1700~c",
 			"died": "-1600~c",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q880139",
+			"name": "Sheshi",
+			"importance": 4,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{

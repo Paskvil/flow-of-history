@@ -1,0 +1,6 @@
+{
+	"kingdom-of-italy": {
+		"add": [{ "wd": "Q271148", "name": "Monarch of Italy" }],
+		"why": "Monarch of Italy (Q271148) has applies to jurisdiction (P1001) = the medieval Kingdom of Italy (Q5343710, 781-962) instead of Q172579, and Q172579 has no office held by head of state (P1906)"
+	}
+}

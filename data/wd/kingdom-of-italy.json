@@ -89,213 +89,573 @@
 			"via": "P1001"
 		},
 		{
-			"wd": "Q14554538",
-			"name": "President of the Chamber of Deputies of the Kingdom of Italy",
-			"via": "P1001"
+			"wd": "Q271148",
+			"name": "Monarch of Italy",
+			"via": "curated"
 		}
 	],
 	"rulers": [
 		{
-			"wd": "Q332626",
-			"name": "Francesco Crispi",
-			"wiki": "Francesco_Crispi",
-			"importance": 47,
-			"born": "1818-10-04",
-			"died": "1901-08-12",
-			"office": "Q14554538",
-			"from": "1876-11-26",
-			"to": "1877-12-26"
+			"wd": "Q103333",
+			"name": "Odoacer",
+			"wiki": "Odoacer",
+			"importance": 76,
+			"born": "433",
+			"died": "493-03-16",
+			"office": "Q271148",
+			"from": "476-09-05",
+			"to": "493-03-16"
 		},
 		{
-			"wd": "Q3560902",
-			"name": "Nicolò Gallo",
-			"wiki": "Nicolò_Gallo",
-			"importance": 6,
-			"born": "1849-08-10",
-			"died": "1907-03-07",
-			"office": "Q14554538",
-			"from": "1900-06-16",
-			"to": "1900-06-24"
+			"wd": "Q105105",
+			"name": "Theodoric the Great",
+			"wiki": "Theodoric_the_Great",
+			"importance": 86,
+			"born": "454-05-12",
+			"died": "526-08-30",
+			"office": "Q271148",
+			"from": "493-03-16",
+			"to": "526-09-01"
 		},
 		{
-			"wd": "Q1245",
-			"name": "Enrico de Nicola",
-			"wiki": "Enrico_De_Nicola",
-			"importance": 61,
-			"born": "1877-11-09",
-			"died": "1959-10-01",
-			"office": "Q14554538",
-			"from": "1920-06-26",
-			"to": "1924-01-25"
+			"wd": "Q110895",
+			"name": "Athalaric",
+			"wiki": "Athalaric",
+			"importance": 45,
+			"born": "516",
+			"died": "534-10-02",
+			"office": "Q271148",
+			"from": "526-09-01",
+			"to": "534-10-04"
 		},
 		{
-			"wd": "Q3605743",
-			"name": "Adriano Mari",
-			"wiki": "Adriano_Mari",
-			"importance": 5,
-			"born": "1813-12-16",
-			"died": "1887-07-24",
-			"office": "Q14554538"
+			"wd": "Q371670",
+			"name": "Amalasuntha",
+			"wiki": "Amalasuintha",
+			"importance": 53,
+			"born": "498",
+			"died": "535",
+			"office": "Q271148",
+			"from": "534",
+			"to": "535"
 		},
 		{
-			"wd": "Q2719599",
-			"name": "Alfredo Rocco",
-			"wiki": "Alfredo_Rocco",
-			"importance": 13,
-			"born": "1875-09-09",
-			"died": "1935-08-28",
-			"office": "Q14554538"
+			"wd": "Q312601",
+			"name": "Theodahad",
+			"wiki": "Theodahad",
+			"importance": 39,
+			"born": "480",
+			"died": "536-12",
+			"office": "Q271148",
+			"from": "534-10-04",
+			"to": "536"
 		},
 		{
-			"wd": "Q654664",
-			"name": "Antonio Casertano",
-			"wiki": "Antonio_Casertano",
-			"importance": 6,
-			"born": "1863-12-20",
-			"died": "1938-12-13",
-			"office": "Q14554538"
+			"wd": "Q312607",
+			"name": "Vitiges",
+			"wiki": "Vitiges",
+			"importance": 39,
+			"born": "475~d",
+			"died": "542",
+			"office": "Q271148",
+			"from": "536",
+			"to": "540-05"
 		},
 		{
-			"wd": "Q284294",
-			"name": "Benedetto Cairoli",
-			"wiki": "Benedetto_Cairoli",
+			"wd": "Q312602",
+			"name": "Ildibad",
+			"wiki": "Ildibad",
 			"importance": 31,
-			"born": "1825-01-28",
-			"died": "1889-08-08",
-			"office": "Q14554538"
+			"born": "450~c",
+			"died": "541-05",
+			"office": "Q271148",
+			"from": "540",
+			"to": "541-05"
 		},
 		{
-			"wd": "Q615685",
-			"name": "Costanzo Ciano",
-			"wiki": "Costanzo_Ciano",
-			"importance": 12,
-			"born": "1876-08-30",
-			"died": "1939-06-26",
-			"office": "Q14554538"
+			"wd": "Q334806",
+			"name": "Eraric",
+			"wiki": "Eraric",
+			"importance": 31,
+			"born": "450~c",
+			"died": "541",
+			"office": "Q271148",
+			"from": "541-06",
+			"to": "541-11"
 		},
 		{
-			"wd": "Q3713023",
-			"name": "Domenico Farini",
-			"wiki": "Domenico_Farini",
-			"importance": 7,
-			"born": "1834-07-02",
-			"died": "1900-01-18",
-			"office": "Q14554538"
+			"wd": "Q310031",
+			"name": "Teia",
+			"wiki": "Teia",
+			"importance": 34,
+			"born": "550~c",
+			"died": "552-11-01",
+			"office": "Q271148",
+			"from": "552-07",
+			"to": "552-11-01"
 		},
 		{
-			"wd": "Q3766620",
-			"name": "Giovanni Battista Cassinis",
-			"wiki": "Giovanni_Battista_Cassinis",
-			"importance": 6,
-			"born": "1806-02-25",
-			"died": "1866-12-18",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q329190",
-			"name": "Giovanni Giuriati",
-			"wiki": "Giovanni_Giuriati",
-			"importance": 10,
-			"born": "1876-08-04",
-			"died": "1970-05-06",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q674128",
-			"name": "Giovanni Lanza",
-			"wiki": "Giovanni_Lanza",
-			"importance": 32,
-			"born": "1810-02-15",
-			"died": "1882-03-09",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q3770120",
-			"name": "Giuseppe Biancheri",
-			"wiki": "Giuseppe_Biancheri",
-			"importance": 7,
-			"born": "1821-12-02",
-			"died": "1908-10-28",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q3770337",
-			"name": "Giuseppe Colombo",
-			"wiki": "Giuseppe_Colombo_(engineer)",
-			"importance": 9,
-			"born": "1836-12-18",
-			"died": "1921-01-16",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q3770902",
-			"name": "Giuseppe Marcora",
-			"importance": 4,
-			"born": "1841-10-14",
-			"died": "1927-11-04",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q552220",
-			"name": "Giuseppe Zanardelli",
-			"wiki": "Giuseppe_Zanardelli",
-			"importance": 38,
-			"born": "1826-10-26",
-			"died": "1903-12-26",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q3839487",
-			"name": "Luigi Chinaglia",
-			"importance": 3,
-			"born": "1841-01-28",
-			"died": "1906-07-21",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q2246942",
-			"name": "Michele Coppino",
-			"wiki": "Michele_Coppino",
-			"importance": 8,
-			"born": "1822-04-01",
-			"died": "1901-04-25",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q1054296",
-			"name": "Sebastiano Tecchio",
-			"wiki": "Sebastiano_Tecchio",
-			"importance": 7,
-			"born": "1807-01-03",
-			"died": "1886-01-24",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q563023",
-			"name": "Tommaso Villa",
-			"wiki": "Tommaso_Villa",
-			"importance": 9,
-			"born": "1832-01-29",
-			"died": "1915-07-24",
-			"office": "Q14554538"
-		},
-		{
-			"wd": "Q449387",
-			"name": "Urbano Rattazzi",
-			"wiki": "Urbano_Rattazzi",
+			"wd": "Q152877",
+			"name": "Alboin",
+			"wiki": "Alboin",
 			"importance": 40,
-			"born": "1808-06-30",
-			"died": "1873-06-05",
-			"office": "Q14554538"
+			"born": "526",
+			"died": "572-06-28",
+			"office": "Q271148",
+			"from": "568",
+			"to": "572-06-30"
 		},
 		{
-			"wd": "Q297793",
-			"name": "Vittorio Emanuele Orlando",
-			"wiki": "Vittorio_Emanuele_Orlando",
+			"wd": "Q274606",
+			"name": "Berengar I of Italy",
+			"wiki": "Berengar_I_of_Italy",
+			"importance": 48,
+			"born": "840~d",
+			"died": "924-04-12",
+			"office": "Q271148",
+			"from": "888-01",
+			"to": "924-04-12"
+		},
+		{
+			"wd": "Q154936",
+			"name": "Arnulf of Carinthia",
+			"wiki": "Arnulf_of_Carinthia",
+			"importance": 61,
+			"born": "850",
+			"died": "899-12-12",
+			"office": "Q271148",
+			"from": "897",
+			"to": "899"
+		},
+		{
+			"wd": "Q76802",
+			"name": "Adelaide of Italy",
+			"wiki": "Adelaide_of_Italy",
+			"importance": 44,
+			"born": "931",
+			"died": "999-12-21",
+			"office": "Q271148",
+			"from": "947"
+		},
+		{
+			"wd": "Q347480",
+			"name": "Adalbert of Italy",
+			"wiki": "Adalbert_of_Italy",
+			"importance": 25,
+			"born": "936",
+			"died": "972-05-05",
+			"office": "Q271148",
+			"from": "950",
+			"to": "961"
+		},
+		{
+			"wd": "Q43915",
+			"name": "Otto I the Great",
+			"wiki": "Otto_the_Great",
+			"importance": 91,
+			"born": "912-11-28",
+			"died": "973-05-12",
+			"office": "Q271148",
+			"from": "951"
+		},
+		{
+			"wd": "Q151090",
+			"name": "Otto III",
+			"wiki": "Otto_III,_Holy_Roman_Emperor",
+			"importance": 65,
+			"born": "980",
+			"died": "1002-01-23",
+			"office": "Q271148",
+			"from": "996-05-26",
+			"to": "1002-01-29"
+		},
+		{
+			"wd": "Q640130",
+			"name": "Arduin of Ivrea",
+			"wiki": "Arduin_of_Ivrea",
+			"importance": 23,
+			"born": "955",
+			"died": "1015-12-20",
+			"office": "Q271148",
+			"from": "1002-02-21",
+			"to": "1014"
+		},
+		{
+			"wd": "Q103556",
+			"name": "Henry II, Holy Roman Emperor",
+			"wiki": "Henry_II,_Holy_Roman_Emperor",
+			"importance": 66,
+			"born": "973-05-11",
+			"died": "1024-07-19",
+			"office": "Q271148",
+			"from": "1004-05-21",
+			"to": "1024-07-19"
+		},
+		{
+			"wd": "Q151707",
+			"name": "Henry V",
+			"wiki": "Henry_V,_Holy_Roman_Emperor",
+			"importance": 55,
+			"born": "1086-08-17",
+			"died": "1125-05-30",
+			"office": "Q271148",
+			"from": "1098",
+			"to": "1125"
+		},
+		{
+			"wd": "Q150953",
+			"name": "Henry VI",
+			"wiki": "Henry_VI,_Holy_Roman_Emperor",
 			"importance": 58,
-			"born": "1860-05-19",
-			"died": "1952-12-01",
-			"office": "Q14554538"
+			"born": "1165-11-08",
+			"died": "1197-10-05",
+			"office": "Q271148",
+			"from": "1186-01-28",
+			"to": "1197-10-05"
+		},
+		{
+			"wd": "Q150966",
+			"name": "Frederick III, Holy Roman Emperor",
+			"wiki": "Frederick_III,_Holy_Roman_Emperor",
+			"importance": 66,
+			"born": "1415-09-30",
+			"died": "1493-08-27",
+			"office": "Q271148",
+			"from": "1452-03-25",
+			"to": "1493-08-28"
+		},
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"wiki": "Napoleon",
+			"importance": 289,
+			"born": "1769-08-15",
+			"died": "1821-05-05",
+			"office": "Q271148",
+			"from": "1805-03-17",
+			"to": "1814-04-11"
+		},
+		{
+			"wd": "Q168691",
+			"name": "Victor Emmanuel II of Italy",
+			"wiki": "Victor_Emmanuel_II",
+			"importance": 81,
+			"born": "1820-03-14",
+			"died": "1878-01-09",
+			"office": "Q271148",
+			"from": "1861-03-17",
+			"to": "1878-01-09"
+		},
+		{
+			"wd": "Q153688",
+			"name": "Umberto I of Italy",
+			"wiki": "Umberto_I_of_Italy",
+			"importance": 76,
+			"born": "1844-03-14",
+			"died": "1900-07-29",
+			"office": "Q271148",
+			"from": "1878-01-09",
+			"to": "1900-07-29"
+		},
+		{
+			"wd": "Q150642",
+			"name": "Victor Emmanuel III of Italy",
+			"wiki": "Victor_Emmanuel_III",
+			"importance": 77,
+			"born": "1869-11-11",
+			"died": "1947-12-28",
+			"office": "Q271148",
+			"from": "1900-07-29",
+			"to": "1946-05-09"
+		},
+		{
+			"wd": "Q187149",
+			"name": "Umberto II of Italy",
+			"wiki": "Umberto_II_of_Italy",
+			"importance": 72,
+			"born": "1904-09-15",
+			"died": "1983-03-18",
+			"office": "Q271148",
+			"from": "1946-05-09",
+			"to": "1946-06-18"
+		},
+		{
+			"wd": "Q333319",
+			"name": "Bernard of Italy",
+			"wiki": "Bernard_of_Italy",
+			"importance": 36,
+			"born": "797",
+			"died": "818-04-21",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q896536",
+			"name": "Braccio da Montone",
+			"wiki": "Braccio_da_Montone",
+			"importance": 15,
+			"born": "1368-07-09",
+			"died": "1424-06-14",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q704799",
+			"name": "Cangrande II della Scala",
+			"wiki": "Cangrande_II_della_Scala",
+			"importance": 12,
+			"born": "1332-06-16",
+			"died": "1359-12-22",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q2552618",
+			"name": "Carlo I Malatesta",
+			"wiki": "Carlo_I_Malatesta",
+			"importance": 11,
+			"born": "1368-06-13",
+			"died": "1429-09-22",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q80992",
+			"name": "Caterina Sforza",
+			"wiki": "Caterina_Sforza",
+			"importance": 41,
+			"born": "1463",
+			"died": "1509-06-07",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q321118",
+			"name": "Cesare II Gonzaga, Duke of Guastalla",
+			"wiki": "Cesare_II_Gonzaga",
+			"importance": 14,
+			"born": "1592-09",
+			"died": "1632-02-26",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q355755",
+			"name": "Charles Emmanuel II of Savoy",
+			"wiki": "Charles_Emmanuel_II",
+			"importance": 38,
+			"born": "1634-06-20",
+			"died": "1675-06-12",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q352200",
+			"name": "Charles II, Duke of Parma",
+			"wiki": "Charles_II_of_Parma",
+			"importance": 32,
+			"born": "1799-12-22",
+			"died": "1883-04-16",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q518907",
+			"name": "Costanzo I Sforza",
+			"wiki": "Costanzo_I_Sforza",
+			"importance": 9,
+			"born": "1447",
+			"died": "1483-07-28",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q328233",
+			"name": "Ferdinand Karl, Archduke of Austria-Este",
+			"wiki": "Ferdinand_Karl,_Archduke_of_Austria-Este",
+			"importance": 30,
+			"born": "1754-06-01",
+			"died": "1806-12-24",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q502919",
+			"name": "Francis IV of Modena",
+			"wiki": "Francis_IV_of_Modena",
+			"importance": 29,
+			"born": "1779-10-06",
+			"died": "1846-01-21",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q434061",
+			"name": "Francis V, Duke of Modena",
+			"wiki": "Francis_V_of_Modena",
+			"importance": 30,
+			"born": "1819-06-01",
+			"died": "1875-11-20",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1191538",
+			"name": "Galeazzo Malatesta",
+			"wiki": "Galeazzo_Malatesta",
+			"importance": 7,
+			"born": "1385",
+			"died": "1461",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q971546",
+			"name": "Galeotto Manfredi",
+			"wiki": "Galeotto_Manfredi",
+			"importance": 10,
+			"born": "1440",
+			"died": "1488-06-09",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q194996",
+			"name": "Giovanni II Bentivoglio",
+			"wiki": "Giovanni_II_Bentivoglio",
+			"importance": 17,
+			"born": "1443-02-21",
+			"died": "1508-02-25",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1379775",
+			"name": "Giovanni Sforza",
+			"wiki": "Giovanni_Sforza",
+			"importance": 22,
+			"born": "1466-07-14",
+			"died": "1510-08-06",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q60127",
+			"name": "Girolamo Riario",
+			"wiki": "Girolamo_Riario",
+			"importance": 23,
+			"born": "1443-02-27",
+			"died": "1488-04-14",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1528024",
+			"name": "Giulio Cesare Varano",
+			"wiki": "Giulio_Cesare_da_Varano",
+			"importance": 5,
+			"born": "1430",
+			"died": "1502",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1395927",
+			"name": "Guido II da Polenta",
+			"wiki": "Guido_II_da_Polenta",
+			"importance": 10,
+			"born": "1275",
+			"died": "1323",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q444290",
+			"name": "Louis of Parma, king of Etruria",
+			"wiki": "Louis_I_of_Etruria",
+			"importance": 31,
+			"born": "1773-07-05",
+			"died": "1803-05-27",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1738448",
+			"name": "Malatesta da Verucchio",
+			"wiki": "Malatesta_da_Verucchio",
+			"importance": 14,
+			"born": "1212",
+			"died": "1312",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1169529",
+			"name": "Malatesta Novello",
+			"wiki": "Malatesta_Novello",
+			"importance": 11,
+			"born": "1418-08-14",
+			"died": "1465-11-20",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q773450",
+			"name": "Mastino II della Scala",
+			"wiki": "Mastino_II_della_Scala",
+			"importance": 18,
+			"born": "1308",
+			"died": "1351-06-11",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q299645",
+			"name": "Pepin of Italy",
+			"wiki": "Pepin_of_Italy",
+			"importance": 43,
+			"born": "777",
+			"died": "810-07-12",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q3374010",
+			"name": "Pier Luigi de Borgia",
+			"wiki": "Pier_Luigi_de_Borgia,_1st_Duke_of_Gandía",
+			"importance": 15,
+			"born": "1462",
+			"died": "1488-09-12",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q1764987",
+			"name": "Ratold of Italy",
+			"wiki": "Ratold_of_Italy",
+			"importance": 13,
+			"born": "801~c",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q3436829",
+			"name": "Roberto Alidosi",
+			"wiki": "Roberto_Alidosi",
+			"importance": 6,
+			"born": "1350~c",
+			"died": "1362-12-07",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q442257",
+			"name": "Rudolph II of Burgundy",
+			"wiki": "Rudolph_II_of_Burgundy",
+			"importance": 32,
+			"born": "880~d",
+			"died": "937",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q506640",
+			"name": "Sigismondo Pandolfo Malatesta",
+			"wiki": "Sigismondo_Pandolfo_Malatesta",
+			"importance": 26,
+			"born": "1417-06-28",
+			"died": "1468-10-16",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q3980051",
+			"name": "Taddeo Manfredi",
+			"wiki": "Taddeo_Manfredi",
+			"importance": 5,
+			"born": "1431",
+			"died": "1486",
+			"office": "Q271148"
+		},
+		{
+			"wd": "Q299378",
+			"name": "Vespasiano I Gonzaga",
+			"wiki": "Vespasiano_I_Gonzaga",
+			"importance": 19,
+			"born": "1531-12-16",
+			"died": "1591-02-26",
+			"office": "Q271148"
 		}
 	]
 }

@@ -9,12 +9,5 @@
 		4.3525,
 		50.846680555
 	],
-	"pointFrom": "capital",
-	"offices": [
-		{
-			"wd": "Q17054802",
-			"name": "Sovereign Congress",
-			"via": "P1001"
-		}
-	]
+	"pointFrom": "capital"
 }

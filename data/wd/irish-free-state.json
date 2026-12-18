@@ -37,11 +37,6 @@
 			"wd": "Q111722535",
 			"name": "monarch of the United Kingdom of Great Britain and Ireland",
 			"via": "P1001"
-		},
-		{
-			"wd": "Q4376681",
-			"name": "President of the Executive Council of the Irish Free State",
-			"via": "P1001"
 		}
 	],
 	"rulers": [
@@ -110,28 +105,6 @@
 			"office": "Q111722535",
 			"from": "1910-05-06",
 			"to": "1927-04-12"
-		},
-		{
-			"wd": "Q465770",
-			"name": "W. T. Cosgrave",
-			"wiki": "W._T._Cosgrave",
-			"importance": 31,
-			"born": "1880-06-06",
-			"died": "1965-11-16",
-			"office": "Q4376681",
-			"from": "1922-12-06",
-			"to": "1932-03-09"
-		},
-		{
-			"wd": "Q173347",
-			"name": "Éamon de Valera",
-			"wiki": "Éamon_de_Valera",
-			"importance": 76,
-			"born": "1882-10-14",
-			"died": "1975-08-29",
-			"office": "Q4376681",
-			"from": "1932-03-09",
-			"to": "1937-12-29"
 		}
 	]
 }

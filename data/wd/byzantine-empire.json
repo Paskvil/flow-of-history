@@ -375,7 +375,7 @@
 			"wiki": "Justin_II",
 			"importance": 59,
 			"born": "520",
-			"died": "578-10-07",
+			"died": "578-10-06",
 			"office": "Q18577504",
 			"from": "565-11-17",
 			"to": "574"
@@ -791,7 +791,7 @@
 			"wiki": "Romanos_I_Lekapenos",
 			"importance": 52,
 			"born": "870",
-			"died": "948-03-15",
+			"died": "948-06-15",
 			"office": "Q18577504",
 			"from": "920",
 			"to": "944"
@@ -977,7 +977,7 @@
 			"name": "Michael VII Doukas",
 			"wiki": "Michael_VII_Doukas",
 			"importance": 49,
-			"born": "1059",
+			"born": "1050",
 			"died": "1078",
 			"office": "Q18577504",
 			"from": "1067-05-28",
@@ -1581,6 +1581,15 @@
 			"office": "Q18577504"
 		},
 		{
+			"wd": "Q366707",
+			"name": "Tiberius",
+			"wiki": "Tiberius_(son_of_Maurice)",
+			"importance": 11,
+			"born": "600~c",
+			"died": "602-11-27",
+			"office": "Q18577504"
+		},
+		{
 			"wd": "Q7800372",
 			"name": "Tiberius",
 			"wiki": "Tiberius_(son_of_Justinian_II)",
@@ -1595,15 +1604,6 @@
 			"wiki": "Tiberius_(son_of_Constans_II)",
 			"importance": 16,
 			"born": "650~d",
-			"office": "Q18577504"
-		},
-		{
-			"wd": "Q366707",
-			"name": "Tiberius",
-			"wiki": "Tiberius_(son_of_Maurice)",
-			"importance": 11,
-			"born": "600~c",
-			"died": "602-11-27",
 			"office": "Q18577504"
 		}
 	]

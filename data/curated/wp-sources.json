@@ -82,7 +82,7 @@
 	"ilkhanate": { "page": "List_of_Mongol_rulers", "sections": ["Ilkhanate"], "status": "ok" },
 	"islamic-state": { "status": "none", "note": "militant organisation, not a polity" },
 	"italian-empire": { "status": "none", "note": "no list page found" },
-	"italian-social-republic": { "status": "manual", "period": "italy", "note": "Benito Mussolini (23 September 1943 – 25 April 1945)" },
+	"italian-social-republic": { "status": "manual", "note": "Benito Mussolini (23 September 1943 – 25 April 1945)" },
 	"july-monarchy": { "period": "france", "status": "manual", "note": "Louis Philippe I (9 August 1830 – 24 February 1848)" },
 	"kalmar-union": { "page": "List_of_Greenlandic_rulers", "status": "suggested", "note": "search hit - check it" },
 	"khanate-of-kazan": { "status": "todo", "note": "no list page found" },

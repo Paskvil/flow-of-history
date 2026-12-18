@@ -536,7 +536,7 @@
 			"name": "John Hyrcanus",
 			"wiki": "John_Hyrcanus",
 			"importance": 35,
-			"born": "-200~c",
+			"born": "-163",
 			"died": "-103",
 			"office": "Q51677",
 			"from": "-133",
@@ -4326,7 +4326,7 @@
 			"name": "Q16457187",
 			"importance": 1,
 			"born": "1745",
-			"died": "1787-11-15",
+			"died": "1788-01-22",
 			"office": "Q11247470",
 			"from": "1775",
 			"to": "1787-11-15"
@@ -4416,7 +4416,7 @@
 			"wd": "Q15810682",
 			"name": "Friedrich Wilhelm Felix von Schwerin",
 			"importance": 1,
-			"born": "1740-05-06",
+			"born": "1740-05-01",
 			"died": "1809-05-12",
 			"office": "Q11247470",
 			"from": "1796-01-29"
@@ -4986,7 +4986,7 @@
 			"wiki": "Harris_Flanagin",
 			"importance": 12,
 			"born": "1817-11-03",
-			"died": "1874-10-23",
+			"died": "1874-09-23",
 			"office": "Q11247470",
 			"from": "1862-03-08",
 			"to": "1862-11-08"
@@ -8961,16 +8961,6 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1979-02",
-			"to": "1998"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1979-02",
 			"to": "1980-02"
 		},
 		{
@@ -9012,6 +9002,16 @@
 			"office": "Q11247470",
 			"from": "1979-02",
 			"to": "1984-03"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1979-02",
+			"to": "1998"
 		},
 		{
 			"wd": "Q21587458",
@@ -11947,7 +11947,7 @@
 			"wd": "Q51676",
 			"name": "Aaron",
 			"wiki": "Aaron",
-			"importance": 94,
+			"importance": 95,
 			"born": "-1395",
 			"died": "-1273",
 			"office": "Q51677"
@@ -12604,7 +12604,7 @@
 			"name": "Ariel Sharon",
 			"wiki": "Ariel_Sharon",
 			"importance": 119,
-			"born": "1928-02-27",
+			"born": "1928-02-26",
 			"died": "2014-01-11",
 			"office": "Q11247470"
 		},
@@ -17212,7 +17212,7 @@
 		{
 			"wd": "Q929553",
 			"name": "Viridomarus",
-			"wiki": "Viridomarus",
+			"wiki": "Viridomarus_(Gaesatae)",
 			"importance": 12,
 			"born": "-300~c",
 			"died": "-221",

@@ -12,6 +12,8 @@ const HEAD_OF_STATE =
 	/^(the )?(king|queen|emperor|empress|sultan|caliph|shah|khan|khagan|tsar|czar|doge|duke|grand duke|grand prince|prince|pharaoh|monarch|president|head of state|emir|basileus|despot|voivode|captains? regent|tetrarch|count|margrave|landgrave|archduke|stadtholder|ruler|lord|sovereign|grand master|co-prince|exarch|prince-bishop|bey|dey|hetman)s?\b|\b(monarch|emperor|king|sultan|caliph|doge|shah|khan) of\b|byzantine emperor|roman emperor/i;
 
 const CONSORT = /consort|jure uxoris|^(queen|empress)\b/i;
+// "President of the Chamber of Deputies", "President of the Reichstag", "... of the Council of Ministers": parliament and government
+const NOT_HEAD = /\b(chamber|senate|parliament|assembly|congress|deputies|diet|court|council|legislat|cortes|sejm|duma|reichstag|landtag)\b/i;
 const OUT = new URL("../data/wd/", import.meta.url);
 const regions = JSON.parse(await readFile(new URL("../data/regions.json", import.meta.url), "utf8")).regions;
 const boxes = leafRegions(regions);
@@ -116,7 +118,22 @@ const add = (office, id, via) => {
 const hasOwn = new Set(viaHos.map((r) => r.item));
 for (const r of viaHos) add(r.office, r.item, "P1906");
 for (const r of viaJur)
-	if (!hasOwn.has(r.item) && HEAD_OF_STATE.test(officeLabels.get(r.office) ?? "") && !CONSORT.test(officeLabels.get(r.office) ?? "")) add(r.office, r.item, "P1001");
+	if (!hasOwn.has(r.item) && HEAD_OF_STATE.test(officeLabels.get(r.office) ?? "") && !CONSORT.test(officeLabels.get(r.office) ?? "") && !NOT_HEAD.test(officeLabels.get(r.office) ?? ""))
+		add(r.office, r.item, "P1001");
+// offices added by hand where Wikidata's own link is broken (data/curated/offices.json, each with the reason - fixes to submit later)
+const curated = JSON.parse(await readFile(new URL("../data/curated/offices.json", import.meta.url), "utf8").catch(() => "{}"));
+const bySlug = new Map(scope.map((id) => [slugify(polities.get(id).wiki ?? ""), id]));
+for (const [slug, { add: extra = [] }] of Object.entries(curated)) {
+	const id = bySlug.get(slug);
+	if (!id) {
+		log(`  offices.json: ${slug} isn't fetched`);
+		continue;
+	}
+	for (const office of extra) {
+		officeLabels.set(office.wd, office.name);
+		add(office.wd, id, "curated");
+	}
+}
 log(`  ${offices.size} offices`);
 
 // 7. office holders with dated terms
