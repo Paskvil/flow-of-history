@@ -194,14 +194,15 @@ export function noteRulers(note = "") {
 	// entries separated by ";" may keep commas in their names ("Maurice, Prince of Orange (1585–1625); ...")
 	if (note.includes(";")) {
 		for (const part of note.split(/\s*;\s*/)) {
-			const m = /^(.*?)\s*\(([^()]*\d[^()]*)\)\s*$/.exec(part) ?? /^(.*?):\s*([^:]*\d[^:]*)$/.exec(part);
+			const m = /^(.*?)\s*\(([^()]*\d[^()]*)\)\s*$/.exec(part) ?? /^(.*?):\s*([^:]*\d[^:]*)$/.exec(part); // the last bracket with a digit is the date
 			const r = m && handRange(m[2]);
 			if (r) out.push({ name: m[1].split(/\s+--?\s+/).at(-1).trim(), ...r });
 		}
 		return out;
 	}
 	const name = (s) => s.split(/\s+--?\s+/).at(-1).replace(/^[,;\s]+/, "").trim();
-	for (const m of note.matchAll(/([^,()]+?)\s*\(([^()]*\d[^()]*)\)/g)) {
+	// a name may hold brackets without digits, "Ekinchi (Khwarazm Shah) (1097)" - like a Wikipedia title
+	for (const m of note.matchAll(/((?:[^,()]|\([^()\d]*\))+?)\s*\(([^()]*\d[^()]*)\)/g)) {
 		const r = handRange(m[2]);
 		if (r) out.push({ name: name(m[1]), ...r });
 	}
