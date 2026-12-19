@@ -1,0 +1,215 @@
+{
+	"rulers": [
+		{
+			"wd": "Q468608",
+			"name": "Gelon I",
+			"wiki": "Gelon_I",
+			"from": "-484",
+			"to": "-477",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Deinomenids (485–465)"
+			},
+			"label": "Gelo"
+		},
+		{
+			"wd": "Q335634",
+			"name": "Hiero I",
+			"wiki": "Hiero_I_of_Syracuse",
+			"from": "-477",
+			"to": "-465",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Deinomenids (485–465)"
+			},
+			"label": "Hiero I of Syracuse"
+		},
+		{
+			"wd": "Q605674",
+			"name": "Thrasybulus",
+			"wiki": "Thrasybulus_of_Syracuse",
+			"from": "-465",
+			"to": "-464",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Deinomenids (485–465)"
+			},
+			"label": "Thrasybulus of Syracuse"
+		},
+		{
+			"wd": "Q332750",
+			"name": "Dionysius the Elder",
+			"wiki": "Dionysius_I_of_Syracuse",
+			"from": "-404",
+			"to": "-366",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			},
+			"label": "Dionysius I of Syracuse"
+		},
+		{
+			"wd": "Q380453",
+			"name": "Dionysius the Younger",
+			"wiki": "Dionysius_II_of_Syracuse",
+			"from": "-366",
+			"to": "-355",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			},
+			"label": "Dionysius II of Syracuse"
+		},
+		{
+			"wd": "Q457885",
+			"name": "Dion",
+			"wiki": "Dion_of_Syracuse",
+			"from": "-356",
+			"to": "-354",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			},
+			"label": "Dion of Syracuse"
+		},
+		{
+			"wd": "Q1377100",
+			"name": "Calippus",
+			"wiki": "Calippus_of_Syracuse",
+			"from": "-354",
+			"to": "-352",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			},
+			"label": "Calippus of Syracuse"
+		},
+		{
+			"name": "Hipparinus",
+			"from": "-352",
+			"to": "-349?",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			}
+		},
+		{
+			"name": "Nysaeus",
+			"from": "-349?",
+			"to": "-345",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			}
+		},
+		{
+			"wd": "Q380453",
+			"name": "Dionysius the Younger",
+			"wiki": "Dionysius_II_of_Syracuse",
+			"from": "-345",
+			"to": "-343",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Dionysii (405–344)"
+			},
+			"label": "Dionysius II of Syracuse"
+		},
+		{
+			"wd": "Q451587",
+			"name": "Timoleon",
+			"wiki": "Timoleon",
+			"from": "-344",
+			"to": "-336",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Timoleon (345–337)"
+			}
+		},
+		{
+			"wd": "Q312326",
+			"name": "Agathocles",
+			"wiki": "Agathocles_of_Syracuse",
+			"from": "-316",
+			"to": "-288",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Agathocles (317–289)"
+			},
+			"label": "Agathocles of Syracuse"
+		},
+		{
+			"wd": "Q1618049",
+			"name": "Hicetas",
+			"wiki": "Hicetas_(tyrant_of_Syracuse)",
+			"from": "-288",
+			"to": "-279",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Interregnum (289–276)"
+			},
+			"label": "Hicetas of Syracuse"
+		},
+		{
+			"name": "Thinion & Sosistratus",
+			"from": "-278",
+			"to": "-276",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Interregnum (289–276)"
+			}
+		},
+		{
+			"wd": "Q172353",
+			"name": "Pyrrhus of Epirus",
+			"wiki": "Pyrrhus_of_Epirus",
+			"from": "-277",
+			"to": "-275",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Interregnum (289–276)"
+			},
+			"label": "Pyrrhus"
+		},
+		{
+			"wd": "Q313675",
+			"name": "Hiero II",
+			"wiki": "Hiero_II_of_Syracuse",
+			"from": "-274",
+			"to": "-214",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Hieronids (275–214)"
+			},
+			"label": "Hiero II of Syracuse"
+		},
+		{
+			"wd": "Q2485987",
+			"name": "Hieronymus",
+			"wiki": "Hieronymus_of_Syracuse",
+			"from": "-214",
+			"to": "-213",
+			"src": {
+				"page": "List_of_tyrants_of_Syracuse",
+				"rev": 1360214924,
+				"section": "Tyrants of Syracuse / Hieronids (275–214)"
+			},
+			"label": "Hieronymus of Syracuse"
+		}
+	]
+}

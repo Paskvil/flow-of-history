@@ -1,0 +1,89 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q483783",
+			"name": "Sulla",
+			"from": "-81",
+			"to": "-78",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sulla"
+		},
+		{
+			"wd": "Q125414",
+			"name": "Pompey",
+			"from": "-59",
+			"to": "-52",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Pompey"
+		},
+		{
+			"wd": "Q175121",
+			"name": "Marcus Licinius Crassus",
+			"from": "-59",
+			"to": "-52",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Marcus_Licinius_Crassus"
+		},
+		{
+			"wd": "Q1048",
+			"name": "Julius Caesar",
+			"from": "-59",
+			"to": "-43",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Julius_Caesar"
+		},
+		{
+			"wd": "Q51673",
+			"name": "Mark Antony",
+			"from": "-42",
+			"to": "-32",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mark_Antony"
+		},
+		{
+			"wd": "Q1405",
+			"name": "Augustus",
+			"from": "-42",
+			"to": "-26",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Augustus"
+		},
+		{
+			"wd": "Q105452",
+			"name": "Lepidus",
+			"from": "-42",
+			"to": "-35",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Lepidus"
+		}
+	]
+}

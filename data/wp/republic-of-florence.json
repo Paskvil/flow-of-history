@@ -1,0 +1,205 @@
+{
+	"rulers": [
+		{
+			"wd": "Q48544",
+			"name": "Cosimo de' Medici",
+			"wiki": "Cosimo_de'_Medici",
+			"from": "1434-10-06",
+			"to": "1464-08-01",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1434–1494"
+			}
+		},
+		{
+			"wd": "Q299663",
+			"name": "Piero I the Gouty",
+			"wiki": "Piero_the_Gouty",
+			"from": "1464-08-01",
+			"to": "1469-12-03",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1434–1494"
+			},
+			"label": "Piero di Cosimo de' Medici"
+		},
+		{
+			"wd": "Q177854",
+			"name": "Lorenzo I the Magnificent",
+			"wiki": "Lorenzo_de'_Medici",
+			"from": "1469-12-02",
+			"to": "1492-04-08",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1434–1494"
+			},
+			"label": "Lorenzo de' Medici"
+		},
+		{
+			"wd": "Q298877",
+			"name": "Giuliano I de' Medici",
+			"wiki": "Giuliano_de'_Medici",
+			"from": "1469-12-02",
+			"to": "1478-04-26",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1434–1494"
+			},
+			"label": "Giuliano de' Medici"
+		},
+		{
+			"wd": "Q262212",
+			"name": "Piero II the Unfortunate",
+			"wiki": "Piero_the_Unfortunate",
+			"from": "1492-04-09",
+			"to": "1494-11-09",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1434–1494"
+			},
+			"label": "Piero the Unfortunate"
+		},
+		{
+			"wd": "Q164823",
+			"name": "Girolamo Savonarola",
+			"wiki": "Girolamo_Savonarola",
+			"from": "1494",
+			"to": "1498",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Republic of Florence, 1494–1512"
+			}
+		},
+		{
+			"wd": "Q289104",
+			"name": "Piero Soderini",
+			"wiki": "Piero_Soderini",
+			"from": "1498",
+			"to": "1512",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Republic of Florence, 1494–1512"
+			}
+		},
+		{
+			"wd": "Q49237",
+			"name": "Cardinal Giovanni de' Medici",
+			"wiki": "Pope_Leo_X",
+			"from": "1512-08-31",
+			"to": "1513-03-09",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			},
+			"label": "Leo X"
+		},
+		{
+			"wd": "Q333340",
+			"name": "Giuliano II de' Medici",
+			"wiki": "Giuliano_de'_Medici,_Duke_of_Nemours",
+			"from": "1513-03-09",
+			"to": "1516-03-17",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			},
+			"label": "Giuliano de' Medici, Duke of Nemours"
+		},
+		{
+			"wd": "Q312612",
+			"name": "Lorenzo de' Medici",
+			"wiki": "Lorenzo_de'_Medici,_Duke_of_Urbino",
+			"from": "1516-03-17",
+			"to": "1519-05-04",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			},
+			"label": "Lorenzo de' Medici, Duke of Urbino"
+		},
+		{
+			"wd": "Q83159",
+			"name": "Cardinal Giulio de' Medici",
+			"wiki": "Cardinal_Giulio_de'_Medici",
+			"from": "1519-05-04",
+			"to": "1523-11-19",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			},
+			"label": "Clement VII"
+		},
+		{
+			"wd": "Q378185",
+			"name": "Ippolito de' Medici",
+			"wiki": "Ippolito_de'_Medici",
+			"from": "1523-11-19",
+			"to": "1527-05-16",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			}
+		},
+		{
+			"wd": "Q378232",
+			"name": "Alessandro de' Medici",
+			"wiki": "Alessandro_de'_Medici",
+			"from": "1527-05-16",
+			"to": "1530",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			}
+		},
+		{
+			"wd": "Q378232",
+			"name": "Alessandro de' Medici",
+			"wiki": "Alessandro_de'_Medici",
+			"from": "1531-07-05",
+			"to": "1532-05-01",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici lords of Florence, 1512–1532"
+			}
+		},
+		{
+			"wd": "Q378232",
+			"name": "Alessandro de' Medici",
+			"wiki": "Alessandro_de'_Medici",
+			"from": "1532-05-01",
+			"to": "1537-01-06",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici dukes of Florence, 1532–1569"
+			}
+		},
+		{
+			"wd": "Q48547",
+			"name": "Cosimo I de' Medici",
+			"wiki": "Cosimo_I_de'_Medici",
+			"from": "1537-01-06",
+			"to": "1569-08-21",
+			"src": {
+				"page": "List_of_heads_of_state_of_Florence",
+				"rev": 1344236335,
+				"section": "Medici dukes of Florence, 1532–1569"
+			},
+			"label": "Cosimo I de' Medici, Grand Duke of Tuscany"
+		}
+	]
+}

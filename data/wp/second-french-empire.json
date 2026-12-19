@@ -1,0 +1,16 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7721",
+			"name": "Napoleon III",
+			"wiki": "Napoleon_III",
+			"from": "1852-12-02",
+			"to": "1870-09-04",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "19th-century monarchs / House of Bonaparte, Second French Empire (1852–1870)"
+			}
+		}
+	]
+}

@@ -256,7 +256,7 @@ function rulersFromList(html) {
 		if (!span) continue;
 		const l = link(item);
 		const head = t.slice(0, at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
-		const name = l && t.startsWith(l.name) ? l.name : head;
+		const name = (l && t.startsWith(l.name) ? l.name : head).replace(/\s*\[\s*[a-z]{2,3}\s*\]/g, ""); // "Hipparinus [ de ]"
 		if (!name || name.length > 60 || /^(unknown|interregnum)/i.test(name)) continue;
 		out.push({ name, ...(l && t.startsWith(l.name) && { wiki: l.wiki }), ...span });
 	}

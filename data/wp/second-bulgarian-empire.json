@@ -1,0 +1,353 @@
+{
+	"rulers": [
+		{
+			"wd": "Q905368",
+			"name": "Peter II",
+			"wiki": "Peter_II_of_Bulgaria",
+			"from": "1185",
+			"to": "1197",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Peter IV of Bulgaria"
+		},
+		{
+			"wd": "Q748091",
+			"name": "Ivan Asen I",
+			"wiki": "Ivan_Asen_I_of_Bulgaria",
+			"from": "1188?",
+			"to": "1196",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Ivan Asen I of Bulgaria"
+		},
+		{
+			"wd": "Q294439",
+			"name": "Kaloyan",
+			"wiki": "Kaloyan_of_Bulgaria",
+			"from": "1196",
+			"to": "1207",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Kaloyan of Bulgaria"
+		},
+		{
+			"wd": "Q358921",
+			"name": "Boril",
+			"wiki": "Boril_of_Bulgaria",
+			"from": "1207",
+			"to": "1218",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Boril of Bulgaria"
+		},
+		{
+			"wd": "Q313427",
+			"name": "Ivan Asen II",
+			"wiki": "Ivan_Asen_II",
+			"from": "1218",
+			"to": "1241",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Ivan Asen II of Bulgaria"
+		},
+		{
+			"wd": "Q459489",
+			"name": "Kaliman Asen I",
+			"wiki": "Kaliman_Asen_I_of_Bulgaria",
+			"from": "1241",
+			"to": "1246",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Kaliman I of Bulgaria"
+		},
+		{
+			"wd": "Q518598",
+			"name": "Michael Asen I",
+			"wiki": "Michael_II_Asen",
+			"from": "1246",
+			"to": "1256",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Michael II Asen"
+		},
+		{
+			"wd": "Q637932",
+			"name": "Kaliman Asen II",
+			"wiki": "Kaliman_Asen_II_of_Bulgaria",
+			"from": "1256",
+			"to": "1256",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Asen (1185–1256)"
+			},
+			"label": "Kaliman Asen II of Bulgaria"
+		},
+		{
+			"wd": "Q715486",
+			"name": "Mitso Asen",
+			"wiki": "Mitso_Asen_of_Bulgaria",
+			"from": "1256",
+			"to": "1263",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			},
+			"label": "Mitso Asen of Bulgaria"
+		},
+		{
+			"wd": "Q1060521",
+			"name": "Rostislav Mikhailovich",
+			"wiki": "Rostislav_Mikhailovich",
+			"from": "1257",
+			"to": "1262",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			}
+		},
+		{
+			"wd": "Q462917",
+			"name": "Constantine I Tih",
+			"wiki": "Konstantin_Tih",
+			"from": "1257",
+			"to": "1277",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			},
+			"label": "Konstantin Tih"
+		},
+		{
+			"wd": "Q523717",
+			"name": "Jacob Svetoslav",
+			"wiki": "Jacob_Svetoslav",
+			"from": "1266",
+			"to": "1273?",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			}
+		},
+		{
+			"wd": "Q2640853",
+			"name": "Michael Asen II",
+			"wiki": "Michael_Tih",
+			"from": "1277",
+			"to": "1279",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			},
+			"label": "Michael"
+		},
+		{
+			"wd": "Q590479",
+			"name": "Ivaylo",
+			"wiki": "Ivaylo_of_Bulgaria",
+			"from": "1278",
+			"to": "1279",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			},
+			"label": "Ivaylo of Bulgaria"
+		},
+		{
+			"wd": "Q285508",
+			"name": "Ivan Asen III",
+			"wiki": "Ivan_Asen_III_of_Bulgaria",
+			"from": "1279",
+			"to": "1280",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / Successors of the Asenids (1256–1280)"
+			},
+			"label": "Ivan Asen III of Bulgaria"
+		},
+		{
+			"wd": "Q715297",
+			"name": "George Terter I",
+			"wiki": "George_I_of_Bulgaria",
+			"from": "1280",
+			"to": "1292",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Terter (1280–1292, first time)"
+			},
+			"label": "George I of Bulgaria"
+		},
+		{
+			"wd": "Q430736",
+			"name": "Smilets",
+			"wiki": "Smilets_of_Bulgaria",
+			"from": "1292",
+			"to": "1298",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Smilets (1292–1299)"
+			},
+			"label": "Smilets of Bulgaria"
+		},
+		{
+			"wd": "Q504797",
+			"name": "Ivan II",
+			"wiki": "Ivan_II_of_Bulgaria",
+			"from": "1298",
+			"to": "1299",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Smilets (1292–1299)"
+			},
+			"label": "Ivan II of Bulgaria"
+		},
+		{
+			"wd": "Q558653",
+			"name": "Chaka",
+			"wiki": "Chaka_of_Bulgaria",
+			"from": "1299",
+			"to": "1300",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Borjigin (1299–1300)"
+			},
+			"label": "Chaka of Bulgaria"
+		},
+		{
+			"wd": "Q703842",
+			"name": "Theodore Svetoslav",
+			"wiki": "Theodore_Svetoslav_of_Bulgaria",
+			"from": "1300",
+			"to": "1322",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Terter (1300–1323, second time)"
+			},
+			"label": "Theodore Svetoslav of Bulgaria"
+		},
+		{
+			"wd": "Q554636",
+			"name": "George Terter II",
+			"wiki": "George_II_of_Bulgaria",
+			"from": "1322",
+			"to": "1323",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Terter (1300–1323, second time)"
+			},
+			"label": "George II of Bulgaria"
+		},
+		{
+			"wd": "Q453491",
+			"name": "Michael Asen III",
+			"wiki": "Michael_Shishman_of_Bulgaria",
+			"from": "1323",
+			"to": "1330",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Shishman (1323–1331)"
+			},
+			"label": "Michael Shishman of Bulgaria"
+		},
+		{
+			"wd": "Q120350",
+			"name": "Ivan Stephen",
+			"wiki": "Ivan_Stephen_of_Bulgaria",
+			"from": "1330",
+			"to": "1331",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Shishman (1323–1331)"
+			},
+			"label": "Ivan Stephen of Bulgaria"
+		},
+		{
+			"wd": "Q122610",
+			"name": "Ivan Alexander Asen",
+			"wiki": "Ivan_Alexander_of_Bulgaria",
+			"from": "1331",
+			"to": "1371",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Sratsimir (1331–1422)"
+			},
+			"label": "Ivan Alexander of Bulgaria"
+		},
+		{
+			"wd": "Q556835",
+			"name": "Ivan Sratsimir",
+			"wiki": "Ivan_Sratsimir_of_Bulgaria",
+			"from": "1356",
+			"to": "1397?",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Sratsimir (1331–1422)"
+			},
+			"label": "Ivan Sratsimir of Bulgaria"
+		},
+		{
+			"wd": "Q354796",
+			"name": "Ivan Shishman",
+			"wiki": "Ivan_Shishman_of_Bulgaria",
+			"from": "1371",
+			"to": "1395",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Sratsimir (1331–1422)"
+			},
+			"label": "Ivan Shishman of Bulgaria"
+		},
+		{
+			"wd": "Q1060107",
+			"name": "Constantine II",
+			"wiki": "Constantine_II_of_Bulgaria",
+			"from": "1397?",
+			"to": "1422",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"rev": 1389244721,
+				"section": "Second Bulgarian Empire (1185–1422) / House of Sratsimir (1331–1422)"
+			},
+			"label": "Constantine II of Bulgaria"
+		}
+	]
+}

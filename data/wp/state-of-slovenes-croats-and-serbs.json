@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q515684",
+			"name": "Anton Korošec",
+			"from": "1918-10-29",
+			"to": "1918-12-01",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Anton_Korošec"
+		}
+	]
+}
