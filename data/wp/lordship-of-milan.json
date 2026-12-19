@@ -1,0 +1,182 @@
+{
+	"rulers": [
+		{
+			"wd": "Q3850271",
+			"name": "Martino della Torre",
+			"wiki": "Martino_della_Torre",
+			"from": "1259-09-08",
+			"to": "1263-11-20",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"name": "Filippo della Torre",
+			"from": "1263-11-20",
+			"to": "1265-12-24",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q2551167",
+			"name": "Napoleone della Torre",
+			"wiki": "Napoleone_della_Torre",
+			"from": "1265-12-24",
+			"to": "1277-01-21",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q511984",
+			"name": "Ottone Visconti",
+			"wiki": "Ottone_Visconti",
+			"from": "1277-01-21",
+			"to": "1295-08-08",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q715225",
+			"name": "Matteo I Visconti",
+			"wiki": "Matteo_I_Visconti",
+			"from": "1295-08-08",
+			"to": "1302-06",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q323020",
+			"name": "Guido della Torre",
+			"wiki": "Guido_della_Torre",
+			"from": "1302-06",
+			"to": "1311-01-06",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q715225",
+			"name": "Matteo I Visconti",
+			"wiki": "Matteo_I_Visconti",
+			"from": "1311-01-06",
+			"to": "1322-06-24",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q456873",
+			"name": "Galeazzo I Visconti",
+			"wiki": "Galeazzo_I_Visconti",
+			"from": "1322-06-24",
+			"to": "1328-08-06",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q511928",
+			"name": "Azzone Visconti",
+			"wiki": "Azzone_Visconti",
+			"from": "1328-08-06",
+			"to": "1339-08-16",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q195825",
+			"name": "Luchino Visconti",
+			"wiki": "Luchino_Visconti_(died_1349)",
+			"from": "1339-08-16",
+			"to": "1349-01-24",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q777163",
+			"name": "Giovanni Visconti",
+			"wiki": "Giovanni_Visconti_(archbishop_of_Milan)",
+			"from": "1339-08-16",
+			"to": "1354-10-05",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q711567",
+			"name": "Matteo II Visconti",
+			"wiki": "Matteo_II_Visconti",
+			"from": "1354-10-05",
+			"to": "1355-09-29",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q453300",
+			"name": "Galeazzo II Visconti",
+			"wiki": "Galeazzo_II_Visconti",
+			"from": "1354-10-05",
+			"to": "1378-08-04",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q378756",
+			"name": "Bernabò Visconti",
+			"wiki": "Bernabò_Visconti",
+			"from": "1354-10-05",
+			"to": "1385-05-06",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		},
+		{
+			"wd": "Q357539",
+			"name": "Gian Galeazzo Visconti",
+			"wiki": "Gian_Galeazzo_Visconti",
+			"from": "1385-05-06",
+			"to": "1395-09-05",
+			"src": {
+				"page": "Lordship_of_Milan",
+				"rev": 1391211599,
+				"section": "Lords of Milan"
+			}
+		}
+	]
+}

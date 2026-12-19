@@ -1,0 +1,280 @@
+{
+	"rulers": [
+		{
+			"wd": "Q357539",
+			"name": "Gian Galeazzo",
+			"wiki": "Gian_Galeazzo_Visconti",
+			"from": "1395-09-05",
+			"to": "1402-09-03",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Visconti"
+			}
+		},
+		{
+			"wd": "Q456902",
+			"name": "Giovanni Maria",
+			"wiki": "Giovanni_Maria_Visconti",
+			"from": "1402-09-03",
+			"to": "1412-05-16",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Visconti"
+			}
+		},
+		{
+			"wd": "Q289285",
+			"name": "Filippo Maria",
+			"wiki": "Filippo_Maria_Visconti",
+			"from": "1412-05-16",
+			"to": "1447-08-13",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Visconti"
+			}
+		},
+		{
+			"wd": "Q310536",
+			"name": "Francesco I",
+			"wiki": "Francesco_I_Sforza",
+			"from": "1450-03-25",
+			"to": "1466-03-08",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (1st rule)"
+			}
+		},
+		{
+			"wd": "Q317894",
+			"name": "Galeazzo Maria",
+			"wiki": "Galeazzo_Maria_Sforza",
+			"from": "1466-03-08",
+			"to": "1476-12-26",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (1st rule)"
+			}
+		},
+		{
+			"wd": "Q314514",
+			"name": "Gian Galeazzo",
+			"wiki": "Gian_Galeazzo_Sforza",
+			"from": "1476-12-26",
+			"to": "1494-10-21",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (1st rule)"
+			}
+		},
+		{
+			"wd": "Q236853",
+			"name": "Ludovico",
+			"wiki": "Ludovico_Sforza",
+			"from": "1494-10-21",
+			"to": "1499-09-17",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (1st rule)"
+			}
+		},
+		{
+			"wd": "Q58514",
+			"name": "Louis XII",
+			"wiki": "Louis_XII_of_France",
+			"from": "1499-10-06",
+			"to": "1512-06-20",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Valois (1st rule)"
+			}
+		},
+		{
+			"wd": "Q378739",
+			"name": "Massimiliano",
+			"wiki": "Maximilian_Sforza",
+			"from": "1512-06-16",
+			"to": "1515-10-05",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (2nd rule)"
+			}
+		},
+		{
+			"wd": "Q129857",
+			"name": "Francis I",
+			"wiki": "Francis_I_of_France",
+			"from": "1515-10-11",
+			"to": "1521-11-20",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Valois (2nd rule)"
+			}
+		},
+		{
+			"wd": "Q378868",
+			"name": "Francesco II",
+			"wiki": "Francesco_II_Sforza",
+			"from": "1522-04-04",
+			"to": "1535-10-24",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Sforza (3rd rule)"
+			}
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip I",
+			"wiki": "Philip_II_of_Spain",
+			"from": "1540-10-11",
+			"to": "1598-09-13",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Spain"
+			}
+		},
+		{
+			"wd": "Q34464",
+			"name": "Philip II",
+			"wiki": "Philip_III_of_Spain",
+			"from": "1598-09-13",
+			"to": "1621-03-31",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Spain"
+			}
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip III",
+			"wiki": "Philip_IV_of_Spain",
+			"from": "1621-03-31",
+			"to": "1665-09-17",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Spain"
+			}
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles I",
+			"wiki": "Charles_II_of_Spain",
+			"from": "1665-09-17",
+			"to": "1700-11-01",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Spain"
+			}
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip V",
+			"wiki": "Philip_V_of_Spain",
+			"from": "1700-11-01",
+			"to": "1714-03-07",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Bourbon-Anjou"
+			}
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles II",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"from": "1714-03-07",
+			"to": "1740-10-20",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa",
+			"wiki": "Maria_Theresa",
+			"from": "1740-10-20",
+			"to": "1780-11-29",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q76555",
+			"name": "Joseph I",
+			"wiki": "Joseph_II,_Holy_Roman_Emperor",
+			"from": "1780-11-29",
+			"to": "1790-02-20",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold I",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"from": "1790-02-20",
+			"to": "1792-03-01",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis II",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1792-03-01",
+			"to": "1796-05-15",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis II",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1796",
+			"to": "1814",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis II",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1814-04-11",
+			"to": "1815-04-07",
+			"src": {
+				"page": "List_of_dukes_of_Milan",
+				"rev": 1386880843,
+				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
+			}
+		}
+	]
+}

@@ -29,14 +29,17 @@ const report = { dropped: [], rulersDropped: 0, rulersEndInferred: 0, rulersMerg
 
 // load source files, apply overrides (top-level keys replace, "exclude": true drops the polity)
 const overrides = new Map(await Promise.all((await readDir("data/overrides/")).map(async (f) => [f.slice(0, -5), await readJson(`data/overrides/${f}`)])));
+const wpSources = await readJson("data/curated/wp-sources.json").catch(() => ({}));
 const wpRulers = new Map(await Promise.all((await readDir("data/wp/")).map(async (f) => [f.slice(0, -5), (await readJson(`data/wp/${f}`)).rulers])));
 const sources = [];
 for (const f of await readDir("data/wd/")) {
 	const id = f.slice(0, -5);
 	const wd = await readJson(`data/wd/${f}`);
-	// Wikipedia rulers (data/wp/) only fill polities Wikidata has none for; a ruler without an article gets a local id
-	const wp = !wd.rulers?.length && wpRulers.get(id)?.map((r) => ({ ...r, wd: r.wd ?? `wp:${id}/${r.name}` }));
-	const src = { id, ...wd, ...(wp && { rulers: wp, rulersFrom: "wp" }), ...overrides.get(id) };
+	// Wikipedia rulers (data/wp/) fill polities Wikidata has none for, or join Wikidata's with "rulers": "merge" in
+	// wp-sources.json (Duchy of Milan); a ruler without an article gets a local id
+	const wpList = wpRulers.get(id)?.map((r) => ({ ...r, wd: r.wd ?? `wp:${id}/${r.name}`, wp: true }));
+	const wp = wpList && (!wd.rulers?.length ? wpList : wpSources[id]?.rulers === "merge" ? [...wd.rulers, ...wpList] : null);
+	const src = { id, ...wd, ...(wp && { rulers: wp }), ...overrides.get(id) };
 	if (src.exclude) continue;
 	if (src.importance < MIN_IMPORTANCE && !src.keep) continue;
 	if (!src.from) {
@@ -56,7 +59,6 @@ for (const f of await readDir("data/wd/")) {
 }
 // periods of another polity (Francoist Spain of Spain, `periodOf` in an override or `period` in wp-sources.json): folded
 // into it - their rulers join its track, links, events and memberships point to it, they get no lane of their own
-const wpSources = await readJson("data/curated/wp-sources.json").catch(() => ({}));
 const folded = new Map(); // period id -> the polity it belongs to
 for (const s of sources) {
 	const of = s.periodOf ?? wpSources[s.id]?.period;
@@ -140,9 +142,7 @@ polities.sort((a, b) => a.f - b.f || a.id.localeCompare(b.id));
 
 function buildRulers(s, sp) {
 	// Wikipedia lists often cover more than the polity (all presidents of Czechoslovakia): there only overlapping terms count
-	const slack = s.rulersFrom === "wp" ? 0 : RULER_SLACK;
-	const lo = sp.f - slack;
-	const hi = (sp.t ?? NOW) + slack;
+	const bounds = (r) => (r.wp ? [sp.f, sp.t ?? NOW] : [sp.f - RULER_SLACK, (sp.t ?? NOW) + RULER_SLACK]);
 	const seen = new Set();
 	const terms = (s.rulers ?? [])
 		.filter((r) => r.from)
@@ -151,7 +151,7 @@ function buildRulers(s, sp) {
 		.sort((a, b) => a.f - b.f);
 	report.rulersDropped += (s.rulers?.length ?? 0) - terms.length;
 	const out = [];
-	for (const [i, r] of terms.entries()) {
+	for (let [i, r] of terms.entries()) {
 		let to = r.to;
 		if (!to) {
 			// no end: until the next holder of the same office, else (last holder) until the polity ends
@@ -160,6 +160,7 @@ function buildRulers(s, sp) {
 			if (to) report.rulersEndInferred++;
 		}
 		const rs = span(r.from, to);
+		const [lo, hi] = bounds(r);
 		const end = rs.t ?? hi;
 		if (end < lo || rs.f > hi || end < rs.f) {
 			report.rulersDropped++; // outside the polity (shared office) or broken dates
@@ -172,6 +173,8 @@ function buildRulers(s, sp) {
 			report.rulersMerged++;
 			continue;
 		}
+		// a merged Wikipedia term of a Wikidata ruler takes the Wikidata name and life dates
+		if (r.wp) r = { ...r, ...terms.find((t) => !t.wp && t.wd === r.wd), from: r.from, f: r.f };
 		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...rs });
 	}
 	return out;
