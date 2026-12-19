@@ -35,7 +35,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Simeon_II"
+			"wiki": "Simeon_II",
+			"label": "Simeon II of Bulgaria"
 		}
 	]
 }

@@ -35,7 +35,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Joscelin_I_of_Edessa"
+			"wiki": "Joscelin_I_of_Edessa",
+			"label": "Joscelin I, Count of Edessa"
 		},
 		{
 			"wd": "Q55503",
@@ -47,7 +48,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Joscelin_II_of_Edessa"
+			"wiki": "Joscelin_II_of_Edessa",
+			"label": "Joscelin II"
 		}
 	]
 }

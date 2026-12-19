@@ -83,7 +83,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Vasylko_Romanovych"
+			"wiki": "Vasylko_Romanovych",
+			"label": "Vasilko Romanovich"
 		},
 		{
 			"wd": "Q68577",
@@ -143,7 +144,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia"
+			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
+			"label": "Andrew of Hungary"
 		},
 		{
 			"wd": "Q376190",
@@ -155,7 +157,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia"
+			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
+			"label": "Andrew of Hungary"
 		},
 		{
 			"wd": "Q156357",
@@ -167,7 +170,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Leo_I_of_Galicia"
+			"wiki": "Leo_I_of_Galicia",
+			"label": "Lev I of Galicia"
 		},
 		{
 			"name": "Mstyslav Danylovych",

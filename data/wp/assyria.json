@@ -34,7 +34,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
-			}
+			},
+			"label": "Šarru-kên I"
 		},
 		{
 			"wd": "Q2619565",
@@ -58,7 +59,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Puzur-Ashur dynasty (2025–1809 BC)"
-			}
+			},
+			"label": "Naram-Sin of Assyria"
 		},
 		{
 			"wd": "Q2625417",
@@ -130,7 +132,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
-			}
+			},
+			"label": "Šarma-Adad I."
 		},
 		{
 			"wd": "Q887833",
@@ -181,7 +184,6 @@
 			}
 		},
 		{
-			"wd": "Q217762",
 			"name": "Sharma-Adad II",
 			"wiki": "Sharma-Adad_II",
 			"from": "-1600?",
@@ -193,7 +195,6 @@
 			}
 		},
 		{
-			"wd": "Q217762",
 			"name": "Erishum III",
 			"wiki": "Erishum_III",
 			"from": "-1597?",
@@ -334,7 +335,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Adaside dynasty (1700–722 BC)"
-			}
+			},
+			"label": "Enlil-Nasir II"
 		},
 		{
 			"wd": "Q794883",
@@ -910,7 +912,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
-			}
+			},
+			"label": "Sin-shumu-lishir"
 		},
 		{
 			"wd": "Q318708",
@@ -922,7 +925,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
-			}
+			},
+			"label": "Sinsharishkun"
 		},
 		{
 			"wd": "Q316221",
@@ -934,7 +938,8 @@
 				"page": "List_of_Assyrian_kings",
 				"rev": 1391359544,
 				"section": "Assyrian kings / Sargonid dynasty (722–609 BC)"
-			}
+			},
+			"label": "Ashur-uballit II"
 		}
 	]
 }

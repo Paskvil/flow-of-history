@@ -59,7 +59,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Nicholas_II"
+			"wiki": "Nicholas_II",
+			"label": "Nicholas II of Russia"
 		}
 	]
 }

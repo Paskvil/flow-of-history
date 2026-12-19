@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Imad_al-Dawla"
+			"wiki": "Imad_al-Dawla",
+			"label": "'Imad al-Dawla"
 		},
 		{
 			"wd": "Q506243",
@@ -59,7 +60,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Baha_al-Dawla"
+			"wiki": "Baha_al-Dawla",
+			"label": "Baha' al-Dawla"
 		},
 		{
 			"wd": "Q659354",

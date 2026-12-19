@@ -133,7 +133,6 @@
 			}
 		},
 		{
-			"wd": "Q7440601",
 			"name": "Ilum-ma-ili",
 			"wiki": "Ilum-ma-ili",
 			"from": "-1724?",
@@ -154,10 +153,10 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty II (First Sealand), 1725–1475 BC"
-			}
+			},
+			"label": "Pešgaldarameš"
 		},
 		{
-			"wd": "Q7440601",
 			"name": "Ayadaragalama",
 			"wiki": "Ayadaragalama",
 			"from": "-1547?",
@@ -169,7 +168,6 @@
 			}
 		},
 		{
-			"wd": "Q7440601",
 			"name": "Akurduana",
 			"wiki": "Akurduana",
 			"from": "-1518?",
@@ -181,7 +179,6 @@
 			}
 		},
 		{
-			"wd": "Q7440601",
 			"name": "Melamkurkurra",
 			"wiki": "Melamkurkurra",
 			"from": "-1491?",
@@ -193,7 +190,6 @@
 			}
 		},
 		{
-			"wd": "Q7440601",
 			"name": "Ea-gamil",
 			"wiki": "Ea-gamil",
 			"from": "-1483?",
@@ -205,7 +201,6 @@
 			}
 		},
 		{
-			"wd": "Q16630263",
 			"name": "Gandash",
 			"wiki": "Gandash",
 			"from": "-1728?",
@@ -217,7 +212,6 @@
 			}
 		},
 		{
-			"wd": "Q16630263",
 			"name": "Agum I",
 			"wiki": "Agum_I",
 			"from": "-1702?",
@@ -229,7 +223,6 @@
 			}
 		},
 		{
-			"wd": "Q16630263",
 			"name": "Kashtiliash I",
 			"wiki": "Kashtiliash_I",
 			"from": "-1680?",
@@ -284,7 +277,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty III (Kassite), 1729–1155 BC"
-			}
+			},
+			"label": "Burna-Buriash II"
 		},
 		{
 			"wd": "Q594973",
@@ -296,7 +290,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty III (Kassite), 1729–1155 BC"
-			}
+			},
+			"label": "Kadashman-Harbe II or Kara-hardash"
 		},
 		{
 			"wd": "Q707687",
@@ -308,7 +303,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty III (Kassite), 1729–1155 BC"
-			}
+			},
+			"label": "Burna-Buriash II"
 		},
 		{
 			"wd": "Q521577",
@@ -452,7 +448,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty III (Kassite), 1729–1155 BC"
-			}
+			},
+			"label": "Meli-Shipak II"
 		},
 		{
 			"wd": "Q708745",
@@ -476,7 +473,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty III (Kassite), 1729–1155 BC"
-			}
+			},
+			"label": "Zababa-shuma-iddina"
 		},
 		{
 			"wd": "Q879862",
@@ -716,7 +714,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty VIII (E), 974–732 BC"
-			}
+			},
+			"label": "Nabû-mukin-apli"
 		},
 		{
 			"wd": "Q2395355",
@@ -860,7 +859,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty VIII (E), 974–732 BC"
-			}
+			},
+			"label": "Nabu-suma-ukin II"
 		},
 		{
 			"wd": "Q726959",
@@ -980,7 +980,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty IX (Assyrian), 732–626 BC"
-			}
+			},
+			"label": "Ashur-nadin-shumi"
 		},
 		{
 			"wd": "Q878844",
@@ -1052,7 +1053,8 @@
 				"page": "List_of_kings_of_Babylon",
 				"rev": 1391767373,
 				"section": "Dynasty IX (Assyrian), 732–626 BC"
-			}
+			},
+			"label": "Shamash-shum-ukin"
 		},
 		{
 			"wd": "Q171191",

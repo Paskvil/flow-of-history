@@ -23,7 +23,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Ekinchi_(Khwarazm_Shah)"
+			"wiki": "Ekinchi_(Khwarazm_Shah)",
+			"label": "Ekinchi"
 		},
 		{
 			"wd": "Q2620318",
@@ -47,7 +48,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Atsiz"
+			"wiki": "Atsiz",
+			"label": "Atsız"
 		},
 		{
 			"wd": "Q2629418",
@@ -71,7 +73,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Ala_al-Din_Tekish"
+			"wiki": "Ala_al-Din_Tekish",
+			"label": "Ala ad-Din Tekish"
 		},
 		{
 			"wd": "Q250727",
@@ -107,7 +110,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Jalal_al-Din_Mangburni"
+			"wiki": "Jalal_al-Din_Mangburni",
+			"label": "Jalal ad-Din Mingburnu"
 		}
 	]
 }

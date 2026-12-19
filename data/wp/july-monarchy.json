@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Louis_Philippe_I"
+			"wiki": "Louis_Philippe_I",
+			"label": "Louis-Philippe I"
 		}
 	]
 }

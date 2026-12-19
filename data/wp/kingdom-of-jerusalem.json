@@ -47,7 +47,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Fulk_V_of_Anjou"
+			"wiki": "Fulk_V_of_Anjou",
+			"label": "Fulk, King of Jerusalem"
 		},
 		{
 			"wd": "Q232151",
@@ -59,7 +60,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Melisende_of_Jerusalem"
+			"wiki": "Melisende_of_Jerusalem",
+			"label": "Melisende"
 		},
 		{
 			"wd": "Q146465",
@@ -83,7 +85,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Amalric_of_Jerusalem"
+			"wiki": "Amalric_of_Jerusalem",
+			"label": "Amalric I of Jerusalem"
 		},
 		{
 			"wd": "Q296850",
@@ -119,7 +122,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Sibylla_of_Jerusalem"
+			"wiki": "Sibylla_of_Jerusalem",
+			"label": "Sibylla"
 		},
 		{
 			"wd": "Q294192",
@@ -251,7 +255,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "John_I_of_Cyprus"
+			"wiki": "John_I_of_Cyprus",
+			"label": "John II of Jerusalem"
 		},
 		{
 			"wd": "Q546497",
@@ -263,7 +268,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Henry_II_of_Cyprus"
+			"wiki": "Henry_II_of_Cyprus",
+			"label": "Henry II of Jerusalem"
 		}
 	]
 }

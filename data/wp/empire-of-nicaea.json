@@ -47,7 +47,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "John_IV_Doukas_Laskaris"
+			"wiki": "John_IV_Doukas_Laskaris",
+			"label": "John IV Laskaris"
 		},
 		{
 			"wd": "Q200033",

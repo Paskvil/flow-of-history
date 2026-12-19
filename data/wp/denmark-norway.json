@@ -71,7 +71,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Frederick_IV_of_Denmark"
+			"wiki": "Frederick_IV_of_Denmark",
+			"label": "Frederik IV of Denmark"
 		},
 		{
 			"wd": "Q154993",
@@ -83,7 +84,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Christian_VI"
+			"wiki": "Christian_VI",
+			"label": "Christian VI of Denmark"
 		},
 		{
 			"wd": "Q156187",
@@ -107,7 +109,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Christian_VII"
+			"wiki": "Christian_VII",
+			"label": "Christian VII of Denmark"
 		},
 		{
 			"wd": "Q155002",

@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Maurice,_Prince_of_Orange"
+			"wiki": "Maurice,_Prince_of_Orange",
+			"label": "Maurice of Nassau"
 		},
 		{
 			"wd": "Q167236",
@@ -23,7 +24,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Frederick_Henry,_Prince_of_Orange"
+			"wiki": "Frederick_Henry,_Prince_of_Orange",
+			"label": "Frederick Henry of Orange-Nassau"
 		},
 		{
 			"wd": "Q311455",
@@ -35,7 +37,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "William_II_of_Orange"
+			"wiki": "William_II_of_Orange",
+			"label": "William II, Prince of Orange"
 		},
 		{
 			"wd": "Q129987",

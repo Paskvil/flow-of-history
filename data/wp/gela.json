@@ -35,7 +35,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Gelon"
+			"wiki": "Gelon",
+			"label": "Gelo"
 		},
 		{
 			"wd": "Q335634",

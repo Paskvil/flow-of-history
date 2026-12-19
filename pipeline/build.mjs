@@ -37,7 +37,7 @@ for (const f of await readDir("data/wd/")) {
 	const wd = await readJson(`data/wd/${f}`);
 	// Wikipedia rulers (data/wp/) fill polities Wikidata has none for, or join Wikidata's with "rulers": "merge" in
 	// wp-sources.json (Duchy of Milan); a ruler without an article gets a local id
-	const wpList = wpRulers.get(id)?.map((r) => ({ ...r, wd: r.wd ?? `wp:${id}/${r.name}`, wp: true }));
+	const wpList = wpRulers.get(id)?.map((r) => ({ ...r, name: r.label ?? r.name, wd: r.wd ?? `wp:${id}/${r.name}`, wp: true }));
 	const wp = wpList && (!wd.rulers?.length ? wpList : wpSources[id]?.rulers === "merge" ? [...wd.rulers, ...wpList] : null);
 	const src = { id, ...wd, ...(wp && { rulers: wp }), ...overrides.get(id) };
 	if (src.exclude) continue;

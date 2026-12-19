@@ -5,6 +5,7 @@
 //   node pipeline/fetch-wp.mjs import [file.csv]            the filled CSV -> data/wp/<polity>.json
 // requests are cached in .cache/wp/ and paced (WP_PAUSE ms, default 2000)
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { batched } from "./wdqs.mjs";
 import { api, existing, infoboxReign, pageWikitext, parsePage, reign, rulersFromPage, wikidataIds } from "./wikipedia.mjs";
 
 const root = new URL("../", import.meta.url);
@@ -115,10 +116,23 @@ async function fetchAll() {
 	console.log(`wrote ${n} polities to data/wp/`);
 }
 
+// Wikimedia list article, dynasty, family, noble family, royal house, family name, given name, disambiguation page
+const NOT_A_PERSON = "wd:Q13406463 wd:Q164950 wd:Q8436 wd:Q13417114 wd:Q2981234 wd:Q101352 wd:Q202444 wd:Q4167410";
+
 /** the person's Wikidata item from their article (same person across sources); without an article none */
 async function withWikidata(rulers) {
 	const ids = await wikidataIds(rulers.flatMap((r) => (r.wiki ? [r.wiki] : [])));
 	for (const r of rulers) if (ids.has(r.wiki)) r.wd = ids.get(r.wiki);
+	// the person's common name ("Philip II of Spain", not Milan's "Philip I"): the build shows it, `name` stays as the page has it
+	const wds = [...new Set(rulers.flatMap((r) => (r.wd ? [r.wd] : [])))];
+	const rows = await batched(wds, 500, (values) => `SELECT ?p ?l ?bad WHERE { VALUES ?p { ${values} } OPTIONAL { ?p rdfs:label ?l FILTER(LANG(?l) = "en") }
+		BIND(EXISTS { ?p wdt:P31 ?c VALUES ?c { ${NOT_A_PERSON} } } AS ?bad) }`);
+	const labels = new Map(rows.flatMap((r) => (r.l ? [[r.p, r.l]] : [])));
+	// a link to a list, a dynasty or a surname is no person (the Sealand kings all linked "First Sealand dynasty"): keep the link, drop the id
+	const bad = new Set(rows.filter((r) => r.bad === "true").map((r) => r.p));
+	for (const r of rulers) if (bad.has(r.wd)) delete r.wd;
+	for (const r of rulers) if (labels.has(r.wd) && labels.get(r.wd) !== r.name) r.label = labels.get(r.wd);
+	else delete r.label;
 	// key order: wd first, like data/wd/
 	rulers.splice(0, rulers.length, ...rulers.map(({ wd, ...r }) => ({ ...(wd && { wd }), ...r })));
 }

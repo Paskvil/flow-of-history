@@ -23,7 +23,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Waclaw_Bogucki"
+			"wiki": "Waclaw_Bogucki",
+			"label": "Wacław Bogucki"
 		},
 		{
 			"wd": "Q3917952",
@@ -47,7 +48,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Alexander_Krinitsky"
+			"wiki": "Alexander_Krinitsky",
+			"label": "Aleksandr Krinitsky"
 		},
 		{
 			"wd": "Q2663685",
@@ -201,7 +203,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Pyotr_Masherov"
+			"wiki": "Pyotr_Masherov",
+			"label": "Piotar Mašeraw"
 		},
 		{
 			"wd": "Q2991182",
@@ -225,7 +228,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Nikolay_Slyunkov"
+			"wiki": "Nikolay_Slyunkov",
+			"label": "Mikałaj Śluńkow"
 		},
 		{
 			"wd": "Q2024014",
@@ -237,7 +241,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Yefrem_Sokolov"
+			"wiki": "Yefrem_Sokolov",
+			"label": "Jafrem Sakałow"
 		},
 		{
 			"wd": "Q487868",
@@ -249,7 +254,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Anatoly_Malofeyev"
+			"wiki": "Anatoly_Malofeyev",
+			"label": "Anatol Małafiejew"
 		}
 	]
 }

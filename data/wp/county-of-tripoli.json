@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Raymond_IV_of_Toulouse"
+			"wiki": "Raymond_IV_of_Toulouse",
+			"label": "Raymond IV, Count of Toulouse"
 		},
 		{
 			"wd": "Q561182",
@@ -23,7 +24,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Alfonso_Jordan"
+			"wiki": "Alfonso_Jordan",
+			"label": "Alphonse Jourdain"
 		},
 		{
 			"wd": "Q547970",
@@ -35,7 +37,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Bertrand_of_Toulouse"
+			"wiki": "Bertrand_of_Toulouse",
+			"label": "Bertrand I, Count of Toulouse"
 		},
 		{
 			"wd": "Q560939",
@@ -47,7 +50,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Pons_of_Tripoli"
+			"wiki": "Pons_of_Tripoli",
+			"label": "Pons"
 		},
 		{
 			"wd": "Q712674",
@@ -59,7 +63,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Raymond_II_of_Tripoli"
+			"wiki": "Raymond_II_of_Tripoli",
+			"label": "Raymond II"
 		},
 		{
 			"wd": "Q354389",
@@ -83,7 +88,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Raymond_IV_of_Tripoli"
+			"wiki": "Raymond_IV_of_Tripoli",
+			"label": "Raymond IV"
 		},
 		{
 			"wd": "Q349097",
@@ -131,7 +137,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Bohemond_VII_of_Antioch"
+			"wiki": "Bohemond_VII_of_Antioch",
+			"label": "Bohemond VII, Count of Tripoli"
 		},
 		{
 			"wd": "Q269931",
@@ -143,7 +150,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Lucia_of_Tripoli"
+			"wiki": "Lucia_of_Tripoli",
+			"label": "Lucia, Countess of Tripoli"
 		}
 	]
 }

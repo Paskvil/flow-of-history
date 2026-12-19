@@ -10,7 +10,8 @@
 				"page": "List_of_Kazan_khans",
 				"rev": 1381293077,
 				"section": "First list"
-			}
+			},
+			"label": "Oluğ Möxämmät"
 		},
 		{
 			"wd": "Q2429881",
@@ -34,7 +35,8 @@
 				"page": "List_of_Kazan_khans",
 				"rev": 1381293077,
 				"section": "First list"
-			}
+			},
+			"label": "Xälil"
 		},
 		{
 			"wd": "Q1960215",
@@ -97,7 +99,6 @@
 			}
 		},
 		{
-			"wd": "Q259032",
 			"name": "Mamuq of Kazan",
 			"wiki": "Mamuq_of_Kazan",
 			"from": "1495",

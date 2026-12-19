@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Louis_XVIII"
+			"wiki": "Louis_XVIII",
+			"label": "Louis XVIII of France"
 		},
 		{
 			"wd": "Q7758",

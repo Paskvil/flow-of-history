@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Frederick_Augustus_I_of_Saxony"
+			"wiki": "Frederick_Augustus_I_of_Saxony",
+			"label": "Friedrich August I of Saxony"
 		}
 	]
 }

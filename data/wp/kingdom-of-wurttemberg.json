@@ -23,7 +23,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "William_I_of_Württemberg"
+			"wiki": "William_I_of_Württemberg",
+			"label": "Wilhelm I of Württemberg"
 		},
 		{
 			"wd": "Q57440",
@@ -35,7 +36,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Charles_I_of_Württemberg"
+			"wiki": "Charles_I_of_Württemberg",
+			"label": "Karl I of Württemberg"
 		},
 		{
 			"wd": "Q57263",
@@ -47,7 +49,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "William_II_of_Württemberg"
+			"wiki": "William_II_of_Württemberg",
+			"label": "Wilhelm II of Württemberg"
 		}
 	]
 }

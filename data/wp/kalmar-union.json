@@ -11,7 +11,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Erik_of_Pomerania"
+			"wiki": "Erik_of_Pomerania",
+			"label": "Eric of Pomerania"
 		},
 		{
 			"wd": "Q58056",
@@ -47,7 +48,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Hans,_King_of_Denmark"
+			"wiki": "Hans,_King_of_Denmark",
+			"label": "John, King of Denmark"
 		},
 		{
 			"wd": "Q154460",

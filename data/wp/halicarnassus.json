@@ -47,7 +47,8 @@
 				"via": "manual",
 				"note": "from the note in wp-sources.json"
 			},
-			"wiki": "Lygdamis_II_of_Halicarnassus"
+			"wiki": "Lygdamis_II_of_Halicarnassus",
+			"label": "Lygdamis II"
 		},
 		{
 			"wd": "Q1370645",
