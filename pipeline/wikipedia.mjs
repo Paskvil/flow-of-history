@@ -262,8 +262,9 @@ export function rulersFromPage(html, filters, where) {
 	for (const sec of sections(html)) {
 		if (!inSections(sec.path, filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
 		const before = out.length;
-		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes
-		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>([\s\S]*?)<\/table>/g)) {
+		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes; innermost only
+		// (a layout table holds West and East Francia side by side)
+		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>((?:(?!<table)[\s\S])*?)<\/table>/g)) {
 			const rows = grid(t[1]);
 			// header rows on top of each other ("Term of office" over "Took office" / "Left office") read as one per column
 			const heads = rows.filter((r) => r.every((c) => c.head) && new Set(r).size > 1);
