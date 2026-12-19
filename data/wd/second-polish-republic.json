@@ -86,5 +86,25 @@
 			"name": "Polish–Georgian alliance",
 			"wiki": "Georgian–Polish_alliance"
 		}
+	],
+	"offices": [
+		{
+			"wd": "Q6957347",
+			"name": "chief of state (Poland)",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q885",
+			"name": "Józef Piłsudski",
+			"wiki": "Józef_Piłsudski",
+			"importance": 97,
+			"born": "1867-12-05",
+			"died": "1935-05-12",
+			"office": "Q6957347",
+			"from": "1918-11-14",
+			"to": "1922-12-09"
+		}
 	]
 }

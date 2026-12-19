@@ -4326,7 +4326,7 @@
 			"name": "Q16457187",
 			"importance": 1,
 			"born": "1745",
-			"died": "1788-01-22",
+			"died": "1787-11-15",
 			"office": "Q11247470",
 			"from": "1775",
 			"to": "1787-11-15"
@@ -4359,7 +4359,7 @@
 			"wiki": "Franciszek_Ksawery_Niesiołowski",
 			"importance": 5,
 			"born": "1771-12-18",
-			"died": "1843-09-15",
+			"died": "1845-09-15",
 			"office": "Q11247470",
 			"from": "1788-01"
 		},
@@ -4416,7 +4416,7 @@
 			"wd": "Q15810682",
 			"name": "Friedrich Wilhelm Felix von Schwerin",
 			"importance": 1,
-			"born": "1740-05-01",
+			"born": "1740-05-06",
 			"died": "1809-05-12",
 			"office": "Q11247470",
 			"from": "1796-01-29"
@@ -9214,16 +9214,6 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1982-02",
-			"to": "1980-02"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1982-02",
 			"to": "1979-02"
 		},
 		{
@@ -9245,6 +9235,16 @@
 			"office": "Q11247470",
 			"from": "1982-02",
 			"to": "1982-02"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1982-02",
+			"to": "1980-02"
 		},
 		{
 			"wd": "Q137835093",
@@ -10610,7 +10610,7 @@
 			"wd": "Q67206923",
 			"name": "Pekka Toveri",
 			"wiki": "Pekka_Toveri",
-			"importance": 9,
+			"importance": 10,
 			"born": "1961-04-06",
 			"office": "Q11247470",
 			"from": "2011",
@@ -10825,7 +10825,7 @@
 			"wd": "Q67206923",
 			"name": "Pekka Toveri",
 			"wiki": "Pekka_Toveri",
-			"importance": 9,
+			"importance": 10,
 			"born": "1961-04-06",
 			"office": "Q11247470",
 			"from": "2014",
@@ -10914,7 +10914,7 @@
 			"wd": "Q67206923",
 			"name": "Pekka Toveri",
 			"wiki": "Pekka_Toveri",
-			"importance": 9,
+			"importance": 10,
 			"born": "1961-04-06",
 			"office": "Q11247470",
 			"from": "2015",
@@ -11857,7 +11857,7 @@
 			"wd": "Q134978290",
 			"name": "Boonsin Padklang",
 			"wiki": "Boonsin_Padklang",
-			"importance": 3,
+			"importance": 4,
 			"born": "1965-07-14",
 			"office": "Q11247470",
 			"from": "2024-10-01"
@@ -12364,7 +12364,7 @@
 			"name": "Alireza Tangsiri",
 			"wiki": "Alireza_Tangsiri",
 			"importance": 23,
-			"born": "1963-08-27",
+			"born": "1962",
 			"died": "2026-03-26",
 			"office": "Q11247470"
 		},
@@ -12604,7 +12604,7 @@
 			"name": "Ariel Sharon",
 			"wiki": "Ariel_Sharon",
 			"importance": 119,
-			"born": "1928-02-26",
+			"born": "1928-02-27",
 			"died": "2014-01-11",
 			"office": "Q11247470"
 		},
@@ -16193,6 +16193,13 @@
 			"name": "Q141778671",
 			"importance": 1,
 			"office": "Q12097"
+		},
+		{
+			"wd": "Q142830989",
+			"name": "Q142830989",
+			"importance": 1,
+			"born": "1970",
+			"office": "Q11247470"
 		},
 		{
 			"wd": "Q18243801",

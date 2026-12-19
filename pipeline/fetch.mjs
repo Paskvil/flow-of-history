@@ -9,7 +9,7 @@ const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q
 const EXTRA_CLASSES = ["Q154547", "Q208500", "Q6256", "Q1778834"]; // duchy, principality, country, koinon (Greek leagues)
 // P1001 offices of a historical polity: keep only head-of-state-like ones (the rest are MPs, parishes, ...)
 const HEAD_OF_STATE =
-	/^(the )?(king|queen|emperor|empress|sultan|caliph|shah|khan|khagan|tsar|czar|doge|duke|grand duke|grand prince|prince|pharaoh|monarch|president|head of state|emir|basileus|despot|voivode|captains? regent|tetrarch|count|margrave|landgrave|archduke|stadtholder|ruler|lord|sovereign|grand master|co-prince|exarch|prince-bishop|bey|dey|hetman)s?\b|\b(monarch|emperor|king|sultan|caliph|doge|shah|khan) of\b|byzantine emperor|roman emperor/i;
+	/^(the )?(king|queen|emperor|empress|sultan|caliph|shah|khan|khagan|tsar|czar|doge|duke|grand duke|grand prince|prince|pharaoh|monarch|president|head of state|chief of state|emir|basileus|despot|voivode|captains? regent|tetrarch|count|margrave|landgrave|archduke|stadtholder|ruler|lord|sovereign|grand master|co-prince|exarch|prince-bishop|bey|dey|hetman)s?\b|\b(monarch|emperor|king|sultan|caliph|doge|shah|khan) of\b|byzantine emperor|roman emperor/i;
 
 const CONSORT = /consort|jure uxoris|^(queen|empress)\b/i;
 // "President of the Chamber of Deputies", "President of the Reichstag", "... of the Council of Ministers": parliament and government

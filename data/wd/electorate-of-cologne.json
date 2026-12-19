@@ -247,8 +247,8 @@
 			"name": "Bruno II von Berg",
 			"wiki": "Bruno_II_von_Berg",
 			"importance": 8,
-			"born": "1102",
-			"died": "1137-06-05",
+			"born": "1100",
+			"died": "1137-06-06",
 			"office": "Q105070728",
 			"from": "1132-01-01"
 		},
@@ -257,7 +257,7 @@
 			"name": "Hugo von Sponheim",
 			"importance": 4,
 			"born": "1050~c",
-			"died": "1137-07-07",
+			"died": "1137-07-08",
 			"office": "Q105070728",
 			"from": "1137-06"
 		},
@@ -347,7 +347,7 @@
 			"name": "Dietrich I of Hengebach",
 			"wiki": "Dietrich_I_von_Hengebach",
 			"importance": 5,
-			"born": "1166",
+			"born": "1150",
 			"died": "1223",
 			"office": "Q105070728",
 			"from": "1208-12-29",
