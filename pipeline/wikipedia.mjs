@@ -167,8 +167,8 @@ export function reign(s) {
 }
 
 // --- tables -----------------------------------------------------------------------
-const NAME_HEAD = /^(name|ruler|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign|governor|president|chairman|leader|secretary|stadtholder|regent)/i;
-const REIGN_HEAD = /(reign|ruled|term|tenure|dates|years|period)/i;
+const NAME_HEAD = /^(name|ruler|signore|lord|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign|governor|president|chairman|leader|secretary|stadtholder|regent)/i;
+const REIGN_HEAD = /(reign|rule[ds]?\b|term|tenure|dates|years|period)/i;
 const TITLE_ONLY = /^(bey|beg|khan|sultan|shah|king|queen|emperor|duke|prince|emir|caliph|tsar|regent|president)$/i; // a title column, not a name
 const FROM_HEAD = /(from|start|began|accession|since|took office|assumed office|entered office)/i;
 const UNTIL_HEAD = /(until|\bto\b|end|left office)/i;
@@ -285,6 +285,8 @@ export function rulersFromPage(html, filters, where) {
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
 			// "Pier Luigi / 16 September 1545 – 10 September 1547": the reign in the name cell, no other column has it
+			// "Rule" over two cells (start, end) - Lords of Milan
+			const wide = ri >= 0 && fi < 0 && heads.some((h) => h[ri] && h[ri] === h[ri + 1] && REIGN_HEAD.test(h[ri].text));
 			const afterName = (c) => c.text.split("\n").slice(1).join(" ");
 			const inName = ni >= 0 && body.filter((r) => r[ni] && /\d.*[-–—].*\d/.test(afterName(r[ni])) && reign(afterName(r[ni]))).length;
 			if ((ri < 0 || yearScore[ri] < body.length / 3) && inName >= body.length / 3) ri = ni;
@@ -302,6 +304,7 @@ export function rulersFromPage(html, filters, where) {
 				if (!nc || !rc || (nc === rc && ri !== ni)) continue;
 				let span = reign(ri === ni ? afterName(nc) : rc.text);
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
+				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text)?.to ?? span.to };
 				const l = link(nc.html);
 				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").trim();
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
