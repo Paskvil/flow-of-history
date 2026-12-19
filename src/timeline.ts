@@ -739,7 +739,7 @@ export class Timeline {
 	/** is (x, y) on the band's "pinned ×" label (which clears the pins) */
 	onPinnedLabel(x: number, y: number) {
 		if (!this.layout.band || y < AXIS || y >= this.plotTop) return false;
-		const cy = y - AXIS + this.bandScroll;
+		const cy = y - AXIS; // the label is sticky at the band's top, it doesn't scroll with the band
 		return cy >= 4 && cy < HEADER - 4 && x >= 4 && x <= 12 + this.measure(Timeline.PINNED_LABEL, this.font.small);
 	}
 

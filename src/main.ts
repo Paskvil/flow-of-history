@@ -211,7 +211,7 @@ const polityLink = (p: Polity) =>
 	});
 
 function onClick(hit: Hit | null, year: number, e: MouseEvent) {
-	if (!hit && timeline.onPinnedLabel(e.offsetX, e.offsetY)) {
+	if (timeline.onPinnedLabel(e.offsetX, e.offsetY)) { // drawn over the band, so it wins over a bar under it
 		pins = [];
 		relayout();
 		return;
