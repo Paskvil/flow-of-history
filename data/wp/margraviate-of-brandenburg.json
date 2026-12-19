@@ -1,0 +1,618 @@
+{
+	"rulers": [
+		{
+			"wd": "Q156041",
+			"name": "Albert I the Bear",
+			"wiki": "Albert_I,_Margrave_of_Brandenburg",
+			"from": "1157",
+			"to": "1170",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Albert the Bear"
+		},
+		{
+			"wd": "Q704950",
+			"name": "Otto I",
+			"wiki": "Otto_I,_Margrave_of_Brandenburg",
+			"from": "1170",
+			"to": "1184",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q706797",
+			"name": "Otto II the Generous",
+			"wiki": "Otto_II,_Margrave_of_Brandenburg",
+			"from": "1184",
+			"to": "1205",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Otto II, Margrave of Brandenburg"
+		},
+		{
+			"wd": "Q819252",
+			"name": "Albert II",
+			"wiki": "Albert_II,_Margrave_of_Brandenburg",
+			"from": "1205",
+			"to": "1220",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Albert II, Margrave of Brandenburg"
+		},
+		{
+			"wd": "Q641895",
+			"name": "John I",
+			"wiki": "John_I,_Margrave_of_Brandenburg",
+			"from": "1220",
+			"to": "1266",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "John I, Margrave of Brandenburg"
+		},
+		{
+			"wd": "Q672163",
+			"name": "Otto III the Pious",
+			"wiki": "Otto_III,_Margrave_of_Brandenburg",
+			"from": "1220",
+			"to": "1267",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Otto III, Margrave of Brandenburg"
+		},
+		{
+			"wd": "Q472944",
+			"name": "John II",
+			"wiki": "John_II,_Margrave_of_Brandenburg",
+			"from": "1267",
+			"to": "1281",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "John II, Margrave of Brandenburg-Stendal"
+		},
+		{
+			"wd": "Q62568",
+			"name": "Otto IV of the Arrow",
+			"wiki": "Otto_IV,_Margrave_of_Brandenburg",
+			"from": "1267",
+			"to": "1308",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Otto IV, Margrave of Brandenburg-Stendal"
+		},
+		{
+			"wd": "Q1782077",
+			"name": "Conrad I",
+			"wiki": "Conrad,_Margrave_of_Brandenburg-Stendal",
+			"from": "1267",
+			"to": "1304",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Conrad, Margrave of Brandenburg-Stendal"
+		},
+		{
+			"name": "Otto VII",
+			"from": "1286",
+			"to": "1297",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q2786153",
+			"name": "John III of Prague",
+			"wiki": "John_III,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1267",
+			"to": "1268",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "John III, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"wd": "Q64721",
+			"name": "Otto V the Tall",
+			"wiki": "Otto_V,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1267",
+			"to": "1298",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Otto V, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"wd": "Q1937866",
+			"name": "Otto VI the Short",
+			"wiki": "Otto_VI,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1267",
+			"to": "1286",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Otto VI, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"wd": "Q571375",
+			"name": "Albert III",
+			"wiki": "Albert_III,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1267",
+			"to": "1300",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Albert III, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"name": "Conrad II",
+			"from": "1281",
+			"to": "1308",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q69761",
+			"name": "Herman the Tall",
+			"wiki": "Herman,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1298",
+			"to": "1308",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Herman, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"wd": "Q3492126",
+			"name": "Beatrice",
+			"wiki": "Beatrice_of_Brandenburg",
+			"from": "1298",
+			"to": "1316",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Beatrice of Brandenburg"
+		},
+		{
+			"wd": "Q813296",
+			"name": "Beatrice",
+			"wiki": "Beatrix_of_Brandenburg",
+			"from": "1300",
+			"to": "1314",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Beatrix of Brandenburg"
+		},
+		{
+			"name": "John IV",
+			"from": "1304",
+			"to": "1305",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q555384",
+			"name": "Henry I Lackland",
+			"wiki": "Henry_I,_Margrave_of_Brandenburg",
+			"from": "1308",
+			"to": "1318",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Henry I, Margrave of Brandenburg-Stendal"
+		},
+		{
+			"wd": "Q557218",
+			"name": "John V the Illustrious",
+			"wiki": "John_V,_Margrave_of_Brandenburg-Salzwedel",
+			"from": "1308",
+			"to": "1317",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "John V, Margrave of Brandenburg-Salzwedel"
+		},
+		{
+			"name": "Matilda",
+			"from": "1308",
+			"to": "1329",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"name": "Agnes",
+			"from": "1308",
+			"to": "1334",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"name": "Judith",
+			"from": "1308",
+			"to": "1353",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			}
+		},
+		{
+			"wd": "Q565434",
+			"name": "Waldemar the Great",
+			"wiki": "Waldemar,_Margrave_of_Brandenburg-Stendal",
+			"from": "1305",
+			"to": "1318",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Waldemar"
+		},
+		{
+			"wd": "Q565434",
+			"name": "Waldemar the Great",
+			"wiki": "Waldemar,_Margrave_of_Brandenburg-Stendal",
+			"from": "1318",
+			"to": "1319",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Waldemar"
+		},
+		{
+			"wd": "Q657689",
+			"name": "Henry II the Child",
+			"wiki": "Henry_II,_Margrave_of_Brandenburg",
+			"from": "1319",
+			"to": "1320",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Henry II, Margrave of Brandenburg-Stendal"
+		},
+		{
+			"wd": "Q3078144",
+			"name": "Sophia",
+			"wiki": "Sophia_of_Brandenburg",
+			"from": "1320",
+			"to": "1356",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Ascania / Table of rulers"
+			},
+			"label": "Sophia of Brandenburg-Stendal"
+		},
+		{
+			"wd": "Q61473",
+			"name": "Louis I the Brandenburger",
+			"wiki": "Louis_V,_Duke_of_Bavaria",
+			"from": "1323",
+			"to": "1351",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Wittelsbach"
+			},
+			"label": "Louis V, Duke of Bavaria"
+		},
+		{
+			"wd": "Q60831",
+			"name": "Louis II the Roman",
+			"wiki": "Louis_VI_the_Roman",
+			"from": "1351",
+			"to": "1365",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Wittelsbach"
+			},
+			"label": "Louis II, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q702205",
+			"name": "Otto the Lazy",
+			"wiki": "Otto_V,_Duke_of_Bavaria",
+			"from": "1365",
+			"to": "1373",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Wittelsbach"
+			},
+			"label": "Otto V, Duke of Bavaria"
+		},
+		{
+			"wd": "Q152148",
+			"name": "Wenceslaus",
+			"wiki": "Wenceslaus,_King_of_the_Romans",
+			"from": "1373-10-02",
+			"to": "1378-11-29",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / Luxembourg Dynasty"
+			},
+			"label": "Wenceslaus IV of Bohemia"
+		},
+		{
+			"wd": "Q57124",
+			"name": "Sigismund",
+			"wiki": "Sigismund,_Holy_Roman_Emperor",
+			"from": "1378-11-29",
+			"to": "1388",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / Luxembourg Dynasty"
+			}
+		},
+		{
+			"wd": "Q158181",
+			"name": "Jobst",
+			"wiki": "Jobst_of_Moravia",
+			"from": "1388",
+			"to": "1411-01-16",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / Luxembourg Dynasty"
+			},
+			"label": "Jobst of Moravia"
+		},
+		{
+			"name": "Sigismund",
+			"from": "1411-01-16",
+			"to": "1415-04-30",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / Luxembourg Dynasty"
+			}
+		},
+		{
+			"wd": "Q61336",
+			"name": "Frederick I",
+			"wiki": "Frederick_I,_Elector_of_Brandenburg",
+			"from": "1415-04-30",
+			"to": "1440-09-20",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Frederick I, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q61336",
+			"name": "Frederick I",
+			"wiki": "Frederick_I,_Elector_of_Brandenburg",
+			"from": "1417",
+			"to": "1426",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Frederick I, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q524105",
+			"name": "John the Alchemist",
+			"wiki": "John,_Margrave_of_Brandenburg-Kulmbach",
+			"from": "1426",
+			"to": "1440",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "John, Margrave of Brandenburg-Kulmbach"
+		},
+		{
+			"wd": "Q701736",
+			"name": "Frederick II Irontooth",
+			"wiki": "Frederick_II,_Elector_of_Brandenburg",
+			"from": "1440-09-20",
+			"to": "1471-02-10",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Frederick II, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q453771",
+			"name": "Albert I Achilles",
+			"wiki": "Albert_III_Achilles,_Elector_of_Brandenburg",
+			"from": "1471-02-10",
+			"to": "1486-03-11",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Albrecht III Achilles, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q702209",
+			"name": "John Cicero",
+			"wiki": "John_Cicero,_Elector_of_Brandenburg",
+			"from": "1486-03-11",
+			"to": "1499-01-09",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "John Cicero, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q61814",
+			"name": "Joachim I Nestor",
+			"wiki": "Joachim_I_Nestor,_Elector_of_Brandenburg",
+			"from": "1499-01-09",
+			"to": "1535-07-11",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Joachim I Nestor, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q506527",
+			"name": "Joachim II Hector",
+			"wiki": "Joachim_II_Hector,_Elector_of_Brandenburg",
+			"from": "1535-07-11",
+			"to": "1571-01-03",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Joachim II Hector, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q505918",
+			"name": "John George",
+			"wiki": "John_George,_Elector_of_Brandenburg",
+			"from": "1571-01-03",
+			"to": "1598-01-08",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "John George, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q57920",
+			"name": "Joachim Frederick",
+			"wiki": "Joachim_Frederick,_Elector_of_Brandenburg",
+			"from": "1598-01-08",
+			"to": "1608-07-18",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Joachim Frederick, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q40746",
+			"name": "John Sigismund",
+			"wiki": "John_Sigismund,_Elector_of_Brandenburg",
+			"from": "1608-07-18",
+			"to": "1619-11-03",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "John Sigismund, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q166675",
+			"name": "George William I",
+			"wiki": "George_William,_Elector_of_Brandenburg",
+			"from": "1619-11-03",
+			"to": "1640-12-01",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "George William, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q152727",
+			"name": "Frederick William I the Great Elector",
+			"wiki": "Frederick_William,_the_Great_Elector",
+			"from": "1640-12-01",
+			"to": "1688-04-29",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Frederick William of Brandenburg"
+		},
+		{
+			"wd": "Q151826",
+			"name": "Frederick III",
+			"wiki": "Frederick_I_of_Prussia",
+			"from": "1688-04-29",
+			"to": "1713-02-25",
+			"src": {
+				"page": "List_of_margraves_and_electors_of_Brandenburg",
+				"rev": 1389592717,
+				"section": "Margraves and Electors of Brandenburg / House of Hohenzollern / Table of rulers"
+			},
+			"label": "Frederick I of Prussia"
+		}
+	]
+}

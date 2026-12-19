@@ -1,0 +1,164 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q3855328",
+			"name": "Ahmad ibn Ziyadat Allah ibn Qurhub",
+			"from": "912",
+			"to": "916",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ahmad_ibn_Ziyadat_Allah_ibn_Qurhub"
+		},
+		{
+			"wd": "Q84607560",
+			"name": "Salim ibn Asad ibn Abi Rashid",
+			"from": "917",
+			"to": "937",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Salim_ibn_Asad_ibn_Abi_Rashid"
+		},
+		{
+			"wd": "Q84607480",
+			"name": "Khalil ibn Ishaq al-Tamimi",
+			"from": "937",
+			"to": "941",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Khalil_ibn_Ishaq_al-Tamimi"
+		},
+		{
+			"wd": "Q367767",
+			"name": "Al-Hasan ibn Ali al-Kalbi",
+			"from": "948",
+			"to": "953",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Al-Hasan_ibn_Ali_al-Kalbi"
+		},
+		{
+			"wd": "Q78494975",
+			"name": "Ahmad ibn al-Hasan al-Kalbi",
+			"from": "954",
+			"to": "969",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ahmad_ibn_al-Hasan_al-Kalbi"
+		},
+		{
+			"wd": "Q335628",
+			"name": "Abu'l-Qasim Ali ibn al-Hasan al-Kalbi",
+			"from": "970-06-23",
+			"to": "982-07-13",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abu'l-Qasim_Ali_ibn_al-Hasan_al-Kalbi",
+			"label": "Abu al-Qasim"
+		},
+		{
+			"name": "Jabir ibn Ali ibn al-Kalbi",
+			"from": "982",
+			"to": "983",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Ja'far I ibn Muhammad ibn al-Kalbi",
+			"from": "983",
+			"to": "985",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Abdallah ibn Muhammad ibn al-Kalbi",
+			"from": "985",
+			"to": "990",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q13195336",
+			"name": "Thiqat al-Dawla",
+			"from": "990",
+			"to": "998",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Thiqat_al-Dawla",
+			"label": "Yusuf al-Kalbi"
+		},
+		{
+			"name": "Ja'far II ibn al-Kalbi",
+			"from": "998",
+			"to": "1019",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "al-Akhal",
+			"from": "1019",
+			"to": "1037",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q307578",
+			"name": "Abdallah",
+			"from": "1037",
+			"to": "1040",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abdallah",
+			"label": "Abdullah"
+		},
+		{
+			"name": "Hasan as-Samsam",
+			"from": "1040",
+			"to": "1053",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		}
+	]
+}

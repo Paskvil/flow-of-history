@@ -123,9 +123,9 @@ const NOT_A_PERSON = "wd:Q13406463 wd:Q164950 wd:Q8436 wd:Q13417114 wd:Q2981234 
 async function withWikidata(rulers) {
 	const ids = await wikidataIds(rulers.flatMap((r) => (r.wiki ? [r.wiki] : [])));
 	for (const r of rulers) if (ids.has(r.wiki)) r.wd = ids.get(r.wiki);
-	// the person's common name ("Philip II of Spain", not Milan's "Philip I"): the build shows it, `name` stays as the page has it
+	// the person's common name, English or else the all-language "mul" label (Charlemagne has only that) ("Philip II of Spain", not Milan's "Philip I"): the build shows it, `name` stays as the page has it
 	const wds = [...new Set(rulers.flatMap((r) => (r.wd ? [r.wd] : [])))];
-	const rows = await batched(wds, 500, (values) => `SELECT ?p ?l ?bad WHERE { VALUES ?p { ${values} } OPTIONAL { ?p rdfs:label ?l FILTER(LANG(?l) = "en") }
+	const rows = await batched(wds, 500, (values) => `SELECT ?p ?l ?bad WHERE { VALUES ?p { ${values} } OPTIONAL { ?p rdfs:label ?en FILTER(LANG(?en) = "en") } OPTIONAL { ?p rdfs:label ?mul FILTER(LANG(?mul) = "mul") } BIND(COALESCE(?en, ?mul) AS ?l)
 		BIND(EXISTS { ?p wdt:P31 ?c VALUES ?c { ${NOT_A_PERSON} } } AS ?bad) }`);
 	const labels = new Map(rows.flatMap((r) => (r.l ? [[r.p, r.l]] : [])));
 	// a link to a list, a dynasty or a surname is no person (the Sealand kings all linked "First Sealand dynasty"): keep the link, drop the id

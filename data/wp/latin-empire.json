@@ -1,0 +1,95 @@
+{
+	"rulers": [
+		{
+			"wd": "Q298896",
+			"name": "Baldwin I",
+			"wiki": "Baldwin_I,_Latin_Emperor",
+			"from": "1204-05-09",
+			"to": "1205-04-14",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Baldwin I of Constantinople"
+		},
+		{
+			"wd": "Q269235",
+			"name": "Henry",
+			"wiki": "Henry_of_Flanders",
+			"from": "1206-08-20",
+			"to": "1216-06-11",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Henry of Flanders"
+		},
+		{
+			"wd": "Q232147",
+			"name": "Yolanda",
+			"wiki": "Yolanda,_Latin_Empress",
+			"from": "1217",
+			"to": "1219-09",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Yolanda of Flanders"
+		},
+		{
+			"wd": "Q354672",
+			"name": "Peter",
+			"wiki": "Peter_II_of_Courtenay",
+			"from": "1217",
+			"to": "1217",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Peter II of Courtenay"
+		},
+		{
+			"wd": "Q365620",
+			"name": "Robert I",
+			"wiki": "Robert_I,_Latin_Emperor",
+			"from": "1221-05-25",
+			"to": "1228",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Robert of Courtenay"
+		},
+		{
+			"wd": "Q269573",
+			"name": "Baldwin II",
+			"wiki": "Baldwin_II,_Latin_Emperor",
+			"from": "1228",
+			"to": "1261-07-25",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "Baldwin II of Constantinople"
+		},
+		{
+			"wd": "Q332704",
+			"name": "John",
+			"wiki": "John_of_Brienne",
+			"from": "1229-04-09",
+			"to": "1237-03-23",
+			"src": {
+				"page": "Latin_Emperor",
+				"rev": 1387190693,
+				"section": "Latin emperors of Constantinople, 1204–1261"
+			},
+			"label": "John of Brienne"
+		}
+	]
+}

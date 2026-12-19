@@ -1,0 +1,355 @@
+{
+	"rulers": [
+		{
+			"wd": "Q82339",
+			"name": "Clovis I",
+			"wiki": "Clovis_I",
+			"from": "509?",
+			"to": "511-11-27",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751)"
+			}
+		},
+		{
+			"wd": "Q28984",
+			"name": "Chlothar I",
+			"wiki": "Chlothar_I",
+			"from": "511-12",
+			"to": "561-12",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751)"
+			},
+			"label": "Clothar I"
+		},
+		{
+			"wd": "Q243118",
+			"name": "Chilperic I",
+			"wiki": "Chilperic_I",
+			"from": "561-12",
+			"to": "584-09",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751)"
+			}
+		},
+		{
+			"wd": "Q209118",
+			"name": "Chlothar II",
+			"wiki": "Chlothar_II",
+			"from": "584-09",
+			"to": "629-09",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751)"
+			}
+		},
+		{
+			"wd": "Q109860",
+			"name": "Dagobert I",
+			"wiki": "Dagobert_I",
+			"from": "623-03",
+			"to": "639-01-19",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751)"
+			}
+		},
+		{
+			"wd": "Q309919",
+			"name": "Clovis II",
+			"wiki": "Clovis_II",
+			"from": "639-01-19",
+			"to": "657-10",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Neustria"
+			}
+		},
+		{
+			"wd": "Q309922",
+			"name": "Chlothar III",
+			"wiki": "Chlothar_III",
+			"from": "657-10",
+			"to": "673-04",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Neustria"
+			}
+		},
+		{
+			"wd": "Q295175",
+			"name": "Theuderic III",
+			"wiki": "Theuderic_III",
+			"from": "675",
+			"to": "691",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Neustria"
+			}
+		},
+		{
+			"wd": "Q309909",
+			"name": "Childeric II",
+			"wiki": "Childeric_II",
+			"from": "662",
+			"to": "675-10",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Kings in Austrasia"
+			}
+		},
+		{
+			"wd": "Q309934",
+			"name": "Clovis IV",
+			"wiki": "Clovis_IV",
+			"from": "691",
+			"to": "695",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			}
+		},
+		{
+			"wd": "Q109223",
+			"name": "Childebert IV \"the Just\"",
+			"wiki": "Childebert_IV",
+			"from": "695",
+			"to": "711-04-14",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			},
+			"label": "Childebert III"
+		},
+		{
+			"wd": "Q109248",
+			"name": "Dagobert III",
+			"wiki": "Dagobert_III",
+			"from": "711-04-14",
+			"to": "715",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			}
+		},
+		{
+			"wd": "Q109240",
+			"name": "Chilperic II Daniel",
+			"wiki": "Chilperic_II",
+			"from": "715",
+			"to": "721-02-13",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			},
+			"label": "Chilperic II"
+		},
+		{
+			"wd": "Q108331",
+			"name": "Theuderic IV",
+			"wiki": "Theuderic_IV",
+			"from": "721-02-13",
+			"to": "737-04",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			}
+		},
+		{
+			"wd": "Q295157",
+			"name": "Childeric III",
+			"wiki": "Childeric_III",
+			"from": "743-02",
+			"to": "751-11",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Merovingian dynasty (509–751) / Puppet kings (639–751) / Successors of Theuderic III (691–751)"
+			}
+		},
+		{
+			"wd": "Q81212",
+			"name": "Pepin \"the Short\"",
+			"wiki": "Pepin_the_Short",
+			"from": "751-11",
+			"to": "768-09-24",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Pepin the Short"
+		},
+		{
+			"wd": "Q3044",
+			"name": "Charles I \"the Great\"",
+			"wiki": "Charlemagne",
+			"from": "768-09-24",
+			"to": "814-01-28",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Charlemagne"
+		},
+		{
+			"wd": "Q283107",
+			"name": "Charles the Younger",
+			"wiki": "Charles_the_Younger",
+			"from": "800-12-25",
+			"to": "811-12-04",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			}
+		},
+		{
+			"wd": "Q43974",
+			"name": "Louis I \"the Pious\"",
+			"wiki": "Louis_the_Pious",
+			"from": "814-01-28",
+			"to": "840-06-20",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Louis the Pious"
+		},
+		{
+			"wd": "Q71231",
+			"name": "Charles II \"the Bald\"",
+			"wiki": "Charles_the_Bald",
+			"from": "843-08-10",
+			"to": "877-10-06",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Charles the Bald"
+		},
+		{
+			"wd": "Q182840",
+			"name": "Louis II \"the Stammerer\"",
+			"wiki": "Louis_the_Stammerer",
+			"from": "877-10-06",
+			"to": "879-04-10",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Louis the Stammerer"
+		},
+		{
+			"wd": "Q193112",
+			"name": "Louis III",
+			"wiki": "Louis_III_of_France",
+			"from": "879-04-10",
+			"to": "882-08-05",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Louis III of France"
+		},
+		{
+			"wd": "Q192846",
+			"name": "Carloman II",
+			"wiki": "Carloman_II",
+			"from": "879-04-10",
+			"to": "884-12-06",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Carloman II of France"
+		},
+		{
+			"wd": "Q187519",
+			"name": "Charles III \"the Simple\"",
+			"wiki": "Charles_the_Simple",
+			"from": "898-01-03",
+			"to": "922-06-29",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Charles the Simple"
+		},
+		{
+			"wd": "Q193658",
+			"name": "Louis IV \"from Overseas\"",
+			"wiki": "Louis_IV_of_France",
+			"from": "936-06-19",
+			"to": "954-09-10",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Louis IV of France"
+		},
+		{
+			"wd": "Q242832",
+			"name": "Lothair",
+			"wiki": "Lothair_of_France",
+			"from": "954-09-10",
+			"to": "986-03-02",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Lothair of France"
+		},
+		{
+			"wd": "Q205289",
+			"name": "Louis V \"the Do-Nothing\"",
+			"wiki": "Louis_V_of_France",
+			"from": "986-03-02",
+			"to": "987-05-22",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Louis V of France"
+		},
+		{
+			"wd": "Q150712",
+			"name": "Charles III \" the Fat\"",
+			"wiki": "Charles_the_Fat",
+			"from": "876-08-28",
+			"to": "887-11",
+			"src": {
+				"page": "List_of_Frankish_kings",
+				"rev": 1387866409,
+				"section": "Carolingian dynasty (751–987)"
+			},
+			"label": "Charles the Fat"
+		}
+	]
+}

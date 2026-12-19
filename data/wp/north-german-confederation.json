@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q150652",
+			"name": "Wilhelm I",
+			"from": "1867-07-01",
+			"to": "1870-12-31",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Wilhelm_I"
+		}
+	]
+}

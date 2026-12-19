@@ -1,0 +1,116 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q1064913",
+			"name": "Ur-Nanshe",
+			"from": "-2549?",
+			"to": "-2489?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ur-Nanshe"
+		},
+		{
+			"wd": "Q423840",
+			"name": "Akurgal",
+			"from": "-2489?",
+			"to": "-2454?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Akurgal"
+		},
+		{
+			"wd": "Q352544",
+			"name": "Eannatum",
+			"from": "-2454?",
+			"to": "-2439?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Eannatum"
+		},
+		{
+			"wd": "Q887355",
+			"name": "Enannatum I",
+			"from": "-2439?",
+			"to": "-2414?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Enannatum_I",
+			"label": "En-anna-tum I"
+		},
+		{
+			"wd": "Q379896",
+			"name": "Entemena",
+			"from": "-2414?",
+			"to": "-2404?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Entemena"
+		},
+		{
+			"wd": "Q1339935",
+			"name": "Enannatum II",
+			"from": "-2404?",
+			"to": "-2391?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Enannatum_II",
+			"label": "Eannatum II"
+		},
+		{
+			"wd": "Q2348316",
+			"name": "Enentarzi",
+			"from": "-2391?",
+			"to": "-2379?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Enentarzi",
+			"label": "Enetarzi"
+		},
+		{
+			"wd": "Q1876002",
+			"name": "Lugalanda",
+			"from": "-2379?",
+			"to": "-2370?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Lugalanda"
+		},
+		{
+			"wd": "Q315698",
+			"name": "Urukagina",
+			"from": "-2370?",
+			"to": "-2367?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Urukagina"
+		}
+	]
+}
