@@ -1,0 +1,29 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q159591",
+			"name": "Alexander of Battenberg",
+			"from": "1879-04-29",
+			"to": "1886-09-07",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alexander_of_Battenberg"
+		},
+		{
+			"wd": "Q151667",
+			"name": "Ferdinand I of Bulgaria",
+			"from": "1887-07-07",
+			"to": "1908-10-05",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ferdinand_I_of_Bulgaria"
+		}
+	]
+}
