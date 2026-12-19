@@ -103,7 +103,7 @@ export const text = (html) =>
 		.trim();
 
 /** the first article link in a cell -> { wiki, name } */
-const TITLE_LINK = /^(king|queen|emperor|empress|tsar|tsaritsa|prince|princess|grand prince|duke|duchess|grand duke|sultan|khan|shah|emir|caliph|president|regent)(\s+of\s+[^,]+)?$/i;
+const TITLE_LINK = /^(bl\.|blessed|st\.|saint|venerable|servant of god|king|queen|emperor|empress|tsar|tsaritsa|prince|princess|grand prince|duke|duchess|grand duke|sultan|khan|shah|emir|caliph|president|regent)(\s+of\s+[^,]+)?$/i;
 function link(html) {
 	for (const m of html.matchAll(/<a [^>]*href="\/wiki\/([^"#]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
 		const wiki = decodeURIComponent(m[1]);
@@ -136,7 +136,14 @@ export function reign(s) {
 		}); // "1255-56" ends in 1256, "109-89 BC" is two years
 	// a bare "12" is a day - unless no month is written anywhere ("1 – 58", Iberia); "2nd" is no year
 	const dated = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(t);
-	const found = [...t.matchAll(YEAR)].filter((m) => m[3].length > 2 || m[2] || m[5] || m[4] || (!dated && !/^0/.test(m[3]) && !/^(st|nd|rd|th)/i.test(t.slice(m.index + m[0].length))));
+	// in a BC cell a short number is a year unless a month follows ("c. March 51–13 January 47 BC": 13 is the day)
+	const bcCell = /\bBCE?\b/.test(t);
+	const after = (m) => t.slice(m.index + m[0].length);
+	const found = [...t.matchAll(YEAR)].filter(
+		(m) =>
+			m[3].length > 2 || m[2] || m[5] || m[4] ||
+			(!/^0/.test(m[3]) && !/^(st|nd|rd|th)/i.test(after(m)) && (!dated || (bcCell && !/^\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(after(m))))),
+	);
 	if (!found.length) return null;
 	const era = [...found].reverse().find((m) => m[5])?.[5];
 	const ends = found.slice(0, 2).map((m) => {
@@ -168,11 +175,11 @@ export function reign(s) {
 
 // --- tables -----------------------------------------------------------------------
 const NAME_HEAD = /^(name|ruler|signore|lord|king|queen|monarch|emperor|empress|khan|sultan|caliph|pope|doge|tsar|duke|prince|count|incumbent|reign name|personal name|sovereign|governor|president|chairman|leader|secretary|stadtholder|regent)/i;
-const REIGN_HEAD = /(reign|rule[ds]?\b|term|tenure|dates|years|period)/i;
+const REIGN_HEAD = /(pontificate|reign|rule[ds]?\b|term|tenure|dates|years|period)/i;
 const TITLE_ONLY = /^(bey|beg|khan|sultan|shah|king|queen|emperor|duke|prince|emir|caliph|tsar|regent|president)$/i; // a title column, not a name
 const FROM_HEAD = /(from|start|began|accession|since|took office|assumed office|entered office)/i;
 const UNTIL_HEAD = /(until|\bto\b|end|left office)/i;
-const NOTES_HEAD = /(note|status|remark|comment|description|event|succession|relation|ref|birth|born|death|died|marriage|spouse|consort|issue)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
+const NOTES_HEAD = /(\bage\b|note|status|remark|comment|description|event|succession|relation|ref|birth|born|death|died|marriage|spouse|consort|issue)/i; // never the reign column (an overlord's reign in "vassal of X (r. ...)")
 
 /** a table as a grid of { html, text } cells, rowspan/colspan expanded */
 function grid(tableHtml) {
@@ -307,7 +314,7 @@ export function rulersFromPage(html, filters, where) {
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
 				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text)?.to ?? span.to };
 				const l = link(nc.html);
-				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").trim();
+				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(/\s*\[\s*[a-z]{2,3}\s*\]/g, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
 				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
 			}

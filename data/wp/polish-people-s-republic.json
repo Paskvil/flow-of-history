@@ -1,0 +1,76 @@
+{
+	"rulers": [
+		{
+			"wd": "Q712459",
+			"name": "Aleksander Zawadzki",
+			"wiki": "Aleksander_Zawadzki",
+			"from": "1952-11-20",
+			"to": "1964-08-07",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		},
+		{
+			"wd": "Q545740",
+			"name": "Edward Ochab",
+			"wiki": "Edward_Ochab",
+			"from": "1964-08-12",
+			"to": "1968-04-10",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		},
+		{
+			"wd": "Q706178",
+			"name": "Marian Spychalski",
+			"wiki": "Marian_Spychalski",
+			"from": "1968-04-10",
+			"to": "1970-12-23",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		},
+		{
+			"wd": "Q434797",
+			"name": "Józef Cyrankiewicz",
+			"wiki": "Józef_Cyrankiewicz",
+			"from": "1970-12-23",
+			"to": "1972-03-28",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		},
+		{
+			"wd": "Q315701",
+			"name": "Henryk Jabłoński",
+			"wiki": "Henryk_Jabłoński",
+			"from": "1972-03-28",
+			"to": "1985-11-06",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		},
+		{
+			"wd": "Q55834",
+			"name": "Wojciech Jaruzelski",
+			"wiki": "Wojciech_Jaruzelski",
+			"from": "1985-11-06",
+			"to": "1989-07-19",
+			"src": {
+				"page": "List_of_heads_of_state_of_Poland",
+				"rev": 1388524839,
+				"section": "Polish People's Republic (1944–1989) / Chairman of the Council of State"
+			}
+		}
+	]
+}

@@ -1,0 +1,199 @@
+{
+	"rulers": [
+		{
+			"wd": "Q40433",
+			"name": "Albert",
+			"wiki": "Albert,_Duke_of_Prussia",
+			"from": "1525-04-10",
+			"to": "1568-03-20",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "Albert, Duke in Prussia"
+		},
+		{
+			"wd": "Q40647",
+			"name": "Albert Frederick",
+			"wiki": "Albert_Frederick,_Duke_of_Prussia",
+			"from": "1568-03-20",
+			"to": "1618-08-27",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "Albert Frederick of Prussia"
+		},
+		{
+			"wd": "Q40746",
+			"name": "John Sigismund",
+			"wiki": "John_Sigismund,_Elector_of_Brandenburg",
+			"from": "1618-08-27",
+			"to": "1619-12-23",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "John Sigismund, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q166675",
+			"name": "George William",
+			"wiki": "George_William,_Elector_of_Brandenburg",
+			"from": "1619-12-23",
+			"to": "1640-12-01",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "George William, Elector of Brandenburg"
+		},
+		{
+			"wd": "Q152727",
+			"name": "Frederick William",
+			"wiki": "Frederick_William,_the_Great_Elector",
+			"from": "1640-12-01",
+			"to": "1688-04-29",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "Frederick William of Brandenburg"
+		},
+		{
+			"wd": "Q151826",
+			"name": "Frederick I",
+			"wiki": "Frederick_I_of_Prussia",
+			"from": "1688-04-29",
+			"to": "1701-01-18",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Duchy of Prussia (1525–1701)"
+			},
+			"label": "Frederick I of Prussia"
+		},
+		{
+			"wd": "Q151826",
+			"name": "Frederick I",
+			"wiki": "Frederick_I_of_Prussia",
+			"from": "1701-01-18",
+			"to": "1713-02-25",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Frederick I of Prussia"
+		},
+		{
+			"wd": "Q105013",
+			"name": "Frederick William I",
+			"wiki": "Frederick_William_I_of_Prussia",
+			"from": "1713-02-25",
+			"to": "1740-05-31",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Friedrich Wilhelm I of Prussia"
+		},
+		{
+			"wd": "Q33550",
+			"name": "Frederick II",
+			"wiki": "Frederick_the_Great",
+			"from": "1740-05-31",
+			"to": "1786-08-17",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Frederick II of Prussia"
+		},
+		{
+			"wd": "Q152229",
+			"name": "Frederick William II",
+			"wiki": "Frederick_William_II_of_Prussia",
+			"from": "1786-08-17",
+			"to": "1797-11-16",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Friedrich Wilhelm II of Prussia"
+		},
+		{
+			"wd": "Q37134",
+			"name": "Frederick William III",
+			"wiki": "Frederick_William_III",
+			"from": "1797-11-16",
+			"to": "1840-06-07",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Frederick William III of Prussia"
+		},
+		{
+			"wd": "Q57180",
+			"name": "Frederick William IV",
+			"wiki": "Frederick_William_IV",
+			"from": "1840-06-07",
+			"to": "1861-01-02",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Frederick William IV of Prussia"
+		},
+		{
+			"wd": "Q150652",
+			"name": "William I",
+			"wiki": "Wilhelm_I",
+			"from": "1861-01-02",
+			"to": "1888-03-09",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Wilhelm I"
+		},
+		{
+			"wd": "Q58600",
+			"name": "Frederick III",
+			"wiki": "Frederick_III,_German_Emperor",
+			"from": "1888-03-09",
+			"to": "1888-06-15",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Frederick III, German Emperor"
+		},
+		{
+			"wd": "Q2677",
+			"name": "William II",
+			"wiki": "Wilhelm_II",
+			"from": "1888-06-15",
+			"to": "1918-11-09",
+			"src": {
+				"page": "List_of_Prussian_monarchs",
+				"rev": 1391745862,
+				"section": "Kingdom of Prussia (1701–1918)"
+			},
+			"label": "Wilhelm II"
+		}
+	]
+}

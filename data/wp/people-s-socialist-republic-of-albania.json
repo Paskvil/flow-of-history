@@ -1,0 +1,40 @@
+{
+	"rulers": [
+		{
+			"wd": "Q560630",
+			"name": "Omer Nishani",
+			"wiki": "Omer_Nishani",
+			"from": "1944-05-26",
+			"to": "1953-08-01",
+			"src": {
+				"page": "List_of_heads_of_state_of_Albania",
+				"rev": 1392094964,
+				"section": "Heads of state / People's Socialist Republic of Albania (1944–1991)"
+			}
+		},
+		{
+			"wd": "Q212666",
+			"name": "Haxhi Lleshi",
+			"wiki": "Haxhi_Lleshi",
+			"from": "1953-08-01",
+			"to": "1982-11-22",
+			"src": {
+				"page": "List_of_heads_of_state_of_Albania",
+				"rev": 1392094964,
+				"section": "Heads of state / People's Socialist Republic of Albania (1944–1991)"
+			}
+		},
+		{
+			"wd": "Q156833",
+			"name": "Ramiz Alia",
+			"wiki": "Ramiz_Alia",
+			"from": "1982-11-22",
+			"to": "1991-04-29",
+			"src": {
+				"page": "List_of_heads_of_state_of_Albania",
+				"rev": 1392094964,
+				"section": "Heads of state / People's Socialist Republic of Albania (1944–1991)"
+			}
+		}
+	]
+}

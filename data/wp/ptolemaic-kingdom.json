@@ -1,0 +1,422 @@
+{
+	"rulers": [
+		{
+			"wd": "Q168261",
+			"name": "Ptolemy I Soter",
+			"wiki": "Ptolemy_I_Soter",
+			"from": "-303",
+			"to": "-281",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q39576",
+			"name": "Ptolemy II Philadelphus",
+			"wiki": "Ptolemy_II_Philadelphus",
+			"from": "-283",
+			"to": "-245",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q40234",
+			"name": "Arsinoe II Philadelphos",
+			"wiki": "Arsinoe_II",
+			"from": "-272?",
+			"to": "-269",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Arsinoe II"
+		},
+		{
+			"wd": "Q1934546",
+			"name": "Ptolemy Epigonos",
+			"wiki": "Ptolemy_Epigonos",
+			"from": "-266?",
+			"to": "-258",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q39602",
+			"name": "Ptolemy III Euergetes",
+			"wiki": "Ptolemy_III_Euergetes",
+			"from": "-245",
+			"to": "-221",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q40010",
+			"name": "Berenice II Euergetis",
+			"wiki": "Berenice_II",
+			"from": "-245?",
+			"to": "-220",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Berenice II"
+		},
+		{
+			"wd": "Q39595",
+			"name": "Ptolemy IV Philopator",
+			"wiki": "Ptolemy_IV_Philopator",
+			"from": "-221",
+			"to": "-203",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q40258",
+			"name": "Arsinoe III Thea Philopator",
+			"wiki": "Arsinoe_III",
+			"from": "-219?",
+			"to": "-203",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Arsinoe III of Egypt"
+		},
+		{
+			"wd": "Q39957",
+			"name": "Ptolemy V Epiphanes Eucharistus",
+			"wiki": "Ptolemy_V_Epiphanes",
+			"from": "-209",
+			"to": "-179",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy V Epiphanes"
+		},
+		{
+			"wd": "Q40252",
+			"name": "Cleopatra I Thea Epiphanes Syra",
+			"wiki": "Cleopatra_I_Syra",
+			"from": "-192?",
+			"to": "-176",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra I Syra"
+		},
+		{
+			"wd": "Q39952",
+			"name": "Ptolemy VI Philometor",
+			"wiki": "Ptolemy_VI_Philometor",
+			"from": "-179",
+			"to": "-163",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy VI"
+		},
+		{
+			"wd": "Q3350",
+			"name": "Ptolemy VIII Euergetes II Tryphon\n\"Physcon\"",
+			"wiki": "Ptolemy_VIII_Physcon",
+			"from": "-169",
+			"to": "-162",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy VIII Physcon"
+		},
+		{
+			"wd": "Q40247",
+			"name": "Cleopatra II Philometor Soteira",
+			"wiki": "Cleopatra_II",
+			"from": "-169",
+			"to": "-163",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra II of Egypt"
+		},
+		{
+			"wd": "Q888492",
+			"name": "Ptolemy Eupator",
+			"wiki": "Ptolemy_Eupator",
+			"from": "-151",
+			"to": "-151",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q40003",
+			"name": "Cleopatra III Euergetis",
+			"wiki": "Cleopatra_III",
+			"from": "-139?",
+			"to": "-129",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra III of Egypt"
+		},
+		{
+			"wd": "Q3340",
+			"name": "Ptolemy IX Soter II\n\"Lathyros\"",
+			"wiki": "Ptolemy_IX_Soter",
+			"from": "-115",
+			"to": "-106",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy IX Lathyros"
+		},
+		{
+			"wd": "Q3345",
+			"name": "Ptolemy X Alexander I",
+			"wiki": "Ptolemy_X_Alexander_I",
+			"from": "-106",
+			"to": "-87",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q231688",
+			"name": "Berenice III",
+			"wiki": "Berenice_III",
+			"from": "-100",
+			"to": "-87",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q39996",
+			"name": "Ptolemy XI Alexander II",
+			"wiki": "Ptolemy_XI_Alexander_II",
+			"from": "-79",
+			"to": "-79",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q39991",
+			"name": "Ptolemy XII Neos Dionysus\n\"Auletes\"",
+			"wiki": "Ptolemy_XII_Auletes",
+			"from": "-79",
+			"to": "-57",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy XII Auletes"
+		},
+		{
+			"wd": "Q40242",
+			"name": "Cleopatra V Tryphaena",
+			"wiki": "Cleopatra_V",
+			"from": "-79",
+			"to": "-68",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra V of Egypt"
+		},
+		{
+			"wd": "Q40020",
+			"name": "Cleopatra VI Tryphaena II",
+			"wiki": "Cleopatra_VI",
+			"from": "-57",
+			"to": "-56",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra VI of Egypt"
+		},
+		{
+			"wd": "Q40022",
+			"name": "Berenice IV Epiphaneia",
+			"wiki": "Berenice_IV",
+			"from": "-57",
+			"to": "-54",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Berenice IV of Egypt"
+		},
+		{
+			"wd": "Q40060",
+			"name": "Seleucus Kybiosactes",
+			"wiki": "Seleucus_VII_Philometor",
+			"from": "-56?",
+			"to": "0",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Seleucus VII Kybiosaktes"
+		},
+		{
+			"wd": "Q632595",
+			"name": "Archelaus",
+			"wiki": "Archelaus_(high_priest_of_Comana_Cappadocia)",
+			"from": "-55",
+			"to": "-54",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q635",
+			"name": "Cleopatra VII Thea Philopator",
+			"wiki": "Cleopatra",
+			"from": "-50",
+			"to": "-29",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Cleopatra"
+		},
+		{
+			"wd": "Q39938",
+			"name": "Ptolemy XIII Theos Philopator",
+			"wiki": "Ptolemy_XIII_Theos_Philopator",
+			"from": "-50",
+			"to": "-46",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			}
+		},
+		{
+			"wd": "Q40013",
+			"name": "Arsinoe IV",
+			"wiki": "Arsinoe_IV",
+			"from": "-47",
+			"to": "-46",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Arsinoe IV of Egypt"
+		},
+		{
+			"wd": "Q40017",
+			"name": "Ptolemy XIV Philopator",
+			"wiki": "Ptolemy_XIV_Philopator",
+			"from": "-46",
+			"to": "-43",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Ptolemy XIV of Egypt"
+		},
+		{
+			"wd": "Q39589",
+			"name": "Ptolemy XV Caesar\n\"Caesarion\"",
+			"wiki": "Caesarion",
+			"from": "-43",
+			"to": "-29",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic)"
+			},
+			"label": "Caesarion"
+		},
+		{
+			"wd": "Q878952",
+			"name": "Horwennefer",
+			"wiki": "Horwennefer",
+			"from": "-204",
+			"to": "-198",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic) / Native rebels"
+			},
+			"label": "Hugronaphor"
+		},
+		{
+			"wd": "Q489289",
+			"name": "Ankhwennefer",
+			"wiki": "Ankhwennefer_(pharaoh)",
+			"from": "-198",
+			"to": "-185",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic) / Native rebels"
+			},
+			"label": "Ankhmakis"
+		},
+		{
+			"wd": "Q655511",
+			"name": "Harsiesi\nSausir",
+			"wiki": "Harsiesi",
+			"from": "-130",
+			"to": "-129",
+			"src": {
+				"page": "List_of_pharaohs",
+				"rev": 1392416692,
+				"section": "Hellenistic period (332–30 BC) / Thirty-third Dynasty (Ptolemaic) / Native rebels"
+			},
+			"label": "Harsiesi"
+		}
+	]
+}

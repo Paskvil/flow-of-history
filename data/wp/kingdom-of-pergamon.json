@@ -1,0 +1,77 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q312452",
+			"name": "Philetaerus",
+			"from": "-281",
+			"to": "-262",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Philetaerus"
+		},
+		{
+			"wd": "Q314341",
+			"name": "Eumenes I",
+			"from": "-262",
+			"to": "-240",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Eumenes_I"
+		},
+		{
+			"wd": "Q110745",
+			"name": "Attalus I",
+			"from": "-240",
+			"to": "-196",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Attalus_I"
+		},
+		{
+			"wd": "Q270678",
+			"name": "Eumenes II",
+			"from": "-196",
+			"to": "-158",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Eumenes_II"
+		},
+		{
+			"wd": "Q312431",
+			"name": "Attalus II Philadelphus",
+			"from": "-158",
+			"to": "-137",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Attalus_II_Philadelphus"
+		},
+		{
+			"wd": "Q309804",
+			"name": "Attalus III",
+			"from": "-137",
+			"to": "-132",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Attalus_III"
+		}
+	]
+}

@@ -1,0 +1,133 @@
+{
+	"rulers": [
+		{
+			"wd": "Q220806",
+			"name": "Bohemond I",
+			"wiki": "Bohemond_I_of_Antioch",
+			"from": "1098",
+			"to": "1111",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond I of Antioch"
+		},
+		{
+			"wd": "Q333884",
+			"name": "Bohemond II",
+			"wiki": "Bohemond_II_of_Antioch",
+			"from": "1111",
+			"to": "1130",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond II of Antioch"
+		},
+		{
+			"wd": "Q238609",
+			"name": "Constance",
+			"wiki": "Constance_of_Antioch",
+			"from": "1130",
+			"to": "1163",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Constance of Antioch"
+		},
+		{
+			"wd": "Q437271",
+			"name": "Raymond",
+			"wiki": "Raymond_of_Poitiers",
+			"from": "1136",
+			"to": "1149",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Raymond of Poitiers"
+		},
+		{
+			"wd": "Q316831",
+			"name": "Raynald",
+			"wiki": "Raynald_of_Châtillon",
+			"from": "1153",
+			"to": "1160",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Raynald of Châtillon"
+		},
+		{
+			"wd": "Q349062",
+			"name": "Bohemond III",
+			"wiki": "Bohemond_III_of_Antioch",
+			"from": "1163",
+			"to": "1201",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond III of Antioch"
+		},
+		{
+			"wd": "Q349097",
+			"name": "Bohemond IV",
+			"wiki": "Bohemond_IV_of_Antioch",
+			"from": "1201",
+			"to": "1216",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond IV of Antioch"
+		},
+		{
+			"wd": "Q888113",
+			"name": "Raymond-Roupen",
+			"wiki": "Raymond-Roupen",
+			"from": "1216",
+			"to": "1219",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			}
+		},
+		{
+			"wd": "Q349102",
+			"name": "Bohemond V",
+			"wiki": "Bohemond_V_of_Antioch",
+			"from": "1233",
+			"to": "1252",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond V of Antioch"
+		},
+		{
+			"wd": "Q349074",
+			"name": "Bohemond VI",
+			"wiki": "Bohemond_VI_of_Antioch",
+			"from": "1252",
+			"to": "1268",
+			"src": {
+				"page": "Prince_of_Antioch",
+				"rev": 1358636496,
+				"section": "Rulers of Antioch, 1098–1268"
+			},
+			"label": "Bohemond VI of Antioch"
+		}
+	]
+}
