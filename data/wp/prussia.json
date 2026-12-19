@@ -194,6 +194,162 @@
 				"section": "Kingdom of Prussia (1701–1918)"
 			},
 			"label": "Wilhelm II"
+		},
+		{
+			"wd": "Q65255",
+			"name": "Paul Hirsch",
+			"wiki": "Paul_Hirsch_(politician)",
+			"from": "1918-11-12",
+			"to": "1920-03-27",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q86799",
+			"name": "Heinrich Ströbel",
+			"wiki": "Heinrich_Ströbel",
+			"from": "1918-11-12",
+			"to": "1919-01-09",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q58667",
+			"name": "Otto Braun",
+			"wiki": "Otto_Braun",
+			"from": "1920-03-27",
+			"to": "1921-04-21",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q63434",
+			"name": "Adam Stegerwald",
+			"wiki": "Adam_Stegerwald",
+			"from": "1921-04-21",
+			"to": "1921-11-05",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q58667",
+			"name": "Otto Braun",
+			"wiki": "Otto_Braun",
+			"from": "1921-11-05",
+			"to": "1925-02-18",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q77183",
+			"name": "Wilhelm Marx",
+			"wiki": "Wilhelm_Marx",
+			"from": "1925-02-18",
+			"to": "1925-04-06",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q58667",
+			"name": "Otto Braun",
+			"wiki": "Otto_Braun",
+			"from": "1925-04-06",
+			"to": "1932-07-20",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q150552",
+			"name": "Franz von Papen",
+			"wiki": "Franz_von_Papen",
+			"from": "1932-07-20",
+			"to": "1932-12-03",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q57133",
+			"name": "Kurt von Schleicher",
+			"wiki": "Kurt_von_Schleicher",
+			"from": "1932-12-03",
+			"to": "1933-01-28",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q150552",
+			"name": "Franz von Papen",
+			"wiki": "Franz_von_Papen",
+			"from": "1933-01-30",
+			"to": "1933-04-10",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q352",
+			"name": "Adolf Hitler",
+			"wiki": "Adolf_Hitler",
+			"from": "1933-01-30",
+			"to": "1935-01-30",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q47906",
+			"name": "Hermann Göring",
+			"wiki": "Hermann_Göring",
+			"from": "1933-04-10",
+			"to": "1945-04-23",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q47906",
+			"name": "Hermann Göring",
+			"wiki": "Hermann_Göring",
+			"from": "1935-01-30",
+			"to": "1945-04-23",
+			"src": {
+				"page": "Minister_President_of_Prussia",
+				"rev": 1380655336,
+				"section": "List of minister-presidents of Prussia (1848–1945) / Minister-presidents of the Free State of Prussia (1918–1945)"
+			}
 		}
 	]
 }

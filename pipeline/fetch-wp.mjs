@@ -90,9 +90,10 @@ async function fetchAll() {
 			continue;
 		}
 		const rulers = [];
-		if (s.page) {
-			const p = await parsePage(s.page);
-			for (const r of rulersFromPage(p.text, s.sections, s.where)) {
+		// "also": more pages with their own sections/where, where one page ends and another goes on (Free State of Prussia)
+		for (const src of [s, ...(s.also ?? [])].filter((x) => x.page)) {
+			const p = await parsePage(src.page);
+			for (const r of rulersFromPage(p.text, src.sections, src.where)) {
 				const { section, ...rest } = r;
 				rulers.push({ ...rest, src: { page: p.title.replaceAll(" ", "_"), rev: p.revid, ...(section && { section }) } });
 			}
