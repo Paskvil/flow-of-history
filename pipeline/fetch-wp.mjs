@@ -91,7 +91,7 @@ async function fetchAll() {
 		const rulers = [];
 		if (s.page) {
 			const p = await parsePage(s.page);
-			for (const r of rulersFromPage(p.text, s.sections)) {
+			for (const r of rulersFromPage(p.text, s.sections, s.where)) {
 				const { section, ...rest } = r;
 				rulers.push({ ...rest, src: { page: p.title.replaceAll(" ", "_"), rev: p.revid, ...(section && { section }) } });
 			}
@@ -228,7 +228,7 @@ async function exportCsv() {
 			for (const r of listed) lines.push([id, names.get(id) ?? "", s.page ?? "", r.name, "", r.from, r.to, "from the note in wp-sources.json"].map(csvCell).join(","));
 			continue;
 		}
-		const found = s.page ? rulersFromPage((await parsePage(s.page)).text, s.sections) : [];
+		const found = s.page ? rulersFromPage((await parsePage(s.page)).text, s.sections, s.where) : [];
 		if (!found.length) row("", "", s.note);
 		for (const [i, r] of found.entries()) row(r.name, r.wiki, i ? "" : s.note);
 	}

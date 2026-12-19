@@ -251,10 +251,22 @@
 			}
 		},
 		{
+			"wd": "Q5316259",
+			"name": "Duras",
+			"wiki": "Duras_(Dacian_king)",
+			"from": "69?",
+			"to": "87",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Getic and Dacian"
+			}
+		},
+		{
 			"wd": "Q28928",
 			"name": "Decebalus",
 			"wiki": "Decebalus",
-			"from": "106",
+			"from": "87",
 			"to": "106",
 			"src": {
 				"page": "List_of_kings_of_Thrace_and_Dacia",
@@ -700,7 +712,7 @@
 			"wd": "Q2709464",
 			"name": "Sadalas I",
 			"wiki": "Sadalas_I",
-			"from": "-78",
+			"from": "-86",
 			"to": "-78",
 			"src": {
 				"page": "List_of_kings_of_Thrace_and_Dacia",
@@ -758,7 +770,7 @@
 			"wd": "Q5175913",
 			"name": "Cotys I",
 			"wiki": "Cotys_I_(Sapaean)",
-			"from": "-47",
+			"from": "-56",
 			"to": "-47",
 			"src": {
 				"page": "List_of_kings_of_Thrace_and_Dacia",
@@ -796,6 +808,18 @@
 			"wiki": "Rhoemetalces_I",
 			"from": "-30",
 			"to": "12",
+			"src": {
+				"page": "List_of_kings_of_Thrace_and_Dacia",
+				"rev": 1387559594,
+				"section": "Odrysian Kingdom / Sapaean Kingdom and unified Thrace"
+			}
+		},
+		{
+			"wd": "Q3429926",
+			"name": "Rhoemetalces II",
+			"wiki": "Rhoemetalces_II",
+			"from": "19",
+			"to": "38",
 			"src": {
 				"page": "List_of_kings_of_Thrace_and_Dacia",
 				"rev": 1387559594,

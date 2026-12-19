@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q151087",
+			"name": "Jérôme Bonaparte",
+			"from": "1807-07-07",
+			"to": "1813-10-26",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Jérôme_Bonaparte"
+		}
+	]
+}

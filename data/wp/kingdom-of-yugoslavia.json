@@ -1,0 +1,52 @@
+{
+	"rulers": [
+		{
+			"wd": "Q211827",
+			"name": "Peter I Karađorđević",
+			"wiki": "Peter_I_of_Serbia",
+			"from": "1918-12-01",
+			"to": "1921-08-16",
+			"src": {
+				"page": "List_of_Serbian_monarchs",
+				"rev": 1390679121,
+				"section": "Kingdom of Yugoslavia (1918–1941) / Karađorđević dynasty (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q207384",
+			"name": "Alexander I Karađorđević",
+			"wiki": "Alexander_I_of_Yugoslavia",
+			"from": "1921-08-16",
+			"to": "1934-10-09",
+			"src": {
+				"page": "List_of_Serbian_monarchs",
+				"rev": 1390679121,
+				"section": "Kingdom of Yugoslavia (1918–1941) / Karađorđević dynasty (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q313128",
+			"name": "Paul Karađorđević",
+			"wiki": "Prince_Paul_of_Yugoslavia",
+			"from": "1934-10-09",
+			"to": "1941-03-27",
+			"src": {
+				"page": "List_of_Serbian_monarchs",
+				"rev": 1390679121,
+				"section": "Kingdom of Yugoslavia (1918–1941) / Karađorđević dynasty (1918–1945)"
+			}
+		},
+		{
+			"wd": "Q223183",
+			"name": "Peter II Karađorđević",
+			"wiki": "Peter_II_of_Yugoslavia",
+			"from": "1934-10-09",
+			"to": "1945-11-29",
+			"src": {
+				"page": "List_of_Serbian_monarchs",
+				"rev": 1390679121,
+				"section": "Kingdom of Yugoslavia (1918–1941) / Karađorđević dynasty (1918–1945)"
+			}
+		}
+	]
+}

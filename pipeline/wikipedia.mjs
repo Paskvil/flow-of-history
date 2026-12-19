@@ -103,11 +103,14 @@ export const text = (html) =>
 		.trim();
 
 /** the first article link in a cell -> { wiki, name } */
+const TITLE_LINK = /^(king|queen|emperor|empress|tsar|tsaritsa|prince|princess|grand prince|duke|duchess|grand duke|sultan|khan|shah|emir|caliph|president|regent)(\s+of\s+[^,]+)?$/i;
 function link(html) {
 	for (const m of html.matchAll(/<a [^>]*href="\/wiki\/([^"#]+)"[^>]*>([\s\S]*?)<\/a>/g)) {
 		const wiki = decodeURIComponent(m[1]);
 		if (/^(File|Category|Help|Wikipedia|Template|Special):/.test(wiki)) continue;
-		return { wiki, name: text(m[2]) };
+		const name = text(m[2]);
+		if (TITLE_LINK.test(name)) continue; // "King of Serbia / Milan Obrenović IV": the title comes first
+		return { wiki, name };
 	}
 	return null;
 }
@@ -126,8 +129,14 @@ export function reign(s) {
 		.replace(/[–—−]/g, "-")
 		.replace(/\[[^\]]*\]/g, "")
 		.replace(/\(?\s*(c\.\s*)?\d+\s+(years?|months?|days?)\)?/gi, "") // "(c. 21 years)" is a duration
-		.replace(/\b(\d{1,2})(\s*-\s*\d{1,4}\s*(BCE|BC|CE|AD)\b)/g, "$1 $3$2"); // "55-34 BC", "6-12 AD": the short start is a year too
-	const found = [...t.matchAll(YEAR)].filter((m) => m[3].length > 2 || m[2] || m[5] || m[4]); // a bare "12" is a day
+		.replace(/\b(\d{1,2})(\s*-\s*\d{1,4}\s*(BCE|BC|CE|AD)\b)/g, "$1 $3$2") // "55-34 BC", "6-12 AD": the short start is a year too
+		.replace(/\b(\d{3,4})(\s*-\s*)(\d{1,2})\b(?!\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|bc)|\d)/gi, (m, a, d, b) => {
+			const e = a.slice(0, a.length - b.length) + b;
+			return +e > +a ? a + d + e : m;
+		}); // "1255-56" ends in 1256, "109-89 BC" is two years
+	// a bare "12" is a day - unless no month is written anywhere ("1 – 58", Iberia); "2nd" is no year
+	const dated = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(t);
+	const found = [...t.matchAll(YEAR)].filter((m) => m[3].length > 2 || m[2] || m[5] || m[4] || (!dated && !/^0/.test(m[3]) && !/^(st|nd|rd|th)/i.test(t.slice(m.index + m[0].length))));
 	if (!found.length) return null;
 	const era = [...found].reverse().find((m) => m[5])?.[5];
 	const ends = found.slice(0, 2).map((m) => {
@@ -244,10 +253,10 @@ function rulersFromList(html) {
 }
 
 /** rulers from the wikitables of a page (optionally only some sections), bullet lists where a section has no table rows: [{ name, wiki?, from, to, section }] */
-export function rulersFromPage(html, filters) {
+export function rulersFromPage(html, filters, where) {
 	const out = [];
 	for (const sec of sections(html)) {
-		if (!inSections(sec.path, filters) || NOT_RULERS.test(sec.path.at(-1) ?? "")) continue;
+		if (!inSections(sec.path, filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
 		const before = out.length;
 		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes
 		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>([\s\S]*?)<\/table>/g)) {
@@ -261,7 +270,8 @@ export function rulersFromPage(html, filters) {
 			// columns: by header, else by content (name = most cells with a link, reign = most cells with a year span)
 			const score = (fn) => [...Array(width).keys()].map((i) => body.filter((r) => r[i] && fn(r[i])).length);
 			// a column headed "Name" wins over a title ("President" can span the portrait and the name)
-			let ni = headRow.findIndex((c) => /\bname\b/i.test(c.text) && !/portrait|picture|image|titular|title/i.test(c.text));
+			// ("Title Name (Birth–Death)" is the name column - Montenegro, Serbia - but a "Title" column alone is not)
+			let ni = headRow.findIndex((c) => /\bname\b/i.test(c.text) && !/portrait|picture|image|titular/i.test(c.text));
 			if (ni < 0) ni = headRow.findIndex((c) => NAME_HEAD.test(c.text) && !/portrait|picture|image|titular|title/i.test(c.text));
 			let ri = headRow.findIndex((c, i) => i !== ni && REIGN_HEAD.test(c.text));
 			// "Reigned from" + "Reigned until" in two columns
@@ -278,7 +288,11 @@ export function rulersFromPage(html, filters) {
 				const linkScore = score((c) => !!link(c.html) && !reign(c.text));
 				ni = linkScore.indexOf(Math.max(...linkScore));
 			}
+			// "where": {"Ruling part": "^Kingdom of (Eastern |Western )?Georgia"} keeps the rows whose column matches
+			const keep = Object.entries(where ?? {}).map(([h, re]) => [headRow.findIndex((c) => c.text.toLowerCase().startsWith(h.toLowerCase())), new RegExp(re, "i")]);
+			if (keep.some(([i]) => i < 0)) continue;
 			for (const r of body) {
+				if (keep.some(([i, re]) => !re.test(r[i]?.text ?? ""))) continue;
 				const nc = r[ni];
 				const rc = r[ri];
 				if (!nc || !rc || (nc === rc && ri !== ni)) continue;

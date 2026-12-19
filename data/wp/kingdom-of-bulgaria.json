@@ -1,0 +1,41 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q151667",
+			"name": "Ferdinand I of Bulgaria",
+			"from": "1908-10-05",
+			"to": "1918-10-03",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ferdinand_I_of_Bulgaria"
+		},
+		{
+			"wd": "Q159585",
+			"name": "Boris III of Bulgaria",
+			"from": "1918-10-03",
+			"to": "1943-08-28",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Boris_III_of_Bulgaria"
+		},
+		{
+			"wd": "Q1060355",
+			"name": "Simeon II",
+			"from": "1943-08-28",
+			"to": "1946-09-15",
+			"src": {
+				"page": "List_of_Bulgarian_monarchs",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Simeon_II"
+		}
+	]
+}

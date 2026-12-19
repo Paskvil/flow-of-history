@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q517",
+			"name": "Napoleon",
+			"from": "1805",
+			"to": "1814",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Napoleon"
+		}
+	]
+}

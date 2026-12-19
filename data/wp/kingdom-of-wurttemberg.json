@@ -1,0 +1,53 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q170179",
+			"name": "Frederick I of Württemberg",
+			"from": "1806-08-06",
+			"to": "1816-10-30",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_I_of_Württemberg"
+		},
+		{
+			"wd": "Q170398",
+			"name": "William I of Württemberg",
+			"from": "1816-10-30",
+			"to": "1864-06-25",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_I_of_Württemberg"
+		},
+		{
+			"wd": "Q57440",
+			"name": "Charles I of Württemberg",
+			"from": "1864-06-25",
+			"to": "1891-10-06",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charles_I_of_Württemberg"
+		},
+		{
+			"wd": "Q57263",
+			"name": "William II of Württemberg",
+			"from": "1891-10-06",
+			"to": "1918-11-30",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_II_of_Württemberg"
+		}
+	]
+}

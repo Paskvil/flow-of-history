@@ -283,6 +283,18 @@
 			}
 		},
 		{
+			"wd": "Q589734",
+			"name": "Scribonius",
+			"wiki": "Scribonius_(Bosporan_usurper)",
+			"from": "15?",
+			"to": "15?",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Mithridatic dynasty (110 BC–AD 8)"
+			}
+		},
+		{
 			"wd": "Q325921",
 			"name": "Polemon I",
 			"wiki": "Polemon_I_of_Pontus",
@@ -307,10 +319,68 @@
 			}
 		},
 		{
+			"wd": "Q2319252",
+			"name": "Polemon II of Pontus",
+			"wiki": "Polemon_II_of_Pontus",
+			"from": "38",
+			"to": "41",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"name": "Rhescuporis I",
+			"from": "14",
+			"to": "42",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2381819",
+			"name": "Mithridates III",
+			"wiki": "Tiberius_Julius_Mithridates",
+			"from": "42",
+			"to": "46",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q2711623",
+			"name": "Cotys I",
+			"wiki": "Tiberius_Julius_Cotys_I",
+			"from": "46",
+			"to": "78",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
+			"wd": "Q769067",
+			"name": "Rhescuporis II",
+			"wiki": "Tiberius_Julius_Rhescuporis_II",
+			"from": "68",
+			"to": "93",
+			"src": {
+				"page": "List_of_kings_of_the_Cimmerian_Bosporus",
+				"rev": 1367860092,
+				"section": "List of kings / Tiberian-Julian dynasty (8–341)"
+			}
+		},
+		{
 			"wd": "Q2708906",
 			"name": "Sauromates I",
 			"wiki": "Tiberius_Julius_Sauromates_I",
-			"from": "123",
+			"from": "93",
 			"to": "123",
 			"src": {
 				"page": "List_of_kings_of_the_Cimmerian_Bosporus",

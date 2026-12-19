@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7729",
+			"name": "Louis I",
+			"wiki": "Louis_Bonaparte",
+			"from": "1806-06-05",
+			"to": "1810-07-01",
+			"src": {
+				"page": "List_of_monarchs_of_the_Netherlands",
+				"rev": 1384135812,
+				"section": "Kingdom of Holland (1806–1810)"
+			}
+		},
+		{
+			"wd": "Q73465",
+			"name": "Louis II",
+			"wiki": "Napoléon_Louis_Bonaparte",
+			"from": "1810-07-01",
+			"to": "1810-07-13",
+			"src": {
+				"page": "List_of_monarchs_of_the_Netherlands",
+				"rev": 1384135812,
+				"section": "Kingdom of Holland (1806–1810)"
+			}
+		}
+	]
+}

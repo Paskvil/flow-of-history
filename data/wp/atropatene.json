@@ -95,6 +95,54 @@
 				"rev": 1389050444,
 				"section": "List of rulers"
 			}
+		},
+		{
+			"wd": "Q2864802",
+			"name": "Artavasdes II",
+			"wiki": "Artavasdes_IV",
+			"from": "4",
+			"to": "6",
+			"src": {
+				"page": "Atropatene",
+				"rev": 1389050444,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q345134",
+			"name": "Artabanus",
+			"wiki": "Artabanus_II_of_Parthia",
+			"from": "12",
+			"to": "12",
+			"src": {
+				"page": "Atropatene",
+				"rev": 1389050444,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q318152",
+			"name": "Vonones",
+			"wiki": "Vonones_II",
+			"from": "12",
+			"to": "51",
+			"src": {
+				"page": "Atropatene",
+				"rev": 1389050444,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q85791748",
+			"name": "Pacorus",
+			"wiki": "Pacorus_of_Media_Atropatene",
+			"from": "51",
+			"to": "51",
+			"src": {
+				"page": "Atropatene",
+				"rev": 1389050444,
+				"section": "List of rulers"
+			}
 		}
 	]
 }

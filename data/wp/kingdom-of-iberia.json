@@ -1,0 +1,472 @@
+{
+	"rulers": [
+		{
+			"wd": "Q372698",
+			"name": "Pharnavaz I",
+			"wiki": "Pharnavaz_I",
+			"from": "-301",
+			"to": "-233",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1854466",
+			"name": "Sauromaces I",
+			"wiki": "Sauromaces_I",
+			"from": "-233",
+			"to": "-158",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1266656",
+			"name": "Mirian I",
+			"wiki": "Mirian_I",
+			"from": "-158",
+			"to": "-108",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1277328",
+			"name": "Pharnajom",
+			"wiki": "Pharnajom",
+			"from": "-108",
+			"to": "-89",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1262514",
+			"name": "Artaxias I",
+			"wiki": "Artaxias_I_of_Iberia",
+			"from": "-89",
+			"to": "-77",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3216009",
+			"name": "Artoces",
+			"wiki": "Artoces",
+			"from": "-77",
+			"to": "-62",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1269387",
+			"name": "Pharnavaz II",
+			"wiki": "Pharnavaz_II",
+			"from": "-62",
+			"to": "-29",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2735107",
+			"name": "Mirian II",
+			"wiki": "Mirian_II_of_Iberia",
+			"from": "-29",
+			"to": "-19",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1282306",
+			"name": "Artaxias II",
+			"wiki": "Artaxias_II_of_Iberia",
+			"from": "-19",
+			"to": "1",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2553009",
+			"name": "Pharasmanes I the Great",
+			"wiki": "Pharasmanes_I",
+			"from": "1",
+			"to": "58",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q1289166",
+			"name": "Mihrdat I",
+			"wiki": "Mihrdat_I",
+			"from": "58",
+			"to": "106",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2710168",
+			"name": "Amazasp I",
+			"wiki": "Amazasp_I",
+			"from": "106",
+			"to": "116",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2655106",
+			"name": "Pharasmanes II the Valiant",
+			"wiki": "Pharasmanes_II",
+			"from": "116",
+			"to": "132",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3022575",
+			"name": "Ghadam",
+			"wiki": "Ghadam",
+			"from": "132",
+			"to": "135",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3378117",
+			"name": "Pharasmanes III",
+			"wiki": "Pharasmanes_III",
+			"from": "135",
+			"to": "185",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2841421",
+			"name": "Amazasp II",
+			"wiki": "Amazasp_II",
+			"from": "185",
+			"to": "189",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2096913",
+			"name": "Rev I the Just",
+			"wiki": "Rev_I",
+			"from": "189",
+			"to": "216",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2714994",
+			"name": "Vache",
+			"wiki": "Vache_of_Iberia",
+			"from": "216",
+			"to": "234",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2715357",
+			"name": "Bacurius I",
+			"wiki": "Bacurius_I",
+			"from": "234",
+			"to": "249",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2747796",
+			"name": "Mihrdat II",
+			"wiki": "Mihrdat_II",
+			"from": "249",
+			"to": "265",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2745209",
+			"name": "Amazasp III",
+			"wiki": "Amazasp_III",
+			"from": "260",
+			"to": "265",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2715003",
+			"name": "Aspacures I",
+			"wiki": "Aspacures_I",
+			"from": "265",
+			"to": "284",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q529685",
+			"name": "Mirian III",
+			"wiki": "Mirian_III",
+			"from": "284",
+			"to": "361",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2751102",
+			"name": "Rev II",
+			"wiki": "Rev_II",
+			"from": "345",
+			"to": "361",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2745704",
+			"name": "Sauromaces II",
+			"wiki": "Sauromaces_II",
+			"from": "361",
+			"to": "363",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3009013",
+			"name": "Aspacures II",
+			"wiki": "Aspacures_II",
+			"from": "363",
+			"to": "365",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3313086",
+			"name": "Mihrdat III",
+			"wiki": "Mihrdat_III",
+			"from": "365",
+			"to": "380",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3554688",
+			"name": "Aspacures III",
+			"wiki": "Aspacures_III",
+			"from": "380",
+			"to": "394",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2715033",
+			"name": "Trdat",
+			"wiki": "Trdat_of_Iberia",
+			"from": "394",
+			"to": "406",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3378119",
+			"name": "Pharasmanes IV",
+			"wiki": "Pharasmanes_IV",
+			"from": "406",
+			"to": "409",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q3313083",
+			"name": "Mihrdat IV",
+			"wiki": "Mihrdat_IV",
+			"from": "409",
+			"to": "411",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2397809",
+			"name": "Archil I",
+			"wiki": "Archil_I",
+			"from": "411",
+			"to": "435",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2747323",
+			"name": "Mihrdat V",
+			"wiki": "Mihrdat_V",
+			"from": "435",
+			"to": "447",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q359956",
+			"name": "Vakhtang I Gorgasali",
+			"wiki": "Vakhtang_I",
+			"from": "447",
+			"to": "522",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2915847",
+			"name": "Dachi",
+			"wiki": "Dachi_of_Iberia",
+			"from": "522",
+			"to": "534",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2880325",
+			"name": "Bacurius II",
+			"wiki": "Bacurius_II",
+			"from": "534",
+			"to": "547",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2747371",
+			"name": "Pharasmanes V",
+			"wiki": "Pharasmanes_V",
+			"from": "547",
+			"to": "561",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2747809",
+			"name": "Pharasmanes VI",
+			"wiki": "Pharasmanes_VI",
+			"from": "561",
+			"to": "561",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		},
+		{
+			"wd": "Q2745787",
+			"name": "Bacurius III",
+			"wiki": "Bacurius_III",
+			"from": "580",
+			"to": "580",
+			"src": {
+				"page": "List_of_monarchs_of_Georgia",
+				"rev": 1390587179,
+				"section": "Monarchs of Iberia / Iberian kings"
+			}
+		}
+	]
+}

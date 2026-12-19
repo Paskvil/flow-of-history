@@ -229,10 +229,162 @@
 			}
 		},
 		{
+			"wd": "Q2258574",
+			"name": "Ariobarzanes",
+			"wiki": "Ariobarzanes_II_of_Atropatene",
+			"from": "2",
+			"to": "4",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q2864802",
+			"name": "Artavasdes IV",
+			"wiki": "Artavasdes_IV",
+			"from": "4",
+			"to": "6",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q2610351",
+			"name": "Tigranes V",
+			"wiki": "Tigranes_V_of_Armenia",
+			"from": "6",
+			"to": "12",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q253888",
+			"name": "Vonones",
+			"wiki": "Vonones_I",
+			"from": "12",
+			"to": "18",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q1280736",
+			"name": "Artaxias III",
+			"wiki": "Artaxias_III",
+			"from": "18",
+			"to": "34",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q2716107",
+			"name": "Arsaces",
+			"wiki": "Arsaces_I_of_Armenia",
+			"from": "34",
+			"to": "35",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q2746526",
+			"name": "Mithridates",
+			"wiki": "Mithridates_of_Armenia",
+			"from": "35",
+			"to": "37",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q2381958",
+			"name": "Orodes",
+			"wiki": "Orodes_of_Armenia",
+			"from": "37",
+			"to": "41",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"name": "Mithridates",
+			"from": "41",
+			"to": "52",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q541979",
+			"name": "Rhadamistus",
+			"wiki": "Rhadamistus",
+			"from": "52",
+			"to": "54",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q317042",
+			"name": "Tiridates I",
+			"wiki": "Tiridates_I_of_Armenia",
+			"from": "54",
+			"to": "58",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"wd": "Q542065",
+			"name": "Tigranes VI",
+			"wiki": "Tigranes_VI_of_Armenia",
+			"from": "58",
+			"to": "61",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Non-dynastic rulers (2–61)"
+			}
+		},
+		{
+			"name": "Tiridates I",
+			"from": "61?",
+			"to": "75?",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Ancient Armenia (521 BC – AD 428) / Arsacid dynasty (61–428)"
+			}
+		},
+		{
 			"wd": "Q2607687",
 			"name": "Sanatruk",
 			"wiki": "Sanatruk",
-			"from": "110?",
+			"from": "75?",
 			"to": "110?",
 			"src": {
 				"page": "List_of_Armenian_monarchs",

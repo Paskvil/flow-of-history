@@ -1,0 +1,269 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q76721",
+			"name": "Godfrey of Bouillon",
+			"from": "1099-07-22",
+			"to": "1100-07-18",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Godfrey_of_Bouillon"
+		},
+		{
+			"wd": "Q51717",
+			"name": "Baldwin I of Jerusalem",
+			"from": "1100-07-18",
+			"to": "1118-04-02",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_I_of_Jerusalem"
+		},
+		{
+			"wd": "Q51718",
+			"name": "Baldwin II of Jerusalem",
+			"from": "1118-04-02",
+			"to": "1131-08-21",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_II_of_Jerusalem"
+		},
+		{
+			"wd": "Q312904",
+			"name": "Fulk V of Anjou",
+			"from": "1131",
+			"to": "1143",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Fulk_V_of_Anjou"
+		},
+		{
+			"wd": "Q232151",
+			"name": "Melisende of Jerusalem",
+			"from": "1131",
+			"to": "1152",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Melisende_of_Jerusalem"
+		},
+		{
+			"wd": "Q146465",
+			"name": "Baldwin III of Jerusalem",
+			"from": "1143",
+			"to": "1163",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_III_of_Jerusalem"
+		},
+		{
+			"wd": "Q311808",
+			"name": "Amalric of Jerusalem",
+			"from": "1163",
+			"to": "1174",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Amalric_of_Jerusalem"
+		},
+		{
+			"wd": "Q296850",
+			"name": "Baldwin IV of Jerusalem",
+			"from": "1174",
+			"to": "1185",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_IV_of_Jerusalem"
+		},
+		{
+			"wd": "Q345687",
+			"name": "Baldwin V of Jerusalem",
+			"from": "1183",
+			"to": "1186",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baldwin_V_of_Jerusalem"
+		},
+		{
+			"wd": "Q234782",
+			"name": "Sibylla of Jerusalem",
+			"from": "1186",
+			"to": "1190",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sibylla_of_Jerusalem"
+		},
+		{
+			"wd": "Q294192",
+			"name": "Guy of Lusignan",
+			"from": "1186",
+			"to": "1192",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Guy_of_Lusignan"
+		},
+		{
+			"wd": "Q235629",
+			"name": "Isabella I of Jerusalem",
+			"from": "1192",
+			"to": "1205",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Isabella_I_of_Jerusalem"
+		},
+		{
+			"wd": "Q234706",
+			"name": "Maria of Montferrat",
+			"from": "1205-04-05",
+			"to": "1212",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Maria_of_Montferrat"
+		},
+		{
+			"wd": "Q169329",
+			"name": "Conrad of Montferrat",
+			"from": "1190",
+			"to": "1192",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Conrad_of_Montferrat"
+		},
+		{
+			"wd": "Q233809",
+			"name": "Isabella II of Jerusalem",
+			"from": "1212",
+			"to": "1228-05",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Isabella_II_of_Jerusalem"
+		},
+		{
+			"wd": "Q332704",
+			"name": "John of Brienne",
+			"from": "1210",
+			"to": "1225",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "John_of_Brienne"
+		},
+		{
+			"wd": "Q130221",
+			"name": "Frederick II, Holy Roman Emperor",
+			"from": "1225",
+			"to": "1243",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_II,_Holy_Roman_Emperor"
+		},
+		{
+			"wd": "Q157179",
+			"name": "Conrad IV of Germany",
+			"from": "1228-05-04",
+			"to": "1254-05-21",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Conrad_IV_of_Germany"
+		},
+		{
+			"wd": "Q158246",
+			"name": "Conradin",
+			"from": "1254-05-21",
+			"to": "1268-10-29",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Conradin"
+		},
+		{
+			"wd": "Q544496",
+			"name": "Hugh III of Cyprus",
+			"from": "1268",
+			"to": "1284",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hugh_III_of_Cyprus"
+		},
+		{
+			"wd": "Q712018",
+			"name": "John I of Cyprus",
+			"from": "1284",
+			"to": "1285",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "John_I_of_Cyprus"
+		},
+		{
+			"wd": "Q546497",
+			"name": "Henry II of Cyprus",
+			"from": "1285",
+			"to": "1291-05-28",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_II_of_Cyprus"
+		}
+	]
+}

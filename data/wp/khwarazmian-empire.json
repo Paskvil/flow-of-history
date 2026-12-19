@@ -1,0 +1,113 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q612727",
+			"name": "Anushtegin Gharchai",
+			"from": "1077",
+			"to": "1097",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Anushtegin_Gharchai"
+		},
+		{
+			"wd": "Q5350432",
+			"name": "Ekinchi (Khwarazm Shah)",
+			"from": "1097",
+			"to": "1097",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ekinchi_(Khwarazm_Shah)"
+		},
+		{
+			"wd": "Q2620318",
+			"name": "Muhammad I of Khwarazm",
+			"from": "1097",
+			"to": "1127",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Muhammad_I_of_Khwarazm"
+		},
+		{
+			"wd": "Q889571",
+			"name": "Atsiz",
+			"from": "1127",
+			"to": "1156-07-30",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Atsiz"
+		},
+		{
+			"wd": "Q2629418",
+			"name": "Il-Arslan",
+			"from": "1156-08-22",
+			"to": "1172-03-18",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Il-Arslan"
+		},
+		{
+			"wd": "Q723036",
+			"name": "Ala al-Din Tekish",
+			"from": "1172-12-11",
+			"to": "1200-07-03",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ala_al-Din_Tekish"
+		},
+		{
+			"wd": "Q250727",
+			"name": "Sultan Shah of Khwarazm",
+			"from": "1172-03-18",
+			"to": "1193-09-29",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sultan_Shah_of_Khwarazm"
+		},
+		{
+			"wd": "Q520090",
+			"name": "Muhammad II of Khwarazm",
+			"from": "1200-08-03",
+			"to": "1220-12",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Muhammad_II_of_Khwarazm"
+		},
+		{
+			"wd": "Q559416",
+			"name": "Jalal al-Din Mangburni",
+			"from": "1220-12",
+			"to": "1231-08-15",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Jalal_al-Din_Mangburni"
+		}
+	]
+}
