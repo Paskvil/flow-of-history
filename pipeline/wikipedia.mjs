@@ -293,8 +293,8 @@ export function rulersFromPage(html, filters, where) {
 				ni = linkScore.indexOf(Math.max(...linkScore));
 			}
 			// "where": {"Ruling part": "^Kingdom of (Eastern |Western )?Georgia"} keeps the rows whose column matches
-			const keep = Object.entries(where ?? {}).map(([h, re]) => [headRow.findIndex((c) => c.text.toLowerCase().startsWith(h.toLowerCase())), new RegExp(re, "i")]);
-			if (keep.some(([i]) => i < 0)) continue;
+			// a table without that column is kept whole (Brandenburg's Luxembourg table)
+			const keep = Object.entries(where ?? {}).map(([h, re]) => [headRow.findIndex((c) => c.text.toLowerCase().startsWith(h.toLowerCase())), new RegExp(re, "i")]).filter(([i]) => i >= 0);
 			for (const r of body) {
 				if (keep.some(([i, re]) => !re.test(r[i]?.text ?? ""))) continue;
 				const nc = r[ni];
