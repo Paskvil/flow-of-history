@@ -228,7 +228,11 @@ function sections(html) {
 
 /** does a section path match one of the filters (prefix match on any level)? */
 const inSections = (path, filters) =>
-	!filters?.length || path.some((p) => filters.some((f) => p.toLowerCase().startsWith(f.toLowerCase()) && !/[\p{L}\p{N}]/u.test(p[f.length] ?? ""))); // "Dynasty I" isn't "Dynasty IX"
+	// a filter matches a heading or a nested run of them, "House of Ascania / Table of rulers"; "Dynasty I" isn't "Dynasty IX"
+	!filters?.length || path.some((_, i) => filters.some((f) => {
+		const p = path.slice(i).join(" / ");
+		return p.toLowerCase().startsWith(f.toLowerCase()) && !/[\p{L}\p{N}]/u.test(p[f.length] ?? "");
+	}));
 
 const NOT_RULERS = /^(references|sources|bibliography|see also|further reading|external links|notes|citations|footnotes|literature)/i;
 
