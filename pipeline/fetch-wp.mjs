@@ -109,6 +109,7 @@ async function fetchAll() {
 		}
 		const existingDoc = await readJson(new URL(`${id}.json`, OUT), {});
 		if (existingDoc.manual) continue; // a hand-filled CSV wins over the automatic parse
+		await patch(s, rulers);
 		await withWikidata(rulers);
 		await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ rulers }, null, "\t") + "\n");
 		console.log(`  ${id}: ${rulers.length} rulers`);
@@ -119,6 +120,17 @@ async function fetchAll() {
 
 // Wikimedia list article, dynasty, family, noble family, royal house, family name, given name, disambiguation page
 const NOT_A_PERSON = "wd:Q13406463 wd:Q164950 wd:Q8436 wd:Q13417114 wd:Q2981234 wd:Q101352 wd:Q202444 wd:Q4167410";
+
+/** "drop": names as the page writes them; "add": [{ name, from, to?, wiki?, why? }] for what the page leaves out
+ * (Albert and Isabella in the Spanish Netherlands were sovereigns, not governors). an added name that is an article title gets linked */
+async function patch(s, rulers) {
+	const drop = new Set(s.drop ?? []);
+	rulers.splice(0, rulers.length, ...rulers.filter((r) => !drop.has(r.name)));
+	const added = (s.add ?? []).map(({ why, ...r }) => ({ ...r, ...(r.wiki && { wiki: r.wiki.replaceAll(" ", "_") }), src: { via: "added", ...(why && { why }) } }));
+	const titles = await wikidataIds(added.filter((r) => !r.wiki).map((r) => r.name));
+	for (const r of added) if (!r.wiki && titles.has(r.name)) r.wiki = r.name.replaceAll(" ", "_");
+	rulers.push(...added);
+}
 
 /** the person's Wikidata item from their article (same person across sources); without an article none */
 async function withWikidata(rulers) {
@@ -288,7 +300,8 @@ async function importCsv() {
 	const byName = await wikidataIds(bare.map((r) => r.name));
 	for (const r of bare) if (byName.has(r.name)) r.wiki = r.name.replaceAll(" ", "_");
 	await mkdir(OUT, { recursive: true });
-	for (const [id, rulers] of byPolity) await withWikidata(rulers), await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ manual: true, rulers }, null, "\t") + "\n");
+	const sources = await readJson(SOURCES, {});
+	for (const [id, rulers] of byPolity) await patch(sources[id] ?? {}, rulers), await withWikidata(rulers), await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ manual: true, rulers }, null, "\t") + "\n");
 	if (skipped) console.log(`${skipped} rows without dates skipped`);
 	console.log(`imported ${[...byPolity.values()].reduce((n, r) => n + r.length, 0)} rulers for ${byPolity.size} polities`);
 }

@@ -534,6 +534,29 @@
 				"rev": 1373317555,
 				"section": "List of governors"
 			}
+		},
+		{
+			"wd": "Q311452",
+			"name": "Albert VII, Archduke of Austria",
+			"from": "1598-05-06",
+			"to": "1621-07-13",
+			"src": {
+				"via": "added",
+				"why": "sovereign with Isabella, not a governor"
+			},
+			"wiki": "Albert_VII,_Archduke_of_Austria"
+		},
+		{
+			"wd": "Q158256",
+			"name": "Isabella Clara Eugenia",
+			"from": "1598-05-06",
+			"to": "1621-07-13",
+			"src": {
+				"via": "added",
+				"why": "sovereign with Albert, governor only after his death"
+			},
+			"wiki": "Isabella_Clara_Eugenia",
+			"label": "Isabella Clara Eugenia of Spain"
 		}
 	]
 }
