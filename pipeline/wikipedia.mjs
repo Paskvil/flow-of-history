@@ -116,6 +116,7 @@ function link(html) {
 }
 
 const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
+const MON = "(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\\.?";
 
 // --- years ------------------------------------------------------------------------
 const YEAR = /(c\.|ca\.|circa|fl\.)?\s*(AD|CE)?\s*(\d{1,4})(s)?(?:\/\d{1,4})?\s*(BCE|BC|CE|AD)?/g;
@@ -133,7 +134,13 @@ export function reign(s) {
 		.replace(/\b(\d{3,4})(\s*-\s*)(\d{1,2})\b(?!\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|bc)|\d)/gi, (m, a, d, b) => {
 			const e = a.slice(0, a.length - b.length) + b;
 			return +e > +a ? a + d + e : m;
-		}); // "1255-56" ends in 1256, "109-89 BC" is two years
+		}) // "1255-56" ends in 1256, "109-89 BC" is two years
+		// "8 February - 2 September 421", "March 17 - May 31, 455", "c. April - 2 November 472": the start takes the
+		// end's year (the one before if its month comes later, "November - February 1920"). AD only
+		.replace(new RegExp(`\\b((?:\\d{1,2}\\s+)?${MON}|${MON}\\s+\\d{1,2})(\\s*-\\s*)((?:\\d{1,2}\\s+)?${MON}\\s+|${MON}\\s+\\d{1,2},?\\s+)(\\d{3,4})\\b(?!\\s*BC)`, "gi"), (m, a, d, b, y) => {
+			const mo = (x) => MONTHS.indexOf(/[a-z]{3}/i.exec(x)[0].toLowerCase()) + 1;
+			return `${a} ${mo(a) > mo(b) ? +y - 1 : y}${d}${b}${y}`;
+		});
 	// a bare "12" is a day - unless no month is written anywhere ("1 – 58", Iberia); "2nd" is no year
 	const dated = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(t);
 	// in a BC cell a short number is a year unless a month follows ("c. March 51–13 January 47 BC": 13 is the day)
