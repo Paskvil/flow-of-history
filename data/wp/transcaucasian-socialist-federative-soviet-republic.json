@@ -1,0 +1,53 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q1956360",
+			"name": "Nariman Narimanov",
+			"from": "1922-03",
+			"to": "1925-03-19",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nariman_Narimanov"
+		},
+		{
+			"wd": "Q1809997",
+			"name": "Polikarp Mdivani",
+			"from": "1922-03",
+			"to": "1923-01",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Polikarp_Mdivani"
+		},
+		{
+			"wd": "Q1390561",
+			"name": "Alexander Miasnikian",
+			"from": "1922-03",
+			"to": "1922-12",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alexander_Miasnikian"
+		},
+		{
+			"wd": "Q2656612",
+			"name": "Gazanfar Musabekov",
+			"from": "1925-03-19",
+			"to": "1938-02-09",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Gazanfar_Musabekov"
+		}
+	]
+}

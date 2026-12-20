@@ -1,0 +1,67 @@
+{
+	"rulers": [
+		{
+			"wd": "Q8462",
+			"name": "Timur Beg Gurkani",
+			"wiki": "Timur",
+			"from": "1370-04-09",
+			"to": "1405-02-18",
+			"src": {
+				"page": "Timurid_dynasty",
+				"rev": 1384576029,
+				"section": "List of rulers / Emirs of Timurid Empire"
+			},
+			"label": "Timur"
+		},
+		{
+			"wd": "Q3389106",
+			"name": "Pir Muhammad",
+			"wiki": "Pir_Muhammad_bin_Jahangir_Mirza",
+			"from": "1405-02-18",
+			"to": "1407-02-22",
+			"src": {
+				"page": "Timurid_dynasty",
+				"rev": 1384576029,
+				"section": "List of rulers / Emirs of Timurid Empire"
+			}
+		},
+		{
+			"wd": "Q1367188",
+			"name": "Khalil Sultan",
+			"wiki": "Khalil_Sultan",
+			"from": "1405-02-18",
+			"to": "1409",
+			"src": {
+				"page": "Timurid_dynasty",
+				"rev": 1384576029,
+				"section": "List of rulers / Emirs of Timurid Empire"
+			}
+		},
+		{
+			"wd": "Q553204",
+			"name": "Shahrukh Mirza",
+			"wiki": "Shahrukh_Mirza",
+			"from": "1405-02-20",
+			"to": "1447-03-13",
+			"src": {
+				"page": "Timurid_dynasty",
+				"rev": 1384576029,
+				"section": "List of rulers / Emirs of Timurid Empire"
+			},
+			"label": "Shah Rukh"
+		},
+		{
+			"wd": "Q486088",
+			"name": "Ulugh Beg Mirza",
+			"wiki": "Ulugh_Beg",
+			"from": "1447-03-13",
+			"to": "1449-10-27",
+			"src": {
+				"page": "Timurid_dynasty",
+				"rev": 1384576029,
+				"section": "List of rulers / Emirs of Timurid Empire"
+			},
+			"label": "Ulugh Beg"
+		}
+	]
+}

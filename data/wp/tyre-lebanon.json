@@ -1,0 +1,243 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q320776",
+			"name": "Abimilki",
+			"from": "-1349?",
+			"to": "-1334?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abimilki",
+			"label": "Abimilku"
+		},
+		{
+			"wd": "Q3603889",
+			"name": "Abibaal",
+			"from": "-992",
+			"to": "-980",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abibaal"
+		},
+		{
+			"wd": "Q467115",
+			"name": "Hiram I",
+			"from": "-979",
+			"to": "-946",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hiram_I"
+		},
+		{
+			"wd": "Q115819",
+			"name": "Baal-Eser I",
+			"from": "-945",
+			"to": "-929",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baal-Eser_I"
+		},
+		{
+			"wd": "Q2820943",
+			"name": "Abdastartus",
+			"from": "-928",
+			"to": "-920",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Abdastartus",
+			"label": "Abdashtart I"
+		},
+		{
+			"wd": "Q4810569",
+			"name": "Astartus",
+			"from": "-919",
+			"to": "-900",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Astartus"
+		},
+		{
+			"wd": "Q5253582",
+			"name": "Deleastartus",
+			"from": "-899",
+			"to": "-888",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Deleastartus"
+		},
+		{
+			"wd": "Q4810568",
+			"name": "Astarymus",
+			"from": "-887",
+			"to": "-879",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Astarymus"
+		},
+		{
+			"wd": "Q3378672",
+			"name": "Phelles",
+			"from": "-878",
+			"to": "-878",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Phelles"
+		},
+		{
+			"wd": "Q1277966",
+			"name": "Ithobaal I",
+			"from": "-877",
+			"to": "-846",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ithobaal_I"
+		},
+		{
+			"wd": "Q1561954",
+			"name": "Baal-Eser II",
+			"from": "-845",
+			"to": "-840",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baal-Eser_II"
+		},
+		{
+			"wd": "Q888557",
+			"name": "Mattan I",
+			"from": "-839",
+			"to": "-831",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mattan_I"
+		},
+		{
+			"wd": "Q1879787",
+			"name": "Pygmalion of Tyre",
+			"from": "-830",
+			"to": "-784",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Pygmalion_of_Tyre"
+		},
+		{
+			"wd": "Q3155928",
+			"name": "Ithobaal II",
+			"from": "-749",
+			"to": "-738",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ithobaal_II"
+		},
+		{
+			"wd": "Q2665589",
+			"name": "Hiram II",
+			"from": "-738",
+			"to": "-729",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Hiram_II"
+		},
+		{
+			"name": "Mattan II",
+			"from": "-729",
+			"to": "-728",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q115830",
+			"name": "Luli",
+			"from": "-728",
+			"to": "-693",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Luli"
+		},
+		{
+			"name": "Abd Melqart",
+			"from": "-693",
+			"to": "-679",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q112573",
+			"name": "Baal I",
+			"from": "-679",
+			"to": "-659",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Baal_I"
+		},
+		{
+			"wd": "Q525741",
+			"name": "Ithobaal III",
+			"from": "-590",
+			"to": "-572",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ithobaal_III"
+		}
+	]
+}

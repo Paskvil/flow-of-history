@@ -1,0 +1,339 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q220806",
+			"name": "Bohemond I of Antioch",
+			"from": "1088",
+			"to": "1111",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Bohemond_I_of_Antioch"
+		},
+		{
+			"wd": "Q333884",
+			"name": "Bohemond II of Antioch",
+			"from": "1111",
+			"to": "1128",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Bohemond_II_of_Antioch"
+		},
+		{
+			"wd": "Q193901",
+			"name": "Roger II of Sicily",
+			"from": "1128",
+			"to": "1132",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Roger_II_of_Sicily"
+		},
+		{
+			"wd": "Q1110173",
+			"name": "Tancred, Prince of Bari",
+			"from": "1132",
+			"to": "1138",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tancred,_Prince_of_Bari"
+		},
+		{
+			"wd": "Q367415",
+			"name": "William I of Sicily",
+			"from": "1138",
+			"to": "1144",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_I_of_Sicily"
+		},
+		{
+			"wd": "Q1130766",
+			"name": "Simon of Taranto",
+			"from": "1144",
+			"to": "1157",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Simon_of_Taranto",
+			"label": "Simon, Prince of Taranto"
+		},
+		{
+			"wd": "Q367387",
+			"name": "William II of Sicily",
+			"from": "1157",
+			"to": "1189",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_II_of_Sicily"
+		},
+		{
+			"wd": "Q468653",
+			"name": "Tancred of Sicily",
+			"from": "1189",
+			"to": "1194",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tancred_of_Sicily",
+			"label": "Tancred, King of Sicily"
+		},
+		{
+			"wd": "Q560005",
+			"name": "William III of Sicily",
+			"from": "1194",
+			"to": "1194",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "William_III_of_Sicily"
+		},
+		{
+			"wd": "Q150953",
+			"name": "Henry VI, Holy Roman Emperor",
+			"from": "1194",
+			"to": "1197",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_VI,_Holy_Roman_Emperor",
+			"label": "Henry VI"
+		},
+		{
+			"name": "Robert of Biccari",
+			"from": "1198",
+			"to": "1200",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q723023",
+			"name": "Walter III of Brienne",
+			"from": "1200",
+			"to": "1205",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Walter_III_of_Brienne",
+			"label": "Walter III, Count of Brienne"
+		},
+		{
+			"wd": "Q130221",
+			"name": "Frederick II, Holy Roman Emperor",
+			"from": "1205",
+			"to": "1250",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Frederick_II,_Holy_Roman_Emperor"
+		},
+		{
+			"wd": "Q164889",
+			"name": "Manfred, King of Sicily",
+			"from": "1250",
+			"to": "1266",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Manfred,_King_of_Sicily"
+		},
+		{
+			"wd": "Q203829",
+			"name": "Charles I of Anjou",
+			"from": "1266",
+			"to": "1285",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charles_I_of_Anjou",
+			"label": "Charles I of Naples"
+		},
+		{
+			"wd": "Q314331",
+			"name": "Charles II of Naples",
+			"from": "1285",
+			"to": "1294",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Charles_II_of_Naples"
+		},
+		{
+			"wd": "Q712759",
+			"name": "Philip I of Taranto",
+			"from": "1294",
+			"to": "1331",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Philip_I_of_Taranto",
+			"label": "Philip I, Prince of Taranto"
+		},
+		{
+			"wd": "Q878347",
+			"name": "Robert of Taranto",
+			"from": "1331",
+			"to": "1346",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Robert_of_Taranto",
+			"label": "Robert, Prince of Taranto"
+		},
+		{
+			"wd": "Q738040",
+			"name": "Louis I of Naples",
+			"from": "1346",
+			"to": "1364",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Louis_I_of_Naples",
+			"label": "Louis, Prince of Taranto"
+		},
+		{
+			"wd": "Q658100",
+			"name": "Philip II of Taranto",
+			"from": "1364",
+			"to": "1374",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Philip_II_of_Taranto",
+			"label": "Philip II, Prince of Taranto"
+		},
+		{
+			"wd": "Q592881",
+			"name": "James of Baux",
+			"from": "1374",
+			"to": "1383",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "James_of_Baux"
+		},
+		{
+			"wd": "Q602408",
+			"name": "Otto of Brunswick-Grubenhagen",
+			"from": "1383",
+			"to": "1398",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Otto_of_Brunswick-Grubenhagen",
+			"label": "Otto, Duke of Brunswick-Grubenhagen"
+		},
+		{
+			"wd": "Q1598059",
+			"name": "Raimondo Orsini del Balzo",
+			"from": "1399",
+			"to": "1406",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Raimondo_Orsini_del_Balzo"
+		},
+		{
+			"wd": "Q317593",
+			"name": "Ladislaus of Naples",
+			"from": "1406",
+			"to": "1414",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ladislaus_of_Naples"
+		},
+		{
+			"wd": "Q249642",
+			"name": "James II of La Marche",
+			"from": "1414",
+			"to": "1420",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "James_II_of_La_Marche",
+			"label": "James II, Count of La Marche"
+		},
+		{
+			"wd": "Q1525747",
+			"name": "Giovanni Antonio Orsini del Balzo",
+			"from": "1420",
+			"to": "1463",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Giovanni_Antonio_Orsini_del_Balzo"
+		},
+		{
+			"wd": "Q249953",
+			"name": "Isabella of Clermont",
+			"from": "1463",
+			"to": "1465",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Isabella_of_Clermont",
+			"label": "Isabella, Princess of Taranto"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q504419",
+			"name": "Nikolay Chkheidze",
+			"from": "1918-02-23",
+			"to": "1918-05-26",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Nikolay_Chkheidze"
+		}
+	]
+}
