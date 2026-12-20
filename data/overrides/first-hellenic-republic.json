@@ -1,0 +1,9 @@
+{ "periodOf": "greece", "rulerFixes": { "add": [
+	{ "name": "Alexandros Mavrokordatos", "wd": "Q459887", "wiki": "Alexandros_Mavrokordatos", "from": "1822-01-15", "to": "1823-04-26" },
+	{ "name": "Petrobey Mavromichalis", "wd": "Q2562396", "wiki": "Petrobey_Mavromichalis", "from": "1823-04-26", "to": "1824-01-05" },
+	{ "name": "Georgios Kountouriotis", "wd": "Q660508", "wiki": "Georgios_Kountouriotis", "from": "1824-01-18", "to": "1826-04-18" },
+	{ "name": "Andreas Zaimis", "wd": "Q2365913", "wiki": "Andreas_Zaimis", "from": "1826-04-18", "to": "1827-03-26" },
+	{ "name": "Ioannis Kapodistrias", "wd": "Q220430", "wiki": "Ioannis_Kapodistrias", "from": "1828-01-18", "to": "1831-09-27" },
+	{ "name": "Augustinos Kapodistrias", "wd": "Q471297", "wiki": "Augustinos_Kapodistrias", "from": "1831-09-27", "to": "1832-03-28" },
+	{ "name": "Georgios Kountouriotis", "wd": "Q660508", "wiki": "Georgios_Kountouriotis", "from": "1832-04-02", "to": "1832-09-09" }
+], "why": "Wikidata has no heads of the provisional administrations (Jo)" } }

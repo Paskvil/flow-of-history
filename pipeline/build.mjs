@@ -75,35 +75,14 @@ for (const f of await readDir("data/wd/")) {
 	}
 	sources.push(src);
 }
-// periods of another polity (Francoist Spain of Spain, `periodOf` in an override or `period` in wp-sources.json): folded
-// into it - their rulers join its track, links, events and memberships point to it, they get no lane of their own
-const folded = new Map(); // period id -> the polity it belongs to
-for (const s of sources) {
-	const of = s.periodOf ?? wpSources[s.id]?.period;
-	const parent = of && sources.find((p) => p.id === of);
-	if (of && !parent) report.dropped.push(`${s.id}: period of ${of}, which isn't built - kept as its own polity`);
-	if (!parent) continue;
-	// a period outside its polity's bar (Italian Social Republic before the Republic of Italy) would hang out of it: keep its lane
-	const end = (x) => (x.to ? parseDate(x.to).y : Infinity);
-	if (end(s) <= parseDate(parent.from).y || parseDate(s.from).y >= end(parent)) {
-		report.periodsOutside = [...(report.periodsOutside ?? []), `${s.id}: outside ${of} (${parent.from} .. ${parent.to ?? ""}) - kept as its own polity`];
-		continue;
-	}
-	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? []).map((r) => ({ ...r, via: s.name, viaId: s.id }))];
-	parent.memberOf = [...(parent.memberOf ?? []), ...(s.memberOf ?? [])];
-	parent.periods = [...(parent.periods ?? []), { name: s.name, ...(s.wiki && { wiki: s.wiki }), wd: s.wd, from: s.from, ...(s.to && { to: s.to }) }];
-	folded.set(s.id, parent);
-}
-for (const id of folded.keys()) sources.splice(sources.findIndex((s) => s.id === id), 1);
-
-// ruler fixes in an override, applied to the track as shown (after the periods fold in): "rulerFixes": { "drop": [...],
+// ruler fixes in an override, applied to the track as shown (after the periods fold in, a period's own before it does): "rulerFixes": { "drop": [...],
 // "move": { key: "<polity id>" }, "add": [{ name, from, to?, wd?, wiki?, why? }] }. a key is a Wikidata id (safer, labels
 // change), the name as shown, or "via:<period id>" for all rulers a folded period brought (the Convention's presidents)
 const fixMatches = (r, key) => r.wd === key || r.name === key || (key.startsWith("via:") && r.viaId === key.slice(4));
 const moved = [];
-for (const s of sources) {
+function applyFixes(s) {
 	const fx = s.rulerFixes;
-	if (!fx) continue;
+	if (!fx) return;
 	const unused = (keys) => keys.filter((k) => !(s.rulers ?? []).some((r) => fixMatches(r, k)));
 	const missing = [...unused(fx.drop ?? []), ...unused(Object.keys(fx.move ?? {}))];
 	if (missing.length) console.warn(`  warning: ${s.id}: rulerFixes match no ruler: ${missing.join(", ")}`);
@@ -123,6 +102,30 @@ for (const s of sources) {
 		s.rulers.push({ ...r, wd: r.wd ?? `fix:${s.id}/${r.name}`, wp: true, fix: true });
 	}
 }
+
+// periods of another polity (Francoist Spain of Spain, `periodOf` in an override or `period` in wp-sources.json): folded
+// into it - their rulers join its track, links, events and memberships point to it, they get no lane of their own
+const folded = new Map(); // period id -> the polity it belongs to
+for (const s of sources) {
+	const of = s.periodOf ?? wpSources[s.id]?.period;
+	const parent = of && sources.find((p) => p.id === of);
+	if (of && !parent) report.dropped.push(`${s.id}: period of ${of}, which isn't built - kept as its own polity`);
+	if (!parent) continue;
+	// a period outside its polity's bar (Italian Social Republic before the Republic of Italy) would hang out of it: keep its lane
+	const end = (x) => (x.to ? parseDate(x.to).y : Infinity);
+	if (end(s) <= parseDate(parent.from).y || parseDate(s.from).y >= end(parent)) {
+		report.periodsOutside = [...(report.periodsOutside ?? []), `${s.id}: outside ${of} (${parent.from} .. ${parent.to ?? ""}) - kept as its own polity`];
+		continue;
+	}
+	applyFixes(s); // a period's own fixes (the First Hellenic Republic's rulers) apply before it folds in
+	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? []).map((r) => ({ ...r, via: s.name, viaId: s.id }))];
+	parent.memberOf = [...(parent.memberOf ?? []), ...(s.memberOf ?? [])];
+	parent.periods = [...(parent.periods ?? []), { name: s.name, ...(s.wiki && { wiki: s.wiki }), wd: s.wd, from: s.from, ...(s.to && { to: s.to }) }];
+	folded.set(s.id, parent);
+}
+for (const id of folded.keys()) sources.splice(sources.findIndex((s) => s.id === id), 1);
+
+for (const s of sources) applyFixes(s);
 for (const [to, r] of moved) {
 	const t = sources.find((x) => x.id === to);
 	if (t) t.rulers = [...(t.rulers ?? []), r];
