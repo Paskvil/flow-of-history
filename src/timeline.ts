@@ -301,12 +301,14 @@ export class Timeline {
 		if (p.rulers) {
 			const rh = BAR_H / p.rows;
 			const [ya, yb] = this.range;
+			const [fa, fb] = p.free ?? [-Infinity, Infinity];
 			let i = 0;
 			for (const r of p.rulers) {
 				i++;
-				const re = endOf(r);
-				if (re < ya || r.f > yb || r.row >= p.rows) continue;
-				const rx0 = this.X(r.f);
+				const rf = Math.max(r.f, fa);
+				const re = Math.min(endOf(r), fb);
+				if (re <= rf || re < ya || rf > yb || r.row >= p.rows) continue;
+				const rx0 = this.X(rf);
 				const rx1 = Math.max(this.X(re), rx0 + 1);
 				const rhot = this.hover?.ruler === r;
 				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 46 : i % 2 ? 29 : 35}%)`;
@@ -727,7 +729,8 @@ export class Timeline {
 				for (let i = polities.length - 1; i >= 0; i--) {
 					const q = polities[i];
 					const row = Math.floor(((within - BAR_Y) / BAR_H) * q.rows);
-					const ruler = q.rulers?.find((r) => (r.alone || (r.row === row && r.row < q.rows)) && r.f - tol <= yr && yr <= endOf(r) + tol);
+					const [fa, fb] = q.free ?? [-Infinity, Infinity];
+					const ruler = q.rulers?.find((r) => (r.alone || (r.row === row && r.row < q.rows)) && Math.max(r.f, fa) - tol <= yr && yr <= Math.min(endOf(r), fb) + tol && fa <= yr && yr <= fb);
 					if (ruler) return { polity: q, ruler };
 				}
 			const p = polities.find((q) => q.f - q.ff / 2 - tol <= yr && yr <= endOf(q) + (q.tf ?? 0) / 2 + tol);

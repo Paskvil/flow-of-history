@@ -54,6 +54,17 @@ export function layout(polities: Polity[], regions: Region[], visible: (p: Polit
 			group.lanes[lane].end = endOf(p) + (p.tf ?? 0) / 2;
 			laneOf.set(p.id, { group, lane });
 		}
+		// terms sticking out of a bar (Wikidata's Valens in the Byzantine Empire, which starts in 395) are drawn only
+		// where the lane is free, never over a lane-mate's bar - its own bar always stays free
+		for (const l of group.lanes)
+			l.polities.forEach((p, i) => {
+				const prev = l.polities[i - 1];
+				const next = l.polities[i + 1];
+				p.free = [
+					Math.min(prev ? endOf(prev) + (prev.tf ?? 0) / 2 : -Infinity, p.f - p.ff / 2),
+					Math.max(next ? next.f - next.ff / 2 : Infinity, endOf(p) + (p.tf ?? 0) / 2),
+				];
+			});
 		return group;
 	};
 	const pack = (region: Region, members: Polity[], y: number) => packInto({ region, y, lanes: [], pinned: false }, members);

@@ -34,6 +34,7 @@ export interface Polity extends Span {
 	rulers?: Ruler[];
 	rows: number; // number of ruler sub-rows
 	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
+	free?: [number, number]; // set by the layout: the stretch of its lane no other polity's bar takes - terms are clipped to it
 }
 
 /** a war, battle, siege or treaty with at least one of our polities taking part */
