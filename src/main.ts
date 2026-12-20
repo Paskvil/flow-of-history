@@ -322,7 +322,6 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 			list.append(li);
 		}
 		parts.push(el("h4", { textContent: `rulers (${p.rulers.length})` }), capped(list));
-		requestAnimationFrame(() => list.querySelector(".current")?.scrollIntoView({ block: "center" }));
 	}
 	const evs = eventsOf(p).sort((a, b) => a.f - b.f);
 	const wars = evs.filter((e) => e.kind === "war");
@@ -459,6 +458,7 @@ function showYear(year: number) {
 
 function openPanel(parts: (Node | string)[]) {
 	panelBody.replaceChildren(...parts);
+	panelBody.scrollTop = 0; // new content starts at the top, else a change can go unnoticed
 	panel.hidden = false;
 	timeline.redraw();
 	saveHash();
