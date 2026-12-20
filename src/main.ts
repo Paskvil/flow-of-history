@@ -75,8 +75,8 @@ function qid(id: string | undefined) {
 	});
 	return a;
 }
-/** where a ruler came from: "via SFR Yugoslavia", "wp", "fix" (Wikidata otherwise) */
-const origin = (r: Ruler) => (curating ? [r.via && `via ${r.via}`, r.src].filter(Boolean).join(", ") : "");
+/** "during SFR Yugoslavia" (the folded period it came through) - and in the curation view its source: "wp", "fix" */
+const origin = (r: Ruler) => [r.via && `during ${r.via}`, curating && r.src].filter(Boolean).join(", ");
 
 function saveHash() {
 	clearTimeout(saveTimer);
