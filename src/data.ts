@@ -30,11 +30,17 @@ export interface Polity extends Span {
 	after?: string[]; // predecessors
 	rc?: string; // rulers chunk
 	memberOf?: Membership[];
-	periods?: { name: string; wiki?: string; from: string; to?: string; f: number; t: number | null }[]; // folded periods (Francoist Spain in Spain), not drawn yet
+	periods?: Period[]; // folded periods (Francoist Spain in Spain), not drawn yet
 	rulers?: Ruler[];
 	rows: number; // number of ruler sub-rows
 	reach?: [number, number]; // years covered by the bar or any ruler term - terms can stick out (Snegur before Moldova)
 	free?: [number, number]; // set by the layout: the stretch of its lane no other polity's bar takes - terms are clipped to it
+}
+
+export interface Period extends Omit<Span, "to"> {
+	name: string;
+	wiki?: string;
+	to?: string; // the build leaves it out for a period that still lasts
 }
 
 /** a war, battle, siege or treaty with at least one of our polities taking part */
@@ -87,7 +93,7 @@ export type AxisItem = Axis["eras"][number] | Axis["dates"][number];
 const BASE = "/data/";
 
 export const NOW = new Date().getFullYear() + new Date().getMonth() / 12;
-export const endOf = (s: Span) => s.t ?? NOW;
+export const endOf = (s: Pick<Span, "t">) => s.t ?? NOW;
 
 export async function loadData() {
 	const manifest: Manifest = await (await fetch(`${BASE}manifest.json`, { cache: "no-cache" })).json();

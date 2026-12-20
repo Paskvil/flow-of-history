@@ -1,12 +1,13 @@
 // search over polity and ruler names: word-prefix matching, every query word must match
 
-import type { Polity, Ruler } from "./data";
+import type { Period, Polity, Ruler } from "./data";
 
 export interface Entry {
 	name: string;
 	key: string; // normalized name
 	polity: Polity;
 	ruler?: Ruler;
+	period?: Period; // a folded period (SFR Yugoslavia in Yugoslavia): picking it shows the polity, zoomed to the period
 	also?: number; // the same person's terms in other polities (Charles V: Spain, Aragon, ...)
 }
 
@@ -20,6 +21,7 @@ export function buildIndex(polities: Polity[]): Entry[] {
 	const out: Entry[] = [];
 	for (const p of polities) {
 		out.push({ name: p.name, key: normalize(p.name), polity: p });
+		for (const per of p.periods ?? []) out.push({ name: per.name, key: normalize(per.name), polity: p, period: per });
 		for (const r of p.rulers ?? []) out.push({ name: r.name, key: normalize(r.name), polity: p, ruler: r });
 	}
 	return out;

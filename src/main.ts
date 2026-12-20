@@ -269,6 +269,14 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	);
 	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
 	if (succ.length) parts.push(el("p", { className: "rel" }, "succeeded by: ", ...join(succ.map(polityLink))));
+	if (p.periods?.length) {
+		const list = el("ul", { className: "members" });
+		for (const per of p.periods) {
+			const name = per.wiki ? el("a", { href: wikiUrl(per.wiki), target: "_blank", rel: "noopener", textContent: `${per.name}\u00a0↗` }) : per.name;
+			list.append(el("li", {}, name, el("small", { textContent: `${formatDate(per.from)} – ${formatDate(per.to ?? null)}` })));
+		}
+		parts.push(el("h4", { textContent: `periods (${p.periods.length})` }), capped(list));
+	}
 	if (p.memberOf?.length) {
 		const list = el("ul", { className: "members" });
 		for (const m of p.memberOf) {
@@ -477,7 +485,8 @@ function update() {
 function renderResults() {
 	results.replaceChildren(
 		...shown.map((e, i) => {
-			const s = e.ruler ?? e.polity;
+			const s = e.ruler ?? e.period ?? e.polity;
+			const what = e.ruler ? e.polity.name + (e.also ? ` +${e.also}` : "") : e.period ? `period of ${e.polity.name}` : "polity";
 			const pin = el("button", { className: "pin", title: "pin lineage", textContent: isPinned(e.polity) ? "unpin" : "pin" });
 			pin.addEventListener("mousedown", (ev) => {
 				ev.preventDefault(); // keep the focus (and the list) in the search box
@@ -486,10 +495,10 @@ function renderResults() {
 			});
 			const li = el(
 				"li",
-				{ className: i === active ? "active" : "" },
+				{ className: i === active ? "active" : "", title: `${e.name} · ${what}` }, // the full name when the row cuts it
 				el("span", { className: "name", textContent: e.name }),
-				el("small", { textContent: e.ruler ? e.polity.name + (e.also ? ` +${e.also}` : "") : "polity" }),
-				el("small", { className: "when", textContent: `${formatDate(s.from)} – ${formatDate(s.to)}` }),
+				el("small", { textContent: what }),
+				el("small", { className: "when", textContent: `${formatDate(s.from)} – ${formatDate(s.to ?? null)}` }),
 				pin,
 			);
 			li.addEventListener("mousedown", (ev) => {
@@ -516,7 +525,7 @@ function pick(e: Entry) {
 		syncControls();
 		relayout();
 	}
-	const s = e.ruler ?? p;
+	const s = e.ruler ?? e.period ?? p;
 	const span = Math.max(endOf(s) - s.f, 1);
 	const pad = e.ruler ? Math.max(span * 2, 15) : Math.max(span * 0.1, 10);
 	timeline.show(s.f - pad, endOf(s) + pad);

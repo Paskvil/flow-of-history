@@ -123,6 +123,8 @@ const round = (x) => Math.round(x * 1000) / 1000;
 
 const polities = [];
 const redirectedWd = new Set([...redirects.values()].map((r) => r.wd)); // "member of Ancient Rome" (Byzantium) is dropped
+// a folded period's membership of its own polity (DFY "member of" Yugoslavia) would make the polity a member of itself
+const keptMembership = (s, m) => !redirectedWd.has(m.wd) && byWd.get(m.wd)?.id !== s.id;
 const rulerChunks = new Map(); // top region -> { polityId: rulers[] }
 for (const s of sources) {
 	const sp = span(s.from, s.to);
@@ -151,8 +153,8 @@ for (const s of sources) {
 		// folded periods (Francoist Spain in Spain), kept for display later
 		...(s.periods && { periods: s.periods.map(({ wd, ...per }) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),
 		// leagues, alliances, confederations (and polities we have) it belonged to - `id` when the organisation is one of ours
-		...(s.memberOf?.some((m) => !redirectedWd.has(m.wd)) && {
-			memberOf: s.memberOf.filter((m) => !redirectedWd.has(m.wd)).map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
+		...(s.memberOf?.some((m) => keptMembership(s, m)) && {
+			memberOf: s.memberOf.filter((m) => keptMembership(s, m)).map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
 		}),
 	});
 	if (rulers.length) (rulerChunks.get(chunk) ?? rulerChunks.set(chunk, {}).get(chunk))[s.id] = rulers;
