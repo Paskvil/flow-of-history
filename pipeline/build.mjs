@@ -33,6 +33,9 @@ const wpSources = await readJson("data/curated/wp-sources.json").catch(() => ({}
 const wpRulers = new Map(await Promise.all((await readDir("data/wp/")).map(async (f) => [f.slice(0, -5), (await readJson(`data/wp/${f}`)).rulers])));
 const sources = [];
 const wpLost = [];
+// an excluded umbrella item (Ancient Rome) can hand its event participations to its parts: "redirect": [ids] in its
+// override, each event goes to the part that exists at the event's start
+const redirects = new Map();
 for (const f of await readDir("data/wd/")) {
 	const id = f.slice(0, -5);
 	const wd = await readJson(`data/wd/${f}`);
@@ -45,6 +48,7 @@ for (const f of await readDir("data/wd/")) {
 	// `venice` instead of `republic-of-venice`) or lacks "rulers": "merge"
 	const lost = (why) => wpList?.length && wpLost.push(`${id}: ${wpList.length} Wikipedia rulers never show - ${why}`);
 	if (wpList?.length && !wp) lost(`Wikidata has rulers, add "rulers": "merge"`);
+	if (src.redirect) redirects.set(id, { wd: src.wd, to: src.redirect });
 	if (src.exclude) {
 		lost("the polity is excluded");
 		continue;
@@ -118,6 +122,7 @@ const span = (from, to) => {
 const round = (x) => Math.round(x * 1000) / 1000;
 
 const polities = [];
+const redirectedWd = new Set([...redirects.values()].map((r) => r.wd)); // "member of Ancient Rome" (Byzantium) is dropped
 const rulerChunks = new Map(); // top region -> { polityId: rulers[] }
 for (const s of sources) {
 	const sp = span(s.from, s.to);
@@ -146,8 +151,8 @@ for (const s of sources) {
 		// folded periods (Francoist Spain in Spain), kept for display later
 		...(s.periods && { periods: s.periods.map(({ wd, ...per }) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),
 		// leagues, alliances, confederations (and polities we have) it belonged to - `id` when the organisation is one of ours
-		...(s.memberOf?.length && {
-			memberOf: s.memberOf.map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
+		...(s.memberOf?.some((m) => !redirectedWd.has(m.wd)) && {
+			memberOf: s.memberOf.filter((m) => !redirectedWd.has(m.wd)).map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
 		}),
 	});
 	if (rulers.length) (rulerChunks.get(chunk) ?? rulerChunks.set(chunk, {}).get(chunk))[s.id] = rulers;
@@ -198,12 +203,21 @@ function buildRulers(s, sp) {
 const MIN_EVENT_IMPORTANCE = 10; // the app filters further ("detail": 30 / 20 / 10)
 const emitted = new Set(polities.map((p) => p.id));
 const events = [];
+const byId = new Map(polities.map((p) => [p.id, p]));
+const redirected = (id, y) => {
+	const r = redirects.get(id);
+	if (!r) return null;
+	const to = r.to.map((t) => byId.get(t)).filter(Boolean);
+	const hit = to.find((p) => p.f - (p.ff ?? 0) / 2 <= y && y < (p.t ?? Infinity) + (p.tf ?? 0) / 2);
+	if (!hit) report.redirectMissed = [...(report.redirectMissed ?? []), `${id} at ${y.toFixed(0)}`];
+	return hit?.id ?? id;
+};
 for (const f of await readDir("data/wd-events/"))
 	for (const e of await readJson(`data/wd-events/${f}`)) {
 		if (e.importance < MIN_EVENT_IMPORTANCE) continue;
-		const parts = [...new Set(e.parts.map((id) => folded.get(id)?.id ?? id))].filter((id) => emitted.has(id));
-		if (!parts.length) continue;
 		const sp = span(e.from, e.to);
+		const parts = [...new Set(e.parts.map((id) => redirected(id, sp.f) ?? folded.get(id)?.id ?? id))].filter((id) => emitted.has(id));
+		if (!parts.length) continue;
 		if (sp.t !== null && sp.t < sp.f) continue;
 		events.push({ id: e.wd, name: e.name, ...(e.wiki && { wiki: e.wiki }), imp: e.importance, kind: e.kind, f: sp.f, ff: sp.ff, ...(sp.t !== null && { t: sp.t, tf: sp.tf }), parts, ...(e.partOf && { of: e.partOf[0] }) });
 	}
