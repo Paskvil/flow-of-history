@@ -1,0 +1,245 @@
+{
+	"rulers": [
+		{
+			"wd": "Q46720",
+			"name": "Valentinian I",
+			"wiki": "Valentinian_I",
+			"from": "364-02-26",
+			"to": "375-11-17",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Valentinianic dynasty (364–392)"
+			}
+		},
+		{
+			"wd": "Q189108",
+			"name": "Gratian",
+			"wiki": "Gratian",
+			"from": "375-11-17",
+			"to": "383-08-25",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Valentinianic dynasty (364–392)"
+			}
+		},
+		{
+			"wd": "Q211396",
+			"name": "Magnus Maximus",
+			"wiki": "Magnus_Maximus",
+			"from": "383-08-25",
+			"to": "388-08-28",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Valentinianic dynasty (364–392)"
+			}
+		},
+		{
+			"wd": "Q46846",
+			"name": "Valentinian II",
+			"wiki": "Valentinian_II",
+			"from": "388-08-28",
+			"to": "392-05-15",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Valentinianic dynasty (364–392)"
+			}
+		},
+		{
+			"wd": "Q313058",
+			"name": "Eugenius",
+			"wiki": "Eugenius",
+			"from": "392-08-22",
+			"to": "394-09-06",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Valentinianic dynasty (364–392)"
+			}
+		},
+		{
+			"wd": "Q46696",
+			"name": "Theodosius I",
+			"wiki": "Theodosius_I",
+			"from": "379-01-19",
+			"to": "395-01-17",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q159798",
+			"name": "Honorius",
+			"wiki": "Honorius",
+			"from": "395-01-17",
+			"to": "423-08-15",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q209793",
+			"name": "Constantine III",
+			"wiki": "Constantine_III_(Western_Roman_emperor)",
+			"from": "407",
+			"to": "411",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q201905",
+			"name": "Constantius III",
+			"wiki": "Constantius_III",
+			"from": "421-02-08",
+			"to": "421-09-02",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q309847",
+			"name": "Joannes",
+			"wiki": "Joannes",
+			"from": "423-11-20",
+			"to": "425-05",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q170026",
+			"name": "Valentinian III",
+			"wiki": "Valentinian_III",
+			"from": "425-10-23",
+			"to": "455-03-16",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Theodosian dynasty (379–457)"
+			}
+		},
+		{
+			"wd": "Q191940",
+			"name": "Petronius Maximus",
+			"wiki": "Petronius_Maximus",
+			"from": "455-03-17",
+			"to": "455-05-31",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q203198",
+			"name": "Avitus",
+			"wiki": "Avitus",
+			"from": "455-07-09",
+			"to": "456-10-17",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q191956",
+			"name": "Majorian",
+			"wiki": "Majorian",
+			"from": "457-12-28",
+			"to": "461-08-02",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q207121",
+			"name": "Libius Severus",
+			"wiki": "Libius_Severus",
+			"from": "461-11-19",
+			"to": "465-11-14",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q211772",
+			"name": "Anthemius",
+			"wiki": "Anthemius",
+			"from": "467-04-12",
+			"to": "472-07-11",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q193678",
+			"name": "Olybrius",
+			"wiki": "Olybrius",
+			"from": "472-04",
+			"to": "472-11-02",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q202543",
+			"name": "Glycerius",
+			"wiki": "Glycerius",
+			"from": "473-03-05",
+			"to": "474-06-24",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q103860",
+			"name": "Julius Nepos",
+			"wiki": "Julius_Nepos",
+			"from": "474-06-24",
+			"to": "475-08-28",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			}
+		},
+		{
+			"wd": "Q130601",
+			"name": "Romulus \"Augustulus\"",
+			"wiki": "Romulus_Augustulus",
+			"from": "475-10-31",
+			"to": "476-09-04",
+			"src": {
+				"page": "List_of_Roman_emperors",
+				"rev": 1391115613,
+				"section": "Dominate (284–476) / Last western emperors (455–476)"
+			},
+			"label": "Romulus Augustus"
+		}
+	]
+}

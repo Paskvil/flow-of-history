@@ -1,0 +1,284 @@
+{
+	"rulers": [
+		{
+			"wd": "Q211827",
+			"name": "Peter I",
+			"wiki": "Peter_I_of_Serbia",
+			"from": "1918-12-01",
+			"to": "1921-08-16",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "Kingdom of Yugoslavia / List"
+			},
+			"label": "Peter I of Serbia"
+		},
+		{
+			"wd": "Q207384",
+			"name": "Alexander I",
+			"wiki": "Alexander_I_of_Yugoslavia",
+			"from": "1921-08-16",
+			"to": "1934-10-09",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "Kingdom of Yugoslavia / List"
+			},
+			"label": "Alexander I of Yugoslavia"
+		},
+		{
+			"wd": "Q313128",
+			"name": "Paul",
+			"wiki": "Prince_Paul_of_Yugoslavia",
+			"from": "1934-10-09",
+			"to": "1941-03-27",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "Kingdom of Yugoslavia / List"
+			},
+			"label": "Prince Paul of Yugoslavia"
+		},
+		{
+			"wd": "Q223183",
+			"name": "Peter II",
+			"wiki": "Peter_II_of_Yugoslavia",
+			"from": "1934-10-09",
+			"to": "1945-11-29",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "Kingdom of Yugoslavia / List"
+			},
+			"label": "Peter II of Yugoslavia"
+		},
+		{
+			"wd": "Q149090",
+			"name": "Ivan Ribar",
+			"wiki": "Ivan_Ribar",
+			"from": "1945-12-01",
+			"to": "1953-01-14",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q9161",
+			"name": "Josip Broz Tito",
+			"wiki": "Josip_Broz_Tito",
+			"from": "1953-01-14",
+			"to": "1980-05-04",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q470687",
+			"name": "Lazar Koliševski",
+			"wiki": "Lazar_Koliševski",
+			"from": "1980-05-04",
+			"to": "1980-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q641686",
+			"name": "Cvijetin Mijatović",
+			"wiki": "Cvijetin_Mijatović",
+			"from": "1980-05-15",
+			"to": "1981-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q984291",
+			"name": "Sergej Kraigher",
+			"wiki": "Sergej_Kraigher",
+			"from": "1981-05-15",
+			"to": "1982-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q115471",
+			"name": "Petar Stambolić",
+			"wiki": "Petar_Stambolić",
+			"from": "1982-05-15",
+			"to": "1983-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q718148",
+			"name": "Mika Špiljak",
+			"wiki": "Mika_Špiljak",
+			"from": "1983-05-15",
+			"to": "1984-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q641395",
+			"name": "Veselin Đuranović",
+			"wiki": "Veselin_Đuranović",
+			"from": "1984-05-15",
+			"to": "1985-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q641506",
+			"name": "Radovan Vlajković",
+			"wiki": "Radovan_Vlajković",
+			"from": "1985-05-15",
+			"to": "1986-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q641575",
+			"name": "Sinan Hasani",
+			"wiki": "Sinan_Hasani",
+			"from": "1986-05-15",
+			"to": "1987-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q641582",
+			"name": "Lazar Mojsov",
+			"wiki": "Lazar_Mojsov",
+			"from": "1987-05-15",
+			"to": "1988-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q1282352",
+			"name": "Raif Dizdarević",
+			"wiki": "Raif_Dizdarević",
+			"from": "1988-05-15",
+			"to": "1989-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q171228",
+			"name": "Janez Drnovšek",
+			"wiki": "Janez_Drnovšek",
+			"from": "1989-05-15",
+			"to": "1990-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q171228",
+			"name": "Janez Drnovšek",
+			"wiki": "Janez_Drnovšek",
+			"from": "1989-05-15",
+			"to": "1990-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q893817",
+			"name": "Borisav Jović",
+			"wiki": "Borisav_Jović",
+			"from": "1990-05-15",
+			"to": "1991-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q893817",
+			"name": "Borisav Jović",
+			"wiki": "Borisav_Jović",
+			"from": "1990-05-15",
+			"to": "1991-05-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q7447073",
+			"name": "Sejdo Bajramović",
+			"wiki": "Sejdo_Bajramović",
+			"from": "1991-05-16",
+			"to": "1991-06-30",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q146496",
+			"name": "Stjepan Mesić",
+			"wiki": "Stjepan_Mesić",
+			"from": "1991-06-30",
+			"to": "1991-12-05",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		},
+		{
+			"wd": "Q898687",
+			"name": "Branko Kostić",
+			"wiki": "Branko_Kostić",
+			"from": "1991-12-05",
+			"to": "1992-06-15",
+			"src": {
+				"page": "List_of_heads_of_state_of_Yugoslavia",
+				"rev": 1387441335,
+				"section": "SFR Yugoslavia / List"
+			}
+		}
+	]
+}

@@ -178,13 +178,13 @@
 	"uruk": { "status": "none", "note": "unfortunately extremely uncertain dates, listed only on Sumerian King List - some supposedly reigned for 100+ years..." },
 	"velia": { "status": "none", "note": "" },
 	"venice": { "status": "none", "note": "the city - the doges are on republic-of-venice (Wikidata)" },
-	"verona": { "status": "todo", "note": "no list page found" },
-	"vienna": { "page": "List_of_rulers_of_Austria", "status": "suggested", "note": "search hit - check it" },
+	"verona": { "status": "none", "note": "no list page found" },
+	"vienna": { "status": "none", "note": "search hit - check it" },
 	"volga-bulgaria": { "page": "List_of_rulers_of_Volga_Bulgaria", "status": "ok" },
 	"wessex": { "page": "List_of_monarchs_of_Wessex", "status": "ok" },
-	"west-germany": { "status": "todo", "note": "no list page found" },
-	"west-ukrainian-people-s-republic": { "page": "List_of_heads_of_state_of_Ukraine", "status": "suggested", "note": "search hit - check it" },
-	"western-roman-empire": { "status": "todo", "note": "no list page found" },
-	"wurttemberg": { "page": "List_of_monarchs_of_Württemberg", "status": "suggested", "note": "shared with kingdom-of-wurttemberg - add \"sections\"" },
-	"yugoslavia": { "page": "List_of_heads_of_state_of_Yugoslavia", "status": "suggested", "note": "shared with kingdom-of-yugoslavia - add \"sections\"" }
+	"west-germany": { "status": "none", "period": "germany", "note": "no list page found" },
+	"west-ukrainian-people-s-republic": { "page": "List_of_heads_of_state_of_Ukraine", "status": "ok", "sections": ["West Ukrainian People's Republic (1918–1919)"] },
+	"western-roman-empire": { "page": "List_of_Roman_emperors", "sections": ["Valentinianic dynasty (364–392)", "Theodosian dynasty (379–457)"], "status": "ok", "where": { "Reign": "West|whole" }, "also": [{"page": "List_of_Roman_emperors", "sections": ["Last western emperors (455–476)"]}] },
+	"wurttemberg": { "page": "List_of_monarchs_of_Württemberg", "status": "ok", "where": { "Ruling part": "^((County|Duchy|Electorate|Kingdom) of Württemberg|County of (Urach|Stuttgart))(?!\\s*\\(at (Nürtingen|Rottenburg))" }, "note": "main line only: no branch duchies (Weiltingen, Oels ...), no widows at Nürtingen/Rottenburg; Urach and Stuttgart 1442-1482 are the partition", "add": [{ "name": "Ulrich, Duke of Württemberg", "from": "1534-05", "to": "1550-11-06", "why": "restored - the page cell holds two spans" }, { "name": "Eberhard III, Duke of Württemberg", "from": "1648-10-24", "to": "1674-07-02", "why": "restored after the Peace of Westphalia - the page cell holds two spans" }] },
+	"yugoslavia": { "page": "List_of_heads_of_state_of_Yugoslavia", "status": "ok", "note": "shared with kingdom-of-yugoslavia - add \"sections\"" }
 }

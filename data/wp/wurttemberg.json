@@ -1,0 +1,494 @@
+{
+	"rulers": [
+		{
+			"wd": "Q280086",
+			"name": "Conrad I",
+			"wiki": "Konrad_I,_Count_of_Württemberg",
+			"from": "1099",
+			"to": "1122",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Conrad I, Count of Württemberg"
+		},
+		{
+			"wd": "Q650417",
+			"name": "Conrad II",
+			"wiki": "Konrad_II,_Count_of_Württemberg",
+			"from": "1122",
+			"to": "1143",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Konrad II, Count of Württemberg"
+		},
+		{
+			"wd": "Q69327",
+			"name": "Louis I",
+			"wiki": "Ludwig_I,_Count_of_Württemberg",
+			"from": "1143",
+			"to": "1158",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ludwig I, Count of Württemberg"
+		},
+		{
+			"wd": "Q69310",
+			"name": "Louis II",
+			"wiki": "Ludwig_II,_Count_of_Württemberg",
+			"from": "1158",
+			"to": "1181",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ludwig II, Count of Württemberg"
+		},
+		{
+			"wd": "Q69350",
+			"name": "Hartmann",
+			"wiki": "Hartmann,_Count_of_Württemberg",
+			"from": "1181",
+			"to": "1240",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Hartmann, Count of Württemberg"
+		},
+		{
+			"wd": "Q69304",
+			"name": "Louis III",
+			"wiki": "Ludwig_III,_Count_of_Württemberg",
+			"from": "1181",
+			"to": "1241",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ludwig III, Count of Württemberg"
+		},
+		{
+			"wd": "Q247786",
+			"name": "Ulrich I the Founder",
+			"wiki": "Ulrich_I,_Count_of_Württemberg",
+			"from": "1241",
+			"to": "1265-02-25",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich I, Count of Württemberg"
+		},
+		{
+			"wd": "Q247817",
+			"name": "Ulrich II",
+			"wiki": "Ulrich_II,_Count_of_Württemberg",
+			"from": "1265-02-25",
+			"to": "1279-09-18",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich II, Count of Württemberg"
+		},
+		{
+			"wd": "Q650606",
+			"name": "Eberhard I the Illustrious",
+			"wiki": "Eberhard_I,_Count_of_Württemberg",
+			"from": "1279-09-18",
+			"to": "1325-06-05",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard I, Count of Württemberg"
+		},
+		{
+			"wd": "Q247795",
+			"name": "Ulrich III",
+			"wiki": "Ulrich_III,_Count_of_Württemberg",
+			"from": "1325-06-05",
+			"to": "1344-07-11",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich III, Count of Württemberg"
+		},
+		{
+			"wd": "Q69359",
+			"name": "Eberhard II the Jarrer",
+			"wiki": "Eberhard_II,_Count_of_Württemberg",
+			"from": "1344-07-11",
+			"to": "1392-03-15",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard II, Count of Württemberg"
+		},
+		{
+			"wd": "Q247824",
+			"name": "Ulrich IV",
+			"wiki": "Ulrich_IV,_Count_of_Württemberg",
+			"from": "1344-07-11",
+			"to": "1362-05-01",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich IV, Count of Württemberg"
+		},
+		{
+			"wd": "Q62959",
+			"name": "Eberhard III the Clement",
+			"wiki": "Eberhard_III,_Count_of_Württemberg",
+			"from": "1392-03-15",
+			"to": "1417-05-16",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard III, Count of Württemberg"
+		},
+		{
+			"wd": "Q64333",
+			"name": "Eberhard IV the Younger",
+			"wiki": "Eberhard_IV,_Count_of_Württemberg",
+			"from": "1417-05-16",
+			"to": "1419-07-02",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard IV, Count of Württemberg"
+		},
+		{
+			"wd": "Q566378",
+			"name": "Louis I",
+			"wiki": "Ludwig_I,_Count_of_Württemberg-Urach",
+			"from": "1419-07-02",
+			"to": "1450-09-24",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ludwig I, Count of Württemberg-Urach"
+		},
+		{
+			"wd": "Q247209",
+			"name": "Ulrich V the Well-Loved",
+			"wiki": "Ulrich_V,_Count_of_Württemberg",
+			"from": "1419-07-02",
+			"to": "1480-09-01",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich V, Count of Württemberg"
+		},
+		{
+			"wd": "Q530947",
+			"name": "Louis II",
+			"wiki": "Ludwig_II,_Count_of_Württemberg-Urach",
+			"from": "1450-09-24",
+			"to": "1457-11-03",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ludwig II, Count of Württemberg-Urach"
+		},
+		{
+			"wd": "Q62168",
+			"name": "Eberhard V & I the Bearded",
+			"wiki": "Eberhard_I,_Duke_of_Württemberg",
+			"from": "1457-11-03",
+			"to": "1496-02-24",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard I, Duke of Württemberg"
+		},
+		{
+			"wd": "Q547225",
+			"name": "Eberhard VI & II",
+			"wiki": "Eberhard_II,_Duke_of_Württemberg",
+			"from": "1480-09-01",
+			"to": "1482-12-14",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard II, Duke of Württemberg"
+		},
+		{
+			"wd": "Q547225",
+			"name": "Eberhard VI & II",
+			"wiki": "Eberhard_II,_Duke_of_Württemberg",
+			"from": "1496-02-24",
+			"to": "1498-06-10",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard II, Duke of Württemberg"
+		},
+		{
+			"wd": "Q61671",
+			"name": "Ulrich",
+			"wiki": "Ulrich,_Duke_of_Württemberg",
+			"from": "1498-06-10",
+			"to": "1519",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Ulrich, Duke of Württemberg"
+		},
+		{
+			"wd": "Q694197",
+			"name": "Christopher the Pacific",
+			"wiki": "Christoph,_Duke_of_Württemberg",
+			"from": "1550-11-06",
+			"to": "1568-12-28",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Christoph, Duke of Württemberg"
+		},
+		{
+			"wd": "Q678605",
+			"name": "Louis the Pious",
+			"wiki": "Ludwig_III,_Duke_of_Württemberg",
+			"from": "1568-12-28",
+			"to": "1593-08-28",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Louis III, Duke of Württemberg"
+		},
+		{
+			"wd": "Q702746",
+			"name": "Frederick I",
+			"wiki": "Frederick_I,_Duke_of_Württemberg",
+			"from": "1593-08-28",
+			"to": "1608-01-29",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Frederick I, Duke of Württemberg"
+		},
+		{
+			"wd": "Q302942",
+			"name": "John Frederick",
+			"wiki": "John_Frederick,_Duke_of_Württemberg",
+			"from": "1608-01-29",
+			"to": "1628-07-18",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "John Frederick, Duke of Württemberg"
+		},
+		{
+			"wd": "Q61362",
+			"name": "Eberhard III",
+			"wiki": "Eberhard_III,_Duke_of_Württemberg",
+			"from": "1628-07-18",
+			"to": "1634-09-06",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard III, Duke of Württemberg"
+		},
+		{
+			"wd": "Q61212",
+			"name": "William Louis",
+			"wiki": "William_Louis,_Duke_of_Württemberg",
+			"from": "1674-07-02",
+			"to": "1677-06-23",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "William Louis, Duke of Württemberg"
+		},
+		{
+			"wd": "Q61169",
+			"name": "Eberhard Louis",
+			"wiki": "Eberhard_Louis,_Duke_of_Württemberg",
+			"from": "1677-06-23",
+			"to": "1733-10-31",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Eberhard Ludwig I, Duke of Württemberg"
+		},
+		{
+			"wd": "Q61946",
+			"name": "Charles Alexander",
+			"wiki": "Charles_Alexander,_Duke_of_Württemberg",
+			"from": "1733-10-31",
+			"to": "1737-03-12",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Charles Alexander, Duke of Württemberg"
+		},
+		{
+			"wd": "Q511206",
+			"name": "Charles Eugene",
+			"wiki": "Charles_Eugene,_Duke_of_Württemberg",
+			"from": "1737-03-12",
+			"to": "1793-10-24",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Karl II Eugen, Duke of Württemberg"
+		},
+		{
+			"wd": "Q63042",
+			"name": "Louis Eugene",
+			"wiki": "Louis_Eugene,_Duke_of_Württemberg",
+			"from": "1793-10-24",
+			"to": "1795-05-20",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Louis Eugene, Duke of Württemberg"
+		},
+		{
+			"wd": "Q58052",
+			"name": "Frederick II Eugene",
+			"wiki": "Frederick_II_Eugene,_Duke_of_Württemberg",
+			"from": "1795-05-20",
+			"to": "1797-12-23",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Friedrich II Eugen, Duke of Württemberg"
+		},
+		{
+			"wd": "Q170179",
+			"name": "Frederick III & I",
+			"wiki": "Frederick_I_of_Württemberg",
+			"from": "1797-12-23",
+			"to": "1816-10-30",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Frederick I of Württemberg"
+		},
+		{
+			"wd": "Q170398",
+			"name": "William I",
+			"wiki": "William_I_of_Württemberg",
+			"from": "1816-10-30",
+			"to": "1864-06-25",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Wilhelm I of Württemberg"
+		},
+		{
+			"wd": "Q57440",
+			"name": "Charles",
+			"wiki": "Charles_I_of_Württemberg",
+			"from": "1864-06-25",
+			"to": "1891-10-06",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Karl I of Württemberg"
+		},
+		{
+			"wd": "Q57263",
+			"name": "William II",
+			"wiki": "William_II_of_Württemberg",
+			"from": "1891-10-06",
+			"to": "1918-11-30",
+			"src": {
+				"page": "List_of_monarchs_of_Württemberg",
+				"rev": 1389398350,
+				"section": "Rulers of Württemberg / House of Württemberg / Table of monarchs"
+			},
+			"label": "Wilhelm II of Württemberg"
+		},
+		{
+			"wd": "Q61671",
+			"name": "Ulrich, Duke of Württemberg",
+			"from": "1534-05",
+			"to": "1550-11-06",
+			"src": {
+				"via": "added",
+				"why": "restored - the page cell holds two spans"
+			},
+			"wiki": "Ulrich,_Duke_of_Württemberg"
+		},
+		{
+			"wd": "Q61362",
+			"name": "Eberhard III, Duke of Württemberg",
+			"from": "1648-10-24",
+			"to": "1674-07-02",
+			"src": {
+				"via": "added",
+				"why": "restored after the Peace of Westphalia - the page cell holds two spans"
+			},
+			"wiki": "Eberhard_III,_Duke_of_Württemberg"
+		}
+	]
+}
