@@ -24,7 +24,8 @@ a {
 }
 
 kbd {
-	font: 0.6875rem var(--mono);
+	font: 400 0.6875rem var(--sans);
+	font-variant-numeric: tabular-nums;
 	color: var(--text-strong);
 }
 
@@ -557,4 +558,29 @@ button:focus-visible {
 
 #panel li[hidden] {
 	display: none;
+}
+
+/* curation mode (`c`): Wikidata ids and ruler origins */
+#panel .qid {
+	margin-left: 0.4em;
+	font: 400 0.6875rem var(--sans);
+	font-variant-numeric: tabular-nums;
+	color: var(--text-dim);
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+#panel .qid:hover {
+	color: var(--gold);
+}
+
+#panel .origin {
+	display: block;
+	font-size: 0.6875rem;
+	font-style: normal;
+	color: var(--text-dim);
+}
+
+#panel .nominal {
+	font-style: italic;
 }

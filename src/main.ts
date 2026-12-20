@@ -59,6 +59,25 @@ timeline.partName = (id) => byId.get(id)?.name ?? id;
 
 let saveTimer = 0;
 let selected: string | null = null;
+// curation mode (`c`, `#cur=1`): Wikidata ids and where each ruler came from, for writing overrides
+let curating = new URLSearchParams(location.hash.slice(1)).get("cur") === "1";
+
+/** a Wikidata id: click copies it, ctrl/middle click opens it on Wikidata. local ids (`wp:`, `fix:`) aren't shown */
+function qid(id: string | undefined) {
+	if (!curating || !id || !/^Q\d+$/.test(id)) return "";
+	const a = el("a", { className: "qid", href: `https://www.wikidata.org/wiki/${id}`, title: "click: copy, ctrl+click: Wikidata", textContent: id });
+	a.addEventListener("click", (e) => {
+		if (e.ctrlKey || e.metaKey) return;
+		e.preventDefault();
+		navigator.clipboard.writeText(id);
+		a.textContent = "copied";
+		setTimeout(() => (a.textContent = id), 800);
+	});
+	return a;
+}
+/** where a ruler came from: "via SFR Yugoslavia", "wp", "fix" (Wikidata otherwise) */
+const origin = (r: Ruler) => (curating ? [r.via && `via ${r.via}`, r.src].filter(Boolean).join(", ") : "");
+
 function saveHash() {
 	clearTimeout(saveTimer);
 	saveTimer = window.setTimeout(() => {
@@ -73,6 +92,7 @@ function saveHash() {
 		if (selected) h.set("p", selected);
 		if (focused) h.set("ev", focused.id);
 		if (timeline.pinnedYear !== null) h.set("y", timeline.pinnedYear.toFixed(2));
+		if (curating) h.set("cur", "1");
 		history.replaceState(null, "", "#" + h.toString().replaceAll("%2C", ","));
 	}, 250);
 }
@@ -263,8 +283,9 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	const parts: (Node | string)[] = [];
 	if (ruler) parts.push(rulerSection(ruler));
 	parts.push(
-		el("h2", { textContent: p.name }),
+		el("h2", {}, p.name, qid(p.wd)),
 		el("p", { className: "dates", textContent: dateRange(p) }),
+		p.nominalTo ? el("p", { className: "dates nominal", textContent: `in name until ${formatDate(p.nominalTo)}` }) : "",
 		el("p", { className: "links" }, wikiLink(p.wiki), action(isPinned(p) ? "unpin lineage" : "pin lineage", () => togglePin(p))),
 	);
 	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
@@ -273,7 +294,7 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		const list = el("ul", { className: "members" });
 		for (const per of p.periods) {
 			const name = per.wiki ? el("a", { href: wikiUrl(per.wiki), target: "_blank", rel: "noopener", textContent: `${per.name}\u00a0↗` }) : per.name;
-			list.append(el("li", {}, name, el("small", { textContent: `${formatDate(per.from)} – ${formatDate(per.to ?? null)}` })));
+			list.append(el("li", {}, el("span", {}, name, qid(per.wd)), el("small", { textContent: `${formatDate(per.from)} – ${formatDate(per.to ?? null)}` })));
 		}
 		parts.push(el("h4", { textContent: `periods (${p.periods.length})` }), capped(list));
 	}
@@ -295,7 +316,8 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	if (p.rulers?.length) {
 		const list = el("ol", { className: "rulers" });
 		for (const r of p.rulers) {
-			const li = el("li", {}, el("span", { textContent: r.name }), el("small", { textContent: `${formatDate(r.from)} – ${formatDate(r.to)}` }));
+			const from = origin(r);
+			const li = el("li", {}, el("span", {}, r.name, qid(r.wd), from ? el("em", { className: "origin", textContent: from }) : ""), el("small", { textContent: `${formatDate(r.from)} – ${formatDate(r.to)}` }));
 			if (r === ruler) li.className = "current";
 			list.append(li);
 		}
@@ -390,7 +412,7 @@ function rulerSection(ruler: Ruler) {
 	return el(
 		"section",
 		{ className: "ruler" },
-		el("h3", { textContent: ruler.name }),
+		el("h3", {}, ruler.name, qid(ruler.wd)),
 		life && el("p", { className: "dates", textContent: life }),
 		el("h4", { textContent: "reigned" }),
 		reigns,
@@ -543,6 +565,10 @@ window.addEventListener("keydown", (e) => {
 	if (e.key === "/") {
 		e.preventDefault();
 		q.focus();
+	} else if (e.key === "c" && !e.ctrlKey && !e.metaKey && !e.altKey) {
+		curating = !curating;
+		if (selected) showPolity(byId.get(selected)!, undefined, true);
+		saveHash();
 	} else if (e.key === "Escape") {
 		if (q.value) {
 			q.value = "";

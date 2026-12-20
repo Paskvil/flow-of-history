@@ -16,6 +16,8 @@ export interface Ruler extends Span {
 	imp?: number; // number of Wikipedia languages with an article
 	born?: string;
 	died?: string;
+	via?: string; // the folded period (or polity) it came through
+	src?: "wp" | "fix"; // the Wikipedia layer or an override's rulerFixes - else Wikidata
 	row: number; // sub-row inside the polity's bar (overlapping terms), set on load
 	alone: boolean; // overlaps no other term: drawn at full bar height
 }
@@ -24,6 +26,7 @@ export interface Polity extends Span {
 	id: string;
 	name: string;
 	wiki: string;
+	nominalTo?: string; // cut to its real end by an override, it lasted in name until then (Castile 1230, 1833)
 	wd: string;
 	imp: number; // number of Wikipedia languages with an article
 	regions: string[];
@@ -40,6 +43,7 @@ export interface Polity extends Span {
 export interface Period extends Omit<Span, "to"> {
 	name: string;
 	wiki?: string;
+	wd: string;
 	to?: string; // the build leaves it out for a period that still lasts
 }
 

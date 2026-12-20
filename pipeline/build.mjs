@@ -89,12 +89,44 @@ for (const s of sources) {
 		report.periodsOutside = [...(report.periodsOutside ?? []), `${s.id}: outside ${of} (${parent.from} .. ${parent.to ?? ""}) - kept as its own polity`];
 		continue;
 	}
-	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? [])];
+	parent.rulers = [...(parent.rulers ?? []), ...(s.rulers ?? []).map((r) => ({ ...r, via: s.name, viaId: s.id }))];
 	parent.memberOf = [...(parent.memberOf ?? []), ...(s.memberOf ?? [])];
 	parent.periods = [...(parent.periods ?? []), { name: s.name, ...(s.wiki && { wiki: s.wiki }), wd: s.wd, from: s.from, ...(s.to && { to: s.to }) }];
 	folded.set(s.id, parent);
 }
 for (const id of folded.keys()) sources.splice(sources.findIndex((s) => s.id === id), 1);
+
+// ruler fixes in an override, applied to the track as shown (after the periods fold in): "rulerFixes": { "drop": [...],
+// "move": { key: "<polity id>" }, "add": [{ name, from, to?, wd?, wiki?, why? }] }. a key is a Wikidata id (safer, labels
+// change), the name as shown, or "via:<period id>" for all rulers a folded period brought (the Convention's presidents)
+const fixMatches = (r, key) => r.wd === key || r.name === key || (key.startsWith("via:") && r.viaId === key.slice(4));
+const moved = [];
+for (const s of sources) {
+	const fx = s.rulerFixes;
+	if (!fx) continue;
+	const unused = (keys) => keys.filter((k) => !(s.rulers ?? []).some((r) => fixMatches(r, k)));
+	const missing = [...unused(fx.drop ?? []), ...unused(Object.keys(fx.move ?? {}))];
+	if (missing.length) console.warn(`  warning: ${s.id}: rulerFixes match no ruler: ${missing.join(", ")}`);
+	for (const [k, to] of Object.entries(fx.move ?? {})) {
+		if (!sources.some((t) => t.id === to)) console.warn(`  warning: ${s.id}: rulerFixes move to ${to}, which isn't built`);
+		moved.push(...(s.rulers ?? []).filter((r) => fixMatches(r, k)).map((r) => [to, { ...r, via: s.name, viaId: s.id }]));
+	}
+	const out = [...(fx.drop ?? []), ...Object.keys(fx.move ?? {})];
+	s.rulers = (s.rulers ?? []).filter((r) => !out.some((k) => fixMatches(r, k)));
+	for (const { why, ...r } of fx.add ?? []) {
+		try {
+			parseDate(r.from);
+			if (r.to) parseDate(r.to);
+		} catch {
+			throw new Error(`${s.id}: rulerFixes add "${r.name}": bad date (use 1535-10-24, 1535-10, 1535, -679?, 1530~d)`);
+		}
+		s.rulers.push({ ...r, wd: r.wd ?? `fix:${s.id}/${r.name}`, wp: true, fix: true });
+	}
+}
+for (const [to, r] of moved) {
+	const t = sources.find((x) => x.id === to);
+	if (t) t.rulers = [...(t.rulers ?? []), r];
+}
 const byWd = new Map(sources.map((s) => [s.wd, s]));
 for (const p of sources) for (const per of p.periods ?? []) byWd.set(per.wd, p);
 
@@ -125,6 +157,13 @@ const polities = [];
 const redirectedWd = new Set([...redirects.values()].map((r) => r.wd)); // "member of Ancient Rome" (Byzantium) is dropped
 // a folded period's membership of its own polity (DFY "member of" Yugoslavia) would make the polity a member of itself
 const keptMembership = (s, m) => !redirectedWd.has(m.wd) && byWd.get(m.wd)?.id !== s.id;
+// a polity and its folded periods can hold the same membership (France and the Fourth Republic in NATO): keep the earliest
+for (const s of sources)
+	if (s.memberOf) {
+		const first = new Map();
+		for (const m of [...s.memberOf].sort((a, b) => (a.from ?? "~").localeCompare(b.from ?? "~"))) if (!first.has(m.wd)) first.set(m.wd, m);
+		s.memberOf = [...first.values()];
+	}
 const rulerChunks = new Map(); // top region -> { polityId: rulers[] }
 for (const s of sources) {
 	const sp = span(s.from, s.to);
@@ -144,6 +183,7 @@ for (const s of sources) {
 		id: s.id,
 		name: s.name,
 		wiki: s.wiki,
+		...(s.nominalTo && { nominalTo: s.nominalTo }), // an override cut the polity to its real end, the name lasted until then (Castile 1230, "in name" 1833)
 		wd: s.wd,
 		imp: s.importance,
 		...sp,
@@ -151,7 +191,7 @@ for (const s of sources) {
 		...(after.size && { after: [...after].sort() }),
 		...(rulers.length && { rc: chunk }),
 		// folded periods (Francoist Spain in Spain), kept for display later
-		...(s.periods && { periods: s.periods.map(({ wd, ...per }) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),
+		...(s.periods && { periods: s.periods.map((per) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),
 		// leagues, alliances, confederations (and polities we have) it belonged to - `id` when the organisation is one of ours
 		...(s.memberOf?.some((m) => keptMembership(s, m)) && {
 			memberOf: s.memberOf.filter((m) => keptMembership(s, m)).map((m) => ({ ...(byWd.has(m.wd) ? { id: byWd.get(m.wd).id } : { name: m.name, ...(m.wiki && { wiki: m.wiki }) }), wd: m.wd, ...(m.from && { from: m.from }), ...(m.to && { to: m.to }) })),
@@ -196,7 +236,9 @@ function buildRulers(s, sp) {
 		}
 		// a merged Wikipedia term of a Wikidata ruler takes the Wikidata name and life dates
 		if (r.wp) r = { ...r, ...terms.find((t) => !t.wp && t.wd === r.wd), from: r.from, f: r.f };
-		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...rs });
+		// where it came from, for the curation view: a folded period or moved from another polity, the Wikipedia layer, an override
+		const origin = { ...(r.via && { via: r.via }), ...(r.fix ? { src: "fix" } : r.wp ? { src: "wp" } : {}) };
+		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...origin, ...rs });
 	}
 	return out;
 }
