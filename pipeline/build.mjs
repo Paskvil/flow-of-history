@@ -32,6 +32,7 @@ const overrides = new Map(await Promise.all((await readDir("data/overrides/")).m
 const wpSources = await readJson("data/curated/wp-sources.json").catch(() => ({}));
 const wpRulers = new Map(await Promise.all((await readDir("data/wp/")).map(async (f) => [f.slice(0, -5), (await readJson(`data/wp/${f}`)).rulers])));
 const sources = [];
+const wpLost = [];
 for (const f of await readDir("data/wd/")) {
 	const id = f.slice(0, -5);
 	const wd = await readJson(`data/wd/${f}`);
@@ -40,19 +41,32 @@ for (const f of await readDir("data/wd/")) {
 	const wpList = wpRulers.get(id)?.map((r) => ({ ...r, name: r.label ?? r.name, wd: r.wd ?? `wp:${id}/${r.name}`, wp: true }));
 	const wp = wpList && (!wd.rulers?.length ? wpList : wpSources[id]?.rulers === "merge" ? [...wd.rulers, ...wpList] : null);
 	const src = { id, ...wd, ...(wp && { rulers: wp }), ...overrides.get(id) };
-	if (src.exclude) continue;
-	if (src.importance < MIN_IMPORTANCE && !src.keep) continue;
+	// Wikipedia rulers that can never show: the wp-sources.json entry likely sits on the wrong item (the city
+	// `venice` instead of `republic-of-venice`) or lacks "rulers": "merge"
+	const lost = (why) => wpList?.length && wpLost.push(`${id}: ${wpList.length} Wikipedia rulers never show - ${why}`);
+	if (wpList?.length && !wp) lost(`Wikidata has rulers, add "rulers": "merge"`);
+	if (src.exclude) {
+		lost("the polity is excluded");
+		continue;
+	}
+	if (src.importance < MIN_IMPORTANCE && !src.keep) {
+		lost(`under ${MIN_IMPORTANCE} languages, below the build cut`);
+		continue;
+	}
 	if (!src.from) {
 		report.dropped.push(`${id}: no start date`);
+		lost("no start date");
 		continue;
 	}
 	if (!src.to && !src.state && !src.keep) {
 		report.dropped.push(`${id}: no end date and not a current state (a city?)`);
+		lost("no end date and not a current state (a city? use the polity's own item, or give it a \"to\" override)");
 		continue;
 	}
 	src.regions ??= leaves.filter((l) => src.point && inBox(src.point, l.box)).map((l) => l.id);
 	if (!src.regions.length) {
 		report.dropped.push(`${id}: no region`);
+		lost("no region");
 		continue;
 	}
 	sources.push(src);
@@ -231,4 +245,5 @@ await writeFile(new URL(".cache/build-report.json", root), JSON.stringify(report
 const nRulers = [...rulerChunks.values()].reduce((n, c) => n + Object.values(c).reduce((m, r) => m + r.length, 0), 0);
 console.log(`importance >= ${MIN_IMPORTANCE}: ${polities.length} polities, ${polities.filter((p) => p.rc).length} with rulers, ${nRulers} ruler terms, ${events.length} events`);
 console.log(`  dropped polities: ${report.dropped.length}, ruler terms dropped: ${report.rulersDropped}, ends inferred: ${report.rulersEndInferred}, merged: ${report.rulersMerged} (see .cache/build-report.json)`);
+for (const w of wpLost) console.warn(`  warning: ${w}`);
 for (const [f, n] of Object.entries(sizes)) console.log(`  ${f}  ${(n / 1024).toFixed(0)} KB`);
