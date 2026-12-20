@@ -5,6 +5,7 @@
 //   node pipeline/fetch-wp.mjs import [file.csv]            the filled CSV -> data/wp/<polity>.json
 // requests are cached in .cache/wp/ and paced (WP_PAUSE ms, default 2000)
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
+import { parseDate } from "./lib.mjs";
 import { batched } from "./wdqs.mjs";
 import { api, existing, infoboxReign, pageWikitext, parsePage, reign, rulersFromPage, wikidataIds } from "./wikipedia.mjs";
 
@@ -109,7 +110,7 @@ async function fetchAll() {
 		}
 		const existingDoc = await readJson(new URL(`${id}.json`, OUT), {});
 		if (existingDoc.manual) continue; // a hand-filled CSV wins over the automatic parse
-		await patch(s, rulers);
+		await patch(id, s, rulers);
 		await withWikidata(rulers);
 		await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ rulers }, null, "\t") + "\n");
 		console.log(`  ${id}: ${rulers.length} rulers`);
@@ -123,7 +124,16 @@ const NOT_A_PERSON = "wd:Q13406463 wd:Q164950 wd:Q8436 wd:Q13417114 wd:Q2981234 
 
 /** "drop": names as the page writes them; "add": [{ name, from, to?, wiki?, why? }] for what the page leaves out
  * (Albert and Isabella in the Spanish Netherlands were sovereigns, not governors). an added name that is an article title gets linked */
-async function patch(s, rulers) {
+async function patch(id, s, rulers) {
+	for (const r of s.add ?? [])
+		for (const d of [r.from, r.to].filter((d) => d !== undefined))
+			try {
+				parseDate(d);
+			} catch {
+				throw new Error(`${id}: add "${r.name}": bad date "${d}" (use 1535-10-24, 1535-10, 1535, -679?, 1530~d)`);
+			}
+	const missing = (s.drop ?? []).filter((n) => !rulers.some((r) => r.name === n));
+	if (missing.length) console.warn(`${id}: drop matches no ruler: ${missing.join(", ")}`);
 	const drop = new Set(s.drop ?? []);
 	rulers.splice(0, rulers.length, ...rulers.filter((r) => !drop.has(r.name)));
 	const added = (s.add ?? []).map(({ why, ...r }) => ({ ...r, ...(r.wiki && { wiki: r.wiki.replaceAll(" ", "_") }), src: { via: "added", ...(why && { why }) } }));
@@ -301,7 +311,7 @@ async function importCsv() {
 	for (const r of bare) if (byName.has(r.name)) r.wiki = r.name.replaceAll(" ", "_");
 	await mkdir(OUT, { recursive: true });
 	const sources = await readJson(SOURCES, {});
-	for (const [id, rulers] of byPolity) await patch(sources[id] ?? {}, rulers), await withWikidata(rulers), await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ manual: true, rulers }, null, "\t") + "\n");
+	for (const [id, rulers] of byPolity) await patch(id, sources[id] ?? {}, rulers), await withWikidata(rulers), await writeFile(new URL(`${id}.json`, OUT), JSON.stringify({ manual: true, rulers }, null, "\t") + "\n");
 	if (skipped) console.log(`${skipped} rows without dates skipped`);
 	console.log(`imported ${[...byPolity.values()].reduce((n, r) => n + r.length, 0)} rulers for ${byPolity.size} polities`);
 }

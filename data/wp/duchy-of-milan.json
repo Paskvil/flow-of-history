@@ -298,6 +298,16 @@
 				"section": "List of dukes of Milan / House of Habsburg-Austria (then Habsburg-Lorraine)"
 			},
 			"label": "Francis II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles V, Holy Roman Emperor",
+			"from": "1535-10-24",
+			"to": "1540-10-11",
+			"src": {
+				"via": "added"
+			},
+			"wiki": "Charles_V,_Holy_Roman_Emperor"
 		}
 	]
 }
