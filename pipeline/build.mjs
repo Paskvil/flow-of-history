@@ -212,11 +212,33 @@ const redirected = (id, y) => {
 	if (!hit) report.redirectMissed = [...(report.redirectMissed ?? []), `${id} at ${y.toFixed(0)}`];
 	return hit?.id ?? id;
 };
+// a participant whose bar doesn't reach the event (Wikidata gives the Gothic War of 376-382 to Byzantium, from 395; our
+// restart puts France's start at 1792): the predecessor (event before the bar) or successor (after it) existing at the
+// event's date takes its place, the one closest in time if several do. none -> the participant is dropped. both are
+// logged in the report: mostly missing succession links, to fix in overrides (and on Wikidata)
+const successors = new Map();
+for (const p of polities) for (const a of p.after ?? []) successors.set(a, [...(successors.get(a) ?? []), p.id]);
+const barFrom = (p) => p.f - (p.ff ?? 0) / 2;
+const barTo = (p) => (p.t ?? NOW) + (p.tf ?? 0) / 2;
+const inTime = (id, e, sp) => {
+	const p = byId.get(id);
+	const end = sp.t ?? sp.f;
+	const before = end < barFrom(p) - 1;
+	if (!before && sp.f <= barTo(p) + 1) return id;
+	const y = before ? end : sp.f; // a war ending before the bar, or starting after it
+	const near = (before ? (p.after ?? []) : (successors.get(id) ?? []))
+		.map((x) => byId.get(x))
+		.filter((q) => q && barFrom(q) <= y + 1 && y - 1 <= barTo(q))
+		.sort((a, b) => (before ? barFrom(b) - barFrom(a) : barTo(a) - barTo(b)));
+	const to = near[0]?.id;
+	(report.eventsMoved ??= []).push(`${e.name} (${e.from}): ${id} -> ${to ?? "dropped"}`);
+	return to;
+};
 for (const f of await readDir("data/wd-events/"))
 	for (const e of await readJson(`data/wd-events/${f}`)) {
 		if (e.importance < MIN_EVENT_IMPORTANCE) continue;
 		const sp = span(e.from, e.to);
-		const parts = [...new Set(e.parts.map((id) => redirected(id, sp.f) ?? folded.get(id)?.id ?? id))].filter((id) => emitted.has(id));
+		const parts = [...new Set(e.parts.map((id) => redirected(id, sp.f) ?? folded.get(id)?.id ?? id).filter((id) => emitted.has(id)).map((id) => inTime(id, e, sp)).filter(Boolean))];
 		if (!parts.length) continue;
 		if (sp.t !== null && sp.t < sp.f) continue;
 		events.push({ id: e.wd, name: e.name, ...(e.wiki && { wiki: e.wiki }), imp: e.importance, kind: e.kind, f: sp.f, ff: sp.ff, ...(sp.t !== null && { t: sp.t, tf: sp.tf }), parts, ...(e.partOf && { of: e.partOf[0] }) });
@@ -258,6 +280,7 @@ await writeFile(new URL(".cache/build-report.json", root), JSON.stringify(report
 
 const nRulers = [...rulerChunks.values()].reduce((n, c) => n + Object.values(c).reduce((m, r) => m + r.length, 0), 0);
 console.log(`importance >= ${MIN_IMPORTANCE}: ${polities.length} polities, ${polities.filter((p) => p.rc).length} with rulers, ${nRulers} ruler terms, ${events.length} events`);
+console.log(`  event participants outside their bar: ${report.eventsMoved?.filter((l) => !l.endsWith("dropped")).length ?? 0} moved to a predecessor/successor, ${report.eventsMoved?.filter((l) => l.endsWith("dropped")).length ?? 0} dropped (eventsMoved in the report)`);
 console.log(`  dropped polities: ${report.dropped.length}, ruler terms dropped: ${report.rulersDropped}, ends inferred: ${report.rulersEndInferred}, merged: ${report.rulersMerged} (see .cache/build-report.json)`);
 for (const w of wpLost) console.warn(`  warning: ${w}`);
 for (const [f, n] of Object.entries(sizes)) console.log(`  ${f}  ${(n / 1024).toFixed(0)} KB`);
