@@ -11,11 +11,15 @@ export interface Entry {
 	also?: number; // the same person's terms in other polities (Charles V: Spain, Aragon, ...)
 }
 
+// letters that are no base letter + accent, so NFKD keeps them ("Głogów", "Ørsted", "Đurađ", "Æthelred", "Sığırcık")
+const LETTERS: Record<string, string> = { ł: "l", ø: "o", đ: "d", ð: "d", þ: "th", ß: "ss", æ: "ae", œ: "oe", ı: "i", ħ: "h", ŀ: "l" };
+
 export const normalize = (s: string) =>
 	s
 		.normalize("NFKD")
 		.replace(/[̀-ͯ]/g, "")
-		.toLowerCase();
+		.toLowerCase()
+		.replace(/[łøđðþßæœıħŀ]/g, (c) => LETTERS[c]);
 
 export function buildIndex(polities: Polity[]): Entry[] {
 	const out: Entry[] = [];
