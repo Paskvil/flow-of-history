@@ -1,0 +1,511 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1277671",
+			"name": "Domnall Midi",
+			"wiki": "Domnall_Midi",
+			"from": "743",
+			"to": "763",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q5432406",
+			"name": "Fallomon mac Con Congalt",
+			"wiki": "Fallomon_mac_Con_Congalt",
+			"from": "766",
+			"to": "766",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q1282676",
+			"name": "Donnchad Midi mac Domnaill",
+			"wiki": "Donnchad_Midi_mac_Domnaill",
+			"from": "766",
+			"to": "797",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			},
+			"label": "Donnchad Midi"
+		},
+		{
+			"wd": "Q2112306",
+			"name": "Domnall mac Donnchada Midi",
+			"wiki": "Domnall_mac_Donnchada_Midi",
+			"from": "797",
+			"to": "799",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q2589416",
+			"name": "Muiredach mac Domnaill Midi",
+			"wiki": "Muiredach_mac_Domnaill_Midi",
+			"from": "799",
+			"to": "802",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Diarmait mac Donnchado",
+			"from": "802",
+			"to": "803",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q1283158",
+			"name": "Conchobar mac Donnchado",
+			"wiki": "Conchobar_mac_Donnchado",
+			"from": "803",
+			"to": "833",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			},
+			"label": "Conchobar mac Donnchada"
+		},
+		{
+			"name": "Niall mac Diarmato",
+			"from": "826",
+			"to": "826",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q6949555",
+			"name": "Máel Ruanaid mac Donnchada Midi",
+			"wiki": "Máel_Ruanaid_mac_Donnchada_Midi",
+			"from": "833",
+			"to": "843",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Fland mac Maele Ruanaid",
+			"from": "843",
+			"to": "845",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q16705878",
+			"name": "Máel Sechnaill mac Maíl Ruanaid",
+			"wiki": "Máel_Sechnaill_mac_Maíl_Ruanaid",
+			"from": "845",
+			"to": "862",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			},
+			"label": "Máel Sechnaill mac Máele Ruanaid"
+		},
+		{
+			"wd": "Q6678836",
+			"name": "Lorcán mac Cathail",
+			"wiki": "Lorcán_mac_Cathail",
+			"from": "862",
+			"to": "864",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Conchobar mac Donnchado",
+			"from": "864",
+			"to": "864",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q5296537",
+			"name": "Donnchad mac Aedacain",
+			"wiki": "Donnchad_mac_Aedacain",
+			"from": "864",
+			"to": "877",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q1277664",
+			"name": "Flann Sinna",
+			"wiki": "Flann_Sinna",
+			"from": "877",
+			"to": "916",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Conchobar mac Flainn",
+			"from": "916",
+			"to": "919",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q1274054",
+			"name": "Donnchad Donn",
+			"wiki": "Donnchad_Donn",
+			"from": "919",
+			"to": "944",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Oengus mac Donnchada",
+			"from": "944",
+			"to": "945",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Donnchad mac Domnaill",
+			"from": "945",
+			"to": "950",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Fergal Got mac Oengussa",
+			"from": "950?",
+			"to": "950?",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Aed mac Mael Ruanaid",
+			"from": "950?",
+			"to": "951",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Domnall mac Donnchada",
+			"from": "951",
+			"to": "952",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Carlus mac Cuinn",
+			"from": "952",
+			"to": "960",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Donnchad Finn mac Aeda",
+			"from": "960",
+			"to": "974",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Muirchertach mac Mael Sechnaill",
+			"from": "974",
+			"to": "976?",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"wd": "Q1292723",
+			"name": "Máel Sechnaill mac Domnaill",
+			"wiki": "Máel_Sechnaill_mac_Domnaill",
+			"from": "975",
+			"to": "1022",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Mael Sechnaill Got mac Mael Sechnaill",
+			"from": "1022",
+			"to": "1025",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Roen mac Muirchertaig",
+			"from": "1025",
+			"to": "1027",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Domnall Got",
+			"from": "1027",
+			"to": "1030",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Conchobar ua Mael Sechlainn",
+			"from": "1030",
+			"to": "1073",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Murchad mac Flainn Ua Mael Sechlainn",
+			"from": "1073",
+			"to": "1073",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Mael Sechlainn Ban mac Conchobair Ua Mael Sechlainn",
+			"from": "1073",
+			"to": "1087",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Domnall mac Flainn Ua Mael Sechlainn",
+			"from": "1087",
+			"to": "1094",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Donnchad mac Murchada Ua Mael Sechlainn",
+			"from": "1094",
+			"to": "1105",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Conchobar mac Mael Sechlainn Ua Mael Sechlainn",
+			"from": "1094",
+			"to": "1105",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Muirchertach mac Domnaill Ua Mael Sechlainn",
+			"from": "1105",
+			"to": "1106",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Murchad mac Domnaill Ua Mael Sechlainn",
+			"from": "1106",
+			"to": "1153",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Mael Sechlainn mac Domnaill Ua Mael Sechlainn",
+			"from": "1115",
+			"to": "1115",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Domnall mac Murchada Ua Mael Sechlainn",
+			"from": "1127",
+			"to": "1127",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Diarmait mac Domnaill Ua Mael Sechlainn",
+			"from": "1127",
+			"to": "1130",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Conchobar Ua Conchobair",
+			"from": "1143",
+			"to": "1144",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Donnchad mac Muirchertaig Ua Mael Sechlainn",
+			"from": "1144",
+			"to": "1144",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Mael Sechlainn mac Murchada Ua Mael Sechlainn",
+			"from": "1152",
+			"to": "1155",
+			"src": {
+				"page": "List_of_kings_of_Meath",
+				"rev": 1333725366,
+				"section": "Early Kings of Mide / Clann Cholmáin Kings of Mide"
+			}
+		},
+		{
+			"name": "Diarmait mac Domnaill Ua Mael Sechlainn",
+			"from": "1155",
+			"to": "1156",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Diarmait mac Domnaill Ua Mael Sechlainn",
+			"from": "1157",
+			"to": "1158",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Diarmait mac Domnaill Ua Mael Sechlainn",
+			"from": "1160",
+			"to": "1169",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Donnchad mac Domnaill Ua Mael Sechlainn",
+			"from": "1155",
+			"to": "1155",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Donnchad mac Domnaill Ua Mael Sechlainn",
+			"from": "1156",
+			"to": "1157",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Donnchad mac Domnaill Ua Mael Sechlainn",
+			"from": "1158",
+			"to": "1160",
+			"src": {
+				"via": "added"
+			}
+		}
+	]
+}
