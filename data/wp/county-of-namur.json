@@ -1,0 +1,80 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q388661",
+			"name": "Albert I of Namur",
+			"from": "981",
+			"to": "1011",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Albert_I_of_Namur",
+			"label": "Albert I, Count of Namur"
+		},
+		{
+			"wd": "Q728394",
+			"name": "Robert II of Namur",
+			"from": "1011",
+			"to": "1031",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Robert_II_of_Namur"
+		},
+		{
+			"wd": "Q262528",
+			"name": "Albert II of Namur",
+			"from": "1031",
+			"to": "1067",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Albert_II_of_Namur"
+		},
+		{
+			"wd": "Q930741",
+			"name": "Albert III of Namur",
+			"from": "1067",
+			"to": "1102",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Albert_III_of_Namur"
+		},
+		{
+			"wd": "Q80714",
+			"name": "Godfrey of Namur",
+			"from": "1102",
+			"to": "1139",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Godfrey_of_Namur",
+			"label": "Godfrey I, Count of Namur"
+		},
+		{
+			"wd": "Q76907",
+			"name": "Henry the Blind",
+			"from": "1139",
+			"to": "1196",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_the_Blind",
+			"label": "Henry IV, Count of Luxembourg"
+		}
+	]
+}

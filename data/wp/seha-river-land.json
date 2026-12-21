@@ -1,0 +1,60 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"name": "Muwa-Walwis",
+			"from": "-1330~d",
+			"to": "-1330~d",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q750641",
+			"name": "Manapa-Tarhunta",
+			"from": "-1320~d",
+			"to": "-1320~d",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Manapa-Tarhunta"
+		},
+		{
+			"name": "Manapa-Kurunta",
+			"from": "-1310~d",
+			"to": "-1310~d",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q314378",
+			"name": "Mursilis II",
+			"from": "-1300~d",
+			"to": "-1300~d",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mursilis_II",
+			"label": "Mursili II"
+		},
+		{
+			"name": "Manapa-Kurunta",
+			"from": "-1290~d",
+			"to": "-1290~d",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		}
+	]
+}

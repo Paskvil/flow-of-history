@@ -1,0 +1,54 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q515828",
+			"name": "Tasciovanus",
+			"from": "-19?",
+			"to": "9?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tasciovanus"
+		},
+		{
+			"wd": "Q437417",
+			"name": "Cunobelinus",
+			"from": "9?",
+			"to": "40?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cunobelinus",
+			"label": "Cunobeline"
+		},
+		{
+			"wd": "Q878882",
+			"name": "Togodumnus",
+			"from": "40?",
+			"to": "43?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Togodumnus"
+		},
+		{
+			"wd": "Q335073",
+			"name": "Caratacus",
+			"from": "43?",
+			"to": "50?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Caratacus"
+		}
+	]
+}

@@ -1,0 +1,175 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q655566",
+			"name": "Ascanius",
+			"from": "-1175?",
+			"to": "-1137?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ascanius"
+		},
+		{
+			"wd": "Q209398",
+			"name": "Silvius (mythology)",
+			"from": "-1138?",
+			"to": "-1109",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Silvius_(mythology)",
+			"label": "Silvius"
+		},
+		{
+			"wd": "Q380923",
+			"name": "Aeneas Silvius",
+			"from": "-1109",
+			"to": "-1078",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Aeneas_Silvius"
+		},
+		{
+			"wd": "Q1542438",
+			"name": "Latinus Silvius",
+			"from": "-1078",
+			"to": "-1027",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Latinus_Silvius"
+		},
+		{
+			"wd": "Q647999",
+			"name": "Alba Silvius",
+			"from": "-1027",
+			"to": "-988",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Alba_Silvius"
+		},
+		{
+			"wd": "Q758300",
+			"name": "Atys (King of Alba Longa)",
+			"from": "-988",
+			"to": "-962",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Atys_(King_of_Alba_Longa)",
+			"label": "Atys"
+		},
+		{
+			"name": "Capys",
+			"from": "-962",
+			"to": "-934",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q653264",
+			"name": "Capetus Silvius",
+			"from": "-933",
+			"to": "-921",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Capetus_Silvius",
+			"label": "Capetus"
+		},
+		{
+			"wd": "Q878527",
+			"name": "Tiberinus Silvius",
+			"from": "-921",
+			"to": "-913",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tiberinus_Silvius"
+		},
+		{
+			"wd": "Q396998",
+			"name": "Agrippa (mythology)",
+			"from": "-913",
+			"to": "-872",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Agrippa_(mythology)",
+			"label": "Agrippa Silvius"
+		},
+		{
+			"wd": "Q887068",
+			"name": "Romulus Silvius",
+			"from": "-872",
+			"to": "-853",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Romulus_Silvius"
+		},
+		{
+			"wd": "Q782871",
+			"name": "Aventinus of Alba Longa",
+			"from": "-853",
+			"to": "-816",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Aventinus_of_Alba_Longa"
+		},
+		{
+			"wd": "Q887384",
+			"name": "Procas",
+			"from": "-816",
+			"to": "-793",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Procas"
+		},
+		{
+			"wd": "Q889656",
+			"name": "Amulius",
+			"from": "-792",
+			"to": "-751",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Amulius"
+		}
+	]
+}
