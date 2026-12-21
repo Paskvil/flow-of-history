@@ -1,0 +1,23 @@
+{
+	"wd": "Q874357",
+	"name": "Western Turkic Khaganate",
+	"wiki": "Western_Turkic_Khaganate",
+	"importance": 36,
+	"from": "581",
+	"to": "659",
+	"point": [
+		75.2667,
+		42.8
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15146034"
+		}
+	]
+}

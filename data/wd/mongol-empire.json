@@ -1,0 +1,707 @@
+{
+	"wd": "Q12557",
+	"name": "Mongol Empire",
+	"wiki": "Mongol_Empire",
+	"importance": 144,
+	"from": "1206",
+	"to": "1368",
+	"point": [
+		109.166666666,
+		47.1
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q9903"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q486918"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5066"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6563843"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7427"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q862304"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q187878",
+			"name": "khagan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q29001",
+			"name": "Bumin Qaghan",
+			"wiki": "Bumin_Qaghan",
+			"importance": 32,
+			"born": "490",
+			"died": "552",
+			"office": "Q187878",
+			"from": "551",
+			"to": "552"
+		},
+		{
+			"wd": "Q2512659",
+			"name": "Kara Issik Qaghan",
+			"wiki": "Issik_Qaghan",
+			"importance": 16,
+			"born": "500~c",
+			"died": "553",
+			"office": "Q187878",
+			"from": "552",
+			"to": "553"
+		},
+		{
+			"wd": "Q2586994",
+			"name": "Muqan Qaghan",
+			"wiki": "Muqan_Qaghan",
+			"importance": 20,
+			"born": "500~m",
+			"died": "572",
+			"office": "Q187878",
+			"from": "553",
+			"to": "572"
+		},
+		{
+			"wd": "Q2670239",
+			"name": "Taspar Qaghan",
+			"wiki": "Taspar_Qaghan",
+			"importance": 17,
+			"born": "450~c",
+			"died": "581",
+			"office": "Q187878",
+			"from": "572",
+			"to": "581"
+		},
+		{
+			"wd": "Q154894",
+			"name": "Amrak",
+			"wiki": "Amrak_Khagan",
+			"importance": 14,
+			"died": "581",
+			"office": "Q187878",
+			"from": "581",
+			"to": "587"
+		},
+		{
+			"wd": "Q4874280",
+			"name": "Bayan II",
+			"wiki": "Bayan_II",
+			"importance": 7,
+			"died": "617",
+			"office": "Q187878",
+			"from": "602",
+			"to": "617"
+		},
+		{
+			"wd": "Q387151",
+			"name": "Ilterish Qaghan",
+			"wiki": "Ilterish_Qaghan",
+			"importance": 18,
+			"born": "650",
+			"died": "691",
+			"office": "Q187878",
+			"from": "682",
+			"to": "692"
+		},
+		{
+			"wd": "Q1325694",
+			"name": "Qapaghan Qaghan",
+			"wiki": "Qapaghan_Qaghan",
+			"importance": 18,
+			"born": "601~c",
+			"died": "716",
+			"office": "Q187878",
+			"from": "691",
+			"to": "716"
+		},
+		{
+			"wd": "Q4089938",
+			"name": "Inel Qagan",
+			"wiki": "Inel_Qaghan",
+			"importance": 11,
+			"died": "716",
+			"office": "Q187878",
+			"from": "716",
+			"to": "716"
+		},
+		{
+			"wd": "Q4089938",
+			"name": "Inel Qagan",
+			"wiki": "Inel_Qaghan",
+			"importance": 11,
+			"died": "716",
+			"office": "Q187878",
+			"from": "716",
+			"to": "716"
+		},
+		{
+			"wd": "Q381125",
+			"name": "Bilge Qaghan",
+			"wiki": "Bilge_Qaghan",
+			"importance": 31,
+			"born": "683",
+			"died": "734-11-25",
+			"office": "Q187878",
+			"from": "717",
+			"to": "734"
+		},
+		{
+			"wd": "Q10885160",
+			"name": "El Etmish Kutluk Bilge",
+			"wiki": "El_Etmish_Kutluk_Bilge",
+			"importance": 7,
+			"office": "Q187878",
+			"from": "742",
+			"to": "753"
+		},
+		{
+			"wd": "Q68221",
+			"name": "Kutlug I Bilge Kagan",
+			"wiki": "Kutlug_I_Bilge_Qaghan",
+			"importance": 12,
+			"died": "747",
+			"office": "Q187878",
+			"from": "744",
+			"to": "747"
+		},
+		{
+			"wd": "Q1799031",
+			"name": "Bayanchur Khan",
+			"wiki": "Bayanchur_Khan",
+			"importance": 15,
+			"born": "713",
+			"died": "759",
+			"office": "Q187878",
+			"from": "747",
+			"to": "759"
+		},
+		{
+			"wd": "Q68234",
+			"name": "Bögü Khagan",
+			"wiki": "Bögü_Qaghan",
+			"importance": 15,
+			"died": "779",
+			"office": "Q187878",
+			"from": "759",
+			"to": "780"
+		},
+		{
+			"wd": "Q68208",
+			"name": "Tun Baga Tarkan",
+			"wiki": "Tun_Baga_Tarkhan",
+			"importance": 12,
+			"died": "789",
+			"office": "Q187878",
+			"from": "780",
+			"to": "789"
+		},
+		{
+			"wd": "Q68267",
+			"name": "Külüg Bilge khagan",
+			"wiki": "Külüg_Qaghan",
+			"importance": 9,
+			"died": "790",
+			"office": "Q187878",
+			"from": "789",
+			"to": "790"
+		},
+		{
+			"wd": "Q68253",
+			"name": "Qutluq Bilge Qaghan",
+			"wiki": "Qutluq_Bilge_Qaghan",
+			"importance": 9,
+			"died": "795",
+			"office": "Q187878",
+			"from": "790",
+			"to": "795"
+		},
+		{
+			"wd": "Q68242",
+			"name": "Külüg Bilgə khagan",
+			"importance": 8,
+			"died": "808",
+			"office": "Q187878",
+			"from": "795",
+			"to": "808"
+		},
+		{
+			"wd": "Q136850",
+			"name": "Pao-i Khan",
+			"wiki": "Baoyi_Qaghan",
+			"importance": 10,
+			"died": "821",
+			"office": "Q187878",
+			"from": "808",
+			"to": "821"
+		},
+		{
+			"wd": "Q136756",
+			"name": "Ch'ung-te Khan",
+			"wiki": "Chongde_Qaghan",
+			"importance": 8,
+			"died": "824",
+			"office": "Q187878",
+			"from": "821",
+			"to": "824"
+		},
+		{
+			"wd": "Q7521",
+			"name": "Möngke Khan",
+			"wiki": "Möngke_Khan",
+			"importance": 58,
+			"born": "1209",
+			"died": "1259-08-18",
+			"office": "Q187878",
+			"from": "1251-07-08",
+			"to": "1259-08-18"
+		},
+		{
+			"wd": "Q7523",
+			"name": "Kublai Khan",
+			"wiki": "Kublai_Khan",
+			"importance": 113,
+			"born": "1215-09-30",
+			"died": "1294-02-25",
+			"office": "Q187878",
+			"from": "1260-05-12",
+			"to": "1294-02-25"
+		},
+		{
+			"wd": "Q8468",
+			"name": "Temür Khan",
+			"wiki": "Temür_Khan",
+			"importance": 46,
+			"born": "1265-10-22",
+			"died": "1307-02-18",
+			"office": "Q187878",
+			"from": "1294-05-17",
+			"to": "1307-02-18"
+		},
+		{
+			"wd": "Q8532",
+			"name": "Külüg Khan",
+			"wiki": "Külüg_Khan",
+			"importance": 34,
+			"born": "1281-08-11",
+			"died": "1311-02-04",
+			"office": "Q187878",
+			"from": "1307-06-29",
+			"to": "1311-02-04"
+		},
+		{
+			"wd": "Q8540",
+			"name": "Ayurbarwada Buyantu Khan",
+			"wiki": "Ayurbarwada_Buyantu_Khan",
+			"importance": 32,
+			"born": "1285-04-16",
+			"died": "1320-03-09",
+			"office": "Q187878",
+			"from": "1311-04-15",
+			"to": "1320-03-09"
+		},
+		{
+			"wd": "Q8549",
+			"name": "Gegeen Khan",
+			"wiki": "Gegeen_Khan",
+			"importance": 29,
+			"born": "1302-03-02",
+			"died": "1323-09-12",
+			"office": "Q187878",
+			"from": "1320-04-27",
+			"to": "1323-09-12"
+		},
+		{
+			"wd": "Q8560",
+			"name": "Yesün Temür Khan",
+			"wiki": "Yesün_Temür_(Yuan_dynasty)",
+			"importance": 27,
+			"born": "1293-12-05",
+			"died": "1328-08-23",
+			"office": "Q187878",
+			"from": "1323-10-12",
+			"to": "1328-08-23"
+		},
+		{
+			"wd": "Q8653",
+			"name": "Ragibagh Khan",
+			"wiki": "Ragibagh_Khan",
+			"importance": 25,
+			"born": "1320-05-03",
+			"died": "1328-11-22",
+			"office": "Q187878",
+			"from": "1328-10-11",
+			"to": "1328-11-22"
+		},
+		{
+			"wd": "Q8655",
+			"name": "Jayaatu Khan",
+			"wiki": "Jayaatu_Khan_Tugh_Temür",
+			"importance": 28,
+			"born": "1304-02-24",
+			"died": "1332-09-10",
+			"office": "Q187878",
+			"from": "1328-10-24",
+			"to": "1329-04-11"
+		},
+		{
+			"wd": "Q8655",
+			"name": "Jayaatu Khan",
+			"wiki": "Jayaatu_Khan_Tugh_Temür",
+			"importance": 28,
+			"born": "1304-02-24",
+			"died": "1332-09-10",
+			"office": "Q187878",
+			"from": "1329-09-16",
+			"to": "1332-09-10"
+		},
+		{
+			"wd": "Q8664",
+			"name": "Rinchinbal Khan",
+			"wiki": "Rinchinbal_Khan",
+			"importance": 27,
+			"born": "1326-05-09",
+			"died": "1332-12-22",
+			"office": "Q187878",
+			"from": "1332-10-31",
+			"to": "1332-12-22"
+		},
+		{
+			"wd": "Q8666",
+			"name": "Toghon Temür",
+			"wiki": "Toghon_Temür",
+			"importance": 47,
+			"born": "1320-06-02",
+			"died": "1370-05-31",
+			"office": "Q187878",
+			"from": "1333",
+			"to": "1368"
+		},
+		{
+			"wd": "Q8666",
+			"name": "Toghon Temür",
+			"wiki": "Toghon_Temür",
+			"importance": 47,
+			"born": "1320-06-02",
+			"died": "1370-05-31",
+			"office": "Q187878",
+			"from": "1368",
+			"to": "1370"
+		},
+		{
+			"wd": "Q8937",
+			"name": "Uskhal Khan Tögüs Temür",
+			"wiki": "Uskhal_Khan_Tögüs_Temür",
+			"importance": 23,
+			"born": "1342",
+			"died": "1388-11-26",
+			"office": "Q187878",
+			"from": "1378",
+			"to": "1388"
+		},
+		{
+			"wd": "Q8985",
+			"name": "Jorightu Khan Yesüder",
+			"wiki": "Jorightu_Khan_Yesüder",
+			"importance": 15,
+			"born": "1358",
+			"died": "1391",
+			"office": "Q187878",
+			"from": "1388",
+			"to": "1391"
+		},
+		{
+			"wd": "Q9150",
+			"name": "Enkhe Khan",
+			"wiki": "Engke_Khan",
+			"importance": 10,
+			"born": "1350~c",
+			"died": "1393",
+			"office": "Q187878",
+			"from": "1391",
+			"to": "1394"
+		},
+		{
+			"wd": "Q9171",
+			"name": "Elbeg Nigülesügchi Khan",
+			"wiki": "Elbeg_Nigülesügchi_Khan",
+			"importance": 14,
+			"born": "1362",
+			"died": "1399",
+			"office": "Q187878",
+			"from": "1394",
+			"to": "1399"
+		},
+		{
+			"wd": "Q9218",
+			"name": "Gün Temür Khan",
+			"wiki": "Gün_Temür_Khan",
+			"importance": 14,
+			"born": "1377",
+			"died": "1402",
+			"office": "Q187878",
+			"from": "1399",
+			"to": "1402"
+		},
+		{
+			"wd": "Q9222",
+			"name": "Örüg Temür Khan",
+			"wiki": "Örüg_Temür_Khan",
+			"importance": 12,
+			"died": "1408",
+			"office": "Q187878",
+			"from": "1402",
+			"to": "1408"
+		},
+		{
+			"wd": "Q9226",
+			"name": "Öljei Temür Khan",
+			"wiki": "Öljei_Temür_Khan",
+			"importance": 16,
+			"born": "1378",
+			"died": "1410",
+			"office": "Q187878",
+			"from": "1408",
+			"to": "1412"
+		},
+		{
+			"wd": "Q9236",
+			"name": "Delbeg Khan",
+			"wiki": "Delbeg_Khan",
+			"importance": 11,
+			"born": "1395",
+			"died": "1415",
+			"office": "Q187878",
+			"from": "1412",
+			"to": "1415"
+		},
+		{
+			"wd": "Q9243",
+			"name": "Oyiradai",
+			"wiki": "Oyiradai",
+			"importance": 11,
+			"died": "1425",
+			"office": "Q187878",
+			"from": "1415",
+			"to": "1425"
+		},
+		{
+			"wd": "Q9247",
+			"name": "Adai Khan",
+			"wiki": "Adai_Khan",
+			"importance": 14,
+			"born": "1376",
+			"died": "1438",
+			"office": "Q187878",
+			"from": "1425",
+			"to": "1438"
+		},
+		{
+			"wd": "Q9250",
+			"name": "Tayisung Khan Toghtoa Bukha",
+			"wiki": "Taisun_Khan",
+			"importance": 16,
+			"born": "1416",
+			"died": "1452",
+			"office": "Q187878",
+			"from": "1438",
+			"to": "1452"
+		},
+		{
+			"wd": "Q9304",
+			"name": "Dayan Khan",
+			"wiki": "Dayan_Khan",
+			"importance": 25,
+			"born": "1472",
+			"died": "1517",
+			"office": "Q187878",
+			"from": "1480",
+			"to": "1517"
+		},
+		{
+			"wd": "Q9335",
+			"name": "Tümen Jasagtu Khan",
+			"wiki": "Tümen_Zasagt_Khan",
+			"importance": 10,
+			"born": "1539",
+			"died": "1592",
+			"office": "Q187878",
+			"from": "1558",
+			"to": "1592"
+		},
+		{
+			"wd": "Q9341",
+			"name": "Ligdan Khan",
+			"wiki": "Ligdan_Khan",
+			"importance": 17,
+			"born": "1588",
+			"died": "1634-09",
+			"office": "Q187878",
+			"from": "1604",
+			"to": "1634"
+		},
+		{
+			"wd": "Q9345",
+			"name": "Ejei Khan",
+			"wiki": "Ejei_Khan",
+			"importance": 10,
+			"born": "1622",
+			"died": "1661",
+			"office": "Q187878",
+			"from": "1634",
+			"to": "1635"
+		},
+		{
+			"wd": "Q4166133",
+			"name": "Donduk Dashi Khan",
+			"importance": 5,
+			"born": "1690",
+			"died": "1761-01-21",
+			"office": "Q187878",
+			"from": "1741",
+			"to": "1761"
+		},
+		{
+			"wd": "Q362375",
+			"name": "Ubashi Khan",
+			"wiki": "Ubashi_Khan",
+			"importance": 10,
+			"born": "1742",
+			"died": "1775-01-09",
+			"office": "Q187878",
+			"from": "1761",
+			"to": "1771"
+		},
+		{
+			"wd": "Q353547",
+			"name": "Bogd Khan",
+			"wiki": "Bogd_Khan",
+			"importance": 36,
+			"born": "1869-10-13",
+			"died": "1924-04-17",
+			"office": "Q187878",
+			"from": "1911-11-28",
+			"to": "1924-04-17"
+		},
+		{
+			"wd": "Q4112127",
+			"name": "Bihar",
+			"wiki": "Bihar_(Khazar)",
+			"importance": 11,
+			"born": "650~c",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9324",
+			"name": "Bodi Alagh Khan",
+			"wiki": "Bodi_Alagh_Khan",
+			"importance": 11,
+			"born": "1504",
+			"died": "1547",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9339",
+			"name": "Buyan Sechen Khan",
+			"wiki": "Buyan_Sechen_Khan",
+			"importance": 10,
+			"born": "1554",
+			"died": "1603",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9329",
+			"name": "Daraisung Guden Khan",
+			"wiki": "Daraisung_Guden_Khan",
+			"importance": 11,
+			"born": "1520",
+			"died": "1557",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9263",
+			"name": "Esen Taishi",
+			"wiki": "Esen_Taishi",
+			"importance": 24,
+			"born": "1407",
+			"died": "1454",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q2670230",
+			"name": "Ishbara Qaghan",
+			"wiki": "Ishbara_Qaghan",
+			"importance": 17,
+			"born": "540",
+			"died": "587",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q68272",
+			"name": "Kutlug II",
+			"wiki": "Qutluq_II",
+			"importance": 10,
+			"died": "805",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9281",
+			"name": "Mahakörgis Khan",
+			"wiki": "Mahakörgis_Khan",
+			"importance": 12,
+			"born": "1448",
+			"died": "1465",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9295",
+			"name": "Manduul Khan",
+			"wiki": "Manduul_Khan",
+			"importance": 11,
+			"born": "1438",
+			"died": "1479",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q9293",
+			"name": "Molon Khan",
+			"wiki": "Molon_Khan",
+			"importance": 11,
+			"born": "1449",
+			"died": "1466",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q1014687",
+			"name": "Yiran Qaghan",
+			"wiki": "Yollıg_Khagan",
+			"importance": 16,
+			"died": "739",
+			"office": "Q187878"
+		},
+		{
+			"wd": "Q2593890",
+			"name": "Yujiulü Shelun",
+			"wiki": "Yujiulü_Shelun",
+			"importance": 11,
+			"born": "394~c",
+			"died": "410",
+			"office": "Q187878"
+		}
+	]
+}

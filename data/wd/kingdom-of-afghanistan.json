@@ -1,0 +1,65 @@
+{
+	"wd": "Q1138904",
+	"name": "Kingdom of Afghanistan",
+	"wiki": "Kingdom_of_Afghanistan",
+	"importance": 47,
+	"from": "1926-06-09",
+	"to": "1973-07-17",
+	"point": [
+		65,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1415128"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1335260"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q17323565",
+			"name": "King of Afghanistan",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q153620",
+			"name": "Amanullah Khan",
+			"wiki": "Amanullah_Khan",
+			"importance": 56,
+			"born": "1892-06-01",
+			"died": "1960-04-25",
+			"office": "Q17323565",
+			"from": "1926-06-09",
+			"to": "1929-01-14"
+		},
+		{
+			"wd": "Q473247",
+			"name": "Habibullāh Kalakāni",
+			"wiki": "Habibullah_Kalakani",
+			"importance": 33,
+			"born": "1890-01-19",
+			"died": "1929-11-01",
+			"office": "Q17323565",
+			"from": "1928-12-14",
+			"to": "1929-10-13"
+		},
+		{
+			"wd": "Q355610",
+			"name": "Mohammed Nadir Shah",
+			"wiki": "Mohammad_Nadir_Shah",
+			"importance": 45,
+			"born": "1883-04-09",
+			"died": "1933-11-08",
+			"office": "Q17323565",
+			"from": "1929-10-16",
+			"to": "1933-11-08"
+		}
+	]
+}

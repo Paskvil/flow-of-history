@@ -1,0 +1,59 @@
+{
+	"wd": "Q232",
+	"name": "Kazakhstan",
+	"wiki": "Kazakhstan",
+	"importance": 350,
+	"state": true,
+	"from": "1991",
+	"point": [
+		68,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q168811"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5256775",
+			"name": "President of Kazakhstan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q57394",
+			"name": "Nursultan Nazarbayev",
+			"wiki": "Nursultan_Nazarbayev",
+			"importance": 114,
+			"born": "1940-07-06",
+			"office": "Q5256775",
+			"from": "1991-12-16",
+			"to": "2019-03-20"
+		},
+		{
+			"wd": "Q200881",
+			"name": "Kassym-Jomart Tokayev",
+			"wiki": "Kassym-Jomart_Tokayev",
+			"importance": 90,
+			"born": "1953-05-17",
+			"office": "Q5256775",
+			"from": "2019-03-20"
+		}
+	]
+}

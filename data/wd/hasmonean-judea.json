@@ -2564,7 +2564,7 @@
 			"name": "Lha Lama Yeshe O",
 			"wiki": "Yeshe-Ö",
 			"importance": 9,
-			"born": "947",
+			"born": "959",
 			"died": "1036",
 			"office": "Q12097",
 			"from": "967",
@@ -3022,7 +3022,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1165",
+			"born": "1166",
 			"died": "1227-10-01",
 			"office": "Q12097",
 			"from": "1217",
@@ -3122,7 +3122,7 @@
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
 			"importance": 32,
-			"born": "1252",
+			"born": "1251",
 			"died": "1316-03-20",
 			"office": "Q12097",
 			"from": "1276",
@@ -3133,7 +3133,7 @@
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
 			"importance": 32,
-			"born": "1252",
+			"born": "1251",
 			"died": "1316-03-20",
 			"office": "Q12097",
 			"from": "1282",
@@ -4326,7 +4326,7 @@
 			"name": "Q16457187",
 			"importance": 1,
 			"born": "1745",
-			"died": "1788-01-22",
+			"died": "1787-11-15",
 			"office": "Q11247470",
 			"from": "1775",
 			"to": "1787-11-15"
@@ -4359,7 +4359,7 @@
 			"wiki": "Franciszek_Ksawery_Niesiołowski",
 			"importance": 5,
 			"born": "1771-12-18",
-			"died": "1845-09-15",
+			"died": "1843-09-15",
 			"office": "Q11247470",
 			"from": "1788-01"
 		},
@@ -4416,7 +4416,7 @@
 			"wd": "Q15810682",
 			"name": "Friedrich Wilhelm Felix von Schwerin",
 			"importance": 1,
-			"born": "1740-05-06",
+			"born": "1740-05-01",
 			"died": "1809-05-12",
 			"office": "Q11247470",
 			"from": "1796-01-29"
@@ -4888,7 +4888,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-29",
+			"born": "1812-09-28",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1860-05-08",
@@ -5130,7 +5130,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-29",
+			"born": "1812-09-28",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1864-11-21",
@@ -5285,7 +5285,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-29",
+			"born": "1812-09-28",
 			"died": "1899-11-28",
 			"office": "Q11247470",
 			"from": "1867-08-10",
@@ -6985,7 +6985,7 @@
 			"name": "Rudolf Niemczyk",
 			"importance": 2,
 			"born": "1894",
-			"died": "1964",
+			"died": "1964-11-14",
 			"office": "Q11247470",
 			"from": "1921-04",
 			"to": "1921-06"
@@ -8016,7 +8016,7 @@
 			"name": "Jan Klán",
 			"wiki": "Jan_Klán",
 			"importance": 3,
-			"born": "1911-01-22",
+			"born": "1911-01-28",
 			"died": "1986-12-10",
 			"office": "Q11247470",
 			"from": "1945-10-28",
@@ -8870,6 +8870,16 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1977-07",
+			"to": "1980-02"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1977-07",
 			"to": "1979-02"
 		},
 		{
@@ -8881,16 +8891,6 @@
 			"office": "Q11247470",
 			"from": "1977-07",
 			"to": "1989"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1977-07",
-			"to": "1980-02"
 		},
 		{
 			"wd": "Q137835093",
@@ -12364,7 +12364,7 @@
 			"name": "Alireza Tangsiri",
 			"wiki": "Alireza_Tangsiri",
 			"importance": 23,
-			"born": "1962",
+			"born": "1963-08-27",
 			"died": "2026-03-26",
 			"office": "Q11247470"
 		},
@@ -12519,7 +12519,7 @@
 			"name": "Antoine van Versendaal",
 			"importance": 1,
 			"born": "1904-06-19",
-			"died": "1942-01-11",
+			"died": "1942-06-12",
 			"office": "Q11247470"
 		},
 		{
@@ -12814,15 +12814,15 @@
 			"office": "Q12097"
 		},
 		{
+			"wd": "Q114905766",
+			"name": "Azariah I",
+			"office": "Q51677"
+		},
+		{
 			"wd": "Q2025510",
 			"name": "Azariah I",
 			"wiki": "Azariah_(High_Priest)",
 			"importance": 7,
-			"office": "Q51677"
-		},
-		{
-			"wd": "Q114905766",
-			"name": "Azariah I",
 			"office": "Q51677"
 		},
 		{
@@ -15545,16 +15545,16 @@
 			"office": "Q11247470"
 		},
 		{
+			"wd": "Q116025879",
+			"name": "Namor",
+			"importance": 1,
+			"office": "Q12097"
+		},
+		{
 			"wd": "Q613067",
 			"name": "Namor",
 			"wiki": "Namor",
 			"importance": 25,
-			"office": "Q12097"
-		},
-		{
-			"wd": "Q116025879",
-			"name": "Namor",
-			"importance": 1,
 			"office": "Q12097"
 		},
 		{
@@ -15695,7 +15695,7 @@
 			"wiki": "Offa_of_Angel",
 			"importance": 11,
 			"born": "335",
-			"died": "406",
+			"died": "400~c",
 			"office": "Q12097"
 		},
 		{

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1277895",
+	"name": "Türgesh",
+	"wiki": "Türgesh",
+	"importance": 25,
+	"from": "704",
+	"to": "766",
+	"point": [
+		75.2667,
+		42.8
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q8575586"
+		}
+	]
+}

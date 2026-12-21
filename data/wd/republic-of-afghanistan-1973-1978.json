@@ -1,0 +1,23 @@
+{
+	"wd": "Q1415128",
+	"name": "Republic of Afghanistan",
+	"wiki": "Republic_of_Afghanistan_(1973–1978)",
+	"importance": 37,
+	"from": "1973-07",
+	"to": "1978-04",
+	"point": [
+		65,
+		33
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q476757"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1138904"
+		}
+	]
+}

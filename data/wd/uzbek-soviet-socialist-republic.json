@@ -1,0 +1,35 @@
+{
+	"wd": "Q484578",
+	"name": "Uzbek Soviet Socialist Republic",
+	"wiki": "Uzbek_Soviet_Socialist_Republic",
+	"importance": 76,
+	"from": "1924-10-27",
+	"to": "1991-12-26",
+	"point": [
+		66,
+		40
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q265"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2381380"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q61291"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q68682"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q75903"
+		}
+	]
+}

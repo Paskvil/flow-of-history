@@ -1,0 +1,23 @@
+{
+	"wd": "Q212056",
+	"name": "Mongolian People's Republic",
+	"wiki": "Mongolian_People's_Republic",
+	"importance": 64,
+	"from": "1924-11-26",
+	"to": "1992-02-12",
+	"point": [
+		106.905515,
+		47.921357
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2475921"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13426199"
+		}
+	]
+}

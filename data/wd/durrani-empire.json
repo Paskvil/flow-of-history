@@ -1,0 +1,19 @@
+{
+	"wd": "Q467627",
+	"name": "Durrani Empire",
+	"wiki": "Durrani_Empire",
+	"importance": 58,
+	"from": "1747",
+	"to": "1826",
+	"point": [
+		69.165833333,
+		34.532777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q577668"
+		}
+	]
+}

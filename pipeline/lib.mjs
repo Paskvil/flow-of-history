@@ -17,6 +17,8 @@ export function parsePoint(wkt) {
 
 export const inBox = ([lon, lat], [x0, y0, x1, y1]) => lon >= x0 && lon <= x1 && lat >= y0 && lat <= y1;
 
+/** a leaf region holds a point if any of its boxes does ("box", or "boxes" for regions one box can't fit: Central Asia + Mongolia) */
+export const inRegion = (point, leaf) => (leaf.boxes ?? [leaf.box]).some((b) => inBox(point, b));
 export const leafRegions = (regions) => regions.flatMap((r) => (r.children ? leafRegions(r.children) : [r]));
 
 /*

@@ -1,0 +1,27 @@
+{
+	"wd": "Q1415585",
+	"name": "Islamic State of Afghanistan",
+	"wiki": "Islamic_State_of_Afghanistan",
+	"importance": 41,
+	"from": "1992-04-26",
+	"to": "2002-07-13",
+	"point": [
+		70.579722222,
+		37.1175
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4689103"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q427941"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q476757"
+		}
+	]
+}

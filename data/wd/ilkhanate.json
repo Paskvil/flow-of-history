@@ -15,5 +15,13 @@
 			"type": "follows",
 			"wd": "Q12536"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12557",
+			"name": "Mongol Empire",
+			"wiki": "Mongol_Empire",
+			"to": "1353"
+		}
 	]
 }

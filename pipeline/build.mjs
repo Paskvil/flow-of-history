@@ -2,7 +2,7 @@
 // usage: node pipeline/build.mjs [--min-importance N]
 import { createHash } from "node:crypto";
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
-import { inBox, leafRegions, parseDate } from "./lib.mjs";
+import { inRegion, leafRegions, parseDate } from "./lib.mjs";
 
 const arg = (name, dflt) => {
 	const i = process.argv.indexOf(`--${name}`);
@@ -67,7 +67,7 @@ for (const f of await readDir("data/wd/")) {
 		lost("no end date and not a current state (a city? use the polity's own item, or give it a \"to\" override)");
 		continue;
 	}
-	src.regions ??= leaves.filter((l) => src.point && inBox(src.point, l.box)).map((l) => l.id);
+	src.regions ??= leaves.filter((l) => src.point && inRegion(src.point, l)).map((l) => l.id);
 	if (!src.regions.length) {
 		report.dropped.push(`${id}: no region`);
 		lost("no region");

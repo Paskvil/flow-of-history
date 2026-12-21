@@ -1,0 +1,19 @@
+{
+	"wd": "Q1433867",
+	"name": "Kazakh Khanate",
+	"wiki": "Kazakh_Khanate",
+	"importance": 54,
+	"from": "1465",
+	"to": "1847",
+	"point": [
+		69.279722222,
+		41.311111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q640998"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q2607292",
+	"name": "Eastern Turkic Khaganate",
+	"wiki": "Eastern_Turkic_Khaganate",
+	"importance": 29,
+	"from": "603",
+	"to": "745",
+	"point": [
+		110,
+		46
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4833446"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15146034"
+		}
+	]
+}

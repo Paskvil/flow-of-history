@@ -1,0 +1,23 @@
+{
+	"wd": "Q816709",
+	"name": "Tuvan People's Republic",
+	"wiki": "Tuvan_People's_Republic",
+	"importance": 55,
+	"from": "1921-08-14",
+	"to": "1944-10-11",
+	"point": [
+		94.39,
+		51.698
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2379360"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56282586"
+		}
+	]
+}

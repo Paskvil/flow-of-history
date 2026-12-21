@@ -567,7 +567,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553-06-15",
+			"died": "1553",
 			"office": "Q132050",
 			"from": "1524",
 			"to": "1553"
@@ -683,7 +683,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553-06-15",
+			"died": "1553",
 			"office": "Q132050",
 			"from": "1540",
 			"to": "1553"
@@ -693,7 +693,7 @@
 			"name": "Álvar Núñez Cabeza de Vaca",
 			"wiki": "Álvar_Núñez_Cabeza_de_Vaca",
 			"importance": 41,
-			"born": "1485~d",
+			"born": "1500~m",
 			"died": "1559",
 			"office": "Q132050",
 			"from": "1541",
@@ -852,7 +852,7 @@
 			"wd": "Q3086298",
 			"name": "François de Pérusse des Cars",
 			"importance": 1,
-			"died": "1597~d",
+			"died": "1595-09-10",
 			"office": "Q132050",
 			"from": "1565"
 		},
@@ -2412,7 +2412,7 @@
 			"wd": "Q16617433",
 			"name": "Pedro Garrido y Durán",
 			"importance": 1,
-			"born": "1800~c",
+			"born": "1738~d",
 			"died": "1810-02-13",
 			"office": "Q132050",
 			"from": "1787-10-30",
@@ -2964,7 +2964,7 @@
 			"name": "Andreas van den Bogaerde van Terbrugge",
 			"wiki": "Andreas_van_den_Bogaerde_van_Terbrugge",
 			"importance": 3,
-			"born": "1787-07-07",
+			"born": "1787-07-04",
 			"died": "1855-01-12",
 			"office": "Q132050",
 			"from": "1830",
@@ -3421,7 +3421,7 @@
 			"name": "Karl von Wrangel",
 			"wiki": "Karl_von_Wrangel",
 			"importance": 7,
-			"born": "1812-09-29",
+			"born": "1812-09-28",
 			"died": "1899-11-28",
 			"office": "Q132050",
 			"from": "1872-06-11",
@@ -3820,7 +3820,7 @@
 			"wiki": "Mahmud_Shevket_Pasha",
 			"importance": 29,
 			"born": "1856",
-			"died": "1913",
+			"died": "1913-06-11",
 			"office": "Q132050",
 			"from": "1905-04",
 			"to": "1908-08"
@@ -5556,7 +5556,7 @@
 			"wd": "Q27535980",
 			"name": "Alejandro Gancedo",
 			"importance": 1,
-			"born": "1853",
+			"born": "1853-05-22",
 			"died": "1926",
 			"office": "Q132050"
 		},
@@ -5858,7 +5858,7 @@
 			"wd": "Q75420950",
 			"name": "Cadwallader Blayney, 7th Lord Blayney, Baron of Monaghan",
 			"born": "1693-04-21",
-			"died": "1733",
+			"died": "1732-03-19",
 			"office": "Q132050"
 		},
 		{
@@ -6373,7 +6373,7 @@
 			"wiki": "Francisco_de_Moncada,_3rd_Marquis_of_Aitona",
 			"importance": 12,
 			"born": "1586-12-29",
-			"died": "1635",
+			"died": "1635-08-17",
 			"office": "Q132050"
 		},
 		{
@@ -6891,7 +6891,7 @@
 			"wd": "Q4503681",
 			"name": "Ivan Bogdanovich Zeidler",
 			"importance": 1,
-			"born": "1780-01-27",
+			"born": "1777",
 			"died": "1852-03-11",
 			"office": "Q132050"
 		},

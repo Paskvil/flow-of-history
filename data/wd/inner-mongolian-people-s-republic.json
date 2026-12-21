@@ -1,0 +1,19 @@
+{
+	"wd": "Q4120908",
+	"name": "Inner Mongolian People's Republic",
+	"wiki": "Inner_Mongolian_People's_Republic",
+	"importance": 15,
+	"from": "1945-09-09",
+	"to": "1945-11-06",
+	"point": [
+		112.64779,
+		42.74386
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q148"
+		}
+	]
+}

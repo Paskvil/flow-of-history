@@ -1,0 +1,32 @@
+{
+	"wd": "Q4212235",
+	"name": "Kangar Union",
+	"wiki": "Kangar_union",
+	"importance": 10,
+	"state": true,
+	"from": "659",
+	"to": "750",
+	"point": [
+		65,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1099731"
+		},
+		{
+			"type": "follows",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1099731"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9683"
+		}
+	]
+}

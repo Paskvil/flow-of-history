@@ -1,0 +1,23 @@
+{
+	"wd": "Q4689103",
+	"name": "Transitional Islamic State of Afghanistan",
+	"wiki": "Transitional_Islamic_State_of_Afghanistan",
+	"importance": 29,
+	"from": "2002-07-13",
+	"to": "2004-01-26",
+	"point": [
+		69.165833333,
+		34.532777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q30747910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1415585"
+		}
+	]
+}

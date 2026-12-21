@@ -1,0 +1,23 @@
+{
+	"wd": "Q1335260",
+	"name": "Emirate of Afghanistan",
+	"wiki": "Emirate_of_Afghanistan",
+	"importance": 44,
+	"from": "1823",
+	"to": "1926",
+	"point": [
+		69.13,
+		34.54
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1138904"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q129286"
+		}
+	]
+}

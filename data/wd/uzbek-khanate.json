@@ -1,0 +1,23 @@
+{
+	"wd": "Q15535871",
+	"name": "Uzbek Khanate",
+	"wiki": "Uzbek_Khanate",
+	"importance": 30,
+	"from": "1428",
+	"to": "1471",
+	"point": [
+		65.515555555,
+		57.153333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q577668"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q856361"
+		}
+	]
+}

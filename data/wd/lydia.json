@@ -78,17 +78,17 @@
 			"office": "Q27926942"
 		},
 		{
-			"wd": "Q182101",
-			"name": "Tantalus",
-			"wiki": "Tantalus",
-			"importance": 54,
-			"office": "Q27926942"
-		},
-		{
 			"wd": "Q25074",
 			"name": "Tantalus",
 			"wiki": "Tantalus_(son_of_Broteas)",
 			"importance": 6,
+			"office": "Q27926942"
+		},
+		{
+			"wd": "Q182101",
+			"name": "Tantalus",
+			"wiki": "Tantalus",
+			"importance": 54,
 			"office": "Q27926942"
 		},
 		{

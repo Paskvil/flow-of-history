@@ -1,0 +1,27 @@
+{
+	"wd": "Q168811",
+	"name": "Kazakh Soviet Socialist Republic",
+	"wiki": "Kazakh_Soviet_Socialist_Republic",
+	"importance": 85,
+	"from": "1936-12-05",
+	"to": "1991-10-09",
+	"point": [
+		68,
+		48
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2332797"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q232"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2332797"
+		}
+	]
+}

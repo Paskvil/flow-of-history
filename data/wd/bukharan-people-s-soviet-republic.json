@@ -1,0 +1,23 @@
+{
+	"wd": "Q68682",
+	"name": "Bukharan People's Soviet Republic",
+	"wiki": "Bukharan_People's_Soviet_Republic",
+	"importance": 46,
+	"from": "1920-10-08",
+	"to": "1924-09-19",
+	"point": [
+		64.428611111,
+		39.774722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q60849901"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q746558"
+		}
+	]
+}

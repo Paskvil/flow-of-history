@@ -2,7 +2,7 @@
 // usage: node pipeline/fetch.mjs   (results are cached in .cache/wdqs/, delete it to refetch)
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { batched, query } from "./wdqs.mjs";
-import { inBox, leafRegions, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
+import { inRegion, leafRegions, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
 
 const MIN_SITELINKS = 10; // fetch floor - the build applies its own (higher) cut
 const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q1250464"]; // historical country, sovereign state, empire, kingdom, city-state, realm
@@ -69,7 +69,7 @@ for (const [id, p] of polities) {
 		continue;
 	}
 	if (!p.point) unplaced.push(p);
-	if (!p.point || !boxes.some((b) => inBox(p.point, b.box))) polities.delete(id);
+	if (!p.point || !boxes.some((b) => inRegion(p.point, b))) polities.delete(id);
 }
 for (const id of Object.keys(places)) if (!polities.has(id)) log(`  warning: ${id} in places.json not found (no English article, or under ${MIN_SITELINKS} sitelinks)`);
 log(`  ${polities.size} in our regions, ${unplaced.length} without any point (see .cache/unplaced.json)`);

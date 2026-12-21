@@ -1,0 +1,193 @@
+{
+	"wd": "Q813",
+	"name": "Kyrgyzstan",
+	"wiki": "Kyrgyzstan",
+	"importance": 321,
+	"state": true,
+	"from": "1991",
+	"point": [
+		75,
+		41
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q130276"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q130276"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q853036",
+			"name": "President of Kyrgyzstan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q489893",
+			"name": "Askar Akayev",
+			"wiki": "Askar_Akayev",
+			"importance": 56,
+			"born": "1944-11-10",
+			"office": "Q853036",
+			"from": "1990-10-27",
+			"to": "1995-12-30"
+		},
+		{
+			"wd": "Q489893",
+			"name": "Askar Akayev",
+			"wiki": "Askar_Akayev",
+			"importance": 56,
+			"born": "1944-11-10",
+			"office": "Q853036",
+			"from": "1995-12-30",
+			"to": "2000-12-09"
+		},
+		{
+			"wd": "Q489893",
+			"name": "Askar Akayev",
+			"wiki": "Askar_Akayev",
+			"importance": 56,
+			"born": "1944-11-10",
+			"office": "Q853036",
+			"from": "2000-12-09",
+			"to": "2005-03-24"
+		},
+		{
+			"wd": "Q24669",
+			"name": "Ishenbai Kadyrbekov",
+			"wiki": "Ishenbai_Kadyrbekov",
+			"importance": 19,
+			"born": "1949-07-16",
+			"office": "Q853036",
+			"from": "2005-03-24",
+			"to": "2005-03-25"
+		},
+		{
+			"wd": "Q484816",
+			"name": "Kurmanbek Bakiyev",
+			"wiki": "Kurmanbek_Bakiyev",
+			"importance": 62,
+			"born": "1949-08-01",
+			"office": "Q853036",
+			"from": "2005-03-25",
+			"to": "2005-08-14"
+		},
+		{
+			"wd": "Q484816",
+			"name": "Kurmanbek Bakiyev",
+			"wiki": "Kurmanbek_Bakiyev",
+			"importance": 62,
+			"born": "1949-08-01",
+			"office": "Q853036",
+			"from": "2005-08-14",
+			"to": "2007-10-15"
+		},
+		{
+			"wd": "Q484816",
+			"name": "Kurmanbek Bakiyev",
+			"wiki": "Kurmanbek_Bakiyev",
+			"importance": 62,
+			"born": "1949-08-01",
+			"office": "Q853036",
+			"from": "2007-10-15",
+			"to": "2009-08-02"
+		},
+		{
+			"wd": "Q484816",
+			"name": "Kurmanbek Bakiyev",
+			"wiki": "Kurmanbek_Bakiyev",
+			"importance": 62,
+			"born": "1949-08-01",
+			"office": "Q853036",
+			"from": "2009-08-02",
+			"to": "2010-04-07"
+		},
+		{
+			"wd": "Q485136",
+			"name": "Roza Otunbayeva",
+			"wiki": "Roza_Otunbayeva",
+			"importance": 75,
+			"born": "1950-08-23",
+			"office": "Q853036",
+			"from": "2010-04-07",
+			"to": "2010-07-03"
+		},
+		{
+			"wd": "Q485136",
+			"name": "Roza Otunbayeva",
+			"wiki": "Roza_Otunbayeva",
+			"importance": 75,
+			"born": "1950-08-23",
+			"office": "Q853036",
+			"from": "2010-07-03",
+			"to": "2011-12-01"
+		},
+		{
+			"wd": "Q24692",
+			"name": "Almazbek Atambaev",
+			"wiki": "Almazbek_Atambayev",
+			"importance": 75,
+			"born": "1956-09-17",
+			"office": "Q853036",
+			"from": "2011-12-01",
+			"to": "2017-11-24"
+		},
+		{
+			"wd": "Q23810819",
+			"name": "Sooronbay Jeenbekov",
+			"wiki": "Sooronbay_Jeenbekov",
+			"importance": 57,
+			"born": "1958-11-16",
+			"office": "Q853036",
+			"from": "2017-11-24",
+			"to": "2020-10-15"
+		},
+		{
+			"wd": "Q25597826",
+			"name": "Sadyr Japarov",
+			"wiki": "Sadyr_Japarov",
+			"importance": 61,
+			"born": "1968-12-06",
+			"office": "Q853036",
+			"from": "2020-10-15",
+			"to": "2020-11-14"
+		},
+		{
+			"wd": "Q25597831",
+			"name": "Talant Mamytov",
+			"wiki": "Talant_Mamytov",
+			"importance": 21,
+			"born": "1976-03-14",
+			"office": "Q853036",
+			"from": "2020-11-14",
+			"to": "2021-01-27"
+		},
+		{
+			"wd": "Q25597826",
+			"name": "Sadyr Japarov",
+			"wiki": "Sadyr_Japarov",
+			"importance": 61,
+			"born": "1968-12-06",
+			"office": "Q853036",
+			"from": "2021-01-28"
+		}
+	]
+}

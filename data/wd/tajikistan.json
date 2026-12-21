@@ -1,0 +1,130 @@
+{
+	"wd": "Q863",
+	"name": "Tajikistan",
+	"wiki": "Tajikistan",
+	"importance": 308,
+	"state": true,
+	"from": "1991-09-09",
+	"point": [
+		71.366667,
+		38.583333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199711"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1044136",
+			"name": "president of Tajikistan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1188596",
+			"name": "Qahhor Mahkamov",
+			"wiki": "Qahhor_Mahkamov",
+			"importance": 28,
+			"born": "1932-04-16",
+			"died": "2016-06-08",
+			"office": "Q1044136",
+			"from": "1990-11-30",
+			"to": "1991-08-31"
+		},
+		{
+			"wd": "Q4071361",
+			"name": "Qadriddin Aslonov",
+			"wiki": "Qadriddin_Aslonov",
+			"importance": 10,
+			"born": "1947-05-29",
+			"died": "1992-11",
+			"office": "Q1044136",
+			"from": "1991-08-31",
+			"to": "1991-09-23"
+		},
+		{
+			"wd": "Q558515",
+			"name": "Rahmon Nabiyev",
+			"wiki": "Rahmon_Nabiyev",
+			"importance": 36,
+			"born": "1930-10-05",
+			"died": "1993-04-11",
+			"office": "Q1044136",
+			"from": "1991-09-23",
+			"to": "1991-10-06"
+		},
+		{
+			"wd": "Q2828958",
+			"name": "Akbarsho Iskandrov",
+			"wiki": "Akbarsho_Iskandarov",
+			"importance": 13,
+			"born": "1951-08-01",
+			"office": "Q1044136",
+			"from": "1991-10-06",
+			"to": "1991-12-02"
+		},
+		{
+			"wd": "Q558515",
+			"name": "Rahmon Nabiyev",
+			"wiki": "Rahmon_Nabiyev",
+			"importance": 36,
+			"born": "1930-10-05",
+			"died": "1993-04-11",
+			"office": "Q1044136",
+			"from": "1991-12-02",
+			"to": "1992-09-07"
+		},
+		{
+			"wd": "Q2828958",
+			"name": "Akbarsho Iskandrov",
+			"wiki": "Akbarsho_Iskandarov",
+			"importance": 13,
+			"born": "1951-08-01",
+			"office": "Q1044136",
+			"from": "1992-09-07",
+			"to": "1992-11-20"
+		},
+		{
+			"wd": "Q57366",
+			"name": "Emomali Rahmon",
+			"wiki": "Emomali_Rahmon",
+			"importance": 90,
+			"born": "1952-10-05",
+			"office": "Q1044136",
+			"from": "1994-11-19"
+		},
+		{
+			"wd": "Q12850098",
+			"name": "Ali Heydar Mustafabekov",
+			"importance": 4,
+			"born": "1896-06-19",
+			"died": "1938-04-26",
+			"office": "Q1044136"
+		},
+		{
+			"wd": "Q1546690",
+			"name": "Grigory Broydo",
+			"wiki": "Grigory_Broydo",
+			"importance": 14,
+			"born": "1883-11-07",
+			"died": "1956-05-23",
+			"office": "Q1044136"
+		}
+	]
+}

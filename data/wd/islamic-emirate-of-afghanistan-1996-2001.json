@@ -1,0 +1,2299 @@
+{
+	"wd": "Q427941",
+	"name": "Islamic Emirate of Afghanistan",
+	"wiki": "Islamic_Emirate_of_Afghanistan_(1996–2001)",
+	"importance": 58,
+	"from": "1996-09-27",
+	"to": "2001-12-17",
+	"point": [
+		69.165833333,
+		34.532777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1415585"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4689073"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q166382",
+			"name": "Amir",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q438601",
+			"name": "Idris Ibn Abdallah",
+			"wiki": "Idris_I_of_Morocco",
+			"importance": 33,
+			"died": "791-05",
+			"office": "Q166382",
+			"from": "788",
+			"to": "791"
+		},
+		{
+			"wd": "Q3555999",
+			"name": "Abu Hafs",
+			"wiki": "Abu_Hafs_Umar_al-Iqritishi",
+			"importance": 15,
+			"born": "750~c",
+			"died": "850~c",
+			"office": "Q166382",
+			"from": "827"
+		},
+		{
+			"wd": "Q798419",
+			"name": "Umar al-Aqta",
+			"wiki": "Umar_al-Aqta",
+			"importance": 13,
+			"died": "863-09-03",
+			"office": "Q166382",
+			"from": "830",
+			"to": "863-09-07"
+		},
+		{
+			"wd": "Q374374",
+			"name": "Ahmad ibn Tulun",
+			"wiki": "Ahmad_ibn_Tulun",
+			"importance": 33,
+			"born": "835-09-24",
+			"died": "884-05-18",
+			"office": "Q166382",
+			"from": "868",
+			"to": "884"
+		},
+		{
+			"wd": "Q1039329",
+			"name": "Khumarawayh ibn Ahmad ibn Tulun",
+			"wiki": "Khumarawayh_ibn_Ahmad_ibn_Tulun",
+			"importance": 21,
+			"born": "864",
+			"died": "896-01-22",
+			"office": "Q166382",
+			"from": "884-05-14",
+			"to": "896-01-22"
+		},
+		{
+			"wd": "Q335564",
+			"name": "Abu 'l-Asakir Jaysh ibn Khumarawayh",
+			"wiki": "Abu_'l-Asakir_Jaysh_ibn_Khumarawayh",
+			"importance": 18,
+			"born": "882",
+			"died": "896-11",
+			"office": "Q166382",
+			"from": "896-01-22",
+			"to": "896-11"
+		},
+		{
+			"wd": "Q707691",
+			"name": "Harun ibn Khumarawayh",
+			"wiki": "Harun_ibn_Khumarawayh",
+			"importance": 20,
+			"born": "882",
+			"died": "905-01-04",
+			"office": "Q166382",
+			"from": "896",
+			"to": "904"
+		},
+		{
+			"wd": "Q110970780",
+			"name": "Abu al-Jaysh Ishaq",
+			"office": "Q166382",
+			"from": "904",
+			"to": "981"
+		},
+		{
+			"wd": "Q322140",
+			"name": "Shayban ibn Ahmad ibn Tulun",
+			"wiki": "Shayban_ibn_Ahmad_ibn_Tulun",
+			"importance": 15,
+			"born": "860~d",
+			"office": "Q166382",
+			"from": "904",
+			"to": "905"
+		},
+		{
+			"wd": "Q11955114",
+			"name": "Wasul ibn Thakiyya al-Fath",
+			"importance": 2,
+			"born": "1000~m",
+			"died": "913",
+			"office": "Q166382",
+			"from": "909",
+			"to": "913"
+		},
+		{
+			"wd": "Q11955114",
+			"name": "Wasul ibn Thakiyya al-Fath",
+			"importance": 2,
+			"born": "1000~m",
+			"died": "913",
+			"office": "Q166382",
+			"from": "910"
+		},
+		{
+			"wd": "Q11904472",
+			"name": "Ahmad ibn Thakiyya",
+			"importance": 2,
+			"born": "1000~m",
+			"died": "921",
+			"office": "Q166382",
+			"from": "913",
+			"to": "921"
+		},
+		{
+			"wd": "Q963733",
+			"name": "Muhammad ibn Tughj al-Ikhshid",
+			"wiki": "Muhammad_ibn_Tughj_al-Ikhshid",
+			"importance": 28,
+			"born": "882-02-08",
+			"died": "946-06-24",
+			"office": "Q166382",
+			"from": "935",
+			"to": "946"
+		},
+		{
+			"wd": "Q2745237",
+			"name": "Mu'izz al-Dawla",
+			"wiki": "Mu'izz_al-Dawla",
+			"importance": 19,
+			"born": "915",
+			"died": "967",
+			"office": "Q166382",
+			"from": "945",
+			"to": "967"
+		},
+		{
+			"wd": "Q1413734",
+			"name": "Abu'l-Qasim Unujur ibn al-Ikhshid",
+			"wiki": "Abu'l-Qasim_Unujur_ibn_al-Ikhshid",
+			"importance": 16,
+			"born": "920~d",
+			"died": "961-01",
+			"office": "Q166382",
+			"from": "946",
+			"to": "960"
+		},
+		{
+			"wd": "Q648544",
+			"name": "Abu'l-Hasan Ali ibn al-Ikhshid",
+			"wiki": "Abu'l-Hasan_Ali_ibn_al-Ikhshid",
+			"importance": 17,
+			"born": "920~d",
+			"died": "966-01",
+			"office": "Q166382",
+			"from": "960",
+			"to": "966"
+		},
+		{
+			"wd": "Q11903975",
+			"name": "Abu Muhammad Abd Allah ibn Muhammad",
+			"importance": 2,
+			"born": "1000~c",
+			"died": "970~d",
+			"office": "Q166382",
+			"from": "963",
+			"to": "977"
+		},
+		{
+			"wd": "Q481505",
+			"name": "Abu al-Misk Kafur",
+			"wiki": "Abu_al-Misk_Kafur",
+			"importance": 22,
+			"died": "968-04",
+			"office": "Q166382",
+			"from": "966",
+			"to": "968"
+		},
+		{
+			"wd": "Q506243",
+			"name": "'Adud al-Dawla",
+			"wiki": "'Adud_al-Dawla",
+			"importance": 28,
+			"born": "936-09-24",
+			"died": "983-03-26",
+			"office": "Q166382",
+			"from": "967",
+			"to": "983"
+		},
+		{
+			"wd": "Q2745454",
+			"name": "'Izz al-Dawla",
+			"wiki": "Izz_al-Dawla",
+			"importance": 17,
+			"born": "943",
+			"died": "978",
+			"office": "Q166382",
+			"from": "967",
+			"to": "978"
+		},
+		{
+			"wd": "Q335578",
+			"name": "Abu'l-Fawaris Ahmad ibn Ali",
+			"wiki": "Abu'l-Fawaris_Ahmad_ibn_Ali",
+			"importance": 16,
+			"born": "957",
+			"died": "987-07-18",
+			"office": "Q166382",
+			"from": "968",
+			"to": "969"
+		},
+		{
+			"wd": "Q4724886",
+			"name": "Ali I bin Muhammad Lashkari",
+			"wiki": "Lashkari_ibn_Muhammad",
+			"importance": 5,
+			"died": "978",
+			"office": "Q166382",
+			"from": "971",
+			"to": "978"
+		},
+		{
+			"wd": "Q32853",
+			"name": "Sabuktigin",
+			"wiki": "Sabuktigin",
+			"importance": 32,
+			"born": "942",
+			"died": "997-08-10",
+			"office": "Q166382",
+			"from": "977-04-25",
+			"to": "997-08-10"
+		},
+		{
+			"wd": "Q506243",
+			"name": "'Adud al-Dawla",
+			"wiki": "'Adud_al-Dawla",
+			"importance": 28,
+			"born": "936-09-24",
+			"died": "983-03-26",
+			"office": "Q166382",
+			"from": "978",
+			"to": "983"
+		},
+		{
+			"wd": "Q6781876",
+			"name": "Marzuban bin Muhammad",
+			"wiki": "Marzuban_ibn_Muhammad_ibn_Shaddad",
+			"importance": 5,
+			"died": "985",
+			"office": "Q166382",
+			"from": "978",
+			"to": "985"
+		},
+		{
+			"wd": "Q1294572",
+			"name": "Samsam al-Dawla",
+			"wiki": "Samsam_al-Dawla",
+			"importance": 13,
+			"born": "963",
+			"died": "998-11",
+			"office": "Q166382",
+			"from": "983",
+			"to": "987"
+		},
+		{
+			"wd": "Q601951",
+			"name": "Sharaf al-Dawla",
+			"wiki": "Sharaf_al-Dawla",
+			"importance": 14,
+			"born": "951",
+			"died": "988-09-12",
+			"office": "Q166382",
+			"from": "983",
+			"to": "989"
+		},
+		{
+			"wd": "Q753399",
+			"name": "Baha' al-Dawla",
+			"wiki": "Baha_al-Dawla",
+			"importance": 14,
+			"born": "971",
+			"died": "1012-12-22",
+			"office": "Q166382",
+			"from": "988",
+			"to": "1012"
+		},
+		{
+			"wd": "Q753399",
+			"name": "Baha' al-Dawla",
+			"wiki": "Baha_al-Dawla",
+			"importance": 14,
+			"born": "971",
+			"died": "1012-12-22",
+			"office": "Q166382",
+			"from": "998",
+			"to": "1012"
+		},
+		{
+			"wd": "Q83418419",
+			"name": "Labib al-Fata al-Saqlabi",
+			"wiki": "Labib_al-Fata_al-Saqlabi",
+			"importance": 6,
+			"office": "Q166382",
+			"from": "1009",
+			"to": "1039"
+		},
+		{
+			"wd": "Q106193012",
+			"name": "Muḥammad ibn Khazrūn",
+			"died": "1066",
+			"office": "Q166382",
+			"from": "1012",
+			"to": "1030"
+		},
+		{
+			"wd": "Q373497",
+			"name": "Qawam al-Dawla",
+			"wiki": "Qawam_al-Dawla",
+			"importance": 10,
+			"born": "1000",
+			"died": "1028",
+			"office": "Q166382",
+			"from": "1012",
+			"to": "1028"
+		},
+		{
+			"wd": "Q659354",
+			"name": "Sultan al-Dawla",
+			"wiki": "Sultan_al-Dawla",
+			"importance": 13,
+			"born": "993",
+			"died": "1024-12",
+			"office": "Q166382",
+			"from": "1012",
+			"to": "1021"
+		},
+		{
+			"wd": "Q1082046",
+			"name": "Mujāhid al-‘Āmirī",
+			"wiki": "Mujahid_al-Amiri",
+			"importance": 15,
+			"born": "960",
+			"died": "1040~d",
+			"office": "Q166382",
+			"from": "1014",
+			"to": "1045"
+		},
+		{
+			"wd": "Q13195371",
+			"name": "Al-Akhal",
+			"importance": 3,
+			"died": "1026",
+			"office": "Q166382",
+			"from": "1019",
+			"to": "1037"
+		},
+		{
+			"wd": "Q753936",
+			"name": "Musharrif al-Dawla",
+			"wiki": "Musharrif_al-Dawla",
+			"importance": 11,
+			"born": "1003",
+			"died": "1025-05",
+			"office": "Q166382",
+			"from": "1021",
+			"to": "1025"
+		},
+		{
+			"wd": "Q16119364",
+			"name": "Muhammad ibn Abdallah al-Birzali",
+			"importance": 2,
+			"died": "1042",
+			"office": "Q166382",
+			"from": "1023",
+			"to": "1042"
+		},
+		{
+			"wd": "Q753277",
+			"name": "Jalal al-Dawla",
+			"wiki": "Jalal_al-Dawla",
+			"importance": 13,
+			"born": "990~d",
+			"died": "1044",
+			"office": "Q166382",
+			"from": "1027",
+			"to": "1044"
+		},
+		{
+			"wd": "Q106193438",
+			"name": "'Abdun ibn Muhammad",
+			"died": "1100~c",
+			"office": "Q166382",
+			"from": "1030",
+			"to": "1053"
+		},
+		{
+			"wd": "Q13196392",
+			"name": "Hasan as-Samsam",
+			"importance": 3,
+			"died": "1060",
+			"office": "Q166382",
+			"from": "1040",
+			"to": "1053"
+		},
+		{
+			"wd": "Q16125095",
+			"name": "Ishaq bin Mohammed al-Birzali",
+			"importance": 2,
+			"office": "Q166382",
+			"from": "1042",
+			"to": "1052"
+		},
+		{
+			"wd": "Q107355756",
+			"name": "Abd al-Malik ibn Razin",
+			"importance": 1,
+			"born": "1025",
+			"died": "1103-05-24",
+			"office": "Q166382",
+			"from": "1044",
+			"to": "1103"
+		},
+		{
+			"wd": "Q11905217",
+			"name": "Iqbāl al-Dawla ʿAlī ibn Mujāhid",
+			"importance": 5,
+			"born": "1010",
+			"died": "1081",
+			"office": "Q166382",
+			"from": "1044",
+			"to": "1076"
+		},
+		{
+			"wd": "Q75583",
+			"name": "Al-Malik al-Rahim",
+			"wiki": "Al-Malik_al-Rahim",
+			"importance": 13,
+			"died": "1058",
+			"office": "Q166382",
+			"from": "1048",
+			"to": "1055"
+		},
+		{
+			"wd": "Q16125716",
+			"name": "al-Aziz ibn Muhammad al-Birzali",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1052",
+			"to": "1066"
+		},
+		{
+			"wd": "Q13196392",
+			"name": "Hasan as-Samsam",
+			"importance": 3,
+			"died": "1060",
+			"office": "Q166382",
+			"from": "1053",
+			"to": "1060"
+		},
+		{
+			"wd": "Q106205103",
+			"name": "Muḥammad ibn ʿAbdūn",
+			"died": "1100~c",
+			"office": "Q166382",
+			"from": "1053",
+			"to": "1069"
+		},
+		{
+			"wd": "Q4670438",
+			"name": "Abu al-Bahlul al-Awwam",
+			"wiki": "Abu_al-Bahlul_al-Awwam",
+			"importance": 2,
+			"office": "Q166382",
+			"from": "1065",
+			"to": "1067"
+		},
+		{
+			"wd": "Q121012048",
+			"name": "Yahya ibn al Ayash",
+			"importance": 1,
+			"died": "1076",
+			"office": "Q166382",
+			"from": "1067",
+			"to": "1076"
+		},
+		{
+			"wd": "Q16145967",
+			"name": "Abdullah bin Ali Al Uyuni",
+			"wiki": "Abdullah_ibn_Ali_al-Uyuni",
+			"importance": 5,
+			"died": "1126",
+			"office": "Q166382",
+			"from": "1076",
+			"to": "1126"
+		},
+		{
+			"wd": "Q120055072",
+			"name": "Q120055072",
+			"importance": 2,
+			"office": "Q166382",
+			"from": "1076"
+		},
+		{
+			"wd": "Q121012210",
+			"name": "Zakariya ibn Yahya al Ayash",
+			"importance": 1,
+			"died": "1077",
+			"office": "Q166382",
+			"from": "1076",
+			"to": "1077"
+		},
+		{
+			"wd": "Q165936",
+			"name": "Necmeddin İlgazi",
+			"wiki": "Ilghazi",
+			"importance": 21,
+			"born": "1066",
+			"died": "1122-11-08",
+			"office": "Q166382",
+			"from": "1104",
+			"to": "1122-11-08"
+		},
+		{
+			"wd": "Q11917799",
+			"name": "Dubays ibn Sadaka",
+			"wiki": "Dubays_ibn_Sadaqa",
+			"importance": 5,
+			"born": "1070",
+			"died": "1135-09-05",
+			"office": "Q166382",
+			"from": "1119",
+			"to": "1135"
+		},
+		{
+			"wd": "Q6661244",
+			"name": "Hüsameddin Timurtaş",
+			"wiki": "Husam_al-Din_Timurtash",
+			"importance": 8,
+			"born": "1105",
+			"died": "1154",
+			"office": "Q166382",
+			"from": "1122",
+			"to": "1154"
+		},
+		{
+			"wd": "Q120630427",
+			"name": "Q120630427",
+			"importance": 1,
+			"died": "1143",
+			"office": "Q166382",
+			"from": "1126",
+			"to": "1143"
+		},
+		{
+			"wd": "Q120906385",
+			"name": "Q120906385",
+			"importance": 1,
+			"died": "1144",
+			"office": "Q166382",
+			"from": "1143",
+			"to": "1144"
+		},
+		{
+			"wd": "Q120910406",
+			"name": "Q120910406",
+			"importance": 1,
+			"died": "1154",
+			"office": "Q166382",
+			"from": "1143",
+			"to": "1154"
+		},
+		{
+			"wd": "Q528564",
+			"name": "Abū ʿAbd Allāh Muḥammad ibn Saʿd ibn Mardanīsh",
+			"wiki": "Abū_ʿAbd_Allāh_Muḥammad_ibn_Saʿd_ibn_Mardanīsh",
+			"importance": 12,
+			"born": "1124",
+			"died": "1172-04-04",
+			"office": "Q166382",
+			"from": "1147-09",
+			"to": "1172-04-04"
+		},
+		{
+			"wd": "Q120911800",
+			"name": "Q120911800",
+			"importance": 1,
+			"died": "1160",
+			"office": "Q166382",
+			"from": "1154",
+			"to": "1160"
+		},
+		{
+			"wd": "Q120903848",
+			"name": "Q120903848",
+			"importance": 1,
+			"died": "1184",
+			"office": "Q166382",
+			"from": "1160",
+			"to": "1184"
+		},
+		{
+			"wd": "Q120938082",
+			"name": "Q120938082",
+			"importance": 1,
+			"died": "1161",
+			"office": "Q166382",
+			"from": "1160",
+			"to": "1161"
+		},
+		{
+			"wd": "Q120938768",
+			"name": "Q120938768",
+			"importance": 1,
+			"died": "1179",
+			"office": "Q166382",
+			"from": "1161",
+			"to": "1179"
+		},
+		{
+			"wd": "Q1400207",
+			"name": "Turan-Shah",
+			"wiki": "Turan-Shah",
+			"importance": 15,
+			"born": "1130~d",
+			"died": "1180-07-04",
+			"office": "Q166382",
+			"from": "1174",
+			"to": "1176"
+		},
+		{
+			"wd": "Q104754626",
+			"name": "Shams al-Din Muhammad ibn al-Muqaddam",
+			"wiki": "Shams_al-Din_Muhammad_ibn_al-Muqaddam",
+			"importance": 5,
+			"died": "1188",
+			"office": "Q166382",
+			"from": "1175",
+			"to": "1178"
+		},
+		{
+			"wd": "Q1400207",
+			"name": "Turan-Shah",
+			"wiki": "Turan-Shah",
+			"importance": 15,
+			"born": "1130~d",
+			"died": "1180-07-04",
+			"office": "Q166382",
+			"from": "1178",
+			"to": "1179"
+		},
+		{
+			"wd": "Q16198557",
+			"name": "Farrukh Shah",
+			"wiki": "Farrukh_Shah",
+			"importance": 8,
+			"born": "1140~d",
+			"died": "1182-09",
+			"office": "Q166382",
+			"from": "1179",
+			"to": "1182"
+		},
+		{
+			"wd": "Q16202040",
+			"name": "Muhammad ibn Shirkuh",
+			"wiki": "Muhammad_ibn_Shirkuh",
+			"importance": 6,
+			"born": "1140~d",
+			"died": "1185",
+			"office": "Q166382",
+			"from": "1179",
+			"to": "1186"
+		},
+		{
+			"wd": "Q120939436",
+			"name": "Q120939436",
+			"importance": 1,
+			"died": "1179",
+			"office": "Q166382",
+			"from": "1179",
+			"to": "1179"
+		},
+		{
+			"wd": "Q120940533",
+			"name": "Q120940533",
+			"importance": 1,
+			"died": "1181",
+			"office": "Q166382",
+			"from": "1179",
+			"to": "1181"
+		},
+		{
+			"wd": "Q1400207",
+			"name": "Turan-Shah",
+			"wiki": "Turan-Shah",
+			"importance": 15,
+			"born": "1130~d",
+			"died": "1180-07-04",
+			"office": "Q166382",
+			"from": "1179",
+			"to": "1180-07-04"
+		},
+		{
+			"wd": "Q120941480",
+			"name": "Q120941480",
+			"importance": 2,
+			"died": "1208",
+			"office": "Q166382",
+			"from": "1181",
+			"to": "1181"
+		},
+		{
+			"wd": "Q120943298",
+			"name": "Q120943298",
+			"importance": 1,
+			"died": "1184",
+			"office": "Q166382",
+			"from": "1181",
+			"to": "1184"
+		},
+		{
+			"wd": "Q16197328",
+			"name": "Bahramshah",
+			"wiki": "Bahramshah",
+			"importance": 7,
+			"born": "1170~d",
+			"died": "1230",
+			"office": "Q166382",
+			"from": "1182",
+			"to": "1230"
+		},
+		{
+			"wd": "Q20390484",
+			"name": "Tughtakin ibn Ayyub",
+			"wiki": "Tughtakin_ibn_Ayyub",
+			"importance": 8,
+			"born": "1140~d",
+			"died": "1197",
+			"office": "Q166382",
+			"from": "1182",
+			"to": "1197"
+		},
+		{
+			"wd": "Q20101257",
+			"name": "Muhàmmad ibn Ishaq ibn Ghàniya",
+			"importance": 4,
+			"died": "1187",
+			"office": "Q166382",
+			"from": "1184",
+			"to": "1184"
+		},
+		{
+			"wd": "Q120944018",
+			"name": "Q120944018",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1184",
+			"to": "1202"
+		},
+		{
+			"wd": "Q8581",
+			"name": "Saladin",
+			"wiki": "Saladin",
+			"importance": 159,
+			"born": "1137",
+			"died": "1193-03-11",
+			"office": "Q166382",
+			"from": "1185",
+			"to": "1193"
+		},
+		{
+			"wd": "Q15982256",
+			"name": "Al-Mujahid Shirkuh",
+			"wiki": "Al-Mujahid",
+			"importance": 7,
+			"born": "1173",
+			"died": "1240-02",
+			"office": "Q166382",
+			"from": "1186",
+			"to": "1240"
+		},
+		{
+			"wd": "Q18639250",
+			"name": "Gökböri",
+			"wiki": "Gökböri",
+			"importance": 12,
+			"born": "1154",
+			"died": "1233-06-28",
+			"office": "Q166382",
+			"from": "1190",
+			"to": "1233"
+		},
+		{
+			"wd": "Q11938143",
+			"name": "Muïzz-ad-Din Ismaïl",
+			"importance": 1,
+			"died": "1202-01-24",
+			"office": "Q166382",
+			"from": "1197",
+			"to": "1202"
+		},
+		{
+			"wd": "Q4702239",
+			"name": "Al-Awhad Ayyub",
+			"wiki": "Al-Awhad_Ayyub",
+			"importance": 6,
+			"born": "1170~d",
+			"died": "1210",
+			"office": "Q166382",
+			"from": "1200",
+			"to": "1210"
+		},
+		{
+			"wd": "Q20404290",
+			"name": "An-Nasir Muhammed ibn Tughtakin ibn Ayyub",
+			"importance": 2,
+			"died": "1214",
+			"office": "Q166382",
+			"from": "1202",
+			"to": "1214"
+		},
+		{
+			"wd": "Q120941480",
+			"name": "Q120941480",
+			"importance": 2,
+			"died": "1208",
+			"office": "Q166382",
+			"from": "1202",
+			"to": "1208"
+		},
+		{
+			"wd": "Q120968621",
+			"name": "Q120968621",
+			"importance": 1,
+			"died": "1218",
+			"office": "Q166382",
+			"from": "1208",
+			"to": "1218"
+		},
+		{
+			"wd": "Q120968975",
+			"name": "Q120968975",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1208",
+			"to": "1209"
+		},
+		{
+			"wd": "Q120969120",
+			"name": "Q120969120",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1209",
+			"to": "1219"
+		},
+		{
+			"wd": "Q287826",
+			"name": "Al-Ashraf Musa",
+			"wiki": "Al-Ashraf_Musa_ibn_Adil",
+			"importance": 17,
+			"born": "1182",
+			"died": "1237",
+			"office": "Q166382",
+			"from": "1210",
+			"to": "1220"
+		},
+		{
+			"wd": "Q2635806",
+			"name": "Al-Muzaffar Sulaiman",
+			"importance": 2,
+			"died": "1250",
+			"office": "Q166382",
+			"from": "1214",
+			"to": "1215"
+		},
+		{
+			"wd": "Q39859842",
+			"name": "Al-Mas'ud Yusuf",
+			"wiki": "Al-Mas'ud_Yusuf",
+			"importance": 9,
+			"born": "1201",
+			"died": "1229",
+			"office": "Q166382",
+			"from": "1215",
+			"to": "1229"
+		},
+		{
+			"wd": "Q120968705",
+			"name": "Q120968705",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1218"
+		},
+		{
+			"wd": "Q120969255",
+			"name": "Q120969255",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1219",
+			"to": "1223"
+		},
+		{
+			"wd": "Q16148945",
+			"name": "Al-Muzaffar Ghazi",
+			"wiki": "Al-Muzaffar_Ghazi",
+			"importance": 6,
+			"born": "1170~d",
+			"died": "1247",
+			"office": "Q166382",
+			"from": "1220",
+			"to": "1244"
+		},
+		{
+			"wd": "Q120969562",
+			"name": "Q120969562",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1226",
+			"to": "1229"
+		},
+		{
+			"wd": "Q287145",
+			"name": "An-Nasir Dawud",
+			"wiki": "An-Nasir_Dawud",
+			"importance": 12,
+			"born": "1206",
+			"died": "1256",
+			"office": "Q166382",
+			"from": "1227",
+			"to": "1229"
+		},
+		{
+			"wd": "Q120969719",
+			"name": "Q120969719",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1229",
+			"to": "1230"
+		},
+		{
+			"wd": "Q287826",
+			"name": "Al-Ashraf Musa",
+			"wiki": "Al-Ashraf_Musa_ibn_Adil",
+			"importance": 17,
+			"born": "1182",
+			"died": "1237",
+			"office": "Q166382",
+			"from": "1230",
+			"to": "1237"
+		},
+		{
+			"wd": "Q120969719",
+			"name": "Q120969719",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1230",
+			"to": "1233"
+		},
+		{
+			"wd": "Q120969861",
+			"name": "Q120969861",
+			"importance": 1,
+			"died": "1238",
+			"office": "Q166382",
+			"from": "1230",
+			"to": "1233"
+		},
+		{
+			"wd": "Q510879",
+			"name": "Muhammad I of Granada",
+			"wiki": "Muhammad_I_of_Granada",
+			"importance": 30,
+			"born": "1194",
+			"died": "1273-01-29",
+			"office": "Q166382",
+			"from": "1232",
+			"to": "1238"
+		},
+		{
+			"wd": "Q120969861",
+			"name": "Q120969861",
+			"importance": 1,
+			"died": "1238",
+			"office": "Q166382",
+			"from": "1233",
+			"to": "1238"
+		},
+		{
+			"wd": "Q287848",
+			"name": "As-Salih Ismail",
+			"wiki": "Al-Salih_Ismail,_Emir_of_Damascus",
+			"importance": 14,
+			"born": "1200",
+			"died": "1250",
+			"office": "Q166382",
+			"from": "1237",
+			"to": "1246"
+		},
+		{
+			"wd": "Q4702814",
+			"name": "Shīrkūh",
+			"wiki": "Al-Mansur_Ibrahim",
+			"importance": 11,
+			"born": "1190~d",
+			"died": "1246-07-05",
+			"office": "Q166382",
+			"from": "1240",
+			"to": "1246"
+		},
+		{
+			"wd": "Q335461",
+			"name": "Abu Yahya ibn Abd al-Haqq",
+			"wiki": "Abu_Yahya_ibn_Abd_al-Haqq",
+			"importance": 18,
+			"born": "1207",
+			"died": "1258-07",
+			"office": "Q166382",
+			"from": "1244",
+			"to": "1258"
+		},
+		{
+			"wd": "Q557870",
+			"name": "Al-Ashraf Musa",
+			"wiki": "Al-Ashraf_Musa,_Emir_of_Homs",
+			"importance": 10,
+			"born": "1229",
+			"died": "1263",
+			"office": "Q166382",
+			"from": "1246",
+			"to": "1248-08"
+		},
+		{
+			"wd": "Q12191626",
+			"name": "Al-Kamil Muhammad",
+			"wiki": "Al-Kamil_Muhammad",
+			"importance": 11,
+			"born": "1190~d",
+			"died": "1260",
+			"office": "Q166382",
+			"from": "1247",
+			"to": "1260-04-14"
+		},
+		{
+			"wd": "Q123486107",
+			"name": "Q123486107",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1247",
+			"to": "1249"
+		},
+		{
+			"wd": "Q557870",
+			"name": "Al-Ashraf Musa",
+			"wiki": "Al-Ashraf_Musa,_Emir_of_Homs",
+			"importance": 10,
+			"born": "1229",
+			"died": "1263",
+			"office": "Q166382",
+			"from": "1248",
+			"to": "1260"
+		},
+		{
+			"wd": "Q327189",
+			"name": "Al-Muazzam Turanshah",
+			"wiki": "Al-Muazzam_Turanshah",
+			"importance": 28,
+			"born": "1230~d",
+			"died": "1250-05-09",
+			"office": "Q166382",
+			"from": "1249",
+			"to": "1250"
+		},
+		{
+			"wd": "Q9366516",
+			"name": "Umar al-Mustafiq",
+			"importance": 3,
+			"born": "1230~d",
+			"died": "1259-12-25",
+			"office": "Q166382",
+			"from": "1258",
+			"to": "1259"
+		},
+		{
+			"wd": "Q557870",
+			"name": "Al-Ashraf Musa",
+			"wiki": "Al-Ashraf_Musa,_Emir_of_Homs",
+			"importance": 10,
+			"born": "1229",
+			"died": "1263",
+			"office": "Q166382",
+			"from": "1260",
+			"to": "1263"
+		},
+		{
+			"wd": "Q8462",
+			"name": "Timur",
+			"wiki": "Timur",
+			"importance": 163,
+			"born": "1336-04-16",
+			"died": "1405-02-27",
+			"office": "Q166382",
+			"from": "1370-04-17",
+			"to": "1405-02-23"
+		},
+		{
+			"wd": "Q1951892",
+			"name": "Muhammad al-Shaykh",
+			"wiki": "Mohammed_al-Shaykh",
+			"importance": 21,
+			"born": "1490",
+			"died": "1557-11-12",
+			"office": "Q166382",
+			"from": "1544",
+			"to": "1549"
+		},
+		{
+			"wd": "Q6416769",
+			"name": "Q6416769",
+			"importance": 2,
+			"office": "Q166382",
+			"from": "1669",
+			"to": "1682"
+		},
+		{
+			"wd": "Q12240235",
+			"name": "Q12240235",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1682",
+			"to": "1691"
+		},
+		{
+			"wd": "Q118593806",
+			"name": "Q118593806",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1691",
+			"to": "1691"
+		},
+		{
+			"wd": "Q12216001",
+			"name": "Q12216001",
+			"importance": 1,
+			"died": "1723",
+			"office": "Q166382",
+			"from": "1691",
+			"to": "1723"
+		},
+		{
+			"wd": "Q12228037",
+			"name": "Q12228037",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1723",
+			"to": "1736"
+		},
+		{
+			"wd": "Q12216701",
+			"name": "Q12216701",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1736",
+			"to": "1752"
+		},
+		{
+			"wd": "Q117474445",
+			"name": "Q117474445",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1752",
+			"to": "1774"
+		},
+		{
+			"wd": "Q4308875",
+			"name": "Muhàmmad Rahim",
+			"importance": 7,
+			"born": "1713",
+			"died": "1758",
+			"office": "Q166382",
+			"from": "1753",
+			"to": "1756"
+		},
+		{
+			"wd": "Q8076266",
+			"name": "`Abd al-Shakur ibn Yusuf",
+			"wiki": "ʽAbd_al-Shakur_ibn_Yusuf",
+			"importance": 2,
+			"office": "Q166382",
+			"from": "1755",
+			"to": "1782"
+		},
+		{
+			"wd": "Q4695345",
+			"name": "Ahmad I ibn Abi Bakr",
+			"wiki": "Ahmad_I_ibn_Abi_Bakr",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1755",
+			"to": "1782"
+		},
+		{
+			"wd": "Q118593753",
+			"name": "Q118593753",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1774",
+			"to": "1785"
+		},
+		{
+			"wd": "Q118593770",
+			"name": "Q118593770",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1774",
+			"to": "1774"
+		},
+		{
+			"wd": "Q118593774",
+			"name": "Q118593774",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1774",
+			"to": "1774"
+		},
+		{
+			"wd": "Q118593818",
+			"name": "Q118593818",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1785",
+			"to": "1789"
+		},
+		{
+			"wd": "Q118593823",
+			"name": "Q118593823",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1785",
+			"to": "1789"
+		},
+		{
+			"wd": "Q4521263",
+			"name": "Xah Murad",
+			"wiki": "Shah_Murad",
+			"importance": 12,
+			"born": "1749",
+			"died": "1800",
+			"office": "Q166382",
+			"from": "1785",
+			"to": "1799"
+		},
+		{
+			"wd": "Q118593836",
+			"name": "Q118593836",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1789",
+			"to": "1792"
+		},
+		{
+			"wd": "Q118593841",
+			"name": "Q118593841",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1792",
+			"to": "1796"
+		},
+		{
+			"wd": "Q4695342",
+			"name": "Ahmad II ibn Muhammad",
+			"wiki": "Ahmad_II_ibn_Muhammad",
+			"importance": 1,
+			"born": "1794",
+			"died": "1821",
+			"office": "Q166382",
+			"from": "1794",
+			"to": "1821"
+		},
+		{
+			"wd": "Q4494727",
+			"name": "Haydar Tura",
+			"wiki": "Haydar_bin_Shahmurad",
+			"importance": 9,
+			"born": "1775-12-01",
+			"died": "1826",
+			"office": "Q166382",
+			"from": "1799",
+			"to": "1826"
+		},
+		{
+			"wd": "Q68169598",
+			"name": "Q68169598",
+			"importance": 1,
+			"office": "Q166382",
+			"from": "1819",
+			"to": "1830"
+		},
+		{
+			"wd": "Q8076265",
+			"name": "`Abd ar-Rahman ibn Muhammad",
+			"wiki": "ʽAbd_ar-Rahman_ibn_Muhammad",
+			"importance": 1,
+			"died": "1825-06-16",
+			"office": "Q166382",
+			"from": "1821",
+			"to": "1825"
+		},
+		{
+			"wd": "Q8076263",
+			"name": "`Abd al-Karim ibn Muhammad",
+			"wiki": "ʽAbd_al-Karim_ibn_Muhammad",
+			"importance": 1,
+			"died": "1834",
+			"office": "Q166382",
+			"from": "1825",
+			"to": "1834"
+		},
+		{
+			"wd": "Q4295457",
+			"name": "Mir Muhammad Husayn",
+			"wiki": "Mir_Hussein_bin_Haydar",
+			"importance": 6,
+			"born": "1797",
+			"died": "1826",
+			"office": "Q166382",
+			"from": "1826",
+			"to": "1826"
+		},
+		{
+			"wd": "Q4295455",
+			"name": "Mir Umar",
+			"wiki": "Umar_bin_Haydar",
+			"importance": 5,
+			"born": "1810",
+			"died": "1829",
+			"office": "Q166382",
+			"from": "1826",
+			"to": "1827"
+		},
+		{
+			"wd": "Q3870512",
+			"name": "Nasrullah Khan",
+			"wiki": "Nasrullah_Khan_(emir_of_Bukhara)",
+			"importance": 14,
+			"born": "1806",
+			"died": "1860",
+			"office": "Q166382",
+			"from": "1827",
+			"to": "1860"
+		},
+		{
+			"wd": "Q179825",
+			"name": "Abdelkader El Djezairi",
+			"wiki": "Emir_Abdelkader",
+			"importance": 79,
+			"born": "1808-09-06",
+			"died": "1883-05-26",
+			"office": "Q166382",
+			"from": "1832",
+			"to": "1847"
+		},
+		{
+			"wd": "Q4670096",
+			"name": "Abu Bakr II ibn `Abd al-Munan",
+			"wiki": "Abu_Bakr_II_ibn_ʽAbd_al-Munan",
+			"importance": 1,
+			"died": "1852",
+			"office": "Q166382",
+			"from": "1834",
+			"to": "1852"
+		},
+		{
+			"wd": "Q2820938",
+			"name": "Abdullah bin Rashid",
+			"wiki": "Abdullah_bin_Ali_Al_Rashid",
+			"importance": 8,
+			"born": "1790",
+			"died": "1847",
+			"office": "Q166382",
+			"from": "1836",
+			"to": "1847"
+		},
+		{
+			"wd": "Q3514425",
+			"name": "Talal ben Abdallah Al Rachid",
+			"wiki": "Talal_bin_Abdullah_Al_Rashid",
+			"importance": 6,
+			"born": "1823",
+			"died": "1868-03-11",
+			"office": "Q166382",
+			"from": "1848",
+			"to": "1867"
+		},
+		{
+			"wd": "Q4695339",
+			"name": "Ahmad III ibn Abu Bakr",
+			"wiki": "Ahmad_III_ibn_Abu_Bakr",
+			"importance": 1,
+			"died": "1866",
+			"office": "Q166382",
+			"from": "1852",
+			"to": "1866"
+		},
+		{
+			"wd": "Q6932851",
+			"name": "Muhammad ibn 'Ali 'Abd ash-Shakur",
+			"wiki": "Muhammad_ibn_'Ali_'Abd_ash-Shakur",
+			"importance": 1,
+			"born": "1856",
+			"died": "1875",
+			"office": "Q166382",
+			"from": "1856-08-30",
+			"to": "1875-10"
+		},
+		{
+			"wd": "Q4305947",
+			"name": "Muzaffar bin Nasrullah",
+			"wiki": "Muzaffar_bin_Nasrullah",
+			"importance": 14,
+			"born": "1834",
+			"died": "1885-10-31",
+			"office": "Q166382",
+			"from": "1860",
+			"to": "1885"
+		},
+		{
+			"wd": "Q3326428",
+			"name": "Moutaïb ben Abdallah Al Rachid",
+			"wiki": "Mutaib_bin_Abdullah_Al_Rashid",
+			"importance": 5,
+			"died": "1869",
+			"office": "Q166382",
+			"from": "1867",
+			"to": "1869"
+		},
+		{
+			"wd": "Q12214197",
+			"name": "Zamil Al-Sulim",
+			"importance": 1,
+			"born": "1827",
+			"died": "1891-01-24",
+			"office": "Q166382",
+			"from": "1868",
+			"to": "1891"
+		},
+		{
+			"wd": "Q2882148",
+			"name": "Bandar ben Talal al-Rachid",
+			"wiki": "Bandar_bin_Talal_Al_Rashid",
+			"importance": 5,
+			"born": "1850",
+			"died": "1872",
+			"office": "Q166382",
+			"from": "1869",
+			"to": "1872"
+		},
+		{
+			"wd": "Q3319080",
+			"name": "Muhammed bin ʿAbdullah Al Rashid",
+			"wiki": "Muhammad_bin_Abdullah_Al_Rashid",
+			"importance": 6,
+			"born": "1836",
+			"died": "1897-11-28",
+			"office": "Q166382",
+			"from": "1872",
+			"to": "1897-12"
+		},
+		{
+			"wd": "Q95502954",
+			"name": "Hassan Almuhana ABA ALKHAIL",
+			"importance": 1,
+			"born": "1832",
+			"office": "Q166382",
+			"from": "1874",
+			"to": "1890"
+		},
+		{
+			"wd": "Q2820897",
+			"name": "'Abd Allah II ibn 'Ali 'Abd ash-Shakur",
+			"wiki": "'Abd_Allah_II_ibn_'Ali_'Abd_ash-Shakur",
+			"importance": 3,
+			"died": "1930",
+			"office": "Q166382",
+			"from": "1884",
+			"to": "1887-01-26"
+		},
+		{
+			"wd": "Q4413077",
+			"name": "'Abd al-Ahad Khan",
+			"wiki": "ʽAbd_al-Ahad_Khan",
+			"importance": 18,
+			"born": "1859-03-27",
+			"died": "1910-12-10",
+			"office": "Q166382",
+			"from": "1885",
+			"to": "1911"
+		},
+		{
+			"wd": "Q2080351",
+			"name": "Abdul-Aziz bin Mitab",
+			"wiki": "Abdulaziz_bin_Mutaib_Al_Rashid",
+			"importance": 14,
+			"born": "1869",
+			"died": "1906-04-13",
+			"office": "Q166382",
+			"from": "1897-12",
+			"to": "1906-04-13"
+		},
+		{
+			"wd": "Q112036758",
+			"name": "Idrisu Gana",
+			"died": "1900",
+			"office": "Q166382",
+			"from": "1898",
+			"to": "1900"
+		},
+		{
+			"wd": "Q510983",
+			"name": "Moutaïb ben Abdelaziz Al Rachid",
+			"importance": 4,
+			"born": "1888",
+			"died": "1906-12-27",
+			"office": "Q166382",
+			"from": "1906-04-13",
+			"to": "1906-12"
+		},
+		{
+			"wd": "Q3503536",
+			"name": "Sultan ben Hammoud Al Rachid",
+			"wiki": "Sultan_bin_Hamoud_Al_Rashid",
+			"importance": 5,
+			"born": "1870",
+			"died": "1908",
+			"office": "Q166382",
+			"from": "1907-01",
+			"to": "1908-01"
+		},
+		{
+			"wd": "Q3473088",
+			"name": "Saud ibn Hamoud Al-Rashid",
+			"wiki": "Saud_bin_Hamoud_Al_Rashid",
+			"importance": 5,
+			"born": "1875",
+			"died": "1908-09",
+			"office": "Q166382",
+			"from": "1908-01",
+			"to": "1908-09-14"
+		},
+		{
+			"wd": "Q3473086",
+			"name": "Saud bin Abdulaziz",
+			"wiki": "Saud_bin_Abdulaziz_Al_Rashid",
+			"importance": 11,
+			"born": "1898",
+			"died": "1920-05",
+			"office": "Q166382",
+			"from": "1908-09-14",
+			"to": "1920-05"
+		},
+		{
+			"wd": "Q558626",
+			"name": "Mohammed Alim Khan",
+			"wiki": "Sayyid_Mir_Muhammad_Alim_Khan",
+			"importance": 35,
+			"born": "1880-01-03",
+			"died": "1944-04-28",
+			"office": "Q166382",
+			"from": "1910",
+			"to": "1920"
+		},
+		{
+			"wd": "Q2820937",
+			"name": "Abdallah ben Moutaïb Al Rachid",
+			"wiki": "Abdullah_bin_Mutaib_Al_Rashid",
+			"importance": 5,
+			"born": "1906",
+			"died": "1946",
+			"office": "Q166382",
+			"from": "1920-05",
+			"to": "1921"
+		},
+		{
+			"wd": "Q12240160",
+			"name": "Muhammed bin Talal Al Rachid",
+			"wiki": "Muhammad_bin_Talal_Al_Rashid",
+			"importance": 5,
+			"born": "1904",
+			"died": "1954",
+			"office": "Q166382",
+			"from": "1921",
+			"to": "1921-11-02"
+		},
+		{
+			"wd": "Q25548163",
+			"name": "Qazi Ahsan Ahmed Shuja Abadi",
+			"importance": 2,
+			"born": "1920-05-03",
+			"died": "1966-11-23",
+			"office": "Q166382",
+			"from": "1961"
+		},
+		{
+			"wd": "Q392995",
+			"name": "Muhammad Yousuf Banuri",
+			"wiki": "Yusuf_Banuri",
+			"importance": 6,
+			"born": "1908-05-07",
+			"died": "1977-10-17",
+			"office": "Q166382",
+			"from": "1974",
+			"to": "1977-10-17"
+		},
+		{
+			"wd": "Q13211794",
+			"name": "Muhammad Saleem Qadri",
+			"importance": 2,
+			"born": "1960",
+			"died": "2001-05-18",
+			"office": "Q166382",
+			"from": "1990",
+			"to": "2001"
+		},
+		{
+			"wd": "Q6932338",
+			"name": "Muhammad Abdul Wahhab",
+			"wiki": "Haji_Abdul_Wahab",
+			"importance": 8,
+			"born": "1923-01-01",
+			"died": "2018-11-18",
+			"office": "Q166382",
+			"from": "1992",
+			"to": "2018-11-18"
+		},
+		{
+			"wd": "Q107722897",
+			"name": "Awwal Ibrahim",
+			"born": "1941-09-08",
+			"office": "Q166382",
+			"from": "1993",
+			"to": "1994"
+		},
+		{
+			"wd": "Q50300503",
+			"name": "Muhammad Abbas Qadri",
+			"importance": 2,
+			"died": "2006-04-11",
+			"office": "Q166382",
+			"from": "2001-05-21",
+			"to": "2006-04-11"
+		},
+		{
+			"wd": "Q93122022",
+			"name": "Muhammad Ahmad Asha",
+			"born": "1948",
+			"died": "2020-05-03",
+			"office": "Q166382",
+			"from": "2004",
+			"to": "2020-05-03"
+		},
+		{
+			"wd": "Q98649505",
+			"name": "Rilwanu Adamu Jumba",
+			"importance": 1,
+			"born": "1970",
+			"office": "Q166382",
+			"from": "2010"
+		},
+		{
+			"wd": "Q15962042",
+			"name": "Ali Abu Muhammad",
+			"wiki": "Aliaskhab_Kebekov",
+			"importance": 16,
+			"born": "1972-01-01",
+			"died": "2015-03-25",
+			"office": "Q166382",
+			"from": "2014-03-18",
+			"to": "2015-04-19"
+		},
+		{
+			"wd": "Q97788576",
+			"name": "Muhibbullah Babunagari",
+			"wiki": "Muhibbullah_Babunagari",
+			"importance": 9,
+			"born": "1935",
+			"office": "Q166382",
+			"from": "2021-08-19"
+		},
+		{
+			"wd": "Q7529921",
+			"name": "Sirajul Haq",
+			"wiki": "Siraj-ul-Haq",
+			"importance": 9,
+			"born": "1962-09-05",
+			"office": "Q166382",
+			"from": "2024-03-30",
+			"to": "2024-04-04"
+		},
+		{
+			"wd": "Q3827574",
+			"name": "'Imran ibn Shahin",
+			"wiki": "'Imran_ibn_Shahin",
+			"importance": 5,
+			"died": "979",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q8076280",
+			"name": "`Ali ibn Da`ud",
+			"wiki": "ʽAli_ibn_Daʽud",
+			"importance": 1,
+			"died": "1671",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q106986625",
+			"name": "Abbas Tafida",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q335545",
+			"name": "Abdallah II of Ifriqiya",
+			"wiki": "Abdallah_II_of_Ifriqiya",
+			"importance": 16,
+			"born": "866",
+			"died": "903-07-23",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q18763764",
+			"name": "Abdul Rauf Aliza",
+			"wiki": "Abdul_Rauf_Aliza",
+			"importance": 7,
+			"born": "1981",
+			"died": "2015-02-09",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q16118959",
+			"name": "Abdullah bin Ishaq al-Birzali",
+			"importance": 2,
+			"died": "1042",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q2892853",
+			"name": "Abou Nacer",
+			"importance": 3,
+			"died": "1065",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q18639086",
+			"name": "Abu al-Baraa el-Azdi",
+			"wiki": "Abu_al-Baraa_el-Azdi",
+			"importance": 5,
+			"born": "2000~c",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11903965",
+			"name": "Abu Harb",
+			"importance": 3,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q5871555",
+			"name": "Abu Ishaq Inju",
+			"wiki": "Abu_Ishaq_Inju",
+			"importance": 10,
+			"died": "1358",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11904015",
+			"name": "Abu l-Faradj ibn Imran",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11904035",
+			"name": "Abu l-Maali ibn Husayn",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11904040",
+			"name": "Abu l-Muntasir Muhammad ibn Muhammad",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q21685651",
+			"name": "Abu Nabil al-Anbari",
+			"wiki": "Abu_Nabil_al-Anbari",
+			"importance": 6,
+			"died": "2015-11-13",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q21436483",
+			"name": "Abu Osama al-Masri",
+			"wiki": "Abu_Osama_al-Masri",
+			"importance": 7,
+			"born": "1973",
+			"died": "2018-06",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q64834166",
+			"name": "Abu Osama al-Muhajer",
+			"wiki": "Abu_Osama_al-Muhajer",
+			"importance": 3,
+			"born": "2000~c",
+			"died": "2023-07-09",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q31076561",
+			"name": "Abu Usamah al-Maghrebi",
+			"wiki": "Abu_Usamah_al-Maghrebi",
+			"importance": 4,
+			"born": "1986",
+			"died": "2014-03-16",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q17321124",
+			"name": "Abû Yahyâ Zakarîyâ' al-Lihyânî",
+			"wiki": "Abd_al-Wahid_Zakariya_ibn_al-Lihyani",
+			"importance": 8,
+			"born": "1253",
+			"died": "1326",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q67015410",
+			"name": "Abubakar Buba Atare",
+			"wiki": "Abubakar_Buba_Atare",
+			"importance": 5,
+			"born": "1987-08-16",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q13195364",
+			"name": "Ahmad ibn Hasan",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q12183616",
+			"name": "Ahmad M.Soultan El- Harfouche",
+			"importance": 2,
+			"born": "1874",
+			"died": "1956",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q16161968",
+			"name": "Aid ibn Mandil",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q983036",
+			"name": "Akbar Khan",
+			"wiki": "Wazir_Akbar_Khan",
+			"importance": 31,
+			"born": "1816-10-15",
+			"died": "1845",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11904664",
+			"name": "al-Muntasir Samgu ibn Muhammad",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q93122770",
+			"name": "Alhaji Tafida Abubakar Ila II",
+			"born": "1944",
+			"died": "2020-05-02",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q24260586",
+			"name": "Ali Chandora Ould Haddi",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11905088",
+			"name": "Almira Almemoniz",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11905124",
+			"name": "Alpi I",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q3515578",
+			"name": "Amir Taraghai",
+			"wiki": "Amir_Taraghai",
+			"importance": 8,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q137944442",
+			"name": "Boubacari Dicko",
+			"wiki": "Boubacari_Dicko",
+			"importance": 1,
+			"born": "1955-07",
+			"died": "2025-11-19",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11917797",
+			"name": "Dubays ibn Ali",
+			"importance": 3,
+			"born": "1004",
+			"died": "1082",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q2822162",
+			"name": "Faramurz",
+			"wiki": "Faramurz",
+			"importance": 9,
+			"died": "1070",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q16124773",
+			"name": "Gehgah Harfush",
+			"importance": 1,
+			"died": "1817-03-17",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q5653419",
+			"name": "Haqq ad-Din I",
+			"wiki": "Haqq_ad-Din_I",
+			"importance": 4,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11926201",
+			"name": "Husayn ibn Imran",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q20100744",
+			"name": "Ilghazi II",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q3155477",
+			"name": "Isnilon Hapilon",
+			"wiki": "Isnilon_Hapilon",
+			"importance": 15,
+			"born": "1966-03-18",
+			"died": "2017-10-16",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q110442390",
+			"name": "Jaku Barles",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q16030817",
+			"name": "Karam Allāh Muḥammad Kurkusāwī",
+			"wiki": "Karam_Allāh_Muḥammad_Kurkusāwī",
+			"importance": 1,
+			"died": "1903",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11929749",
+			"name": "Khalaf ibn Mula'ib",
+			"wiki": "Khalaf_ibn_Mula'ib",
+			"importance": 8,
+			"born": "1050~c",
+			"died": "1106-02",
+			"office": "Q166382",
+			"to": "1106-02-10"
+		},
+		{
+			"wd": "Q3046180",
+			"name": "Khalfun",
+			"wiki": "Kalfun",
+			"importance": 7,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q124657077",
+			"name": "Khalid Mehmood Abbasi",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11937056",
+			"name": "Khwaja Misr",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q136713523",
+			"name": "Kirghiz (general)",
+			"importance": 1,
+			"died": "1100~c",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q97119845",
+			"name": "Lal Hussain Akhtar",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q97915358",
+			"name": "Maulana Muhammad Hayat",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q20101160",
+			"name": "Menteşeoğlu Gazi Ahmed Bey",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11936485",
+			"name": "Menteşeoğlu İbrahim Bey",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11936487",
+			"name": "Mesut of Menteshe",
+			"wiki": "Mesut_of_Menteshe",
+			"importance": 3,
+			"born": "1201~c",
+			"died": "1319",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q25421339",
+			"name": "Mohammed Al-Habib",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q3293079",
+			"name": "Mohammed Ben Kalish Ezab",
+			"wiki": "Ben_Kalish_Ezab",
+			"importance": 8,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q20101254",
+			"name": "Mufarrag ibn Sallam",
+			"importance": 4,
+			"died": "857",
+			"office": "Q166382",
+			"to": "857"
+		},
+		{
+			"wd": "Q11937779",
+			"name": "Muhadhdhib al-Din Masud",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q92275328",
+			"name": "Muhammad Ali Jalandhari",
+			"wiki": "Muhammad_Ali_Jalandhari",
+			"importance": 6,
+			"born": "1895",
+			"died": "1971-04-21",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11937858",
+			"name": "Muizz al-Din Sandjar Shah",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11937875",
+			"name": "Mulhim",
+			"wiki": "Mulhim_Ma'n",
+			"importance": 4,
+			"born": "1550~c",
+			"died": "1658-09-26",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q78026727",
+			"name": "Musa ibn Zurara",
+			"wiki": "Musa_ibn_Zurara",
+			"importance": 5,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q97192514",
+			"name": "Mutahharten",
+			"wiki": "Mutahharten",
+			"importance": 8,
+			"born": "1400~c",
+			"died": "1403",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11938137",
+			"name": "Muzaffar ibn Ali",
+			"importance": 1,
+			"died": "986",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q286956",
+			"name": "Nasir ibn Alnas",
+			"wiki": "Nasir_ibn_Alnas",
+			"importance": 11,
+			"born": "1100~c",
+			"died": "1088-08-04",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q19659356",
+			"name": "Necmeddin Alpi",
+			"wiki": "Najm_al-Din_Alpi",
+			"importance": 6,
+			"born": "1190~d",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11955923",
+			"name": "Orhan of Menteshe",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11950529",
+			"name": "Q11950529",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q120900485",
+			"name": "Q120900485",
+			"importance": 1,
+			"died": "1160",
+			"office": "Q166382",
+			"to": "1160"
+		},
+		{
+			"wd": "Q120968867",
+			"name": "Q120968867",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q137607598",
+			"name": "Q137607598",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q16119682",
+			"name": "Q16119682",
+			"importance": 1,
+			"died": "1608",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q20101161",
+			"name": "Q20101161",
+			"importance": 3,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q24260793",
+			"name": "Q24260793",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q1737471",
+			"name": "Qazaghan",
+			"wiki": "Qazaghan",
+			"importance": 13,
+			"born": "1300~m",
+			"died": "1358",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q7396321",
+			"name": "Sabr ad-Din I",
+			"wiki": "Sabr_ad-Din_I",
+			"importance": 4,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11946584",
+			"name": "Sadaqa ibn Dubays",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q28936297",
+			"name": "Ṣadaqah ibn Manṣūr",
+			"importance": 4,
+			"born": "1050",
+			"died": "1108",
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11947882",
+			"name": "Sawdan",
+			"importance": 3,
+			"office": "Q166382",
+			"to": "871"
+		},
+		{
+			"wd": "Q12217833",
+			"name": "Sayf al-Din Bashtak al-Nasiri",
+			"importance": 2,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11955433",
+			"name": "Shu'ayb ibn Ahmad",
+			"wiki": "Shu'ayb_ibn_Ahmad",
+			"importance": 8,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q11950795",
+			"name": "Taj-ad-Dawla",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q20101804",
+			"name": "Xams-ad-Dawla Sulayman",
+			"importance": 1,
+			"office": "Q166382"
+		},
+		{
+			"wd": "Q4177941",
+			"name": "Yalangtush Bakhodir",
+			"wiki": "Yalangtoʻsh_Bakhodir",
+			"importance": 6,
+			"born": "1576-09-25",
+			"died": "1656",
+			"office": "Q166382"
+		}
+	]
+}

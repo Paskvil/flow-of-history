@@ -1,0 +1,19 @@
+{
+	"wd": "Q914898",
+	"name": "Kingdom of Khotan",
+	"wiki": "Kingdom_of_Khotan",
+	"importance": 34,
+	"from": "56",
+	"to": "1006",
+	"point": [
+		80.0167,
+		37.1
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11074448"
+		}
+	]
+}

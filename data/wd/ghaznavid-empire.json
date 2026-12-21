@@ -1,0 +1,222 @@
+{
+	"wd": "Q249578",
+	"name": "Ghaznavid Empire",
+	"wiki": "Ghaznavid_Empire",
+	"importance": 45,
+	"from": "962",
+	"to": "1187",
+	"point": [
+		68.423333333,
+		33.549166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q39082339"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28477649",
+			"name": "Sultan of the Ghaznavid Empire",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q32617",
+			"name": "Ismail of Ghazni",
+			"wiki": "Ismail_of_Ghazni",
+			"importance": 19,
+			"born": "970~d",
+			"office": "Q28477649",
+			"from": "997",
+			"to": "998"
+		},
+		{
+			"wd": "Q189271",
+			"name": "Mahmud of Ghazni",
+			"wiki": "Mahmud_of_Ghazni",
+			"importance": 66,
+			"born": "971-11-07",
+			"died": "1030-04-30",
+			"office": "Q28477649",
+			"from": "998-04",
+			"to": "1030-05-06"
+		},
+		{
+			"wd": "Q936594",
+			"name": "Mas'ud I",
+			"wiki": "Masʽud_I",
+			"importance": 24,
+			"born": "998",
+			"died": "1041-01-17",
+			"office": "Q28477649",
+			"from": "1030",
+			"to": "1041"
+		},
+		{
+			"wd": "Q32627",
+			"name": "Mohammad Ghaznavi",
+			"wiki": "Muhammad_of_Ghazni",
+			"importance": 21,
+			"born": "998",
+			"died": "1041",
+			"office": "Q28477649",
+			"from": "1030",
+			"to": "1041"
+		},
+		{
+			"wd": "Q32625",
+			"name": "Maw'dud Ghaznavi",
+			"wiki": "Mawdud_of_Ghazni",
+			"importance": 17,
+			"born": "1012",
+			"died": "1049-12",
+			"office": "Q28477649",
+			"from": "1041",
+			"to": "1048"
+		},
+		{
+			"wd": "Q32603",
+			"name": "Ali bin Masud",
+			"wiki": "Ali_of_Ghazna",
+			"importance": 13,
+			"born": "1020~d",
+			"died": "1050",
+			"office": "Q28477649",
+			"from": "1048",
+			"to": "1049"
+		},
+		{
+			"wd": "Q32596",
+			"name": "Masud II",
+			"importance": 8,
+			"born": "1041",
+			"died": "1049",
+			"office": "Q28477649",
+			"from": "1048",
+			"to": "1048"
+		},
+		{
+			"wd": "Q479569",
+			"name": "Abd al-Rashid ben Mahmud",
+			"importance": 12,
+			"born": "1024",
+			"died": "1052",
+			"office": "Q28477649",
+			"from": "1049",
+			"to": "1052"
+		},
+		{
+			"wd": "Q6058699",
+			"name": "Toghrul of Ghazna",
+			"wiki": "Toghrul_of_Ghazna",
+			"importance": 10,
+			"died": "1053",
+			"office": "Q28477649",
+			"from": "1052",
+			"to": "1053"
+		},
+		{
+			"wd": "Q141049",
+			"name": "Farrukh-Zad of Ghazna",
+			"wiki": "Farrukh-Zad_of_Ghazna",
+			"importance": 13,
+			"born": "1025",
+			"died": "1059-04-04",
+			"office": "Q28477649",
+			"from": "1053",
+			"to": "1059"
+		},
+		{
+			"wd": "Q141055",
+			"name": "Ibrahim of Ghazna",
+			"wiki": "Ibrahim_of_Ghazna",
+			"importance": 14,
+			"born": "1032",
+			"died": "1099-08-25",
+			"office": "Q28477649",
+			"from": "1059",
+			"to": "1099"
+		},
+		{
+			"wd": "Q140966",
+			"name": "Mas'ud III of Ghazna",
+			"wiki": "Mas'ud_III_of_Ghazni",
+			"importance": 14,
+			"born": "1061",
+			"died": "1115-02-27",
+			"office": "Q28477649",
+			"from": "1099",
+			"to": "1115"
+		},
+		{
+			"wd": "Q141105",
+			"name": "Arslan-Shah of Ghazna",
+			"wiki": "Arslan-Shah_of_Ghazna",
+			"importance": 14,
+			"born": "1092",
+			"died": "1118",
+			"office": "Q28477649",
+			"from": "1114",
+			"to": "1117"
+		},
+		{
+			"wd": "Q140984",
+			"name": "Shir-Zad of Ghazna",
+			"wiki": "Shir-Zad_of_Ghazna",
+			"importance": 11,
+			"born": "1090~d",
+			"died": "1116",
+			"office": "Q28477649",
+			"from": "1115",
+			"to": "1116"
+		},
+		{
+			"wd": "Q141094",
+			"name": "Bahram-Shah of Ghazna",
+			"wiki": "Bahram-Shah_of_Ghazna",
+			"importance": 15,
+			"born": "1084",
+			"died": "1157",
+			"office": "Q28477649",
+			"from": "1117-03-04",
+			"to": "1152"
+		},
+		{
+			"wd": "Q12210505",
+			"name": "Khosro of Ghazni",
+			"wiki": "Khusrau_Shah_of_Ghazna",
+			"importance": 13,
+			"born": "1121",
+			"died": "1160",
+			"office": "Q28477649",
+			"from": "1152",
+			"to": "1160"
+		},
+		{
+			"wd": "Q12210505",
+			"name": "Khosro of Ghazni",
+			"wiki": "Khusrau_Shah_of_Ghazna",
+			"importance": 13,
+			"born": "1121",
+			"died": "1160",
+			"office": "Q28477649",
+			"from": "1157",
+			"to": "1160"
+		},
+		{
+			"wd": "Q140973",
+			"name": "Khusrau Malik",
+			"wiki": "Khusrau_Malik",
+			"importance": 15,
+			"born": "1140~d",
+			"died": "1191",
+			"office": "Q28477649",
+			"from": "1160",
+			"to": "1186"
+		}
+	]
+}

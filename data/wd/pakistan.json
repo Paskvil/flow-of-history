@@ -1,0 +1,232 @@
+{
+	"wd": "Q843",
+	"name": "Pakistan",
+	"wiki": "Pakistan",
+	"importance": 358,
+	"state": true,
+	"from": "1947-08-14",
+	"point": [
+		71,
+		30
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2385925"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q379850",
+			"name": "Central Treaty Organization",
+			"wiki": "Central_Treaty_Organization"
+		},
+		{
+			"wd": "Q277252",
+			"name": "Southeast Asia Treaty Organization",
+			"wiki": "Southeast_Asia_Treaty_Organization"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q473984",
+			"name": "President of Pakistan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q155111",
+			"name": "Iskandar Ali Mirza",
+			"wiki": "Iskander_Mirza",
+			"importance": 56,
+			"born": "1899-11-13",
+			"died": "1969-11-13",
+			"office": "Q473984",
+			"from": "1956-03-23",
+			"to": "1958-10-27"
+		},
+		{
+			"wd": "Q190071",
+			"name": "Ayub Khan",
+			"wiki": "Ayub_Khan",
+			"importance": 69,
+			"born": "1907-05-14",
+			"died": "1974-04-19",
+			"office": "Q473984",
+			"from": "1958-10-27",
+			"to": "1969-03-25"
+		},
+		{
+			"wd": "Q333981",
+			"name": "Yahya Khan",
+			"wiki": "Yahya_Khan",
+			"importance": 65,
+			"born": "1917-02-04",
+			"died": "1980-08-10",
+			"office": "Q473984",
+			"from": "1969-03-25",
+			"to": "1971-12-20"
+		},
+		{
+			"wd": "Q131355",
+			"name": "Zulfikar Ali Bhutto",
+			"wiki": "Zulfikar_Ali_Bhutto",
+			"importance": 93,
+			"born": "1928-01-05",
+			"died": "1979-04-04",
+			"office": "Q473984",
+			"from": "1971-12-20",
+			"to": "1973-08-13"
+		},
+		{
+			"wd": "Q888063",
+			"name": "Fazal Ilahi Chaudhry",
+			"wiki": "Fazal_Elahi_Chaudhry",
+			"importance": 33,
+			"born": "1904-01-01",
+			"died": "1982-06-02",
+			"office": "Q473984",
+			"from": "1973-08-14",
+			"to": "1978-09-16"
+		},
+		{
+			"wd": "Q200499",
+			"name": "Muhammad Zia-ul-Haq",
+			"wiki": "Zia-ul-Haq",
+			"importance": 74,
+			"born": "1924-08-12",
+			"died": "1988-08-17",
+			"office": "Q473984",
+			"from": "1978-09-16",
+			"to": "1988-08-17"
+		},
+		{
+			"wd": "Q314776",
+			"name": "Ghulam Ishaq Khan",
+			"wiki": "Ghulam_Ishaq_Khan",
+			"importance": 46,
+			"born": "1915-01-20",
+			"died": "2006-10-27",
+			"office": "Q473984",
+			"from": "1988-08-17",
+			"to": "1993-07-18"
+		},
+		{
+			"wd": "Q660584",
+			"name": "Wasim Sajjad",
+			"wiki": "Wasim_Sajjad",
+			"importance": 29,
+			"born": "1941-03-30",
+			"office": "Q473984",
+			"from": "1993-07-18",
+			"to": "1993-11-14"
+		},
+		{
+			"wd": "Q334059",
+			"name": "Farooq Leghari",
+			"wiki": "Farooq_Leghari",
+			"importance": 45,
+			"born": "1940-05-29",
+			"died": "2010-10-20",
+			"office": "Q473984",
+			"from": "1993-11-14",
+			"to": "1997-12-02"
+		},
+		{
+			"wd": "Q660584",
+			"name": "Wasim Sajjad",
+			"wiki": "Wasim_Sajjad",
+			"importance": 29,
+			"born": "1941-03-30",
+			"office": "Q473984",
+			"from": "1997-12-02",
+			"to": "1998-01-01"
+		},
+		{
+			"wd": "Q34935",
+			"name": "Muhammad Rafiq Tarar",
+			"wiki": "Rafiq_Tarar",
+			"importance": 44,
+			"born": "1929-11-02",
+			"died": "2022-03-07",
+			"office": "Q473984",
+			"from": "1998-01-01",
+			"to": "2001-06-20"
+		},
+		{
+			"wd": "Q40495",
+			"name": "Pervez Musharraf",
+			"wiki": "Pervez_Musharraf",
+			"importance": 117,
+			"born": "1943-08-11",
+			"died": "2023-02-05",
+			"office": "Q473984",
+			"from": "2001-06-20",
+			"to": "2008-08-18"
+		},
+		{
+			"wd": "Q317624",
+			"name": "Muhammad Mian Soomro",
+			"wiki": "Muhammad_Mian_Soomro",
+			"importance": 37,
+			"born": "1950-08-19",
+			"office": "Q473984",
+			"from": "2008-08-18",
+			"to": "2008-09-09"
+		},
+		{
+			"wd": "Q57373",
+			"name": "Asif Ali Zardari",
+			"wiki": "Asif_Ali_Zardari",
+			"importance": 92,
+			"born": "1956-07-21",
+			"office": "Q473984",
+			"from": "2008-09-09",
+			"to": "2013-09-09"
+		},
+		{
+			"wd": "Q14257286",
+			"name": "Mamnoon Hussain",
+			"wiki": "Mamnoon_Hussain",
+			"importance": 66,
+			"born": "1940-12-23",
+			"died": "2021-07-14",
+			"office": "Q473984",
+			"from": "2013-09-09",
+			"to": "2018-09-08"
+		},
+		{
+			"wd": "Q4790529",
+			"name": "Arif Alvi",
+			"wiki": "Arif_Alvi",
+			"importance": 57,
+			"born": "1949-07-29",
+			"office": "Q473984",
+			"from": "2018-09-09",
+			"to": "2024-03-10"
+		},
+		{
+			"wd": "Q57373",
+			"name": "Asif Ali Zardari",
+			"wiki": "Asif_Ali_Zardari",
+			"importance": 92,
+			"born": "1956-07-21",
+			"office": "Q473984",
+			"from": "2024-03-10"
+		}
+	]
+}

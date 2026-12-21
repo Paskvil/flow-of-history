@@ -1,0 +1,131 @@
+{
+	"wd": "Q488880",
+	"name": "Greco-Bactrian Kingdom",
+	"wiki": "Greco-Bactrian_Kingdom",
+	"importance": 53,
+	"from": "-249",
+	"to": "-124",
+	"point": [
+		66.916667,
+		36.75
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q105093560",
+			"name": "King of Greco-Bactrian kingdom",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q363368",
+			"name": "Diodotus II",
+			"wiki": "Diodotus_II",
+			"importance": 29,
+			"born": "-251",
+			"died": "-220~d",
+			"office": "Q105093560",
+			"from": "-235~d",
+			"to": "-225"
+		},
+		{
+			"wd": "Q381819",
+			"name": "Eucratides I",
+			"wiki": "Eucratides_I",
+			"importance": 27,
+			"born": "-150~c",
+			"died": "-144",
+			"office": "Q105093560",
+			"from": "-170",
+			"to": "-144"
+		},
+		{
+			"wd": "Q211426",
+			"name": "Agathocles of Bactria",
+			"wiki": "Agathocles_of_Bactria",
+			"importance": 22,
+			"born": "-300~c",
+			"died": "-200~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q577747",
+			"name": "Antimachus I",
+			"wiki": "Antimachus_I",
+			"importance": 18,
+			"born": "-200~c",
+			"died": "-160~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q347916",
+			"name": "Demetrius I of Bactria",
+			"wiki": "Demetrius_I_of_Bactria",
+			"importance": 38,
+			"born": "-300~c",
+			"died": "-180~d",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q888286",
+			"name": "Demetrius II of India",
+			"wiki": "Demetrius_II_of_India",
+			"importance": 15,
+			"born": "-200~c",
+			"died": "-160~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q335032",
+			"name": "Diodotus I",
+			"wiki": "Diodotus_I",
+			"importance": 32,
+			"died": "-200~d",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q888521",
+			"name": "Eucratides II",
+			"wiki": "Eucratides_II",
+			"importance": 18,
+			"born": "-200~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q362604",
+			"name": "Euthydemus I",
+			"wiki": "Euthydemus_I",
+			"importance": 29,
+			"born": "-300~c",
+			"died": "-200~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q878418",
+			"name": "Euthydemus II",
+			"wiki": "Euthydemus_II",
+			"importance": 18,
+			"born": "-200~c",
+			"died": "-200~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q180766",
+			"name": "Heliocles I",
+			"wiki": "Heliocles_I",
+			"importance": 24,
+			"born": "-200~c",
+			"office": "Q105093560"
+		},
+		{
+			"wd": "Q1387029",
+			"name": "Plato of Bactria",
+			"wiki": "Plato_of_Bactria",
+			"importance": 15,
+			"born": "-200~c",
+			"died": "-200~c",
+			"office": "Q105093560"
+		}
+	]
+}

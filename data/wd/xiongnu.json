@@ -1,0 +1,139 @@
+{
+	"wd": "Q188836",
+	"name": "Xiongnu",
+	"wiki": "Xiongnu",
+	"importance": 73,
+	"from": "-300~c",
+	"to": "500~c",
+	"point": [
+		105,
+		48
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q1062502",
+			"name": "Chanyu",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q382816",
+			"name": "Modu Chanyu",
+			"wiki": "Modu_Chanyu",
+			"importance": 45,
+			"born": "-233",
+			"died": "-173",
+			"office": "Q1062502",
+			"from": "-208",
+			"to": "-173"
+		},
+		{
+			"wd": "Q857846",
+			"name": "Fuzhulei",
+			"wiki": "Fuzhulei_Ruodi",
+			"importance": 11,
+			"died": "-18",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q2986904",
+			"name": "Huhanye",
+			"wiki": "Huhanye",
+			"importance": 17,
+			"died": "-29",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q857852",
+			"name": "Hulugu",
+			"wiki": "Hulugu",
+			"importance": 14,
+			"died": "-83",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q857835",
+			"name": "Huyandi",
+			"wiki": "Huyandi",
+			"importance": 11,
+			"died": "-66",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q985878",
+			"name": "Juya",
+			"wiki": "Juya",
+			"importance": 10,
+			"died": "-6",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q2660263",
+			"name": "Qiedihou",
+			"wiki": "Qiedihou",
+			"importance": 13,
+			"died": "-94",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q985876",
+			"name": "Souxie",
+			"wiki": "Souxie",
+			"importance": 10,
+			"born": "-11",
+			"died": "-10",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q857831",
+			"name": "Woyanqudi",
+			"wiki": "Woyanqudi",
+			"importance": 11,
+			"died": "-56",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q2496887",
+			"name": "Wushilu",
+			"wiki": "Er_Chanyu",
+			"importance": 14,
+			"died": "-100",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q2660002",
+			"name": "Wuwei Chanyu",
+			"wiki": "Wuwei_Chanyu",
+			"importance": 13,
+			"born": "-150~c",
+			"died": "-103",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q2496865",
+			"name": "Xulihu",
+			"wiki": "Xulihu",
+			"importance": 14,
+			"died": "-99",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q857857",
+			"name": "Xulüquanqu",
+			"wiki": "Xulüquanqu",
+			"importance": 10,
+			"died": "-58",
+			"office": "Q1062502"
+		},
+		{
+			"wd": "Q3101072",
+			"name": "Zhizhi",
+			"wiki": "Zhizhi",
+			"importance": 17,
+			"died": "-34",
+			"office": "Q1062502"
+		}
+	]
+}

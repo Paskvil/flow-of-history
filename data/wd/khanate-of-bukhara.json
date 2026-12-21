@@ -1,0 +1,35 @@
+{
+	"wd": "Q577668",
+	"name": "Khanate of Bukhara",
+	"wiki": "Khanate_of_Bukhara",
+	"importance": 57,
+	"from": "1500?",
+	"to": "1785",
+	"point": [
+		64.428611111,
+		39.774722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q467627"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q696241"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q746558"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15535871"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q484195"
+		}
+	]
+}

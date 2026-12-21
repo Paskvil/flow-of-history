@@ -1,0 +1,31 @@
+{
+	"wd": "Q4833446",
+	"name": "Second Turkic Khaganate",
+	"wiki": "Second_Turkic_Khaganate",
+	"importance": 28,
+	"from": "682",
+	"to": "744",
+	"point": [
+		110,
+		46
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q831218"
+		},
+		{
+			"type": "follows",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q831218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2607292"
+		}
+	]
+}

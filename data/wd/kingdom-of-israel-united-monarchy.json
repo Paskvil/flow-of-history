@@ -2064,7 +2064,7 @@
 			"name": "Lha Lama Yeshe O",
 			"wiki": "Yeshe-Ö",
 			"importance": 9,
-			"born": "947",
+			"born": "959",
 			"died": "1036",
 			"office": "Q12097",
 			"from": "967",
@@ -2522,7 +2522,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1165",
+			"born": "1166",
 			"died": "1227-10-01",
 			"office": "Q12097",
 			"from": "1217",
@@ -2622,7 +2622,7 @@
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
 			"importance": 32,
-			"born": "1252",
+			"born": "1251",
 			"died": "1316-03-20",
 			"office": "Q12097",
 			"from": "1276",
@@ -2633,7 +2633,7 @@
 			"name": "Stefan Dragutin",
 			"wiki": "Stefan_Dragutin",
 			"importance": 32,
-			"born": "1252",
+			"born": "1251",
 			"died": "1316-03-20",
 			"office": "Q12097",
 			"from": "1282",
@@ -6666,16 +6666,16 @@
 			"office": "Q12097"
 		},
 		{
+			"wd": "Q116025879",
+			"name": "Namor",
+			"importance": 1,
+			"office": "Q12097"
+		},
+		{
 			"wd": "Q613067",
 			"name": "Namor",
 			"wiki": "Namor",
 			"importance": 25,
-			"office": "Q12097"
-		},
-		{
-			"wd": "Q116025879",
-			"name": "Namor",
-			"importance": 1,
 			"office": "Q12097"
 		},
 		{
@@ -6790,7 +6790,7 @@
 			"wiki": "Offa_of_Angel",
 			"importance": 11,
 			"born": "335",
-			"died": "406",
+			"died": "400~c",
 			"office": "Q12097"
 		},
 		{

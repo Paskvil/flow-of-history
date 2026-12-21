@@ -1,0 +1,88 @@
+{
+	"wd": "Q491106",
+	"name": "Khanate of Khiva",
+	"wiki": "Khanate_of_Khiva",
+	"importance": 55,
+	"from": "1511",
+	"to": "1920",
+	"point": [
+		60.363888888,
+		41.378333333
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q56309292",
+			"name": "Khan of Khiva",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q4531545",
+			"name": "Eltuzar Khan",
+			"wiki": "Eltuzar_Muhammad_Bahodir_Khan",
+			"importance": 8,
+			"died": "1806",
+			"office": "Q56309292",
+			"from": "1804",
+			"to": "1806"
+		},
+		{
+			"wd": "Q4308809",
+			"name": "Muhammad Amin Bahadur Khan",
+			"wiki": "Muhammad_Amin_Bahadur_Khan",
+			"importance": 11,
+			"born": "1817",
+			"died": "1855",
+			"office": "Q56309292",
+			"from": "1845",
+			"to": "1855"
+		},
+		{
+			"wd": "Q3827268",
+			"name": "Sayyid Muhammad Khan",
+			"wiki": "Sayyid_Muhammad_(Khan_of_Khiva)",
+			"importance": 8,
+			"born": "1823",
+			"died": "1864",
+			"office": "Q56309292",
+			"from": "1856",
+			"to": "1864"
+		},
+		{
+			"wd": "Q3827288",
+			"name": "Muhammad Rahim Bahadur Khan II",
+			"wiki": "Muhammad_Rahim_Khan_II_of_Khiva",
+			"importance": 15,
+			"born": "1845",
+			"died": "1910",
+			"office": "Q56309292",
+			"from": "1864",
+			"to": "1910"
+		},
+		{
+			"wd": "Q3827276",
+			"name": "Isfandiyar Jurji Bahadur Khan",
+			"wiki": "Isfandiyar_Khan",
+			"importance": 16,
+			"born": "1850~c",
+			"died": "1918-10-01",
+			"office": "Q56309292",
+			"from": "1910",
+			"to": "1918"
+		},
+		{
+			"wd": "Q16722282",
+			"name": "Arang Muhammad Khan",
+			"importance": 6,
+			"died": "1694",
+			"office": "Q56309292"
+		},
+		{
+			"wd": "Q20101896",
+			"name": "Takhir Khan",
+			"office": "Q56309292"
+		}
+	]
+}

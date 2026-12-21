@@ -1,0 +1,26 @@
+{
+	"wd": "Q4080196",
+	"name": "Bashkiria",
+	"wiki": "Bashkiria_(1917–1919)",
+	"importance": 16,
+	"from": "1917-11-28",
+	"to": "1919-03-20",
+	"point": [
+		69,
+		52
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q91082825"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q44255965",
+			"name": "Q44255965",
+			"via": "P1906"
+		}
+	]
+}

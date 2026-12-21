@@ -1,0 +1,23 @@
+{
+	"wd": "Q15146034",
+	"name": "First Turkic Khaganate",
+	"wiki": "First_Turkic_Khaganate",
+	"importance": 51,
+	"from": "551",
+	"to": "603",
+	"point": [
+		75.2667,
+		42.8
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2607292"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q874357"
+		}
+	]
+}

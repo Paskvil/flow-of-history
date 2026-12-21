@@ -1,0 +1,19 @@
+{
+	"wd": "Q139948",
+	"name": "Khanate of Kalat",
+	"wiki": "Khanate_of_Kalat",
+	"importance": 25,
+	"from": "1638",
+	"to": "1955-10-14",
+	"point": [
+		66.59,
+		29.02583333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

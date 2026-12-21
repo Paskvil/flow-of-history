@@ -1,0 +1,27 @@
+{
+	"wd": "Q696241",
+	"name": "Khanate of Kokand",
+	"wiki": "Khanate_of_Kokand",
+	"importance": 53,
+	"from": "1709",
+	"to": "1876",
+	"point": [
+		70.9425,
+		40.528611
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1017737"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q577668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q640998"
+		}
+	]
+}

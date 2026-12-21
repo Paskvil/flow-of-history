@@ -1,0 +1,23 @@
+{
+	"wd": "Q25979",
+	"name": "Kushan Empire",
+	"wiki": "Kushan_Empire",
+	"importance": 90,
+	"from": "30",
+	"to": "375",
+	"point": [
+		69.3,
+		34.98333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q11774"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q26996"
+		}
+	]
+}

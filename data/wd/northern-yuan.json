@@ -1,0 +1,19 @@
+{
+	"wd": "Q8959",
+	"name": "Northern Yuan dynasty",
+	"wiki": "Northern_Yuan",
+	"importance": 32,
+	"from": "1368-01-31",
+	"to": "1691",
+	"point": [
+		116.185158888,
+		42.358021111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q7313"
+		}
+	]
+}

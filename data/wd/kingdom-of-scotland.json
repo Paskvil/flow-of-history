@@ -215,21 +215,21 @@
 			"to": "1040"
 		},
 		{
+			"wd": "Q3841958",
+			"name": "Macbeth",
+			"wiki": "Macbeth_(Gargoyles)",
+			"importance": 2,
+			"office": "Q12716207",
+			"from": "1040",
+			"to": "1057"
+		},
+		{
 			"wd": "Q244403",
 			"name": "Macbeth",
 			"wiki": "Macbeth,_King_of_Scotland",
 			"importance": 56,
 			"born": "1005",
 			"died": "1057-08-21",
-			"office": "Q12716207",
-			"from": "1040",
-			"to": "1057"
-		},
-		{
-			"wd": "Q3841958",
-			"name": "Macbeth",
-			"wiki": "Macbeth_(Gargoyles)",
-			"importance": 2,
 			"office": "Q12716207",
 			"from": "1040",
 			"to": "1057"
@@ -361,7 +361,7 @@
 			"wiki": "Alexander_II_of_Scotland",
 			"importance": 56,
 			"born": "1198-08-24",
-			"died": "1249-07-13",
+			"died": "1249-07-15",
 			"office": "Q12716207",
 			"from": "1214-12-11",
 			"to": "1249-07-13"
@@ -371,7 +371,7 @@
 			"name": "Alexander III of Scotland",
 			"wiki": "Alexander_III_of_Scotland",
 			"importance": 57,
-			"born": "1241-09-04",
+			"born": "1241-09-11",
 			"died": "1286-03-19",
 			"office": "Q12716207",
 			"from": "1249-07-13",

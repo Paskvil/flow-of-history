@@ -1,0 +1,19 @@
+{
+	"wd": "Q2475921",
+	"name": "Bogd Khanate of Mongolia",
+	"wiki": "Bogd_Khanate_of_Mongolia",
+	"importance": 35,
+	"from": "1911-12-01",
+	"to": "1924-11-26",
+	"point": [
+		106.905515,
+		47.921357
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q212056"
+		}
+	]
+}

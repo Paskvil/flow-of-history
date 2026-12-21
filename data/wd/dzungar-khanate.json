@@ -1,0 +1,19 @@
+{
+	"wd": "Q1923401",
+	"name": "Dzungar Khanate",
+	"wiki": "Dzungar_Khanate",
+	"importance": 50,
+	"from": "1634",
+	"to": "1758",
+	"point": [
+		81.3,
+		43.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		}
+	]
+}

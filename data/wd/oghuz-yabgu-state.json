@@ -1,0 +1,31 @@
+{
+	"wd": "Q1099731",
+	"name": "Oghuz Yabgu State",
+	"wiki": "Oghuz_Yabgu_State",
+	"importance": 18,
+	"from": "750",
+	"to": "1055",
+	"point": [
+		62,
+		44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q3708094"
+		},
+		{
+			"type": "follows",
+			"wd": "Q4212235"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3708094"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4212235"
+		}
+	]
+}

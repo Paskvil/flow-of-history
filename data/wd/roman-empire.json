@@ -185,7 +185,7 @@
 			"wiki": "Trajan",
 			"importance": 116,
 			"born": "53-09-16",
-			"died": "117-08-07",
+			"died": "117-08-06",
 			"office": "Q842606",
 			"from": "98-01-26",
 			"to": "117-08-06"
@@ -768,7 +768,7 @@
 			"wiki": "Maximinus_Daza",
 			"importance": 57,
 			"born": "270-11-20",
-			"died": "313-08",
+			"died": "313-07",
 			"office": "Q842606",
 			"from": "311-05-01",
 			"to": "313"
@@ -1021,7 +1021,7 @@
 			"wiki": "Magnus_Maximus",
 			"importance": 50,
 			"born": "335",
-			"died": "388-08-28",
+			"died": "388-08-29",
 			"office": "Q842606"
 		},
 		{
@@ -1034,21 +1034,21 @@
 			"office": "Q842606"
 		},
 		{
-			"wd": "Q255453",
-			"name": "Marcus",
-			"wiki": "Marcus_(usurper)",
-			"importance": 17,
-			"born": "400~c",
-			"died": "406",
-			"office": "Q842606"
-		},
-		{
 			"wd": "Q118186",
 			"name": "Marcus",
 			"wiki": "Marcus_(son_of_Basiliscus)",
 			"importance": 22,
 			"born": "500~c",
 			"died": "476",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q255453",
+			"name": "Marcus",
+			"wiki": "Marcus_(usurper)",
+			"importance": 17,
+			"born": "400~c",
+			"died": "406",
 			"office": "Q842606"
 		},
 		{

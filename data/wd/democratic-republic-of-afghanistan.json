@@ -1,0 +1,23 @@
+{
+	"wd": "Q476757",
+	"name": "Democratic Republic of Afghanistan",
+	"wiki": "Democratic_Republic_of_Afghanistan",
+	"importance": 57,
+	"from": "1978-04-30",
+	"to": "1992-04",
+	"point": [
+		69.13333333,
+		34.51666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1415585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1415128"
+		}
+	]
+}

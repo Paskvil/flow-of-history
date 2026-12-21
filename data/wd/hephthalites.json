@@ -1,0 +1,19 @@
+{
+	"wd": "Q26576",
+	"name": "Hephthalites",
+	"wiki": "Hephthalites",
+	"importance": 63,
+	"from": "408",
+	"to": "670",
+	"point": [
+		68.856944444,
+		36.728888888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11774"
+		}
+	]
+}

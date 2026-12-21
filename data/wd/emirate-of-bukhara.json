@@ -1,0 +1,23 @@
+{
+	"wd": "Q746558",
+	"name": "Emirate of Bukhara",
+	"wiki": "Emirate_of_Bukhara",
+	"importance": 52,
+	"from": "1785",
+	"to": "1920-10-07",
+	"point": [
+		64.428611111,
+		39.774722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q68682"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q577668"
+		}
+	]
+}

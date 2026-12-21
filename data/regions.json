@@ -1,5 +1,5 @@
 {
-	"_comment": "region boxes are [lonMin, latMin, lonMax, latMax]; a polity gets every leaf whose box holds its point (own coordinates, else its capital's). order matters only for display",
+	"_comment": "region boxes are [lonMin, latMin, lonMax, latMax] (\"boxes\" for several); a polity gets every leaf whose box holds its point (own coordinates, else its capital's). order matters only for display",
 	"regions": [
 		{
 			"id": "europe",
@@ -21,12 +21,22 @@
 			"name": "Middle East",
 			"hue": 15,
 			"children": [
-				{ "id": "mideast.anatolia", "name": "Anatolia & Caucasus", "box": [26, 36, 50, 43.5] },
+				{ "id": "mideast.anatolia", "name": "Anatolia", "box": [26, 35.8, 41, 42.3] },
 				{ "id": "mideast.levant", "name": "Levant", "box": [33.5, 29.4, 38.8, 37.1] },
 				{ "id": "mideast.mesopotamia", "name": "Mesopotamia", "box": [38.8, 29, 48.6, 37.5] },
 				{ "id": "mideast.iran", "name": "Iran", "box": [44, 25, 63.5, 40] },
 				{ "id": "mideast.arabia", "name": "Arabia", "box": [34.5, 12, 60, 29.4] },
 				{ "id": "mideast.egypt", "name": "Egypt", "box": [24.7, 21.9, 35, 31.7] }
+			]
+		},
+		{
+			"id": "asia",
+			"name": "Asia",
+			"hue": 155,
+			"children": [
+				{ "id": "asia.caucasus", "name": "Caucasus", "box": [38, 37.5, 50.5, 44.5] },
+				{ "id": "asia.central", "name": "Central Asia & Steppe", "boxes": [[46, 34, 71, 56], [60, 29, 71, 34], [71, 36.5, 88, 56], [88, 41.5, 120, 52.5]] },
+				{ "id": "asia.siberia", "name": "Siberia", "boxes": [[60, 56, 180, 78], [88, 52.5, 180, 56]] }
 			]
 		}
 	]

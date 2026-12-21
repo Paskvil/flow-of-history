@@ -1,0 +1,39 @@
+{
+	"wd": "Q4398229",
+	"name": "Russian State",
+	"wiki": "Russian_State_(1918–1920)",
+	"importance": 23,
+	"from": "1918-09-23",
+	"to": "1920-04-04",
+	"point": [
+		73.383333333,
+		54.966666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4397920"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4533605"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q130364075"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1606043"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q164628"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16632091"
+		}
+	]
+}

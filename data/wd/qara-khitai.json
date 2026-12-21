@@ -1,0 +1,23 @@
+{
+	"wd": "Q862304",
+	"name": "Qara Khitai",
+	"wiki": "Qara_Khitai",
+	"importance": 48,
+	"from": "1124",
+	"to": "1218",
+	"point": [
+		75.248425,
+		42.74759
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4958"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q215643",
+	"name": "Indo-Greek Kingdoms",
+	"wiki": "Indo-Greek_Kingdom",
+	"importance": 64,
+	"from": "-179",
+	"to": "10",
+	"point": [
+		69.87,
+		31.35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q240123"
+		},
+		{
+			"type": "follows",
+			"wd": "Q488880"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q132181780"
+		}
+	]
+}

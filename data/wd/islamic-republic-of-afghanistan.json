@@ -1,0 +1,118 @@
+{
+	"wd": "Q30747910",
+	"name": "Islamic Republic of Afghanistan",
+	"wiki": "Islamic_Republic_of_Afghanistan",
+	"importance": 48,
+	"from": "2004-01-26",
+	"to": "2021-08-15",
+	"point": [
+		69.165833333,
+		34.532777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q20978159"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4689103"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1140706",
+			"name": "President of Afghanistan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q310247",
+			"name": "Mohammed Daoud Khan",
+			"wiki": "Mohammad_Daoud_Khan",
+			"importance": 51,
+			"born": "1909-07-18",
+			"died": "1978-04-28",
+			"office": "Q1140706",
+			"from": "1973-07-17",
+			"to": "1978-04-27"
+		},
+		{
+			"wd": "Q63831",
+			"name": "Hafizullah Amin",
+			"wiki": "Hafizullah_Amin",
+			"importance": 54,
+			"born": "1929-08-01",
+			"died": "1979-12-27",
+			"office": "Q1140706",
+			"from": "1979-09-14",
+			"to": "1979-12-27"
+		},
+		{
+			"wd": "Q207728",
+			"name": "Mohammad Najibullah",
+			"wiki": "Mohammad_Najibullah",
+			"importance": 63,
+			"born": "1947-08-06",
+			"died": "1996-09-27",
+			"office": "Q1140706",
+			"from": "1987-11-30",
+			"to": "1992-04-16"
+		},
+		{
+			"wd": "Q317360",
+			"name": "Abdul Rahim Hatif",
+			"wiki": "Abdul_Rahim_Hatif",
+			"importance": 24,
+			"born": "1926-05-20",
+			"died": "2013-08-19",
+			"office": "Q1140706",
+			"from": "1992-04-16",
+			"to": "1992-04-28"
+		},
+		{
+			"wd": "Q380474",
+			"name": "Sibghatullah Mojaddedi",
+			"wiki": "Sibghatullah_Mojaddedi",
+			"importance": 35,
+			"born": "1925-04-21",
+			"died": "2019-02-11",
+			"office": "Q1140706",
+			"from": "1992-04-28",
+			"to": "1992-06-28"
+		},
+		{
+			"wd": "Q188667",
+			"name": "Burhanuddin Rabbani",
+			"wiki": "Burhanuddin_Rabbani",
+			"importance": 60,
+			"born": "1940-09-20",
+			"died": "2011-09-20",
+			"office": "Q1140706",
+			"from": "1992-06-28",
+			"to": "2001-12-22"
+		},
+		{
+			"wd": "Q43944",
+			"name": "Hamid Karzai",
+			"wiki": "Hamid_Karzai",
+			"importance": 109,
+			"born": "1957-12-24",
+			"office": "Q1140706",
+			"from": "2004-12-07",
+			"to": "2014-09-29"
+		},
+		{
+			"wd": "Q172388",
+			"name": "Ashraf Ghani",
+			"wiki": "Ashraf_Ghani",
+			"importance": 90,
+			"born": "1949-05-19",
+			"office": "Q1140706",
+			"from": "2014-09-29",
+			"to": "2021-08-15"
+		}
+	]
+}

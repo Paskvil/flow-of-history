@@ -1,0 +1,28 @@
+{
+	"wd": "Q487829",
+	"name": "Chagatai Khanate",
+	"wiki": "Chagatai_Khanate",
+	"importance": 66,
+	"from": "1225",
+	"to": "1687",
+	"point": [
+		65.8,
+		38.866666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q6412624"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12557",
+			"name": "Mongol Empire",
+			"wiki": "Mongol_Empire",
+			"from": "1222",
+			"to": "1570"
+		}
+	]
+}

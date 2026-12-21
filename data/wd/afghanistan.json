@@ -1,0 +1,53 @@
+{
+	"wd": "Q889",
+	"name": "Afghanistan",
+	"wiki": "Afghanistan",
+	"importance": 364,
+	"state": true,
+	"from": "1709",
+	"point": [
+		66,
+		33
+	],
+	"pointFrom": "own",
+	"offices": [
+		{
+			"wd": "Q108130107",
+			"name": "Supreme Leader of Afghanistan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q193968",
+			"name": "Mohammed Omar",
+			"wiki": "Mullah_Omar",
+			"importance": 69,
+			"born": "1960-01-03",
+			"died": "2013-04-23",
+			"office": "Q108130107",
+			"from": "1996",
+			"to": "2001"
+		},
+		{
+			"wd": "Q2829007",
+			"name": "Akhtar Mansour",
+			"wiki": "Akhtar_Mansur",
+			"importance": 35,
+			"born": "1968",
+			"died": "2016-05-21",
+			"office": "Q108130107",
+			"from": "2015-07-29",
+			"to": "2016-05-21"
+		},
+		{
+			"wd": "Q24237654",
+			"name": "Hibatullah Akhundzada",
+			"wiki": "Hibatullah_Akhundzada",
+			"importance": 72,
+			"born": "1967-10-19",
+			"office": "Q108130107",
+			"from": "2021-08-15"
+		}
+	]
+}

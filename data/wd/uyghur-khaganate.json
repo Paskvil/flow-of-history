@@ -1,0 +1,23 @@
+{
+	"wd": "Q831218",
+	"name": "Uyghur Khaganate",
+	"wiki": "Uyghur_Khaganate",
+	"importance": 57,
+	"from": "744",
+	"to": "840",
+	"point": [
+		102.659444,
+		47.431111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q4833446"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4833446"
+		}
+	]
+}

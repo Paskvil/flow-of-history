@@ -13,19 +13,21 @@
 	"rel": [
 		{
 			"type": "replacedBy",
-			"wd": "Q903779"
+			"wd": "Q45"
 		}
 	],
 	"memberOf": [
 		{
+			"wd": "Q903779",
+			"name": "United Kingdom of Portugal, Brazil and the Algarves",
+			"wiki": "United_Kingdom_of_Portugal,_Brazil_and_the_Algarves",
+			"from": "1815-12-16",
+			"to": "1825-08-29"
+		},
+		{
 			"wd": "Q45670",
 			"name": "Kingdom of Portugal",
 			"wiki": "Kingdom_of_Portugal"
-		},
-		{
-			"wd": "Q903779",
-			"name": "United Kingdom of Portugal, Brazil and the Algarves",
-			"wiki": "United_Kingdom_of_Portugal,_Brazil_and_the_Algarves"
 		}
 	]
 }
