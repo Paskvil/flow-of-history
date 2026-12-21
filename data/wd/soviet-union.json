@@ -1,0 +1,220 @@
+{
+	"wd": "Q15180",
+	"name": "Soviet Union",
+	"wiki": "Soviet_Union",
+	"importance": 284,
+	"from": "1922-12-30",
+	"to": "1991-12-26",
+	"point": [
+		90,
+		65
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"europe.east"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q302045"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q7779"
+		},
+		{
+			"type": "follows",
+			"wd": "Q133356"
+		},
+		{
+			"type": "follows",
+			"wd": "Q207272"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2184"
+		},
+		{
+			"type": "follows",
+			"wd": "Q2895"
+		},
+		{
+			"type": "follows",
+			"wd": "Q545205"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q159"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q184"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q191"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q211"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q212"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q217"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q227"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q230"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q232"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q265"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q37"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q399"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q813"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q863"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q874"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2305208"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2369784"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q41644",
+			"name": "Warsaw Pact",
+			"wiki": "Warsaw_Pact",
+			"from": "1955-05-14",
+			"to": "1991-07-01"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		},
+		{
+			"wd": "Q59496738",
+			"name": "Anti-imperialist and democratic camp"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1255261",
+			"name": "President of the Soviet Union",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q2355240",
+			"name": "list of heads of state of the Soviet Union",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q4376657",
+			"name": "Chairman of the Supreme Soviet of the USSR",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q61870366",
+			"name": "Chairman of the Central Executive Committee of the Congress of Soviets",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q229828",
+			"name": "Mikhail Ivanovich Kalinin",
+			"wiki": "Mikhail_Kalinin",
+			"importance": 77,
+			"born": "1875-11-19",
+			"died": "1946-06-03",
+			"office": "Q61870366",
+			"from": "1922-12-30",
+			"to": "1938-01-17"
+		},
+		{
+			"wd": "Q30487",
+			"name": "Mikhail Gorbachev",
+			"wiki": "Mikhail_Gorbachev",
+			"importance": 204,
+			"born": "1931-03-02",
+			"died": "2022-08-30",
+			"office": "Q4376657",
+			"from": "1989-05-25",
+			"to": "1990-03-15"
+		},
+		{
+			"wd": "Q487779",
+			"name": "Anatoly Lukyanov",
+			"wiki": "Anatoly_Lukyanov",
+			"importance": 27,
+			"born": "1930-05-07",
+			"died": "2019-01-09",
+			"office": "Q4376657",
+			"from": "1990-03-15",
+			"to": "1991-09-04"
+		},
+		{
+			"wd": "Q30487",
+			"name": "Mikhail Gorbachev",
+			"wiki": "Mikhail_Gorbachev",
+			"importance": 204,
+			"born": "1931-03-02",
+			"died": "2022-08-30",
+			"office": "Q1255261",
+			"from": "1990-03-15",
+			"to": "1991-12-25"
+		},
+		{
+			"wd": "Q113173",
+			"name": "Gennady Yanayev",
+			"wiki": "Gennady_Yanayev",
+			"importance": 44,
+			"born": "1937-08-26",
+			"died": "2010-09-24",
+			"office": "Q1255261",
+			"from": "1991-08-19",
+			"to": "1991-08-21"
+		},
+		{
+			"wd": "Q559768",
+			"name": "Fayzulla Khodzhayev",
+			"wiki": "Fayzulla_Xoʻjayev",
+			"importance": 26,
+			"born": "1896-06-01",
+			"died": "1938-03-15",
+			"office": "Q61870366"
+		}
+	]
+}

@@ -2526,8 +2526,8 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1166",
-			"died": "1228",
+			"born": "1165",
+			"died": "1227-10-01",
 			"office": "Q12097",
 			"from": "1217",
 			"to": "1228"
@@ -3158,7 +3158,7 @@
 			"name": "Constantine I of Kakheti",
 			"wiki": "Constantine_I_of_Kakheti",
 			"importance": 11,
-			"born": "1567",
+			"born": "1566",
 			"died": "1605-10-22",
 			"office": "Q12097",
 			"from": "1605",
@@ -4185,7 +4185,7 @@
 			"wiki": "Aben_Humeya",
 			"importance": 17,
 			"born": "1520",
-			"died": "1569",
+			"died": "1568",
 			"office": "Q12097"
 		},
 		{
@@ -4401,7 +4401,7 @@
 			"name": "Álmos, Duke of Nitra",
 			"wiki": "Prince_Álmos",
 			"importance": 23,
-			"born": "1075",
+			"born": "1074",
 			"died": "1129-09-01",
 			"office": "Q12097"
 		},
@@ -5179,15 +5179,15 @@
 			"office": "Q12097"
 		},
 		{
-			"wd": "Q902517",
-			"name": "Daunus",
-			"importance": 10,
-			"office": "Q12097"
-		},
-		{
 			"wd": "Q19819302",
 			"name": "Daunus",
 			"importance": 4,
+			"office": "Q12097"
+		},
+		{
+			"wd": "Q902517",
+			"name": "Daunus",
+			"importance": 10,
 			"office": "Q12097"
 		},
 		{
@@ -6588,7 +6588,7 @@
 			"name": "Mohammed Shah I",
 			"wiki": "Mohammed_Shah_I",
 			"importance": 9,
-			"born": "1358~c",
+			"born": "1350~c",
 			"died": "1375",
 			"office": "Q12097"
 		},
@@ -6670,16 +6670,16 @@
 			"office": "Q12097"
 		},
 		{
-			"wd": "Q116025879",
-			"name": "Namor",
-			"importance": 1,
-			"office": "Q12097"
-		},
-		{
 			"wd": "Q613067",
 			"name": "Namor",
 			"wiki": "Namor",
 			"importance": 25,
+			"office": "Q12097"
+		},
+		{
+			"wd": "Q116025879",
+			"name": "Namor",
+			"importance": 1,
 			"office": "Q12097"
 		},
 		{

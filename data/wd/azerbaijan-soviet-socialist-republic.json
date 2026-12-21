@@ -24,6 +24,15 @@
 			"wd": "Q227"
 		}
 	],
+	"memberOf": [
+		{
+			"wd": "Q15180",
+			"name": "Soviet Union",
+			"wiki": "Soviet_Union",
+			"from": "1922-12-30",
+			"to": "1991-08-24"
+		}
+	],
 	"offices": [
 		{
 			"wd": "Q111446683",

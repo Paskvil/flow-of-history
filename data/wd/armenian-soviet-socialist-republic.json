@@ -23,5 +23,14 @@
 			"type": "replacedBy",
 			"wd": "Q399"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q15180",
+			"name": "Soviet Union",
+			"wiki": "Soviet_Union",
+			"from": "1922-12-30",
+			"to": "1991-08-24"
+		}
 	]
 }

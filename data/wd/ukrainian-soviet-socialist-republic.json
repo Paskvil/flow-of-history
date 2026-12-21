@@ -62,6 +62,13 @@
 	],
 	"memberOf": [
 		{
+			"wd": "Q15180",
+			"name": "Soviet Union",
+			"wiki": "Soviet_Union",
+			"from": "1922-12-30",
+			"to": "1991-08-24"
+		},
+		{
 			"wd": "Q116170270",
 			"name": "Starobilsk agreement",
 			"wiki": "Starobilsk_agreement"

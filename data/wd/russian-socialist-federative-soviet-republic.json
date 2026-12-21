@@ -1,0 +1,49 @@
+{
+	"wd": "Q2305208",
+	"name": "Russian Socialist Federative Soviet Republic",
+	"wiki": "Russian_Socialist_Federative_Soviet_Republic",
+	"importance": 22,
+	"from": "1917-11-07",
+	"to": "1922-12-30",
+	"point": [
+		69,
+		52
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"europe.east"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q2184"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q665833"
+		},
+		{
+			"type": "follows",
+			"wd": "Q139319"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q139319"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q56986898",
+			"name": "Chairman of the All-Russian Central Executive Committee",
+			"via": "P1906"
+		}
+	]
+}

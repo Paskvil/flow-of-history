@@ -129,7 +129,7 @@
 			"name": "Vitellius",
 			"wiki": "Vitellius",
 			"importance": 85,
-			"born": "15-09-22",
+			"born": "15-09-05",
 			"died": "69-12-20",
 			"office": "Q842606",
 			"from": "69-04-15",
@@ -185,7 +185,7 @@
 			"wiki": "Trajan",
 			"importance": 116,
 			"born": "53-09-16",
-			"died": "117-08-06",
+			"died": "117-08-07",
 			"office": "Q842606",
 			"from": "98-01-26",
 			"to": "117-08-06"
@@ -416,7 +416,7 @@
 			"wiki": "Philip_the_Arab",
 			"importance": 76,
 			"born": "204",
-			"died": "249-10",
+			"died": "249",
 			"office": "Q842606",
 			"from": "244-02",
 			"to": "249-09"
@@ -525,8 +525,8 @@
 			"name": "Valerian",
 			"wiki": "Valerian_(emperor)",
 			"importance": 74,
-			"born": "200",
-			"died": "264",
+			"born": "199",
+			"died": "260~d",
 			"office": "Q842606",
 			"from": "253-10",
 			"to": "260"
@@ -581,7 +581,7 @@
 			"wiki": "Quintillus",
 			"importance": 64,
 			"born": "212",
-			"died": "270",
+			"died": "270-10",
 			"office": "Q842606",
 			"from": "270-01",
 			"to": "270-10"
@@ -592,7 +592,7 @@
 			"wiki": "Quintillus",
 			"importance": 64,
 			"born": "212",
-			"died": "270",
+			"died": "270-10",
 			"office": "Q842606",
 			"from": "270-08",
 			"to": "270-10"
@@ -768,7 +768,7 @@
 			"wiki": "Maximinus_Daza",
 			"importance": 57,
 			"born": "270-11-20",
-			"died": "313-07",
+			"died": "313-08",
 			"office": "Q842606",
 			"from": "311-05-01",
 			"to": "313"
@@ -822,7 +822,7 @@
 			"name": "Constantius II",
 			"wiki": "Constantius_II",
 			"importance": 76,
-			"born": "317-08-13",
+			"born": "317-08-07",
 			"died": "361-11-03",
 			"office": "Q842606",
 			"from": "337-05-22",
@@ -1021,7 +1021,7 @@
 			"wiki": "Magnus_Maximus",
 			"importance": 50,
 			"born": "335",
-			"died": "388-08-29",
+			"died": "388-08-28",
 			"office": "Q842606"
 		},
 		{
@@ -1034,21 +1034,21 @@
 			"office": "Q842606"
 		},
 		{
-			"wd": "Q118186",
-			"name": "Marcus",
-			"wiki": "Marcus_(son_of_Basiliscus)",
-			"importance": 22,
-			"born": "500~c",
-			"died": "476",
-			"office": "Q842606"
-		},
-		{
 			"wd": "Q255453",
 			"name": "Marcus",
 			"wiki": "Marcus_(usurper)",
 			"importance": 17,
 			"born": "400~c",
 			"died": "406",
+			"office": "Q842606"
+		},
+		{
+			"wd": "Q118186",
+			"name": "Marcus",
+			"wiki": "Marcus_(son_of_Basiliscus)",
+			"importance": 22,
+			"born": "500~c",
+			"died": "476",
 			"office": "Q842606"
 		},
 		{

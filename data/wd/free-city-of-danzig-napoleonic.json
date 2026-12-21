@@ -567,7 +567,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553",
+			"died": "1553-06-15",
 			"office": "Q132050",
 			"from": "1524",
 			"to": "1553"
@@ -683,7 +683,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553",
+			"died": "1553-06-15",
 			"office": "Q132050",
 			"from": "1540",
 			"to": "1553"
@@ -1499,7 +1499,7 @@
 			"wd": "Q118705700",
 			"name": "Jacques de Boisseret de Téméricourt",
 			"born": "1641",
-			"died": "1678",
+			"died": "1672",
 			"office": "Q132050",
 			"from": "1665-02-10"
 		},
@@ -2412,7 +2412,7 @@
 			"wd": "Q16617433",
 			"name": "Pedro Garrido y Durán",
 			"importance": 1,
-			"born": "1738~d",
+			"born": "1800~c",
 			"died": "1810-02-13",
 			"office": "Q132050",
 			"from": "1787-10-30",
@@ -2964,7 +2964,7 @@
 			"name": "Andreas van den Bogaerde van Terbrugge",
 			"wiki": "Andreas_van_den_Bogaerde_van_Terbrugge",
 			"importance": 3,
-			"born": "1787-07-04",
+			"born": "1787-07-07",
 			"died": "1855-01-12",
 			"office": "Q132050",
 			"from": "1830",
@@ -3325,7 +3325,7 @@
 			"name": "Rudolf von Braunschweig",
 			"importance": 2,
 			"born": "1820-11-18",
-			"died": "1888-12-24",
+			"died": "1888-08-24",
 			"office": "Q132050",
 			"from": "1860-08-15",
 			"to": "1864-06-24"
@@ -3820,7 +3820,7 @@
 			"wiki": "Mahmud_Shevket_Pasha",
 			"importance": 29,
 			"born": "1856",
-			"died": "1913-06-11",
+			"died": "1913",
 			"office": "Q132050",
 			"from": "1905-04",
 			"to": "1908-08"
@@ -4216,7 +4216,7 @@
 			"wiki": "Félix_Éboué",
 			"importance": 21,
 			"born": "1884-12-26",
-			"died": "1944-05-17",
+			"died": "1944-03-17",
 			"office": "Q132050",
 			"from": "1938-07",
 			"to": "1940-11-12"
@@ -5389,7 +5389,7 @@
 			"name": "Peter Cirimwami",
 			"wiki": "Peter_Cirimwami_Nkuba",
 			"importance": 5,
-			"died": "2025-01-23",
+			"died": "2025-01-24",
 			"office": "Q132050",
 			"from": "2023-09-18"
 		},
@@ -5858,7 +5858,7 @@
 			"wd": "Q75420950",
 			"name": "Cadwallader Blayney, 7th Lord Blayney, Baron of Monaghan",
 			"born": "1693-04-21",
-			"died": "1732-03-19",
+			"died": "1733",
 			"office": "Q132050"
 		},
 		{
@@ -6052,7 +6052,7 @@
 			"name": "Cola de Montfort",
 			"importance": 3,
 			"born": "1415",
-			"died": "1495",
+			"died": "1478-08",
 			"office": "Q132050"
 		},
 		{
@@ -6835,7 +6835,7 @@
 			"name": "Hyacinthe van der Fosse",
 			"importance": 2,
 			"born": "1770-10-02",
-			"died": "1834-09-18",
+			"died": "1834-09-12",
 			"office": "Q132050"
 		},
 		{
@@ -6891,7 +6891,7 @@
 			"wd": "Q4503681",
 			"name": "Ivan Bogdanovich Zeidler",
 			"importance": 1,
-			"born": "1777",
+			"born": "1780-01-27",
 			"died": "1852-03-11",
 			"office": "Q132050"
 		},
@@ -7414,7 +7414,7 @@
 			"wiki": "Laurent_de_Gorrevod",
 			"importance": 8,
 			"born": "1470",
-			"died": "1529",
+			"died": "1529-08-16",
 			"office": "Q132050"
 		},
 		{

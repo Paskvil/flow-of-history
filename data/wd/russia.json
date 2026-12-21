@@ -1,0 +1,104 @@
+{
+	"wd": "Q159",
+	"name": "Russia",
+	"wiki": "Russia",
+	"importance": 421,
+	"state": true,
+	"from": "1263",
+	"point": [
+		94.25,
+		66.416666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"europe.east"
+	],
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q2184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15180"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2184"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q318693",
+			"name": "Collective Security Treaty Organization",
+			"wiki": "Collective_Security_Treaty_Organization",
+			"from": "1994"
+		},
+		{
+			"wd": "Q166110",
+			"name": "Union State",
+			"wiki": "Union_State",
+			"from": "1996-04-02"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q218295",
+			"name": "President of Russia",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q34453",
+			"name": "Boris Yeltsin",
+			"wiki": "Boris_Yeltsin",
+			"importance": 162,
+			"born": "1931-02-01",
+			"died": "2007-04-23",
+			"office": "Q218295",
+			"from": "1991-07-10",
+			"to": "1999-12-31"
+		},
+		{
+			"wd": "Q190884",
+			"name": "Victor Chernomyrdin",
+			"wiki": "Viktor_Chernomyrdin",
+			"importance": 74,
+			"born": "1938-04-09",
+			"died": "2010-11-03",
+			"office": "Q218295",
+			"from": "1996-11-05",
+			"to": "1996-11-06"
+		},
+		{
+			"wd": "Q7747",
+			"name": "Vladimir Putin",
+			"wiki": "Vladimir_Putin",
+			"importance": 317,
+			"born": "1952-10-07",
+			"office": "Q218295",
+			"from": "2000-05-07",
+			"to": "2008-05-07"
+		},
+		{
+			"wd": "Q23530",
+			"name": "Dmitry Medvedev",
+			"wiki": "Dmitry_Medvedev",
+			"importance": 170,
+			"born": "1965-09-14",
+			"office": "Q218295",
+			"from": "2008-05-07",
+			"to": "2012-05-07"
+		},
+		{
+			"wd": "Q7747",
+			"name": "Vladimir Putin",
+			"wiki": "Vladimir_Putin",
+			"importance": 317,
+			"born": "1952-10-07",
+			"office": "Q218295",
+			"from": "2012-05-07"
+		}
+	]
+}

@@ -247,6 +247,17 @@
 			"to": "1197-10-05"
 		},
 		{
+			"wd": "Q151457",
+			"name": "Otto IV, Holy Roman Emperor",
+			"wiki": "Otto_IV,_Holy_Roman_Emperor",
+			"importance": 58,
+			"born": "1175",
+			"died": "1218-05-26",
+			"office": "Q271148",
+			"from": "1208",
+			"to": "1215"
+		},
+		{
 			"wd": "Q150966",
 			"name": "Frederick III, Holy Roman Emperor",
 			"wiki": "Frederick_III,_Holy_Roman_Emperor",

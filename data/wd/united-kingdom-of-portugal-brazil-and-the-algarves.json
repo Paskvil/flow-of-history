@@ -1,0 +1,38 @@
+{
+	"wd": "Q903779",
+	"name": "United Kingdom of Portugal, Brazil and the Algarves",
+	"wiki": "United_Kingdom_of_Portugal,_Brazil_and_the_Algarves",
+	"importance": 37,
+	"from": "1815-12-16",
+	"to": "1822-09-07",
+	"point": [
+		-43.233,
+		-22.9
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"europe.iberia"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q217230"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q45670"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11876909"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1796196"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q45670"
+		}
+	]
+}

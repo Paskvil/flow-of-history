@@ -35,5 +35,14 @@
 			"type": "replaces",
 			"wd": "Q2984204"
 		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q15180",
+			"name": "Soviet Union",
+			"wiki": "Soviet_Union",
+			"from": "1922-12-30",
+			"to": "1991-12-10"
+		}
 	]
 }

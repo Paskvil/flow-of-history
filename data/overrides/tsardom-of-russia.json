@@ -1,0 +1,3 @@
+{ "rulerFixes": { "add": [
+	{ "name": "Alexis of Russia", "wd": "Q7731", "wiki": "Alexis_of_Russia", "from": "1645-07-23", "to": "1676-02-08" }
+], "why": "missing on Wikidata (Michael I ends 1645, Feodor III starts 1676)" } }

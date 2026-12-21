@@ -1,0 +1,242 @@
+{
+	"wd": "Q34266",
+	"name": "Russian Empire",
+	"wiki": "Russian_Empire",
+	"importance": 156,
+	"state": true,
+	"from": "1721-11-02",
+	"to": "1917-09-14",
+	"point": [
+		70.1167,
+		58.65
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"europe.north",
+		"europe.east"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q139319"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q696908"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1069959"
+		},
+		{
+			"type": "follows",
+			"wd": "Q186096"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q139319"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1546773"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1760473"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q186096"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q21076366"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q154640",
+			"name": "Holy Alliance",
+			"wiki": "Holy_Alliance"
+		},
+		{
+			"wd": "Q177859",
+			"name": "Triple Entente",
+			"wiki": "Triple_Entente"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2618625",
+			"name": "Emperor of all the Russias",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q8479",
+			"name": "Peter the Great",
+			"wiki": "Peter_the_Great",
+			"importance": 183,
+			"born": "1672-06-09",
+			"died": "1725-02-08",
+			"office": "Q2618625",
+			"from": "1721-11-02",
+			"to": "1725-02-08"
+		},
+		{
+			"wd": "Q15208",
+			"name": "Catherine I of Russia",
+			"wiki": "Catherine_I_of_Russia",
+			"importance": 79,
+			"born": "1684-04-15",
+			"died": "1727-05-17",
+			"office": "Q2618625",
+			"from": "1725-02-08",
+			"to": "1727-05-17"
+		},
+		{
+			"wd": "Q160227",
+			"name": "Peter II of Russia",
+			"wiki": "Peter_II_of_Russia",
+			"importance": 74,
+			"born": "1715-10-23",
+			"died": "1730-01-30",
+			"office": "Q2618625",
+			"from": "1727-05-17",
+			"to": "1730-01-30"
+		},
+		{
+			"wd": "Q160165",
+			"name": "Anna I of Russia",
+			"wiki": "Anna_of_Russia",
+			"importance": 77,
+			"born": "1693-02-07",
+			"died": "1740-10-28",
+			"office": "Q2618625",
+			"from": "1730-02-16",
+			"to": "1740-11-08"
+		},
+		{
+			"wd": "Q151781",
+			"name": "Ivan VI of Russia",
+			"wiki": "Ivan_VI_of_Russia",
+			"importance": 67,
+			"born": "1740-08-23",
+			"died": "1764-07-16",
+			"office": "Q2618625",
+			"from": "1740-10-28",
+			"to": "1741-12-06"
+		},
+		{
+			"wd": "Q130752",
+			"name": "Elizabeth I of Russia",
+			"wiki": "Elizabeth_of_Russia",
+			"importance": 86,
+			"born": "1709-12-29",
+			"died": "1762-01-05",
+			"office": "Q2618625",
+			"from": "1741-12-06",
+			"to": "1762-01-05"
+		},
+		{
+			"wd": "Q151789",
+			"name": "Peter III of Russia",
+			"wiki": "Peter_III_of_Russia",
+			"importance": 86,
+			"born": "1728-02-21",
+			"died": "1762-07-17",
+			"office": "Q2618625",
+			"from": "1762-01-05",
+			"to": "1762-07-12"
+		},
+		{
+			"wd": "Q36450",
+			"name": "Catherine II of Russia",
+			"wiki": "Catherine_the_Great",
+			"importance": 154,
+			"born": "1729-05-02",
+			"died": "1796-11-17",
+			"office": "Q2618625",
+			"from": "1762-07-09",
+			"to": "1796-11-17"
+		},
+		{
+			"wd": "Q15189",
+			"name": "Paul I of Russia",
+			"wiki": "Paul_I_of_Russia",
+			"importance": 95,
+			"born": "1754-10-01",
+			"died": "1801-03-23",
+			"office": "Q2618625",
+			"from": "1796-11-16",
+			"to": "1801-03-24"
+		},
+		{
+			"wd": "Q15193",
+			"name": "Alexander I of Russia",
+			"wiki": "Alexander_I_of_Russia",
+			"importance": 111,
+			"born": "1777-12-23",
+			"died": "1825-12-01",
+			"office": "Q2618625",
+			"from": "1801-03-24",
+			"to": "1825-12-01"
+		},
+		{
+			"wd": "Q130734",
+			"name": "Nicholas I of Russia",
+			"wiki": "Nicholas_I_of_Russia",
+			"importance": 106,
+			"born": "1796-07-06",
+			"died": "1855-03-02",
+			"office": "Q2618625",
+			"from": "1825-12-01",
+			"to": "1855-03-02"
+		},
+		{
+			"wd": "Q83171",
+			"name": "Alexander II of Russia",
+			"wiki": "Alexander_II_of_Russia",
+			"importance": 106,
+			"born": "1818-04-29",
+			"died": "1881-03-13",
+			"office": "Q2618625",
+			"from": "1855-03-02",
+			"to": "1881-03-13"
+		},
+		{
+			"wd": "Q120180",
+			"name": "Alexander III of Russia",
+			"wiki": "Alexander_III_of_Russia",
+			"importance": 99,
+			"born": "1845-03-10",
+			"died": "1894-11-01",
+			"office": "Q2618625",
+			"from": "1881-03-13",
+			"to": "1894-11-01"
+		},
+		{
+			"wd": "Q40787",
+			"name": "Nicholas II of Russia",
+			"wiki": "Nicholas_II",
+			"importance": 137,
+			"born": "1868-05-18",
+			"died": "1918-07-17",
+			"office": "Q2618625",
+			"from": "1894-11-01",
+			"to": "1917-03-15"
+		},
+		{
+			"wd": "Q154444",
+			"name": "Grand Duke Michael Alexandrovich of Russia",
+			"wiki": "Grand_Duke_Michael_Alexandrovich_of_Russia",
+			"importance": 48,
+			"born": "1878-12-04",
+			"died": "1918-06-13",
+			"office": "Q2618625",
+			"from": "1917-03-15",
+			"to": "1917-03-16"
+		}
+	]
+}

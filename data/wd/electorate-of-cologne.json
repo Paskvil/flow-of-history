@@ -68,7 +68,7 @@
 			"wiki": "Gunther_(archbishop_of_Cologne)",
 			"importance": 12,
 			"born": "900~c",
-			"died": "873-07-12",
+			"died": "871",
 			"office": "Q105070728",
 			"from": "850?"
 		},
@@ -247,8 +247,8 @@
 			"name": "Bruno II von Berg",
 			"wiki": "Bruno_II_von_Berg",
 			"importance": 8,
-			"born": "1100",
-			"died": "1137-06-06",
+			"born": "1102",
+			"died": "1137-06-05",
 			"office": "Q105070728",
 			"from": "1132-01-01"
 		},
@@ -473,7 +473,7 @@
 			"wiki": "Friedrich_III_von_Saarwerden",
 			"importance": 9,
 			"born": "1348",
-			"died": "1414-04-18",
+			"died": "1414-04-17",
 			"office": "Q105070728",
 			"from": "1370-11-21",
 			"to": "1414-04-18"
@@ -713,7 +713,7 @@
 			"wd": "Q63988",
 			"name": "Anton Hubert Fischer",
 			"wiki": "Anton_Hubert_Fischer",
-			"importance": 16,
+			"importance": 17,
 			"born": "1840-05-30",
 			"died": "1912-07-30",
 			"office": "Q105070728",

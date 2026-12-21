@@ -144,7 +144,7 @@ for (const s of sources) {
 	const start = parseDate(s.from).y;
 	const ends = preds(s).map((p) => p.to).filter((to) => parseDate(to).y > start + 150); // short overlaps are real (FRG vs GDR)
 	if (!ends.length) continue;
-	const first = ends.reduce((a, b) => (parseDate(a).y <= parseDate(b).y ? a : b));
+	const first = ends.reduce((a, b) => (parseDate(a).y >= parseDate(b).y ? a : b)); // the latest: no start while a predecessor still exists (Russia: RSFSR 1922, USSR 1991)
 	report.restarted = [...(report.restarted ?? []), `${s.id}: ${s.from} -> ${first}`];
 	s.from = first;
 }

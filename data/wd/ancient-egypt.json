@@ -2576,17 +2576,17 @@
 			"office": "Q37110"
 		},
 		{
-			"wd": "Q11790452",
-			"name": "Neferka",
-			"importance": 2,
-			"office": "Q37110"
-		},
-		{
 			"wd": "Q3874224",
 			"name": "Neferka",
 			"wiki": "Neferka",
 			"importance": 8,
 			"died": "-2200~m",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q11790452",
+			"name": "Neferka",
+			"importance": 2,
 			"office": "Q37110"
 		},
 		{
@@ -2617,19 +2617,19 @@
 			"office": "Q37110"
 		},
 		{
-			"wd": "Q450558",
-			"name": "Neferkare",
-			"importance": 10,
-			"born": "-2700~c",
-			"died": "-2700~c",
-			"office": "Q37110"
-		},
-		{
 			"wd": "Q3346954",
 			"name": "Neferkare",
 			"wiki": "Neferkare_(Tanis)",
 			"importance": 5,
 			"died": "-656",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q450558",
+			"name": "Neferkare",
+			"importance": 10,
+			"born": "-2700~c",
+			"died": "-2700~c",
 			"office": "Q37110"
 		},
 		{
@@ -2761,20 +2761,20 @@
 			"office": "Q37110"
 		},
 		{
-			"wd": "Q1989882",
-			"name": "Neheb",
-			"wiki": "Neheb",
-			"importance": 27,
-			"born": "-3500~m",
-			"office": "Q37110"
-		},
-		{
 			"wd": "Q268647",
 			"name": "Neheb",
 			"wiki": "Ny-Hor",
 			"importance": 23,
 			"born": "-4000~m",
 			"died": "-4000~m",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q1989882",
+			"name": "Neheb",
+			"wiki": "Neheb",
+			"importance": 27,
+			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -3971,20 +3971,20 @@
 			"office": "Q37110"
 		},
 		{
-			"wd": "Q880139",
-			"name": "Sheshi",
-			"importance": 4,
-			"born": "-1700~c",
-			"died": "-1700~c",
-			"office": "Q37110"
-		},
-		{
 			"wd": "Q14318465",
 			"name": "Sheshi",
 			"wiki": "Sheshi",
 			"importance": 25,
 			"born": "-1700~c",
 			"died": "-1600~c",
+			"office": "Q37110"
+		},
+		{
+			"wd": "Q880139",
+			"name": "Sheshi",
+			"importance": 4,
+			"born": "-1700~c",
+			"died": "-1700~c",
 			"office": "Q37110"
 		},
 		{

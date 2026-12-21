@@ -1,5 +1,11 @@
 {
 	"_": "placement Wikidata can't give: regions for items without any point, include for items outside our polity classes - read by pipeline/fetch.mjs",
 	"Q568452": { "regions": ["europe.italy", "europe.central"], "why": "Restoration Switzerland 1814-48: no point, capital or location on Wikidata" },
-	"Q7886026": { "regions": ["europe.italy", "europe.central"], "include": true, "why": "Switzerland under the Act of Mediation 1803-15: typed only as state / aspect of history" }
+	"Q7886026": { "regions": ["europe.italy", "europe.central"], "include": true, "why": "Switzerland under the Act of Mediation 1803-15: typed only as state / aspect of history" },
+	"Q159": { "regions": ["europe.east"], "why": "Russia: own point in Siberia, outside our boxes - region from its capital (Moscow)" },
+	"Q15180": { "regions": ["europe.east"], "why": "Soviet Union: own point in Siberia, outside our boxes - region from its capital (Moscow)" },
+	"Q34266": { "regions": ["europe.north", "europe.east"], "why": "Russian Empire: own point in Siberia, outside our boxes - region from its capital (St Petersburg)" },
+	"Q2184": { "regions": ["europe.east"], "why": "Russian SFSR: own point in Siberia, outside our boxes - region from its capital (Moscow)" },
+	"Q2305208": { "regions": ["europe.east"], "why": "Russian Socialist Federative Soviet Republic 1917-22: own point in Kazakhstan, outside our boxes - region from its capital (Moscow)" },
+	"Q903779": { "regions": ["europe.iberia"], "why": "United Kingdom of Portugal, Brazil and the Algarves: own point is Rio - region from Lisbon" }
 }
