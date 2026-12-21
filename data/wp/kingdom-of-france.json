@@ -1,0 +1,121 @@
+{
+	"rulers": [
+		{
+			"wd": "Q159575",
+			"name": "Hugh \"Capet\"",
+			"wiki": "Hugh_Capet",
+			"from": "987-06-01",
+			"to": "996-10-24",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Hugh Capet of France"
+		},
+		{
+			"wd": "Q469603",
+			"name": "Charles",
+			"wiki": "Charles,_Duke_of_Lower_Lorraine",
+			"from": "987",
+			"to": "991",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Charles, Duke of Lower Lorraine"
+		},
+		{
+			"wd": "Q178918",
+			"name": "Robert II \"the Pious\"",
+			"wiki": "Robert_II_of_France",
+			"from": "996-10-24",
+			"to": "1031-07-20",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Robert II of France"
+		},
+		{
+			"wd": "Q715972",
+			"name": "Hugh",
+			"wiki": "Hugh_of_France_(son_of_Robert_II)",
+			"from": "1017-06-19",
+			"to": "1025-09-17",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Hugh Magnus"
+		},
+		{
+			"wd": "Q178908",
+			"name": "Henry I",
+			"wiki": "Henry_I_of_France",
+			"from": "1031-07-20",
+			"to": "1060-08-04",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Henry I of France"
+		},
+		{
+			"wd": "Q58907",
+			"name": "Philip I \"the Amorous\"",
+			"wiki": "Philip_I_of_France",
+			"from": "1060-08-04",
+			"to": "1108-07-29",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Philip I of France"
+		},
+		{
+			"wd": "Q165883",
+			"name": "Louis VI \"the Fat\"",
+			"wiki": "Louis_VI_of_France",
+			"from": "1108-07-29",
+			"to": "1137-08-01",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Louis VI of France"
+		},
+		{
+			"wd": "Q470636",
+			"name": "Philippe",
+			"wiki": "Philip_of_France_(1116–1131)",
+			"from": "1129-04-14",
+			"to": "1131-10-13",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Philip of France"
+		},
+		{
+			"wd": "Q134259",
+			"name": "Louis VII \"the Young\"",
+			"wiki": "Louis_VII_of_France",
+			"from": "1137-08-01",
+			"to": "1180-09-18",
+			"src": {
+				"page": "List_of_French_monarchs",
+				"rev": 1392313609,
+				"section": "Capetian dynasty (987–1792) / House of Capet (987–1328)"
+			},
+			"label": "Louis VII of France"
+		}
+	]
+}
