@@ -1,0 +1,14 @@
+{ "rulerFixes": {
+	"drop": ["Q229828", "Q559768", "Q487779", "Q113173"],
+	"add": [
+		{ "name": "Vladimir Lenin", "wd": "Q1394", "wiki": "Vladimir_Lenin", "from": "1922-12-30", "to": "1924-01-21" },
+		{ "name": "Joseph Stalin", "wd": "Q855", "wiki": "Joseph_Stalin", "from": "1924-01-21", "to": "1953-03-05" },
+		{ "name": "Georgy Malenkov", "wd": "Q180588", "wiki": "Georgy_Malenkov", "from": "1953-03-05", "to": "1953-09-14" },
+		{ "name": "Nikita Khrushchev", "wd": "Q35314", "wiki": "Nikita_Khrushchev", "from": "1953-09-14", "to": "1964-10-14" },
+		{ "name": "Leonid Brezhnev", "wd": "Q765165", "wiki": "Leonid_Brezhnev", "from": "1964-10-14", "to": "1982-11-10" },
+		{ "name": "Yuri Andropov", "wd": "Q44071", "wiki": "Yuri_Andropov", "from": "1982-11-12", "to": "1984-02-09" },
+		{ "name": "Konstantin Chernenko", "wd": "Q127442", "wiki": "Konstantin_Chernenko", "from": "1984-02-13", "to": "1985-03-10" },
+		{ "name": "Mikhail Gorbachev", "wd": "Q30487", "wiki": "Mikhail_Gorbachev", "from": "1985-03-11", "to": "1991-12-25" }
+	],
+	"why": "the de facto leaders (party leaders, Malenkov between Stalin and Khrushchev), not the formal heads of the Presidium (Jo)"
+} }
