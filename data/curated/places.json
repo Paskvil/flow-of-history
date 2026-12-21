@@ -1,0 +1,5 @@
+{
+	"_": "placement Wikidata can't give: regions for items without any point, include for items outside our polity classes - read by pipeline/fetch.mjs",
+	"Q568452": { "regions": ["europe.italy", "europe.central"], "why": "Restoration Switzerland 1814-48: no point, capital or location on Wikidata" },
+	"Q7886026": { "regions": ["europe.italy", "europe.central"], "include": true, "why": "Switzerland under the Act of Mediation 1803-15: typed only as state / aspect of history" }
+}

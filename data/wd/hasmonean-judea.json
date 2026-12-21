@@ -136,7 +136,7 @@
 			"wd": "Q741187",
 			"name": "Shattuara",
 			"wiki": "Shattuara",
-			"importance": 21,
+			"importance": 22,
 			"born": "-1350~c",
 			"died": "-1300~c",
 			"office": "Q12097",
@@ -2442,7 +2442,7 @@
 			"name": "Ælfweard of Wessex",
 			"wiki": "Ælfweard_of_Wessex",
 			"importance": 45,
-			"born": "904",
+			"born": "900",
 			"died": "924-08-07",
 			"office": "Q12097",
 			"from": "924-07-22",
@@ -3022,7 +3022,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1165",
+			"born": "1166",
 			"died": "1228",
 			"office": "Q12097",
 			"from": "1217",
@@ -3693,7 +3693,7 @@
 			"name": "Constantine I of Kakheti",
 			"wiki": "Constantine_I_of_Kakheti",
 			"importance": 11,
-			"born": "1566",
+			"born": "1567",
 			"died": "1605-10-22",
 			"office": "Q12097",
 			"from": "1605",
@@ -4074,7 +4074,7 @@
 			"name": "Levan of Kartli",
 			"wiki": "Prince_Levan_of_Kartli",
 			"importance": 10,
-			"born": "1660",
+			"born": "1653",
 			"died": "1709-07-13",
 			"office": "Q12097",
 			"from": "1709",
@@ -4416,7 +4416,7 @@
 			"wd": "Q15810682",
 			"name": "Friedrich Wilhelm Felix von Schwerin",
 			"importance": 1,
-			"born": "1740-05-06",
+			"born": "1740-05-01",
 			"died": "1809-05-12",
 			"office": "Q11247470",
 			"from": "1796-01-29"
@@ -4986,7 +4986,7 @@
 			"wiki": "Harris_Flanagin",
 			"importance": 12,
 			"born": "1817-11-03",
-			"died": "1874-09-23",
+			"died": "1874-10-23",
 			"office": "Q11247470",
 			"from": "1862-03-08",
 			"to": "1862-11-08"
@@ -6985,7 +6985,7 @@
 			"name": "Rudolf Niemczyk",
 			"importance": 2,
 			"born": "1894",
-			"died": "1964",
+			"died": "1964-11-14",
 			"office": "Q11247470",
 			"from": "1921-04",
 			"to": "1921-06"
@@ -9214,6 +9214,16 @@
 			"born": "1932-06-09",
 			"office": "Q11247470",
 			"from": "1982-02",
+			"to": "1980-02"
+		},
+		{
+			"wd": "Q137835093",
+			"name": "Archer L. Durham",
+			"wiki": "Archer_L._Durham",
+			"importance": 2,
+			"born": "1932-06-09",
+			"office": "Q11247470",
+			"from": "1982-02",
 			"to": "1979-02"
 		},
 		{
@@ -9235,16 +9245,6 @@
 			"office": "Q11247470",
 			"from": "1982-02",
 			"to": "1982-02"
-		},
-		{
-			"wd": "Q137835093",
-			"name": "Archer L. Durham",
-			"wiki": "Archer_L._Durham",
-			"importance": 2,
-			"born": "1932-06-09",
-			"office": "Q11247470",
-			"from": "1982-02",
-			"to": "1980-02"
 		},
 		{
 			"wd": "Q137835093",
@@ -11947,7 +11947,7 @@
 			"wd": "Q51676",
 			"name": "Aaron",
 			"wiki": "Aaron",
-			"importance": 95,
+			"importance": 96,
 			"born": "-1395",
 			"died": "-1273",
 			"office": "Q51677"
@@ -12025,7 +12025,7 @@
 			"wd": "Q321804",
 			"name": "Abiathar",
 			"wiki": "Abiathar",
-			"importance": 27,
+			"importance": 28,
 			"born": "-1000~c",
 			"died": "-900~c",
 			"office": "Q51677"
@@ -12154,7 +12154,7 @@
 			"wd": "Q400257",
 			"name": "Ahimelech",
 			"wiki": "Ahimelech",
-			"importance": 23,
+			"importance": 24,
 			"office": "Q51677"
 		},
 		{
@@ -12167,7 +12167,7 @@
 			"wd": "Q4695144",
 			"name": "Ahitub",
 			"wiki": "Ahitub_(High_Priest)",
-			"importance": 8,
+			"importance": 9,
 			"office": "Q51677"
 		},
 		{
@@ -12380,7 +12380,7 @@
 			"name": "Álmos, Duke of Nitra",
 			"wiki": "Prince_Álmos",
 			"importance": 23,
-			"born": "1074",
+			"born": "1075",
 			"died": "1129-09-01",
 			"office": "Q12097"
 		},
@@ -12604,7 +12604,7 @@
 			"name": "Ariel Sharon",
 			"wiki": "Ariel_Sharon",
 			"importance": 119,
-			"born": "1928-02-27",
+			"born": "1928-02-26",
 			"died": "2014-01-11",
 			"office": "Q11247470"
 		},
@@ -13372,15 +13372,15 @@
 			"office": "Q12097"
 		},
 		{
-			"wd": "Q19819302",
-			"name": "Daunus",
-			"importance": 4,
-			"office": "Q12097"
-		},
-		{
 			"wd": "Q902517",
 			"name": "Daunus",
 			"importance": 10,
+			"office": "Q12097"
+		},
+		{
+			"wd": "Q19819302",
+			"name": "Daunus",
+			"importance": 4,
 			"office": "Q12097"
 		},
 		{
@@ -14118,7 +14118,7 @@
 			"wd": "Q57327",
 			"name": "Hassanal Bolkiah I of Brunei",
 			"wiki": "Hassanal_Bolkiah",
-			"importance": 93,
+			"importance": 94,
 			"born": "1946-07-15",
 			"office": "Q12097"
 		},
@@ -15077,7 +15077,7 @@
 			"name": "Lobengula",
 			"wiki": "Lobengula",
 			"importance": 21,
-			"born": "1845",
+			"born": "1833",
 			"died": "1894",
 			"office": "Q12097"
 		},
@@ -15875,7 +15875,7 @@
 			"wd": "Q128063",
 			"name": "Phinehas",
 			"wiki": "Phinehas",
-			"importance": 27,
+			"importance": 28,
 			"office": "Q51677"
 		},
 		{
@@ -16497,7 +16497,7 @@
 			"wiki": "Saint_Judicael",
 			"importance": 11,
 			"born": "590",
-			"died": "658-12-20",
+			"died": "647",
 			"office": "Q12097"
 		},
 		{
@@ -16636,7 +16636,7 @@
 			"wd": "Q83680",
 			"name": "Sher Shah Suri",
 			"wiki": "Sher_Shah_Suri",
-			"importance": 52,
+			"importance": 53,
 			"born": "1472",
 			"died": "1545-06-01",
 			"office": "Q12097"

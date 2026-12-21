@@ -1,0 +1,42 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q3299840",
+			"name": "Progon, Lord of Kruja",
+			"from": "1190",
+			"to": "1198",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Progon,_Lord_of_Kruja"
+		},
+		{
+			"wd": "Q3291896",
+			"name": "Gjin Progoni",
+			"from": "1198",
+			"to": "1208",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Gjin_Progoni"
+		},
+		{
+			"wd": "Q3291632",
+			"name": "Demetrio Progoni",
+			"from": "1208",
+			"to": "1216",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Demetrio_Progoni",
+			"label": "Dimitri Progoni"
+		}
+	]
+}

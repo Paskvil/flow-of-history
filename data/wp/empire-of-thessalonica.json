@@ -1,0 +1,55 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q371668",
+			"name": "Theodore Komnenos Doukas",
+			"from": "1224",
+			"to": "1230",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Theodore_Komnenos_Doukas"
+		},
+		{
+			"wd": "Q1225297",
+			"name": "Manuel Doukas",
+			"from": "1230",
+			"to": "1237",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Manuel_Doukas",
+			"label": "Manuel Komnenos Doukas"
+		},
+		{
+			"wd": "Q2614074",
+			"name": "John Komnenos Doukas",
+			"from": "1237",
+			"to": "1244",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "John_Komnenos_Doukas"
+		},
+		{
+			"wd": "Q2335724",
+			"name": "Demetrios Angelos Doukas",
+			"from": "1244",
+			"to": "1246",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Demetrios_Angelos_Doukas",
+			"label": "Dimitrios Angelos Doukas"
+		}
+	]
+}

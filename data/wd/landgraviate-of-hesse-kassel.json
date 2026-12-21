@@ -136,7 +136,7 @@
 			"name": "Bertold von Henneberg-Römhild",
 			"wiki": "Berthold_von_Henneberg",
 			"importance": 11,
-			"born": "1442",
+			"born": "1441",
 			"died": "1504-12-31",
 			"office": "Q22722",
 			"from": "1484"
@@ -456,7 +456,7 @@
 			"wd": "Q62878",
 			"name": "Charles II, Elector Palatine",
 			"wiki": "Charles_II,_Elector_Palatine",
-			"importance": 27,
+			"importance": 28,
 			"born": "1651-03-31",
 			"died": "1685-05-26",
 			"office": "Q22722"
@@ -668,6 +668,15 @@
 			"office": "Q22722"
 		},
 		{
+			"wd": "Q447798",
+			"name": "Ferdinand, Landgrave of Hesse-Homburg",
+			"wiki": "Ferdinand,_Landgrave_of_Hesse-Homburg",
+			"importance": 15,
+			"born": "1783-04-26",
+			"died": "1866-03-24",
+			"office": "Q841633"
+		},
+		{
 			"wd": "Q130834",
 			"name": "Francis II, Holy Roman Emperor",
 			"wiki": "Francis_II,_Holy_Roman_Emperor",
@@ -713,6 +722,15 @@
 			"office": "Q22722"
 		},
 		{
+			"wd": "Q819606",
+			"name": "Frederick I, Landgrave of Hesse-Homburg",
+			"wiki": "Frederick_I_of_Hesse-Homburg",
+			"importance": 19,
+			"born": "1585-03-05",
+			"died": "1638-05-09",
+			"office": "Q841633"
+		},
+		{
 			"wd": "Q33550",
 			"name": "Frederick II of Prussia",
 			"wiki": "Frederick_the_Great",
@@ -740,6 +758,15 @@
 			"office": "Q22722"
 		},
 		{
+			"wd": "Q560753",
+			"name": "Frederick II, Landgrave of Hesse-Homburg",
+			"wiki": "Frederick_II_of_Hesse-Homburg",
+			"importance": 17,
+			"born": "1633-03-30",
+			"died": "1708-01-23",
+			"office": "Q841633"
+		},
+		{
 			"wd": "Q62171",
 			"name": "Frederick III of the Palatinate",
 			"wiki": "Frederick_III,_Elector_Palatine",
@@ -749,6 +776,15 @@
 			"office": "Q22722"
 		},
 		{
+			"wd": "Q565815",
+			"name": "Frederick III, Landgrave of Hesse-Homburg",
+			"wiki": "Frederick_III_of_Hesse-Homburg",
+			"importance": 15,
+			"born": "1673-05-19",
+			"died": "1746-06-08",
+			"office": "Q841633"
+		},
+		{
 			"wd": "Q86022",
 			"name": "Frederick IV of Wied",
 			"wiki": "Friedrich_IV_of_Wied",
@@ -756,6 +792,15 @@
 			"born": "1518",
 			"died": "1569-01-02",
 			"office": "Q22722"
+		},
+		{
+			"wd": "Q214050",
+			"name": "Frederick V, Landgrave of Hesse-Homburg",
+			"wiki": "Frederick_V_of_Hesse-Homburg",
+			"importance": 19,
+			"born": "1748-01-30",
+			"died": "1820-01-20",
+			"office": "Q841633"
 		},
 		{
 			"wd": "Q654867",
@@ -825,8 +870,8 @@
 			"name": "Gebhard Truchsess of Waldburg",
 			"wiki": "Gebhard_Truchsess_von_Waldburg",
 			"importance": 17,
-			"born": "1547-11-20",
-			"died": "1601-05-21",
+			"born": "1547-11-10",
+			"died": "1601-05-31",
 			"office": "Q22722"
 		},
 		{
@@ -837,6 +882,15 @@
 			"born": "1573-09-18",
 			"died": "1629-07-06",
 			"office": "Q22722"
+		},
+		{
+			"wd": "Q315405",
+			"name": "George Christian, Landgrave of Hesse-Homburg",
+			"wiki": "George_Christian,_Landgrave_of_Hesse-Homburg",
+			"importance": 12,
+			"born": "1626-12-10",
+			"died": "1677-08-01",
+			"office": "Q841633"
 		},
 		{
 			"wd": "Q159679",
@@ -863,6 +917,15 @@
 			"born": "1230",
 			"died": "1305-03-05",
 			"office": "Q22722"
+		},
+		{
+			"wd": "Q464829",
+			"name": "Gustav, Landgrave of Hesse-Homburg",
+			"wiki": "Gustav,_Landgrave_of_Hesse-Homburg",
+			"importance": 14,
+			"born": "1781-02-17",
+			"died": "1848-09-08",
+			"office": "Q841633"
 		},
 		{
 			"wd": "Q314874",
@@ -1313,6 +1376,15 @@
 			"office": "Q22722"
 		},
 		{
+			"wd": "Q539535",
+			"name": "Louis William, Landgrave of Hesse-Homburg",
+			"wiki": "Louis_William,_Landgrave_of_Hesse-Homburg",
+			"importance": 12,
+			"born": "1770-08-29",
+			"died": "1839-01-19",
+			"office": "Q841633"
+		},
+		{
 			"wd": "Q234379",
 			"name": "Maria Antonia of Austria",
 			"wiki": "Maria_Antonia_of_Austria",
@@ -1654,7 +1726,7 @@
 			"name": "Wenceslaus III of Bohemia",
 			"wiki": "Wenceslaus_III_of_Bohemia",
 			"importance": 45,
-			"born": "1289-10-06",
+			"born": "1289-10-13",
 			"died": "1306-08-12",
 			"office": "Q22722"
 		},

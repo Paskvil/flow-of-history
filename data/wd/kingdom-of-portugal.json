@@ -49,9 +49,54 @@
 	],
 	"offices": [
 		{
+			"wd": "Q113672517",
+			"name": "Co-Monarch of Portugal",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q16141594",
+			"name": "Count of Torre",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q17280017",
+			"name": "Count of Praia and Monforte",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q17318402",
+			"name": "Count of Tojal",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q51711012",
+			"name": "King of Portugal and the Algarves",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q5176765",
+			"name": "Count of Marialva",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q5176802",
+			"name": "Count of Vimioso",
+			"via": "P1001"
+		},
+		{
 			"wd": "Q58800860",
 			"name": "Monarch of Portugal",
-			"via": "P1906"
+			"via": "P1001"
+		},
+		{
+			"wd": "Q9841317",
+			"name": "Count of Alto Mearim",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q9842313",
+			"name": "Count of Cuba",
+			"via": "P1001"
 		}
 	],
 	"rulers": [
@@ -419,6 +464,17 @@
 			"to": "1853-11-15"
 		},
 		{
+			"wd": "Q60721",
+			"name": "Ferdinand II of Portugal",
+			"wiki": "Ferdinand_II_of_Portugal",
+			"importance": 47,
+			"born": "1816-10-29",
+			"died": "1885-12-15",
+			"office": "Q113672517",
+			"from": "1837",
+			"to": "1853"
+		},
+		{
 			"wd": "Q156048",
 			"name": "Pedro V of Portugal",
 			"wiki": "Pedro_V_of_Portugal",
@@ -461,6 +517,15 @@
 			"office": "Q58800860",
 			"from": "1908",
 			"to": "1910"
+		},
+		{
+			"wd": "Q964094",
+			"name": "Pedro III of Portugal",
+			"wiki": "Peter_III_of_Portugal",
+			"importance": 65,
+			"born": "1717-07-05",
+			"died": "1786-05-25",
+			"office": "Q113672517"
 		}
 	]
 }

@@ -1,0 +1,17 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q242436",
+			"name": "Mindaugas",
+			"from": "1251-07-17",
+			"to": "1263-09-12",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Mindaugas"
+		}
+	]
+}

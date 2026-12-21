@@ -36,7 +36,7 @@
 			"wd": "Q1025598",
 			"name": "Nehemiah",
 			"wiki": "Nehemiah",
-			"importance": 42,
+			"importance": 43,
 			"born": "-472",
 			"died": "-402",
 			"office": "Q132050",
@@ -271,7 +271,7 @@
 			"wd": "Q3111412",
 			"name": "Timurtash",
 			"wiki": "Timurtash",
-			"importance": 11,
+			"importance": 12,
 			"born": "1298",
 			"died": "1328",
 			"office": "Q132050",
@@ -1097,7 +1097,7 @@
 			"name": "Pierre Dugua, Sieur de Mons",
 			"wiki": "Pierre_Dugua,_Sieur_de_Mons",
 			"importance": 12,
-			"born": "1560",
+			"born": "1558",
 			"died": "1628-02-22",
 			"office": "Q132050",
 			"from": "1610",
@@ -2148,7 +2148,7 @@
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
 			"born": "1754",
-			"died": "1822",
+			"died": "1822-05-04",
 			"office": "Q132050",
 			"from": "1760",
 			"to": "1775"
@@ -2423,7 +2423,7 @@
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
 			"born": "1754",
-			"died": "1822",
+			"died": "1822-05-04",
 			"office": "Q132050",
 			"from": "1789",
 			"to": "1792"
@@ -2496,7 +2496,7 @@
 			"wd": "Q5602672",
 			"name": "Carl Carlheim-Gyllensköld",
 			"importance": 1,
-			"born": "1768-04-23",
+			"born": "1768",
 			"died": "1819-02-18",
 			"office": "Q132050",
 			"from": "1798",
@@ -2545,17 +2545,6 @@
 			"to": "1806"
 		},
 		{
-			"wd": "Q2201389",
-			"name": "Jan Willem Janssens",
-			"wiki": "Jan_Willem_Janssens",
-			"importance": 12,
-			"born": "1762-10-12",
-			"died": "1838-05-23",
-			"office": "Q132050",
-			"from": "1802",
-			"to": "1806"
-		},
-		{
 			"wd": "Q34319167",
 			"name": "Willem Hendrik Rink",
 			"office": "Q132050",
@@ -2600,6 +2589,15 @@
 			"office": "Q132050",
 			"from": "1806",
 			"to": "1808"
+		},
+		{
+			"wd": "Q142831351",
+			"name": "Louis de Beer",
+			"born": "1777-12-17",
+			"died": "1823",
+			"office": "Q132050",
+			"from": "1806",
+			"to": "1814"
 		},
 		{
 			"wd": "Q3035750",
@@ -2692,6 +2690,16 @@
 			"office": "Q132050",
 			"from": "1813-06-17",
 			"to": "1813-12-19"
+		},
+		{
+			"wd": "Q2327108",
+			"name": "Jan Maximiliaan van Tuyll van Serooskerken van Vleuten",
+			"importance": 2,
+			"born": "1771-10-13",
+			"died": "1843-11-25",
+			"office": "Q132050",
+			"from": "1814",
+			"to": "1828"
 		},
 		{
 			"wd": "Q21109010",
@@ -2879,6 +2887,16 @@
 			"office": "Q132050",
 			"from": "1826",
 			"to": "1840"
+		},
+		{
+			"wd": "Q2327108",
+			"name": "Jan Maximiliaan van Tuyll van Serooskerken van Vleuten",
+			"importance": 2,
+			"born": "1771-10-13",
+			"died": "1843-11-25",
+			"office": "Q132050",
+			"from": "1828",
+			"to": "1839"
 		},
 		{
 			"wd": "Q717801",
@@ -3194,7 +3212,7 @@
 			"wd": "Q157040",
 			"name": "Lajos Kossuth",
 			"wiki": "Lajos_Kossuth",
-			"importance": 65,
+			"importance": 66,
 			"born": "1802-09-19",
 			"died": "1894-03-20",
 			"office": "Q132050",
@@ -3307,7 +3325,7 @@
 			"name": "Rudolf von Braunschweig",
 			"importance": 2,
 			"born": "1820-11-18",
-			"died": "1888-08-24",
+			"died": "1888-12-24",
 			"office": "Q132050",
 			"from": "1860-08-15",
 			"to": "1864-06-24"
@@ -4198,7 +4216,7 @@
 			"wiki": "Félix_Éboué",
 			"importance": 21,
 			"born": "1884-12-26",
-			"died": "1944-03-17",
+			"died": "1944-05-17",
 			"office": "Q132050",
 			"from": "1938-07",
 			"to": "1940-11-12"
@@ -4223,6 +4241,17 @@
 			"office": "Q132050",
 			"from": "1939-10-26",
 			"to": "1942-01-22"
+		},
+		{
+			"wd": "Q28042882",
+			"name": "José Bermejo López",
+			"wiki": "José_Bermejo_López",
+			"importance": 5,
+			"born": "1894",
+			"died": "1971",
+			"office": "Q132050",
+			"from": "1940-05-31",
+			"to": "1949-08-17"
 		},
 		{
 			"wd": "Q110045726",
@@ -5202,6 +5231,15 @@
 			"from": "2018-01-28"
 		},
 		{
+			"wd": "Q142825512",
+			"name": "Q142825512",
+			"importance": 1,
+			"born": "1981-07-02",
+			"office": "Q132050",
+			"from": "2018-05-14",
+			"to": "2020-11-20"
+		},
+		{
 			"wd": "Q61367325",
 			"name": "I Made Agus Mahayastra",
 			"importance": 2,
@@ -5401,7 +5439,7 @@
 			"wd": "Q5963890",
 			"name": "Abdollah Mirza",
 			"wiki": "Abdollah_Mirza_Dara",
-			"importance": 6,
+			"importance": 8,
 			"born": "1796-11-25",
 			"died": "1846-06-18",
 			"office": "Q132050"
@@ -6005,7 +6043,7 @@
 			"wd": "Q59211077",
 			"name": "Cleitinho",
 			"wiki": "Cleitinho",
-			"importance": 6,
+			"importance": 7,
 			"born": "1982-04-15",
 			"office": "Q132050"
 		},
@@ -6014,7 +6052,7 @@
 			"name": "Cola de Montfort",
 			"importance": 3,
 			"born": "1415",
-			"died": "1478-08",
+			"died": "1495",
 			"office": "Q132050"
 		},
 		{
@@ -6218,7 +6256,7 @@
 			"name": "Étienne Pézard de la Tousche Champlain",
 			"wiki": "Étienne_Pézard_de_la_Tousche_Champlain",
 			"importance": 2,
-			"born": "1624",
+			"born": "1621-05-31",
 			"died": "1696",
 			"office": "Q132050"
 		},
@@ -6797,7 +6835,7 @@
 			"name": "Hyacinthe van der Fosse",
 			"importance": 2,
 			"born": "1770-10-02",
-			"died": "1834-09-12",
+			"died": "1834-09-18",
 			"office": "Q132050"
 		},
 		{
@@ -7110,15 +7148,6 @@
 			"office": "Q132050"
 		},
 		{
-			"wd": "Q28042882",
-			"name": "José Bermejo López",
-			"wiki": "José_Bermejo_López",
-			"importance": 5,
-			"born": "1894",
-			"died": "1971",
-			"office": "Q132050"
-		},
-		{
 			"wd": "Q10310718",
 			"name": "José da Trindade Prado",
 			"importance": 1,
@@ -7385,7 +7414,7 @@
 			"wiki": "Laurent_de_Gorrevod",
 			"importance": 8,
 			"born": "1470",
-			"died": "1529-08-16",
+			"died": "1529",
 			"office": "Q132050"
 		},
 		{
@@ -7854,7 +7883,7 @@
 			"wd": "Q1025598",
 			"name": "Nehemiah",
 			"wiki": "Nehemiah",
-			"importance": 42,
+			"importance": 43,
 			"born": "-472",
 			"died": "-402",
 			"office": "Q132050"
@@ -8093,6 +8122,11 @@
 			"importance": 1,
 			"born": "-800~c",
 			"died": "-800~c",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q115209511",
+			"name": "Q115209511",
 			"office": "Q132050"
 		},
 		{
@@ -8760,6 +8794,15 @@
 			"wiki": "Sahibzada_Mohammad_Khurshid",
 			"importance": 4,
 			"born": "1901-07-21",
+			"office": "Q132050"
+		},
+		{
+			"wd": "Q579059",
+			"name": "Salamullah Javid",
+			"wiki": "Salamullah_Javid",
+			"importance": 8,
+			"born": "1900",
+			"died": "1986",
 			"office": "Q132050"
 		},
 		{

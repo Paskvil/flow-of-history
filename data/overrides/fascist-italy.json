@@ -1,0 +1,3 @@
+{ "periodOf": "kingdom-of-italy", "rulerFixes": { "add": [
+	{ "name": "Benito Mussolini", "wd": "Q23559", "wiki": "Benito_Mussolini", "from": "1922-10-31", "to": "1943-07-25" }
+], "why": "de facto ruler next to Victor Emmanuel III (Jo)" } }

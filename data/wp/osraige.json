@@ -1,0 +1,442 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"name": "Colmán Mór",
+			"from": "574?",
+			"to": "574?",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Feradach Finn mac Duach",
+			"from": "574",
+			"to": "583",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Colmán mac Feradaig",
+			"from": "583",
+			"to": "603",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Rónán Rígflaith",
+			"from": "603",
+			"to": "624",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Scannlan Mór mac Cinn Fáelad",
+			"from": "624",
+			"to": "644",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Crundmáol",
+			"from": "644",
+			"to": "656",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Fáelán mac Crundmaíl",
+			"from": "656",
+			"to": "660",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Tuaim Snámha",
+			"from": "660",
+			"to": "678",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q5511384",
+			"name": "Fáelchar ua Máele Ódrain",
+			"from": "678",
+			"to": "693",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Fáelchar_ua_Máele_Ódrain"
+		},
+		{
+			"wd": "Q5202787",
+			"name": "Cú Cherca mac Fáeláin",
+			"from": "693",
+			"to": "712",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cú_Cherca_mac_Fáeláin"
+		},
+		{
+			"name": "Fland mac Congaile",
+			"from": "712",
+			"to": "715",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q27957691",
+			"name": "Ailill mac Fáeláin",
+			"from": "715",
+			"to": "728",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Ailill_mac_Fáeláin"
+		},
+		{
+			"wd": "Q5058224",
+			"name": "Cellach mac Fáelchair",
+			"from": "728",
+			"to": "735",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cellach_mac_Fáelchair"
+		},
+		{
+			"wd": "Q5467211",
+			"name": "Forbasach mac Ailella",
+			"from": "735",
+			"to": "740",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Forbasach_mac_Ailella"
+		},
+		{
+			"wd": "Q4766151",
+			"name": "Anmchad mac Con Cherca",
+			"from": "740",
+			"to": "761",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Anmchad_mac_Con_Cherca"
+		},
+		{
+			"wd": "Q7862289",
+			"name": "Tóim Snáma mac Flainn",
+			"from": "761",
+			"to": "770",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Tóim_Snáma_mac_Flainn"
+		},
+		{
+			"wd": "Q5320439",
+			"name": "Dúngal mac Cellaig",
+			"from": "770",
+			"to": "772",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Dúngal_mac_Cellaig"
+		},
+		{
+			"wd": "Q5511386",
+			"name": "Fáelán mac Forbasaig",
+			"from": "772",
+			"to": "786",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Fáelán_mac_Forbasaig"
+		},
+		{
+			"wd": "Q5444126",
+			"name": "Fergal mac Anmchada",
+			"from": "786",
+			"to": "802",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Fergal_mac_Anmchada"
+		},
+		{
+			"wd": "Q20639052",
+			"name": "Dúngal mac Fergaile",
+			"from": "802",
+			"to": "842",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Dúngal_mac_Fergaile"
+		},
+		{
+			"wd": "Q773609",
+			"name": "Cerball mac Dúnlainge",
+			"from": "842",
+			"to": "888",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cerball_mac_Dúnlainge"
+		},
+		{
+			"wd": "Q20713330",
+			"name": "Riacan mac Dúnlainge",
+			"from": "888",
+			"to": "894",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Riacan_mac_Dúnlainge",
+			"label": "Riagan mac Dúnlainge"
+		},
+		{
+			"name": "Diarmait mac Cerbaill",
+			"from": "894",
+			"to": "905",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q20713310",
+			"name": "Cellach mac Cerbaill",
+			"from": "905",
+			"to": "908",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cellach_mac_Cerbaill"
+		},
+		{
+			"name": "Diarmait mac Cerbaill",
+			"from": "908",
+			"to": "928",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Cuilen mac Cellaig",
+			"from": "928",
+			"to": "933",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q106046254",
+			"name": "Donnchad mac Cellaig",
+			"from": "934",
+			"to": "976",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Donnchad_mac_Cellaig"
+		},
+		{
+			"wd": "Q30323879",
+			"name": "Gilla Pátraic mac Donnchada",
+			"from": "976",
+			"to": "996",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Gilla_Pátraic_mac_Donnchada"
+		},
+		{
+			"name": "Cellach mac Diarmata",
+			"from": "996",
+			"to": "1003",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"wd": "Q17132117",
+			"name": "Donnchad mac Gilla Pátraic",
+			"from": "1003",
+			"to": "1039",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Donnchad_mac_Gilla_Pátraic",
+			"label": "Donnchad mac Gilla Pádraig"
+		},
+		{
+			"name": "Gilla Patráic mac Donnchada",
+			"from": "1039",
+			"to": "1055",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Domnall mac Gilla Pátraic",
+			"from": "1055",
+			"to": "1072",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Donnchad mac Domnaill",
+			"from": "1072",
+			"to": "1090",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Gilla Pátraic Ruad",
+			"from": "1090",
+			"to": "1103",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Cerball",
+			"from": "1103",
+			"to": "1113",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Cerball"
+		},
+		{
+			"name": "Murchad Mac Murchada",
+			"from": "1123",
+			"to": "1126",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Gilla Patráic mac Domnaill Mac Gilla Patráic",
+			"from": "1126",
+			"to": "1146",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Cerball mac Domnaill Mac Gilla Patraic",
+			"from": "1146",
+			"to": "1163",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Donnchad mac Gilla Patráic Mac Gilla Patráic",
+			"from": "1151",
+			"to": "1162",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		},
+		{
+			"name": "Donchadh Ua Donoghoe Mac Gilla Patráic",
+			"from": "1162",
+			"to": "1185",
+			"src": {
+				"page": "",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			}
+		}
+	]
+}

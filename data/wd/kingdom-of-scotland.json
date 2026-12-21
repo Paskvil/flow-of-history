@@ -143,7 +143,7 @@
 			"name": "Dub",
 			"wiki": "Dub,_King_of_Scotland",
 			"importance": 35,
-			"born": "1000~c",
+			"born": "930",
 			"died": "967",
 			"office": "Q12716207",
 			"from": "962",
@@ -215,21 +215,21 @@
 			"to": "1040"
 		},
 		{
+			"wd": "Q3841958",
+			"name": "Macbeth",
+			"wiki": "Macbeth_(Gargoyles)",
+			"importance": 2,
+			"office": "Q12716207",
+			"from": "1040",
+			"to": "1057"
+		},
+		{
 			"wd": "Q244403",
 			"name": "Macbeth",
 			"wiki": "Macbeth,_King_of_Scotland",
 			"importance": 56,
 			"born": "1005",
 			"died": "1057-08-21",
-			"office": "Q12716207",
-			"from": "1040",
-			"to": "1057"
-		},
-		{
-			"wd": "Q3841958",
-			"name": "Macbeth",
-			"wiki": "Macbeth_(Gargoyles)",
-			"importance": 2,
 			"office": "Q12716207",
 			"from": "1040",
 			"to": "1057"
@@ -394,7 +394,7 @@
 			"wiki": "John_Balliol",
 			"importance": 46,
 			"born": "1249",
-			"died": "1314-12-03",
+			"died": "1313",
 			"office": "Q12716207",
 			"from": "1292-11-24",
 			"to": "1296-07-17"

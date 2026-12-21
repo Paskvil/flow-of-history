@@ -17,6 +17,10 @@ const NOT_HEAD = /\b(chamber|senate|parliament|assembly|congress|deputies|diet|c
 const OUT = new URL("../data/wd/", import.meta.url);
 const regions = JSON.parse(await readFile(new URL("../data/regions.json", import.meta.url), "utf8")).regions;
 const boxes = leafRegions(regions);
+// curated placement: regions for items without any point, include for items outside our polity classes
+const places = Object.fromEntries(
+	Object.entries(JSON.parse(await readFile(new URL("../data/curated/places.json", import.meta.url), "utf8"))).filter(([k]) => k !== "_"),
+);
 
 const log = (...a) => console.log(...a);
 const group = (rows, key) => rows.reduce((m, r) => (m.get(r[key]) ?? m.set(r[key], []).get(r[key])).push(r) && m, new Map());
@@ -30,6 +34,9 @@ log(`  ${classes.length}`);
 // 2. polities with enough sitelinks and an English article
 log("polities");
 const found = await batched(classes, 25, (v) => `SELECT DISTINCT ?item ?n WHERE { VALUES ?cls { ${v} } ?item wdt:P31 ?cls ; wikibase:sitelinks ?n . FILTER(?n >= ${MIN_SITELINKS}) }`);
+const included = Object.keys(places).filter((id) => places[id].include);
+if (included.length)
+	found.push(...(await query(`SELECT ?item ?n WHERE { VALUES ?item { ${included.map((id) => `wd:${id}`).join(" ")} } ?item wikibase:sitelinks ?n }`)));
 const sitelinks = new Map(found.map((r) => [r.item, Number(r.n)]));
 const named = await batched([...sitelinks.keys()], 800, (v) => `SELECT ?item ?label ?title WHERE { VALUES ?item { ${v} }
 	?w schema:about ?item ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title .
@@ -57,9 +64,14 @@ for (const r of own) {
 }
 const unplaced = [];
 for (const [id, p] of polities) {
+	if (places[id]?.regions) {
+		Object.assign(p, { regions: places[id].regions, pointFrom: "curated" });
+		continue;
+	}
 	if (!p.point) unplaced.push(p);
 	if (!p.point || !boxes.some((b) => inBox(p.point, b.box))) polities.delete(id);
 }
+for (const id of Object.keys(places)) if (!polities.has(id)) log(`  warning: ${id} in places.json not found (no English article, or under ${MIN_SITELINKS} sitelinks)`);
 log(`  ${polities.size} in our regions, ${unplaced.length} without any point (see .cache/unplaced.json)`);
 await writeFile(new URL("../.cache/unplaced.json", import.meta.url), JSON.stringify(unplaced.sort((a, b) => b.importance - a.importance), null, 1));
 const scope = [...polities.keys()];
@@ -145,13 +157,13 @@ const holders = await batched([...offices.keys()], 150, (v) => `SELECT ?office ?
 	OPTIONAL { ?st pq:P1480 ?circa } }`);
 const people = [...new Set(holders.map((r) => r.person))];
 const personInfo = new Map();
-for (const r of await batched(people, 1500, (v) => `SELECT ?p ?label ?title ?n WHERE { VALUES ?p { ${v} }
+for (const r of await batched(people, 500, (v) => `SELECT ?p ?label ?title ?n WHERE { VALUES ?p { ${v} }
 	OPTIONAL { ?p wikibase:sitelinks ?n }
 	OPTIONAL { ?p rdfs:label ?label FILTER(LANG(?label) = "en") }
 	OPTIONAL { ?w schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`))
 	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_"), importance: Number(r.n ?? 0) });
 // birth and death, with precision (several values: the preferred one, else the earliest)
-const lifeRows = await batched(people, 1500, (v) => `SELECT ?p ?which ?t ?prec ?rank WHERE { VALUES ?p { ${v} }
+const lifeRows = await batched(people, 500, (v) => `SELECT ?p ?which ?t ?prec ?rank WHERE { VALUES ?p { ${v} }
 	VALUES (?prop ?psv ?which) { (p:P569 psv:P569 "born") (p:P570 psv:P570 "died") }
 	?p ?prop ?st . ?st ?psv ?v ; wikibase:rank ?rank . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
 	FILTER(?rank != wikibase:DeprecatedRank) }`);
@@ -227,8 +239,8 @@ for (const p of polities.values()) {
 	p.rel?.sort((a, b) => a.type.localeCompare(b.type) || a.wd.localeCompare(b.wd));
 	p.offices?.sort((a, b) => a.wd.localeCompare(b.wd));
 	p.memberOf?.sort((a, b) => yearOf(a.from) - yearOf(b.from) || a.name.localeCompare(b.name));
-	const { wd, name, wiki, importance, state, from, to, point, pointFrom, offices: o, rel: r, memberOf, rulers } = p;
-	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, rel: r, memberOf, offices: o, rulers };
+	const { wd, name, wiki, importance, state, from, to, point, pointFrom, regions: rg, offices: o, rel: r, memberOf, rulers } = p;
+	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, regions: rg, rel: r, memberOf, offices: o, rulers };
 	await writeFile(new URL(`${slugify(wiki)}.json`, OUT), JSON.stringify(doc, null, "\t") + "\n");
 }
 log(`wrote ${polities.size} polities to data/wd/`);

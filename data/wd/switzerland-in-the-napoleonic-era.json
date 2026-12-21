@@ -1,0 +1,23 @@
+{
+	"wd": "Q7886026",
+	"name": "Switzerland in the Napoleonic era",
+	"wiki": "Switzerland_in_the_Napoleonic_era",
+	"importance": 13,
+	"from": "1803-03-10",
+	"to": "1815-08-07",
+	"pointFrom": "curated",
+	"regions": [
+		"europe.italy",
+		"europe.central"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q568452"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q206696"
+		}
+	]
+}

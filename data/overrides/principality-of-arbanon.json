@@ -1,1 +1,1 @@
-{ "to": "1216", "nominalTo": "1255", "why": "lost its independence to Epirus in 1216 (Jo)" }
+{ "to": "1216", "nominalTo": "1255", "rel": [{ "type": "followedBy", "wd": "Q187684" }], "why": "lost its independence to Epirus in 1216 (Jo)" }

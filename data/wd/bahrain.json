@@ -39,7 +39,7 @@
 			"name": "Khalīfah ibn Muḥammad",
 			"importance": 3,
 			"born": "1708",
-			"died": "1783",
+			"died": "1783-11-26",
 			"office": "Q42719346",
 			"from": "1772",
 			"to": "1783"
@@ -58,8 +58,7 @@
 		{
 			"wd": "Q6409465",
 			"name": "Salman bin Ahmad Al Khalifa",
-			"wiki": "Salman_bin_Ahmad_Al_Khalifa",
-			"importance": 3,
+			"importance": 2,
 			"died": "1825",
 			"office": "Q42719346",
 			"from": "1796",
@@ -68,8 +67,7 @@
 		{
 			"wd": "Q12210774",
 			"name": "Khalifa bin Salman Al Khalifa",
-			"wiki": "Khalifa_bin_Salman_Al_Khalifa_(joint_ruler)",
-			"importance": 3,
+			"importance": 2,
 			"born": "1795",
 			"died": "1834-05-31",
 			"office": "Q42719346",
@@ -131,7 +129,7 @@
 			"name": "Salman II of Bahrain",
 			"wiki": "Salman_bin_Hamad_Al_Khalifa_(born_1894)",
 			"importance": 13,
-			"born": "1894-10-10",
+			"born": "1894",
 			"died": "1961",
 			"office": "Q42719346",
 			"from": "1942",

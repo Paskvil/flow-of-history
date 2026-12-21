@@ -89,6 +89,17 @@
 			"to": "1276-08-03"
 		},
 		{
+			"wd": "Q312311",
+			"name": "Peter III of Aragon",
+			"wiki": "Peter_III_of_Aragon",
+			"importance": 52,
+			"born": "1240",
+			"died": "1285-11-18",
+			"office": "Q58631963",
+			"from": "1276",
+			"to": "1285"
+		},
+		{
 			"wd": "Q336855",
 			"name": "Alfonso III of Aragon",
 			"wiki": "Alfonso_III_of_Aragon",

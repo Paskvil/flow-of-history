@@ -1,0 +1,27 @@
+{
+	"wd": "Q568452",
+	"name": "Restoration in Switzerland",
+	"wiki": "Restoration_and_Regeneration_in_Switzerland",
+	"importance": 14,
+	"from": "1814-04-06",
+	"to": "1848-09-12",
+	"pointFrom": "curated",
+	"regions": [
+		"europe.italy",
+		"europe.central"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q355857"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q355857"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7886026"
+		}
+	]
+}

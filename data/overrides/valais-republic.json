@@ -1,0 +1,13 @@
+{
+	"rel": [
+		{ "type": "replaces", "wd": "Q206696" },
+		{ "type": "followedBy", "wd": "Q568452" }
+	],
+	"rulerFixes": {
+		"add": [
+			{ "name": "Antoine-Marie Augustini", "from": "1802", "to": "1807" },
+			{ "name": "Leopold de Sepibus", "from": "1807", "to": "1810" }
+		]
+	},
+	"why": "split from the Helvetic Republic 1802, the French Simplon department 1810-13 isn't a polity, joined the Confederation 1815; heads have no Wikipedia page (Jo)"
+}
