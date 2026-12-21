@@ -19,7 +19,18 @@ const { manifest, polities, byId } = await loadData();
 const regions = manifest.regions;
 const hues = new Map(regions.map((r) => [r.id, r.hue ?? 0]));
 const leaves = regions.flatMap((r) => r.children ?? []);
-const checked = new Set(leaves.map((l) => l.id));
+// regions: a link's "r" wins (no "r" in a link = all), else the last visit's choice, else (first visit) Europe only
+const REGIONS_KEY = "flow-of-history.regions";
+const stored = (() => {
+	try {
+		return JSON.parse(localStorage.getItem(REGIONS_KEY) ?? "null") as string[] | null;
+	} catch {
+		return null;
+	}
+})();
+const checked = new Set(
+	location.hash.length > 1 ? leaves.map((l) => l.id) : (stored?.filter((id) => leaves.some((l) => l.id === id)) ?? leaves.filter((l) => l.id.startsWith("europe.")).map((l) => l.id)),
+);
 let pins: string[] = []; // polities whose lineage is pinned
 
 // detail: minimum number of Wikipedia languages; "with rulers" hides polities without any (concepts like "Yugoslavia")
@@ -85,6 +96,9 @@ function saveHash() {
 		const digits = timeline.ppy > 10 ? 2 : 0;
 		const h = new URLSearchParams({ from: a.toFixed(digits), to: b.toFixed(digits) });
 		if (checked.size !== leaves.length) h.set("r", [...checked].join(","));
+		try {
+			localStorage.setItem(REGIONS_KEY, JSON.stringify([...checked]));
+		} catch {} // private mode, storage off: the hash still holds it
 		if (pins.length) h.set("pin", pins.join(","));
 		if (detail !== DETAIL.major) h.set("d", String(detail));
 		if (withRulers) h.set("wr", "1");
