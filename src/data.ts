@@ -170,7 +170,7 @@ export function formatDate(s: string | null) {
 		return `${circa}${ordinal(c)} century${y > 0 ? "" : " BC"}`;
 	}
 	if (m[4] === "~m") return `${circa}${ordinal(y > 0 ? Math.ceil(y / 1000) : Math.floor((1 - y) / 1000) + 1)} millennium${y > 0 ? "" : " BC"}`;
-	const year = formatYear(y) + (m[4] === "~d" ? "s" : "");
+	const year = m[4] === "~d" ? (y > 0 ? `${y}s` : `${Math.floor((1 - y) / 10) * 10}s BC`) : formatYear(y);
 	const month = m[2] ? MONTHS[Number(m[2]) - 1] + " " : "";
 	const day = m[3] ? Number(m[3]) + " " : "";
 	return circa + day + month + year;

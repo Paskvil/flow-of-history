@@ -150,6 +150,12 @@ for (const s of sources) {
 }
 
 const span = (from, to) => {
+	if (to === from) {
+		// one date for both ends ("Mursili II (-1300~d)", "Colmán Mór (c. 574)"): the term lasts that day/month/year/decade, a circa is no length.
+		// it starts where any term with that start date starts (mid-interval), so it doesn't reach into its neighbours
+		const { y, fade } = parseDate(from.replace(/\?$/, ""));
+		return { from, to, f: round(y), ff: 0, t: round(y + Math.max(fade, 1 / 365.25)), tf: 0 };
+	}
 	const f = parseDate(from);
 	const t = to ? parseDate(to) : null;
 	return { from, to: to ?? null, f: round(f.y), ff: round(f.fade), t: t && round(t.y), tf: t && round(t.fade) };

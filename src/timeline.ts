@@ -881,4 +881,4 @@ export class Timeline {
 
 export const clamp = (x: number, a: number, b: number) => Math.min(Math.max(x, a), b);
 
-export const dateRange = (s: { from: string; to: string | null }) => `${formatDate(s.from)} – ${formatDate(s.to)}`;
+export const dateRange = (s: { from: string; to: string | null }) => (s.from === s.to ? formatDate(s.from) : `${formatDate(s.from)} – ${formatDate(s.to)}`);

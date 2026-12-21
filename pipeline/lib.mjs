@@ -52,7 +52,7 @@ export function parseDate(s) {
 	let mid, fade;
 	if (m[3]) [mid, fade] = [y + (Number(m[2]) - 1) / 12 + (Number(m[3]) - 0.5) / 365.25, 0];
 	else if (m[2]) [mid, fade] = [y + (Number(m[2]) - 0.5) / 12, 1 / 12];
-	else if (m[4] === "~d") [mid, fade] = [y + 5, 10];
+	else if (m[4] === "~d") [mid, fade] = [y > 0 ? y + 5 : -Math.floor((1 - y) / 10) * 10 - 4, 10]; // "-1330~d" = the 1330s BC = 1339-1330 BC
 	else if (m[4] === "~c") [mid, fade] = [y, 100]; // Wikidata's century year is ambiguous (1700 vs 1701), centre on it
 	else if (m[4] === "~m") [mid, fade] = [y, 1000];
 	else [mid, fade] = [y + 0.5, 1];

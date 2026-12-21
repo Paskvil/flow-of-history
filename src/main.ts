@@ -317,7 +317,7 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		const list = el("ol", { className: "rulers" });
 		for (const r of p.rulers) {
 			const from = origin(r);
-			const li = el("li", {}, el("span", {}, r.name, qid(r.wd), from ? el("em", { className: "origin", textContent: from }) : ""), el("small", { textContent: `${formatDate(r.from)} – ${formatDate(r.to)}` }));
+			const li = el("li", {}, el("span", {}, r.name, qid(r.wd), from ? el("em", { className: "origin", textContent: from }) : ""), el("small", { textContent: dateRange(r) }));
 			if (r === ruler) li.className = "current";
 			list.append(li);
 		}
@@ -404,7 +404,7 @@ function rulerSection(ruler: Ruler) {
 	for (const p of polities)
 		for (const r of p.rulers ?? [])
 			if (r.wd === ruler.wd) {
-				const li = el("li", {}, polityLink(p), el("small", { textContent: `${formatDate(r.from)} – ${formatDate(r.to)}` }));
+				const li = el("li", {}, polityLink(p), el("small", { textContent: dateRange(r) }));
 				if (r === ruler) li.className = "current";
 				reigns.append(li);
 			}
