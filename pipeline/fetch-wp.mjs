@@ -1,5 +1,5 @@
 // the Wikipedia layer: rulers for polities Wikidata has none for, from ruler lists, categories or a hand-filled CSV
-//   node pipeline/fetch-wp.mjs map [--min-importance 50]   seed data/curated/wp-sources.json (existing entries are kept)
+//   node pipeline/fetch-wp.mjs map [--min-importance 50]   seed data/curated/wp-sources.json (existing entries are kept, added ones get "new": true)
 //   node pipeline/fetch-wp.mjs fetch                        "ok" entries -> data/wp/<polity>.json
 //   node pipeline/fetch-wp.mjs export [file.csv]            "manual" entries -> a CSV to fill in by hand
 //   node pipeline/fetch-wp.mjs import [file.csv]            the filled CSV -> data/wp/<polity>.json
@@ -53,6 +53,7 @@ const SUFFIX = / (empire|kingdom|khaganate|caliphate|dynasty|sultanate)$/i;
 
 async function map() {
 	const sources = await readJson(SOURCES, {});
+	const before = structuredClone(sources);
 	const todo = (await gaps(Number(arg("min-importance", 50)))).filter((p) => !sources[p.id]);
 	const stems = new Map(todo.map((p) => [p.id, [...new Set([p.name, p.name.replace(PREFIX, ""), p.name.replace(SUFFIX, ""), p.name.replace(SUFFIX, "").replace(PREFIX, "")])]]));
 	const cands = new Map(); // title -> polity ids
@@ -73,6 +74,8 @@ async function map() {
 	for (const [id, s] of Object.entries(sources)) if (s.page && !s.sections) (byPage.get(s.page) ?? byPage.set(s.page, []).get(s.page)).push(id);
 	for (const ids of byPage.values())
 		if (ids.length > 1) for (const id of ids) if (sources[id].status !== "manual") Object.assign(sources[id], { status: "suggested", note: `shared with ${ids.filter((x) => x !== id).join(", ")} - add "sections"` });
+	// "new" marks what this run added or changed, until someone has reviewed it and removes the key
+	for (const [id, s] of Object.entries(sources)) if (JSON.stringify(s) !== JSON.stringify(before[id])) sources[id] = { new: true, ...s };
 	await writeSources(sources);
 	const count = (st) => Object.values(sources).filter((s) => s.status === st).length;
 	console.log(`${todo.length} new polities mapped: ${Object.keys(sources).length} entries, ok ${count("ok")}, suggested ${count("suggested")}, todo ${count("todo")}, manual ${count("manual")}, none ${count("none")}`);
