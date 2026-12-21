@@ -1,0 +1,249 @@
+{
+	"manual": true,
+	"rulers": [
+		{
+			"wd": "Q547974",
+			"name": "Konrad Spindleshanks",
+			"from": "1177",
+			"to": "1180",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Konrad_Spindleshanks",
+			"label": "Konrad Laskonogi"
+		},
+		{
+			"wd": "Q571471",
+			"name": "Konrad I, Duke of Głogów",
+			"from": "1251",
+			"to": "1274",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Konrad_I,_Duke_of_Głogów"
+		},
+		{
+			"wd": "Q573444",
+			"name": "Henry III, Duke of Głogów",
+			"from": "1274",
+			"to": "1309",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_III,_Duke_of_Głogów"
+		},
+		{
+			"wd": "Q480199",
+			"name": "Przemko II of Głogów",
+			"from": "1309",
+			"to": "1331",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Przemko_II_of_Głogów"
+		},
+		{
+			"wd": "Q429210",
+			"name": "Henry I of Jawor",
+			"from": "1337",
+			"to": "1346",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_I_of_Jawor"
+		},
+		{
+			"wd": "Q481530",
+			"name": "Henry V of Iron",
+			"from": "1349",
+			"to": "1369",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_V_of_Iron"
+		},
+		{
+			"wd": "Q480582",
+			"name": "Henry VI the Elder",
+			"from": "1369",
+			"to": "1393",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_VI_the_Elder",
+			"label": "Henry VI the Older"
+		},
+		{
+			"wd": "Q442712",
+			"name": "Henry VII Rumpold",
+			"from": "1369",
+			"to": "1395",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_VII_Rumpold"
+		},
+		{
+			"wd": "Q442158",
+			"name": "Henry VIII the Sparrow",
+			"from": "1369",
+			"to": "1378",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_VIII_the_Sparrow"
+		},
+		{
+			"wd": "Q442158",
+			"name": "Henry VIII the Sparrow",
+			"from": "1395",
+			"to": "1397",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_VIII_the_Sparrow"
+		},
+		{
+			"wd": "Q367271",
+			"name": "Rupert I of Legnica",
+			"from": "1397",
+			"to": "1401",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Rupert_I_of_Legnica"
+		},
+		{
+			"wd": "Q442562",
+			"name": "Jan I of Żagań",
+			"from": "1397",
+			"to": "1412",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Jan_I_of_Żagań"
+		},
+		{
+			"wd": "Q481444",
+			"name": "Henry IX the Elder",
+			"from": "1397",
+			"to": "1467",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_IX_the_Elder",
+			"label": "Henry IX the Older"
+		},
+		{
+			"wd": "Q181063",
+			"name": "Wenceslaus of Krosno",
+			"from": "1397",
+			"to": "1417",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Wenceslaus_of_Krosno"
+		},
+		{
+			"wd": "Q442149",
+			"name": "Henry X Rumpold",
+			"from": "1397",
+			"to": "1423",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_X_Rumpold"
+		},
+		{
+			"wd": "Q442040",
+			"name": "Henry XI of Głogów",
+			"from": "1467",
+			"to": "1476",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Henry_XI_of_Głogów"
+		},
+		{
+			"wd": "Q471473",
+			"name": "Jan II the Mad",
+			"from": "1476",
+			"to": "1488",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Jan_II_the_Mad",
+			"label": "Jan II the Mad, duke of Żagań"
+		},
+		{
+			"wd": "Q166466",
+			"name": "John Corvinus",
+			"from": "1488",
+			"to": "1490",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "John_Corvinus"
+		},
+		{
+			"wd": "Q53451",
+			"name": "John I Albert",
+			"from": "1491",
+			"to": "1498",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "John_I_Albert"
+		},
+		{
+			"wd": "Q54056",
+			"name": "Sigismund I the Old",
+			"from": "1499",
+			"to": "1506",
+			"src": {
+				"page": "Duchy_of_Głogów",
+				"via": "manual",
+				"note": "from the note in wp-sources.json"
+			},
+			"wiki": "Sigismund_I_the_Old"
+		}
+	]
+}
