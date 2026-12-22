@@ -1,0 +1,9 @@
+{ "rulerFixes": {
+	"drop": ["Q273866", "Q310592", "Q57336", "Q186111", "Q180795", "Q34448", "Q348144", "Q5947347", "Q5703610", "Q5933752"],
+	"add": [
+		{"name":"Ruhollah Khomeini","wd":"Q38823","wiki":"Ruhollah_Khomeini","from":"1979-04-01","to":"1989-06-03"},
+		{"name":"Ali Khamenei","wd":"Q57336","wiki":"Ali_Khamenei","from":"1989-06-04","to":"2026-02-28"},
+		{"name":"Mojtaba Khamenei","wd":"Q2919350","wiki":"Mojtaba_Khamenei","from":"2026-03-08"}
+	],
+	"why": "the supreme leaders, not the presidents under them (Jo); Khomeini led the state from its start, formally from December 1979"
+} }

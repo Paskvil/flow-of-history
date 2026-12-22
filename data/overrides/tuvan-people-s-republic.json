@@ -1,0 +1,8 @@
+{ "rulerFixes": {
+	"drop": ["Adyg Tyulyush Chulydum", "Adyg-Tulush Khemchik-ool", "Polat Oyun", "Q291788"],
+	"add": [
+		{"name":"Adyg Tyulyush Chulydum","from":"1929-02-05","to":"1932-03-06"},
+		{"name":"Salchak Toka","wd":"Q1339826","wiki":"Salchak_Toka","from":"1932-03-06","to":"1944-10-11"}
+	],
+	"why": "heads of state until Salchak Toka took over the party in 1932, then the de facto leader (Jo)"
+} }

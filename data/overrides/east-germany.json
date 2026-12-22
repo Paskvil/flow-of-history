@@ -1,0 +1,12 @@
+{ "rulerFixes": {
+	"drop": ["Q65917", "Q2628", "Q61659", "Q2610", "Q2607", "Q2602", "Q2601"],
+	"add": [
+		{"name":"Wilhelm Pieck","wd":"Q65917","wiki":"Wilhelm_Pieck","from":"1949-10-11","to":"1950-07-25"},
+		{"name":"Walter Ulbricht","wd":"Q2628","wiki":"Walter_Ulbricht","from":"1950-07-25","to":"1971-05-03"},
+		{"name":"Erich Honecker","wd":"Q2607","wiki":"Erich_Honecker","from":"1971-05-03","to":"1989-10-18"},
+		{"name":"Egon Krenz","wd":"Q2602","wiki":"Egon_Krenz","from":"1989-10-18","to":"1989-12-06"},
+		{"name":"Hans Modrow","wd":"Q57241","wiki":"Hans_Modrow","from":"1989-12-06","to":"1990-04-12"},
+		{"name":"Lothar de Maizière","wd":"Q57412","wiki":"Lothar_de_Maizière","from":"1990-04-12","to":"1990-10-02"}
+	],
+	"why": "the party leaders since Ulbricht became general secretary, after the party gave up power the heads of government (Jo)"
+} }

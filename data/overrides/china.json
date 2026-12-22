@@ -1,0 +1,12 @@
+{ "rulerFixes": {
+	"drop": ["Q5816", "Q16988", "Q311413", "Q377935", "Q16597", "Q15029", "Q15031", "Q968038"],
+	"add": [
+		{"name":"Mao Zedong","wd":"Q5816","wiki":"Mao_Zedong","from":"1949-10-01","to":"1976-09-09"},
+		{"name":"Hua Guofeng","wd":"Q41570","wiki":"Hua_Guofeng","from":"1976-09-09","to":"1978-12-18"},
+		{"name":"Deng Xiaoping","wd":"Q16977","wiki":"Deng_Xiaoping","from":"1978-12-18","to":"1989-06-24"},
+		{"name":"Jiang Zemin","wd":"Q16597","wiki":"Jiang_Zemin","from":"1989-06-24","to":"2002-11-15"},
+		{"name":"Hu Jintao","wd":"Q15029","wiki":"Hu_Jintao","from":"2002-11-15","to":"2012-11-15"},
+		{"name":"Xi Jinping","wd":"Q15031","wiki":"Xi_Jinping","from":"2012-11-15"}
+	],
+	"why": "the paramount leaders (Wikipedia's Paramount leader), not the mostly ceremonial presidents (Jo)"
+} }

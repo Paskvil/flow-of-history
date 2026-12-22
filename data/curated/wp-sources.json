@@ -285,7 +285,7 @@
 	"verona": { "status": "none", "note": "no list page found" },
 	"vienna": { "status": "none", "note": "search hit - check it" },
 	"volga-bulgaria": { "page": "List_of_rulers_of_Volga_Bulgaria", "status": "ok" },
-	"wang-jingwei-regime": { "new": true, "status": "todo", "note": "no list page found" },
+	"wang-jingwei-regime": { "status": "none", "note": "in overrides" },
 	"wei-state": { "new": true, "status": "todo", "note": "no list page found" },
 	"wessex": { "page": "List_of_monarchs_of_Wessex", "status": "ok" },
 	"west-germany": { "status": "none", "period": "germany", "note": "no list page found" },

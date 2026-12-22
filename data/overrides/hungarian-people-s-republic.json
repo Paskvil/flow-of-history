@@ -1,0 +1,11 @@
+{ "rulerFixes": {
+	"drop": ["Q252414", "Q880210", "Q680175", "Q542858", "Q256990", "Q527867"],
+	"add": [
+		{"name":"Mátyás Rákosi","wd":"Q207631","wiki":"Mátyás_Rákosi","from":"1949-08-20","to":"1956-07-18"},
+		{"name":"Ernő Gerő","wd":"Q176170","wiki":"Ernő_Gerő","from":"1956-07-18","to":"1956-10-25"},
+		{"name":"János Kádár","wd":"Q200850","wiki":"János_Kádár","from":"1956-10-25","to":"1988-05-22"},
+		{"name":"Károly Grósz","wd":"Q1028400","wiki":"Károly_Grósz","from":"1988-05-22","to":"1989-06-26"},
+		{"name":"Rezső Nyers","wd":"Q281741","wiki":"Rezső_Nyers","from":"1989-06-26","to":"1989-10-07"}
+	],
+	"why": "the party leaders, not the ceremonial heads of the Presidential Council (Jo)"
+} }
