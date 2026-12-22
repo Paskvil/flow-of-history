@@ -113,14 +113,17 @@
 			}
 		},
 		{
+			"wd": "Q1018686",
 			"name": "White Eyebrow Qaghan",
+			"wiki": "Kulun_Beg",
 			"from": "744",
 			"to": "745",
 			"src": {
 				"page": "List_of_khagans_of_the_Göktürks",
 				"rev": 1332699573,
 				"section": "Khagans of the Second Eastern Turkic Khaganate"
-			}
+			},
+			"label": "Kulun Beg"
 		},
 		{
 			"name": "El Etmish Kagan",

@@ -1,0 +1,44 @@
+{
+	"rulers": [
+		{
+			"wd": "Q171411",
+			"name": "Oda Nobunaga",
+			"from": "1573",
+			"to": "1582",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Oda_Nobunaga"
+		},
+		{
+			"wd": "Q313320",
+			"name": "Akechi Mitsuhide",
+			"from": "1582",
+			"to": "1582",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Akechi_Mitsuhide"
+		},
+		{
+			"wd": "Q187550",
+			"name": "Toyotomi Hideyoshi",
+			"from": "1583",
+			"to": "1598",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Toyotomi_Hideyoshi"
+		},
+		{
+			"wd": "Q171977",
+			"name": "Tokugawa Ieyasu",
+			"from": "1600",
+			"to": "1603",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tokugawa_Ieyasu"
+		}
+	]
+}

@@ -76,3 +76,27 @@ test("a navbox next to a bullet list is left out", () => {
 	const html = `<ul><li>${a("Mahi")} (300–305)</li></ul><div class="navbox"><table class="nowraplinks navbox-inner"><tr><td>${table(["Dates", "India"], ["100–120 CE", a("Abhiraka")])}</td></tr></table></div>`;
 	assert.deepEqual(short(rulersFromPage(html)), ["Mahi 300..305"]);
 });
+
+test("a table caption as section", () => {
+	const t = (caption, n) => table(["Name", "Reign"], [a(n), "557–559"]).replace('<table class="wikitable">', `$&<caption><b>${caption}</b></caption>`);
+	const html = `${h(2, "Southern dynasties")}${t("Liang dynasty (梁; 502–557)", "A")}${t("Chen dynasty (陳; 557–589)", "B")}`;
+	const names = (f) => rulersFromPage(html, f).map((r) => r.name);
+	assert.deepEqual(names(["Chen dynasty"]), ["B"]);
+	assert.deepEqual(names(["Southern dynasties / Liang dynasty"]), ["A"]);
+	assert.deepEqual(names(["Southern dynasties"]), ["A", "B"]);
+});
+
+test("headings inside a table split it, each part keeps the header row", () => {
+	const html = `${h(3, "Han dynasty")}${table(["Name", "Reign"], [`<td colspan="2">${h(4, "Western Han")}</td>`], [a("A"), "202–195 BC"], [`<td colspan="2">${h(4, "Eastern Han")}</td>`], [a("B"), "25–57"])}`;
+	assert.deepEqual(short(rulersFromPage(html, ["Western Han"])), ["A -201..-194"]);
+	assert.deepEqual(short(rulersFromPage(html, ["Eastern Han"])), ["B 25..57"]);
+	assert.deepEqual(rulersFromPage(html, ["Han dynasty"]).map((r) => r.name), ["A", "B"]);
+});
+
+test("Chinese tables: BCE in the header, eras below the reign, no temple name", () => {
+	const html = table(["Temple name", "Personal name", "Reign (BCE)"], [a("Wu"), "Ji Fa", "1049–1043"]);
+	assert.deepEqual(short(rulersFromPage(html)), ["Wu -1048..-1042"]);
+	const han = table(["Posthumous name", "Personal name", "Reign"], [a("Guangwu"), "Liu Xiu", "5 August 25 – 29 March 57 CE<br>(31 years)"], [a("He"), "Liu Zhao", "9 April 88 – 13 February 106 CE"], [a("Ai"), "Liu Xin", "7 May 7 – 15 August 1 BCE<br>Era(s)<br>Yuanshou 2 BCE – 1 CE"], ["—", a("Wang Mang"), "10 January 9 – 6 October 23 CE"], ["Prince of Hongnong", a("Liu Bian"), "15 May – 28 September 189 CE"]);
+	assert.deepEqual(short(rulersFromPage(han)), ["Guangwu 25-08-05..57-03-29", "He 88-04-09..106-02-13", "Ai -6..0", "Wang Mang 9-01-10..23-10-06", "Prince of Hongnong 189-05-15..189-09-28"]);
+	assert.equal(rulersFromPage(han)[4].wiki, "Liu_Bian");
+});

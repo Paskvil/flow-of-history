@@ -1,0 +1,69 @@
+{
+	"rulers": [
+		{
+			"wd": "Q718217",
+			"name": "Emperor Wu",
+			"wiki": "Emperor_Wu_of_Chen",
+			"from": "557",
+			"to": "559",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Wu of Chen"
+		},
+		{
+			"wd": "Q712113",
+			"name": "Emperor Wen",
+			"wiki": "Emperor_Wen_of_Chen",
+			"from": "559",
+			"to": "566",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Wen of Chen"
+		},
+		{
+			"wd": "Q718222",
+			"name": "Emperor Fei",
+			"wiki": "Emperor_Fei_of_Chen",
+			"from": "566",
+			"to": "568",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Fei of Chen"
+		},
+		{
+			"wd": "Q718227",
+			"name": "Emperor Xuan",
+			"wiki": "Emperor_Xuan_of_Chen",
+			"from": "569",
+			"to": "582",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Xuan of Chen"
+		},
+		{
+			"wd": "Q718206",
+			"name": "Chen Houzhu",
+			"wiki": "Chen_Houzhu",
+			"from": "582",
+			"to": "589",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Chen Shubao"
+		}
+	]
+}

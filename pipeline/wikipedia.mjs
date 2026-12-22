@@ -128,10 +128,12 @@ const YEAR = /(c\.|ca\.|circa|fl\.)?\s*(AD|CE)?\s*(\d{1,4})(s)?(?:\/\d{1,4})?\s*
 
 /**
  * "c. 1250 – 1230 BC" -> { from: "-1249?", to: "-1229" } in our source date format (astronomical years, "?" = circa),
- * "1230s BC" -> the decade, an era written once at the end applies to both ends. null if no year is found
+ * "1230s BC" -> the decade, an era written once at the end applies to both ends. null if no year is found.
+ * `bcHead`: the column says BC(E), the cells don't have to
  */
-export function reign(s) {
+export function reign(s, bcHead = false) {
 	const t = s
+		.replace(/\n\s*Era\(s\)[\s\S]*/, "") // Chinese era names below the reign, with dates of their own
 		.replace(/[–—−]/g, "-")
 		.replace(/\[[^\]]*\]/g, "")
 		.replace(/\(\s*MC\s*\)[\s\S]*/, "") // "c. 1335 BC (MC) / c. 1232 BC (SC)": one date in two chronologies, no span - the middle one counts
@@ -144,22 +146,23 @@ export function reign(s) {
 		}) // "1255-56" ends in 1256, "109-89 BC" is two years
 		// "8 February - 2 September 421", "March 17 - May 31, 455", "c. April - 2 November 472": the start takes the
 		// end's year (the one before if its month comes later, "November - February 1920"). AD only
-		.replace(new RegExp(`\\b((?:\\d{1,2}\\s+)?${MON}|${MON}\\s+\\d{1,2})(\\s*-\\s*)((?:\\d{1,2}\\s+)?${MON}\\s+|${MON}\\s+\\d{1,2},?\\s+)(\\d{3,4})\\b(?!\\s*BC)`, "gi"), (m, a, d, b, y) => {
+		.replace(new RegExp(`\\b((?:\\d{1,2}\\s+)?${MON}|(?<!\\d\\s)${MON}\\s+\\d{1,2})(\\s*-\\s*)((?:\\d{1,2}\\s+)?${MON}\\s+|${MON}\\s+\\d{1,2},?\\s+)(\\d{3,4})\\b(?!\\s*BC)`, "gi"), (m, a, d, b, y) => {
 			const mo = (x) => MONTHS.indexOf(/[a-z]{3}/i.exec(x)[0].toLowerCase()) + 1;
 			return `${a} ${mo(a) > mo(b) ? +y - 1 : y}${d}${b}${y}`;
 		});
 	// a bare "12" is a day - unless no month is written anywhere ("1 – 58", Iberia); "2nd" is no year
 	const dated = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.?\s*\d|\d\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(t);
 	// in a BC cell a short number is a year unless a month follows ("c. March 51–13 January 47 BC": 13 is the day)
-	const bcCell = /\bBCE?\b/.test(t);
+	const bcCell = bcHead || /\bBCE?\b/.test(t);
+	const dayMonth = new RegExp(`\\b\\d{1,2}\\s+${MON}\\s*$`, "i"); // "5 August 25 – 29 March 57 CE": a short number after a day and month is a year
 	const after = (m) => t.slice(m.index + m[0].length);
 	const found = [...t.matchAll(YEAR)].filter(
 		(m) =>
-			m[3].length > 2 || m[2] || m[5] || m[4] ||
+			m[3].length > 2 || m[2] || m[5] || m[4] || (dayMonth.test(t.slice(0, m.index + m[0].indexOf(m[3]))) && !/^(st|nd|rd|th)/i.test(after(m))) ||
 			(!/^0/.test(m[3]) && !/^(st|nd|rd|th)/i.test(after(m)) && (!dated || (bcCell && !/^\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i.test(after(m))))),
 	);
 	if (!found.length) return null;
-	const era = [...found].reverse().find((m) => m[5])?.[5];
+	const era = [...found].reverse().find((m) => m[5])?.[5] ?? (bcHead ? "BC" : undefined);
 	const ends = found.slice(0, 2).map((m) => {
 		const bc = /^BC/.test(m[5] ?? (m[2] ? "AD" : era) ?? "");
 		const y = Number(m[3]);
@@ -245,8 +248,21 @@ function withoutNavigation(html) {
 	return html;
 }
 
+/** a table with headings in its rows ("Eastern Han" across the Han table) as one table per heading, each with the caption and header rows */
+function splitTables(html) {
+	return html.replace(/<table[^>]*>(?:(?!<table)[\s\S])*?<\/table>/g, (t) => {
+		if (!t.includes('<div class="mw-heading')) return t;
+		const [open, ...rows] = t.replace(/<\/table>$/, "").split(/(?=<tr[\s>])/);
+		const first = rows.findIndex((r) => /<td[\s>]/.test(r));
+		const top = open + rows.slice(0, first).join("");
+		const heading = (r) => /<div class="mw-heading[^>]*>\s*<h\d[^>]*>[\s\S]*?<\/h\d>/.exec(r)?.[0];
+		return `${top}${rows.slice(first).map((r) => (heading(r) ? `</table>${heading(r)}</div>${top}` : r)).join("")}</table>`;
+	});
+}
+
 /** the page split into sections: [{ path: ["Golden Horde"], html }] (h2/h3 titles above each part) */
 function sections(html) {
+	html = splitTables(html);
 	const out = [];
 	const path = [];
 	let last = 0;
@@ -306,11 +322,15 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 	const out = [];
 	for (const sec of sections(withoutNavigation(html))) {
 		// the page's own title names the part above the first heading (List of Kazakh khans)
-		if (!inSections(sec.path.length ? sec.path : [title], filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
+		if (sec.path.some((h) => NOT_RULERS.test(h))) continue;
+		const wanted = inSections(sec.path.length ? sec.path : [title], filters);
 		const before = out.length;
 		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes; innermost only
 		// (a layout table holds West and East Francia side by side)
 		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>((?:(?!<table)[\s\S])*?)<\/table>/g)) {
+			// a table's caption works like a heading of its own ("Chen dynasty", one of five tables under "Southern dynasties")
+			const caption = /<caption[^>]*>([\s\S]*?)<\/caption>/.exec(t[1]);
+			if (!wanted && !(caption && inSections([...sec.path, text(caption[1])], filters))) continue;
 			const rows = grid(t[1]);
 			// header rows on top of each other ("Term of office" over "Took office" / "Left office") read as one per column
 			const heads = rows.filter((r) => r.every((c) => c.head) && new Set(r).size > 1);
@@ -330,6 +350,8 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 			const fi = headRow.findIndex((c) => FROM_HEAD.test(c.text));
 			const ti = headRow.findIndex((c, i) => i > fi && UNTIL_HEAD.test(c.text));
 			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
+			const bcCol = (i) => /\bBCE?\b/.test(headRow[i]?.text ?? "") && !/\b(CE|AD)\b/.test(headRow[i].text); // "Tentative reign (BCE)"
+			const pi = headRow.findIndex((c, i) => i !== ni && /personal name|birth name/i.test(c.text));
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
 			// "Pier Luigi / 16 September 1545 – 10 September 1547": the reign in the name cell, no other column has it
@@ -351,16 +373,20 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 				const rc = r[ri];
 				if (!nc || !rc || (nc === rc && ri !== ni)) continue;
 				if (fi >= 0 && ti >= 0 && rc === r[ti] && rc.text.length > 60) continue; // a description across the date columns (Kazakh SSR), not a term
-				let span = reign(ri === ni ? afterName(nc) : rc.text);
-				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
-				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text)?.to ?? span.to };
-				const l = link(nc.html);
-				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(INTERLANG, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
+				let span = reign(ri === ni ? afterName(nc) : rc.text, bcCol(ri));
+				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text, bcCol(ti))?.to ?? span.to };
+				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text, bcCol(ri + 1))?.to ?? span.to };
+				// "None, known by his personal name", "—": a Chinese emperor without a temple or posthumous name
+				const other = pi >= 0 && r[pi] && r[pi] !== nc ? r[pi] : null;
+				const own = link(nc.html);
+				const from = !own && other && /^(none\b|[—–-]$)/i.test(nc.text) ? other : nc;
+				const l = own ?? (other && link(other.html));
+				const name = ((own ?? link(from.html))?.name || from.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(INTERLANG, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
 				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
 			}
 		}
-		if (out.length === before) for (const r of rulersFromList(sec.html)) out.push({ ...r, section: sec.path.join(" / ") });
+		if (wanted && out.length === before) for (const r of rulersFromList(sec.html)) out.push({ ...r, section: sec.path.join(" / ") });
 	}
 	return out;
 }

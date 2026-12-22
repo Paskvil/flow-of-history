@@ -1,0 +1,64 @@
+{
+	"rulers": [
+		{
+			"wd": "Q313333",
+			"name": "Cao Pi",
+			"wiki": "Cao_Pi",
+			"from": "220-12-11",
+			"to": "226-06-29",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Cao Wei (220–266)"
+			}
+		},
+		{
+			"wd": "Q378470",
+			"name": "Cao Rui",
+			"wiki": "Cao_Rui",
+			"from": "226-06-29",
+			"to": "239-01-22",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Cao Wei (220–266)"
+			}
+		},
+		{
+			"wd": "Q77822",
+			"name": "Cao Fang",
+			"wiki": "Cao_Fang",
+			"from": "239-01-22",
+			"to": "254-10-16",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Cao Wei (220–266)"
+			}
+		},
+		{
+			"wd": "Q550290",
+			"name": "Cao Mao",
+			"wiki": "Cao_Mao",
+			"from": "254-11-02",
+			"to": "260-06-02",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Cao Wei (220–266)"
+			}
+		},
+		{
+			"wd": "Q470091",
+			"name": "Cao Huan",
+			"wiki": "Cao_Huan",
+			"from": "260-07-27",
+			"to": "266-02-04",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Cao Wei (220–266)"
+			}
+		}
+	]
+}
