@@ -91,6 +91,8 @@ async function fetchAll(only) {
 			continue;
 		}
 		const rulers = s.status === "manual" ? fromNote(id, s) : await fromPages(s);
+		// "ends": "next": the page gives only the start of each reign (Mitanni) - without an end the build runs a term to the next one
+		if (s.ends === "next") for (const r of rulers) if (r.to === r.from) delete r.to;
 		await patch(id, s, rulers);
 		done.push({ id, s, file, rulers, old: old?.rulers ?? [] });
 	}

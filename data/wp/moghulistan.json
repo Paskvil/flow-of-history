@@ -202,28 +202,6 @@
 			"label": "Mansur Khan"
 		},
 		{
-			"wd": "Q2980125",
-			"name": "Sultan Said Khan",
-			"from": "1514",
-			"to": "1533",
-			"src": {
-				"via": "note",
-				"page": "List_of_Chagatai_khans"
-			},
-			"wiki": "Sultan_Said_Khan"
-		},
-		{
-			"wd": "Q1070212",
-			"name": "Abdurashid Khan",
-			"from": "1533",
-			"to": "1560",
-			"src": {
-				"via": "note",
-				"page": "List_of_Chagatai_khans"
-			},
-			"wiki": "Abdurashid_Khan"
-		},
-		{
 			"wd": "Q7461293",
 			"name": "Shah Khan",
 			"from": "1543",
@@ -233,18 +211,6 @@
 				"page": "List_of_Chagatai_khans"
 			},
 			"wiki": "Shah_Khan"
-		},
-		{
-			"wd": "Q4665471",
-			"name": "Abdul Karim Khan (Yarkand)",
-			"from": "1560",
-			"to": "1591",
-			"src": {
-				"via": "note",
-				"page": "List_of_Chagatai_khans"
-			},
-			"wiki": "Abdul_Karim_Khan_(Yarkand)",
-			"label": "Abdul Karim Khan"
 		},
 		{
 			"name": "Abul Muhammad Khan",

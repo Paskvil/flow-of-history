@@ -1,0 +1,179 @@
+{
+	"rulers": [
+		{
+			"wd": "Q2980125",
+			"name": "Sultan Said Khan",
+			"from": "1514",
+			"to": "1533",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Sultan_Said_Khan"
+		},
+		{
+			"wd": "Q1070212",
+			"name": "Abdurashid Khan",
+			"from": "1533",
+			"to": "1560",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abdurashid_Khan"
+		},
+		{
+			"wd": "Q4665471",
+			"name": "Abdul Karim Khan (Yarkand)",
+			"from": "1560",
+			"to": "1591",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abdul_Karim_Khan_(Yarkand)",
+			"label": "Abdul Karim Khan"
+		},
+		{
+			"wd": "Q6932751",
+			"name": "Muhammad Sultan",
+			"from": "1591",
+			"to": "1610",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Muhammad_Sultan"
+		},
+		{
+			"wd": "Q4527354",
+			"name": "Shudja ad Din Ahmad Khan",
+			"from": "1610",
+			"to": "1618",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Shudja_ad_Din_Ahmad_Khan"
+		},
+		{
+			"name": "Kuraysh Sultan",
+			"from": "1618",
+			"to": "1618",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Abd al-Latif Khan",
+			"from": "1618",
+			"to": "1630",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Sultan Ahmad Khan",
+			"from": "1630",
+			"to": "1633",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Mahmud Sultan",
+			"from": "1633",
+			"to": "1636",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Sultan Ahmad Khan",
+			"from": "1636",
+			"to": "1638",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"wd": "Q4664649",
+			"name": "Abdullah Khan (Moghul Khan)",
+			"from": "1638",
+			"to": "1669",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abdullah_Khan_(Moghul_Khan)",
+			"label": "Abdallah"
+		},
+		{
+			"name": "Nur ad-Din Sultan",
+			"from": "1667",
+			"to": "1668",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"wd": "Q6084758",
+			"name": "Ismail Khan (Moghul khan)",
+			"from": "1669",
+			"to": "1669",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Ismail_Khan_(Moghul_khan)",
+			"label": "Ismail Khan"
+		},
+		{
+			"name": "Yulbars Khan",
+			"from": "1669",
+			"to": "1670",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Abd al-Latif Sultan",
+			"from": "1670",
+			"to": "1670",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"wd": "Q6084758",
+			"name": "Ismail Khan (Moghul khan)",
+			"from": "1670",
+			"to": "1678",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Ismail_Khan_(Moghul_khan)",
+			"label": "Ismail Khan"
+		},
+		{
+			"wd": "Q4664601",
+			"name": "Abd ar-Rashid Khan II",
+			"from": "1678",
+			"to": "1680",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abd_ar-Rashid_Khan_II"
+		}
+	]
+}
