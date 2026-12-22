@@ -492,8 +492,11 @@ export class Timeline {
 			const from = this.layout.laneOf.get(id);
 			if (!from || from.group.pinned !== to.group.pinned || (from.group === to.group && from.lane === to.lane)) continue;
 			const pred = from.group.lanes[from.lane].polities.find((q) => q.id === id)!;
-			const ax = this.X(endOf(pred));
-			const bx = this.X(p.f);
+			// split off while the predecessor lived on: straight down (or up) from its bar in that year, not from its end
+			// centuries later. a successor older than its predecessor took it back (Latin Empire -> Byzantium 1261): at the predecessor's end
+			const split = p.f < endOf(pred);
+			const bx = split ? Math.round(this.X(p.f >= pred.f ? p.f : Math.min(endOf(pred), endOf(p)))) + 0.5 : this.X(p.f);
+			const ax = split ? bx : this.X(endOf(pred));
 			if (Math.max(ax, bx) < 0 || Math.min(ax, bx) > this.w) continue;
 			const ay = laneY(from.group, from.lane) + this.areaTop(from.group) + BAR_Y + BAR_H / 2;
 			const by = laneY(to.group, to.lane) + this.areaTop(to.group) + BAR_Y + BAR_H / 2;
@@ -507,7 +510,8 @@ export class Timeline {
 			ctx.lineWidth = 1;
 			ctx.beginPath();
 			ctx.moveTo(ax, ay);
-			ctx.bezierCurveTo(ax + dx, ay, bx - dx, by, bx, by);
+			if (split) ctx.lineTo(bx, by);
+			else ctx.bezierCurveTo(ax + dx, ay, bx - dx, by, bx, by);
 			ctx.stroke();
 			ctx.globalAlpha = 1;
 		}
