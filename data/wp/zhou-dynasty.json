@@ -1,0 +1,483 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1061289",
+			"name": "Wu",
+			"wiki": "King_Wu_of_Zhou",
+			"from": "-1045",
+			"to": "-1042",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Wu of Zhou"
+		},
+		{
+			"wd": "Q388766",
+			"name": "Cheng",
+			"wiki": "King_Cheng_of_Zhou",
+			"from": "-1041",
+			"to": "-1020",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Cheng of Zhou"
+		},
+		{
+			"wd": "Q929178",
+			"name": "Kang",
+			"wiki": "King_Kang_of_Zhou",
+			"from": "-1019",
+			"to": "-995",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Kang of Zhou"
+		},
+		{
+			"wd": "Q1275781",
+			"name": "Zhao",
+			"wiki": "King_Zhao_of_Zhou",
+			"from": "-994",
+			"to": "-976",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Zhao of Zhou"
+		},
+		{
+			"wd": "Q1193439",
+			"name": "Mu",
+			"wiki": "King_Mu_of_Zhou",
+			"from": "-975",
+			"to": "-921",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Mu of Zhou"
+		},
+		{
+			"wd": "Q1207688",
+			"name": "Gong",
+			"wiki": "King_Gong_of_Zhou",
+			"from": "-921",
+			"to": "-899",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Gong of Zhou"
+		},
+		{
+			"wd": "Q1208109",
+			"name": "Yih",
+			"wiki": "King_Yih_of_Zhou",
+			"from": "-898",
+			"to": "-891",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Yi of Zhou"
+		},
+		{
+			"wd": "Q1209245",
+			"name": "Xiao",
+			"wiki": "King_Xiao_of_Zhou",
+			"from": "-890",
+			"to": "-885",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Xiao of Zhou"
+		},
+		{
+			"wd": "Q1208124",
+			"name": "Yí",
+			"wiki": "King_Yi_of_Zhou_(Xie)",
+			"from": "-884",
+			"to": "-877",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Yi of Zhou"
+		},
+		{
+			"wd": "Q55256",
+			"name": "Li",
+			"wiki": "King_Li_of_Zhou",
+			"from": "-876",
+			"to": "-840",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King Li of Zhou"
+		},
+		{
+			"wd": "Q55247",
+			"name": "Xuan",
+			"wiki": "King_Xuan_of_Zhou",
+			"from": "-826",
+			"to": "-781",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			}
+		},
+		{
+			"wd": "Q1193397",
+			"name": "You",
+			"wiki": "King_You_of_Zhou",
+			"from": "-780",
+			"to": "-770",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Western Zhou"
+			},
+			"label": "King You of Zhou"
+		},
+		{
+			"wd": "Q1193546",
+			"name": "Ping",
+			"wiki": "King_Ping_of_Zhou",
+			"from": "-769",
+			"to": "-719",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Ping of Zhou"
+		},
+		{
+			"wd": "Q1202938",
+			"name": "Huan",
+			"wiki": "King_Huan_of_Zhou",
+			"from": "-718",
+			"to": "-696",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Huan of Zhou"
+		},
+		{
+			"wd": "Q1267966",
+			"name": "Zhuang",
+			"wiki": "King_Zhuang_of_Zhou",
+			"from": "-695",
+			"to": "-681",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Zhuang of Zhou"
+		},
+		{
+			"wd": "Q261333",
+			"name": "Xi",
+			"wiki": "King_Xi_of_Zhou",
+			"from": "-680",
+			"to": "-676",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Xi of Zhou"
+		},
+		{
+			"wd": "Q1156951",
+			"name": "Hui",
+			"wiki": "King_Hui_of_Zhou",
+			"from": "-675",
+			"to": "-651",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Hui of Zhou"
+		},
+		{
+			"wd": "Q1184862",
+			"name": "Xiang",
+			"wiki": "King_Xiang_of_Zhou",
+			"from": "-650",
+			"to": "-618",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Xiang of Zhou"
+		},
+		{
+			"wd": "Q1157084",
+			"name": "Qing",
+			"wiki": "King_Qing_of_Zhou",
+			"from": "-617",
+			"to": "-612",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Qing of Zhou"
+		},
+		{
+			"wd": "Q1157087",
+			"name": "Kuang",
+			"wiki": "King_Kuang_of_Zhou",
+			"from": "-611",
+			"to": "-606",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Kuang of Zhou"
+		},
+		{
+			"wd": "Q1157075",
+			"name": "Ding",
+			"wiki": "King_Ding_of_Zhou",
+			"from": "-605",
+			"to": "-585",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Ding of Zhou"
+		},
+		{
+			"wd": "Q1157071",
+			"name": "Jian",
+			"wiki": "King_Jian_of_Zhou",
+			"from": "-584",
+			"to": "-571",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Jian of Zhou"
+		},
+		{
+			"wd": "Q887580",
+			"name": "Ling",
+			"wiki": "King_Ling_of_Zhou",
+			"from": "-570",
+			"to": "-544",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			}
+		},
+		{
+			"wd": "Q1184856",
+			"name": "Jing",
+			"wiki": "King_Jing_of_Zhou_(Gui)",
+			"from": "-543",
+			"to": "-520",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Jing of Zhou"
+		},
+		{
+			"wd": "Q1185205",
+			"name": "Dao",
+			"wiki": "King_Dao_of_Zhou",
+			"from": "-519",
+			"to": "-519",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Dao of Zhou"
+		},
+		{
+			"wd": "Q878483",
+			"name": "Jing",
+			"wiki": "King_Jing_of_Zhou_(Gai)",
+			"from": "-518",
+			"to": "-475",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Jing of Zhou (Gai)"
+		},
+		{
+			"wd": "Q1207443",
+			"name": "Yuan",
+			"wiki": "King_Yuan_of_Zhou",
+			"from": "-474",
+			"to": "-468",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Yuan of Zhou"
+		},
+		{
+			"wd": "Q1156961",
+			"name": "Zhending",
+			"wiki": "King_Zhending_of_Zhou",
+			"from": "-467",
+			"to": "-441",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Zhending of Zhou"
+		},
+		{
+			"wd": "Q1184849",
+			"name": "Ai",
+			"wiki": "King_Ai_of_Zhou",
+			"from": "-440",
+			"to": "-440",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Ai of Zhou"
+		},
+		{
+			"wd": "Q1184838",
+			"name": "Si",
+			"wiki": "King_Si_of_Zhou",
+			"from": "-440",
+			"to": "-440",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Si of Zhou"
+		},
+		{
+			"wd": "Q1157091",
+			"name": "Kao",
+			"wiki": "King_Kao_of_Zhou",
+			"from": "-439",
+			"to": "-425",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Kao of Zhou"
+		},
+		{
+			"wd": "Q1185191",
+			"name": "Weilie",
+			"wiki": "King_Weilie_of_Zhou",
+			"from": "-424",
+			"to": "-401",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Weilie of Zhou"
+		},
+		{
+			"wd": "Q482655",
+			"name": "An",
+			"wiki": "King_An_of_Zhou",
+			"from": "-400",
+			"to": "-375",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King An of Zhou"
+		},
+		{
+			"wd": "Q888530",
+			"name": "Lie",
+			"wiki": "King_Lie_of_Zhou",
+			"from": "-374",
+			"to": "-368",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Lie of Zhou"
+		},
+		{
+			"wd": "Q887650",
+			"name": "Xian",
+			"wiki": "King_Xian_of_Zhou",
+			"from": "-367",
+			"to": "-320",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Xian of Zhou"
+		},
+		{
+			"wd": "Q1185200",
+			"name": "Shenjing",
+			"wiki": "King_Shenjing_of_Zhou",
+			"from": "-319",
+			"to": "-314",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Shenjing of Zhou"
+		},
+		{
+			"wd": "Q1279933",
+			"name": "Nan",
+			"wiki": "King_Nan_of_Zhou",
+			"from": "-313",
+			"to": "-255",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Ancient China / Zhou dynasty (1046–256 BCE) / Eastern Zhou"
+			},
+			"label": "King Nan of Zhou"
+		}
+	]
+}

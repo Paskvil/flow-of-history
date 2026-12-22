@@ -1,0 +1,8 @@
+{ "rulerFixes": {
+	"drop": ["Q55247", "Q887580"],
+	"add": [
+		{ "name": "King Xuan of Zhou", "wd": "Q55247", "wiki": "King_Xuan_of_Zhou", "from": "-826", "to": "-781" },
+		{ "name": "King Ling of Zhou", "wd": "Q887580", "wiki": "King_Ling_of_Zhou", "from": "-570", "to": "-544" }
+	],
+	"why": "full names like the other kings, the page has only \"Xuan\" and \"Ling\""
+} }

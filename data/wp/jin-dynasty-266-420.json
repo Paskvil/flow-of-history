@@ -1,0 +1,211 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7356",
+			"name": "Emperor Wu",
+			"wiki": "Emperor_Wu_of_Jin",
+			"from": "266-02-08",
+			"to": "290-05-16",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Western Jin (266–316)"
+			},
+			"label": "Emperor Wu of Jin"
+		},
+		{
+			"wd": "Q7357",
+			"name": "Emperor Hui",
+			"wiki": "Emperor_Hui_of_Jin",
+			"from": "290-05-16",
+			"to": "307-01-08",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Western Jin (266–316)"
+			},
+			"label": "Emperor Hui of Jin"
+		},
+		{
+			"wd": "Q7360",
+			"name": "Sima Lun",
+			"wiki": "Sima_Lun",
+			"from": "301-02-03",
+			"to": "301-05-30",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Western Jin (266–316)"
+			}
+		},
+		{
+			"wd": "Q7361",
+			"name": "Emperor Huai",
+			"wiki": "Emperor_Huai_of_Jin",
+			"from": "307-01-08",
+			"to": "313-03-14",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Western Jin (266–316)"
+			},
+			"label": "Emperor Huai of Jin"
+		},
+		{
+			"wd": "Q7382",
+			"name": "Emperor Min",
+			"wiki": "Emperor_Min_of_Jin",
+			"from": "313-03-14",
+			"to": "316-02-07",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Western Jin (266–316)"
+			},
+			"label": "Emperor Min of Jin"
+		},
+		{
+			"wd": "Q7392",
+			"name": "Emperor Yuan",
+			"wiki": "Emperor_Yuan_of_Jin",
+			"from": "318-04-26",
+			"to": "323-01-03",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Yuan of Jin"
+		},
+		{
+			"wd": "Q7393",
+			"name": "Emperor Ming",
+			"wiki": "Emperor_Ming_of_Jin",
+			"from": "323-01-03",
+			"to": "325-10-18",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Ming of Jin"
+		},
+		{
+			"wd": "Q7394",
+			"name": "Emperor Cheng",
+			"wiki": "Emperor_Cheng_of_Jin",
+			"from": "325-10-19",
+			"to": "342-07-26",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Cheng of Jin"
+		},
+		{
+			"wd": "Q7395",
+			"name": "Emperor Kang",
+			"wiki": "Emperor_Kang_of_Jin",
+			"from": "342-07-27",
+			"to": "344-11-17",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Kang of Jin"
+		},
+		{
+			"wd": "Q7396",
+			"name": "Emperor Mu",
+			"wiki": "Emperor_Mu_of_Jin",
+			"from": "344-11-18",
+			"to": "361-07-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Mu of Jin"
+		},
+		{
+			"wd": "Q7398",
+			"name": "Emperor Ai",
+			"wiki": "Emperor_Ai_of_Jin",
+			"from": "361-07-13",
+			"to": "365-03-30",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Ai of Jin"
+		},
+		{
+			"wd": "Q7399",
+			"name": "Emperor Fei",
+			"wiki": "Emperor_Fei_of_Jin",
+			"from": "365-03-31",
+			"to": "372-01-06",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Fei of Jin"
+		},
+		{
+			"wd": "Q7400",
+			"name": "Emperor Jianwen",
+			"wiki": "Emperor_Jianwen_of_Jin",
+			"from": "372-01-06",
+			"to": "372-08-19",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Jianwen of Jin"
+		},
+		{
+			"wd": "Q7402",
+			"name": "Emperor Xiaowu",
+			"wiki": "Emperor_Xiaowu_of_Jin",
+			"from": "372-08-19",
+			"to": "396-11-06",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Xiaowu of Jin"
+		},
+		{
+			"wd": "Q7403",
+			"name": "Emperor An",
+			"wiki": "Emperor_An_of_Jin",
+			"from": "396-11-07",
+			"to": "419-01-28",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor An of Jin"
+		},
+		{
+			"wd": "Q7404",
+			"name": "Emperor Gong",
+			"wiki": "Emperor_Gong_of_Jin",
+			"from": "419-01-28",
+			"to": "420-07-05",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Jin dynasty (266–420) / Eastern Jin (318–420)"
+			},
+			"label": "Emperor Gong of Jin"
+		}
+	]
+}

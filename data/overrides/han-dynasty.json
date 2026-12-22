@@ -1,0 +1,5 @@
+{ "rulerFixes": {
+	"drop": ["Q7234"],
+	"add": [{ "name": "Emperor Cheng of Han", "wd": "Q7234", "wiki": "Emperor_Cheng_of_Han", "from": "-32", "to": "-6" }],
+	"why": "a typo in Wikidata's label (\"Emperor Chengdy of Han\")"
+} }

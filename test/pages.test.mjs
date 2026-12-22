@@ -100,3 +100,9 @@ test("Chinese tables: BCE in the header, eras below the reign, no temple name", 
 	assert.deepEqual(short(rulersFromPage(han)), ["Guangwu 25-08-05..57-03-29", "He 88-04-09..106-02-13", "Ai -6..0", "Wang Mang 9-01-10..23-10-06", "Prince of Hongnong 189-05-15..189-09-28"]);
 	assert.equal(rulersFromPage(han)[4].wiki, "Liu_Bian");
 });
+
+test("a reign header over two cells: start and end, or two chronologies (the first counts)", () => {
+	const t = (...cells) => `<table class="wikitable"><tr><th rowspan="2">Name</th><th colspan="2">Reign</th></tr><tr><th>X</th><th>Y</th></tr><tr>${[a("A"), ...cells].map((c) => `<td>${c}</td>`).join("")}</tr></table>`;
+	assert.deepEqual(short(rulersFromPage(t("1277", "1294"))), ["A 1277..1294"]);
+	assert.deepEqual(short(rulersFromPage(t("1042–1021 BC", "1042–1006 BC"))), ["A -1041..-1020"]);
+});

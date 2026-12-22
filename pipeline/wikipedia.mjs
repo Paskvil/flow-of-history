@@ -355,7 +355,7 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
 			// "Pier Luigi / 16 September 1545 – 10 September 1547": the reign in the name cell, no other column has it
-			// "Rule" over two cells (start, end) - Lords of Milan
+			// "Rule" over two cells (start, end) - Lords of Milan. a range in the first one = two chronologies (Zhou), the first counts
 			const wide = ri >= 0 && fi < 0 && heads.some((h) => h[ri] && h[ri] === h[ri + 1] && REIGN_HEAD.test(h[ri].text));
 			const afterName = (c) => c.text.split("\n").slice(1).join(" ");
 			const inName = ni >= 0 && body.filter((r) => r[ni] && /\d.*[-–—].*\d/.test(afterName(r[ni])) && reign(afterName(r[ni]))).length;
@@ -375,7 +375,7 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 				if (fi >= 0 && ti >= 0 && rc === r[ti] && rc.text.length > 60) continue; // a description across the date columns (Kazakh SSR), not a term
 				let span = reign(ri === ni ? afterName(nc) : rc.text, bcCol(ri));
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text, bcCol(ti))?.to ?? span.to };
-				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text, bcCol(ri + 1))?.to ?? span.to };
+				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc && span.from === span.to && !/^fl\./.test(rc.text)) span = { from: span.from, to: reign(r[ri + 1].text, bcCol(ri + 1))?.to ?? span.to };
 				// "None, known by his personal name", "—": a Chinese emperor without a temple or posthumous name
 				const other = pi >= 0 && r[pi] && r[pi] !== nc ? r[pi] : null;
 				const own = link(nc.html);
