@@ -1,0 +1,174 @@
+{
+	"rulers": [
+		{
+			"wd": "Q311189",
+			"name": "Nurhaci",
+			"wiki": "Nurhaci",
+			"from": "1616-02-17",
+			"to": "1626-09-30",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q296367",
+			"name": "Hong Taiji",
+			"wiki": "Hong_Taiji",
+			"from": "1626-10-20",
+			"to": "1636-05-15",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q296367",
+			"name": "Hong Taiji",
+			"wiki": "Hong_Taiji",
+			"from": "1636-05-15",
+			"to": "1643-09-21",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q310453",
+			"name": "Shunzhi Emperor",
+			"wiki": "Shunzhi_Emperor",
+			"from": "1644-10-30",
+			"to": "1661-02-05",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q17790",
+			"name": "Kangxi Emperor",
+			"wiki": "Kangxi_Emperor",
+			"from": "1661-02-05",
+			"to": "1722-12-20",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q317839",
+			"name": "Yongzheng Emperor",
+			"wiki": "Yongzheng_Emperor",
+			"from": "1722-12-27",
+			"to": "1735-10-08",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q19133",
+			"name": "Qianlong Emperor",
+			"wiki": "Qianlong_Emperor",
+			"from": "1735-10-18",
+			"to": "1796-02-09",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q333178",
+			"name": "Jiaqing Emperor",
+			"wiki": "Jiaqing_Emperor",
+			"from": "1796-02-09",
+			"to": "1820-09-02",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q334351",
+			"name": "Daoguang Emperor",
+			"wiki": "Daoguang_Emperor",
+			"from": "1820-10-03",
+			"to": "1850-02-26",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q334452",
+			"name": "Xianfeng Emperor",
+			"wiki": "Xianfeng_Emperor",
+			"from": "1850-03-09",
+			"to": "1861-08-22",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q318811",
+			"name": "Tongzhi Emperor",
+			"wiki": "Tongzhi_Emperor",
+			"from": "1861-11-11",
+			"to": "1875-01-12",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q299710",
+			"name": "Guangxu Emperor",
+			"wiki": "Guangxu_Emperor",
+			"from": "1875-02-25",
+			"to": "1908-11-14",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			}
+		},
+		{
+			"wd": "Q185152",
+			"name": "Xuantong Emperor",
+			"wiki": "Puyi",
+			"from": "1908-12-02",
+			"to": "1912-02-12",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			},
+			"label": "Puyi"
+		},
+		{
+			"wd": "Q185152",
+			"name": "Xuantong Emperor",
+			"wiki": "Puyi",
+			"from": "1917-07-01",
+			"to": "1917-07-12",
+			"src": {
+				"page": "List_of_emperors_of_the_Qing_dynasty",
+				"rev": 1391747960,
+				"section": "List of emperors"
+			},
+			"label": "Puyi"
+		}
+	]
+}

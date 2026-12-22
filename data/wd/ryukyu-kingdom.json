@@ -1,0 +1,156 @@
+{
+	"wd": "Q28025",
+	"name": "Ryukyu Kingdom",
+	"wiki": "Ryukyu_Kingdom",
+	"importance": 55,
+	"from": "1429",
+	"to": "1879",
+	"point": [
+		127.68333333,
+		26.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q766445"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q60995832"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q707474"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55521"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55522"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55523"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q55525"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q56230659",
+			"name": "King of Ryukyu",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q1059918",
+			"name": "Shunten",
+			"wiki": "Shunten",
+			"importance": 11,
+			"born": "1166",
+			"died": "1237",
+			"office": "Q56230659",
+			"from": "1187",
+			"to": "1237"
+		},
+		{
+			"wd": "Q1049631",
+			"name": "Shunbajunki",
+			"wiki": "Shunbajunki",
+			"importance": 9,
+			"born": "1185",
+			"died": "1248",
+			"office": "Q56230659",
+			"from": "1238",
+			"to": "1248"
+		},
+		{
+			"wd": "Q911109",
+			"name": "Gihon",
+			"wiki": "Gihon_(king)",
+			"importance": 9,
+			"born": "1206",
+			"died": "1260",
+			"office": "Q56230659",
+			"from": "1249",
+			"to": "1259"
+		},
+		{
+			"wd": "Q1372130",
+			"name": "Shō Hashi",
+			"wiki": "Shō_Hashi",
+			"importance": 22,
+			"born": "1372",
+			"died": "1439-06-10",
+			"office": "Q56230659",
+			"from": "1429",
+			"to": "1439"
+		},
+		{
+			"wd": "Q1139907",
+			"name": "Shō Sei",
+			"wiki": "Shō_Sei",
+			"importance": 14,
+			"born": "1497",
+			"died": "1555",
+			"office": "Q56230659",
+			"from": "1527",
+			"to": "1555"
+		},
+		{
+			"wd": "Q907317",
+			"name": "Shō Nei",
+			"wiki": "Shō_Nei",
+			"importance": 15,
+			"born": "1564",
+			"died": "1620",
+			"office": "Q56230659",
+			"from": "1589",
+			"to": "1620"
+		},
+		{
+			"wd": "Q1060250",
+			"name": "Shō On",
+			"wiki": "Shō_On",
+			"importance": 12,
+			"born": "1784-04-25",
+			"died": "1802-08-08",
+			"office": "Q56230659",
+			"from": "1796",
+			"to": "1802"
+		},
+		{
+			"wd": "Q1372454",
+			"name": "Shō Tai",
+			"wiki": "Shō_Tai",
+			"importance": 25,
+			"born": "1843-08-03",
+			"died": "1901-08-19",
+			"office": "Q56230659",
+			"from": "1848-06-08",
+			"to": "1872-10-16"
+		},
+		{
+			"wd": "Q907291",
+			"name": "Shō Ei",
+			"wiki": "Shō_Ei",
+			"importance": 13,
+			"born": "1559",
+			"died": "1588",
+			"office": "Q56230659"
+		},
+		{
+			"wd": "Q1049638",
+			"name": "Taisei",
+			"wiki": "Taisei_(king)",
+			"importance": 7,
+			"office": "Q56230659"
+		}
+	]
+}

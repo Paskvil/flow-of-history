@@ -1,0 +1,34 @@
+{
+	"wd": "Q696242",
+	"name": "Wang Jingwei regime",
+	"wiki": "Wang_Jingwei_regime",
+	"importance": 34,
+	"from": "1940-03-30",
+	"to": "1945-08-16",
+	"point": [
+		118.766666666,
+		32.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2170587"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q704714"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q708865"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q571453",
+	"name": "Former Shu",
+	"wiki": "Former_Shu",
+	"importance": 21,
+	"from": "907",
+	"to": "925",
+	"point": [
+		104.063333333,
+		30.66
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1143126"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

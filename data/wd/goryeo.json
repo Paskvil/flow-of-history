@@ -1,0 +1,39 @@
+{
+	"wd": "Q28208",
+	"name": "Goryeo",
+	"wiki": "Goryeo",
+	"importance": 61,
+	"from": "918",
+	"to": "1392-08-13",
+	"point": [
+		126.55,
+		37.966666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q28179"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q28179"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28322"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q698239"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q699871"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q715257"
+		}
+	]
+}

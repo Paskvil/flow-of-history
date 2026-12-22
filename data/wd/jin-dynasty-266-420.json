@@ -1,0 +1,23 @@
+{
+	"wd": "Q7352",
+	"name": "Jin dynasty",
+	"wiki": "Jin_dynasty_(266–420)",
+	"importance": 71,
+	"from": "266",
+	"to": "420",
+	"point": [
+		112.42447,
+		34.65867
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q49696"
+		},
+		{
+			"type": "follows",
+			"wd": "Q185043"
+		}
+	]
+}

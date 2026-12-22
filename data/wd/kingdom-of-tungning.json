@@ -1,0 +1,31 @@
+{
+	"wd": "Q152855",
+	"name": "Kingdom of Tungning",
+	"wiki": "Kingdom_of_Tungning",
+	"importance": 43,
+	"from": "1661",
+	"to": "1683",
+	"point": [
+		120.208055555,
+		23.104444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q6726430"
+		},
+		{
+			"type": "follows",
+			"wd": "Q699446"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q699446"
+		}
+	]
+}

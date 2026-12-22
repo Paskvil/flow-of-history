@@ -1,0 +1,27 @@
+{
+	"wd": "Q35216",
+	"name": "Zhou dynasty",
+	"wiki": "Zhou_dynasty",
+	"importance": 92,
+	"from": "-1045?",
+	"to": "-255?",
+	"point": [
+		110,
+		40
+	],
+	"pointFrom": "country",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q7183"
+		},
+		{
+			"type": "follows",
+			"wd": "Q128938"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7183"
+		}
+	]
+}

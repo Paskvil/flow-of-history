@@ -1,0 +1,19 @@
+{
+	"wd": "Q1025803",
+	"name": "Cai",
+	"wiki": "Cai_(state)",
+	"importance": 21,
+	"from": "-1044",
+	"to": "-446",
+	"point": [
+		116.71422,
+		32.7096
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q504759"
+		}
+	]
+}

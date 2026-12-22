@@ -1,0 +1,27 @@
+{
+	"wd": "Q205662",
+	"name": "Tokugawa shogunate",
+	"wiki": "Tokugawa_shogunate",
+	"importance": 73,
+	"from": "1603-03-24",
+	"to": "1867-11-09",
+	"point": [
+		139.774444444,
+		35.683888888
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1322181"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q188712"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11634225"
+		}
+	]
+}

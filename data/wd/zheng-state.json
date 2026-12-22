@@ -1,0 +1,19 @@
+{
+	"wd": "Q197598",
+	"name": "Zheng",
+	"wiki": "Zheng_(state)",
+	"importance": 24,
+	"from": "-805",
+	"to": "-374",
+	"point": [
+		109.7,
+		34.45
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1574130"
+		}
+	]
+}

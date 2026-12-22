@@ -5582,6 +5582,7 @@
 		"from": "1839-03-18",
 		"to": "1842-08-29",
 		"parts": [
+			"qing-dynasty",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -5823,6 +5824,7 @@
 		"kind": "battle",
 		"from": "1841-10-10",
 		"parts": [
+			"qing-dynasty",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -5953,6 +5955,7 @@
 		"kind": "treaty",
 		"from": "1842-08-29",
 		"parts": [
+			"qing-dynasty",
 			"united-kingdom"
 		]
 	},
@@ -5971,7 +5974,7 @@
 		"wd": "Q25652686",
 		"name": "Battle of Hyderabad",
 		"wiki": "Battle_of_Hyderabad",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1843-03-24",
 		"parts": [
@@ -5998,6 +6001,7 @@
 		"kind": "treaty",
 		"from": "1843-10-08",
 		"parts": [
+			"qing-dynasty",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -6203,6 +6207,7 @@
 		"kind": "treaty",
 		"from": "1847",
 		"parts": [
+			"qing-dynasty",
 			"union-between-sweden-and-norway"
 		]
 	},
@@ -6417,6 +6422,17 @@
 		]
 	},
 	{
+		"wd": "Q1512810",
+		"name": "Jintian Uprising",
+		"wiki": "Jintian_Uprising",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1851-01-11",
+		"parts": [
+			"taiping-heavenly-kingdom"
+		]
+	},
+	{
 		"wd": "Q2909602",
 		"name": "Bombardment of Salé",
 		"wiki": "Bombardment_of_Salé_(1851)",
@@ -6517,6 +6533,17 @@
 		],
 		"partOf": [
 			"Q254106"
+		]
+	},
+	{
+		"wd": "Q771451",
+		"name": "Convention of Kanagawa",
+		"wiki": "Convention_of_Kanagawa",
+		"importance": 40,
+		"kind": "treaty",
+		"from": "1854-03-31",
+		"parts": [
+			"tokugawa-shogunate"
 		]
 	},
 	{
@@ -6690,6 +6717,18 @@
 		]
 	},
 	{
+		"wd": "Q2001528",
+		"name": "Nepalese-Tibetan War",
+		"wiki": "Nepal–Tibet_War_(1855–1856)",
+		"importance": 11,
+		"kind": "war",
+		"from": "1855-04",
+		"to": "1856-03",
+		"parts": [
+			"tibet-1912-1951"
+		]
+	},
+	{
 		"wd": "Q106880868",
 		"name": "Battle of Leybar Bridge",
 		"wiki": "Battle_of_Leybar_Bridge",
@@ -6831,6 +6870,7 @@
 		"from": "1856",
 		"to": "1860",
 		"parts": [
+			"qing-dynasty",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -6998,7 +7038,19 @@
 		"kind": "treaty",
 		"from": "1858-05-28",
 		"parts": [
+			"qing-dynasty",
 			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q612577",
+		"name": "Treaty of Tientsin",
+		"wiki": "Treaty_of_Tientsin",
+		"importance": 25,
+		"kind": "treaty",
+		"from": "1858-06",
+		"parts": [
+			"qing-dynasty"
 		]
 	},
 	{
@@ -7012,7 +7064,22 @@
 			"british-empire",
 			"netherlands",
 			"russian-empire",
-			"second-french-empire"
+			"second-french-empire",
+			"tokugawa-shogunate"
+		]
+	},
+	{
+		"wd": "Q1194699",
+		"name": "Treaty of Amity and Commerce",
+		"wiki": "Treaty_of_Amity_and_Commerce_(United_States–Japan)",
+		"importance": 20,
+		"kind": "treaty",
+		"from": "1858-07-29",
+		"parts": [
+			"tokugawa-shogunate"
+		],
+		"partOf": [
+			"Q1152499"
 		]
 	},
 	{
@@ -7023,7 +7090,8 @@
 		"from": "1858-08-19",
 		"to": "1895",
 		"parts": [
-			"russian-empire"
+			"russian-empire",
+			"tokugawa-shogunate"
 		],
 		"partOf": [
 			"Q1152499"
@@ -7168,6 +7236,7 @@
 		"kind": "battle",
 		"from": "1860-09-21",
 		"parts": [
+			"chinese-empire",
 			"france",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -7267,6 +7336,18 @@
 		]
 	},
 	{
+		"wd": "Q1040831",
+		"name": "Mito Rebellion",
+		"wiki": "Mito_Rebellion",
+		"importance": 10,
+		"kind": "war",
+		"from": "1864-05-02",
+		"to": "1865-01-14",
+		"parts": [
+			"tokugawa-shogunate"
+		]
+	},
+	{
 		"wd": "Q696815",
 		"name": "Battle of Heligoland",
 		"wiki": "Battle_of_Heligoland_(1864)",
@@ -7280,6 +7361,21 @@
 		],
 		"partOf": [
 			"Q154981"
+		]
+	},
+	{
+		"wd": "Q2093787",
+		"name": "First Chōshū Expedition",
+		"wiki": "First_Chōshū_expedition",
+		"importance": 9,
+		"kind": "war",
+		"from": "1864-09",
+		"to": "1864-11",
+		"parts": [
+			"tokugawa-shogunate"
+		],
+		"partOf": [
+			"Q113587768"
 		]
 	},
 	{
@@ -7364,6 +7460,20 @@
 		]
 	},
 	{
+		"wd": "Q711793",
+		"name": "Second Chōshū expedition",
+		"wiki": "Second_Chōshū_expedition",
+		"importance": 10,
+		"kind": "war",
+		"from": "1866-07-18",
+		"parts": [
+			"tokugawa-shogunate"
+		],
+		"partOf": [
+			"Q113587768"
+		]
+	},
+	{
 		"wd": "Q158054",
 		"name": "Battle of Lissa",
 		"wiki": "Battle_of_Lissa_(1866)",
@@ -7411,6 +7521,7 @@
 		"from": "1866-10",
 		"to": "1866-11",
 		"parts": [
+			"joseon",
 			"second-french-empire"
 		]
 	},
@@ -7453,6 +7564,20 @@
 		"parts": [
 			"papal-states",
 			"second-french-empire"
+		]
+	},
+	{
+		"wd": "Q309184",
+		"name": "Boshin War",
+		"wiki": "Boshin_War",
+		"importance": 53,
+		"kind": "war",
+		"from": "1868-01-27",
+		"to": "1869-06-27",
+		"parts": [
+			"government-of-meiji-japan",
+			"republic-of-ezo",
+			"tokugawa-shogunate"
 		]
 	},
 	{
@@ -7614,6 +7739,19 @@
 		]
 	},
 	{
+		"wd": "Q703942",
+		"name": "Japanese invasion of Taiwan",
+		"wiki": "1874_Japanese_expedition_to_Taiwan",
+		"importance": 25,
+		"kind": "war",
+		"from": "1874-05",
+		"to": "1874-05",
+		"parts": [
+			"empire-of-japan",
+			"qing-dynasty"
+		]
+	},
+	{
 		"wd": "Q5403659",
 		"name": "Ethiopian–Egyptian War",
 		"wiki": "Egyptian–Ethiopian_War",
@@ -7645,6 +7783,7 @@
 		"kind": "treaty",
 		"from": "1875-05-07",
 		"parts": [
+			"japan",
 			"russian-empire"
 		]
 	},
@@ -7684,6 +7823,18 @@
 		],
 		"partOf": [
 			"Q5403659"
+		]
+	},
+	{
+		"wd": "Q623391",
+		"name": "Japan–Korea Treaty of 1876",
+		"wiki": "Japan–Korea_Treaty_of_1876",
+		"importance": 28,
+		"kind": "treaty",
+		"from": "1876-02-27",
+		"parts": [
+			"empire-of-japan",
+			"joseon"
 		]
 	},
 	{
@@ -8377,6 +8528,7 @@
 		"kind": "treaty",
 		"from": "1881",
 		"parts": [
+			"qing-dynasty",
 			"russian-empire"
 		]
 	},
@@ -8498,7 +8650,8 @@
 		"kind": "treaty",
 		"from": "1883-11-26",
 		"parts": [
-			"german-empire"
+			"german-empire",
+			"joseon"
 		]
 	},
 	{
@@ -8566,7 +8719,8 @@
 		"from": "1884-08",
 		"to": "1885-04",
 		"parts": [
-			"french-third-republic"
+			"french-third-republic",
+			"qing-dynasty"
 		]
 	},
 	{
@@ -8578,7 +8732,8 @@
 		"from": "1884-08-23",
 		"to": "1884-08-26",
 		"parts": [
-			"france"
+			"france",
+			"qing-dynasty"
 		],
 		"partOf": [
 			"Q706183"
@@ -8592,7 +8747,8 @@
 		"kind": "battle",
 		"from": "1884-10-08",
 		"parts": [
-			"france"
+			"france",
+			"qing-dynasty"
 		],
 		"partOf": [
 			"Q706183"
@@ -8671,7 +8827,8 @@
 		"kind": "treaty",
 		"from": "1886-01-01",
 		"parts": [
-			"french-third-republic"
+			"french-third-republic",
+			"joseon"
 		]
 	},
 	{
@@ -8719,6 +8876,7 @@
 		"from": "1886-09-09",
 		"parts": [
 			"belgium",
+			"china",
 			"france",
 			"germany",
 			"italy",
@@ -8759,7 +8917,8 @@
 		"kind": "treaty",
 		"from": "1887-12-01",
 		"parts": [
-			"portuguese-empire"
+			"portuguese-empire",
+			"qing-dynasty"
 		]
 	},
 	{
@@ -8980,6 +9139,19 @@
 		]
 	},
 	{
+		"wd": "Q178687",
+		"name": "First Sino-Japanese War",
+		"wiki": "First_Sino-Japanese_War",
+		"importance": 78,
+		"kind": "war",
+		"from": "1894-08-01",
+		"to": "1895-04-17",
+		"parts": [
+			"empire-of-japan",
+			"qing-dynasty"
+		]
+	},
+	{
 		"wd": "Q989115",
 		"name": "First Italo-Ethiopian War",
 		"wiki": "First_Italo-Ethiopian_War",
@@ -9013,6 +9185,31 @@
 		"from": "1895-02-02",
 		"parts": [
 			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q269655",
+		"name": "Treaty of Shimonoseki",
+		"wiki": "Treaty_of_Shimonoseki",
+		"importance": 59,
+		"kind": "treaty",
+		"from": "1895-04-17",
+		"parts": [
+			"empire-of-japan",
+			"qing-dynasty"
+		]
+	},
+	{
+		"wd": "Q717373",
+		"name": "Japanese invasion of Taiwan",
+		"wiki": "1895_Japanese_invasion_of_Taiwan",
+		"importance": 22,
+		"kind": "war",
+		"from": "1895-05-29",
+		"to": "1895-11-18",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-formosa"
 		]
 	},
 	{
@@ -9050,6 +9247,7 @@
 		"kind": "treaty",
 		"from": "1896-06-03",
 		"parts": [
+			"qing-dynasty",
 			"russian-empire"
 		]
 	},
@@ -9075,6 +9273,7 @@
 		"kind": "treaty",
 		"from": "1896-06-09",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		]
 	},
@@ -9204,6 +9403,7 @@
 		"kind": "treaty",
 		"from": "1898-03-27",
 		"parts": [
+			"qing-dynasty",
 			"russian-empire"
 		]
 	},
@@ -9245,6 +9445,7 @@
 		"kind": "treaty",
 		"from": "1898-04-25",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		]
 	},
@@ -9419,10 +9620,23 @@
 		"parts": [
 			"austria-hungary",
 			"british-empire",
+			"empire-of-japan",
 			"french-third-republic",
 			"german-empire",
 			"kingdom-of-italy",
+			"qing-dynasty",
 			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q12591934",
+		"name": "Korea–China Treaty of 1899",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1899-09-11",
+		"parts": [
+			"korean-empire",
+			"qing-dynasty"
 		]
 	},
 	{

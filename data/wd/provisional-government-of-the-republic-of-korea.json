@@ -1,0 +1,35 @@
+{
+	"wd": "Q28278",
+	"name": "Provisional Government of the Republic of Korea",
+	"wiki": "Provisional_Government_of_the_Republic_of_Korea",
+	"importance": 33,
+	"from": "1919-09-11",
+	"to": "1945",
+	"point": [
+		126.98333333,
+		37.53333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q491559"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12591936"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12600580"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16172358"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28233"
+		}
+	]
+}

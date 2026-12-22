@@ -1,0 +1,47 @@
+{
+	"wd": "Q783489",
+	"name": "Later Liang dynasty",
+	"wiki": "Later_Liang_(Five_Dynasties)",
+	"importance": 33,
+	"from": "907",
+	"to": "923",
+	"point": [
+		112.42447,
+		34.65867
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1143126"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1192067"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1192347"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1193822"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1198071"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q571453"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9683"
+		}
+	]
+}

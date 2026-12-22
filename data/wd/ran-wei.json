@@ -1,0 +1,23 @@
+{
+	"wd": "Q845531",
+	"name": "Ran Wei",
+	"wiki": "Ran_Wei",
+	"importance": 12,
+	"from": "350",
+	"to": "352",
+	"point": [
+		114.4002,
+		36.2748
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1472004"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2314907"
+		}
+	]
+}

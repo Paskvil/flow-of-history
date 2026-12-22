@@ -1,0 +1,254 @@
+{
+	"wd": "Q865",
+	"name": "Taiwan",
+	"wiki": "Taiwan",
+	"importance": 317,
+	"state": true,
+	"from": "1912-01-01",
+	"point": [
+		121,
+		24
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13426199"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q137816"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q8733"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q887003",
+			"name": "President of the Republic of China",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q700576",
+			"name": "Feng Guozhang",
+			"wiki": "Feng_Guozhang",
+			"importance": 30,
+			"born": "1859-01-07",
+			"died": "1919-12-28",
+			"office": "Q887003",
+			"from": "1917-08-06",
+			"to": "1918-10-10"
+		},
+		{
+			"wd": "Q702428",
+			"name": "Hsu Shih-chang",
+			"wiki": "Xu_Shichang",
+			"importance": 30,
+			"born": "1855-10-23",
+			"died": "1939-06-05",
+			"office": "Q887003",
+			"from": "1918-10-10",
+			"to": "1922-06-02"
+		},
+		{
+			"wd": "Q699591",
+			"name": "Cao Kun",
+			"wiki": "Cao_Kun",
+			"importance": 29,
+			"born": "1862-12-12",
+			"died": "1938-05-15",
+			"office": "Q887003",
+			"from": "1923-10-05",
+			"to": "1924-11-02"
+		},
+		{
+			"wd": "Q197358",
+			"name": "Zhang Zuolin",
+			"wiki": "Zhang_Zuolin",
+			"importance": 37,
+			"born": "1875-03-19",
+			"died": "1928-06-04",
+			"office": "Q887003",
+			"from": "1927-06-18",
+			"to": "1928-06-04"
+		},
+		{
+			"wd": "Q22303",
+			"name": "Wang Jingwei",
+			"wiki": "Wang_Jingwei",
+			"importance": 47,
+			"born": "1883-05-04",
+			"died": "1944-11-10",
+			"office": "Q887003",
+			"from": "1940-03-20",
+			"to": "1944-11-10"
+		},
+		{
+			"wd": "Q16574",
+			"name": "Chiang Kai-shek",
+			"wiki": "Chiang_Kai-shek",
+			"importance": 139,
+			"born": "1887-10-31",
+			"died": "1975-04-05",
+			"office": "Q887003",
+			"from": "1948-05-20",
+			"to": "1949-01-21"
+		},
+		{
+			"wd": "Q20297",
+			"name": "Li Tsung-jen",
+			"wiki": "Li_Zongren",
+			"importance": 34,
+			"born": "1889",
+			"died": "1969-01-30",
+			"office": "Q887003",
+			"from": "1949-01-21",
+			"to": "1950-03-01"
+		},
+		{
+			"wd": "Q16574",
+			"name": "Chiang Kai-shek",
+			"wiki": "Chiang_Kai-shek",
+			"importance": 139,
+			"born": "1887-10-31",
+			"died": "1975-04-05",
+			"office": "Q887003",
+			"from": "1950-03-01",
+			"to": "1975-04-05"
+		},
+		{
+			"wd": "Q335219",
+			"name": "Yen Chia-kan",
+			"wiki": "Yen_Chia-kan",
+			"importance": 32,
+			"born": "1905-10-23",
+			"died": "1993-12-24",
+			"office": "Q887003",
+			"from": "1975-04-06",
+			"to": "1978-05-20"
+		},
+		{
+			"wd": "Q313598",
+			"name": "Chiang Ching-kuo",
+			"wiki": "Chiang_Ching-kuo",
+			"importance": 55,
+			"born": "1910-03-18",
+			"died": "1988-01-13",
+			"office": "Q887003",
+			"from": "1978-05-20",
+			"to": "1988-01-13"
+		},
+		{
+			"wd": "Q315528",
+			"name": "Lee Teng-hui",
+			"wiki": "Lee_Teng-hui",
+			"importance": 57,
+			"born": "1923-01-15",
+			"died": "2020-07-30",
+			"office": "Q887003",
+			"from": "1988-01-13",
+			"to": "2000-05-20"
+		},
+		{
+			"wd": "Q22368",
+			"name": "Chen Shui-bian",
+			"wiki": "Chen_Shui-bian",
+			"importance": 58,
+			"born": "1950-10-12",
+			"office": "Q887003",
+			"from": "2000-05-20",
+			"to": "2008-05-20"
+		},
+		{
+			"wd": "Q19216",
+			"name": "Ma Ying-jeou",
+			"wiki": "Ma_Ying-jeou",
+			"importance": 70,
+			"born": "1950-07-13",
+			"office": "Q887003",
+			"from": "2008-05-20",
+			"to": "2016-05-20"
+		},
+		{
+			"wd": "Q233984",
+			"name": "Tsai Ing-wen",
+			"wiki": "Tsai_Ing-wen",
+			"importance": 115,
+			"born": "1956-08-31",
+			"office": "Q887003",
+			"from": "2016-05-20",
+			"to": "2024-05-19"
+		},
+		{
+			"wd": "Q3847080",
+			"name": "Lai Ching-te",
+			"wiki": "Lai_Ching-te",
+			"importance": 67,
+			"born": "1959-10-06",
+			"office": "Q887003",
+			"from": "2024-05-20"
+		},
+		{
+			"wd": "Q711191",
+			"name": "Du Xigui",
+			"wiki": "Du_Xigui",
+			"importance": 13,
+			"born": "1875-11-12",
+			"died": "1933-12-28",
+			"office": "Q887003"
+		},
+		{
+			"wd": "Q701418",
+			"name": "Gao Lingwei",
+			"wiki": "Gao_Lingwei",
+			"importance": 11,
+			"born": "1870-09-12",
+			"died": "1940-03-04",
+			"office": "Q887003"
+		},
+		{
+			"wd": "Q712780",
+			"name": "Huang Fu",
+			"wiki": "Huang_Fu",
+			"importance": 18,
+			"born": "1883-03-08",
+			"died": "1936-12-06",
+			"office": "Q887003"
+		},
+		{
+			"wd": "Q716136",
+			"name": "Li Yuanhong",
+			"wiki": "Li_Yuanhong",
+			"importance": 32,
+			"born": "1864-10-19",
+			"died": "1928-06-03",
+			"office": "Q887003"
+		},
+		{
+			"wd": "Q701526",
+			"name": "Zhang Shaozeng",
+			"wiki": "Zhang_Shaozeng",
+			"importance": 7,
+			"born": "1879-10-09",
+			"died": "1928-03-21",
+			"office": "Q887003"
+		},
+		{
+			"wd": "Q712545",
+			"name": "Zhou Ziqi",
+			"wiki": "Zhou_Ziqi",
+			"importance": 12,
+			"born": "1869-11-17",
+			"died": "1923-10-21",
+			"office": "Q887003"
+		}
+	]
+}

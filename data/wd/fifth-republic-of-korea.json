@@ -1,0 +1,27 @@
+{
+	"wd": "Q482705",
+	"name": "Fifth Republic of South Korea",
+	"wiki": "Fifth_Republic_of_Korea",
+	"importance": 17,
+	"from": "1981",
+	"to": "1988",
+	"point": [
+		128.004444444,
+		35.998611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q12590473"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q488889"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q488521"
+		}
+	]
+}

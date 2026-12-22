@@ -622,6 +622,16 @@
 			"died": "1742-05-12",
 			"office": "Q94440611",
 			"from": "1731",
+			"to": "1731"
+		},
+		{
+			"wd": "Q24936349",
+			"name": "Francesco Maurizio Gonteri",
+			"importance": 3,
+			"born": "1659-04-03",
+			"died": "1742-05-12",
+			"office": "Q94440611",
+			"from": "1731",
 			"to": "1719"
 		},
 		{
@@ -633,16 +643,6 @@
 			"office": "Q94440611",
 			"from": "1731",
 			"to": "1706"
-		},
-		{
-			"wd": "Q24936349",
-			"name": "Francesco Maurizio Gonteri",
-			"importance": 3,
-			"born": "1659-04-03",
-			"died": "1742-05-12",
-			"office": "Q94440611",
-			"from": "1731",
-			"to": "1731"
 		},
 		{
 			"wd": "Q94443775",

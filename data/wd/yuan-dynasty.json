@@ -1,0 +1,49 @@
+{
+	"wd": "Q7313",
+	"name": "Yuan dynasty",
+	"wiki": "Yuan_dynasty",
+	"importance": 104,
+	"from": "1271",
+	"to": "1368",
+	"point": [
+		116.39,
+		39.915
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q9903"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8959"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q9903"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1147043"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7462"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12557",
+			"name": "Mongol Empire",
+			"wiki": "Mongol_Empire",
+			"from": "1271",
+			"to": "1366"
+		},
+		{
+			"wd": "Q12060881",
+			"name": "Chinese Empire",
+			"wiki": "Chinese_Empire"
+		}
+	]
+}

@@ -1,0 +1,22 @@
+{
+	"wd": "Q1378584",
+	"name": "Byeonhan confederacy",
+	"wiki": "Byeonhan_confederacy",
+	"importance": 22,
+	"from": "-200~c",
+	"to": "400~c",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28456"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1155101"
+		}
+	]
+}

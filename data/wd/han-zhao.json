@@ -1,0 +1,23 @@
+{
+	"wd": "Q1574107",
+	"name": "Han Zhao",
+	"wiki": "Han-Zhao",
+	"importance": 29,
+	"from": "304",
+	"to": "329",
+	"point": [
+		111.50865,
+		36.08121
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2314907"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1145470"
+		}
+	]
+}

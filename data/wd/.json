@@ -1,0 +1,32 @@
+{
+	"wd": "Q1147043",
+	"name": "Southern Song dynasty",
+	"wiki": "南宋",
+	"importance": 10,
+	"from": "1127-06-19",
+	"to": "1279-03-26",
+	"point": [
+		120.166666666,
+		30.266666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7313"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q319460"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7462",
+			"name": "Song dynasty",
+			"wiki": "Song_dynasty",
+			"from": "1127",
+			"to": "1279"
+		}
+	]
+}

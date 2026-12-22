@@ -1,0 +1,19 @@
+{
+	"wd": "Q1147897",
+	"name": "Wey",
+	"wiki": "Wey_(state)",
+	"importance": 20,
+	"from": "-1040~d",
+	"to": "-208",
+	"point": [
+		114.194166666,
+		35.602222222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7183"
+		}
+	]
+}

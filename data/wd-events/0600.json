@@ -63,6 +63,18 @@
 		]
 	},
 	{
+		"wd": "Q29680",
+		"name": "Battle of Salsu",
+		"wiki": "Battle_of_Salsu",
+		"importance": 22,
+		"kind": "battle",
+		"from": "612",
+		"parts": [
+			"goguryeo",
+			"sui-dynasty"
+		]
+	},
+	{
 		"wd": "Q4870314",
 		"name": "Battle of Antioch",
 		"wiki": "Battle_of_Antioch_(613)",
@@ -118,6 +130,17 @@
 		"parts": [
 			"bernicia",
 			"kingdom-of-east-anglia"
+		]
+	},
+	{
+		"wd": "Q4871254",
+		"name": "Battle of Hulao",
+		"wiki": "Battle_of_Hulao",
+		"importance": 11,
+		"kind": "battle",
+		"from": "621-05-31",
+		"parts": [
+			"tang-dynasty"
 		]
 	},
 	{
@@ -615,6 +638,7 @@
 		"to": "648",
 		"parts": [
 			"kucha",
+			"tang-dynasty",
 			"western-turkic-khaganate"
 		]
 	},
@@ -748,10 +772,24 @@
 		"from": "644",
 		"to": "648",
 		"parts": [
+			"tang-dynasty",
 			"western-turkic-khaganate"
 		],
 		"partOf": [
 			"Q1079567"
+		]
+	},
+	{
+		"wd": "Q12605729",
+		"name": "Siege of Ansi",
+		"wiki": "Siege_of_Ansi",
+		"importance": 9,
+		"kind": "battle",
+		"from": "645-06-23",
+		"to": "645-09-21",
+		"parts": [
+			"goguryeo",
+			"tang-dynasty"
 		]
 	},
 	{
@@ -808,6 +846,7 @@
 		"to": "649-01-22",
 		"parts": [
 			"kucha",
+			"tang-dynasty",
 			"western-turkic-khaganate"
 		],
 		"partOf": [
@@ -940,6 +979,32 @@
 		"parts": [
 			"hephthalites",
 			"rashidun-caliphate"
+		]
+	},
+	{
+		"wd": "Q608727",
+		"name": "Battle of Baekgang",
+		"wiki": "Battle_of_Baekgang",
+		"importance": 20,
+		"kind": "battle",
+		"from": "663",
+		"parts": [
+			"silla",
+			"tamna",
+			"tang-dynasty"
+		]
+	},
+	{
+		"wd": "Q710709",
+		"name": "Silla–Tang War",
+		"wiki": "Silla–Tang_War",
+		"importance": 12,
+		"kind": "war",
+		"from": "670",
+		"to": "676",
+		"parts": [
+			"silla",
+			"tang-dynasty"
 		]
 	},
 	{

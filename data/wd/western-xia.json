@@ -1,0 +1,23 @@
+{
+	"wd": "Q7427",
+	"name": "Western Xia",
+	"wiki": "Western_Xia",
+	"importance": 60,
+	"from": "1038",
+	"to": "1227",
+	"point": [
+		106.2241,
+		38.4181
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1065073"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q12557"
+		}
+	]
+}

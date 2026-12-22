@@ -1,0 +1,19 @@
+{
+	"wd": "Q1149098",
+	"name": "Dai",
+	"wiki": "Dai_(Sixteen_Kingdoms)",
+	"importance": 15,
+	"from": "310",
+	"to": "376",
+	"point": [
+		111.757194,
+		40.475959
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1471995"
+		}
+	]
+}

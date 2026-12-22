@@ -1,0 +1,23 @@
+{
+	"wd": "Q488521",
+	"name": "Fourth Republic of South Korea",
+	"wiki": "Fourth_Republic_of_Korea",
+	"importance": 18,
+	"from": "1972",
+	"to": "1981",
+	"point": [
+		128.004444444,
+		35.998611111
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q482705"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q487687"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1193806",
+	"name": "Shu",
+	"wiki": "Shu_(kingdom)",
+	"importance": 24,
+	"from": "-2000~m",
+	"to": "-315",
+	"point": [
+		106.993575,
+		33.049116944
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		}
+	]
+}

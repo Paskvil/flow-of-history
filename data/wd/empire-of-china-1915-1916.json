@@ -1,0 +1,19 @@
+{
+	"wd": "Q175379",
+	"name": "Empire of China",
+	"wiki": "Empire_of_China_(1915–1916)",
+	"importance": 30,
+	"from": "1915-12-12",
+	"to": "1916-03-22",
+	"point": [
+		116.383333333,
+		39.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q13426199"
+		}
+	]
+}

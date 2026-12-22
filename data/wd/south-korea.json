@@ -1,0 +1,242 @@
+{
+	"wd": "Q884",
+	"name": "South Korea",
+	"wiki": "South_Korea",
+	"importance": 356,
+	"state": true,
+	"from": "1948-08-15",
+	"point": [
+		128,
+		36
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q18097"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q121921323",
+			"name": "American–Japanese–Korean trilateral pact",
+			"wiki": "American–Japanese–Korean_trilateral_pact"
+		},
+		{
+			"wd": "Q624039",
+			"name": "Democratic Confederal Republic of Koryo",
+			"wiki": "Democratic_Confederal_Republic_of_Koryo"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q6296418",
+			"name": "President of South Korea",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q171684",
+			"name": "Syngman Rhee",
+			"wiki": "Syngman_Rhee",
+			"importance": 88,
+			"born": "1875-03-26",
+			"died": "1965-07-19",
+			"office": "Q6296418",
+			"from": "1948-07-24",
+			"to": "1960-04-27"
+		},
+		{
+			"wd": "Q192049",
+			"name": "Yun Po-sun",
+			"wiki": "Yun_Po-sun",
+			"importance": 67,
+			"born": "1897-08-26",
+			"died": "1990-07-18",
+			"office": "Q6296418",
+			"from": "1960-08-13",
+			"to": "1962-03-24"
+		},
+		{
+			"wd": "Q14356",
+			"name": "Park Chung-hee",
+			"wiki": "Park_Chung_Hee",
+			"importance": 100,
+			"born": "1917-11-14",
+			"died": "1979-10-26",
+			"office": "Q6296418",
+			"from": "1962-03-24",
+			"to": "1963-12-16"
+		},
+		{
+			"wd": "Q14356",
+			"name": "Park Chung-hee",
+			"wiki": "Park_Chung_Hee",
+			"importance": 100,
+			"born": "1917-11-14",
+			"died": "1979-10-26",
+			"office": "Q6296418",
+			"from": "1963-12-17",
+			"to": "1972-12-26"
+		},
+		{
+			"wd": "Q14356",
+			"name": "Park Chung-hee",
+			"wiki": "Park_Chung_Hee",
+			"importance": 100,
+			"born": "1917-11-14",
+			"died": "1979-10-26",
+			"office": "Q6296418",
+			"from": "1972-12-27",
+			"to": "1979-10-26"
+		},
+		{
+			"wd": "Q313350",
+			"name": "Choi Kyu-hah",
+			"wiki": "Choi_Kyu-hah",
+			"importance": 47,
+			"born": "1919-07-16",
+			"died": "2006-10-22",
+			"office": "Q6296418",
+			"from": "1979-10-26",
+			"to": "1979-12-06"
+		},
+		{
+			"wd": "Q313350",
+			"name": "Choi Kyu-hah",
+			"wiki": "Choi_Kyu-hah",
+			"importance": 47,
+			"born": "1919-07-16",
+			"died": "2006-10-22",
+			"office": "Q6296418",
+			"from": "1979-12-26",
+			"to": "1980-08-16"
+		},
+		{
+			"wd": "Q14362",
+			"name": "Chun Doo-hwan",
+			"wiki": "Chun_Doo-hwan",
+			"importance": 66,
+			"born": "1931-01-18",
+			"died": "2021-11-23",
+			"office": "Q6296418",
+			"from": "1980-08-27",
+			"to": "1981-02-25"
+		},
+		{
+			"wd": "Q14362",
+			"name": "Chun Doo-hwan",
+			"wiki": "Chun_Doo-hwan",
+			"importance": 66,
+			"born": "1931-01-18",
+			"died": "2021-11-23",
+			"office": "Q6296418",
+			"from": "1981-02-25",
+			"to": "1988-02-24"
+		},
+		{
+			"wd": "Q242651",
+			"name": "Roh Tae-woo",
+			"wiki": "Roh_Tae-woo",
+			"importance": 56,
+			"born": "1932-12-04",
+			"died": "2021-10-26",
+			"office": "Q6296418",
+			"from": "1988-02-25",
+			"to": "1993-02-24"
+		},
+		{
+			"wd": "Q165210",
+			"name": "Kim Young-sam",
+			"wiki": "Kim_Young-sam",
+			"importance": 71,
+			"born": "1927-12-20",
+			"died": "2015-11-22",
+			"office": "Q6296418",
+			"from": "1993-02-25",
+			"to": "1998-02-24"
+		},
+		{
+			"wd": "Q45785",
+			"name": "Kim Dae-jung",
+			"wiki": "Kim_Dae-jung",
+			"importance": 96,
+			"born": "1924-01-06",
+			"died": "2009-08-18",
+			"office": "Q6296418",
+			"from": "1998-02-25",
+			"to": "2003-02-24"
+		},
+		{
+			"wd": "Q14345",
+			"name": "Roh Moo-hyun",
+			"wiki": "Roh_Moo-hyun",
+			"importance": 86,
+			"born": "1946-09-01",
+			"died": "2009-05-23",
+			"office": "Q6296418",
+			"from": "2003-02-25",
+			"to": "2008-02-24"
+		},
+		{
+			"wd": "Q14342",
+			"name": "Lee Myung-bak",
+			"wiki": "Lee_Myung-bak",
+			"importance": 78,
+			"born": "1941-12-19",
+			"office": "Q6296418",
+			"from": "2008-02-25",
+			"to": "2013-02-24"
+		},
+		{
+			"wd": "Q138048",
+			"name": "Park Geun-hye",
+			"wiki": "Park_Geun-hye",
+			"importance": 106,
+			"born": "1952-02-02",
+			"office": "Q6296418",
+			"from": "2013-02-25",
+			"to": "2017-03-10"
+		},
+		{
+			"wd": "Q12625765",
+			"name": "Hwang Kyo-ahn",
+			"wiki": "Hwang_Kyo-ahn",
+			"importance": 50,
+			"born": "1957-04-15",
+			"office": "Q6296418",
+			"from": "2016-12-09",
+			"to": "2017-05-10"
+		},
+		{
+			"wd": "Q21001",
+			"name": "Moon Jae-in",
+			"wiki": "Moon_Jae-in",
+			"importance": 104,
+			"born": "1953-01-24",
+			"office": "Q6296418",
+			"from": "2017-05-10",
+			"to": "2022-05-09"
+		},
+		{
+			"wd": "Q16090635",
+			"name": "Yoon Suk Yeol",
+			"wiki": "Yoon_Suk_Yeol",
+			"importance": 91,
+			"born": "1960-12-18",
+			"office": "Q6296418",
+			"from": "2022-05-10",
+			"to": "2025-04-04"
+		},
+		{
+			"wd": "Q12612463",
+			"name": "Lee Jae Myung",
+			"wiki": "Lee_Jae_Myung",
+			"importance": 61,
+			"born": "1963-12-08",
+			"office": "Q6296418",
+			"from": "2025-06-04"
+		}
+	]
+}

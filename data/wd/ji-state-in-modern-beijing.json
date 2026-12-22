@@ -1,0 +1,18 @@
+{
+	"wd": "Q1040193",
+	"name": "Ji",
+	"wiki": "Ji_(state_in_modern_Beijing)",
+	"importance": 10,
+	"to": "-700~c",
+	"point": [
+		116.382425,
+		39.894262
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1055713"
+		}
+	]
+}

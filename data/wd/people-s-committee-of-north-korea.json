@@ -1,0 +1,31 @@
+{
+	"wd": "Q705044",
+	"name": "People's Committee of North Korea",
+	"wiki": "People's_Committee_of_North_Korea",
+	"importance": 20,
+	"from": "1947-02-22",
+	"to": "1948-09-09",
+	"point": [
+		125.7475,
+		39.016666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q423"
+		},
+		{
+			"type": "follows",
+			"wd": "Q60770428"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q423"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q60770428"
+		}
+	]
+}

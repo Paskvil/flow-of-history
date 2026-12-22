@@ -26,6 +26,7 @@
 			"moldova",
 			"monaco",
 			"netherlands",
+			"north-korea",
 			"poland",
 			"portugal",
 			"republic-of-ireland",
@@ -128,6 +129,7 @@
 		"kind": "war",
 		"from": "2001-09-11",
 		"parts": [
+			"china",
 			"france",
 			"islamic-state",
 			"russia",
@@ -196,7 +198,8 @@
 		"kind": "treaty",
 		"from": "2001-11-08",
 		"parts": [
-			"israel"
+			"israel",
+			"japan"
 		]
 	},
 	{
@@ -321,6 +324,7 @@
 			"hungary",
 			"iraq",
 			"italy",
+			"japan",
 			"kazakhstan",
 			"latvia",
 			"lithuania",
@@ -333,6 +337,7 @@
 			"portugal",
 			"romania",
 			"slovakia",
+			"south-korea",
 			"spain",
 			"ukraine",
 			"united-kingdom"
@@ -514,6 +519,7 @@
 			"austria",
 			"belgium",
 			"bulgaria",
+			"china",
 			"croatia",
 			"czech-republic",
 			"danish-realm",
@@ -525,6 +531,7 @@
 			"greece",
 			"israel",
 			"italy",
+			"japan",
 			"kazakhstan",
 			"kingdom-of-the-netherlands",
 			"latvia",
@@ -541,6 +548,7 @@
 			"russia",
 			"slovakia",
 			"slovenia",
+			"south-korea",
 			"spain",
 			"sweden",
 			"switzerland",
@@ -560,6 +568,7 @@
 			"austria",
 			"belgium",
 			"bosnia-and-herzegovina",
+			"china",
 			"croatia",
 			"czech-republic",
 			"danish-realm",
@@ -574,6 +583,7 @@
 			"lithuania",
 			"luxembourg",
 			"moldova",
+			"north-korea",
 			"north-macedonia",
 			"portugal",
 			"romania",
@@ -585,6 +595,18 @@
 			"ukraine",
 			"united-kingdom",
 			"uzbekistan"
+		]
+	},
+	{
+		"wd": "Q192135",
+		"name": "Anti-Counterfeiting Trade Agreement",
+		"wiki": "Anti-Counterfeiting_Trade_Agreement",
+		"importance": 47,
+		"kind": "treaty",
+		"from": "2006",
+		"parts": [
+			"japan",
+			"south-korea"
 		]
 	},
 	{
@@ -681,6 +703,7 @@
 		"kind": "treaty",
 		"from": "2007-07",
 		"parts": [
+			"china",
 			"pakistan"
 		]
 	},
@@ -841,6 +864,18 @@
 		]
 	},
 	{
+		"wd": "Q243987",
+		"name": "Bombardment of Yeonpyeong",
+		"wiki": "2010_Yeonpyeongdo_bombardment",
+		"importance": 35,
+		"kind": "war",
+		"from": "2010-11-23",
+		"parts": [
+			"north-korea",
+			"south-korea"
+		]
+	},
+	{
 		"wd": "Q2002064",
 		"name": "New START",
 		"wiki": "New_START",
@@ -900,6 +935,7 @@
 			"austria",
 			"belgium",
 			"bulgaria",
+			"china",
 			"czech-republic",
 			"danish-realm",
 			"estonia",
@@ -915,6 +951,7 @@
 			"mongolia",
 			"montenegro",
 			"netherlands",
+			"north-korea",
 			"poland",
 			"qatar",
 			"republic-of-ireland",
@@ -978,6 +1015,7 @@
 			"austria",
 			"belgium",
 			"bosnia-and-herzegovina",
+			"china",
 			"czech-republic",
 			"denmark",
 			"finland",
@@ -991,10 +1029,12 @@
 			"luxembourg",
 			"moldova",
 			"mongolia",
+			"north-korea",
 			"norway",
 			"poland",
 			"republic-of-ireland",
 			"slovenia",
+			"south-korea",
 			"switzerland",
 			"syria",
 			"turkey",
@@ -1196,12 +1236,26 @@
 		"from": "2015-12-12",
 		"parts": [
 			"andorra",
+			"china",
 			"czech-republic",
 			"france",
 			"germany",
 			"iran",
+			"japan",
 			"russia",
+			"south-korea",
 			"turkey"
+		]
+	},
+	{
+		"wd": "Q1366688",
+		"name": "Trans-Pacific Partnership",
+		"wiki": "Trans-Pacific_Partnership",
+		"importance": 39,
+		"kind": "treaty",
+		"from": "2016-02-04",
+		"parts": [
+			"japan"
 		]
 	},
 	{
@@ -1523,6 +1577,7 @@
 		"kind": "treaty",
 		"from": "2018",
 		"parts": [
+			"japan",
 			"united-kingdom"
 		]
 	},
@@ -1605,6 +1660,19 @@
 		"parts": [
 			"israel",
 			"united-arab-emirates"
+		]
+	},
+	{
+		"wd": "Q11523819",
+		"name": "Regional Comprehensive Economic Partnership",
+		"wiki": "Regional_Comprehensive_Economic_Partnership",
+		"importance": 37,
+		"kind": "treaty",
+		"from": "2020-11-15",
+		"parts": [
+			"china",
+			"japan",
+			"south-korea"
 		]
 	},
 	{
@@ -1710,6 +1778,18 @@
 		]
 	},
 	{
+		"wd": "Q20983984",
+		"name": "Indo-Pacific Economic Framework",
+		"wiki": "Indo-Pacific_Economic_Framework",
+		"importance": 10,
+		"kind": "treaty",
+		"from": "2022-05-23",
+		"parts": [
+			"japan",
+			"south-korea"
+		]
+	},
+	{
 		"wd": "Q118779713",
 		"name": "2023 Afghanistan–Iran clash",
 		"wiki": "2023_Afghanistan–Iran_clash",
@@ -1801,6 +1881,7 @@
 			"austria",
 			"belgium",
 			"bulgaria",
+			"china",
 			"croatia",
 			"czech-republic",
 			"danish-realm",
@@ -1826,6 +1907,7 @@
 			"romania",
 			"slovakia",
 			"slovenia",
+			"south-korea",
 			"spain",
 			"sweden",
 			"turkey",

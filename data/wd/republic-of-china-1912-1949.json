@@ -1,0 +1,109 @@
+{
+	"wd": "Q13426199",
+	"name": "Republic of China",
+	"wiki": "Republic_of_China_(1912–1949)",
+	"importance": 73,
+	"from": "1912-01-01",
+	"to": "1971",
+	"point": [
+		110,
+		40
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q148"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1326878"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q148"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q15905301"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q212056"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q30623"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q865"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12060881"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q30623"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q8733"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q215669",
+			"name": "Allies of the First World War",
+			"wiki": "Allies_of_World_War_I"
+		},
+		{
+			"wd": "Q329888",
+			"name": "Allies of World War II",
+			"wiki": "Allies_of_World_War_II"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q10926886",
+			"name": "President of the National Government of the Republic of China",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q16574",
+			"name": "Chiang Kai-shek",
+			"wiki": "Chiang_Kai-shek",
+			"importance": 139,
+			"born": "1887-10-31",
+			"died": "1975-04-05",
+			"office": "Q10926886",
+			"from": "1928-10-10",
+			"to": "1931-12-15"
+		},
+		{
+			"wd": "Q16574",
+			"name": "Chiang Kai-shek",
+			"wiki": "Chiang_Kai-shek",
+			"importance": 139,
+			"born": "1887-10-31",
+			"died": "1975-04-05",
+			"office": "Q10926886",
+			"from": "1943-06-01",
+			"to": "1948-05-20"
+		},
+		{
+			"wd": "Q704276",
+			"name": "Chen Gongbo",
+			"wiki": "Chen_Gongbo",
+			"importance": 19,
+			"born": "1892-10-19",
+			"died": "1946-06-03",
+			"office": "Q10926886",
+			"from": "1944-11",
+			"to": "1945-08"
+		}
+	]
+}

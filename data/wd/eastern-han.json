@@ -1,0 +1,38 @@
+{
+	"wd": "Q1147037",
+	"name": "Eastern Han",
+	"wiki": "Eastern_Han",
+	"importance": 21,
+	"from": "25",
+	"to": "220",
+	"point": [
+		112.4,
+		34.66
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q274488"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q320925"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q320930"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q504769"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7209",
+			"name": "Han dynasty",
+			"wiki": "Han_dynasty"
+		}
+	]
+}

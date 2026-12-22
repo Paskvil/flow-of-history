@@ -1,0 +1,23 @@
+{
+	"wd": "Q1192347",
+	"name": "Chu",
+	"wiki": "Ma_Chu",
+	"importance": 16,
+	"from": "907",
+	"to": "951",
+	"point": [
+		112.97087,
+		28.19874
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1326742"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

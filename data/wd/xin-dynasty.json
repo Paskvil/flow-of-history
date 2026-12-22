@@ -1,0 +1,23 @@
+{
+	"wd": "Q504769",
+	"name": "Xin dynasty",
+	"wiki": "Xin_dynasty",
+	"importance": 57,
+	"from": "9",
+	"to": "23",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1147037"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1072949"
+		}
+	]
+}

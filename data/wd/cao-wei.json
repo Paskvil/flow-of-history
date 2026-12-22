@@ -1,0 +1,27 @@
+{
+	"wd": "Q320930",
+	"name": "Cao Wei",
+	"wiki": "Cao_Wei",
+	"importance": 52,
+	"from": "220",
+	"to": "265",
+	"point": [
+		112.42447,
+		34.65867
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1145470"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1147037"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q320925"
+		}
+	]
+}

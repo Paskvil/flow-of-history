@@ -1,0 +1,58 @@
+{
+	"wd": "Q30623",
+	"name": "Manchukuo",
+	"wiki": "Manchukuo",
+	"importance": 80,
+	"from": "1932-03-01",
+	"to": "1945-08-18",
+	"point": [
+		125.316666666,
+		43.883333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q13426199"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q15132619"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q10869627"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13426199"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q43056",
+			"name": "Axis Powers",
+			"wiki": "Axis_powers"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5361370",
+			"name": "emperor of Manchukuo",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q185152",
+			"name": "Puyi",
+			"wiki": "Puyi",
+			"importance": 85,
+			"born": "1906-02-07",
+			"died": "1967-10-17",
+			"office": "Q5361370",
+			"from": "1934-03-01",
+			"to": "1945-08-17"
+		}
+	]
+}

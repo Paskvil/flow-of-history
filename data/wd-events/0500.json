@@ -822,5 +822,18 @@
 			"Q16931639",
 			"Q2320020"
 		]
+	},
+	{
+		"wd": "Q48883",
+		"name": "Goguryeo–Sui War",
+		"wiki": "Goguryeo–Sui_War",
+		"importance": 17,
+		"kind": "war",
+		"from": "598",
+		"to": "614",
+		"parts": [
+			"goguryeo",
+			"sui-dynasty"
+		]
 	}
 ]

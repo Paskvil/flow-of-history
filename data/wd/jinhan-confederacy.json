@@ -1,0 +1,21 @@
+{
+	"wd": "Q701273",
+	"name": "Jinhan confederacy",
+	"wiki": "Jinhan_confederacy",
+	"importance": 23,
+	"to": "356",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28456"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1155101"
+		}
+	]
+}

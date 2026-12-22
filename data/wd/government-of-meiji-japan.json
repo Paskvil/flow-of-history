@@ -1,0 +1,23 @@
+{
+	"wd": "Q1322181",
+	"name": "Government of Meiji Japan",
+	"wiki": "Government_of_Meiji_Japan",
+	"importance": 12,
+	"from": "1868-01-03",
+	"to": "1912-07-30",
+	"point": [
+		139.77,
+		35.68
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11680900"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q205662"
+		}
+	]
+}

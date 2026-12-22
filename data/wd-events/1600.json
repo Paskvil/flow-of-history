@@ -532,6 +532,18 @@
 		]
 	},
 	{
+		"wd": "Q1140134",
+		"name": "Invasion of Ryukyu",
+		"wiki": "Invasion_of_Ryukyu",
+		"importance": 15,
+		"kind": "war",
+		"from": "1609-03-07",
+		"to": "1609-04-05",
+		"parts": [
+			"ryukyu-kingdom"
+		]
+	},
+	{
 		"wd": "Q748173",
 		"name": "Battle of Salis",
 		"wiki": "Battle_of_Salis",
@@ -651,7 +663,8 @@
 		"from": "1610-01-03",
 		"to": "1610-01-06",
 		"parts": [
-			"kingdom-of-portugal"
+			"kingdom-of-portugal",
+			"tokugawa-shogunate"
 		]
 	},
 	{
@@ -1999,7 +2012,8 @@
 		"from": "1633-07-07",
 		"to": "1633-10-22",
 		"parts": [
-			"kingdom-of-england"
+			"kingdom-of-england",
+			"ming-dynasty"
 		]
 	},
 	{
@@ -2052,6 +2066,17 @@
 		"parts": [
 			"polish-lithuanian-commonwealth",
 			"tsardom-of-russia"
+		]
+	},
+	{
+		"wd": "Q2564494",
+		"name": "Battle of Five Lamas",
+		"wiki": "Second_Battle_of_Simtokha_Dzong",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1634",
+		"parts": [
+			"tsangpa"
 		]
 	},
 	{
@@ -4924,6 +4949,19 @@
 		]
 	},
 	{
+		"wd": "Q112501",
+		"name": "Revolt of the Three Feudatories",
+		"wiki": "Revolt_of_the_Three_Feudatories",
+		"importance": 23,
+		"kind": "war",
+		"from": "1673",
+		"to": "1681",
+		"parts": [
+			"kingdom-of-tungning",
+			"qing-dynasty"
+		]
+	},
+	{
 		"wd": "Q2064362",
 		"name": "Battle of Texel",
 		"wiki": "Battle_of_Texel",
@@ -5341,6 +5379,18 @@
 		],
 		"partOf": [
 			"Q786171"
+		]
+	},
+	{
+		"wd": "Q276656",
+		"name": "Battle of Penghu",
+		"wiki": "Battle_of_Penghu",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1683-07-16",
+		"parts": [
+			"kingdom-of-tungning",
+			"qing-dynasty"
 		]
 	},
 	{
@@ -5779,6 +5829,7 @@
 		"kind": "treaty",
 		"from": "1689-09-06",
 		"parts": [
+			"qing-dynasty",
 			"tsardom-of-russia"
 		]
 	},

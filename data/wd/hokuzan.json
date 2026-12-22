@@ -1,0 +1,26 @@
+{
+	"wd": "Q55523",
+	"name": "Hokuzan",
+	"wiki": "Hokuzan",
+	"importance": 11,
+	"from": "1314",
+	"to": "1416",
+	"point": [
+		127.967,
+		26.6833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28025"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q55541419",
+			"name": "King of Sanhoku",
+			"via": "P1906"
+		}
+	]
+}

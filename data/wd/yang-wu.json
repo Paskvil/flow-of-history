@@ -1,0 +1,23 @@
+{
+	"wd": "Q1323195",
+	"name": "Yang Wu",
+	"wiki": "Yang_Wu",
+	"importance": 26,
+	"from": "902",
+	"to": "937",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1326742"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9683"
+		}
+	]
+}

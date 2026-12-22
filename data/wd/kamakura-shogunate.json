@@ -1,0 +1,23 @@
+{
+	"wd": "Q736839",
+	"name": "Kamakura shogunate",
+	"wiki": "Kamakura_shogunate",
+	"importance": 36,
+	"from": "1200~c",
+	"to": "1333-07-12",
+	"point": [
+		139.55,
+		35.316666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q826021"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q10827839"
+		}
+	]
+}

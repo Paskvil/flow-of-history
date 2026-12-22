@@ -1,0 +1,35 @@
+{
+	"wd": "Q875305",
+	"name": "Northern Wei",
+	"wiki": "Northern_Wei",
+	"importance": 36,
+	"from": "386",
+	"to": "535",
+	"point": [
+		108.9,
+		34.266666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1143164"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q307069"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1539360"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2006864"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q546282"
+		}
+	]
+}

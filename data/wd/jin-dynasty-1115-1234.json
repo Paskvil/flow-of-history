@@ -1,0 +1,31 @@
+{
+	"wd": "Q5066",
+	"name": "Jin dynasty",
+	"wiki": "Jin_dynasty_(1115–1234)",
+	"importance": 62,
+	"from": "1115",
+	"to": "1234",
+	"point": [
+		126.974,
+		45.501
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q12557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2214985"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q319460"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4958"
+		}
+	]
+}

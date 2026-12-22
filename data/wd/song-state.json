@@ -1,0 +1,23 @@
+{
+	"wd": "Q1065073",
+	"name": "Song",
+	"wiki": "Song_(state)",
+	"importance": 28,
+	"from": "-1100~c",
+	"to": "-285",
+	"point": [
+		115.61361,
+		34.38353
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1077538"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q284964"
+		}
+	]
+}

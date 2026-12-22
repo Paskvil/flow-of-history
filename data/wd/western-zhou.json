@@ -1,0 +1,30 @@
+{
+	"wd": "Q1069609",
+	"name": "Western Zhou",
+	"wiki": "Western_Zhou",
+	"importance": 39,
+	"from": "-1045?",
+	"to": "-770?",
+	"point": [
+		108.72,
+		34.21
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q307066"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q126325593"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q35216",
+			"name": "Zhou dynasty",
+			"wiki": "Zhou_dynasty"
+		}
+	]
+}

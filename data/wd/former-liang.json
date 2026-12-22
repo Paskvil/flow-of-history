@@ -1,0 +1,22 @@
+{
+	"wd": "Q943392",
+	"name": "Former Liang",
+	"wiki": "Former_Liang",
+	"importance": 21,
+	"from": "320",
+	"to": "376",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1471995"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1145470"
+		}
+	]
+}

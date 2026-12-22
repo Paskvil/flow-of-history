@@ -1,0 +1,27 @@
+{
+	"wd": "Q1730130",
+	"name": "Later Qin",
+	"wiki": "Later_Qin",
+	"importance": 23,
+	"from": "384",
+	"to": "417",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q306928"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1471995"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2314869"
+		}
+	]
+}

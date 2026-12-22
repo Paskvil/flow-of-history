@@ -1,0 +1,27 @@
+{
+	"wd": "Q1154540",
+	"name": "Later Jin dynasty",
+	"wiki": "Later_Jin_(Five_Dynasties)",
+	"importance": 30,
+	"from": "936",
+	"to": "947",
+	"point": [
+		112.54245,
+		37.87326
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1069829"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4958"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1143126"
+		}
+	]
+}

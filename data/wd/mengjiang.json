@@ -1,0 +1,27 @@
+{
+	"wd": "Q697837",
+	"name": "Mengjiang",
+	"wiki": "Mengjiang",
+	"importance": 35,
+	"from": "1939-09-01",
+	"to": "1945-08-19",
+	"point": [
+		114.883333333,
+		40.816666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q10955123"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11089317"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11621245"
+		}
+	]
+}

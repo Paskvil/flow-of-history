@@ -1,0 +1,51 @@
+{
+	"wd": "Q34756",
+	"name": "Qin",
+	"wiki": "Qin_(state)",
+	"importance": 42,
+	"from": "-904",
+	"to": "-220",
+	"point": [
+		106.993575,
+		33.049117
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7183"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1055713"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1077538"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1137403"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1574130"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q197430"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q307066"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q504759"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q912052"
+		}
+	]
+}

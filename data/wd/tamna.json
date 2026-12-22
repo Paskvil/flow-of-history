@@ -1,0 +1,19 @@
+{
+	"wd": "Q28057",
+	"name": "Tamna",
+	"wiki": "Tamna",
+	"importance": 21,
+	"from": "-2336",
+	"to": "1404",
+	"point": [
+		126.521944444,
+		33.509722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28179"
+		}
+	]
+}

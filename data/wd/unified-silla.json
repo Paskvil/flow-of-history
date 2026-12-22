@@ -1,0 +1,43 @@
+{
+	"wd": "Q715257",
+	"name": "Later Silla",
+	"wiki": "Unified_Silla",
+	"importance": 32,
+	"from": "668",
+	"to": "892",
+	"point": [
+		129.216666666,
+		35.85
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q19724467"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q28208"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q698239"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q699871"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28370"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28428"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28456"
+		}
+	]
+}

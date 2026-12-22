@@ -1,0 +1,19 @@
+{
+	"wd": "Q3486676",
+	"name": "Taiping Heavenly Kingdom",
+	"wiki": "Taiping_Heavenly_Kingdom",
+	"importance": 28,
+	"from": "1851",
+	"to": "1864",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		}
+	]
+}

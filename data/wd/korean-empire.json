@@ -1,0 +1,62 @@
+{
+	"wd": "Q28233",
+	"name": "Korean Empire",
+	"wiki": "Korean_Empire",
+	"importance": 63,
+	"from": "1897-10-12",
+	"to": "1910-08-29",
+	"point": [
+		126.983333333,
+		37.533333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q28179"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q28278"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q503585"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28179"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q23665193",
+			"name": "Emperor of Korea",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q257425",
+			"name": "Gojong of the Korean Empire",
+			"wiki": "Gojong_of_Korea",
+			"importance": 47,
+			"born": "1852-09-08",
+			"died": "1919-01-21",
+			"office": "Q23665193",
+			"from": "1897-10-12",
+			"to": "1907-07-19"
+		},
+		{
+			"wd": "Q334111",
+			"name": "Sunjong of the Korean Empire",
+			"wiki": "Sunjong_of_Korea",
+			"importance": 40,
+			"born": "1874-03-25",
+			"died": "1926-04-25",
+			"office": "Q23665193",
+			"from": "1907-07-19",
+			"to": "1910-08-29"
+		}
+	]
+}

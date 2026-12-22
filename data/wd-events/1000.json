@@ -129,6 +129,7 @@
 		"from": "1010",
 		"to": "1011",
 		"parts": [
+			"goryeo",
 			"liao-dynasty"
 		]
 	},
@@ -818,6 +819,18 @@
 		"from": "1075-06-09",
 		"parts": [
 			"holy-roman-empire"
+		]
+	},
+	{
+		"wd": "Q7242972",
+		"name": "Song-Lý War",
+		"wiki": "Song–Đại_Việt_war",
+		"importance": 5,
+		"kind": "war",
+		"from": "1075",
+		"to": "1077",
+		"parts": [
+			"song-dynasty"
 		]
 	},
 	{

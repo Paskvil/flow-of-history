@@ -1,0 +1,27 @@
+{
+	"wd": "Q242115",
+	"name": "Five Dynasties and Ten Kingdoms Period",
+	"wiki": "Five_Dynasties_and_Ten_Kingdoms_period",
+	"importance": 65,
+	"from": "907",
+	"to": "960",
+	"point": [
+		105,
+		35
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q17023868"
+		},
+		{
+			"type": "follows",
+			"wd": "Q24841657"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7462"
+		}
+	]
+}

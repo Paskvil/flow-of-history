@@ -1,0 +1,70 @@
+{
+	"wd": "Q423",
+	"name": "North Korea",
+	"wiki": "North_Korea",
+	"importance": 314,
+	"state": true,
+	"from": "1948-09-09",
+	"point": [
+		127,
+		40
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q18097"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q705044"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q624039",
+			"name": "Democratic Confederal Republic of Koryo",
+			"wiki": "Democratic_Confederal_Republic_of_Koryo"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q56876342",
+			"name": "Supreme Leader of North Korea",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q41117",
+			"name": "Kim Il-sung",
+			"wiki": "Kim_Il_Sung",
+			"importance": 162,
+			"born": "1912-04-15",
+			"died": "1994-07-08",
+			"office": "Q56876342",
+			"from": "1948-09-09",
+			"to": "1994-07-08"
+		},
+		{
+			"wd": "Q10665",
+			"name": "Kim Jong-il",
+			"wiki": "Kim_Jong_Il",
+			"importance": 137,
+			"born": "1941-02-16",
+			"died": "2011-12-17",
+			"office": "Q56876342",
+			"from": "1994-07-08",
+			"to": "2011-12-17"
+		},
+		{
+			"wd": "Q56226",
+			"name": "Kim Jong-un",
+			"wiki": "Kim_Jong_Un",
+			"importance": 178,
+			"born": "1984-01-08",
+			"office": "Q56876342",
+			"from": "2011-12-17"
+		}
+	]
+}

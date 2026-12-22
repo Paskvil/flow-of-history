@@ -1,0 +1,31 @@
+{
+	"wd": "Q62454",
+	"name": "Chen dynasty",
+	"wiki": "Chen_dynasty",
+	"importance": 30,
+	"from": "557",
+	"to": "589",
+	"point": [
+		118.79647,
+		32.05837
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q7405"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1069868"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7405"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1069868"
+		}
+	]
+}

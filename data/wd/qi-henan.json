@@ -1,0 +1,23 @@
+{
+	"wd": "Q1207032",
+	"name": "Qi",
+	"wiki": "Qi_(Henan)",
+	"importance": 10,
+	"from": "-1600~c",
+	"to": "-444",
+	"point": [
+		114.783,
+		34.549
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q504759"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11153551"
+		}
+	]
+}

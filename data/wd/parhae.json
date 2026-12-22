@@ -1,0 +1,23 @@
+{
+	"wd": "Q28322",
+	"name": "Balhae",
+	"wiki": "Parhae",
+	"importance": 50,
+	"from": "698",
+	"to": "926",
+	"point": [
+		129.14166667,
+		44.13055556
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28208"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4958"
+		}
+	]
+}

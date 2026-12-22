@@ -1,0 +1,27 @@
+{
+	"wd": "Q714006",
+	"name": "Republic of Ezo",
+	"wiki": "Republic_of_Ezo",
+	"importance": 40,
+	"from": "1869-01-27",
+	"to": "1869-06-27",
+	"point": [
+		140.8,
+		41.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q524428"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11603413"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18669712"
+		}
+	]
+}

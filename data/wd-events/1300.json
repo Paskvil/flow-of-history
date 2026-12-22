@@ -216,7 +216,8 @@
 		"to": "1318",
 		"parts": [
 			"chagatai-khanate",
-			"ilkhanate"
+			"ilkhanate",
+			"yuan-dynasty"
 		]
 	},
 	{
@@ -424,6 +425,18 @@
 		]
 	},
 	{
+		"wd": "Q23039105",
+		"name": "War of the Two Capitals",
+		"wiki": "War_of_the_Two_Capitals",
+		"importance": 9,
+		"kind": "war",
+		"from": "1328",
+		"to": "1332",
+		"parts": [
+			"yuan-dynasty"
+		]
+	},
+	{
 		"wd": "Q964226",
 		"name": "Battle of Pelekanon",
 		"wiki": "Battle_of_Pelekanon",
@@ -470,6 +483,18 @@
 		"to": "1330-11-20",
 		"parts": [
 			"principality-of-wallachia"
+		]
+	},
+	{
+		"wd": "Q2888213",
+		"name": "Battle of Bubaigawara",
+		"wiki": "Battle_of_Bubaigawara",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1333-07-05",
+		"to": "1333-07-06",
+		"parts": [
+			"kamakura-shogunate"
 		]
 	},
 	{
@@ -975,6 +1000,18 @@
 		],
 		"partOf": [
 			"Q12551"
+		]
+	},
+	{
+		"wd": "Q58729",
+		"name": "Ispah rebellion",
+		"wiki": "Ispah_rebellion",
+		"importance": 6,
+		"kind": "war",
+		"from": "1357",
+		"to": "1366",
+		"parts": [
+			"yuan-dynasty"
 		]
 	},
 	{

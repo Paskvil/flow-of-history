@@ -1,0 +1,23 @@
+{
+	"wd": "Q169705",
+	"name": "Xia dynasty",
+	"wiki": "Xia_dynasty",
+	"importance": 88,
+	"from": "-2204?",
+	"to": "-1599?",
+	"point": [
+		113.02803,
+		34.46031
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q128938"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q201727"
+		}
+	]
+}

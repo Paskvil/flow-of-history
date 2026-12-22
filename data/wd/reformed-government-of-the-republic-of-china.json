@@ -1,0 +1,19 @@
+{
+	"wd": "Q708865",
+	"name": "Reformed Government of the Republic of China",
+	"wiki": "Reformed_Government_of_the_Republic_of_China",
+	"importance": 14,
+	"from": "1938",
+	"to": "1940",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q696242"
+		}
+	]
+}

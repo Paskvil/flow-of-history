@@ -1,0 +1,27 @@
+{
+	"wd": "Q1154406",
+	"name": "Ashikaga shogunate",
+	"wiki": "Ashikaga_shogunate",
+	"importance": 38,
+	"from": "1336-06-15",
+	"to": "1573-09-04",
+	"point": [
+		135.76666667,
+		35
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q11605905"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q11608382"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q826021"
+		}
+	]
+}

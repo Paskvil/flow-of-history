@@ -1,0 +1,23 @@
+{
+	"wd": "Q1062546",
+	"name": "Later Jin (1616-1636)",
+	"wiki": "Later_Jin_(1616–1636)",
+	"importance": 26,
+	"from": "1616",
+	"to": "1636",
+	"point": [
+		125,
+		43
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		}
+	]
+}

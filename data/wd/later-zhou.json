@@ -1,0 +1,31 @@
+{
+	"wd": "Q1154556",
+	"name": "Later Zhou dynasty",
+	"wiki": "Later_Zhou",
+	"importance": 32,
+	"from": "951",
+	"to": "960",
+	"point": [
+		114.345,
+		34.795
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q7462"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1069829"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q319460"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1069829"
+		}
+	]
+}

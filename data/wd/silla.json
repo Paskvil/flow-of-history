@@ -1,0 +1,43 @@
+{
+	"wd": "Q28456",
+	"name": "Silla",
+	"wiki": "Silla",
+	"importance": 69,
+	"from": "-56",
+	"to": "892",
+	"point": [
+		129.42,
+		35.96
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q698268"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q715257"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1378584"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q701273"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q715210"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q715257"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q909606"
+		}
+	]
+}

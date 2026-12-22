@@ -1,0 +1,27 @@
+{
+	"wd": "Q912043",
+	"name": "Jin",
+	"wiki": "Jin_(Chinese_state)",
+	"importance": 30,
+	"from": "-1100~c",
+	"to": "-375",
+	"point": [
+		112.54245,
+		37.87326
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1574130"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q197430"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q912052"
+		}
+	]
+}

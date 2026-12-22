@@ -1,0 +1,35 @@
+{
+	"wd": "Q49697",
+	"name": "Liu Song dynasty",
+	"wiki": "Liu_Song_dynasty",
+	"importance": 37,
+	"from": "420",
+	"to": "479",
+	"point": [
+		118.79647,
+		32.05837
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q62456"
+		},
+		{
+			"type": "follows",
+			"wd": "Q306928"
+		},
+		{
+			"type": "follows",
+			"wd": "Q7352"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q62456"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q306928"
+		}
+	]
+}

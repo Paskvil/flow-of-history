@@ -1,0 +1,23 @@
+{
+	"wd": "Q1143524",
+	"name": "Northern Qi",
+	"wiki": "Northern_Qi",
+	"importance": 30,
+	"from": "550",
+	"to": "577",
+	"point": [
+		114.4002,
+		36.2748
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q551067"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q307069"
+		}
+	]
+}

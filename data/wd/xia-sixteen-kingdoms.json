@@ -1,0 +1,27 @@
+{
+	"wd": "Q546282",
+	"name": "Xia",
+	"wiki": "Xia_(Sixteen_Kingdoms)",
+	"importance": 26,
+	"from": "407",
+	"to": "431",
+	"point": [
+		108.84722,
+		37.998758
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1196201"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q875305"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1668970"
+		}
+	]
+}

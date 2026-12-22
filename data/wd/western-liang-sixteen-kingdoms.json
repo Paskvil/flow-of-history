@@ -1,0 +1,19 @@
+{
+	"wd": "Q994451",
+	"name": "Western Liang",
+	"wiki": "Western_Liang_(Sixteen_Kingdoms)",
+	"importance": 24,
+	"from": "400",
+	"to": "421",
+	"point": [
+		94.663888888,
+		40.141111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1539360"
+		}
+	]
+}

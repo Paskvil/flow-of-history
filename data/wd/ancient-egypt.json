@@ -2761,20 +2761,20 @@
 			"office": "Q37110"
 		},
 		{
+			"wd": "Q1989882",
+			"name": "Neheb",
+			"wiki": "Neheb",
+			"importance": 27,
+			"born": "-3500~m",
+			"office": "Q37110"
+		},
+		{
 			"wd": "Q268647",
 			"name": "Neheb",
 			"wiki": "Ny-Hor",
 			"importance": 23,
 			"born": "-4000~m",
 			"died": "-4000~m",
-			"office": "Q37110"
-		},
-		{
-			"wd": "Q1989882",
-			"name": "Neheb",
-			"wiki": "Neheb",
-			"importance": 27,
-			"born": "-3500~m",
 			"office": "Q37110"
 		},
 		{
@@ -3066,6 +3066,7 @@
 		{
 			"wd": "Q141447641",
 			"name": "Pharaoh",
+			"importance": 1,
 			"office": "Q37110"
 		},
 		{

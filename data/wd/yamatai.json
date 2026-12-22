@@ -1,0 +1,23 @@
+{
+	"wd": "Q844295",
+	"name": "Yamatai",
+	"wiki": "Yamatai",
+	"importance": 30,
+	"from": "100~c",
+	"to": "300~c",
+	"point": [
+		135.85,
+		34.516666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2658252"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q600473"
+		}
+	]
+}

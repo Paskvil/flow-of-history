@@ -1,0 +1,23 @@
+{
+	"wd": "Q1193822",
+	"name": "Wuyue",
+	"wiki": "Wuyue",
+	"importance": 23,
+	"from": "907",
+	"to": "978",
+	"point": [
+		120.153,
+		30.267
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q319460"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

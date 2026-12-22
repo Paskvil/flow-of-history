@@ -466,6 +466,18 @@
 		]
 	},
 	{
+		"wd": "Q15665692",
+		"name": "Prince of Anhua rebellion",
+		"wiki": "Prince_of_Anhua_rebellion",
+		"importance": 6,
+		"kind": "war",
+		"from": "1510-05-22",
+		"to": "1510-06-09",
+		"parts": [
+			"ming-dynasty"
+		]
+	},
+	{
 		"wd": "Q5951685",
 		"name": "Hvar rebellion",
 		"wiki": "Hvar_rebellion",
@@ -983,6 +995,18 @@
 		]
 	},
 	{
+		"wd": "Q11457612",
+		"name": "Prince of Ning rebellion",
+		"wiki": "Prince_of_Ning_rebellion",
+		"importance": 7,
+		"kind": "war",
+		"from": "1519-07-20",
+		"to": "1519-08-30",
+		"parts": [
+			"ming-dynasty"
+		]
+	},
+	{
 		"wd": "Q108542187",
 		"name": "Algiers Expedition (1519)",
 		"wiki": "Algiers_expedition_(1519)",
@@ -1049,6 +1073,7 @@
 		"kind": "battle",
 		"from": "1521",
 		"parts": [
+			"ming-dynasty",
 			"portugal"
 		]
 	},
@@ -3882,6 +3907,18 @@
 		]
 	},
 	{
+		"wd": "Q11078577",
+		"name": "Bozhou rebellion",
+		"wiki": "Bozhou_rebellion",
+		"importance": 5,
+		"kind": "war",
+		"from": "1590",
+		"to": "1600",
+		"parts": [
+			"ming-dynasty"
+		]
+	},
+	{
 		"wd": "Q1634776",
 		"name": "Russo-Swedish War of 1590–1595",
 		"wiki": "Russo-Swedish_War_(1590–1595)",
@@ -3946,6 +3983,41 @@
 		]
 	},
 	{
+		"wd": "Q4871190",
+		"name": "Battle of Happo",
+		"wiki": "Battle_of_Happo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1592-05-07",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q626280",
+		"name": "Battle of Jeokjinpo",
+		"wiki": "Battle_of_Jeokjinpo",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1592-05-08",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q484256",
+		"name": "Battle of Okpo",
+		"wiki": "Battle_of_Okpo",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1592-05-08",
+		"parts": [
+			"joseon"
+		]
+	},
+	{
 		"wd": "Q15197201",
 		"name": "Battle of Flores",
 		"wiki": "Battle_of_Flores_(1592)",
@@ -3973,6 +4045,53 @@
 		]
 	},
 	{
+		"wd": "Q487332",
+		"name": "Battle of Hansan Island",
+		"wiki": "Battle_of_Hansan_Island",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1592-07-08",
+		"parts": [
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q482970",
+		"name": "Battle of Sacheon",
+		"wiki": "Battle_of_Sacheon_(1592)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1592-07-08",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q626291",
+		"name": "Battle of Dangpo",
+		"wiki": "Battle_of_Dangpo_(1592)",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1592-07-09",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q626283",
+		"name": "Battle of Danghangpo",
+		"wiki": "Battle_of_Danghangpo",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1592-07-12",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
 		"wd": "Q17515442",
 		"name": "Battle of Brest",
 		"wiki": "Battle_of_Brest_(1592)",
@@ -3985,6 +4104,40 @@
 		],
 		"partOf": [
 			"Q698985"
+		]
+	},
+	{
+		"wd": "Q96102654",
+		"name": "Battle of Angolpo",
+		"wiki": "Battle_of_Angolpo",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1592-08-16",
+		"parts": [
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q624525",
+		"name": "Battle of Busan",
+		"wiki": "Battle_of_Busan",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1592-10-05",
+		"parts": [
+			"japan",
+			"joseon"
+		]
+	},
+	{
+		"wd": "Q5644543",
+		"name": "Hamgyong Campaign",
+		"wiki": "Hamgyong_campaign",
+		"importance": 5,
+		"kind": "war",
+		"from": "1592-10",
+		"parts": [
+			"japan"
 		]
 	},
 	{
@@ -4295,6 +4448,17 @@
 		]
 	},
 	{
+		"wd": "Q483088",
+		"name": "Battle of Chilcheollyang",
+		"wiki": "Battle_of_Chilcheollyang",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1597-08-27",
+		"parts": [
+			"joseon"
+		]
+	},
+	{
 		"wd": "Q5919490",
 		"name": "Third Spanish Armada",
 		"wiki": "Third_Spanish_Armada",
@@ -4305,6 +4469,18 @@
 		"parts": [
 			"hispanic-monarchy-political-entity",
 			"kingdom-of-england"
+		]
+	},
+	{
+		"wd": "Q385677",
+		"name": "Battle of Myeongnyang",
+		"wiki": "Battle_of_Myeongnyang",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1597-10-26",
+		"parts": [
+			"japan",
+			"joseon"
 		]
 	},
 	{
@@ -4371,6 +4547,19 @@
 		],
 		"partOf": [
 			"Q924600"
+		]
+	},
+	{
+		"wd": "Q484271",
+		"name": "Battle of Noryang",
+		"wiki": "Battle_of_Noryang",
+		"importance": 18,
+		"kind": "battle",
+		"from": "1598-12-16",
+		"parts": [
+			"japan",
+			"joseon",
+			"ming-dynasty"
 		]
 	},
 	{

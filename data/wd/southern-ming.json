@@ -1,0 +1,27 @@
+{
+	"wd": "Q1198163",
+	"name": "Southern Ming dynasty",
+	"wiki": "Southern_Ming",
+	"importance": 25,
+	"from": "1644",
+	"to": "1661",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q9903"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9903"
+		}
+	]
+}

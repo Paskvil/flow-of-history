@@ -1,0 +1,19 @@
+{
+	"wd": "Q1069690",
+	"name": "Chen",
+	"wiki": "Chen_(state)",
+	"importance": 19,
+	"from": "-900~c",
+	"to": "-478",
+	"point": [
+		114.86686,
+		33.73344
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q504759"
+		}
+	]
+}

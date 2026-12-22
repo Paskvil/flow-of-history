@@ -1,0 +1,339 @@
+{
+	"wd": "Q28179",
+	"name": "Joseon",
+	"wiki": "Joseon",
+	"importance": 83,
+	"from": "1392-08-13",
+	"to": "1897-10-12",
+	"point": [
+		126.9775,
+		37.58
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q28233"
+		},
+		{
+			"type": "follows",
+			"wd": "Q28208"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q28233"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28057"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28208"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q22304810",
+			"name": "king of Joseon Dynasty",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q378483",
+			"name": "Taejo of Joseon",
+			"wiki": "Taejo_of_Joseon",
+			"importance": 47,
+			"born": "1335-10-19",
+			"died": "1408-06-02",
+			"office": "Q22304810",
+			"from": "1392-07-25",
+			"to": "1398-09-13"
+		},
+		{
+			"wd": "Q485556",
+			"name": "Jeongjong of Joseon",
+			"wiki": "Jeongjong_of_Joseon",
+			"importance": 31,
+			"born": "1357-07-09",
+			"died": "1419-10-05",
+			"office": "Q22304810",
+			"from": "1398-09-13",
+			"to": "1400-11-22"
+		},
+		{
+			"wd": "Q14304",
+			"name": "Taejong of Joseon",
+			"wiki": "Taejong_of_Joseon",
+			"importance": 37,
+			"born": "1367-05-24",
+			"died": "1422-05-19",
+			"office": "Q22304810",
+			"from": "1400-11-22",
+			"to": "1418-08-19"
+		},
+		{
+			"wd": "Q37682",
+			"name": "Sejong the Great",
+			"wiki": "Sejong_the_Great",
+			"importance": 78,
+			"born": "1397-04-18",
+			"died": "1450-02-26",
+			"office": "Q22304810",
+			"from": "1418-08-19",
+			"to": "1450-02-26"
+		},
+		{
+			"wd": "Q483821",
+			"name": "Munjong of Joseon",
+			"wiki": "Munjong_of_Joseon",
+			"importance": 30,
+			"born": "1414-10-12",
+			"died": "1452-05-23",
+			"office": "Q22304810",
+			"from": "1450-03-03",
+			"to": "1452-05-23"
+		},
+		{
+			"wd": "Q485023",
+			"name": "Danjong of Joseon",
+			"wiki": "Danjong_of_Joseon",
+			"importance": 28,
+			"born": "1441-08-01",
+			"died": "1457-10-30",
+			"office": "Q22304810",
+			"from": "1452-05-27",
+			"to": "1455-06-20"
+		},
+		{
+			"wd": "Q334308",
+			"name": "Sejo of Joseon",
+			"wiki": "Sejo_of_Joseon",
+			"importance": 39,
+			"born": "1417-10-03",
+			"died": "1468-09-17",
+			"office": "Q22304810",
+			"from": "1455-06-20",
+			"to": "1468-09-16"
+		},
+		{
+			"wd": "Q488694",
+			"name": "Yejong of Joseon",
+			"wiki": "Yejong_of_Joseon",
+			"importance": 26,
+			"born": "1450-01-10",
+			"died": "1469-12-07",
+			"office": "Q22304810",
+			"from": "1468-09-16",
+			"to": "1469-12-07"
+		},
+		{
+			"wd": "Q484006",
+			"name": "Seongjong of Joseon",
+			"wiki": "Seongjong_of_Joseon",
+			"importance": 29,
+			"born": "1457-08-08",
+			"died": "1495-01-02",
+			"office": "Q22304810",
+			"from": "1469-12-07",
+			"to": "1495-01-02"
+		},
+		{
+			"wd": "Q470084",
+			"name": "Yeonsangun of Joseon",
+			"wiki": "Yeonsangun_of_Joseon",
+			"importance": 34,
+			"born": "1476-11-16",
+			"died": "1506-11-16",
+			"office": "Q22304810",
+			"from": "1495-01-07",
+			"to": "1506-09-12"
+		},
+		{
+			"wd": "Q483008",
+			"name": "Jungjong of Joseon",
+			"wiki": "Jungjong_of_Joseon",
+			"importance": 28,
+			"born": "1488-03-14",
+			"died": "1544-11-25",
+			"office": "Q22304810",
+			"from": "1506-09-12",
+			"to": "1544-11-24"
+		},
+		{
+			"wd": "Q483631",
+			"name": "Injong of Joseon",
+			"wiki": "Injong_of_Joseon",
+			"importance": 28,
+			"born": "1515-03-07",
+			"died": "1545-07-11",
+			"office": "Q22304810",
+			"from": "1544-11-30",
+			"to": "1545-07-11"
+		},
+		{
+			"wd": "Q483641",
+			"name": "Myeongjong of Joseon",
+			"wiki": "Myeongjong_of_Joseon",
+			"importance": 27,
+			"born": "1534-06-01",
+			"died": "1567-07-08",
+			"office": "Q22304810",
+			"from": "1545-07-16",
+			"to": "1567-07-08"
+		},
+		{
+			"wd": "Q484359",
+			"name": "Seonjo of Joseon",
+			"wiki": "Seonjo_of_Joseon",
+			"importance": 32,
+			"born": "1552-11-21",
+			"died": "1608-02-01",
+			"office": "Q22304810",
+			"from": "1567-07-13",
+			"to": "1608-02-01"
+		},
+		{
+			"wd": "Q482874",
+			"name": "Gwanghaegun of Joseon",
+			"wiki": "Gwanghaegun_of_Joseon",
+			"importance": 34,
+			"born": "1575-05-06",
+			"died": "1641-07-01",
+			"office": "Q22304810",
+			"from": "1608-02-02",
+			"to": "1623-03-14"
+		},
+		{
+			"wd": "Q484453",
+			"name": "Injo of Joseon",
+			"wiki": "Injo_of_Joseon",
+			"importance": 27,
+			"born": "1595-11-07",
+			"died": "1649-05-08",
+			"office": "Q22304810",
+			"from": "1623-03-14",
+			"to": "1649-05-08"
+		},
+		{
+			"wd": "Q484446",
+			"name": "Hyojong of Joseon",
+			"wiki": "Hyojong_of_Joseon",
+			"importance": 27,
+			"born": "1619-05-22",
+			"died": "1659-05-04",
+			"office": "Q22304810",
+			"from": "1649-05-13",
+			"to": "1659-05-04"
+		},
+		{
+			"wd": "Q484253",
+			"name": "Hyeonjong of Joseon",
+			"wiki": "Hyeonjong_of_Joseon",
+			"importance": 27,
+			"born": "1641-02-04",
+			"died": "1674-08-18",
+			"office": "Q22304810",
+			"from": "1659-05-09",
+			"to": "1674-08-18"
+		},
+		{
+			"wd": "Q485664",
+			"name": "Sukjong of Joseon",
+			"wiki": "Sukjong_of_Joseon",
+			"importance": 35,
+			"born": "1661-08-15",
+			"died": "1720-06-08",
+			"office": "Q22304810",
+			"from": "1674-08-23",
+			"to": "1720-06-08"
+		},
+		{
+			"wd": "Q484995",
+			"name": "Gyeongjong of Joseon",
+			"wiki": "Gyeongjong_of_Joseon",
+			"importance": 30,
+			"born": "1688-10-28",
+			"died": "1724-08-25",
+			"office": "Q22304810",
+			"from": "1720-06-13",
+			"to": "1724-08-25"
+		},
+		{
+			"wd": "Q485009",
+			"name": "Yeongjo of Joseon",
+			"wiki": "Yeongjo_of_Joseon",
+			"importance": 32,
+			"born": "1694-09-13",
+			"died": "1776-03-05",
+			"office": "Q22304810",
+			"from": "1724-08-30",
+			"to": "1776-03-05"
+		},
+		{
+			"wd": "Q26530",
+			"name": "Jeongjo of Joseon",
+			"wiki": "Jeongjo_of_Joseon",
+			"importance": 39,
+			"born": "1752-09-22",
+			"died": "1800-06-28",
+			"office": "Q22304810",
+			"from": "1776-03-10",
+			"to": "1800-06-28"
+		},
+		{
+			"wd": "Q459964",
+			"name": "Sunjo of Joseon",
+			"wiki": "Sunjo_of_Joseon",
+			"importance": 32,
+			"born": "1790-06-18",
+			"died": "1834-11-13",
+			"office": "Q22304810",
+			"from": "1800-07-04",
+			"to": "1834-11-13"
+		},
+		{
+			"wd": "Q484966",
+			"name": "Heonjong of Joseon",
+			"wiki": "Heonjong_of_Joseon",
+			"importance": 30,
+			"born": "1827-07-18",
+			"died": "1849-06-06",
+			"office": "Q22304810",
+			"from": "1834-11-18",
+			"to": "1849-06-06"
+		},
+		{
+			"wd": "Q482850",
+			"name": "Cheoljong of Joseon",
+			"wiki": "Cheoljong_of_Joseon",
+			"importance": 33,
+			"born": "1831-06-17",
+			"died": "1863-12-08",
+			"office": "Q22304810",
+			"from": "1849-06-09",
+			"to": "1863-12-08"
+		},
+		{
+			"wd": "Q257425",
+			"name": "Gojong of the Korean Empire",
+			"wiki": "Gojong_of_Korea",
+			"importance": 47,
+			"born": "1852-09-08",
+			"died": "1919-01-21",
+			"office": "Q22304810",
+			"from": "1863-12-08",
+			"to": "1897-10-12"
+		},
+		{
+			"wd": "Q492990",
+			"name": "Grandprince Jeongwon",
+			"wiki": "Prince_Jeongwon",
+			"importance": 11,
+			"born": "1580-07-02",
+			"died": "1619-12-29",
+			"office": "Q22304810"
+		}
+	]
+}

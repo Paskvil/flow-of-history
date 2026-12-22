@@ -353,6 +353,17 @@
 		]
 	},
 	{
+		"wd": "Q1333898",
+		"name": "Battle of Fei River",
+		"wiki": "Battle_of_Fei_River",
+		"importance": 25,
+		"kind": "battle",
+		"from": "383-12-01",
+		"parts": [
+			"eastern-jin"
+		]
+	},
+	{
 		"wd": "Q389540",
 		"name": "Battle of the Save",
 		"wiki": "Battle_of_Poetovio",
@@ -361,6 +372,18 @@
 		"from": "388",
 		"parts": [
 			"ancient-rome"
+		]
+	},
+	{
+		"wd": "Q703426",
+		"name": "Goguryeo–Wa War",
+		"wiki": "Silla–Goguryeo_and_Paekche–Kaya–Wa_War",
+		"importance": 9,
+		"kind": "war",
+		"from": "391",
+		"to": "407",
+		"parts": [
+			"goguryeo"
 		]
 	},
 	{

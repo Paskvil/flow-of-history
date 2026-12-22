@@ -1,0 +1,22 @@
+{
+	"wd": "Q1329439",
+	"name": "Southern Yan",
+	"wiki": "Southern_Yan",
+	"importance": 24,
+	"from": "398",
+	"to": "410",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q306928"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1534482"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q2314907",
+	"name": "Later Zhao",
+	"wiki": "Later_Zhao",
+	"importance": 30,
+	"from": "319",
+	"to": "351",
+	"point": [
+		114.4002,
+		36.2748
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q845531"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1574107"
+		}
+	]
+}

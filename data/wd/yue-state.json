@@ -1,0 +1,27 @@
+{
+	"wd": "Q1137403",
+	"name": "Yue",
+	"wiki": "Yue_(state)",
+	"importance": 28,
+	"from": "-1100~c",
+	"to": "-221",
+	"point": [
+		120.583333333,
+		30
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1437302"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q912068"
+		}
+	]
+}

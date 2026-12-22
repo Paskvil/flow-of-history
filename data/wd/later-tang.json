@@ -1,0 +1,31 @@
+{
+	"wd": "Q1143126",
+	"name": "Later Tang",
+	"wiki": "Later_Tang",
+	"importance": 34,
+	"from": "923",
+	"to": "936",
+	"point": [
+		115.142,
+		36.28532
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1154540"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q526507"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q571453"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q1055713",
+	"name": "Yan",
+	"wiki": "Yan_(state)",
+	"importance": 35,
+	"from": "-1050~c",
+	"to": "-221",
+	"point": [
+		116.044631,
+		39.640719
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1040193"
+		}
+	]
+}

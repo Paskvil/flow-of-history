@@ -1,0 +1,23 @@
+{
+	"wd": "Q28428",
+	"name": "Baekje",
+	"wiki": "Paekche",
+	"importance": 62,
+	"from": "-17",
+	"to": "660",
+	"point": [
+		127.12,
+		35.79
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q715257"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q704278"
+		}
+	]
+}

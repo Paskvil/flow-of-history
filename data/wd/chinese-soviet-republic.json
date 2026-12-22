@@ -1,0 +1,19 @@
+{
+	"wd": "Q1135255",
+	"name": "Chinese Soviet Republic",
+	"wiki": "Chinese_Soviet_Republic",
+	"importance": 45,
+	"from": "1931-11-07",
+	"to": "1937-09-22",
+	"point": [
+		116.033333333,
+		25.883333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q5970542"
+		}
+	]
+}

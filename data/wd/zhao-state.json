@@ -1,0 +1,27 @@
+{
+	"wd": "Q197430",
+	"name": "Zhao",
+	"wiki": "Zhao_(state)",
+	"importance": 32,
+	"from": "-402",
+	"to": "-221",
+	"point": [
+		114.48937,
+		36.61161
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q197913"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q912043"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q1069905",
+	"name": "Cheng Han",
+	"wiki": "Cheng-Han",
+	"importance": 28,
+	"from": "304",
+	"to": "347",
+	"point": [
+		104.063333333,
+		30.66
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q306928"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1145470"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q28405",
+	"name": "Gojoseon",
+	"wiki": "Old_Chosŏn",
+	"importance": 52,
+	"from": "-2332",
+	"to": "-107",
+	"point": [
+		125.7475,
+		39.016666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1072949"
+		}
+	]
+}

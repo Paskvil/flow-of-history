@@ -1,0 +1,27 @@
+{
+	"wd": "Q491559",
+	"name": "First Republic of South Korea",
+	"wiki": "First_Republic_of_Korea",
+	"importance": 23,
+	"from": "1948-08-15",
+	"to": "1960-06-15",
+	"point": [
+		126.976944444,
+		37.586944444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q233263"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28278"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q484104"
+		}
+	]
+}

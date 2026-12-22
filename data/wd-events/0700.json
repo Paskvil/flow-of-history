@@ -506,7 +506,9 @@
 		"from": "751-05",
 		"to": "751-09",
 		"parts": [
-			"abbasid-caliphate"
+			"abbasid-caliphate",
+			"tang-dynasty",
+			"tibetan-empire"
 		]
 	},
 	{
@@ -632,6 +634,18 @@
 		"from": "782",
 		"parts": [
 			"francia"
+		]
+	},
+	{
+		"wd": "Q2444436",
+		"name": "Sino-Tibetan Peace Treaty of 783",
+		"wiki": "Peace_treaty_between_China_and_Tibet_(783)",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "783",
+		"parts": [
+			"tang-dynasty",
+			"tibetan-empire"
 		]
 	},
 	{

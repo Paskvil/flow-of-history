@@ -1,0 +1,23 @@
+{
+	"wd": "Q128938",
+	"name": "Shang dynasty",
+	"wiki": "Shang_dynasty",
+	"importance": 92,
+	"from": "-1599?",
+	"to": "-1045?",
+	"point": [
+		114.325,
+		36.12083333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1069609"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q169705"
+		}
+	]
+}

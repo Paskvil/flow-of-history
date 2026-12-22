@@ -1667,7 +1667,8 @@
 		"from": "1720",
 		"to": "1720-09",
 		"parts": [
-			"dzungar-khanate"
+			"dzungar-khanate",
+			"qing-dynasty"
 		]
 	},
 	{
@@ -4251,6 +4252,18 @@
 		]
 	},
 	{
+		"wd": "Q3237019",
+		"name": "Sino-Burmese War",
+		"wiki": "Sino-Burmese_War",
+		"importance": 18,
+		"kind": "war",
+		"from": "1765-12",
+		"to": "1769-12-22",
+		"parts": [
+			"qing-dynasty"
+		]
+	},
+	{
 		"wd": "Q123070",
 		"name": "Sixth Russo-Turkish War",
 		"wiki": "Russo-Turkish_War_(1768–1774)",
@@ -6346,6 +6359,17 @@
 		"parts": [
 			"russian-empire",
 			"sweden"
+		]
+	},
+	{
+		"wd": "Q3539853",
+		"name": "Battle of Ngọc Hồi–Đống Đa",
+		"wiki": "Battle_of_Ngọc_Hồi-Đống_Đa",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1788",
+		"parts": [
+			"qing-dynasty"
 		]
 	},
 	{

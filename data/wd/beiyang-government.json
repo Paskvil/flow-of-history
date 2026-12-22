@@ -1,0 +1,30 @@
+{
+	"wd": "Q814959",
+	"name": "Beiyang Government",
+	"wiki": "Beiyang_government",
+	"importance": 29,
+	"from": "1913-10-10",
+	"to": "1928-12-29",
+	"point": [
+		116.383333333,
+		39.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2308761"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q56271505"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q13426199",
+			"name": "Republic of China",
+			"wiki": "Republic_of_China_(1912–1949)"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"wd": "Q826021",
+	"name": "Kenmu Restoration",
+	"wiki": "Kenmu_Restoration",
+	"importance": 37,
+	"from": "1333-07-25",
+	"to": "1336-10-18",
+	"point": [
+		135.766666666,
+		35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q334845"
+		},
+		{
+			"type": "follows",
+			"wd": "Q236205"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1154406"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3001082"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q736839"
+		}
+	]
+}

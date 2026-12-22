@@ -1,0 +1,19 @@
+{
+	"wd": "Q55521",
+	"name": "Chūzan",
+	"wiki": "Chūzan",
+	"importance": 11,
+	"from": "1314",
+	"to": "1429",
+	"point": [
+		127.721944444,
+		26.245833333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28025"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q600473",
+	"name": "Nakoku",
+	"wiki": "Nakoku",
+	"importance": 12,
+	"from": "100~c",
+	"to": "300~c",
+	"point": [
+		130.366666666,
+		33.566666666
+	],
+	"pointFrom": "terrain",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q844295"
+		}
+	]
+}

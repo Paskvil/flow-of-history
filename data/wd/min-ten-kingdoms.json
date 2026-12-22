@@ -1,0 +1,23 @@
+{
+	"wd": "Q1192067",
+	"name": "Min",
+	"wiki": "Min_(Ten_Kingdoms)",
+	"importance": 20,
+	"from": "909",
+	"to": "945",
+	"point": [
+		119.291666666,
+		26.076944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1326742"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

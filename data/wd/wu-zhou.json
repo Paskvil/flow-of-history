@@ -1,0 +1,22 @@
+{
+	"wd": "Q835435",
+	"name": "Zhou dynasty (690–705)",
+	"wiki": "Wu_Zhou",
+	"importance": 25,
+	"from": "690",
+	"to": "705-03-07",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9683"
+		}
+	]
+}

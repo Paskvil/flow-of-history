@@ -1,0 +1,27 @@
+{
+	"wd": "Q1668970",
+	"name": "Western Qin",
+	"wiki": "Western_Qin",
+	"importance": 23,
+	"from": "385",
+	"to": "431",
+	"point": [
+		103.83177,
+		36.06171
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q546282"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1330290"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1471995"
+		}
+	]
+}

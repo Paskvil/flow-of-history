@@ -1,0 +1,30 @@
+{
+	"wd": "Q2314869",
+	"name": "Later Liang",
+	"wiki": "Later_Liang_(Sixteen_Kingdoms)",
+	"importance": 25,
+	"from": "386",
+	"to": "403",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1330290"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1539360"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1730130"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1471995"
+		}
+	]
+}

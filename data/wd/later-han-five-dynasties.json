@@ -1,0 +1,30 @@
+{
+	"wd": "Q1069829",
+	"name": "Later Han dynasty",
+	"wiki": "Later_Han_(Five_Dynasties)",
+	"importance": 30,
+	"from": "947",
+	"to": "951",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1154556"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1141471"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1154556"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1154540"
+		}
+	]
+}

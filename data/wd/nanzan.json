@@ -1,0 +1,26 @@
+{
+	"wd": "Q55522",
+	"name": "Nanzan",
+	"wiki": "Nanzan",
+	"importance": 10,
+	"from": "1314",
+	"to": "1429",
+	"point": [
+		127.666666666,
+		26.116666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28025"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q106180164",
+			"name": "King of Sannan",
+			"via": "P1906"
+		}
+	]
+}

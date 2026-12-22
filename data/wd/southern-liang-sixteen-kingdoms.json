@@ -1,0 +1,22 @@
+{
+	"wd": "Q1330290",
+	"name": "Southern Liang",
+	"wiki": "Southern_Liang_(Sixteen_Kingdoms)",
+	"importance": 25,
+	"from": "397",
+	"to": "414",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1668970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2314869"
+		}
+	]
+}

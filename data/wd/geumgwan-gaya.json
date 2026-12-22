@@ -1,0 +1,25 @@
+{
+	"wd": "Q715210",
+	"name": "Geumgwan Gaya",
+	"wiki": "Geumgwan_Gaya",
+	"importance": 16,
+	"from": "43",
+	"to": "532",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28456"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q28084",
+			"name": "Gaya confederacy",
+			"wiki": "Kaya_confederacy"
+		}
+	]
+}

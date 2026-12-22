@@ -1,0 +1,23 @@
+{
+	"wd": "Q1149230",
+	"name": "Western Yan",
+	"wiki": "Western_Yan",
+	"importance": 12,
+	"from": "384",
+	"to": "394",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1534482"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1471995"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q284964",
+	"name": "Cao",
+	"wiki": "Cao_(state)",
+	"importance": 19,
+	"from": "-1045",
+	"to": "-486",
+	"point": [
+		115.591111,
+		35.1425
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1065073"
+		}
+	]
+}

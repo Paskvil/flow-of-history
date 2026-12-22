@@ -1,0 +1,27 @@
+{
+	"wd": "Q1539360",
+	"name": "Northern Liang",
+	"wiki": "Northern_Liang",
+	"importance": 25,
+	"from": "397",
+	"to": "439",
+	"point": [
+		100.45529,
+		38.93545
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q875305"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2314869"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q994451"
+		}
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"wd": "Q1534482",
+	"name": "Later Yan",
+	"wiki": "Later_Yan",
+	"importance": 22,
+	"from": "384",
+	"to": "409",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1329439"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2006864"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1149230"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1471995"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"wd": "Q197913",
+	"name": "Zhongshan",
+	"wiki": "Zhongshan_(state)",
+	"importance": 19,
+	"to": "-295",
+	"point": [
+		114.285638888,
+		38.327166666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q197430"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q912052"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q137515259"
+		}
+	]
+}

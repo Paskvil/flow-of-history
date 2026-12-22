@@ -1,0 +1,26 @@
+{
+	"wd": "Q319531",
+	"name": "Azuchi-Momoyama period",
+	"wiki": "Azuchi–Momoyama_period",
+	"importance": 47,
+	"from": "1568",
+	"to": "1600",
+	"point": [
+		135.768111111,
+		35.011611111
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"asia.japan"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q184963"
+		},
+		{
+			"type": "follows",
+			"wd": "Q334845"
+		}
+	]
+}

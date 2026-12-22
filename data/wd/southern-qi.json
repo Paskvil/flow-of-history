@@ -1,0 +1,31 @@
+{
+	"wd": "Q62456",
+	"name": "Southern Qi",
+	"wiki": "Southern_Qi",
+	"importance": 35,
+	"from": "479",
+	"to": "502",
+	"point": [
+		118.79647,
+		32.05837
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1069868"
+		},
+		{
+			"type": "follows",
+			"wd": "Q49697"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1069868"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q49697"
+		}
+	]
+}

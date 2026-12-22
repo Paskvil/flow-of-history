@@ -1,0 +1,25 @@
+{
+	"wd": "Q703340",
+	"name": "Wiman Chosŏn",
+	"wiki": "Wiman_Chosŏn",
+	"importance": 23,
+	"from": "-193",
+	"to": "-107",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1072949"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q28405",
+			"name": "Gojoseon",
+			"wiki": "Old_Chosŏn"
+		}
+	]
+}

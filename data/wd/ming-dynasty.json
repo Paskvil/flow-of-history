@@ -1,0 +1,54 @@
+{
+	"wd": "Q9903",
+	"name": "Ming dynasty",
+	"wiki": "Ming_dynasty",
+	"importance": 137,
+	"from": "1368",
+	"to": "1644",
+	"point": [
+		103.0833333,
+		32.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1124716"
+		},
+		{
+			"type": "follows",
+			"wd": "Q7313"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1198163"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2370784"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6821029"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7313"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12060881",
+			"name": "Chinese Empire",
+			"wiki": "Chinese_Empire"
+		}
+	]
+}

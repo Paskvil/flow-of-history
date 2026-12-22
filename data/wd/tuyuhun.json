@@ -1,0 +1,27 @@
+{
+	"wd": "Q1196201",
+	"name": "Tuyuhun",
+	"wiki": "Tuyuhun",
+	"importance": 30,
+	"from": "285",
+	"to": "672",
+	"point": [
+		99.58279,
+		37.02636
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2431480"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1145470"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q546282"
+		}
+	]
+}

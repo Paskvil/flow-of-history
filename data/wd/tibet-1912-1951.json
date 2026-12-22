@@ -1,0 +1,16 @@
+{
+	"wd": "Q2444884",
+	"name": "Tibet",
+	"wiki": "Tibet_(1912–1951)",
+	"importance": 40,
+	"from": "1912",
+	"to": "1959-03-10",
+	"point": [
+		91.1,
+		29.6
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"asia.tibet"
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q11680900",
+	"name": "Imperial Court in Kyoto",
+	"wiki": "Imperial_Court_in_Kyoto",
+	"importance": 13,
+	"from": "794",
+	"to": "1868-01-03",
+	"point": [
+		135.76666667,
+		35
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1322181"
+		}
+	]
+}

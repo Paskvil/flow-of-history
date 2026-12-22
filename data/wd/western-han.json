@@ -1,0 +1,54 @@
+{
+	"wd": "Q1072949",
+	"name": "Western Han",
+	"wiki": "Western_Han",
+	"importance": 22,
+	"from": "-201",
+	"to": "9",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q504769"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13414776"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17030053"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17034965"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17036011"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28405"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q703340"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q827040"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7209",
+			"name": "Han dynasty",
+			"wiki": "Han_dynasty"
+		}
+	]
+}

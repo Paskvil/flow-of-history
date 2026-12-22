@@ -1,0 +1,26 @@
+{
+	"wd": "Q849770",
+	"name": "Western Liang dynasty",
+	"wiki": "Western_Liang_(555–587)",
+	"importance": 13,
+	"from": "555",
+	"to": "587",
+	"point": [
+		112.41094,
+		30.03414
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q7405"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q1069868",
+			"name": "Liang dynasty",
+			"wiki": "Liang_dynasty"
+		}
+	]
+}

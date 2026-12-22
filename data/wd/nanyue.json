@@ -1,0 +1,30 @@
+{
+	"wd": "Q827040",
+	"name": "Nanyue",
+	"wiki": "Nanyue",
+	"importance": 45,
+	"from": "-206",
+	"to": "-110",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.china"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1072949"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q403827"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1274690"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7183"
+		}
+	]
+}

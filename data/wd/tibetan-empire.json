@@ -1,0 +1,23 @@
+{
+	"wd": "Q2431480",
+	"name": "Tibetan Empire",
+	"wiki": "Tibetan_Empire",
+	"importance": 54,
+	"from": "618",
+	"to": "842",
+	"point": [
+		91.14082,
+		29.64576
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1196201"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1358851"
+		}
+	]
+}

@@ -945,6 +945,19 @@
 		]
 	},
 	{
+		"wd": "Q2397117",
+		"name": "Battle of Caishi",
+		"wiki": "Battle_of_Caishi",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1161-12-03",
+		"to": "1161-12-04",
+		"parts": [
+			"",
+			"jin-dynasty-1115-1234"
+		]
+	},
+	{
 		"wd": "Q248565",
 		"name": "Crusader invasions of Egypt",
 		"wiki": "Crusader_invasions_of_Egypt",

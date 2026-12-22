@@ -1,0 +1,22 @@
+{
+	"wd": "Q704278",
+	"name": "Mahan confederacy",
+	"wiki": "Mahan_confederacy",
+	"importance": 22,
+	"from": "100~c",
+	"to": "300~c",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28428"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1155101"
+		}
+	]
+}

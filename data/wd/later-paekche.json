@@ -1,0 +1,23 @@
+{
+	"wd": "Q698239",
+	"name": "Later Baekje",
+	"wiki": "Later_Paekche",
+	"importance": 22,
+	"from": "892",
+	"to": "936",
+	"point": [
+		127.1475,
+		35.823888888
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28208"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q715257"
+		}
+	]
+}

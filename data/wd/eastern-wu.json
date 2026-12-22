@@ -1,0 +1,23 @@
+{
+	"wd": "Q274488",
+	"name": "Eastern Wu",
+	"wiki": "Eastern_Wu",
+	"importance": 53,
+	"from": "198",
+	"to": "280",
+	"point": [
+		118.79647,
+		32.05837
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1145470"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1147037"
+		}
+	]
+}

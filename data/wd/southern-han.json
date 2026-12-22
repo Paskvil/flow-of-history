@@ -1,0 +1,23 @@
+{
+	"wd": "Q1198071",
+	"name": "Southern Han",
+	"wiki": "Southern_Han",
+	"importance": 22,
+	"from": "917",
+	"to": "971",
+	"point": [
+		113.26,
+		23.13
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q319460"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q783489"
+		}
+	]
+}

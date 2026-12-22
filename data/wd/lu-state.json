@@ -1,0 +1,27 @@
+{
+	"wd": "Q736936",
+	"name": "Lu",
+	"wiki": "Lu_(state)",
+	"importance": 32,
+	"from": "-1100~c",
+	"to": "-248",
+	"point": [
+		116.983333333,
+		35.6
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q504759"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11120039"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17026804"
+		}
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"wd": "Q306928",
+	"name": "Eastern Jin dynasty",
+	"wiki": "Eastern_Jin",
+	"importance": 17,
+	"from": "317",
+	"to": "420",
+	"point": [
+		118.79647,
+		32.05837
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q49697"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1069905"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1145470"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1329439"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1730130"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7352",
+			"name": "Jin dynasty",
+			"wiki": "Jin_dynasty_(266–420)"
+		}
+	]
+}

@@ -1,0 +1,66 @@
+{
+	"wd": "Q8733",
+	"name": "Qing dynasty",
+	"wiki": "Qing_dynasty",
+	"importance": 155,
+	"from": "1636",
+	"to": "1912",
+	"point": [
+		103,
+		38
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1062546"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q865"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1062546"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1178974"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1198163"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q152855"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15903902"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1923401"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2370784"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3486676"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9903"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12060881",
+			"name": "Chinese Empire",
+			"wiki": "Chinese_Empire"
+		}
+	]
+}

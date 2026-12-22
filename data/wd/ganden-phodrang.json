@@ -1,0 +1,26 @@
+{
+	"wd": "Q17500081",
+	"name": "Ganden Phodrang",
+	"wiki": "Ganden_Phodrang",
+	"importance": 10,
+	"from": "1642",
+	"to": "1959",
+	"point": [
+		91.1,
+		29.6
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"asia.tibet"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q148"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q729540"
+		}
+	]
+}

@@ -1,0 +1,131 @@
+{
+	"wd": "Q148",
+	"name": "People's Republic of China",
+	"wiki": "China",
+	"importance": 402,
+	"state": true,
+	"from": "1949-10-01",
+	"point": [
+		103.451944444,
+		35.844722222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q13426199"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13426199"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15904324"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15905301"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15909533"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4120908"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q655407",
+			"name": "President of the People's Republic of China",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q5816",
+			"name": "Mao Zedong",
+			"wiki": "Mao_Zedong",
+			"importance": 236,
+			"born": "1893-12-26",
+			"died": "1976-09-09",
+			"office": "Q655407",
+			"from": "1954-09-27",
+			"to": "1959-04-27"
+		},
+		{
+			"wd": "Q16988",
+			"name": "Liu Shaoqi",
+			"wiki": "Liu_Shaoqi",
+			"importance": 61,
+			"born": "1898-04-28",
+			"died": "1969-10-31",
+			"office": "Q655407",
+			"from": "1959-04-27",
+			"to": "1968-10-31"
+		},
+		{
+			"wd": "Q311413",
+			"name": "Li Xiannian",
+			"wiki": "Li_Xiannian",
+			"importance": 46,
+			"born": "1909-06-23",
+			"died": "1992-06-21",
+			"office": "Q655407",
+			"from": "1983-06-18",
+			"to": "1988-04-08"
+		},
+		{
+			"wd": "Q377935",
+			"name": "Yang Shangkun",
+			"wiki": "Yang_Shangkun",
+			"importance": 44,
+			"born": "1907-07-05",
+			"died": "1998-09-14",
+			"office": "Q655407",
+			"from": "1988-04-09",
+			"to": "1993-03-27"
+		},
+		{
+			"wd": "Q16597",
+			"name": "Jiang Zemin",
+			"wiki": "Jiang_Zemin",
+			"importance": 101,
+			"born": "1926-08-17",
+			"died": "2022-11-30",
+			"office": "Q655407",
+			"from": "1993-03-27",
+			"to": "2003-03-15"
+		},
+		{
+			"wd": "Q15029",
+			"name": "Hu Jintao",
+			"wiki": "Hu_Jintao",
+			"importance": 123,
+			"born": "1942-12-21",
+			"office": "Q655407",
+			"from": "2003-03-15",
+			"to": "2013-03-14"
+		},
+		{
+			"wd": "Q15031",
+			"name": "Xi Jinping",
+			"wiki": "Xi_Jinping",
+			"importance": 192,
+			"born": "1953-06-15",
+			"office": "Q655407",
+			"from": "2013-03-14"
+		},
+		{
+			"wd": "Q968038",
+			"name": "Dong Biwu",
+			"wiki": "Dong_Biwu",
+			"importance": 34,
+			"born": "1886-03-05",
+			"died": "1975-04-02",
+			"office": "Q655407"
+		}
+	]
+}

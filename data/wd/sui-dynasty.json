@@ -1,0 +1,35 @@
+{
+	"wd": "Q7405",
+	"name": "Sui dynasty",
+	"wiki": "Sui_dynasty",
+	"importance": 82,
+	"from": "581",
+	"to": "618",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q62454"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q551067"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62454"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q849770"
+		}
+	]
+}

@@ -1,0 +1,27 @@
+{
+	"wd": "Q1574130",
+	"name": "Han",
+	"wiki": "Han_(Warring_States)",
+	"importance": 31,
+	"from": "-402",
+	"to": "-229",
+	"point": [
+		113.72227,
+		34.412314
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q197598"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q912043"
+		}
+	]
+}

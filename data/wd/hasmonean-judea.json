@@ -12814,15 +12814,15 @@
 			"office": "Q12097"
 		},
 		{
-			"wd": "Q114905766",
-			"name": "Azariah I",
-			"office": "Q51677"
-		},
-		{
 			"wd": "Q2025510",
 			"name": "Azariah I",
 			"wiki": "Azariah_(High_Priest)",
 			"importance": 7,
+			"office": "Q51677"
+		},
+		{
+			"wd": "Q114905766",
+			"name": "Azariah I",
 			"office": "Q51677"
 		},
 		{
@@ -15300,7 +15300,7 @@
 			"wd": "Q219395",
 			"name": "Melchizedek",
 			"wiki": "Melchizedek",
-			"importance": 57,
+			"importance": 58,
 			"born": "-1800~c",
 			"died": "-1700~c",
 			"office": "Q12097"

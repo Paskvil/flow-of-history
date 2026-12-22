@@ -1,0 +1,23 @@
+{
+	"wd": "Q233263",
+	"name": "Second Republic of South Korea",
+	"wiki": "Second_Republic_of_Korea",
+	"importance": 19,
+	"from": "1960",
+	"to": "1961",
+	"point": [
+		126.975,
+		37.586666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q487687"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q491559"
+		}
+	]
+}

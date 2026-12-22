@@ -1,0 +1,30 @@
+{
+	"wd": "Q2370784",
+	"name": "Shun dynasty",
+	"wiki": "Shun_dynasty",
+	"importance": 24,
+	"from": "1644",
+	"to": "1644",
+	"point": [
+		108.942222222,
+		34.261111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q8733"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q9903"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12060881",
+			"name": "Chinese Empire",
+			"wiki": "Chinese_Empire"
+		}
+	]
+}

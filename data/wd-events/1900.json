@@ -196,6 +196,21 @@
 		]
 	},
 	{
+		"wd": "Q4087324",
+		"name": "Battle of Tientsin",
+		"wiki": "Battle_of_Tientsin",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1900-07-13",
+		"to": "1900-07-14",
+		"parts": [
+			"qing-dynasty"
+		],
+		"partOf": [
+			"Q150229"
+		]
+	},
+	{
 		"wd": "Q4870959",
 		"name": "Battle of Elands River",
 		"wiki": "Battle_of_Elands_River_(1900)",
@@ -253,6 +268,19 @@
 		]
 	},
 	{
+		"wd": "Q122891255",
+		"name": "Korean invasion of Manchuria",
+		"wiki": "Korean_invasion_of_Manchuria",
+		"importance": 6,
+		"kind": "war",
+		"from": "1901-03",
+		"to": "1904-12-20",
+		"parts": [
+			"korean-empire",
+			"qing-dynasty"
+		]
+	},
+	{
 		"wd": "Q672556",
 		"name": "Boxer Protocol",
 		"wiki": "Boxer_Protocol",
@@ -262,10 +290,12 @@
 		"parts": [
 			"austria-hungary",
 			"belgium",
+			"empire-of-japan",
 			"french-third-republic",
 			"german-empire",
 			"kingdom-of-italy",
 			"kingdom-of-the-netherlands",
+			"qing-dynasty",
 			"restoration-spain",
 			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
@@ -319,7 +349,8 @@
 		"kind": "treaty",
 		"from": "1902-01-30",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"empire-of-japan"
 		]
 	},
 	{
@@ -382,6 +413,7 @@
 		"from": "1904-02-08",
 		"to": "1905-09-05",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		]
 	},
@@ -393,6 +425,7 @@
 		"kind": "battle",
 		"from": "1904-02-08",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		],
 		"partOf": [
@@ -407,6 +440,7 @@
 		"kind": "battle",
 		"from": "1904-02-09",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		],
 		"partOf": [
@@ -444,6 +478,7 @@
 		"kind": "battle",
 		"from": "1904-06-15",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
 		],
 		"partOf": [
@@ -458,7 +493,8 @@
 		"kind": "treaty",
 		"from": "1904",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"tibet-1912-1951"
 		]
 	},
 	{
@@ -480,7 +516,20 @@
 		"kind": "treaty",
 		"from": "1905-09-05",
 		"parts": [
+			"empire-of-japan",
 			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q233254",
+		"name": "Japan–Korea Treaty of November 1905",
+		"wiki": "Japan–Korea_Treaty_of_1905",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "1905-11-17",
+		"parts": [
+			"empire-of-japan",
+			"korean-empire"
 		]
 	},
 	{
@@ -502,7 +551,8 @@
 		"kind": "treaty",
 		"from": "1906",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"qing-dynasty"
 		]
 	},
 	{
@@ -562,6 +612,18 @@
 		]
 	},
 	{
+		"wd": "Q495558",
+		"name": "Japan–Korea Treaty of 1910",
+		"wiki": "Japan–Korea_Treaty_of_1910",
+		"importance": 37,
+		"kind": "treaty",
+		"from": "1910-08-22",
+		"parts": [
+			"empire-of-japan",
+			"korean-empire"
+		]
+	},
+	{
 		"wd": "Q759986",
 		"name": "Sokehs Rebellion",
 		"wiki": "Sokehs_rebellion",
@@ -571,6 +633,17 @@
 		"to": "1911-02-23",
 		"parts": [
 			"german-empire"
+		]
+	},
+	{
+		"wd": "Q1632838",
+		"name": "Second Guangzhou Uprising",
+		"wiki": "Second_Guangzhou_Uprising",
+		"importance": 10,
+		"kind": "war",
+		"from": "1911-04-27",
+		"parts": [
+			"qing-dynasty"
 		]
 	},
 	{
@@ -1263,6 +1336,7 @@
 		"from": "1914-07-28",
 		"to": "1918-11-11",
 		"parts": [
+			"republic-of-china-1912-1949",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -2663,7 +2737,7 @@
 		"wd": "Q156554",
 		"name": "Battle of Jutland",
 		"wiki": "Battle_of_Jutland",
-		"importance": 57,
+		"importance": 58,
 		"kind": "battle",
 		"from": "1916-05-31",
 		"to": "1916-06-01",
@@ -4098,6 +4172,7 @@
 		"parts": [
 			"commune-of-the-working-people-of-estonia",
 			"czechoslovakia",
+			"empire-of-japan",
 			"estonia",
 			"far-eastern-republic",
 			"french-third-republic",
@@ -4106,6 +4181,7 @@
 			"kingdom-of-romania",
 			"kingdom-of-serbia",
 			"latvian-socialist-soviet-republic",
+			"republic-of-china-1912-1949",
 			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"ukrainian-soviet-socialist-republic",
@@ -4201,7 +4277,9 @@
 		"from": "1918-08",
 		"to": "1920-07",
 		"parts": [
+			"beiyang-government",
 			"bogd-khanate-of-mongolia",
+			"empire-of-japan",
 			"far-eastern-republic",
 			"first-czechoslovak-republic",
 			"french-third-republic",
@@ -4991,6 +5069,7 @@
 		"parts": [
 			"belgium",
 			"british-empire",
+			"empire-of-japan",
 			"first-czechoslovak-republic",
 			"french-third-republic",
 			"kingdom-of-greece",
@@ -4999,6 +5078,7 @@
 			"kingdom-of-romania",
 			"kingdom-of-serbs-croats-and-slovenes",
 			"portugal",
+			"republic-of-china-1912-1949",
 			"second-polish-republic",
 			"weimar-republic"
 		]
@@ -5131,6 +5211,7 @@
 		"from": "1920-08-10",
 		"parts": [
 			"british-empire",
+			"empire-of-japan",
 			"french-third-republic",
 			"kingdom-of-italy",
 			"ottoman-empire"
@@ -5178,6 +5259,18 @@
 		]
 	},
 	{
+		"wd": "Q490156",
+		"name": "Battle of Qingshanli",
+		"wiki": "Battle_of_Qingshanli",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1920-10-21",
+		"to": "1920-10-28",
+		"parts": [
+			"provisional-government-of-the-republic-of-korea"
+		]
+	},
+	{
 		"wd": "Q2722786",
 		"name": "Treaty of Paris",
 		"wiki": "Treaty_of_Paris_(1920)",
@@ -5185,6 +5278,7 @@
 		"kind": "treaty",
 		"from": "1920-10-28",
 		"parts": [
+			"empire-of-japan",
 			"french-third-republic",
 			"kingdom-of-romania",
 			"united-kingdom-of-great-britain-and-ireland"
@@ -5211,6 +5305,18 @@
 		"from": "1920-12-02",
 		"parts": [
 			"first-republic-of-armenia"
+		]
+	},
+	{
+		"wd": "Q4527029",
+		"name": "Battle of Urga",
+		"wiki": "Battle_of_Urga",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1921-02-01",
+		"to": "1921-02-04",
+		"parts": [
+			"beiyang-government"
 		]
 	},
 	{
@@ -5376,6 +5482,7 @@
 		"to": "1922-02",
 		"parts": [
 			"british-empire",
+			"empire-of-japan",
 			"french-third-republic",
 			"kingdom-of-italy"
 		]
@@ -5402,10 +5509,12 @@
 		"parts": [
 			"belgium",
 			"british-empire",
+			"empire-of-japan",
 			"france",
 			"kingdom-of-italy",
 			"netherlands",
-			"portugal"
+			"portugal",
+			"republic-of-china-1912-1949"
 		]
 	},
 	{
@@ -5485,6 +5594,7 @@
 		"from": "1923-07-24",
 		"parts": [
 			"british-empire",
+			"empire-of-japan",
 			"france",
 			"french-third-republic",
 			"greece",
@@ -5541,6 +5651,7 @@
 		"kind": "treaty",
 		"from": "1925-02-26",
 		"parts": [
+			"empire-of-japan",
 			"soviet-union"
 		]
 	},
@@ -5649,6 +5760,19 @@
 		]
 	},
 	{
+		"wd": "Q4222429",
+		"name": "Sino–Tibetan War",
+		"wiki": "Sino-Tibetan_War_of_1930–1932",
+		"importance": 11,
+		"kind": "war",
+		"from": "1930",
+		"to": "1932",
+		"parts": [
+			"republic-of-china-1912-1949",
+			"tibet-1912-1951"
+		]
+	},
+	{
 		"wd": "Q2527587",
 		"name": "Kazym Rebellion",
 		"wiki": "Kazym_rebellion",
@@ -5658,6 +5782,22 @@
 		"to": "1934",
 		"parts": [
 			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q1551794",
+		"name": "Japanese invasion of Manchuria",
+		"wiki": "Japanese_invasion_of_Manchuria",
+		"importance": 37,
+		"kind": "war",
+		"from": "1931-09-18",
+		"to": "1932-02-27",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-china-1912-1949"
+		],
+		"partOf": [
+			"Q170314"
 		]
 	},
 	{
@@ -5681,6 +5821,8 @@
 		"from": "1932-03-01",
 		"to": "1939-09-16",
 		"parts": [
+			"empire-of-japan",
+			"manchukuo",
 			"mongolian-people-s-republic",
 			"soviet-union"
 		]
@@ -5695,6 +5837,18 @@
 		"parts": [
 			"france",
 			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q715590",
+		"name": "Tanggu Truce",
+		"wiki": "Tanggu_Truce",
+		"importance": 24,
+		"kind": "treaty",
+		"from": "1933-05-31",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-china-1912-1949"
 		]
 	},
 	{
@@ -5861,6 +6015,7 @@
 		"kind": "treaty",
 		"from": "1936-11-25",
 		"parts": [
+			"empire-of-japan",
 			"nazi-germany"
 		]
 	},
@@ -5889,6 +6044,46 @@
 		]
 	},
 	{
+		"wd": "Q575510",
+		"name": "Battle of Pochonbo",
+		"wiki": "Battle_of_Pochonbo",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1937-06-04",
+		"parts": [
+			"empire-of-japan"
+		]
+	},
+	{
+		"wd": "Q170314",
+		"name": "Second Sino-Japanese War",
+		"wiki": "Second_Sino-Japanese_War",
+		"importance": 90,
+		"kind": "war",
+		"from": "1937-07-07",
+		"to": "1945-09-09",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-china-1912-1949",
+			"taiwan"
+		],
+		"partOf": [
+			"Q184425",
+			"Q362"
+		]
+	},
+	{
+		"wd": "Q707956",
+		"name": "Tungchow Mutiny",
+		"wiki": "Tongzhou_mutiny",
+		"importance": 10,
+		"kind": "war",
+		"from": "1937-07-29",
+		"parts": [
+			"east-hebei-autonomous-government"
+		]
+	},
+	{
 		"wd": "Q716159",
 		"name": "Sino-Soviet Non-Aggression Pact",
 		"wiki": "Sino-Soviet_Non-Aggression_Pact",
@@ -5896,7 +6091,36 @@
 		"kind": "treaty",
 		"from": "1937-08-21",
 		"parts": [
+			"republic-of-china-1912-1949",
 			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q1973870",
+		"name": "Defense of Sihang Warehouse",
+		"wiki": "Defense_of_Sihang_Warehouse",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1937-10-26",
+		"to": "1937-11-01",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-china-1912-1949"
+		]
+	},
+	{
+		"wd": "Q705165",
+		"name": "Bombing of Chongqing",
+		"wiki": "Bombing_of_Chongqing",
+		"importance": 14,
+		"kind": "war",
+		"from": "1938-02-18",
+		"to": "1943-08-23",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q170314"
 		]
 	},
 	{
@@ -5961,6 +6185,8 @@
 		"from": "1939-05-11",
 		"to": "1939-09-16",
 		"parts": [
+			"empire-of-japan",
+			"manchukuo",
 			"mongolian-people-s-republic",
 			"soviet-union"
 		],
@@ -6048,6 +6274,8 @@
 		"parts": [
 			"egypt",
 			"nazi-germany",
+			"republic-of-china-1912-1949",
+			"taiwan",
 			"united-kingdom"
 		]
 	},
@@ -6747,6 +6975,7 @@
 		"from": "1940-09-27",
 		"to": "1945",
 		"parts": [
+			"empire-of-japan",
 			"kingdom-of-italy",
 			"nazi-germany"
 		]
@@ -6789,6 +7018,7 @@
 		"kind": "treaty",
 		"from": "1940-11",
 		"parts": [
+			"empire-of-japan",
 			"kingdom-of-italy",
 			"nazi-germany",
 			"soviet-union"
@@ -6969,6 +7199,7 @@
 		"kind": "treaty",
 		"from": "1941-04-13",
 		"parts": [
+			"empire-of-japan",
 			"soviet-union"
 		]
 	},
@@ -7307,6 +7538,31 @@
 		]
 	},
 	{
+		"wd": "Q52418",
+		"name": "Attack on Pearl Harbor",
+		"wiki": "Attack_on_Pearl_Harbor",
+		"importance": 90,
+		"kind": "battle",
+		"from": "1941-12-07",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q524272"
+		]
+	},
+	{
+		"wd": "Q1200928",
+		"name": "Japanese invasion of Thailand",
+		"wiki": "Japanese_invasion_of_Thailand",
+		"importance": 24,
+		"kind": "war",
+		"from": "1941-12-08",
+		"parts": [
+			"empire-of-japan"
+		]
+	},
+	{
 		"wd": "Q184425",
 		"name": "Pacific War",
 		"wiki": "Pacific_War",
@@ -7315,7 +7571,9 @@
 		"from": "1941-12-08",
 		"to": "1945-09-02",
 		"parts": [
+			"empire-of-japan",
 			"netherlands",
+			"republic-of-china-1912-1949",
 			"soviet-union",
 			"united-kingdom"
 		],
@@ -7332,8 +7590,11 @@
 		"from": "1941-12-08",
 		"to": "1945-09-09",
 		"parts": [
+			"empire-of-japan",
 			"france",
 			"netherlands",
+			"provisional-government-of-the-republic-of-korea",
+			"republic-of-china-1912-1949",
 			"united-kingdom",
 			"vichy-france"
 		],
@@ -7350,7 +7611,38 @@
 		"from": "1941-12-08",
 		"to": "1941-12-25",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q1280169",
+		"name": "Battle of Prachuap Khiri Khan",
+		"wiki": "Battle_of_Prachuap_Khiri_Khan",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1941-12-08",
+		"to": "1941-12-09",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q1200928"
+		]
+	},
+	{
+		"wd": "Q1141380",
+		"name": "Battle of Wake Island",
+		"wiki": "Battle_of_Wake_Island",
+		"importance": 28,
+		"kind": "battle",
+		"from": "1941-12-08",
+		"to": "1941-12-23",
+		"parts": [
+			"empire-of-japan"
 		],
 		"partOf": [
 			"Q184425"
@@ -7364,6 +7656,7 @@
 		"kind": "battle",
 		"from": "1941-12-10",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -7448,6 +7741,7 @@
 		"from": "1942-01-23",
 		"to": "1942-01-24",
 		"parts": [
+			"empire-of-japan",
 			"netherlands"
 		],
 		"partOf": [
@@ -7463,6 +7757,7 @@
 		"from": "1942-01-26",
 		"to": "1942-01-27",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		]
 	},
@@ -7486,6 +7781,7 @@
 		"kind": "battle",
 		"from": "1942-02-04",
 		"parts": [
+			"empire-of-japan",
 			"netherlands"
 		],
 		"partOf": [
@@ -7501,6 +7797,7 @@
 		"from": "1942-02-08",
 		"to": "1942-02-15",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -7563,6 +7860,7 @@
 		"from": "1942-02-18",
 		"to": "1942-02-20",
 		"parts": [
+			"empire-of-japan",
 			"netherlands",
 			"united-kingdom"
 		],
@@ -7579,6 +7877,7 @@
 		"from": "1942-02-19",
 		"to": "1943-02-10",
 		"parts": [
+			"empire-of-japan",
 			"kingdom-of-the-netherlands"
 		],
 		"partOf": [
@@ -7593,6 +7892,7 @@
 		"kind": "battle",
 		"from": "1942-02-27",
 		"parts": [
+			"empire-of-japan",
 			"netherlands"
 		]
 	},
@@ -7605,6 +7905,7 @@
 		"from": "1942-02-28",
 		"to": "1942-03-01",
 		"parts": [
+			"empire-of-japan",
 			"netherlands"
 		],
 		"partOf": [
@@ -7632,6 +7933,7 @@
 		"from": "1942-03-31",
 		"to": "1942-04-10",
 		"parts": [
+			"empire-of-japan",
 			"netherlands",
 			"united-kingdom"
 		],
@@ -7650,6 +7952,18 @@
 		"parts": [
 			"nazi-germany",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q207165",
+		"name": "Battle of the Coral Sea",
+		"wiki": "Battle_of_the_Coral_Sea",
+		"importance": 49,
+		"kind": "battle",
+		"from": "1942-05-04",
+		"to": "1942-05-08",
+		"parts": [
+			"empire-of-japan"
 		]
 	},
 	{
@@ -7703,6 +8017,21 @@
 		]
 	},
 	{
+		"wd": "Q2659473",
+		"name": "Attack on Sydney Harbour",
+		"wiki": "Attack_on_Sydney_Harbour",
+		"importance": 12,
+		"kind": "war",
+		"from": "1942-05-31",
+		"to": "1942-06-08",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q362"
+		]
+	},
+	{
 		"wd": "Q158287",
 		"name": "Case Blue",
 		"wiki": "Case_Blue",
@@ -7716,6 +8045,21 @@
 		],
 		"partOf": [
 			"Q189266"
+		]
+	},
+	{
+		"wd": "Q173034",
+		"name": "Battle of Midway",
+		"wiki": "Battle_of_Midway",
+		"importance": 67,
+		"kind": "battle",
+		"from": "1942-06-04",
+		"to": "1942-06-07",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
 		]
 	},
 	{
@@ -7774,6 +8118,35 @@
 		]
 	},
 	{
+		"wd": "Q217145",
+		"name": "Guadalcanal campaign",
+		"wiki": "Guadalcanal_campaign",
+		"importance": 46,
+		"kind": "war",
+		"from": "1942-08-07",
+		"to": "1943-02-09",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q1414998",
+		"name": "Battle of the Tenaru",
+		"wiki": "Battle_of_the_Tenaru",
+		"importance": 23,
+		"kind": "battle",
+		"from": "1942-08-21",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q217145"
+		]
+	},
+	{
 		"wd": "Q38789",
 		"name": "Battle of Stalingrad",
 		"wiki": "Battle_of_Stalingrad",
@@ -7807,6 +8180,21 @@
 		]
 	},
 	{
+		"wd": "Q1646284",
+		"name": "Actions along the Matanikau",
+		"wiki": "Actions_along_the_Matanikau",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1942-09-23",
+		"to": "1942-10-09",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q217145"
+		]
+	},
+	{
 		"wd": "Q104841141",
 		"name": "Operation Alfa",
 		"wiki": "Operation_Alfa",
@@ -7835,6 +8223,21 @@
 		]
 	},
 	{
+		"wd": "Q696438",
+		"name": "Naval Battle of Guadalcanal",
+		"wiki": "Naval_Battle_of_Guadalcanal",
+		"importance": 28,
+		"kind": "battle",
+		"from": "1942-11-13",
+		"to": "1942-11-15",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
 		"wd": "Q4871520",
 		"name": "Battle of La Réunion",
 		"wiki": "Battle_of_Réunion",
@@ -7843,6 +8246,20 @@
 		"from": "1942-11-28",
 		"parts": [
 			"vichy-france"
+		]
+	},
+	{
+		"wd": "Q1475679",
+		"name": "Battle of Tassafaronga",
+		"wiki": "Battle_of_Tassafaronga",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1942-11-30",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q217145"
 		]
 	},
 	{
@@ -7887,6 +8304,21 @@
 		]
 	},
 	{
+		"wd": "Q610242",
+		"name": "Battle of Rennell Island",
+		"wiki": "Battle_of_Rennell_Island",
+		"importance": 24,
+		"kind": "battle",
+		"from": "1943-01-29",
+		"to": "1943-01-30",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q217145"
+		]
+	},
+	{
 		"wd": "Q1983926",
 		"name": "Battle of Sidi Bou Zid",
 		"wiki": "Battle_of_Sidi_Bou_Zid",
@@ -7912,6 +8344,34 @@
 		]
 	},
 	{
+		"wd": "Q2597051",
+		"name": "Battle of Blackett Strait",
+		"wiki": "Battle_of_Blackett_Strait",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1943-03-06",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q548819",
+		"name": "Battle of the Komandorski Islands",
+		"wiki": "Battle_of_the_Komandorski_Islands",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1943-03-27",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
 		"wd": "Q3636253",
 		"name": "Battle of the Cigno Convoy",
 		"wiki": "Battle_of_the_Cigno_Convoy",
@@ -7920,6 +8380,51 @@
 		"from": "1943-04-16",
 		"parts": [
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q700572",
+		"name": "Battle of Attu",
+		"wiki": "Battle_of_Attu",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1943-05-11",
+		"to": "1943-05-30",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425",
+			"Q362"
+		]
+	},
+	{
+		"wd": "Q1129167",
+		"name": "Convoy GP 55",
+		"wiki": "Convoy_GP55",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1943-06-15",
+		"to": "1943-06-20",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q702096",
+		"name": "Battle of Kula Gulf",
+		"wiki": "Battle_of_Kula_Gulf",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1943-07-06",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
 		]
 	},
 	{
@@ -7935,6 +8440,21 @@
 		],
 		"partOf": [
 			"Q362"
+		]
+	},
+	{
+		"wd": "Q1668495",
+		"name": "Battle of Kolombangara",
+		"wiki": "Battle_of_Kolombangara",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1943-07-12",
+		"to": "1943-07-13",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
 		]
 	},
 	{
@@ -8025,6 +8545,21 @@
 		]
 	},
 	{
+		"wd": "Q515168",
+		"name": "Battle off Horaniu",
+		"wiki": "Battle_off_Horaniu",
+		"importance": 16,
+		"kind": "battle",
+		"from": "1943-08-17",
+		"to": "1943-08-18",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
 		"wd": "Q714777",
 		"name": "Allied invasion of Italy",
 		"wiki": "Allied_invasion_of_Italy",
@@ -8109,6 +8644,36 @@
 		]
 	},
 	{
+		"wd": "Q701908",
+		"name": "Naval Battle of Vella Lavella",
+		"wiki": "Battle_of_Vella_Lavella_(naval)",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1943-10-06",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q4871917",
+		"name": "Battle of Northern Burma and Western Yunnan",
+		"wiki": "Battle_of_Northern_Burma_and_Western_Yunnan",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1943-10",
+		"to": "1945-03",
+		"parts": [
+			"empire-of-japan",
+			"republic-of-china-1912-1949"
+		],
+		"partOf": [
+			"Q170314"
+		]
+	},
+	{
 		"wd": "Q698269",
 		"name": "Moscow Declaration",
 		"wiki": "Moscow_Declarations",
@@ -8116,6 +8681,7 @@
 		"kind": "treaty",
 		"from": "1943-10-30",
 		"parts": [
+			"republic-of-china-1912-1949",
 			"soviet-union",
 			"united-kingdom"
 		]
@@ -8230,6 +8796,21 @@
 		]
 	},
 	{
+		"wd": "Q1935947",
+		"name": "Battle of Eniwetok",
+		"wiki": "Battle_of_Eniwetok",
+		"importance": 21,
+		"kind": "battle",
+		"from": "1944-02-17",
+		"to": "1944-02-23",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q362"
+		]
+	},
+	{
 		"wd": "Q707238",
 		"name": "Battle of Imphal",
 		"wiki": "Battle_of_Imphal",
@@ -8250,6 +8831,7 @@
 		"from": "1944-04-04",
 		"to": "1944-06-22",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -8292,6 +8874,22 @@
 		],
 		"partOf": [
 			"Q335288",
+			"Q362"
+		]
+	},
+	{
+		"wd": "Q712181",
+		"name": "Battle of Biak",
+		"wiki": "Battle_of_Biak",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1944-05-27",
+		"to": "1944-08-17",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425",
 			"Q362"
 		]
 	},
@@ -8449,6 +9047,32 @@
 		],
 		"partOf": [
 			"Q362"
+		]
+	},
+	{
+		"wd": "Q504347",
+		"name": "Battle of the Philippine Sea",
+		"wiki": "Battle_of_the_Philippine_Sea",
+		"importance": 41,
+		"kind": "battle",
+		"from": "1944-06-19",
+		"to": "1944-06-20",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
+		"wd": "Q188532",
+		"name": "Bretton Woods system",
+		"wiki": "Bretton_Woods_system",
+		"importance": 60,
+		"kind": "treaty",
+		"from": "1944-07-22",
+		"parts": [
+			"japan"
 		]
 	},
 	{
@@ -8641,6 +9265,21 @@
 		]
 	},
 	{
+		"wd": "Q609030",
+		"name": "Battle of Peleliu",
+		"wiki": "Battle_of_Peleliu",
+		"importance": 36,
+		"kind": "battle",
+		"from": "1944-09-15",
+		"to": "1944-11-25",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
+		]
+	},
+	{
 		"wd": "Q30120149",
 		"name": "Battle of Nijmegen",
 		"wiki": "Battle_of_Nijmegen",
@@ -8773,6 +9412,22 @@
 		]
 	},
 	{
+		"wd": "Q308999",
+		"name": "Battle of Leyte Gulf",
+		"wiki": "Battle_of_Leyte_Gulf",
+		"importance": 46,
+		"kind": "battle",
+		"from": "1944-10-23",
+		"to": "1944-10-26",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425",
+			"Q362"
+		]
+	},
+	{
 		"wd": "Q2890604",
 		"name": "Battle of Walcheren Causeway",
 		"wiki": "Battle_of_Walcheren_Causeway",
@@ -8785,6 +9440,21 @@
 		],
 		"partOf": [
 			"Q697022"
+		]
+	},
+	{
+		"wd": "Q718805",
+		"name": "Battle of Ormoc Bay",
+		"wiki": "Battle_of_Ormoc_Bay",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1944-11-11",
+		"to": "1944-12-21",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
 		]
 	},
 	{
@@ -8801,6 +9471,18 @@
 		],
 		"partOf": [
 			"Q362"
+		]
+	},
+	{
+		"wd": "Q711223",
+		"name": "Battle of Mindoro",
+		"wiki": "Battle_of_Mindoro",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1944-12-13",
+		"to": "1944-12-16",
+		"parts": [
+			"empire-of-japan"
 		]
 	},
 	{
@@ -8874,6 +9556,18 @@
 		]
 	},
 	{
+		"wd": "Q180182",
+		"name": "Battle of Iwo Jima",
+		"wiki": "Battle_of_Iwo_Jima",
+		"importance": 65,
+		"kind": "battle",
+		"from": "1945-02-08",
+		"to": "1945-03-26",
+		"parts": [
+			"empire-of-japan"
+		]
+	},
+	{
 		"wd": "Q2748375",
 		"name": "Black Friday",
 		"wiki": "Black_Friday_(1945)",
@@ -8932,6 +9626,7 @@
 		"from": "1945-04-01",
 		"to": "1945-06-23",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -8948,6 +9643,20 @@
 		"to": "1945-05-02",
 		"parts": [
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q379433",
+		"name": "Operation Ten-Go",
+		"wiki": "Operation_Kikusui_I",
+		"importance": 39,
+		"kind": "battle",
+		"from": "1945-04-07",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425"
 		]
 	},
 	{
@@ -9073,6 +9782,7 @@
 		"from": "1945-05-01",
 		"to": "1945-08-15",
 		"parts": [
+			"empire-of-japan",
 			"netherlands",
 			"united-kingdom"
 		]
@@ -9113,10 +9823,42 @@
 		"from": "1945-05-15",
 		"to": "1945-05-16",
 		"parts": [
+			"empire-of-japan",
 			"united-kingdom"
 		],
 		"partOf": [
 			"Q184425"
+		]
+	},
+	{
+		"wd": "Q18920234",
+		"name": "Battle of Labuan",
+		"wiki": "Battle_of_Labuan",
+		"importance": 12,
+		"kind": "battle",
+		"from": "1945-06-10",
+		"to": "1945-06-21",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q1934591"
+		]
+	},
+	{
+		"wd": "Q1934591",
+		"name": "Battle of North Borneo",
+		"wiki": "Battle_of_North_Borneo",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1945-06-10",
+		"to": "1945-08-15",
+		"parts": [
+			"empire-of-japan"
+		],
+		"partOf": [
+			"Q184425",
+			"Q2156895"
 		]
 	},
 	{
@@ -9145,6 +9887,17 @@
 		]
 	},
 	{
+		"wd": "Q488",
+		"name": "atomic bombings of Hiroshima and Nagasaki",
+		"wiki": "Atomic_bombings_of_Hiroshima_and_Nagasaki",
+		"importance": 102,
+		"kind": "war",
+		"from": "1945-08-06",
+		"parts": [
+			"empire-of-japan"
+		]
+	},
+	{
 		"wd": "Q820183",
 		"name": "Nuremberg Charter",
 		"wiki": "Nuremberg_Charter",
@@ -9165,6 +9918,7 @@
 		"from": "1945-08-09",
 		"to": "1945-08-20",
 		"parts": [
+			"manchukuo",
 			"soviet-union"
 		]
 	},
@@ -9176,6 +9930,7 @@
 		"kind": "treaty",
 		"from": "1945-08-14",
 		"parts": [
+			"republic-of-china-1912-1949",
 			"soviet-union"
 		]
 	},
@@ -9201,8 +9956,10 @@
 		"kind": "treaty",
 		"from": "1945-09-02",
 		"parts": [
+			"empire-of-japan",
 			"netherlands",
 			"soviet-union",
+			"taiwan",
 			"united-kingdom"
 		]
 	},
@@ -9296,7 +10053,10 @@
 		"from": "1946",
 		"to": "1954",
 		"parts": [
-			"french-fourth-republic"
+			"china",
+			"french-fourth-republic",
+			"north-korea",
+			"south-korea"
 		]
 	},
 	{
@@ -9313,6 +10073,17 @@
 			"norway",
 			"soviet-union",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q19840944",
+		"name": "Treaty of Friendship, Commerce and Navigation between the United States of America and the Republic of China",
+		"wiki": "Treaty_of_Friendship,_Commerce_and_Navigation_between_the_United_States_of_America_and_the_Republic_of_China",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1946-11-04",
+		"parts": [
+			"taiwan"
 		]
 	},
 	{
@@ -9479,6 +10250,7 @@
 		"kind": "treaty",
 		"from": "1950-02-14",
 		"parts": [
+			"china",
 			"soviet-union"
 		]
 	},
@@ -9492,16 +10264,34 @@
 		"to": "1953-07-27",
 		"parts": [
 			"belgium",
+			"china",
 			"france",
 			"greece",
 			"luxembourg",
 			"netherlands",
+			"north-korea",
+			"south-korea",
 			"soviet-union",
 			"turkey",
 			"united-kingdom"
 		],
 		"partOf": [
 			"Q8683"
+		]
+	},
+	{
+		"wd": "Q289102",
+		"name": "Battle of Korea Strait",
+		"wiki": "Battle_of_Korea_Strait",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1950-06-26",
+		"parts": [
+			"north-korea",
+			"south-korea"
+		],
+		"partOf": [
+			"Q8663"
 		]
 	},
 	{
@@ -9513,6 +10303,21 @@
 		"from": "1950-07-02",
 		"parts": [
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q8663"
+		]
+	},
+	{
+		"wd": "Q484494",
+		"name": "Battle of Osan",
+		"wiki": "Battle_of_Osan",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1950-07-04",
+		"parts": [
+			"north-korea",
+			"south-korea"
 		],
 		"partOf": [
 			"Q8663"
@@ -9539,10 +10344,26 @@
 		"from": "1950-08-04",
 		"to": "1950-09-18",
 		"parts": [
+			"north-korea",
 			"united-kingdom"
 		],
 		"partOf": [
 			"Q8663"
+		]
+	},
+	{
+		"wd": "Q7737862",
+		"name": "Great Naktong Offensive",
+		"wiki": "Great_Naktong_Offensive",
+		"importance": 5,
+		"kind": "war",
+		"from": "1950-09-01",
+		"to": "1950-09-15",
+		"parts": [
+			"north-korea"
+		],
+		"partOf": [
+			"Q482979"
 		]
 	},
 	{
@@ -9677,6 +10498,34 @@
 		]
 	},
 	{
+		"wd": "Q7445004",
+		"name": "Security Treaty Between the United States and Japan",
+		"wiki": "Security_Treaty_between_the_United_States_and_Japan",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1952-04-28",
+		"to": "1960-06-23",
+		"parts": [
+			"japan"
+		]
+	},
+	{
+		"wd": "Q4871937",
+		"name": "Battle of Old Baldy",
+		"wiki": "Battle_of_Old_Baldy",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1952-06-26",
+		"to": "1953-03-26",
+		"parts": [
+			"china",
+			"south-korea"
+		],
+		"partOf": [
+			"Q8663"
+		]
+	},
+	{
 		"wd": "Q476855",
 		"name": "Mau Mau rebellion",
 		"wiki": "Mau_Mau_rebellion",
@@ -9701,6 +10550,7 @@
 			"belgium",
 			"bosnia-and-herzegovina",
 			"bulgaria",
+			"china",
 			"croatia",
 			"czech-republic",
 			"danish-realm",
@@ -9708,9 +10558,11 @@
 			"france",
 			"germany",
 			"greece",
+			"hong-kong",
 			"hungary",
 			"israel",
 			"italy",
+			"japan",
 			"kazakhstan",
 			"kuwait",
 			"lebanon",
@@ -9731,11 +10583,28 @@
 			"serbia",
 			"slovakia",
 			"slovenia",
+			"south-korea",
 			"spain",
 			"sweden",
 			"switzerland",
 			"ukraine",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q626542",
+		"name": "Battle of White Horse",
+		"wiki": "Battle_of_White_Horse_Hill",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1952-10-06",
+		"to": "1952-10-15",
+		"parts": [
+			"china",
+			"south-korea"
+		],
+		"partOf": [
+			"Q8663"
 		]
 	},
 	{
@@ -9747,7 +10616,8 @@
 		"from": "1952-10-14",
 		"to": "1952-11-25",
 		"parts": [
-			"ethiopian-empire"
+			"ethiopian-empire",
+			"south-korea"
 		],
 		"partOf": [
 			"Q8663"
@@ -9883,6 +10753,24 @@
 		]
 	},
 	{
+		"wd": "Q8740",
+		"name": "Vietnam War",
+		"wiki": "Vietnam_War",
+		"importance": 168,
+		"kind": "war",
+		"from": "1955-11-01",
+		"to": "1975-04-30",
+		"parts": [
+			"china",
+			"north-korea",
+			"south-korea"
+		],
+		"partOf": [
+			"Q2342102",
+			"Q8683"
+		]
+	},
+	{
 		"wd": "Q1667500",
 		"name": "CMR Convention",
 		"wiki": "CMR_Convention",
@@ -9909,6 +10797,7 @@
 		"kind": "treaty",
 		"from": "1956-10-19",
 		"parts": [
+			"japan",
 			"soviet-union"
 		]
 	},
@@ -10017,6 +10906,17 @@
 		]
 	},
 	{
+		"wd": "Q694604",
+		"name": "Treaty of Mutual Cooperation and Security Between the United States and Japan",
+		"wiki": "Treaty_of_Mutual_Cooperation_and_Security_between_the_United_States_and_Japan",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "1960-01-19",
+		"parts": [
+			"japan"
+		]
+	},
+	{
 		"wd": "Q1661917",
 		"name": "Indus Waters Treaty",
 		"wiki": "Indus_Waters_Treaty",
@@ -10055,6 +10955,7 @@
 			"germany",
 			"greece",
 			"italy",
+			"japan",
 			"liechtenstein",
 			"luxembourg",
 			"netherlands",
@@ -10114,6 +11015,21 @@
 			"saudi-arabia",
 			"united-arab-republic",
 			"yemen-arab-republic"
+		]
+	},
+	{
+		"wd": "Q208694",
+		"name": "Sino-Indian War",
+		"wiki": "Sino-Indian_War",
+		"importance": 56,
+		"kind": "war",
+		"from": "1962-10-20",
+		"to": "1962-11-21",
+		"parts": [
+			"china"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -10214,6 +11130,18 @@
 		]
 	},
 	{
+		"wd": "Q682195",
+		"name": "Operation Masher",
+		"wiki": "Operation_Masher",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1966-01-24",
+		"to": "1966-03-06",
+		"parts": [
+			"south-korea"
+		]
+	},
+	{
 		"wd": "Q4438375",
 		"name": "Battle of Mount Handrin",
 		"wiki": "Battle_of_Mount_Handrin",
@@ -10223,6 +11151,21 @@
 		"to": "1966-05-12",
 		"parts": [
 			"first-republic-of-iraq"
+		]
+	},
+	{
+		"wd": "Q487431",
+		"name": "Battle of Tra Binh Dong",
+		"wiki": "Battle_of_Trà_Bình",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1967-02-14",
+		"to": "1967-02-15",
+		"parts": [
+			"south-korea"
+		],
+		"partOf": [
+			"Q8740"
 		]
 	},
 	{
@@ -10294,6 +11237,7 @@
 			"iran",
 			"israel",
 			"italy",
+			"japan",
 			"liechtenstein",
 			"luxembourg",
 			"monaco",
@@ -10309,6 +11253,33 @@
 			"switzerland",
 			"ukraine",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q4222426",
+		"name": "Nathu La and Cho La clashes",
+		"wiki": "Nathu_La_and_Cho_La_clashes",
+		"importance": 17,
+		"kind": "war",
+		"from": "1967-09-11",
+		"to": "1967-10-01",
+		"parts": [
+			"china"
+		]
+	},
+	{
+		"wd": "Q82542",
+		"name": "Tet Offensive",
+		"wiki": "Tet_Offensive",
+		"importance": 45,
+		"kind": "war",
+		"from": "1968-01-30",
+		"to": "1968-09-23",
+		"parts": [
+			"south-korea"
+		],
+		"partOf": [
+			"Q8740"
 		]
 	},
 	{
@@ -10340,6 +11311,7 @@
 			"poland",
 			"republic-of-ireland",
 			"socialist-federal-republic-of-yugoslavia",
+			"south-korea",
 			"soviet-union",
 			"west-germany"
 		]
@@ -10399,6 +11371,7 @@
 			"romania",
 			"russia",
 			"san-marino",
+			"south-korea",
 			"spain",
 			"sweden",
 			"switzerland",
@@ -10415,6 +11388,7 @@
 		"from": "1969-03-02",
 		"to": "1969-09-11",
 		"parts": [
+			"china",
 			"soviet-union"
 		],
 		"partOf": [
@@ -10440,6 +11414,7 @@
 		"kind": "war",
 		"from": "1969-08-13",
 		"parts": [
+			"china",
 			"soviet-union"
 		],
 		"partOf": [
@@ -10465,6 +11440,7 @@
 			"iran",
 			"israel",
 			"italy",
+			"japan",
 			"luxembourg",
 			"monaco",
 			"netherlands",
@@ -10554,6 +11530,7 @@
 			"iran",
 			"israel",
 			"italy",
+			"japan",
 			"liechtenstein",
 			"luxembourg",
 			"monaco",
@@ -10649,6 +11626,20 @@
 		]
 	},
 	{
+		"wd": "Q784397",
+		"name": "Battle of the Paracel Islands",
+		"wiki": "Battle_of_the_Paracel_Islands",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1974-01-19",
+		"parts": [
+			"china"
+		],
+		"partOf": [
+			"Q8740"
+		]
+	},
+	{
 		"wd": "Q4116897",
 		"name": "Second Kurdish–Iraqi War",
 		"wiki": "Second_Iraqi–Kurdish_War",
@@ -10686,7 +11677,8 @@
 			"bahrain",
 			"belarus",
 			"belgium",
-			"bulgaria"
+			"bulgaria",
+			"china"
 		]
 	},
 	{
@@ -10698,9 +11690,11 @@
 		"from": "1975-05-01",
 		"to": "1991-10-23",
 		"parts": [
+			"china",
 			"czechoslovak-socialist-republic",
 			"east-germany",
 			"hungarian-people-s-republic",
+			"north-korea",
 			"people-s-republic-of-bulgaria",
 			"people-s-socialist-republic-of-albania",
 			"polish-people-s-republic",
@@ -10721,7 +11715,9 @@
 		"kind": "treaty",
 		"from": "1975-07-31",
 		"parts": [
-			"mongolia"
+			"china",
+			"mongolia",
+			"south-korea"
 		]
 	},
 	{
@@ -10871,6 +11867,21 @@
 		"parts": [
 			"iran",
 			"saudi-arabia"
+		]
+	},
+	{
+		"wd": "Q623171",
+		"name": "Sino-Vietnamese War",
+		"wiki": "Sino-Vietnamese_War",
+		"importance": 51,
+		"kind": "war",
+		"from": "1979-02-17",
+		"to": "1979-03-16",
+		"parts": [
+			"china"
+		],
+		"partOf": [
+			"Q796498"
 		]
 	},
 	{
@@ -11186,6 +12197,7 @@
 			"hungary",
 			"israel",
 			"italy",
+			"north-korea",
 			"poland",
 			"portugal",
 			"qatar",
@@ -11314,6 +12326,7 @@
 		"from": "1985-09-22",
 		"parts": [
 			"france",
+			"japan",
 			"united-kingdom",
 			"west-germany"
 		]
@@ -11376,6 +12389,7 @@
 		"from": "1987-02-22",
 		"parts": [
 			"france",
+			"japan",
 			"united-kingdom",
 			"west-germany"
 		]
@@ -11434,6 +12448,17 @@
 		]
 	},
 	{
+		"wd": "Q175767",
+		"name": "Johnson South Reef skirmish",
+		"wiki": "Johnson_South_Reef_skirmish",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1988-03-14",
+		"parts": [
+			"china"
+		]
+	},
+	{
 		"wd": "Q957806",
 		"name": "Genuuva Accords",
 		"wiki": "Geneva_Accords_(1988)",
@@ -11469,6 +12494,7 @@
 		"kind": "treaty",
 		"from": "1989-05-26",
 		"parts": [
+			"china",
 			"egypt",
 			"serbia"
 		]
@@ -11717,6 +12743,7 @@
 		"kind": "treaty",
 		"from": "1991-05-16",
 		"parts": [
+			"china",
 			"soviet-union"
 		]
 	},
@@ -11739,7 +12766,9 @@
 		"kind": "treaty",
 		"from": "1991-10-23",
 		"parts": [
+			"china",
 			"france",
+			"japan",
 			"soviet-union",
 			"united-kingdom"
 		]
@@ -11955,6 +12984,7 @@
 			"belarus",
 			"belgium",
 			"bosnia-and-herzegovina",
+			"china",
 			"czech-republic",
 			"danish-realm",
 			"finland",
@@ -12085,6 +13115,7 @@
 			"germany",
 			"greece",
 			"hungary",
+			"japan",
 			"kazakhstan",
 			"kyrgyzstan",
 			"latvia",
@@ -12405,6 +13436,17 @@
 		"partOf": [
 			"Q1413732",
 			"Q3119132"
+		]
+	},
+	{
+		"wd": "Q2418042",
+		"name": "United States bombing of the Chinese embassy in Belgrade",
+		"wiki": "United_States_bombing_of_the_Chinese_embassy_in_Belgrade",
+		"importance": 25,
+		"kind": "war",
+		"from": "1999-05-07",
+		"parts": [
+			"china"
 		]
 	},
 	{

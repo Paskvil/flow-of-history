@@ -212,7 +212,10 @@
 		"from": "1211",
 		"to": "1234",
 		"parts": [
-			"mongol-empire"
+			"jin-dynasty-1115-1234",
+			"mongol-empire",
+			"song-dynasty",
+			"western-xia"
 		]
 	},
 	{
@@ -240,6 +243,7 @@
 		"from": "1213",
 		"to": "1243",
 		"parts": [
+			"eastern-xia",
 			"mongol-empire"
 		]
 	},
@@ -492,6 +496,17 @@
 		],
 		"partOf": [
 			"Q431177"
+		]
+	},
+	{
+		"wd": "Q2888043",
+		"name": "Battle of Uji",
+		"wiki": "Battle_of_Uji_(1221)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1221-05",
+		"parts": [
+			"kamakura-shogunate"
 		]
 	},
 	{
@@ -1256,6 +1271,7 @@
 		"from": "1259-02",
 		"to": "1259-08",
 		"parts": [
+			"",
 			"mongol-empire"
 		]
 	},
@@ -1540,7 +1556,8 @@
 		"parts": [
 			"chagatai-khanate",
 			"golden-horde",
-			"ilkhanate"
+			"ilkhanate",
+			"yuan-dynasty"
 		]
 	},
 	{
@@ -1581,6 +1598,19 @@
 		]
 	},
 	{
+		"wd": "Q208156",
+		"name": "Mongol invasions of Japan",
+		"wiki": "Mongol_invasions_of_Japan",
+		"importance": 50,
+		"kind": "war",
+		"from": "1274",
+		"parts": [
+			"goryeo",
+			"kamakura-shogunate",
+			"yuan-dynasty"
+		]
+	},
+	{
 		"wd": "Q2237386",
 		"name": "Battle of Bun'ei",
 		"wiki": "Battle_of_Bun'ei",
@@ -1588,7 +1618,12 @@
 		"kind": "battle",
 		"from": "1274-11",
 		"parts": [
+			"goryeo",
+			"kamakura-shogunate",
 			"mongol-empire"
+		],
+		"partOf": [
+			"Q208156"
 		]
 	},
 	{
@@ -1625,6 +1660,18 @@
 		"from": "1276",
 		"parts": [
 			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q531916",
+		"name": "First Mongol invasion of Burma",
+		"wiki": "First_Mongol_invasion_of_Burma",
+		"importance": 18,
+		"kind": "war",
+		"from": "1277",
+		"to": "1287",
+		"parts": [
+			"yuan-dynasty"
 		]
 	},
 	{
@@ -1677,7 +1724,13 @@
 		"kind": "battle",
 		"from": "1281",
 		"parts": [
-			"mongol-empire"
+			"goryeo",
+			"kamakura-shogunate",
+			"mongol-empire",
+			"yuan-dynasty"
+		],
+		"partOf": [
+			"Q208156"
 		]
 	},
 	{
@@ -1886,6 +1939,17 @@
 		]
 	},
 	{
+		"wd": "Q1369379",
+		"name": "Battle of Bạch Đằng",
+		"wiki": "Battle_of_Bạch_Đằng_(1288)",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1288",
+		"parts": [
+			"yuan-dynasty"
+		]
+	},
+	{
 		"wd": "Q5432166",
 		"name": "Fall of Tripoli",
 		"wiki": "Fall_of_Tripoli_(1289)",
@@ -1910,6 +1974,18 @@
 			"ayyubid-dynasty",
 			"kingdom-of-jerusalem",
 			"mamluk-sultanate"
+		]
+	},
+	{
+		"wd": "Q2672432",
+		"name": "Mongol invasion of Java",
+		"wiki": "Mongol_invasion_of_Java",
+		"importance": 22,
+		"kind": "war",
+		"from": "1293-01-29",
+		"to": "1293-08",
+		"parts": [
+			"yuan-dynasty"
 		]
 	},
 	{
@@ -2060,7 +2136,7 @@
 		"wd": "Q2290814",
 		"name": "Battle of Wadi al-Khaznadar",
 		"wiki": "Battle_of_Wadi_al-Khaznadar",
-		"importance": 21,
+		"importance": 22,
 		"kind": "battle",
 		"from": "1299-12-29",
 		"to": "1299-12-30",

@@ -1,0 +1,22 @@
+{
+	"wd": "Q729540",
+	"name": "Tsangpa",
+	"wiki": "Tsangpa",
+	"importance": 13,
+	"from": "1565",
+	"to": "1642",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.tibet"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q17500081"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1638408"
+		}
+	]
+}

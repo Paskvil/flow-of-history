@@ -1,0 +1,27 @@
+{
+	"wd": "Q912052",
+	"name": "Wei",
+	"wiki": "Wei_(state)",
+	"importance": 31,
+	"from": "-402",
+	"to": "-224",
+	"point": [
+		114.308,
+		34.798
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q197913"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q912043"
+		}
+	]
+}

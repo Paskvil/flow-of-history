@@ -1,0 +1,18 @@
+{
+	"wd": "Q14773",
+	"name": "Macau",
+	"wiki": "Macau",
+	"importance": 226,
+	"from": "1557",
+	"point": [
+		113.538055555,
+		22.19
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q3916279"
+		}
+	]
+}

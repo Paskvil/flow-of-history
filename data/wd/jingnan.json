@@ -1,0 +1,19 @@
+{
+	"wd": "Q1325075",
+	"name": "Jingnan",
+	"wiki": "Jingnan",
+	"importance": 16,
+	"from": "924",
+	"to": "963",
+	"point": [
+		112.41094,
+		30.03414
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q319460"
+		}
+	]
+}

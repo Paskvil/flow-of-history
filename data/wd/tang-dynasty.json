@@ -1,0 +1,66 @@
+{
+	"wd": "Q9683",
+	"name": "Tang dynasty",
+	"wiki": "Tang_dynasty",
+	"importance": 128,
+	"from": "618",
+	"to": "907",
+	"point": [
+		108.9,
+		34.266666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q4833446"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1323195"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q4212235"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q783489"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q835435"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11175560"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11180184"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28370"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7405"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q835435"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q874357"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q12060881",
+			"name": "Chinese Empire",
+			"wiki": "Chinese_Empire"
+		}
+	]
+}

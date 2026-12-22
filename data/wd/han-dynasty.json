@@ -1,0 +1,31 @@
+{
+	"wd": "Q7209",
+	"name": "Han dynasty",
+	"wiki": "Han_dynasty",
+	"importance": 133,
+	"from": "-205",
+	"to": "220",
+	"point": [
+		108.857222222,
+		34.304444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q274488"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q320925"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q320930"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7183"
+		}
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"wd": "Q1155101",
+	"name": "Jin",
+	"wiki": "Jin_(Korean_state)",
+	"importance": 26,
+	"from": "-300~c",
+	"to": "-107",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.korea"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1378584"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q701273"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q704278"
+		}
+	]
+}

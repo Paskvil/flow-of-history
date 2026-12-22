@@ -1,0 +1,18 @@
+{
+	"wd": "Q8646",
+	"name": "Hong Kong",
+	"wiki": "Hong_Kong",
+	"importance": 304,
+	"from": "1997-07-01",
+	"point": [
+		114.158611111,
+		22.278333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q1054923"
+		}
+	]
+}

@@ -206,6 +206,18 @@
 		]
 	},
 	{
+		"wd": "Q1112854",
+		"name": "Ming–Hồ War",
+		"wiki": "Ming_conquest_of_Đại_Ngu",
+		"importance": 8,
+		"kind": "war",
+		"from": "1406",
+		"to": "1407",
+		"parts": [
+			"ming-dynasty"
+		]
+	},
+	{
 		"wd": "Q4871847",
 		"name": "Battle of Nakhchivan",
 		"wiki": "Battle_of_Nakhchivan_(1406)",
@@ -246,6 +258,7 @@
 		"kind": "battle",
 		"from": "1409-10-02",
 		"parts": [
+			"ming-dynasty",
 			"northern-yuan"
 		]
 	},
@@ -1254,6 +1267,17 @@
 		"from": "1449-05-29",
 		"parts": [
 			"kingdom-of-portugal"
+		]
+	},
+	{
+		"wd": "Q1196236",
+		"name": "Tumu Crisis",
+		"wiki": "Tumu_Crisis",
+		"importance": 20,
+		"kind": "battle",
+		"from": "1449-09-10",
+		"parts": [
+			"ming-dynasty"
 		]
 	},
 	{

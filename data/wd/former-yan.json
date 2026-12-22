@@ -1,0 +1,23 @@
+{
+	"wd": "Q1472004",
+	"name": "Former Yan",
+	"wiki": "Former_Yan",
+	"importance": 27,
+	"from": "337",
+	"to": "370",
+	"point": [
+		116.382425,
+		39.894262
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1471995"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q845531"
+		}
+	]
+}

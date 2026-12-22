@@ -1,0 +1,157 @@
+{
+	"wd": "Q28370",
+	"name": "Goguryeo",
+	"wiki": "Goguryeo",
+	"importance": 66,
+	"from": "-36",
+	"to": "668-10-25",
+	"point": [
+		126.67,
+		41.04
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q715257"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q9683"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28511"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q141739813",
+			"name": "King of Goguryeo",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q378502",
+			"name": "King Dongmyeong of Goguryeo",
+			"wiki": "Dongmyeong_of_Goguryeo",
+			"importance": 40,
+			"born": "-57",
+			"died": "-18",
+			"office": "Q141739813",
+			"from": "-36",
+			"to": "-18"
+		},
+		{
+			"wd": "Q498412",
+			"name": "Yuri",
+			"wiki": "Yuri_of_Goguryeo",
+			"importance": 26,
+			"born": "-37",
+			"died": "18",
+			"office": "Q141739813",
+			"from": "-18",
+			"to": "18"
+		},
+		{
+			"wd": "Q498481",
+			"name": "Taejo",
+			"wiki": "Taejo_of_Goguryeo",
+			"importance": 23,
+			"born": "47",
+			"died": "165",
+			"office": "Q141739813",
+			"from": "53",
+			"to": "146"
+		},
+		{
+			"wd": "Q498549",
+			"name": "Gogukcheon",
+			"wiki": "Gogukcheon_of_Goguryeo",
+			"importance": 23,
+			"born": "200~c",
+			"died": "197",
+			"office": "Q141739813",
+			"from": "179",
+			"to": "197"
+		},
+		{
+			"wd": "Q498590",
+			"name": "Dongcheon",
+			"wiki": "Dongcheon_of_Goguryeo",
+			"importance": 19,
+			"born": "209",
+			"died": "248",
+			"office": "Q141739813",
+			"from": "227",
+			"to": "248"
+		},
+		{
+			"wd": "Q498693",
+			"name": "Micheon",
+			"wiki": "Micheon_of_Goguryeo",
+			"importance": 18,
+			"born": "250~c",
+			"died": "331",
+			"office": "Q141739813",
+			"from": "300",
+			"to": "331"
+		},
+		{
+			"wd": "Q498791",
+			"name": "Gwanggaeto the Great",
+			"wiki": "Gwanggaeto_the_Great",
+			"importance": 34,
+			"born": "374",
+			"died": "413",
+			"office": "Q141739813",
+			"from": "391",
+			"to": "413"
+		},
+		{
+			"wd": "Q498810",
+			"name": "Jangsu",
+			"wiki": "Jangsu_of_Goguryeo",
+			"importance": 28,
+			"born": "394",
+			"died": "491",
+			"office": "Q141739813",
+			"from": "413",
+			"to": "491"
+		},
+		{
+			"wd": "Q498827",
+			"name": "Munjamyeong",
+			"wiki": "Munjamyeong_of_Goguryeo",
+			"importance": 20,
+			"born": "500~c",
+			"died": "519",
+			"office": "Q141739813",
+			"from": "491",
+			"to": "519"
+		},
+		{
+			"wd": "Q498927",
+			"name": "Yeongyang of Goguryeo",
+			"wiki": "Yeongyang_of_Goguryeo",
+			"importance": 18,
+			"born": "550~c",
+			"died": "618",
+			"office": "Q141739813",
+			"from": "590",
+			"to": "618"
+		},
+		{
+			"wd": "Q498974",
+			"name": "Bojang",
+			"wiki": "Bojang_of_Goguryeo",
+			"importance": 19,
+			"born": "650~c",
+			"died": "682",
+			"office": "Q141739813",
+			"from": "642",
+			"to": "668"
+		}
+	]
+}

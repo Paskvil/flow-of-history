@@ -1,0 +1,23 @@
+{
+	"wd": "Q487687",
+	"name": "Third Republic of South Korea",
+	"wiki": "Third_Republic_of_Korea",
+	"importance": 18,
+	"from": "1963",
+	"to": "1972",
+	"point": [
+		127,
+		37.5833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q488521"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q233263"
+		}
+	]
+}

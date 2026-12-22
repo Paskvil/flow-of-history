@@ -1,0 +1,58 @@
+{
+	"wd": "Q319881",
+	"name": "Republic of Formosa",
+	"wiki": "Republic_of_Formosa",
+	"importance": 47,
+	"from": "1895-05-25",
+	"to": "1895-10-21",
+	"point": [
+		121.531944444,
+		25.047777777
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q137816"
+		},
+		{
+			"type": "follows",
+			"wd": "Q391189"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q137816"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q391189"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q15913490",
+			"name": "President of the Republic of Formosa",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q709550",
+			"name": "Liu Yongfu",
+			"wiki": "Liu_Yongfu",
+			"importance": 17,
+			"born": "1837-10-10",
+			"died": "1917-01-09",
+			"office": "Q15913490"
+		},
+		{
+			"wd": "Q701499",
+			"name": "Tang Jingsong",
+			"wiki": "Tang_Jingsong",
+			"importance": 20,
+			"born": "1841",
+			"died": "1903",
+			"office": "Q15913490"
+		}
+	]
+}

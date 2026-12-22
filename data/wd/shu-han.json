@@ -1,0 +1,23 @@
+{
+	"wd": "Q320925",
+	"name": "Shu Han",
+	"wiki": "Shu_Han",
+	"importance": 48,
+	"from": "221",
+	"to": "263",
+	"point": [
+		104.063333333,
+		30.66
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q320930"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1147037"
+		}
+	]
+}

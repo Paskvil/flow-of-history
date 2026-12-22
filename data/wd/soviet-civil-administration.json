@@ -1,0 +1,23 @@
+{
+	"wd": "Q15242873",
+	"name": "Soviet Civil Administration",
+	"wiki": "Soviet_Civil_Administration",
+	"importance": 25,
+	"from": "1945-10-03",
+	"to": "1946-02-15",
+	"point": [
+		125.7475,
+		39.016666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q705044"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q503585"
+		}
+	]
+}

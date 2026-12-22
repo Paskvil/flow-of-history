@@ -1,0 +1,31 @@
+{
+	"wd": "Q1069868",
+	"name": "Liang dynasty",
+	"wiki": "Liang_dynasty",
+	"importance": 34,
+	"from": "502",
+	"to": "587",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q62454"
+		},
+		{
+			"type": "follows",
+			"wd": "Q62456"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q62454"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62456"
+		}
+	]
+}

@@ -27,6 +27,7 @@
 		"kind": "battle",
 		"from": "-199",
 		"parts": [
+			"han-dynasty",
 			"xiongnu"
 		],
 		"partOf": [
@@ -562,6 +563,7 @@
 		"from": "-138",
 		"to": "89",
 		"parts": [
+			"han-dynasty",
 			"xiongnu"
 		]
 	},

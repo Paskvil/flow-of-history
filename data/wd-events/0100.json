@@ -138,6 +138,18 @@
 		]
 	},
 	{
+		"wd": "Q5124705",
+		"name": "Civil War of Wa",
+		"wiki": "Civil_War_of_Wa",
+		"importance": 9,
+		"kind": "war",
+		"from": "146",
+		"to": "189",
+		"parts": [
+			"yamatai"
+		]
+	},
+	{
 		"wd": "Q1790268",
 		"name": "Roman–Parthian War of 161–166",
 		"wiki": "Roman–Parthian_War_of_161–166",
@@ -192,6 +204,18 @@
 		],
 		"partOf": [
 			"Q933963"
+		]
+	},
+	{
+		"wd": "Q751743",
+		"name": "Yellow Turban Rebellion",
+		"wiki": "Yellow_Turban_Rebellion",
+		"importance": 41,
+		"kind": "war",
+		"from": "184",
+		"to": "205",
+		"parts": [
+			"eastern-han"
 		]
 	},
 	{

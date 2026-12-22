@@ -1,0 +1,55 @@
+{
+	"wd": "Q504759",
+	"name": "Chu",
+	"wiki": "Chu_(state)",
+	"importance": 47,
+	"from": "-721?",
+	"to": "-222",
+	"point": [
+		112.173333333,
+		30.422777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q34756"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7183"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1025803"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1056772"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1069690"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1207032"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2208130"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5364563"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q736936"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q8003894"
+		}
+	]
+}

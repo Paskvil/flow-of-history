@@ -1,0 +1,31 @@
+{
+	"wd": "Q1326742",
+	"name": "Southern Tang",
+	"wiki": "Southern_Tang",
+	"importance": 23,
+	"from": "937",
+	"to": "976",
+	"point": [
+		118.778888888,
+		32.060833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q319460"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1192067"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1192347"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1323195"
+		}
+	]
+}

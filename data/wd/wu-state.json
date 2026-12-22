@@ -1,0 +1,19 @@
+{
+	"wd": "Q912068",
+	"name": "Wu",
+	"wiki": "Wu_(state)",
+	"importance": 30,
+	"from": "-900~c",
+	"to": "-472",
+	"point": [
+		120.6,
+		31.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1137403"
+		}
+	]
+}

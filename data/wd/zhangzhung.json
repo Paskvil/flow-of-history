@@ -1,0 +1,19 @@
+{
+	"wd": "Q1358851",
+	"name": "Zhangzhung",
+	"wiki": "Zhangzhung",
+	"importance": 25,
+	"from": "-500~d",
+	"to": "625",
+	"point": [
+		80.58333333,
+		31.03333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2431480"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q699871",
+	"name": "Taebong",
+	"wiki": "T'aebong",
+	"importance": 24,
+	"from": "901",
+	"to": "918",
+	"point": [
+		126.552777777,
+		37.971666666
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q28208"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q715257"
+		}
+	]
+}

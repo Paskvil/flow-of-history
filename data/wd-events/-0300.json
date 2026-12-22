@@ -341,6 +341,19 @@
 		]
 	},
 	{
+		"wd": "Q1195760",
+		"name": "Battle of Changping",
+		"wiki": "Battle_of_Changping",
+		"importance": 21,
+		"kind": "battle",
+		"from": "-261-04",
+		"to": "-259-07",
+		"parts": [
+			"qin-state",
+			"zhao-state"
+		]
+	},
+	{
 		"wd": "Q917376",
 		"name": "Battle of Agrigentum",
 		"wiki": "Battle_of_Agrigentum",
@@ -525,6 +538,24 @@
 		],
 		"partOf": [
 			"Q1132393"
+		]
+	},
+	{
+		"wd": "Q2986801",
+		"name": "Qin's Wars of Unification",
+		"wiki": "Qin's_wars_of_unification",
+		"importance": 20,
+		"kind": "war",
+		"from": "-229",
+		"to": "-220",
+		"parts": [
+			"chu-state",
+			"han-warring-states",
+			"qi-state",
+			"qin-state",
+			"wei-state",
+			"yan-state",
+			"zhao-state"
 		]
 	},
 	{
@@ -796,6 +827,7 @@
 		"kind": "war",
 		"from": "-214",
 		"parts": [
+			"qin-dynasty",
 			"xiongnu"
 		]
 	},

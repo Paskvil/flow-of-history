@@ -1,0 +1,23 @@
+{
+	"wd": "Q1143164",
+	"name": "Western Wei",
+	"wiki": "Western_Wei",
+	"importance": 33,
+	"from": "535",
+	"to": "557",
+	"point": [
+		108.858333333,
+		34.308333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q551067"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q875305"
+		}
+	]
+}

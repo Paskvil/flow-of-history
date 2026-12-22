@@ -1,0 +1,23 @@
+{
+	"wd": "Q484104",
+	"name": "United States Army Military Government in Korea",
+	"wiki": "United_States_Army_Military_Government_in_Korea",
+	"importance": 25,
+	"from": "1945-09-12",
+	"to": "1948-08-15",
+	"point": [
+		126.99,
+		37.56
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q491559"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q503585"
+		}
+	]
+}

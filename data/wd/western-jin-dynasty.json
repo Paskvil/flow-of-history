@@ -1,0 +1,46 @@
+{
+	"wd": "Q1145470",
+	"name": "Western Jin dynasty",
+	"wiki": "Western_Jin_Dynasty",
+	"importance": 18,
+	"from": "265",
+	"to": "316",
+	"point": [
+		112.42447,
+		34.65867
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1069905"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1574107"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q306928"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q943392"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q274488"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q320930"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7352",
+			"name": "Jin dynasty",
+			"wiki": "Jin_dynasty_(266–420)"
+		}
+	]
+}
