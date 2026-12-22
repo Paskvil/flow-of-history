@@ -1,0 +1,10 @@
+{
+	"from": "-847",
+	"rel": [
+		{"type":"replaces","wd":"Q1056772"},
+		{"type":"replaces","wd":"Q2208130"},
+		{"type":"replaces","wd":"Q5364563"},
+		{"type":"replaces","wd":"Q8003894"}
+	],
+	"why": "Wikidata's links without conquests (Jo): conquered by Qin; starts with the first ruler with continuous dates, Wikidata has 722 BC"
+}

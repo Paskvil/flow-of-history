@@ -1,0 +1,8 @@
+{ "rulerFixes": {
+	"drop": ["Q313327"],
+	"add": [
+		{ "name": "Sun Ce", "wd": "Q380598", "wiki": "Sun_Ce", "from": "198", "to": "200-05-05" },
+		{ "name": "Sun Quan", "wd": "Q313327", "wiki": "Sun_Quan", "from": "200-05-05", "to": "252-05-21", "why": "emperor from 229" }
+	],
+	"why": "the page lists only emperors, Sun Ce and Sun Quan ruled Wu before (Jo)"
+} }

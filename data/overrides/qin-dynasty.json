@@ -1,0 +1,28 @@
+{
+	"rel": [
+		{"type":"followedBy","wd":"Q7209"},
+		{"type":"follows","wd":"Q185063"},
+		{"type":"replacedBy","wd":"Q10878917"},
+		{"type":"replacedBy","wd":"Q10884385"},
+		{"type":"replacedBy","wd":"Q10931099"},
+		{"type":"replacedBy","wd":"Q11060334"},
+		{"type":"replacedBy","wd":"Q11125624"},
+		{"type":"replacedBy","wd":"Q11141501"},
+		{"type":"replacedBy","wd":"Q11180205"},
+		{"type":"replacedBy","wd":"Q13414776"},
+		{"type":"replacedBy","wd":"Q15895314"},
+		{"type":"replacedBy","wd":"Q15898486"},
+		{"type":"replacedBy","wd":"Q15902270"},
+		{"type":"replacedBy","wd":"Q17030053"},
+		{"type":"replacedBy","wd":"Q17034723"},
+		{"type":"replacedBy","wd":"Q17034965"},
+		{"type":"replacedBy","wd":"Q17036011"},
+		{"type":"replacedBy","wd":"Q17059107"},
+		{"type":"replacedBy","wd":"Q17061544"},
+		{"type":"replacedBy","wd":"Q7209"},
+		{"type":"replacedBy","wd":"Q827040"},
+		{"type":"replaces","wd":"Q34756"},
+		{"type":"replaces","wd":"Q35216"}
+	],
+	"why": "Wikidata's links without conquests (Jo): Chu and Wey"
+}
