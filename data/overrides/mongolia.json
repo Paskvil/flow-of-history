@@ -1,1 +1,9 @@
-{ "rel": [{ "type": "follows", "wd": "Q212056" }], "why": "the Mongolian People's Republic until the constitution of 1992; Wikidata has only the Chinese Empire as its predecessor" }
+{
+	"rel": [{ "type": "follows", "wd": "Q212056" }],
+	"rulerFixes": {
+		"drop": ["Q4267170", "Q7070859"],
+		"add": [{ "name": "Sandagiin Byambatsogt", "wd": "Q30951236", "wiki": "Sandagiin_Byambatsogt", "from": "2026-11-19", "why": "acting president since Khürelsükh resigned" }],
+		"why": "Dügersüren (1972) and Jagvaral (1984) were acting heads of state of the People's Republic (Jo)"
+	},
+	"why": "the Mongolian People's Republic until the constitution of 1992; Wikidata has only the Chinese Empire as its predecessor"
+}
