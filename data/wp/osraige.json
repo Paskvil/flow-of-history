@@ -1,14 +1,11 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"name": "Colmán Mór",
 			"from": "574?",
 			"to": "574?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -16,9 +13,7 @@
 			"from": "574",
 			"to": "583",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -26,9 +21,7 @@
 			"from": "583",
 			"to": "603",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -36,9 +29,7 @@
 			"from": "603",
 			"to": "624",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -46,9 +37,7 @@
 			"from": "624",
 			"to": "644",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -56,9 +45,7 @@
 			"from": "644",
 			"to": "656",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -66,9 +53,7 @@
 			"from": "656",
 			"to": "660",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -76,9 +61,7 @@
 			"from": "660",
 			"to": "678",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -87,9 +70,7 @@
 			"from": "678",
 			"to": "693",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Fáelchar_ua_Máele_Ódrain"
 		},
@@ -99,9 +80,7 @@
 			"from": "693",
 			"to": "712",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cú_Cherca_mac_Fáeláin"
 		},
@@ -110,9 +89,7 @@
 			"from": "712",
 			"to": "715",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -121,9 +98,7 @@
 			"from": "715",
 			"to": "728",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ailill_mac_Fáeláin"
 		},
@@ -133,9 +108,7 @@
 			"from": "728",
 			"to": "735",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cellach_mac_Fáelchair"
 		},
@@ -145,9 +118,7 @@
 			"from": "735",
 			"to": "740",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Forbasach_mac_Ailella"
 		},
@@ -157,9 +128,7 @@
 			"from": "740",
 			"to": "761",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Anmchad_mac_Con_Cherca"
 		},
@@ -169,9 +138,7 @@
 			"from": "761",
 			"to": "770",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Tóim_Snáma_mac_Flainn"
 		},
@@ -181,9 +148,7 @@
 			"from": "770",
 			"to": "772",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Dúngal_mac_Cellaig"
 		},
@@ -193,9 +158,7 @@
 			"from": "772",
 			"to": "786",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Fáelán_mac_Forbasaig"
 		},
@@ -205,9 +168,7 @@
 			"from": "786",
 			"to": "802",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Fergal_mac_Anmchada"
 		},
@@ -217,9 +178,7 @@
 			"from": "802",
 			"to": "842",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Dúngal_mac_Fergaile"
 		},
@@ -229,9 +188,7 @@
 			"from": "842",
 			"to": "888",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cerball_mac_Dúnlainge"
 		},
@@ -241,9 +198,7 @@
 			"from": "888",
 			"to": "894",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Riacan_mac_Dúnlainge",
 			"label": "Riagan mac Dúnlainge"
@@ -253,9 +208,7 @@
 			"from": "894",
 			"to": "905",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -264,9 +217,7 @@
 			"from": "905",
 			"to": "908",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cellach_mac_Cerbaill"
 		},
@@ -275,9 +226,7 @@
 			"from": "908",
 			"to": "928",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -285,9 +234,7 @@
 			"from": "928",
 			"to": "933",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -296,9 +243,7 @@
 			"from": "934",
 			"to": "976",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Donnchad_mac_Cellaig"
 		},
@@ -308,9 +253,7 @@
 			"from": "976",
 			"to": "996",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Gilla_Pátraic_mac_Donnchada"
 		},
@@ -319,9 +262,7 @@
 			"from": "996",
 			"to": "1003",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -330,9 +271,7 @@
 			"from": "1003",
 			"to": "1039",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Donnchad_mac_Gilla_Pátraic",
 			"label": "Donnchad mac Gilla Pádraig"
@@ -342,9 +281,7 @@
 			"from": "1039",
 			"to": "1055",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -352,9 +289,7 @@
 			"from": "1055",
 			"to": "1072",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -362,9 +297,7 @@
 			"from": "1072",
 			"to": "1090",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -372,9 +305,7 @@
 			"from": "1090",
 			"to": "1103",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -382,9 +313,7 @@
 			"from": "1103",
 			"to": "1113",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cerball"
 		},
@@ -393,9 +322,7 @@
 			"from": "1123",
 			"to": "1126",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -403,9 +330,7 @@
 			"from": "1126",
 			"to": "1146",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -413,9 +338,7 @@
 			"from": "1146",
 			"to": "1163",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -423,9 +346,7 @@
 			"from": "1151",
 			"to": "1162",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -433,9 +354,7 @@
 			"from": "1162",
 			"to": "1185",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		}
 	]

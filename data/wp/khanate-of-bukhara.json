@@ -1,0 +1,110 @@
+{
+	"rulers": [
+		{
+			"wd": "Q553193",
+			"name": "Muhammad Shaybani",
+			"from": "1500",
+			"to": "1510-12-02",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Muhammad_Shaybani"
+		},
+		{
+			"wd": "Q317649",
+			"name": "Abdullah Khan II",
+			"from": "1583",
+			"to": "1598",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Abdullah_Khan_II"
+		},
+		{
+			"name": "Abdul-Mo'min bin Abdullah Khan",
+			"from": "1598",
+			"to": "1599",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"wd": "Q4075881",
+			"name": "Baqi Muhammad Khan",
+			"from": "1599",
+			"to": "1605",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Baqi_Muhammad_Khan",
+			"label": "Baqi Muhammad"
+		},
+		{
+			"wd": "Q3656289",
+			"name": "Vali Muhammad Khan",
+			"from": "1605",
+			"to": "1611",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vali_Muhammad_Khan"
+		},
+		{
+			"wd": "Q3658808",
+			"name": "Imam Quli Khan of Bukhara",
+			"from": "1611",
+			"to": "1642",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Imam_Quli_Khan_of_Bukhara"
+		},
+		{
+			"wd": "Q4311972",
+			"name": "Nadr Muhammad Khan",
+			"from": "1642",
+			"to": "1645",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Nadr_Muhammad_Khan"
+		},
+		{
+			"wd": "Q4054535",
+			"name": "Abd al-Aziz Khan (Bukhara)",
+			"from": "1645",
+			"to": "1680",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Abd_al-Aziz_Khan_(Bukhara)",
+			"label": "'Abdu'l-'Aziz Khan"
+		},
+		{
+			"wd": "Q12831247",
+			"name": "Subhan Quli Khan",
+			"from": "1681",
+			"to": "1702",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Subhan_Quli_Khan"
+		},
+		{
+			"name": "Muhammad Rahim",
+			"from": "1747",
+			"to": "1753",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Abu'l-Ghazi Khan",
+			"from": "1758",
+			"to": "1785",
+			"src": {
+				"via": "note"
+			}
+		}
+	]
+}

@@ -1,0 +1,545 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1572912",
+			"name": "Lars Fleming",
+			"wiki": "Lars_Fleming",
+			"from": "1561-08-02",
+			"to": "1562-02-27",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Lars Ivarsson Fleming"
+		},
+		{
+			"wd": "Q3738574",
+			"name": "Klas Horn",
+			"wiki": "Klas_Horn",
+			"from": "1561-08",
+			"to": "1561-08",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3736159",
+			"name": "Henrik Klasson Horn",
+			"wiki": "Henrik_Klasson_Horn",
+			"from": "1562-02-27",
+			"to": "1562-06",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3742134",
+			"name": "Svante Stensson Sture",
+			"wiki": "Svante_Stensson_Sture",
+			"from": "1562-06-30",
+			"to": "1564-07-27",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q12363886",
+			"name": "Herman Fleming",
+			"wiki": "Herman_Fleming",
+			"from": "1564",
+			"to": "1565",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Henrik Klasson Horn",
+			"from": "1565-01-30",
+			"to": "1568",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Gabriel Kristiernsson Oxenstierna",
+			"from": "1568-11",
+			"to": "1570",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Hans Björnsson Lejon",
+			"from": "1570-10-09",
+			"to": "1572",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q2620566",
+			"name": "Clas Åkesson Tott",
+			"wiki": "Clas_Åkesson_Tott",
+			"from": "1572-11-06",
+			"to": "1574",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q525903",
+			"name": "Pontus De la Gardie",
+			"wiki": "Pontus_De_la_Gardie",
+			"from": "1574-06-04",
+			"to": "1575-12",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3737971",
+			"name": "Karl Henriksson Horn",
+			"wiki": "Karl_Henriksson_Horn",
+			"from": "1576-01",
+			"to": "1578-05",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Karl Henriksson (Horn)"
+		},
+		{
+			"name": "Hans Eriksson of Brinkkala",
+			"from": "1576-04-19",
+			"to": "1577",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Göran Boije",
+			"from": "1577-08-01",
+			"to": "1580",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Svante Eriksson Stålarm",
+			"from": "1580",
+			"to": "1581",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Göran Boije",
+			"from": "1582-04-25",
+			"to": "1583",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q525903",
+			"name": "Pontus De la Gardie",
+			"wiki": "Pontus_De_la_Gardie",
+			"from": "1583",
+			"to": "1585-11-05",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Gustaf Gabrielsson Oxenstierna af Eka och Lindö",
+			"from": "1585-11-08",
+			"to": "1588",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Hans Wachtmeister",
+			"from": "1588-07",
+			"to": "1588-10-13",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3735611",
+			"name": "Gustaf Axelsson Banér",
+			"wiki": "Gustaf_Axelsson_Banér",
+			"from": "1588-10-13",
+			"to": "1590",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Gustaf Banér"
+		},
+		{
+			"name": "Erik Gabrielsson Oxenstierna",
+			"from": "1590",
+			"to": "1592-07",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Göran Boije",
+			"from": "1592",
+			"to": "1600-06",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Karl Henriksson Horn",
+			"from": "1600",
+			"to": "1601-01-30",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Moritz Stensson Leijonhufvud",
+			"from": "1601",
+			"to": "1602-10",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q662014",
+			"name": "Nils Turesson Bielke",
+			"wiki": "Nils_Turesson_Bielke",
+			"from": "1605-05-10",
+			"to": "1605-06",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q6086039",
+			"name": "Axel Nilsson Ryning",
+			"wiki": "Axel_Nilsson_Ryning",
+			"from": "1605",
+			"to": "1608",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Axel Ryning"
+		},
+		{
+			"wd": "Q3509294",
+			"name": "Gabriel Bengtsson Oxenstierna",
+			"wiki": "Gabriel_Bengtsson_Oxenstierna",
+			"from": "1611",
+			"to": "1617",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3742527",
+			"name": "Anders Eriksson Hästehufvud",
+			"wiki": "Anders_Eriksson_Hästehufvud",
+			"from": "1617",
+			"to": "1619",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q553292",
+			"name": "Jakob De la Gardie",
+			"wiki": "Jakob_De_la_Gardie",
+			"from": "1619-07",
+			"to": "1622",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Jacob De la Gardie"
+		},
+		{
+			"wd": "Q5565230",
+			"name": "Per Gustafsson Banér",
+			"wiki": "Per_Gustafsson_Banér",
+			"from": "1622",
+			"to": "1626-01",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			},
+			"label": "Peder Gustafsson Banér"
+		},
+		{
+			"name": "Johan De la Gardie",
+			"from": "1626",
+			"to": "1628-10",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Philipp von Scheiding",
+			"from": "1628",
+			"to": "1642-07-17",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Gustaf Gabrielsson Oxenstierna af Cronenborg",
+			"from": "1642-07-26",
+			"to": "1646",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q329408",
+			"name": "Erik Axelsson Oxenstierna",
+			"wiki": "Erik_Axelsson_Oxenstierna",
+			"from": "1646-09-09",
+			"to": "1653",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Wilhelm von Ulrich",
+			"from": "1653-05",
+			"to": "1653-08-16",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Heinrich von Thurn",
+			"from": "1653-08-16",
+			"to": "1655",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Wilhelm von Ulrich",
+			"from": "1655",
+			"to": "1655-08",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3742082",
+			"name": "Bengt Skytte",
+			"wiki": "Bengt_Skytte",
+			"from": "1655",
+			"to": "1656",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Wilhelm von Ulrich",
+			"from": "1655",
+			"to": "1656-08-02",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3556763",
+			"name": "Bengt Horn",
+			"wiki": "Bengt_Horn",
+			"from": "1656-08-02",
+			"to": "1674-11",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Wilhelm von Ulrich",
+			"from": "1656",
+			"to": "1659",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"name": "Johan Christoffer von Scheiding",
+			"from": "1674",
+			"to": "1674",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors (1561–1674)"
+			}
+		},
+		{
+			"wd": "Q3743854",
+			"name": "Andreas Lennartson Torstensson",
+			"wiki": "Anders_Torstenson_(politician)",
+			"from": "1674",
+			"to": "1681",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			},
+			"label": "Anders Torstenson"
+		},
+		{
+			"wd": "Q5950105",
+			"name": "Robert Johannson Lichton",
+			"wiki": "Robert_Lichton",
+			"from": "1681-04",
+			"to": "1687",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			},
+			"label": "Robert Lichton"
+		},
+		{
+			"wd": "Q542015",
+			"name": "Nils Turesson Bielke",
+			"wiki": "Nils_Bielke",
+			"from": "1687-01-20",
+			"to": "1687-04-19",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			},
+			"label": "Nils Bielke"
+		},
+		{
+			"wd": "Q2874754",
+			"name": "Axel Julius De la Gardie",
+			"wiki": "Axel_Julius_De_la_Gardie",
+			"from": "1687",
+			"to": "1704-12",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			}
+		},
+		{
+			"wd": "Q553553",
+			"name": "Wolmar Anton von Schlippenbach",
+			"wiki": "Wolmar_Anton_von_Schlippenbach",
+			"from": "1704-12",
+			"to": "1706-07-06",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			}
+		},
+		{
+			"wd": "Q1346525",
+			"name": "Niels Jonsson Stromberg af Clastorp",
+			"wiki": "Niels_Jonsson_Stromberg_af_Clastorp",
+			"from": "1706-07-06",
+			"to": "1709-10-23",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			}
+		},
+		{
+			"wd": "Q553087",
+			"name": "Carl Nieroth",
+			"wiki": "Carl_Nieroth",
+			"from": "1709-10-23",
+			"to": "1710-10-10",
+			"src": {
+				"page": "Duchy_of_Estonia_(1561–1721)",
+				"rev": 1391889796,
+				"section": "List of governors / Governors-General (1674–1728)"
+			}
+		}
+	]
+}

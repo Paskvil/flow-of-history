@@ -1,0 +1,76 @@
+{
+	"rulers": [
+		{
+			"wd": "Q299559",
+			"name": "Nur Muhammad Taraki",
+			"wiki": "Nur_Muhammad_Taraki",
+			"from": "1978-04-30",
+			"to": "1979-03-27",
+			"src": {
+				"page": "List_of_top_leaders_of_the_Democratic_Republic_of_Afghanistan",
+				"rev": 1386751744,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q299559",
+			"name": "Nur Muhammad Taraki",
+			"wiki": "Nur_Muhammad_Taraki",
+			"from": "1979-03-27",
+			"to": "1979-09-14",
+			"src": {
+				"page": "List_of_top_leaders_of_the_Democratic_Republic_of_Afghanistan",
+				"rev": 1386751744,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q63831",
+			"name": "Hafizullah Amin",
+			"wiki": "Hafizullah_Amin",
+			"from": "1979-09-14",
+			"to": "1979-12-27",
+			"src": {
+				"page": "List_of_top_leaders_of_the_Democratic_Republic_of_Afghanistan",
+				"rev": 1386751744,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q63827",
+			"name": "Babrak Karmal",
+			"wiki": "Babrak_Karmal",
+			"from": "1979-12-27",
+			"to": "1986-05-04",
+			"src": {
+				"page": "List_of_top_leaders_of_the_Democratic_Republic_of_Afghanistan",
+				"rev": 1386751744,
+				"section": "List"
+			}
+		},
+		{
+			"wd": "Q207728",
+			"name": "Mohammad Najibullah Ahmadzai",
+			"wiki": "Mohammad_Najibullah",
+			"from": "1986-05-04",
+			"to": "1992-04-16",
+			"src": {
+				"page": "List_of_top_leaders_of_the_Democratic_Republic_of_Afghanistan",
+				"rev": 1386751744,
+				"section": "List"
+			},
+			"label": "Mohammad Najibullah"
+		},
+		{
+			"wd": "Q63831",
+			"name": "Hafizullah Amin",
+			"wiki": "Hafizullah_Amin",
+			"from": "1979-03-27",
+			"to": "1979-09-14",
+			"src": {
+				"via": "added",
+				"why": "held power together with Taraki"
+			}
+		}
+	]
+}

@@ -1,0 +1,416 @@
+{
+	"rulers": [
+		{
+			"wd": "Q487543",
+			"name": "Chagatai Khan",
+			"wiki": "Chagatai_Khan",
+			"from": "1226",
+			"to": "1242",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1207224",
+			"name": "Qara Hülëgü",
+			"wiki": "Qara_Hülëgü",
+			"from": "1242",
+			"to": "1246",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2556555",
+			"name": "Yesü Möngke",
+			"wiki": "Yesü_Möngke",
+			"from": "1246",
+			"to": "1252",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1207224",
+			"name": "Qara Hülëgü",
+			"wiki": "Qara_Hülëgü",
+			"from": "1252",
+			"to": "1252",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2681594",
+			"name": "Mubarak Shah",
+			"wiki": "Mubarak_Shah_(Chagatai_Khan)",
+			"from": "1252",
+			"to": "1260",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1370244",
+			"name": "Alghu bin Baidar",
+			"wiki": "Alghu",
+			"from": "1260",
+			"to": "1266",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			},
+			"label": "Alghu"
+		},
+		{
+			"wd": "Q2681594",
+			"name": "Mubarak Shah",
+			"wiki": "Mubarak_Shah_(Chagatai_Khan)",
+			"from": "1266",
+			"to": "1266",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1341161",
+			"name": "Ghiyas-ud-din Baraq",
+			"wiki": "Baraq_(Chagatai_Khan)",
+			"from": "1266",
+			"to": "1270",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			},
+			"label": "Baraq"
+		},
+		{
+			"wd": "Q779045",
+			"name": "Negübei",
+			"wiki": "Negübei",
+			"from": "1270",
+			"to": "1272",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1341135",
+			"name": "Duwa",
+			"wiki": "Duwa",
+			"from": "1282",
+			"to": "1306",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1341135",
+			"name": "Duwa",
+			"wiki": "Duwa",
+			"from": "1306",
+			"to": "1307",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2748141",
+			"name": "Könchek",
+			"wiki": "Könchek",
+			"from": "1307",
+			"to": "1308",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q3056907",
+			"name": "Taliqu",
+			"wiki": "Taliqu",
+			"from": "1308",
+			"to": "1309",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q29039",
+			"name": "Kebek",
+			"wiki": "Kebek",
+			"from": "1309",
+			"to": "1310",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1150746",
+			"name": "Esen Buqa I",
+			"wiki": "Esen_Buqa_I",
+			"from": "1310",
+			"to": "1318",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q29039",
+			"name": "Kebek",
+			"wiki": "Kebek",
+			"from": "1318",
+			"to": "1325",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2637592",
+			"name": "Eljigidey",
+			"wiki": "Eljigidey",
+			"from": "1325",
+			"to": "1329",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2992177",
+			"name": "Duwa Temür",
+			"wiki": "Duwa_Temür",
+			"from": "1329",
+			"to": "1330",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q685545",
+			"name": "Ala-ad-din Tarmashirin",
+			"wiki": "Tarmashirin",
+			"from": "1331",
+			"to": "1334",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			},
+			"label": "Tarmashirin"
+		},
+		{
+			"wd": "Q2511372",
+			"name": "Buzan",
+			"wiki": "Buzan_(Mongol_khan)",
+			"from": "1334",
+			"to": "1335",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1038166",
+			"name": "Changshi",
+			"wiki": "Changshi",
+			"from": "1335",
+			"to": "1338",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1038154",
+			"name": "Yesun Temur",
+			"wiki": "Yesun_Temur_(Chagatai_Khanate)",
+			"from": "1338",
+			"to": "1342",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q3817969",
+			"name": "Ali Sultan",
+			"wiki": "'Ali-Sultan",
+			"from": "1342",
+			"to": "1342",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			},
+			"label": "'Ali-Sultan"
+		},
+		{
+			"wd": "Q3820294",
+			"name": "Muhammad I ibn Pulad",
+			"wiki": "Muhammad_I_ibn_Pulad",
+			"from": "1342",
+			"to": "1343",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q2983289",
+			"name": "Qazan Khan ibn Yasaur",
+			"wiki": "Qazan_Khan_ibn_Yasaur",
+			"from": "1343",
+			"to": "1346",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1038144",
+			"name": "Danishmandchi",
+			"wiki": "Danishmandchi",
+			"from": "1346",
+			"to": "1348",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Chagatai Khanate"
+			}
+		},
+		{
+			"wd": "Q1037547",
+			"name": "Bayan Qulï",
+			"wiki": "Bayan_Qulï",
+			"from": "1348",
+			"to": "1358",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			}
+		},
+		{
+			"wd": "Q3820659",
+			"name": "Shah Temur",
+			"wiki": "Shah_Temur",
+			"from": "1358",
+			"to": "1358",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			}
+		},
+		{
+			"wd": "Q3818264",
+			"name": "Adil-Sultan",
+			"wiki": "Adil-Sultan",
+			"from": "1363",
+			"to": "1363",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			}
+		},
+		{
+			"wd": "Q6398802",
+			"name": "Khabul Shah",
+			"wiki": "Khabul_Shah",
+			"from": "1364",
+			"to": "1370",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			}
+		},
+		{
+			"wd": "Q3159345",
+			"name": "Soyurgatmish",
+			"wiki": "Soyurgatmish",
+			"from": "1370",
+			"to": "1388",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			},
+			"label": "Suurgatmish"
+		},
+		{
+			"wd": "Q1037555",
+			"name": "Sultan Mahmud Khan",
+			"wiki": "Sultan_Mahmud_(Chagatai)",
+			"from": "1388",
+			"to": "1402",
+			"src": {
+				"page": "List_of_Chagatai_khans",
+				"rev": 1387189289,
+				"section": "Khans of the Western Chagatai Khanate and the Eastern Chagatai Khanate (Moghulistan)"
+			},
+			"label": "Sultan Mahmud"
+		},
+		{
+			"wd": "Q12857549",
+			"name": "Buqa Temür",
+			"wiki": "Buqa_Temür",
+			"from": "1272",
+			"to": "1282",
+			"src": {
+				"via": "added",
+				"why": "\"127?\" on the page, after Negübei"
+			}
+		},
+		{
+			"wd": "Q1194934",
+			"name": "Tughlugh Timur",
+			"wiki": "Tughlugh_Timur",
+			"from": "1360",
+			"to": "1363",
+			"src": {
+				"via": "added",
+				"why": "the row shared with Moghulistan"
+			}
+		}
+	]
+}

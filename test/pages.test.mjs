@@ -29,6 +29,17 @@ test("bullet lists, where a section has no table", () => {
 	assert.deepEqual(short(rulersFromPage(html)), ["Ziaelas -253..-227", "Prusias I -227..-181"]);
 });
 
+test("bullet lists: how often and acting, months, other languages", () => {
+	const html = `${h(2, "Governors")}<ul><li>Göran Boije [ et ; sv ] (1st time; 1 August 1577 – 1580)</li><li>Hans Lejon (2nd time, acting; 1600 – 30 January 1601)</li><li>${a("Klas Horn")} (November 1568 – 1570)</li></ul>`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Göran Boije 1577-08-01..1580", "Hans Lejon 1600..1601-01-30", "Klas Horn 1568-11..1570"]);
+});
+
+test("the name column can be chosen, sidebars are no lists", () => {
+	const html = `<table class="sidebar" role="navigation"><tr><td><table><tr><td>${a("Khanate of Khiva")}</td><td>1511–1920</td></tr></table></td></tr></table>${table(["Title", "Personal name", "Reign"], [a("Bumin Qaghan"), "Tumen", "552–553"])}`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Tumen 552..553"]);
+	assert.deepEqual(short(rulersFromPage(html, undefined, undefined, "Title")), ["Bumin Qaghan 552..553"]);
+});
+
 test("sections: prefix match on any level, nested paths, references never", () => {
 	const t = (n) => table(["Name", "Reign"], [a(n), "1100–1110"]);
 	const html = `${h(2, "Dynasty I")}${t("A")}${h(2, "Dynasty IX")}${t("B")}${h(2, "House of Ascania")}${h(3, "Table of rulers")}${t("C")}${h(2, "House of Welf")}${h(3, "Table of rulers")}${t("D")}${h(2, "References")}${t("E")}`;

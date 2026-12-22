@@ -1,0 +1,148 @@
+{
+	"rulers": [
+		{
+			"wd": "Q191610",
+			"name": "Heshana Khagan",
+			"wiki": "Heshana_Khagan",
+			"from": "604",
+			"to": "611",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Heshana Khan"
+		},
+		{
+			"wd": "Q191289",
+			"name": "Shikui Khagan",
+			"wiki": "Shikui_Khagan",
+			"from": "610",
+			"to": "617",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Sheguy"
+		},
+		{
+			"wd": "Q191267",
+			"name": "Tong Yabghu Qaghan",
+			"wiki": "Tong_Yabghu_Qaghan",
+			"from": "617",
+			"to": "630",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q192256",
+			"name": "Baghatur Qaghan",
+			"wiki": "Külüg_Sibir",
+			"from": "630",
+			"to": "630",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Külüg Sibir"
+		},
+		{
+			"wd": "Q192053",
+			"name": "Si Yabghu Qaghan",
+			"wiki": "Irbis_Bolun_Cabgu",
+			"from": "630",
+			"to": "632",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Irbis Bolun Cabgu"
+		},
+		{
+			"wd": "Q192455",
+			"name": "Tughluq Qaghan",
+			"wiki": "Dulu_Khan",
+			"from": "632",
+			"to": "634",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Duolu Qaghan"
+		},
+		{
+			"wd": "Q192048",
+			"name": "Ishbara Tolis",
+			"wiki": "Ishbara_Tolis",
+			"from": "634",
+			"to": "639",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q191568",
+			"name": "Illig Beg Tughluq Qaghan",
+			"wiki": "Yukuk_Shad",
+			"from": "638",
+			"to": "642",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			},
+			"label": "Yukuk Shad"
+		},
+		{
+			"name": "Illig Qutlugh Illig Beg Qaghan",
+			"from": "639",
+			"to": "640",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		},
+		{
+			"name": "Illig Beg Ishbara Yabghu Qaghan",
+			"from": "639",
+			"to": "641",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		},
+		{
+			"name": "Illig Beg Shekuei Qaghan",
+			"from": "642",
+			"to": "653",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q192453",
+			"name": "Ishbara Qaghan",
+			"wiki": "Ishbara_Qaghan_(Ashina_Helu)",
+			"from": "650",
+			"to": "658",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Western Turkic Khaganate"
+			}
+		}
+	]
+}

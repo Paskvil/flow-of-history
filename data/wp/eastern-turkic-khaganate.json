@@ -1,0 +1,52 @@
+{
+	"rulers": [
+		{
+			"wd": "Q171698",
+			"name": "Shibi Qaghan",
+			"wiki": "Shibi_Khan",
+			"from": "609",
+			"to": "619",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Eastern Turkic Khaganate"
+			},
+			"label": "Shibi Khan"
+		},
+		{
+			"wd": "Q171682",
+			"name": "Chuluo Khan",
+			"wiki": "Chuluo_Khan",
+			"from": "619",
+			"to": "620",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q172180",
+			"name": "Illig Qaghan",
+			"wiki": "Illig_Qaghan",
+			"from": "620",
+			"to": "630",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q171232",
+			"name": "Yami Qaghan",
+			"wiki": "Yami_Qaghan",
+			"from": "603",
+			"to": "609",
+			"src": {
+				"via": "added",
+				"why": "khagan from 599, before the khaganate split off"
+			}
+		}
+	]
+}

@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q655566",
@@ -7,9 +6,7 @@
 			"from": "-1175?",
 			"to": "-1137?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ascanius"
 		},
@@ -19,9 +16,7 @@
 			"from": "-1138?",
 			"to": "-1109",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Silvius_(mythology)",
 			"label": "Silvius"
@@ -32,9 +27,7 @@
 			"from": "-1109",
 			"to": "-1078",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Aeneas_Silvius"
 		},
@@ -44,9 +37,7 @@
 			"from": "-1078",
 			"to": "-1027",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Latinus_Silvius"
 		},
@@ -56,9 +47,7 @@
 			"from": "-1027",
 			"to": "-988",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alba_Silvius"
 		},
@@ -68,9 +57,7 @@
 			"from": "-988",
 			"to": "-962",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Atys_(King_of_Alba_Longa)",
 			"label": "Atys"
@@ -80,9 +67,7 @@
 			"from": "-962",
 			"to": "-934",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -91,9 +76,7 @@
 			"from": "-933",
 			"to": "-921",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Capetus_Silvius",
 			"label": "Capetus"
@@ -104,9 +87,7 @@
 			"from": "-921",
 			"to": "-913",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Tiberinus_Silvius"
 		},
@@ -116,9 +97,7 @@
 			"from": "-913",
 			"to": "-872",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Agrippa_(mythology)",
 			"label": "Agrippa Silvius"
@@ -129,9 +108,7 @@
 			"from": "-872",
 			"to": "-853",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Romulus_Silvius"
 		},
@@ -141,9 +118,7 @@
 			"from": "-853",
 			"to": "-816",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Aventinus_of_Alba_Longa"
 		},
@@ -153,9 +128,7 @@
 			"from": "-816",
 			"to": "-793",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Procas"
 		},
@@ -165,9 +138,7 @@
 			"from": "-792",
 			"to": "-751",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Amulius"
 		}

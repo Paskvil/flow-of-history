@@ -2,7 +2,7 @@
 import { parseDate } from "./lib.mjs";
 
 // legendary kings (Theseus) aren't "human" on Wikidata but are who the list means - a set of characters or a given name isn't
-const LEGENDARY = /king|queen|ruler|legend|myth/i;
+const LEGENDARY = /king|queen|ruler|khagan|khan\b|legend|myth/i;
 const NOT_ONE = /\bset of\b|\bname\b/i;
 
 /** what speaks against this link: the reign has to fall into the person's life. fuzzy dates get their own width as slack */

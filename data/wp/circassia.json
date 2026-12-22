@@ -1,0 +1,88 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1849933",
+			"name": "Sheikh Mansur",
+			"wiki": "Sheikh_Mansur",
+			"from": "1787",
+			"to": "1791",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			}
+		},
+		{
+			"wd": "Q111027602",
+			"name": "Shupako Hatuqay Qalebatuqo",
+			"wiki": "Qalebatuqo_Hatuqay",
+			"from": "1807",
+			"to": "1827",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			},
+			"label": "Shuwpagwe Qalawebateqo"
+		},
+		{
+			"wd": "Q15640229",
+			"name": "Ismail Berzeg",
+			"wiki": "Ismail_Berzeg",
+			"from": "1827",
+			"to": "1839",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			}
+		},
+		{
+			"name": "Hawduqo Mansur",
+			"from": "1839",
+			"to": "1846",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			}
+		},
+		{
+			"wd": "Q4308767",
+			"name": "Muhammad Amin",
+			"wiki": "Muhammad_Amin_Asiyalav",
+			"from": "1848",
+			"to": "1859-09",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			}
+		},
+		{
+			"wd": "Q45768556",
+			"name": "Seferbiy Zaneqo",
+			"wiki": "Seferbiy_Zaneqo",
+			"from": "1859-09",
+			"to": "1860-01-01",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			}
+		},
+		{
+			"wd": "Q4494539",
+			"name": "Gerandiqo Berzeg",
+			"wiki": "Qerandiqo_Berzeg",
+			"from": "1860-06-13",
+			"to": "1864-05-21",
+			"src": {
+				"page": "Rulers_of_Circassia",
+				"rev": 1364761605,
+				"section": "History / De-facto Confederation Leaders / List"
+			},
+			"label": "Qerandiqo Berzeg"
+		}
+	]
+}

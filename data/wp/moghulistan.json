@@ -1,0 +1,268 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1194934",
+			"name": "Tughlugh Timur",
+			"from": "1347",
+			"to": "1363",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Tughlugh_Timur"
+		},
+		{
+			"wd": "Q2443334",
+			"name": "Ilyas Khoja",
+			"from": "1363",
+			"to": "1368",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Ilyas_Khoja"
+		},
+		{
+			"wd": "Q5253317",
+			"name": "Qamar-ud-din Khan Dughlat",
+			"from": "1368",
+			"to": "1392",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Qamar-ud-din_Khan_Dughlat"
+		},
+		{
+			"wd": "Q4497525",
+			"name": "Khizr Khoja",
+			"from": "1389",
+			"to": "1399",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Khizr_Khoja"
+		},
+		{
+			"wd": "Q11140750",
+			"name": "Shams-i-Jahan",
+			"from": "1399",
+			"to": "1408",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Shams-i-Jahan"
+		},
+		{
+			"wd": "Q6932572",
+			"name": "Muhammad Khan (Khan of Moghulistan)",
+			"from": "1408",
+			"to": "1415",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Muhammad_Khan_(Khan_of_Moghulistan)"
+		},
+		{
+			"wd": "Q6965190",
+			"name": "Naqsh-i-Jahan",
+			"from": "1415",
+			"to": "1418",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Naqsh-i-Jahan"
+		},
+		{
+			"wd": "Q987982",
+			"name": "Uwais Khan",
+			"from": "1418",
+			"to": "1421",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Uwais_Khan"
+		},
+		{
+			"wd": "Q7494631",
+			"name": "Sher Muhammad",
+			"from": "1421",
+			"to": "1425",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Sher_Muhammad"
+		},
+		{
+			"wd": "Q987982",
+			"name": "Uwais Khan",
+			"from": "1425",
+			"to": "1429",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Uwais_Khan"
+		},
+		{
+			"wd": "Q7426575",
+			"name": "Satuq Khan",
+			"from": "1429",
+			"to": "1434",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Satuq_Khan"
+		},
+		{
+			"wd": "Q987896",
+			"name": "Esen Buqa II",
+			"from": "1429",
+			"to": "1462",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Esen_Buqa_II"
+		},
+		{
+			"wd": "Q477140",
+			"name": "Yunus Khan",
+			"from": "1462",
+			"to": "1487",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Yunus_Khan"
+		},
+		{
+			"wd": "Q5299334",
+			"name": "Dost Muhammad (Moghul Khan)",
+			"from": "1462",
+			"to": "1468",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Dost_Muhammad_(Moghul_Khan)",
+			"label": "Dost Muhammad"
+		},
+		{
+			"wd": "Q6382395",
+			"name": "Kebek Sultan",
+			"from": "1469",
+			"to": "1469",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Kebek_Sultan"
+		},
+		{
+			"wd": "Q1109078",
+			"name": "Mahmud Khan (Moghul Khan)",
+			"from": "1487",
+			"to": "1508",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Mahmud_Khan_(Moghul_Khan)",
+			"label": "Mahmud Khan"
+		},
+		{
+			"wd": "Q4695252",
+			"name": "Ahmad Alaq",
+			"from": "1487",
+			"to": "1503",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Ahmad_Alaq"
+		},
+		{
+			"wd": "Q4280607",
+			"name": "Mansur Khan (Moghul Khan)",
+			"from": "1503",
+			"to": "1543",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Mansur_Khan_(Moghul_Khan)",
+			"label": "Mansur Khan"
+		},
+		{
+			"wd": "Q2980125",
+			"name": "Sultan Said Khan",
+			"from": "1514",
+			"to": "1533",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Sultan_Said_Khan"
+		},
+		{
+			"wd": "Q1070212",
+			"name": "Abdurashid Khan",
+			"from": "1533",
+			"to": "1560",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abdurashid_Khan"
+		},
+		{
+			"wd": "Q7461293",
+			"name": "Shah Khan",
+			"from": "1543",
+			"to": "1570",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Shah_Khan"
+		},
+		{
+			"wd": "Q4665471",
+			"name": "Abdul Karim Khan (Yarkand)",
+			"from": "1560",
+			"to": "1591",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			},
+			"wiki": "Abdul_Karim_Khan_(Yarkand)",
+			"label": "Abdul Karim Khan"
+		},
+		{
+			"name": "Abul Muhammad Khan",
+			"from": "1570",
+			"to": "1570",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		},
+		{
+			"name": "Sufi Khan",
+			"from": "1570",
+			"to": "1570",
+			"src": {
+				"via": "note",
+				"page": "List_of_Chagatai_khans"
+			}
+		}
+	]
+}

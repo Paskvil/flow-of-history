@@ -1,0 +1,146 @@
+{
+	"rulers": [
+		{
+			"wd": "Q387151",
+			"name": "Ilterish Qaghan",
+			"wiki": "Ilterish_Qaghan",
+			"from": "682",
+			"to": "694",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q1325694",
+			"name": "Qapaghan Qaghan",
+			"wiki": "Qapaghan_Qaghan",
+			"from": "694",
+			"to": "716",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q4089938",
+			"name": "Inel Qaghan",
+			"wiki": "Inel_Qaghan",
+			"from": "716",
+			"to": "717",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			},
+			"label": "Inel Qagan"
+		},
+		{
+			"wd": "Q381125",
+			"name": "Bilge Qaghan",
+			"wiki": "Bilge_Qaghan",
+			"from": "717",
+			"to": "734",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q1014687",
+			"name": "Yollıg Khagan",
+			"wiki": "Yollıg_Khagan",
+			"from": "734",
+			"to": "739",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			},
+			"label": "Yiran Qaghan"
+		},
+		{
+			"wd": "Q1016974",
+			"name": "Tengri Qaghan",
+			"wiki": "Tengri_Qaghan",
+			"from": "739",
+			"to": "741",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"wd": "Q4249559",
+			"name": "Kutluk Yabgu Qhagan",
+			"wiki": "Kutluk_Yabgu_Khagan",
+			"from": "741",
+			"to": "742",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			},
+			"label": "Kutluk Yabgu Khagan"
+		},
+		{
+			"wd": "Q6544340",
+			"name": "Ashina Shi",
+			"wiki": "Ashina_Shi",
+			"from": "742",
+			"to": "744",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			},
+			"label": "Irterish Qaghan"
+		},
+		{
+			"wd": "Q4332210",
+			"name": "Özmiş Khagan",
+			"wiki": "Özmiş_Khagan",
+			"from": "742",
+			"to": "744",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"name": "White Eyebrow Qaghan",
+			"from": "744",
+			"to": "745",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"name": "El Etmish Kagan",
+			"from": "747",
+			"to": "759",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		},
+		{
+			"name": "Bügü Qaghan",
+			"from": "759",
+			"to": "779",
+			"src": {
+				"page": "List_of_khagans_of_the_Göktürks",
+				"rev": 1332699573,
+				"section": "Khagans of the Second Eastern Turkic Khaganate"
+			}
+		}
+	]
+}

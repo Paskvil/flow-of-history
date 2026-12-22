@@ -1,0 +1,107 @@
+{
+	"rulers": [
+		{
+			"wd": "Q4521263",
+			"name": "Shahmurad",
+			"wiki": "Shahmurad",
+			"from": "1785",
+			"to": "1800",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Xah Murad"
+		},
+		{
+			"wd": "Q4494727",
+			"name": "Haydar bin Shahmurad",
+			"wiki": "Haydar_bin_Shahmurad",
+			"from": "1800",
+			"to": "1826",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Haydar Tura"
+		},
+		{
+			"wd": "Q4295457",
+			"name": "Mir Hussein bin Haydar",
+			"wiki": "Mir_Hussein_bin_Haydar",
+			"from": "1826",
+			"to": "1827",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Mir Muhammad Husayn"
+		},
+		{
+			"wd": "Q4295455",
+			"name": "Umar bin Haydar",
+			"wiki": "Umar_bin_Haydar",
+			"from": "1827",
+			"to": "1827",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Mir Umar"
+		},
+		{
+			"wd": "Q3870512",
+			"name": "Nasr-Allah bin Haydar Tora",
+			"wiki": "Nasrullah_Khan_(Bukhara)",
+			"from": "1827",
+			"to": "1860",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Nasrullah Khan"
+		},
+		{
+			"wd": "Q4305947",
+			"name": "Muzaffar bin Nasrullah",
+			"wiki": "Muzaffar_bin_Nasrullah",
+			"from": "1860",
+			"to": "1885",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			}
+		},
+		{
+			"wd": "Q4413077",
+			"name": "Abdul-Ahad bin Muzaffar al-Din",
+			"wiki": "'Abd_al-Ahad_Khan",
+			"from": "1885",
+			"to": "1910",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "'Abd al-Ahad Khan"
+		},
+		{
+			"wd": "Q558626",
+			"name": "Muhammad Alim Khan bin Abdul-Ahad",
+			"wiki": "Mohammed_Alim_Khan",
+			"from": "1910",
+			"to": "1920",
+			"src": {
+				"page": "Emirate_of_Bukhara",
+				"rev": 1392754189,
+				"section": "List of emirs"
+			},
+			"label": "Mohammed Alim Khan"
+		}
+	]
+}

@@ -18,6 +18,8 @@ test("reign: years, eras, circa", () =>
 		["55–34 BC", "-54", "-33"],
 		["27 BC – AD 14", "-26", "14"],
 		["1 – 58", "1", "58"], // Iberia
+		["r. c. 1335 BC (MC) r. c. 1232 BC (SC)", "-1334?", "-1334?"], // one date in two chronologies (Mitanni)
+		["r. c. 1271– BC (MC) r. c. 1261– BC (SC)", "-1270?", "-1270?"],
 		["(c. 21 years)", null],
 		["unknown", null],
 	]));

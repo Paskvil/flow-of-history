@@ -60,25 +60,30 @@ export async function existing(titles) {
 	return out;
 }
 
-/** Wikidata items of articles -> Map(title as asked -> Q id), redirects followed, disambiguation pages left out */
+/** Wikidata items of articles -> Map(title as asked -> Q id), redirects followed, disambiguation pages left out.
+ * cached per title (.cache/wp/titles.json), so a new entry looks up only its own names */
 export async function wikidataIds(titles) {
-	const out = new Map();
+	const file = new URL("titles.json", CACHE);
+	const known = JSON.parse(await readFile(file, "utf8").catch(() => "{}"));
 	const uniq = [...new Set(titles)];
-	for (let i = 0; i < uniq.length; i += 50) {
-		const chunk = uniq.slice(i, i + 50);
+	const todo = uniq.filter((t) => !Object.hasOwn(known, t));
+	for (let i = 0; i < todo.length; i += 50) {
+		const chunk = todo.slice(i, i + 50);
 		const q = (await api({ action: "query", prop: "pageprops", ppprop: "wikibase_item|disambiguation", titles: chunk.map((t) => t.replaceAll("_", " ")).join("|"), redirects: "1" })).query;
 		const back = new Map(); // final title -> asked titles
 		const step = (m) => new Map((m ?? []).map((x) => [x.from, x.to]));
 		const norm = step(q.normalized);
 		const redir = step(q.redirects);
 		for (const t of chunk) {
+			known[t] = null;
 			const n = norm.get(t.replaceAll("_", " ")) ?? t.replaceAll("_", " ");
 			const f = redir.get(n) ?? n;
 			(back.get(f) ?? back.set(f, []).get(f)).push(t);
 		}
-		for (const pg of q.pages) if (pg.pageprops?.wikibase_item && !("disambiguation" in pg.pageprops)) for (const t of back.get(pg.title) ?? []) out.set(t, pg.pageprops.wikibase_item);
+		for (const pg of q.pages) if (pg.pageprops?.wikibase_item && !("disambiguation" in pg.pageprops)) for (const t of back.get(pg.title) ?? []) known[t] = pg.pageprops.wikibase_item;
+		await writeFile(file, JSON.stringify(known)); // after every request, so an aborted run keeps what it has
 	}
-	return out;
+	return new Map(uniq.filter((t) => known[t]).map((t) => [t, known[t]]));
 }
 
 export const parsePage = async (title) => (await api({ action: "parse", page: title, prop: "text|revid", redirects: "1" })).parse;
@@ -129,6 +134,8 @@ export function reign(s) {
 	const t = s
 		.replace(/[–—−]/g, "-")
 		.replace(/\[[^\]]*\]/g, "")
+		.replace(/\(\s*MC\s*\)[\s\S]*/, "") // "c. 1335 BC (MC) / c. 1232 BC (SC)": one date in two chronologies, no span - the middle one counts
+		.replace(/(\d)\s*-\s*(BCE?\b)/g, "$1 $2") // "1271- BC", an open end
 		.replace(/\(?\s*(c\.\s*)?\d+\s+(years?|months?|days?)\)?/gi, "") // "(c. 21 years)" is a duration
 		.replace(/\b(\d{1,2})(\s*-\s*\d{1,4}\s*(BCE|BC|CE|AD)\b)/g, "$1 $3$2") // "55-34 BC", "6-12 AD": the short start is a year too
 		.replace(/\b(\d{3,4})(\s*-\s*)(\d{1,2})\b(?!\s*(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec|bc)|\d)/gi, (m, a, d, b) => {
@@ -221,6 +228,23 @@ function grid(tableHtml) {
 	return rows;
 }
 
+/** without sidebars and other navigation tables ("History of Uzbekistan" lists khanates with dates), nested tables included */
+function withoutNavigation(html) {
+	for (let m; (m = /<table[^>]*role="navigation"[^>]*>/.exec(html)); ) {
+		let depth = 0;
+		let end = html.length;
+		for (const t of html.slice(m.index).matchAll(/<(\/?)table\b[^>]*>/g)) {
+			depth += t[1] ? -1 : 1;
+			if (!depth) {
+				end = m.index + t.index + t[0].length;
+				break;
+			}
+		}
+		html = html.slice(0, m.index) + html.slice(end);
+	}
+	return html;
+}
+
 /** the page split into sections: [{ path: ["Golden Horde"], html }] (h2/h3 titles above each part) */
 function sections(html) {
 	const out = [];
@@ -248,6 +272,7 @@ const inSections = (path, filters) =>
 		return p.toLowerCase().startsWith(f.toLowerCase()) && !/[\p{L}\p{N}]/u.test(p[f.length] ?? "");
 	}));
 
+const INTERLANG = /\s*\[\s*[a-z]{2,3}(?:\s*;\s*[a-z]{2,3})*\s*\]/g; // "Göran Boije [ et ; sv ]": links to other languages
 const NOT_RULERS = /^(references|sources|bibliography|see also|further reading|external links|notes|citations|footnotes|literature)/i;
 
 /** bullet lists ("Ziaelas 254–228 BC", "Hülëgü (1256–1265)"): a name first, then its reign */
@@ -256,14 +281,18 @@ function rulersFromList(html) {
 	html = html.split(/<div[^>]*class="[^"]*(?:navbox|reflist)|<ol class="references"/)[0];
 	for (const m of html.matchAll(/<li(?:\s[^>]*)?>([\s\S]*?)<\/li>/g)) {
 		const item = m[1].replace(/<ul[\s\S]*$/, ""); // nested lists are their own items
-		const t = text(item).replace(/\n/g, " ");
+		const t = text(item)
+			.replace(/\n/g, " ")
+			.replace(/\(\s*(?:(?:\d(?:st|nd|rd|th) (?:time|term|reign)|acting)\s*[,;]\s*)+/gi, "("); // "(2nd time, acting; 1600 – 1601)"
 		const at = t.search(/\d/);
 		if (at < 2 || at > 70) continue;
-		const span = reign(t.slice(at - 6 < 0 ? 0 : at - 6, at + 60));
+		const open = t.lastIndexOf("(", at);
+		const from = open >= 0 && at - open < 14 ? open : Math.max(at - 6, 0); // "(November 1568 – 1570)" with its month
+		const span = reign(t.slice(from, at + 60));
 		if (!span) continue;
 		const l = link(item);
 		const head = t.slice(0, at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
-		const name = (l && t.startsWith(l.name) ? l.name : head).replace(/\s*\[\s*[a-z]{2,3}\s*\]/g, ""); // "Hipparinus [ de ]"
+		const name = (l && t.startsWith(l.name) ? l.name : head).replace(INTERLANG, ""); // "Hipparinus [ de ]"
 		if (!name || name.length > 60 || /^(unknown|interregnum)/i.test(name)) continue;
 		out.push({ name, ...(l && t.startsWith(l.name) && { wiki: l.wiki }), ...span });
 	}
@@ -271,9 +300,9 @@ function rulersFromList(html) {
 }
 
 /** rulers from the wikitables of a page (optionally only some sections), bullet lists where a section has no table rows: [{ name, wiki?, from, to, section }] */
-export function rulersFromPage(html, filters, where) {
+export function rulersFromPage(html, filters, where, nameHead) {
 	const out = [];
-	for (const sec of sections(html)) {
+	for (const sec of sections(withoutNavigation(html))) {
 		if (!inSections(sec.path, filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
 		const before = out.length;
 		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes; innermost only
@@ -290,7 +319,8 @@ export function rulersFromPage(html, filters, where) {
 			const score = (fn) => [...Array(width).keys()].map((i) => body.filter((r) => r[i] && fn(r[i])).length);
 			// a column headed "Name" wins over a title ("President" can span the portrait and the name)
 			// ("Title Name (Birth–Death)" is the name column - Montenegro, Serbia - but a "Title" column alone is not)
-			let ni = headRow.findIndex((c) => /\bname\b/i.test(c.text) && !/portrait|picture|image|titular/i.test(c.text));
+			let ni = nameHead ? headRow.findIndex((c) => c.text.toLowerCase().startsWith(nameHead.toLowerCase())) : -1; // "name": "Title" in wp-sources.json (Göktürks)
+			if (ni < 0) ni = headRow.findIndex((c) => /\bname\b/i.test(c.text) && !/portrait|picture|image|titular/i.test(c.text));
 			if (ni < 0) ni = headRow.findIndex((c) => NAME_HEAD.test(c.text) && !/portrait|picture|image|titular|title/i.test(c.text));
 			let ri = headRow.findIndex((c, i) => i !== ni && REIGN_HEAD.test(c.text));
 			// "Reigned from" + "Reigned until" in two columns
@@ -321,7 +351,7 @@ export function rulersFromPage(html, filters, where) {
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
 				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text)?.to ?? span.to };
 				const l = link(nc.html);
-				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(/\s*\[\s*[a-z]{2,3}\s*\]/g, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
+				const name = (l?.name || nc.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(INTERLANG, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
 				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
 			}

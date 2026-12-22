@@ -1,0 +1,141 @@
+{
+	"rulers": [
+		{
+			"wd": "Q46798",
+			"name": "Ahmad Shah Durrani",
+			"wiki": "Ahmad_Shah_Durrani",
+			"from": "1747-06",
+			"to": "1772-06-04",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			},
+			"label": "Ahmed Shahe Durrani"
+		},
+		{
+			"wd": "Q167283",
+			"name": "Timur Shah Durrani",
+			"wiki": "Timur_Shah_Durrani",
+			"from": "1772-11",
+			"to": "1793-05-20",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q145401",
+			"name": "Zaman Shah Durrani",
+			"wiki": "Zaman_Shah_Durrani",
+			"from": "1793-05-20",
+			"to": "1801-07-25",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q732840",
+			"name": "Mahmud Shah Durrani",
+			"wiki": "Mahmud_Shah_Durrani",
+			"from": "1801-07-25",
+			"to": "1803-07-13",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q457944",
+			"name": "Shuja Shah Durrani",
+			"wiki": "Shuja_Shah_Durrani",
+			"from": "1803-07-13",
+			"to": "1809-05-03",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			},
+			"label": "Shah Shujah Durrani"
+		},
+		{
+			"wd": "Q732840",
+			"name": "Mahmud Shah Durrani",
+			"wiki": "Mahmud_Shah_Durrani",
+			"from": "1809-05-03",
+			"to": "1818",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q572841",
+			"name": "Ali Shah Durrani",
+			"wiki": "Ali_Shah_Durrani",
+			"from": "1818",
+			"to": "1819",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q602417",
+			"name": "Ayub Shah Durrani",
+			"wiki": "Ayub_Shah_Durrani",
+			"from": "1819",
+			"to": "1823",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			}
+		},
+		{
+			"wd": "Q457944",
+			"name": "Shuja Shah Durrani",
+			"wiki": "Shuja_Shah_Durrani",
+			"from": "1839-08-07",
+			"to": "1842-04-05",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			},
+			"label": "Shah Shujah Durrani"
+		},
+		{
+			"wd": "Q136514638",
+			"name": "Fateh Jang Durrani",
+			"wiki": "Fateh_Jang_Durrani",
+			"from": "1842-04-05",
+			"to": "1842-10-12",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			},
+			"label": "Fath Jang Durrani"
+		},
+		{
+			"wd": "Q136515013",
+			"name": "Shahpur Shah Durrani",
+			"wiki": "Shahpur_Shah_Durrani",
+			"from": "1842-10-12",
+			"to": "1842-12",
+			"src": {
+				"page": "List_of_heads_of_state_of_Afghanistan",
+				"rev": 1387191743,
+				"section": "List of heads of state / Monarchs / Durrani Empire (1747–1823; 1839–1842)"
+			},
+			"label": "Sultan Shahpur Durrani"
+		}
+	]
+}

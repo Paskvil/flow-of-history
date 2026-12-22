@@ -1,0 +1,86 @@
+{
+	"rulers": [
+		{
+			"wd": "Q743749",
+			"name": "Erdeni Batur",
+			"from": "1634",
+			"to": "1653",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Erdeni_Batur"
+		},
+		{
+			"wd": "Q865752",
+			"name": "Sengge",
+			"from": "1653",
+			"to": "1671",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Sengge"
+		},
+		{
+			"wd": "Q1395045",
+			"name": "Galdan Boshugtu Khan",
+			"from": "1671",
+			"to": "1697",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Galdan_Boshugtu_Khan"
+		},
+		{
+			"wd": "Q1398132",
+			"name": "Tsewang Rabtan Khan",
+			"from": "1697",
+			"to": "1727",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tsewang_Rabtan_Khan"
+		},
+		{
+			"wd": "Q981162",
+			"name": "Galdan Tseren Khan",
+			"from": "1727",
+			"to": "1745",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Galdan_Tseren_Khan",
+			"label": "Galdan-Tseren Khan"
+		},
+		{
+			"wd": "Q5359620",
+			"name": "Tsewang Dorji Namjal",
+			"from": "1745",
+			"to": "1750",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tsewang_Dorji_Namjal"
+		},
+		{
+			"wd": "Q4253444",
+			"name": "Lama Dorji",
+			"from": "1750",
+			"to": "1753",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Lama_Dorji",
+			"label": "Lamdarja"
+		},
+		{
+			"wd": "Q1047025",
+			"name": "Dawachi",
+			"from": "1753",
+			"to": "1755",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Dawachi"
+		}
+	]
+}
