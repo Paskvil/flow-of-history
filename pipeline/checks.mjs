@@ -19,8 +19,8 @@ export function linkProblems(ruler, person) {
 	return out;
 }
 
-/** an entry's section filters: "sections": ["A", "B"], or "section": "A" for a single one */
-export const sectionsOf = (s) => (s.section ? [s.section, ...(s.sections ?? [])] : s.sections);
+/** an entry's section filters: "sections": ["A", "B"], or "section": "A" (or "sections": "A") for a single one */
+export const sectionsOf = (s) => (s.section || s.sections ? [s.section ?? [], s.sections ?? []].flat() : undefined);
 
 /**
  * a reign known by a single circa date ("circa 458") as the ten years around it, cut where another ruler's dates begin or end

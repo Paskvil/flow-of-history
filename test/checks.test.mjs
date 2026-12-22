@@ -38,6 +38,7 @@ test("search: one row per person, not per name; accents don't matter", () => {
 test("section is sections with one title", () => {
 	assert.deepEqual(sectionsOf({ section: "Monarchs" }), ["Monarchs"]);
 	assert.deepEqual(sectionsOf({ sections: ["A", "B"] }), ["A", "B"]);
+	assert.deepEqual(sectionsOf({ sections: "Monarchs" }), ["Monarchs"]);
 	assert.equal(sectionsOf({}), undefined);
 	const sources = { a: { page: "P", section: "A" }, b: { page: "P", section: "B" } };
 	markShared(sources, new Set(["a", "b"]));

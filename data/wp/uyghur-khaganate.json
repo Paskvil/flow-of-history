@@ -1,0 +1,181 @@
+{
+	"rulers": [
+		{
+			"wd": "Q68221",
+			"name": "Kutlug Bilge Qaghan",
+			"wiki": "Kutlug_I_Bilge_Khagan",
+			"from": "744",
+			"to": "747",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Kutlug I Bilge Kagan"
+		},
+		{
+			"wd": "Q1799031",
+			"name": "Bayanchur Qaghan",
+			"wiki": "Bayanchur_Khan",
+			"from": "747",
+			"to": "759",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Bayanchur Khan"
+		},
+		{
+			"wd": "Q68234",
+			"name": "Bogu Qaghan",
+			"wiki": "Bögü_Qaghan",
+			"from": "759",
+			"to": "780",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Bögü Khagan"
+		},
+		{
+			"wd": "Q68208",
+			"name": "Tun Baga Tarkhan",
+			"wiki": "Tun_Baga_Tarkhan",
+			"from": "780",
+			"to": "789",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Tun Baga Tarkan"
+		},
+		{
+			"wd": "Q68267",
+			"name": "Kulug Bilge Qaghan",
+			"wiki": "Külüg_Qaghan",
+			"from": "789",
+			"to": "790",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Külüg Bilge khagan"
+		},
+		{
+			"wd": "Q68253",
+			"name": "Qutluq Bilge Qaghan",
+			"wiki": "Qutluq_Bilge_Qaghan",
+			"from": "790",
+			"to": "795",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			}
+		},
+		{
+			"wd": "Q68272",
+			"name": "Qutluq II Bilge Qaghan",
+			"wiki": "Qutluq_II",
+			"from": "795",
+			"to": "808",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Kutlug II"
+		},
+		{
+			"wd": "Q136850",
+			"name": "Baoyi Qaghan",
+			"wiki": "Baoyi_Qaghan",
+			"from": "808",
+			"to": "821",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Pao-i Khan"
+		},
+		{
+			"wd": "Q136756",
+			"name": "Chongde Qaghan",
+			"wiki": "Chongde_Qaghan",
+			"from": "821",
+			"to": "824",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Ch'ung-te Khan"
+		},
+		{
+			"wd": "Q137028",
+			"name": "Zhaoli Qaghan",
+			"wiki": "Zhaoli_Qaghan",
+			"from": "824",
+			"to": "833",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			}
+		},
+		{
+			"wd": "Q137018",
+			"name": "Zhangxin Qaghan",
+			"wiki": "Zhangxin_Qaghan",
+			"from": "833",
+			"to": "839",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			}
+		},
+		{
+			"wd": "Q10863755",
+			"name": "Qasar Qaghan",
+			"wiki": "Qasar_Qaghan",
+			"from": "839",
+			"to": "840",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			}
+		},
+		{
+			"wd": "Q136854",
+			"name": "Uge Qaghan",
+			"wiki": "Wujie_Qaghan",
+			"from": "841",
+			"to": "846",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			},
+			"label": "Uge Khan"
+		},
+		{
+			"wd": "Q137022",
+			"name": "Enian Qaghan",
+			"wiki": "Enian_Qaghan",
+			"from": "846",
+			"to": "848",
+			"src": {
+				"page": "Uyghur_Khaganate",
+				"rev": 1385662471,
+				"section": "List of Uyghur Khagans"
+			}
+		}
+	]
+}
