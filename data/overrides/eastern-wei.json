@@ -1,0 +1,9 @@
+{ "rulerFixes": {
+	"drop": ["Q1149239"],
+	"add": [
+		{"name":"Gao Huan","wd":"Q718249","wiki":"Gao_Huan","from":"534","to":"547-02-13"},
+		{"name":"Gao Cheng","wd":"Q712573","wiki":"Gao_Cheng","from":"547-02-13","to":"549-09-15"},
+		{"name":"Gao Yang","wd":"Q712338","wiki":"Emperor_Wenxuan_of_Northern_Qi","from":"549-09-15","to":"550-06-09","why":"then the first emperor of Northern Qi"}
+	],
+	"why": "Emperor Xiaojing, the only emperor, was a figurehead (Jo)"
+} }

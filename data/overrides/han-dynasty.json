@@ -1,5 +1,10 @@
 { "rulerFixes": {
-	"drop": ["Q7234"],
-	"add": [{ "name": "Emperor Cheng of Han", "wd": "Q7234", "wiki": "Emperor_Cheng_of_Han", "from": "-32", "to": "-6" }],
-	"why": "a typo in Wikidata's label (\"Emperor Chengdy of Han\")"
+	"drop": ["Q7234", "Q7316"],
+	"add": [
+		{"name":"Emperor Cheng of Han","wd":"Q7234","wiki":"Emperor_Cheng_of_Han","from":"-32","to":"-6"},
+		{"name":"Emperor Xian of Han","wd":"Q7316","wiki":"Emperor_Xian_of_Han","from":"189-09-28","to":"196"},
+		{"name":"Cao Cao","wd":"Q204077","wiki":"Cao_Cao","from":"196","to":"220-03-15"},
+		{"name":"Cao Pi","wd":"Q313333","wiki":"Cao_Pi","from":"220-03-15","to":"220-12-11","why":"until he ended the Han dynasty"}
+	],
+	"why": "a typo in Wikidata's label (\"Emperor Chengdy of Han\"); Emperor Xian was a figurehead from 196, Cao Cao ruled (Jo)"
 } }

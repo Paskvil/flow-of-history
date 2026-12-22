@@ -383,7 +383,10 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 				const l = own ?? (other && link(other.html));
 				const name = ((own ?? link(from.html))?.name || from.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(INTERLANG, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
-				out.push({ name, ...(l && { wiki: l.wiki }), ...span, section: sec.path.join(" / ") });
+				// "1330–1332" over "1339–1344" in one cell: two reigns
+				const lines = ri === ni || span.from.startsWith("-") ? [] : rc.text.split("\n").filter((x) => x.trim());
+				const spans = lines.length > 1 && lines.every((x) => /^\s*\d{3,4}(\s*[–-]\s*\d{3,4})?\s*$/.test(x)) && !(fi >= 0 && ti >= 0) ? lines.map((x) => reign(x)) : [span];
+				for (const one of spans) out.push({ name, ...(l && { wiki: l.wiki }), ...one, section: sec.path.join(" / ") });
 			}
 		}
 		if (wanted && out.length === before) for (const r of rulersFromList(sec.html)) out.push({ ...r, section: sec.path.join(" / ") });

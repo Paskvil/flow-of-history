@@ -1,0 +1,11 @@
+{ "to": "266-02-04", "rulerFixes": {
+	"drop": ["Q77822", "Q550290", "Q470091"],
+	"add": [
+		{"name":"Cao Fang","wd":"Q77822","wiki":"Cao_Fang","from":"239-01-22","to":"249-02-05"},
+		{"name":"Sima Yi","wd":"Q353698","wiki":"Sima_Yi","from":"249-02-05","to":"251-09-07","why":"since the coup at the Gaoping Tombs"},
+		{"name":"Sima Shi","wd":"Q707808","wiki":"Sima_Shi","from":"251-09-07","to":"255-03-23"},
+		{"name":"Sima Zhao","wd":"Q532884","wiki":"Sima_Zhao","from":"255-03-23","to":"265-09-06"},
+		{"name":"Emperor Wu of Jin","wd":"Q7356","wiki":"Emperor_Wu_of_Jin","from":"265-09-06","to":"266-02-04","why":"as regent, before he founded the Jin dynasty"}
+	],
+	"why": "the Sima regents since 249, Cao Fang's last years, Cao Mao and Cao Huan were figureheads (Jo)"
+}, "why": "the last emperor abdicated on 4 February 266, Wikidata has only 265" }

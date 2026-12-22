@@ -1,0 +1,12 @@
+{ "rulerFixes": {
+	"drop": ["Q493913", "Q493930", "Q493946", "Q704280", "Q368892"],
+	"add": [
+		{"name":"Myeongjong of Goryeo","wd":"Q493913","wiki":"Myeongjong_of_Goryeo","from":"1170","to":"1196"},
+		{"name":"Ch'oe Ch'ung-hŏn","wd":"Q712012","wiki":"Ch'oe_Ch'ung-hŏn","from":"1196","to":"1219"},
+		{"name":"Ch'oe U","wd":"Q704283","wiki":"Ch'oe_U","from":"1219","to":"1249"},
+		{"name":"Ch'oe Hang","wd":"Q2369258","wiki":"Ch'oe_Hang_(military_official)","from":"1249","to":"1257"},
+		{"name":"Ch'oe Ŭi","wd":"Q6811500","wiki":"Ch'oe_Ŭi","from":"1257","to":"1258"},
+		{"name":"Gojong of Goryeo","wd":"Q368892","wiki":"Gojong_of_Goryeo","from":"1258","to":"1259","why":"king since 1213, under the Ch'oe"}
+	],
+	"why": "the Ch'oe family ruled 1196-1258, the kings were figureheads (Jo)"
+} }

@@ -106,3 +106,8 @@ test("a reign header over two cells: start and end, or two chronologies (the fir
 	assert.deepEqual(short(rulersFromPage(t("1277", "1294"))), ["A 1277..1294"]);
 	assert.deepEqual(short(rulersFromPage(t("1042–1021 BC", "1042–1006 BC"))), ["A -1041..-1020"]);
 });
+
+test("two reigns in one cell", () => {
+	const html = table(["Name", "Reign"], [a("Chunghye"), "1330–1332<br>1339–1344"], [a("Chungseon"), "1298<br>1308–1313"], [a("A"), "1350–<br>1360"]);
+	assert.deepEqual(short(rulersFromPage(html)), ["Chunghye 1330..1332", "Chunghye 1339..1344", "Chungseon 1298..1298", "Chungseon 1308..1313", "A 1350..1360"]);
+});

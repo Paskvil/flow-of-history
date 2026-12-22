@@ -1,0 +1,473 @@
+{
+	"rulers": [
+		{
+			"wd": "Q334312",
+			"name": "Taejo",
+			"wiki": "Taejo_of_Goryeo",
+			"from": "918",
+			"to": "943",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Taejo of Goryeo"
+		},
+		{
+			"wd": "Q485587",
+			"name": "Hyejong",
+			"wiki": "Hyejong_of_Goryeo",
+			"from": "943",
+			"to": "945",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Hyejong of Goryeo"
+		},
+		{
+			"wd": "Q493659",
+			"name": "Jeongjong",
+			"wiki": "Jeongjong_I_of_Goryeo",
+			"from": "945",
+			"to": "949",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q469387",
+			"name": "Gwangjong",
+			"wiki": "Gwangjong_of_Goryeo",
+			"from": "949",
+			"to": "975",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Gwangjong of Goryeo"
+		},
+		{
+			"wd": "Q493692",
+			"name": "Gyeongjong",
+			"wiki": "Gyeongjong_of_Goryeo",
+			"from": "975",
+			"to": "981",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493702",
+			"name": "Seongjong",
+			"wiki": "Seongjong_of_Goryeo",
+			"from": "981",
+			"to": "997",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493723",
+			"name": "Mokjong",
+			"wiki": "Mokjong_of_Goryeo",
+			"from": "997",
+			"to": "1009",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493736",
+			"name": "Hyeonjong",
+			"wiki": "Hyeonjong_of_Goryeo",
+			"from": "1009",
+			"to": "1031",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493752",
+			"name": "Deokjong",
+			"wiki": "Deokjong_of_Goryeo",
+			"from": "1031",
+			"to": "1034",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q494135",
+			"name": "Jeongjong",
+			"wiki": "Jeongjong_II_of_Goryeo",
+			"from": "1034",
+			"to": "1046",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493769",
+			"name": "Munjong",
+			"wiki": "Munjong_of_Goryeo",
+			"from": "1046",
+			"to": "1083",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Munjong of Goryeo"
+		},
+		{
+			"wd": "Q493785",
+			"name": "Sunjong",
+			"wiki": "Sunjong_of_Goryeo",
+			"from": "1083",
+			"to": "1083",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493797",
+			"name": "Seonjong",
+			"wiki": "Seonjong_of_Goryeo",
+			"from": "1083",
+			"to": "1094",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493812",
+			"name": "Heonjong",
+			"wiki": "Heonjong_of_Goryeo",
+			"from": "1094",
+			"to": "1095",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493830",
+			"name": "Sukjong",
+			"wiki": "Sukjong_of_Goryeo",
+			"from": "1095",
+			"to": "1105",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493852",
+			"name": "Yejong",
+			"wiki": "Yejong_of_Goryeo",
+			"from": "1105",
+			"to": "1122",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Yejong of Goryeo"
+		},
+		{
+			"wd": "Q493874",
+			"name": "Injong",
+			"wiki": "Injong_of_Goryeo",
+			"from": "1122",
+			"to": "1146",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493893",
+			"name": "Uijong",
+			"wiki": "Uijong_of_Goryeo",
+			"from": "1146",
+			"to": "1170",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493913",
+			"name": "Myeongjong",
+			"wiki": "Myeongjong_of_Goryeo",
+			"from": "1170",
+			"to": "1197",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493930",
+			"name": "Sinjong",
+			"wiki": "Sinjong_of_Goryeo",
+			"from": "1197",
+			"to": "1204",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493946",
+			"name": "Huijong",
+			"wiki": "Huijong_of_Goryeo",
+			"from": "1204",
+			"to": "1211",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q704280",
+			"name": "Gangjong",
+			"wiki": "Gangjong_of_Goryeo",
+			"from": "1211",
+			"to": "1213",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Gangjong of Goryeo"
+		},
+		{
+			"wd": "Q368892",
+			"name": "Gojong",
+			"wiki": "Gojong_of_Goryeo",
+			"from": "1213",
+			"to": "1259",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Gojong of Goryeo"
+		},
+		{
+			"wd": "Q493978",
+			"name": "Wonjong",
+			"wiki": "Wonjong_of_Goryeo",
+			"from": "1259",
+			"to": "1274",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493993",
+			"name": "Chungnyeol",
+			"wiki": "Chungnyeol_of_Goryeo",
+			"from": "1274",
+			"to": "1298",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q493993",
+			"name": "Chungnyeol",
+			"wiki": "Chungnyeol_of_Goryeo",
+			"from": "1298",
+			"to": "1308",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q494012",
+			"name": "Chungseon",
+			"wiki": "Chungseon_of_Goryeo",
+			"from": "1298",
+			"to": "1298",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q494012",
+			"name": "Chungseon",
+			"wiki": "Chungseon_of_Goryeo",
+			"from": "1308",
+			"to": "1313",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q494035",
+			"name": "Chungsuk",
+			"wiki": "Chungsuk_of_Goryeo",
+			"from": "1313",
+			"to": "1330",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q494035",
+			"name": "Chungsuk",
+			"wiki": "Chungsuk_of_Goryeo",
+			"from": "1332",
+			"to": "1339",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q487766",
+			"name": "Chunghye",
+			"wiki": "Chunghye_of_Goryeo",
+			"from": "1330",
+			"to": "1332",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Chunghye of Goryeo"
+		},
+		{
+			"wd": "Q487766",
+			"name": "Chunghye",
+			"wiki": "Chunghye_of_Goryeo",
+			"from": "1339",
+			"to": "1344",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Chunghye of Goryeo"
+		},
+		{
+			"wd": "Q494056",
+			"name": "Chungmok",
+			"wiki": "Chungmok_of_Goryeo",
+			"from": "1344",
+			"to": "1348",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q485495",
+			"name": "Chungjeong",
+			"wiki": "Chungjeong_of_Goryeo",
+			"from": "1348",
+			"to": "1351",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Chungjeong of Goryeo"
+		},
+		{
+			"wd": "Q494074",
+			"name": "Gongmin",
+			"wiki": "Gongmin_of_Goryeo",
+			"from": "1351",
+			"to": "1374",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			}
+		},
+		{
+			"wd": "Q302096",
+			"name": "U",
+			"wiki": "U_of_Goryeo",
+			"from": "1374",
+			"to": "1388",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "U of Goryeo"
+		},
+		{
+			"wd": "Q485504",
+			"name": "Chang",
+			"wiki": "Chang_of_Goryeo",
+			"from": "1388",
+			"to": "1389",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Chang of Goryeo"
+		},
+		{
+			"wd": "Q485590",
+			"name": "Gongyang",
+			"wiki": "Gongyang_of_Goryeo",
+			"from": "1389",
+			"to": "1392",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goryeo"
+			},
+			"label": "Gongyang of Goryeo"
+		}
+	]
+}
