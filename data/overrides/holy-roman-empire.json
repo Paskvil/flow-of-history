@@ -1,0 +1,17 @@
+{
+	"rel": [
+		{"type":"followedBy","wd":"Q1055"},
+		{"type":"followedBy","wd":"Q131964"},
+		{"type":"followedBy","wd":"Q154741"},
+		{"type":"followedBy","wd":"Q159631"},
+		{"type":"followedBy","wd":"Q27306"},
+		{"type":"follows","wd":"Q153080"},
+		{"type":"follows","wd":"Q175211"},
+		{"type":"replacedBy","wd":"Q131964"},
+		{"type":"replacedBy","wd":"Q154741"},
+		{"type":"replacedBy","wd":"Q27306"},
+		{"type":"replaces","wd":"Q153080"},
+		{"type":"replaces","wd":"Q175211"}
+	],
+	"why": "Wikidata's links without member states (membership, not succession) and Middle Francia, which ended in 855 (Jo)"
+}

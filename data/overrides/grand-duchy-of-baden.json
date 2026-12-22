@@ -1,0 +1,10 @@
+{
+	"rel": [
+		{"type":"replacedBy","wd":"Q690821"},
+		{"type":"replaces","wd":"Q151624"},
+		{"type":"replaces","wd":"Q2674433"},
+		{"type":"replaces","wd":"Q58856346"},
+		{"type":"replaces","wd":"Q637238"}
+	],
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+}

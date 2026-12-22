@@ -1,0 +1,6 @@
+{
+	"from": "1946-02-08",
+	"rel": [{ "type": "follows", "wd": "Q15242873" }, { "type": "followedBy", "wd": "Q423" }],
+	"rulerFixes": { "add": [{ "name": "Kim Il-sung", "wd": "Q41117", "wiki": "Kim_Il-sung", "from": "1946-02-08", "to": "1948-09-09", "why": "chairman of both committees" }] },
+	"why": "one lane with the Provisional People's Committee of 1946-47 (Jo)"
+}

@@ -1,0 +1,9 @@
+{
+	"rel": [
+		{"type":"follows","wd":"Q156199"},
+		{"type":"replacedBy","wd":"Q1206012"},
+		{"type":"replacedBy","wd":"Q41304"},
+		{"type":"replaces","wd":"Q156199"}
+	],
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+}
