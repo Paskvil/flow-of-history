@@ -302,7 +302,7 @@ function rulersFromList(html) {
 			.replace(/\n/g, " ")
 			.replace(/\(\s*(?:(?:\d(?:st|nd|rd|th) (?:time|term|reign)|acting)\s*[,;]\s*)+/gi, "("); // "(2nd time, acting; 1600 – 1601)"
 		const at = t.search(/\d/);
-		if (at < 2 || at > 70) continue;
+		if (at < 2 || at > 110) continue; // "King Ping of Chu (楚平王) (Xiong Qiji 熊弃疾, changed to Xiong Ju 熊居) ruled 528–516 BC"
 		const open = t.lastIndexOf("(", at);
 		const month = MONTH_BEFORE.exec(t.slice(0, at))?.index; // "Nikolay Matveyev December 1921 – ..."
 		const from = open >= 0 && at - open < 14 ? open : (month ?? Math.max(at - 6, 0)); // "(November 1568 – 1570)" with its month

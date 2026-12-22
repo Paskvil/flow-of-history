@@ -1,0 +1,52 @@
+{
+	"rulers": [
+		{
+			"wd": "Q313327",
+			"name": "Sun Quan",
+			"wiki": "Sun_Quan",
+			"from": "229-05-23",
+			"to": "252-05",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Eastern Wu (222–280)"
+			}
+		},
+		{
+			"wd": "Q470034",
+			"name": "Sun Liang",
+			"wiki": "Sun_Liang",
+			"from": "252-05",
+			"to": "258-11-09",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Eastern Wu (222–280)"
+			}
+		},
+		{
+			"wd": "Q468767",
+			"name": "Sun Xiu",
+			"wiki": "Sun_Xiu",
+			"from": "258-11-30",
+			"to": "264-09-03",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Eastern Wu (222–280)"
+			}
+		},
+		{
+			"wd": "Q470030",
+			"name": "Sun Hao",
+			"wiki": "Sun_Hao",
+			"from": "264-09-03",
+			"to": "280-05-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Eastern Wu (222–280)"
+			}
+		}
+	]
+}

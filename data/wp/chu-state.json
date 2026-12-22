@@ -1,0 +1,508 @@
+{
+	"rulers": [
+		{
+			"wd": "Q28046",
+			"name": "Xiong Ai",
+			"wiki": "Xiong_Ai",
+			"from": "-976?",
+			"to": "-976?",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q28295",
+			"name": "Xiong Dan",
+			"wiki": "Xiong_Dan",
+			"from": "-940?",
+			"to": "-940?",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q7993822",
+			"name": "Xiong Yan (elder)",
+			"wiki": "Xiong_Yan_(elder)",
+			"from": "-847",
+			"to": "-847",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			},
+			"label": "Xiong Yan"
+		},
+		{
+			"wd": "Q7993719",
+			"name": "Xiong Yong",
+			"wiki": "Xiong_Yong",
+			"from": "-846",
+			"to": "-837",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q7993756",
+			"name": "Xiong Yan (younger)",
+			"wiki": "Xiong_Yan_(younger)",
+			"from": "-836",
+			"to": "-827",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			},
+			"label": "Xiong Yan"
+		},
+		{
+			"wd": "Q7993442",
+			"name": "Xiong Shuang",
+			"wiki": "Xiong_Shuang",
+			"from": "-826",
+			"to": "-821",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q7993428",
+			"name": "Xiong Xun",
+			"wiki": "Xiong_Xun",
+			"from": "-820",
+			"to": "-799",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q7993703",
+			"name": "Xiong E",
+			"wiki": "Xiong_E",
+			"from": "-798",
+			"to": "-790",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q855662",
+			"name": "Ruo'ao",
+			"wiki": "Ruo'ao",
+			"from": "-789",
+			"to": "-763",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q39932",
+			"name": "Xiao'ao",
+			"wiki": "Xiao'ao",
+			"from": "-762",
+			"to": "-757",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q855018",
+			"name": "Fenmao",
+			"wiki": "Fenmao",
+			"from": "-756",
+			"to": "-740",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q796039",
+			"name": "King Wu of Chu",
+			"wiki": "King_Wu_of_Chu",
+			"from": "-739",
+			"to": "-689",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q796034",
+			"name": "King Wen of Chu",
+			"wiki": "King_Wen_of_Chu",
+			"from": "-688",
+			"to": "-676",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q557219",
+			"name": "Du'ao",
+			"wiki": "Du'ao",
+			"from": "-675",
+			"to": "-671",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795905",
+			"name": "King Cheng of Chu",
+			"wiki": "King_Cheng_of_Chu",
+			"from": "-670",
+			"to": "-625",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795957",
+			"name": "King Mu of Chu",
+			"wiki": "King_Mu_of_Chu",
+			"from": "-624",
+			"to": "-613",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q198154",
+			"name": "King Zhuang of Chu",
+			"wiki": "King_Zhuang_of_Chu",
+			"from": "-612",
+			"to": "-590",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795856",
+			"name": "King Gong of Chu",
+			"wiki": "King_Gong_of_Chu",
+			"from": "-589",
+			"to": "-559",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795948",
+			"name": "King Kang of Chu",
+			"wiki": "King_Kang_of_Chu",
+			"from": "-558",
+			"to": "-544",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q557224",
+			"name": "Jia'ao",
+			"wiki": "Jia'ao",
+			"from": "-543",
+			"to": "-540",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795912",
+			"name": "King Ling of Chu",
+			"wiki": "King_Ling_of_Chu",
+			"from": "-539",
+			"to": "-528",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q3912802",
+			"name": "Zi'ao",
+			"wiki": "Zi'ao",
+			"from": "-528",
+			"to": "-528",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795877",
+			"name": "King Ping of Chu",
+			"wiki": "King_Ping_of_Chu",
+			"from": "-527",
+			"to": "-515",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795862",
+			"name": "King Zhao of Chu",
+			"wiki": "King_Zhao_of_Chu",
+			"from": "-514",
+			"to": "-488",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q6411724",
+			"name": "King Hui of Chu",
+			"wiki": "King_Hui_of_Chu",
+			"from": "-487",
+			"to": "-431",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795902",
+			"name": "King Jian of Chu",
+			"wiki": "King_Jian_of_Chu",
+			"from": "-430",
+			"to": "-407",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795945",
+			"name": "King Sheng of Chu",
+			"wiki": "King_Sheng_of_Chu",
+			"from": "-406",
+			"to": "-401",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795866",
+			"name": "King Dao of Chu",
+			"wiki": "King_Dao_of_Chu",
+			"from": "-400",
+			"to": "-380",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795860",
+			"name": "King Su of Chu",
+			"wiki": "King_Su_of_Chu",
+			"from": "-379",
+			"to": "-369",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795965",
+			"name": "King Xuan of Chu",
+			"wiki": "King_Xuan_of_Chu",
+			"from": "-368",
+			"to": "-339",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795891",
+			"name": "King Wei of Chu",
+			"wiki": "King_Wei_of_Chu",
+			"from": "-338",
+			"to": "-328",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795874",
+			"name": "King Huai of Chu",
+			"wiki": "King_Huai_of_Chu",
+			"from": "-327",
+			"to": "-298",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795870",
+			"name": "King Qingxiang of Chu",
+			"wiki": "King_Qingxiang_of_Chu",
+			"from": "-297",
+			"to": "-262",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795943",
+			"name": "King Kaolie of Chu",
+			"wiki": "King_Kaolie_of_Chu",
+			"from": "-261",
+			"to": "-237",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795972",
+			"name": "King You of Chu",
+			"wiki": "King_You_of_Chu",
+			"from": "-236",
+			"to": "-227",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q795864",
+			"name": "King Ai of Chu",
+			"wiki": "King_Ai_of_Chu",
+			"from": "-227",
+			"to": "-227",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q796447",
+			"name": "Fuchu",
+			"wiki": "Fuchu",
+			"from": "-226",
+			"to": "-222",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q985688",
+			"name": "Lord Changping",
+			"wiki": "Lord_Changping",
+			"from": "-222",
+			"to": "-222",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q699882",
+			"name": "Chen Sheng",
+			"wiki": "Chen_Sheng",
+			"from": "-209",
+			"to": "-208",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q3773184",
+			"name": "Jing Ju",
+			"wiki": "Jing_Ju",
+			"from": "-208",
+			"to": "-207",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Xiong Xin",
+			"from": "-207",
+			"to": "-205",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q182266",
+			"name": "Xiang Yu",
+			"wiki": "Xiang_Yu",
+			"from": "-205",
+			"to": "-201",
+			"src": {
+				"page": "Chu_(state)",
+				"rev": 1384863613,
+				"section": "Rulers"
+			}
+		}
+	]
+}

@@ -1,0 +1,203 @@
+{
+	"rulers": [
+		{
+			"wd": "Q3040470",
+			"name": "Duan Siping",
+			"from": "937",
+			"to": "944",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Siping"
+		},
+		{
+			"name": "Duan Siying",
+			"from": "944",
+			"to": "945",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Sizhou",
+			"from": "945",
+			"to": "951",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Sicong",
+			"from": "952",
+			"to": "968",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Sushun",
+			"from": "968",
+			"to": "985",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"wd": "Q11547081",
+			"name": "Duan Suying",
+			"from": "985",
+			"to": "1009",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Suying"
+		},
+		{
+			"name": "Duan Sulian",
+			"from": "1009",
+			"to": "1022",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Sulong",
+			"from": "1022",
+			"to": "1026",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Suzhen",
+			"from": "1026",
+			"to": "1041",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Suxing",
+			"from": "1041",
+			"to": "1044",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Silian",
+			"from": "1044",
+			"to": "1075",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Lianyi",
+			"from": "1075",
+			"to": "1080",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Shouhui",
+			"from": "1080",
+			"to": "1081",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"wd": "Q835540",
+			"name": "Duan Zhengming",
+			"from": "1081",
+			"to": "1094",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Zhengming"
+		},
+		{
+			"wd": "Q6140662",
+			"name": "Gao Shengtai",
+			"from": "1094",
+			"to": "1096",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Gao_Shengtai"
+		},
+		{
+			"wd": "Q832433",
+			"name": "Duan Zhengchun",
+			"from": "1096",
+			"to": "1108",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Zhengchun"
+		},
+		{
+			"wd": "Q2213643",
+			"name": "Duan Heyu",
+			"from": "1108",
+			"to": "1147",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Heyu",
+			"label": "Duan Yu"
+		},
+		{
+			"name": "Duan Zhengxing",
+			"from": "1147",
+			"to": "1171",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"wd": "Q1929156",
+			"name": "Duan Zhixing",
+			"from": "1171",
+			"to": "1200",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Duan_Zhixing"
+		},
+		{
+			"name": "Duan Zhilian",
+			"from": "1200",
+			"to": "1204",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Zhixiang",
+			"from": "1204",
+			"to": "1238",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Xiangxing",
+			"from": "1238",
+			"to": "1251",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Duan Xingzhi",
+			"from": "1251",
+			"to": "1253",
+			"src": {
+				"via": "note"
+			}
+		}
+	]
+}

@@ -111,3 +111,8 @@ test("two reigns in one cell", () => {
 	const html = table(["Name", "Reign"], [a("Chunghye"), "1330–1332<br>1339–1344"], [a("Chungseon"), "1298<br>1308–1313"], [a("A"), "1350–<br>1360"]);
 	assert.deepEqual(short(rulersFromPage(html)), ["Chunghye 1330..1332", "Chunghye 1339..1344", "Chungseon 1298..1298", "Chungseon 1308..1313", "A 1350..1360"]);
 });
+
+test("a bullet with long other names before the reign", () => {
+	const html = `<ul><li>${a("King Ping of Chu")} ( 楚平王 ) (Xiong Qiji 熊弃疾 , changed to Xiong Ju 熊居 ) ruled 528–516 BC: younger brother of Zi'ao</li></ul>`;
+	assert.deepEqual(short(rulersFromPage(html)), ["King Ping of Chu -527..-515"]);
+});
