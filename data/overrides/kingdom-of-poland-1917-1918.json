@@ -1,0 +1,8 @@
+{ "rulerFixes": {
+	"add": [
+		{ "name": "Aleksander Kakowski", "wd": "Q918293", "wiki": "Aleksander_Kakowski", "from": "1917-10-27", "to": "1918-11-14" },
+		{ "name": "Zdzisław Lubomirski", "wd": "Q169258", "wiki": "Zdzisław_Lubomirski", "from": "1917-10-27", "to": "1918-11-14" },
+		{ "name": "Józef Ostrowski", "from": "1917-10-27", "to": "1918-11-14" }
+	],
+	"why": "the Regency Council, three regents for a king who was never chosen (Jo)"
+} }

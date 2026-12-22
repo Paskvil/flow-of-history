@@ -1,0 +1,12 @@
+{
+	"rel": [
+		{"type":"followedBy","wd":"Q131964"},
+		{"type":"followedBy","wd":"Q170174"},
+		{"type":"followedBy","wd":"Q213353"},
+		{"type":"followedBy","wd":"Q223793"},
+		{"type":"followedBy","wd":"Q4948"},
+		{"type":"followedBy","wd":"Q659312"},
+		{"type":"replaces","wd":"Q854415"}
+	],
+	"why": "Wikidata's links without France, which annexed parts of it (Jo)"
+}
