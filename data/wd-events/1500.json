@@ -74,6 +74,17 @@
 		]
 	},
 	{
+		"wd": "Q7510370",
+		"name": "Siege of Samarkand",
+		"wiki": "Siege_of_Samarkand_(1501)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1501",
+		"parts": [
+			"khanate-of-bukhara"
+		]
+	},
+	{
 		"wd": "Q17081667",
 		"name": "Siege of Tabriz",
 		"wiki": "Siege_of_Tabriz_(1501)",
@@ -251,7 +262,8 @@
 		"parts": [
 			"crimean-khanate",
 			"grand-principality-of-moscow",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russia"
 		]
 	},
 	{
@@ -498,6 +510,7 @@
 		"kind": "battle",
 		"from": "1510-12-12",
 		"parts": [
+			"khanate-of-bukhara",
 			"safavid-iran"
 		]
 	},
@@ -604,6 +617,7 @@
 		"kind": "battle",
 		"from": "1512-11-22",
 		"parts": [
+			"khanate-of-bukhara",
 			"safavid-iran"
 		]
 	},
@@ -1262,7 +1276,7 @@
 		"wd": "Q178510",
 		"name": "Battle of Mohács",
 		"wiki": "Battle_of_Mohács",
-		"importance": 67,
+		"importance": 68,
 		"kind": "battle",
 		"from": "1526-08-29",
 		"parts": [
@@ -1714,7 +1728,7 @@
 		"wd": "Q2452024",
 		"name": "Italian War of 1536–1538",
 		"wiki": "Italian_War_of_1536–1538",
-		"importance": 16,
+		"importance": 17,
 		"kind": "war",
 		"from": "1536",
 		"to": "1538-06-28",
@@ -1982,7 +1996,7 @@
 		"wd": "Q279250",
 		"name": "Battle of Baçente",
 		"wiki": "Battle_of_Baçente",
-		"importance": 6,
+		"importance": 7,
 		"kind": "battle",
 		"from": "1542-02-12",
 		"parts": [
@@ -1996,7 +2010,7 @@
 		"wd": "Q834881",
 		"name": "Battle of Jarte",
 		"wiki": "Battle_of_Jarte",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1542-04-14",
 		"to": "1542-04-26",
@@ -2064,7 +2078,7 @@
 		"wd": "Q957263",
 		"name": "Battle of Wayna Daga",
 		"wiki": "Battle_of_Wayna_Daga",
-		"importance": 9,
+		"importance": 10,
 		"kind": "battle",
 		"from": "1543-03-03",
 		"parts": [
@@ -2147,7 +2161,7 @@
 		"wd": "Q4872408",
 		"name": "Battle of Sokhoista",
 		"wiki": "Battle_of_Sokhoista",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1545",
 		"parts": [
@@ -3341,6 +3355,7 @@
 		"from": "1578",
 		"to": "1590",
 		"parts": [
+			"circassia",
 			"crimean-khanate",
 			"kingdom-of-imereti",
 			"kingdom-of-kakheti",

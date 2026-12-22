@@ -157,7 +157,7 @@
 			"wiki": "Darius_II",
 			"importance": 58,
 			"born": "-474",
-			"died": "-403",
+			"died": "-403-04",
 			"office": "Q938153",
 			"from": "-422"
 		},
@@ -578,8 +578,8 @@
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
 			"importance": 59,
-			"born": "-451",
-			"died": "-357-02",
+			"born": "-452",
+			"died": "-357-02-24",
 			"office": "Q938153"
 		},
 		{
@@ -588,7 +588,7 @@
 			"wiki": "Artaxerxes_III",
 			"importance": 61,
 			"born": "-424",
-			"died": "-337-09",
+			"died": "-337-08",
 			"office": "Q938153",
 			"to": "-337"
 		},

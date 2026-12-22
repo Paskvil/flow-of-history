@@ -117,7 +117,7 @@
 			"wiki": "Michael_I_of_Wallachia",
 			"importance": 16,
 			"born": "1380~d",
-			"died": "1420-08",
+			"died": "1420-08-24",
 			"office": "Q673697",
 			"from": "1418-02-19",
 			"to": "1420-08"
@@ -227,7 +227,7 @@
 			"wiki": "Alexander_I_Aldea",
 			"importance": 19,
 			"born": "1397",
-			"died": "1436-12",
+			"died": "1436-06-25",
 			"office": "Q673697",
 			"from": "1431-03",
 			"to": "1436-12"
@@ -268,7 +268,7 @@
 			"name": "Vlad the Impaler",
 			"wiki": "Vlad_the_Impaler",
 			"importance": 91,
-			"born": "1431",
+			"born": "1431-11-11",
 			"died": "1476-12-23",
 			"office": "Q673697",
 			"from": "1448-10",
@@ -289,7 +289,7 @@
 			"name": "Vlad the Impaler",
 			"wiki": "Vlad_the_Impaler",
 			"importance": 91,
-			"born": "1431",
+			"born": "1431-11-11",
 			"died": "1476-12-23",
 			"office": "Q673697",
 			"from": "1456-08-31",
@@ -380,7 +380,7 @@
 			"name": "Vlad the Impaler",
 			"wiki": "Vlad_the_Impaler",
 			"importance": 91,
-			"born": "1431",
+			"born": "1431-11-11",
 			"died": "1476-12-23",
 			"office": "Q673697",
 			"from": "1476-11-17",
@@ -452,7 +452,7 @@
 			"wiki": "Radu_IV_the_Great",
 			"importance": 19,
 			"born": "1467",
-			"died": "1508-05-05",
+			"died": "1508-04",
 			"office": "Q673697",
 			"from": "1495-09",
 			"to": "1508-05-03"
@@ -1029,7 +1029,7 @@
 			"name": "Alexandru Coconul",
 			"wiki": "Alexandru_Coconul",
 			"importance": 14,
-			"born": "1611",
+			"born": "1611-08-14",
 			"died": "1632-06-26",
 			"office": "Q673697",
 			"from": "1623-08-24",
@@ -1181,7 +1181,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1730",
 			"to": "1730"
@@ -1192,7 +1192,7 @@
 			"wiki": "Mihai_Racoviță",
 			"importance": 12,
 			"born": "1660",
-			"died": "1744",
+			"died": "1744-07",
 			"office": "Q673697",
 			"from": "1730",
 			"to": "1731"
@@ -1203,7 +1203,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1731",
 			"to": "1733"
@@ -1225,7 +1225,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1735",
 			"to": "1741"
@@ -1236,7 +1236,7 @@
 			"wiki": "Mihai_Racoviță",
 			"importance": 12,
 			"born": "1660",
-			"died": "1744",
+			"died": "1744-07",
 			"office": "Q673697",
 			"from": "1741",
 			"to": "1744"
@@ -1247,7 +1247,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1744",
 			"to": "1748"
@@ -1290,7 +1290,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1756",
 			"to": "1758"
@@ -1312,7 +1312,7 @@
 			"wiki": "Constantine_Mavrocordatos",
 			"importance": 12,
 			"born": "1711-02-27",
-			"died": "1769-12-15",
+			"died": "1769-11-23",
 			"office": "Q673697",
 			"from": "1761",
 			"to": "1763"
@@ -1709,7 +1709,7 @@
 			"wiki": "Nicolae_Pătrașcu",
 			"importance": 8,
 			"born": "1584-07-09",
-			"died": "1627",
+			"died": "1627-09-07",
 			"office": "Q673697"
 		}
 	]

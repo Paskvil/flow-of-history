@@ -1,0 +1,45 @@
+// ruler lists on a page: tables, bullet lists, section filters
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { rulersFromPage } from "../pipeline/wikipedia.mjs";
+
+const h = (level, title) => `<div class="mw-heading mw-heading${level}"><h${level}>${title}</h${level}></div>`;
+const a = (title) => `<a href="/wiki/${title.replaceAll(" ", "_")}">${title}</a>`;
+const table = (head, ...rows) =>
+	`<table class="wikitable"><tr>${head.map((c) => `<th>${c}</th>`).join("")}</tr>${rows.map((r) => `<tr>${r.map((c) => (c.startsWith("<td") ? c : `<td>${c}</td>`)).join("")}</tr>`).join("")}</table>`;
+const short = (list) => list.map((r) => `${r.name} ${r.from}..${r.to}`);
+
+test("a table: name and reign columns, footnotes and life dates left out", () => {
+	const html = table(["Portrait", "Name (Birth–Death)", "Reign"], ["", `${a("Milan I")} (1854–1901)`, "1882–1889<sup class=\"reference\">[1]</sup>"], ["", a("Peter I"), "1903–1918"]);
+	assert.deepEqual(short(rulersFromPage(html)), ["Milan I 1882..1889", "Peter I 1903..1918"]);
+});
+
+test("from and until in two columns, a rowspan, a dynasty caption", () => {
+	const html = table(["Name", "Reigned from", "Reigned until"], [`<td colspan="3">House of X</td>`], [a("A"), "1100", "1110"], [a("B"), `<td rowspan="2">1110</td>`, "1120"], [a("C"), "1115"]);
+	assert.deepEqual(short(rulersFromPage(html)), ["A 1100..1110", "B 1110..1120", "C 1110..1115"]);
+});
+
+test("a title link before the name is skipped", () => {
+	const html = table(["Name", "Reign"], [`${a("King of Serbia")}<br>${a("Milan I")}`, "1882–1889"]);
+	assert.deepEqual(short(rulersFromPage(html)), ["Milan I 1882..1889"]);
+});
+
+test("bullet lists, where a section has no table", () => {
+	const html = `${h(2, "Kings")}<ul><li>${a("Ziaelas")} 254–228 BC</li><li>${a("Prusias I")} (228–182 BC)</li></ul>`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Ziaelas -253..-227", "Prusias I -227..-181"]);
+});
+
+test("sections: prefix match on any level, nested paths, references never", () => {
+	const t = (n) => table(["Name", "Reign"], [a(n), "1100–1110"]);
+	const html = `${h(2, "Dynasty I")}${t("A")}${h(2, "Dynasty IX")}${t("B")}${h(2, "House of Ascania")}${h(3, "Table of rulers")}${t("C")}${h(2, "House of Welf")}${h(3, "Table of rulers")}${t("D")}${h(2, "References")}${t("E")}`;
+	const names = (f) => rulersFromPage(html, f).map((r) => r.name);
+	assert.deepEqual(names(["Dynasty I"]), ["A"]);
+	assert.deepEqual(names(["House of Ascania / Table of rulers"]), ["C"]);
+	assert.deepEqual(names(["Table of rulers"]), ["C", "D"]);
+	assert.deepEqual(names(), ["A", "B", "C", "D"]);
+});
+
+test("where: only the rows whose column matches", () => {
+	const html = table(["Name", "Reign", "Ruling part"], [a("A"), "1100–1110", "Kingdom of Georgia"], [a("B"), "1100–1110", "Kakheti"]);
+	assert.deepEqual(rulersFromPage(html, undefined, { "Ruling part": "^Kingdom of Georgia" }).map((r) => r.name), ["A"]);
+});

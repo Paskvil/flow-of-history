@@ -20,7 +20,8 @@
 		"to": "628",
 		"parts": [
 			"byzantine-empire",
-			"sasanian-empire"
+			"sasanian-empire",
+			"western-turkic-khaganate"
 		],
 		"partOf": [
 			"Q858108"
@@ -187,7 +188,8 @@
 		"to": "628",
 		"parts": [
 			"byzantine-empire",
-			"sasanian-empire"
+			"sasanian-empire",
+			"western-turkic-khaganate"
 		],
 		"partOf": [
 			"Q2312422",
@@ -372,6 +374,7 @@
 		"to": "654",
 		"parts": [
 			"byzantine-empire",
+			"hephthalites",
 			"rashidun-caliphate",
 			"sasanian-empire"
 		]
@@ -603,6 +606,19 @@
 		]
 	},
 	{
+		"wd": "Q1079567",
+		"name": "Emperor Taizong's campaign against the Western Regions",
+		"wiki": "Emperor_Taizong's_campaign_against_the_Western_Regions",
+		"importance": 6,
+		"kind": "war",
+		"from": "640",
+		"to": "648",
+		"parts": [
+			"kucha",
+			"western-turkic-khaganate"
+		]
+	},
+	{
 		"wd": "Q2237576",
 		"name": "Battle of Heliopolis",
 		"wiki": "Battle_of_Heliopolis",
@@ -724,6 +740,21 @@
 		]
 	},
 	{
+		"wd": "Q16933969",
+		"name": "Tang campaigns against Karasahr",
+		"wiki": "Tang_campaigns_against_Karasahr",
+		"importance": 6,
+		"kind": "war",
+		"from": "644",
+		"to": "648",
+		"parts": [
+			"western-turkic-khaganate"
+		],
+		"partOf": [
+			"Q1079567"
+		]
+	},
+	{
 		"wd": "Q1855781",
 		"name": "Battle of Nikiou",
 		"wiki": "Battle_of_Nikiou",
@@ -768,6 +799,22 @@
 		]
 	},
 	{
+		"wd": "Q16933964",
+		"name": "Tang campaign against Kucha",
+		"wiki": "Tang_campaign_against_Kucha",
+		"importance": 7,
+		"kind": "war",
+		"from": "648",
+		"to": "649-01-22",
+		"parts": [
+			"kucha",
+			"western-turkic-khaganate"
+		],
+		"partOf": [
+			"Q1079567"
+		]
+	},
+	{
 		"wd": "Q4871964",
 		"name": "Battle of Oxus River",
 		"wiki": "Battle_of_Oxus_River",
@@ -776,7 +823,8 @@
 		"from": "651",
 		"parts": [
 			"rashidun-caliphate",
-			"sasanian-empire"
+			"sasanian-empire",
+			"western-turkic-khaganate"
 		]
 	},
 	{
@@ -838,6 +886,7 @@
 		"kind": "siege",
 		"from": "652",
 		"parts": [
+			"hephthalites",
 			"rashidun-caliphate"
 		]
 	},
@@ -849,6 +898,7 @@
 		"kind": "battle",
 		"from": "654",
 		"parts": [
+			"hephthalites",
 			"rashidun-caliphate"
 		]
 	},
@@ -888,6 +938,7 @@
 		"from": "658",
 		"to": "661",
 		"parts": [
+			"hephthalites",
 			"rashidun-caliphate"
 		]
 	},

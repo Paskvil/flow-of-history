@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q3443403",
@@ -7,9 +6,7 @@
 			"from": "-519?",
 			"to": "-483",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Lygdamis_I_of_Halicarnassus"
 		},
@@ -19,9 +16,7 @@
 			"from": "-483",
 			"to": "-459",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Artemisia_I_of_Caria"
 		},
@@ -31,9 +26,7 @@
 			"from": "-459",
 			"to": "-453",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Pisindelis"
 		},
@@ -43,9 +36,7 @@
 			"from": "-453",
 			"to": "-449",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Lygdamis_II_of_Halicarnassus",
 			"label": "Lygdamis II"
@@ -56,9 +47,7 @@
 			"from": "-394",
 			"to": "-376",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hecatomnus"
 		},
@@ -68,9 +57,7 @@
 			"from": "-376",
 			"to": "-352",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Mausolus"
 		},
@@ -80,9 +67,7 @@
 			"from": "-352",
 			"to": "-350",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Artemisia_II_of_Caria"
 		},
@@ -92,9 +77,7 @@
 			"from": "-350",
 			"to": "-343",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Idrieus"
 		},
@@ -104,9 +87,7 @@
 			"from": "-343",
 			"to": "-339",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ada_of_Caria"
 		},
@@ -116,9 +97,7 @@
 			"from": "-339",
 			"to": "-333",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Pixodarus"
 		},
@@ -128,9 +107,7 @@
 			"from": "-334",
 			"to": "-333",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Orontobates"
 		},
@@ -140,9 +117,7 @@
 			"from": "-333",
 			"to": "-325",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ada_of_Caria"
 		}

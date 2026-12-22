@@ -2,7 +2,7 @@
 // usage: node pipeline/fetch-events.mjs   (after fetch.mjs - it reads the polities from data/wd/)
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { batched, query } from "./wdqs.mjs";
-import { parseDate, wdDate } from "./lib.mjs";
+import { byTime, parseDate, wdDate } from "./lib.mjs";
 
 const MIN_SITELINKS = 5; // fetch floor - the build applies its own cut
 // most specific kind wins (a battle is also an armed conflict)
@@ -61,7 +61,7 @@ const dates = await batched(ids, 500, (v) => `SELECT ?ev ?which ?t ?prec ?rank W
 const byEv = new Map();
 for (const r of dates) (byEv.get(r.ev) ?? byEv.set(r.ev, []).get(r.ev)).push(r);
 const pick = (rows, which) => {
-	const pool = rows.filter((r) => r.which === which).sort((a, b) => (b.rank.endsWith("PreferredRank") ? 1 : 0) - (a.rank.endsWith("PreferredRank") ? 1 : 0) || a.t.localeCompare(b.t));
+	const pool = rows.filter((r) => r.which === which).sort((a, b) => (b.rank.endsWith("PreferredRank") ? 1 : 0) - (a.rank.endsWith("PreferredRank") ? 1 : 0) || byTime(a.t, b.t));
 	return pool.length ? wdDate(pool[0].t, pool[0].prec) : null;
 };
 for (const [id, rows] of byEv) {

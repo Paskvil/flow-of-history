@@ -349,7 +349,7 @@
 		"wd": "Q202161",
 		"name": "Gallic War",
 		"wiki": "Gallic_Wars",
-		"importance": 60,
+		"importance": 61,
 		"kind": "war",
 		"from": "-57",
 		"to": "-50",
@@ -552,7 +552,7 @@
 	{
 		"wd": "Q9377266",
 		"name": "Alexandrian War",
-		"wiki": "Alexandrian_war",
+		"wiki": "Alexandrian_War",
 		"importance": 13,
 		"kind": "war",
 		"from": "-47-08-30",

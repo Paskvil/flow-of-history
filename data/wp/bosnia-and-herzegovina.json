@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q183848",
@@ -7,9 +6,8 @@
 			"from": "1996-10-13",
 			"to": "1998-10-12",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Alija_Izetbegović"
 		},
@@ -19,9 +17,8 @@
 			"from": "1996-10-13",
 			"to": "1998-10-12",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Momčilo_Krajišnik"
 		},
@@ -31,9 +28,8 @@
 			"from": "1996-10-13",
 			"to": "1998-10-12",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Krešimir_Zubak"
 		},
@@ -43,9 +39,8 @@
 			"from": "1998-10-13",
 			"to": "2002-10-28",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Živko_Radišić"
 		},
@@ -55,9 +50,8 @@
 			"from": "1998-10-13",
 			"to": "2000-10",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Alija_Izetbegović"
 		},
@@ -67,9 +61,8 @@
 			"from": "2000-10",
 			"to": "2001-03",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Halid_Genjac"
 		},
@@ -79,9 +72,8 @@
 			"from": "2001-03",
 			"to": "2002-10-28",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Beriz_Belkić"
 		},
@@ -91,9 +83,8 @@
 			"from": "1998-10-13",
 			"to": "2001-03",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Ante_Jelavić"
 		},
@@ -103,9 +94,8 @@
 			"from": "2001-03",
 			"to": "2002-10-28",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Jozo_Križanović"
 		},
@@ -115,9 +105,8 @@
 			"from": "2002-10-29",
 			"to": "2006-11-06",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Sulejman_Tihić"
 		},
@@ -127,9 +116,8 @@
 			"from": "2002-10-29",
 			"to": "2003-04",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Mirko_Šarović"
 		},
@@ -139,9 +127,8 @@
 			"from": "2003-04",
 			"to": "2006-11-06",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Borislav_Paravac"
 		},
@@ -151,9 +138,8 @@
 			"from": "2002-10-29",
 			"to": "2005-05",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Dragan_Čović"
 		},
@@ -163,9 +149,8 @@
 			"from": "2005-05",
 			"to": "2006-11-06",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Ivo_Miro_Jović"
 		},
@@ -175,9 +160,8 @@
 			"from": "2006-11-07",
 			"to": "2010-11-10",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Haris_Silajdžić"
 		},
@@ -187,9 +171,8 @@
 			"from": "2006-11-07",
 			"to": "2010-11-10",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Nebojša_Radmanović"
 		},
@@ -199,9 +182,8 @@
 			"from": "2006-11-07",
 			"to": "2010-11-10",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željko_Komšić"
 		},
@@ -211,9 +193,8 @@
 			"from": "2010-11-11",
 			"to": "2014-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Bakir_Izetbegović"
 		},
@@ -223,9 +204,8 @@
 			"from": "2010-11-11",
 			"to": "2014-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Nebojša_Radmanović"
 		},
@@ -235,9 +215,8 @@
 			"from": "2010-11-11",
 			"to": "2014-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željko_Komšić"
 		},
@@ -247,9 +226,8 @@
 			"from": "2014-11-18",
 			"to": "2018-11-20",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Bakir_Izetbegović"
 		},
@@ -259,9 +237,8 @@
 			"from": "2014-11-18",
 			"to": "2018-11-20",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Mladen_Ivanić"
 		},
@@ -271,9 +248,8 @@
 			"from": "2014-11-18",
 			"to": "2018-11-20",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Dragan_Čović"
 		},
@@ -283,9 +259,8 @@
 			"from": "2018-11-21",
 			"to": "2022-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Šefik_Džaferović"
 		},
@@ -295,9 +270,8 @@
 			"from": "2018-11-21",
 			"to": "2022-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Milorad_Dodik"
 		},
@@ -307,9 +281,8 @@
 			"from": "2018-11-21",
 			"to": "2022-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željko_Komšić"
 		},
@@ -319,9 +292,8 @@
 			"from": "2022-11-17",
 			"to": "2026-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Denis_Bećirović"
 		},
@@ -331,9 +303,8 @@
 			"from": "2022-11-17",
 			"to": "2026-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željka_Cvijanović"
 		},
@@ -343,9 +314,8 @@
 			"from": "2022-11-17",
 			"to": "2026-11-16",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željko_Komšić"
 		},
@@ -354,9 +324,8 @@
 			"name": "Denis Bećirović",
 			"from": "2026-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Denis_Bećirović"
 		},
@@ -365,9 +334,8 @@
 			"name": "Željka Cvijanović",
 			"from": "2026-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Željka_Cvijanović"
 		},
@@ -376,9 +344,8 @@
 			"name": "Darijana Filipović",
 			"from": "2026-11-17",
 			"src": {
-				"page": "Presidency_of_Bosnia_and_Herzegovina",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Presidency_of_Bosnia_and_Herzegovina"
 			},
 			"wiki": "Darijana_Filipović"
 		}

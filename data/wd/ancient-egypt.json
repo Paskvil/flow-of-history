@@ -454,7 +454,7 @@
 			"name": "Amenhotep II",
 			"wiki": "Amenhotep_II",
 			"importance": 50,
-			"born": "-1401~c",
+			"born": "-1440~d",
 			"died": "-1400",
 			"office": "Q37110",
 			"from": "-1424",
@@ -466,7 +466,7 @@
 			"wiki": "Thutmose_IV",
 			"importance": 50,
 			"born": "-1500~c",
-			"died": "-1389",
+			"died": "-1400~c",
 			"office": "Q37110",
 			"from": "-1398",
 			"to": "-1388"
@@ -532,7 +532,7 @@
 			"wiki": "Ay_(pharaoh)",
 			"importance": 52,
 			"born": "-1400~c",
-			"died": "-1318",
+			"died": "-1322",
 			"office": "Q37110",
 			"from": "-1323",
 			"to": "-1319"
@@ -1281,8 +1281,8 @@
 			"name": "Artaxerxes II",
 			"wiki": "Artaxerxes_II",
 			"importance": 59,
-			"born": "-451",
-			"died": "-357-02",
+			"born": "-452",
+			"died": "-357-02-24",
 			"office": "Q37110"
 		},
 		{
@@ -1291,7 +1291,7 @@
 			"wiki": "Artaxerxes_III",
 			"importance": 61,
 			"born": "-424",
-			"died": "-337-09",
+			"died": "-337-08",
 			"office": "Q37110"
 		},
 		{
@@ -1398,7 +1398,7 @@
 			"wiki": "Cleopatra_V",
 			"importance": 35,
 			"born": "-99",
-			"died": "-56",
+			"died": "-60~d",
 			"office": "Q37110"
 		},
 		{
@@ -1407,7 +1407,7 @@
 			"wiki": "Darius_II",
 			"importance": 58,
 			"born": "-474",
-			"died": "-403",
+			"died": "-403-04",
 			"office": "Q37110"
 		},
 		{
@@ -3175,7 +3175,7 @@
 			"wiki": "Ptolemy_IV_Philopator",
 			"importance": 54,
 			"born": "-243-05",
-			"died": "-203-08",
+			"died": "-203-07",
 			"office": "Q37110"
 		},
 		{
@@ -3201,7 +3201,7 @@
 			"name": "Ptolemy VI",
 			"wiki": "Ptolemy_VI_Philometor",
 			"importance": 50,
-			"born": "-183",
+			"born": "-185-09",
 			"died": "-144-07",
 			"office": "Q37110"
 		},
@@ -3227,8 +3227,8 @@
 			"name": "Ptolemy X Alexander I",
 			"wiki": "Ptolemy_X_Alexander_I",
 			"importance": 45,
-			"born": "-138",
-			"died": "-86",
+			"born": "-139",
+			"died": "-87",
 			"office": "Q37110"
 		},
 		{
@@ -3253,7 +3253,7 @@
 			"name": "Ptolemy XIII Theos Philopator",
 			"wiki": "Ptolemy_XIII_Theos_Philopator",
 			"importance": 53,
-			"born": "-60",
+			"born": "-61",
 			"died": "-46-01-11",
 			"office": "Q37110"
 		},
@@ -3262,7 +3262,7 @@
 			"name": "Ptolemy XIV of Egypt",
 			"wiki": "Ptolemy_XIV_Philopator",
 			"importance": 46,
-			"born": "-58",
+			"born": "-59",
 			"died": "-43",
 			"office": "Q37110"
 		},
@@ -3992,7 +3992,7 @@
 			"name": "Sheshonk II",
 			"wiki": "Shoshenq_II",
 			"importance": 31,
-			"born": "-900~c",
+			"born": "-1000~c",
 			"died": "-888",
 			"office": "Q37110"
 		},

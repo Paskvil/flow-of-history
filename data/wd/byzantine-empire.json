@@ -375,7 +375,7 @@
 			"wiki": "Justin_II",
 			"importance": 59,
 			"born": "520",
-			"died": "578-10-07",
+			"died": "578-10-06",
 			"office": "Q18577504",
 			"from": "565-11-17",
 			"to": "574"
@@ -791,7 +791,7 @@
 			"wiki": "Romanos_I_Lekapenos",
 			"importance": 53,
 			"born": "870",
-			"died": "948-06-15",
+			"died": "948-03-15",
 			"office": "Q18577504",
 			"from": "920",
 			"to": "944"
@@ -1020,7 +1020,7 @@
 			"name": "Alexios I Komnenos",
 			"wiki": "Alexios_I_Komnenos",
 			"importance": 71,
-			"born": "1057",
+			"born": "1048",
 			"died": "1118-08-15",
 			"office": "Q18577504",
 			"from": "1081-04-10",
@@ -1120,7 +1120,7 @@
 			"wiki": "Alexios_V_Doukas",
 			"importance": 50,
 			"born": "1140",
-			"died": "1204",
+			"died": "1204-12",
 			"office": "Q18577504",
 			"from": "1204-02-12",
 			"to": "1204-04-20"
@@ -1406,7 +1406,7 @@
 			"name": "David",
 			"wiki": "David_(son_of_Heraclius)",
 			"importance": 14,
-			"born": "631-11-07",
+			"born": "630",
 			"died": "641",
 			"office": "Q18577504"
 		},

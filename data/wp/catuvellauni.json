@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q515828",
@@ -7,9 +6,7 @@
 			"from": "-19?",
 			"to": "9?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Tasciovanus"
 		},
@@ -19,9 +16,7 @@
 			"from": "9?",
 			"to": "40?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cunobelinus",
 			"label": "Cunobeline"
@@ -32,9 +27,7 @@
 			"from": "40?",
 			"to": "43?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Togodumnus"
 		},
@@ -44,9 +37,7 @@
 			"from": "43?",
 			"to": "50?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Caratacus"
 		}

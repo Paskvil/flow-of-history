@@ -43,6 +43,16 @@ export function wdDate(t, prec, circa = false) {
 	return circa ? `${s}?` : s;
 }
 
+/** sorts Wikidata time values ("-0321-01-01T00:00:00Z"), earliest first. Date.parse gives NaN for BC years, and as text they sort backwards */
+export const byTime = (a, b) => timeKey(a) - timeKey(b) || 0;
+const timeKey = (t) => {
+	const m = /^([-+]?\d+)-(\d\d)-(\d\d)/.exec(t);
+	return m ? Number(m[1]) * 400 + Number(m[2]) * 32 + Number(m[3]) : NaN;
+};
+
+/** two values for one date, the first wins - unless the second only says it more exactly ("1092", "1092-04-07") */
+export const moreExact = (a, b) => (a === undefined || b?.startsWith(`${a}-`) ? b : a);
+
 /**
  * source date string -> { y, fade }: y is the middle of the interval the date stands for,
  * as a fractional year; fade is that interval's width in years (0 for an exact day)

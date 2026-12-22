@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q53444",
@@ -7,9 +6,7 @@
 			"from": "1807-07-09",
 			"to": "1815-05-22",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Frederick_Augustus_I_of_Saxony",
 			"label": "Friedrich August I of Saxony"

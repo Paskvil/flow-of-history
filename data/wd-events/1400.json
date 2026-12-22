@@ -239,6 +239,17 @@
 		]
 	},
 	{
+		"wd": "Q4871422",
+		"name": "Battle of Kherlen",
+		"wiki": "Battle_of_Kherlen",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1409-10-02",
+		"parts": [
+			"northern-yuan"
+		]
+	},
+	{
 		"wd": "Q4871484",
 		"name": "Battle of Kosmidion",
 		"wiki": "Battle_of_Kosmidion",
@@ -2188,6 +2199,17 @@
 		],
 		"partOf": [
 			"Q1949299"
+		]
+	},
+	{
+		"wd": "Q4872887",
+		"name": "Battle of the Chirciq River",
+		"wiki": "Battle_of_the_Chirchiq_River",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1488",
+		"parts": [
+			"moghulistan"
 		]
 	},
 	{

@@ -123,7 +123,7 @@
 		"wd": "Q1587893",
 		"name": "Battle of Tinchebray",
 		"wiki": "Battle_of_Tinchebray",
-		"importance": 20,
+		"importance": 21,
 		"kind": "battle",
 		"from": "1106-09-28",
 		"parts": [
@@ -323,6 +323,7 @@
 		"kind": "battle",
 		"from": "1117",
 		"parts": [
+			"ghaznavid-empire",
 			"seljuk-empire"
 		]
 	},
@@ -663,6 +664,8 @@
 		"kind": "battle",
 		"from": "1141-09-16",
 		"parts": [
+			"kara-khanid-khanate",
+			"qara-khitai",
 			"seljuk-empire"
 		]
 	},
@@ -818,6 +821,17 @@
 		]
 	},
 	{
+		"wd": "Q16207176",
+		"name": "Battle of Ghazni",
+		"wiki": "Battle_of_Ghazni_(1148)",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1148",
+		"parts": [
+			"ghaznavid-empire"
+		]
+	},
+	{
 		"wd": "Q382967",
 		"name": "Siege of Damascus",
 		"wiki": "Siege_of_Damascus_(1148)",
@@ -864,6 +878,17 @@
 			"nizari-ismaili-state",
 			"principality-of-antioch",
 			"zengid-dynasty"
+		]
+	},
+	{
+		"wd": "Q16207187",
+		"name": "Battle of Ghazni",
+		"wiki": "Battle_of_Ghazni_(1151)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1151",
+		"parts": [
+			"ghaznavid-empire"
 		]
 	},
 	{

@@ -384,7 +384,7 @@
 			"name": "Shishunaga",
 			"wiki": "Shishunaga",
 			"importance": 14,
-			"born": "-411",
+			"born": "-449",
 			"office": "Q12097",
 			"from": "-412",
 			"to": "-394"
@@ -2564,7 +2564,7 @@
 			"name": "Lha Lama Yeshe O",
 			"wiki": "Yeshe-Ö",
 			"importance": 9,
-			"born": "959",
+			"born": "947",
 			"died": "1036",
 			"office": "Q12097",
 			"from": "967",
@@ -3022,7 +3022,7 @@
 			"name": "Stefan the First-Crowned",
 			"wiki": "Stefan_the_First-Crowned",
 			"importance": 31,
-			"born": "1166",
+			"born": "1165",
 			"died": "1227-10-01",
 			"office": "Q12097",
 			"from": "1217",
@@ -6984,7 +6984,7 @@
 			"wd": "Q101426259",
 			"name": "Rudolf Niemczyk",
 			"importance": 2,
-			"born": "1894",
+			"born": "1894-12-17",
 			"died": "1964-11-14",
 			"office": "Q11247470",
 			"from": "1921-04",
@@ -8016,7 +8016,7 @@
 			"name": "Jan Klán",
 			"wiki": "Jan_Klán",
 			"importance": 3,
-			"born": "1911-01-28",
+			"born": "1911-01-22",
 			"died": "1986-12-10",
 			"office": "Q11247470",
 			"from": "1945-10-28",
@@ -12364,7 +12364,7 @@
 			"name": "Alireza Tangsiri",
 			"wiki": "Alireza_Tangsiri",
 			"importance": 23,
-			"born": "1963-08-27",
+			"born": "1962",
 			"died": "2026-03-26",
 			"office": "Q11247470"
 		},
@@ -12519,7 +12519,7 @@
 			"name": "Antoine van Versendaal",
 			"importance": 1,
 			"born": "1904-06-19",
-			"died": "1942-06-12",
+			"died": "1942-01-11",
 			"office": "Q11247470"
 		},
 		{
@@ -13352,7 +13352,7 @@
 			"name": "Darius the Mede",
 			"wiki": "Darius_the_Mede",
 			"importance": 24,
-			"born": "-600~c",
+			"born": "-700~c",
 			"office": "Q12097"
 		},
 		{
@@ -15078,7 +15078,7 @@
 			"wiki": "Lobengula",
 			"importance": 21,
 			"born": "1833",
-			"died": "1894",
+			"died": "1894-01",
 			"office": "Q12097"
 		},
 		{
@@ -15093,7 +15093,7 @@
 			"name": "Lysimachus",
 			"wiki": "Lysimachus",
 			"importance": 51,
-			"born": "-354",
+			"born": "-360",
 			"died": "-280-01",
 			"office": "Q12097"
 		},
@@ -15448,7 +15448,7 @@
 			"wiki": "Mohammed_Shah_I",
 			"importance": 9,
 			"born": "1350~c",
-			"died": "1375",
+			"died": "1375-04-21",
 			"office": "Q12097"
 		},
 		{
@@ -15844,7 +15844,7 @@
 			"name": "Pavel Plehve",
 			"wiki": "Paul_von_Plehwe",
 			"importance": 18,
-			"born": "1850-06-30",
+			"born": "1850-06-23",
 			"died": "1916-04-10",
 			"office": "Q11247470"
 		},
@@ -16653,7 +16653,7 @@
 			"name": "Shishunaga",
 			"wiki": "Shishunaga",
 			"importance": 14,
-			"born": "-411",
+			"born": "-449",
 			"office": "Q12097"
 		},
 		{

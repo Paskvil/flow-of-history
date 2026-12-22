@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q215275",
@@ -7,9 +6,7 @@
 			"from": "1920-12-06",
 			"to": "1931-01-10",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Heinrich_Sahm"
 		},
@@ -19,9 +16,7 @@
 			"from": "1931-01-10",
 			"to": "1933-06-20",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ernst_Ziehm"
 		},
@@ -31,9 +26,7 @@
 			"from": "1933-06-20",
 			"to": "1934-11-23",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hermann_Rauschning"
 		},
@@ -43,9 +36,7 @@
 			"from": "1934-11-23",
 			"to": "1939-08-23",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Arthur_Greiser"
 		},
@@ -55,9 +46,7 @@
 			"from": "1939-08-23",
 			"to": "1939-09-01",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Albert_Forster"
 		}

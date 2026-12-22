@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q388661",
@@ -7,9 +6,7 @@
 			"from": "981",
 			"to": "1011",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Albert_I_of_Namur",
 			"label": "Albert I, Count of Namur"
@@ -20,9 +17,7 @@
 			"from": "1011",
 			"to": "1031",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Robert_II_of_Namur"
 		},
@@ -32,9 +27,7 @@
 			"from": "1031",
 			"to": "1067",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Albert_II_of_Namur"
 		},
@@ -44,9 +37,7 @@
 			"from": "1067",
 			"to": "1102",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Albert_III_of_Namur"
 		},
@@ -56,9 +47,7 @@
 			"from": "1102",
 			"to": "1139",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Godfrey_of_Namur",
 			"label": "Godfrey I, Count of Namur"
@@ -69,9 +58,7 @@
 			"from": "1139",
 			"to": "1196",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Henry_the_Blind",
 			"label": "Henry IV, Count of Luxembourg"

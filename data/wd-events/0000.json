@@ -98,7 +98,7 @@
 		"wd": "Q1533828",
 		"name": "Roman–Parthian War of 58–63",
 		"wiki": "Roman–Parthian_War_of_58–63",
-		"importance": 20,
+		"importance": 21,
 		"kind": "war",
 		"from": "58",
 		"to": "63",
@@ -214,6 +214,20 @@
 		],
 		"partOf": [
 			"Q13403337"
+		]
+	},
+	{
+		"wd": "Q726485",
+		"name": "Battle of Ikh Bayan",
+		"wiki": "Battle_of_the_Altai_Mountains",
+		"importance": 8,
+		"kind": "battle",
+		"from": "89-06",
+		"parts": [
+			"xiongnu"
+		],
+		"partOf": [
+			"Q744969"
 		]
 	}
 ]

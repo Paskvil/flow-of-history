@@ -112,6 +112,17 @@
 		]
 	},
 	{
+		"wd": "Q4870295",
+		"name": "Battle of Amroha",
+		"wiki": "Battle_of_Amroha",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1305-12-28",
+		"parts": [
+			"mongol-empire"
+		]
+	},
+	{
 		"wd": "Q2237003",
 		"name": "Battle of Lucka",
 		"wiki": "Battle_of_Lucka",
@@ -204,6 +215,7 @@
 		"from": "1314",
 		"to": "1318",
 		"parts": [
+			"chagatai-khanate",
 			"ilkhanate"
 		]
 	},
@@ -1084,6 +1096,18 @@
 		],
 		"partOf": [
 			"Q698985"
+		]
+	},
+	{
+		"wd": "Q19848817",
+		"name": "Battle of the Mire",
+		"wiki": "Battle_of_Tashkent_(1365)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1365-05-30",
+		"parts": [
+			"chagatai-khanate",
+			"moghulistan"
 		]
 	},
 	{

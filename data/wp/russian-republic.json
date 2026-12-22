@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q48211",
@@ -7,9 +6,7 @@
 			"from": "1917-09-14",
 			"to": "1917-11-07",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_Kerensky"
 		}

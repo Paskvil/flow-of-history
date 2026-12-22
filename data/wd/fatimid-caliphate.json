@@ -148,8 +148,8 @@
 			"name": "Al-Hakim bi-Amr Allah",
 			"wiki": "Al-Hakim_bi-Amr_Allah",
 			"importance": 46,
-			"born": "985",
-			"died": "1021",
+			"born": "985-08-18",
+			"died": "1021-02-13",
 			"office": "Q14979753",
 			"from": "996-10-24",
 			"to": "1021-02-25"
@@ -182,7 +182,7 @@
 			"wiki": "Al-Musta'li",
 			"importance": 32,
 			"born": "1075",
-			"died": "1101",
+			"died": "1101-12-17",
 			"office": "Q14979753",
 			"from": "1094",
 			"to": "1101"
@@ -193,7 +193,7 @@
 			"wiki": "Al-Amir_bi-Ahkam_Allah",
 			"importance": 26,
 			"born": "1096-12-31",
-			"died": "1130",
+			"died": "1130-10-14",
 			"office": "Q14979753",
 			"from": "1101",
 			"to": "1130"
@@ -225,7 +225,7 @@
 			"name": "Al-Faiz",
 			"wiki": "Al-Fa'iz_bi-Nasr_Allah",
 			"importance": 26,
-			"born": "1149",
+			"born": "1149-06-07",
 			"died": "1160-07-30",
 			"office": "Q14979753",
 			"from": "1154",

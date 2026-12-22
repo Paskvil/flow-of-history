@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q3855328",
@@ -7,9 +6,7 @@
 			"from": "912",
 			"to": "916",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ahmad_ibn_Ziyadat_Allah_ibn_Qurhub"
 		},
@@ -19,9 +16,7 @@
 			"from": "917",
 			"to": "937",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Salim_ibn_Asad_ibn_Abi_Rashid"
 		},
@@ -31,9 +26,7 @@
 			"from": "937",
 			"to": "941",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Khalil_ibn_Ishaq_al-Tamimi"
 		},
@@ -43,9 +36,7 @@
 			"from": "948",
 			"to": "953",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Al-Hasan_ibn_Ali_al-Kalbi"
 		},
@@ -55,9 +46,7 @@
 			"from": "954",
 			"to": "969",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ahmad_ibn_al-Hasan_al-Kalbi"
 		},
@@ -67,9 +56,7 @@
 			"from": "970-06-23",
 			"to": "982-07-13",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abu'l-Qasim_Ali_ibn_al-Hasan_al-Kalbi",
 			"label": "Abu al-Qasim"
@@ -79,9 +66,7 @@
 			"from": "982",
 			"to": "983",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -89,9 +74,7 @@
 			"from": "983",
 			"to": "985",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -99,9 +82,7 @@
 			"from": "985",
 			"to": "990",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -110,9 +91,7 @@
 			"from": "990",
 			"to": "998",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Thiqat_al-Dawla",
 			"label": "Yusuf al-Kalbi"
@@ -122,9 +101,7 @@
 			"from": "998",
 			"to": "1019",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -132,32 +109,24 @@
 			"from": "1019",
 			"to": "1037",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
-			"wd": "Q307578",
 			"name": "Abdallah",
 			"from": "1037",
 			"to": "1040",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
-			"wiki": "Abdallah",
-			"label": "Abdullah"
+			"wiki": "Abdallah"
 		},
 		{
 			"name": "Hasan as-Samsam",
 			"from": "1040",
 			"to": "1053",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		}
 	]

@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q60087",
@@ -7,9 +6,7 @@
 			"from": "1939-10-26",
 			"to": "1945-01-19",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hans_Frank"
 		}

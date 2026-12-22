@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q76721",
@@ -7,9 +6,7 @@
 			"from": "1099-07-22",
 			"to": "1100-07-18",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Godfrey_of_Bouillon"
 		},
@@ -19,9 +16,7 @@
 			"from": "1100-07-18",
 			"to": "1118-04-02",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baldwin_I_of_Jerusalem"
 		},
@@ -31,9 +26,7 @@
 			"from": "1118-04-02",
 			"to": "1131-08-21",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baldwin_II_of_Jerusalem"
 		},
@@ -43,9 +36,7 @@
 			"from": "1131",
 			"to": "1143",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Fulk_V_of_Anjou",
 			"label": "Fulk, King of Jerusalem"
@@ -56,9 +47,7 @@
 			"from": "1131",
 			"to": "1152",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Melisende_of_Jerusalem",
 			"label": "Melisende"
@@ -69,9 +58,7 @@
 			"from": "1143",
 			"to": "1163",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baldwin_III_of_Jerusalem"
 		},
@@ -81,9 +68,7 @@
 			"from": "1163",
 			"to": "1174",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Amalric_of_Jerusalem",
 			"label": "Amalric I of Jerusalem"
@@ -94,9 +79,7 @@
 			"from": "1174",
 			"to": "1185",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baldwin_IV_of_Jerusalem"
 		},
@@ -106,9 +89,7 @@
 			"from": "1183",
 			"to": "1186",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baldwin_V_of_Jerusalem"
 		},
@@ -118,9 +99,7 @@
 			"from": "1186",
 			"to": "1190",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Sibylla_of_Jerusalem",
 			"label": "Sibylla"
@@ -131,9 +110,7 @@
 			"from": "1186",
 			"to": "1192",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Guy_of_Lusignan"
 		},
@@ -143,9 +120,7 @@
 			"from": "1192",
 			"to": "1205",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Isabella_I_of_Jerusalem"
 		},
@@ -155,9 +130,7 @@
 			"from": "1205-04-05",
 			"to": "1212",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Maria_of_Montferrat"
 		},
@@ -167,9 +140,7 @@
 			"from": "1190",
 			"to": "1192",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Conrad_of_Montferrat"
 		},
@@ -179,9 +150,7 @@
 			"from": "1212",
 			"to": "1228-05",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Isabella_II_of_Jerusalem"
 		},
@@ -191,9 +160,7 @@
 			"from": "1210",
 			"to": "1225",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "John_of_Brienne"
 		},
@@ -203,9 +170,7 @@
 			"from": "1225",
 			"to": "1243",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Frederick_II,_Holy_Roman_Emperor"
 		},
@@ -215,9 +180,7 @@
 			"from": "1228-05-04",
 			"to": "1254-05-21",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Conrad_IV_of_Germany"
 		},
@@ -227,9 +190,7 @@
 			"from": "1254-05-21",
 			"to": "1268-10-29",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Conradin"
 		},
@@ -239,9 +200,7 @@
 			"from": "1268",
 			"to": "1284",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hugh_III_of_Cyprus"
 		},
@@ -251,9 +210,7 @@
 			"from": "1284",
 			"to": "1285",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "John_I_of_Cyprus",
 			"label": "John II of Jerusalem"
@@ -264,9 +221,7 @@
 			"from": "1285",
 			"to": "1291-05-28",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Henry_II_of_Cyprus",
 			"label": "Henry II of Jerusalem"

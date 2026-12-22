@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q7750",
@@ -7,9 +6,7 @@
 			"from": "1815",
 			"to": "1824",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Louis_XVIII",
 			"label": "Louis XVIII of France"
@@ -20,9 +17,7 @@
 			"from": "1824",
 			"to": "1830",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Charles_X_of_France"
 		}

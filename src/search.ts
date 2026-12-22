@@ -53,8 +53,13 @@ export function search(index: Entry[], query: string, limit = 40) {
 	// one row per person: their most important polity first, the rest counted
 	const top: Entry[] = [];
 	const byPerson = new Map<string, Entry>();
+	// a person is their Wikidata item: names repeat (two Antonio de Bonas in Ragusa) and article titles vary (redirects).
+	// a ruler with an article but no item ("wp:...") is matched to the item of the same article
+	const items = new Map<string, string>();
+	for (const [{ ruler: r }] of scored) if (r?.wiki && /^Q\d/.test(r.wd)) items.set(r.wiki, r.wd);
+	const personOf = (r: Ruler) => (/^Q\d/.test(r.wd) ? r.wd : ((r.wiki && items.get(r.wiki)) ?? r.wd));
 	for (const [e] of scored) {
-		const person = e.ruler ? (e.ruler.wiki ?? e.name) : null;
+		const person = e.ruler ? personOf(e.ruler) : null;
 		const first = person && byPerson.get(person);
 		if (first) first.also = (first.also ?? 0) + 1;
 		else {

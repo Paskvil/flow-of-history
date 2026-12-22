@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q912259",
@@ -7,9 +6,7 @@
 			"from": "934",
 			"to": "949",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Imad_al-Dawla",
 			"label": "'Imad al-Dawla"
@@ -20,9 +17,7 @@
 			"from": "949-12",
 			"to": "983-03-26",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "'Adud_al-Dawla"
 		},
@@ -32,9 +27,7 @@
 			"from": "983",
 			"to": "989",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Sharaf_al-Dawla"
 		},
@@ -44,9 +37,7 @@
 			"from": "988",
 			"to": "998",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Samsam_al-Dawla"
 		},
@@ -56,9 +47,7 @@
 			"from": "998",
 			"to": "1012",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baha_al-Dawla",
 			"label": "Baha' al-Dawla"
@@ -69,9 +58,7 @@
 			"from": "1012",
 			"to": "1024",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Sultan_al-Dawla"
 		},
@@ -81,9 +68,7 @@
 			"from": "1024",
 			"to": "1048",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abu_Kalijar"
 		},
@@ -93,9 +78,7 @@
 			"from": "1048",
 			"to": "1062",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abu_Mansur_Fulad_Sutun"
 		}

@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q547974",
@@ -7,9 +6,8 @@
 			"from": "1177",
 			"to": "1180",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Konrad_Spindleshanks",
 			"label": "Konrad Laskonogi"
@@ -20,9 +18,8 @@
 			"from": "1251",
 			"to": "1274",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Konrad_I,_Duke_of_Głogów"
 		},
@@ -32,9 +29,8 @@
 			"from": "1274",
 			"to": "1309",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_III,_Duke_of_Głogów"
 		},
@@ -44,9 +40,8 @@
 			"from": "1309",
 			"to": "1331",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Przemko_II_of_Głogów"
 		},
@@ -56,9 +51,8 @@
 			"from": "1337",
 			"to": "1346",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_I_of_Jawor"
 		},
@@ -68,9 +62,8 @@
 			"from": "1349",
 			"to": "1369",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_V_of_Iron"
 		},
@@ -80,9 +73,8 @@
 			"from": "1369",
 			"to": "1393",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_VI_the_Elder",
 			"label": "Henry VI the Older"
@@ -93,9 +85,8 @@
 			"from": "1369",
 			"to": "1395",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_VII_Rumpold"
 		},
@@ -105,9 +96,8 @@
 			"from": "1369",
 			"to": "1378",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_VIII_the_Sparrow"
 		},
@@ -117,9 +107,8 @@
 			"from": "1395",
 			"to": "1397",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_VIII_the_Sparrow"
 		},
@@ -129,9 +118,8 @@
 			"from": "1397",
 			"to": "1401",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Rupert_I_of_Legnica"
 		},
@@ -141,9 +129,8 @@
 			"from": "1397",
 			"to": "1412",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Jan_I_of_Żagań"
 		},
@@ -153,9 +140,8 @@
 			"from": "1397",
 			"to": "1467",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_IX_the_Elder",
 			"label": "Henry IX the Older"
@@ -166,9 +152,8 @@
 			"from": "1397",
 			"to": "1417",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Wenceslaus_of_Krosno"
 		},
@@ -178,9 +163,8 @@
 			"from": "1397",
 			"to": "1423",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_X_Rumpold"
 		},
@@ -190,9 +174,8 @@
 			"from": "1467",
 			"to": "1476",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Henry_XI_of_Głogów"
 		},
@@ -202,9 +185,8 @@
 			"from": "1476",
 			"to": "1488",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Jan_II_the_Mad",
 			"label": "Jan II the Mad, duke of Żagań"
@@ -215,9 +197,8 @@
 			"from": "1488",
 			"to": "1490",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "John_Corvinus"
 		},
@@ -227,9 +208,8 @@
 			"from": "1491",
 			"to": "1498",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "John_I_Albert"
 		},
@@ -239,9 +219,8 @@
 			"from": "1499",
 			"to": "1506",
 			"src": {
-				"page": "Duchy_of_Głogów",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note",
+				"page": "Duchy_of_Głogów"
 			},
 			"wiki": "Sigismund_I_the_Old"
 		}

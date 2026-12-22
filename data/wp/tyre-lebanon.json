@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q320776",
@@ -7,9 +6,7 @@
 			"from": "-1349?",
 			"to": "-1334?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abimilki",
 			"label": "Abimilku"
@@ -20,9 +17,7 @@
 			"from": "-992",
 			"to": "-980",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abibaal"
 		},
@@ -32,9 +27,7 @@
 			"from": "-979",
 			"to": "-946",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hiram_I"
 		},
@@ -44,9 +37,7 @@
 			"from": "-945",
 			"to": "-929",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baal-Eser_I"
 		},
@@ -56,9 +47,7 @@
 			"from": "-928",
 			"to": "-920",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Abdastartus",
 			"label": "Abdashtart I"
@@ -69,9 +58,7 @@
 			"from": "-919",
 			"to": "-900",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Astartus"
 		},
@@ -81,9 +68,7 @@
 			"from": "-899",
 			"to": "-888",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Deleastartus"
 		},
@@ -93,9 +78,7 @@
 			"from": "-887",
 			"to": "-879",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Astarymus"
 		},
@@ -105,9 +88,7 @@
 			"from": "-878",
 			"to": "-878",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Phelles"
 		},
@@ -117,9 +98,7 @@
 			"from": "-877",
 			"to": "-846",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ithobaal_I"
 		},
@@ -129,9 +108,7 @@
 			"from": "-845",
 			"to": "-840",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baal-Eser_II"
 		},
@@ -141,9 +118,7 @@
 			"from": "-839",
 			"to": "-831",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Mattan_I"
 		},
@@ -153,9 +128,7 @@
 			"from": "-830",
 			"to": "-784",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Pygmalion_of_Tyre"
 		},
@@ -165,9 +138,7 @@
 			"from": "-749",
 			"to": "-738",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ithobaal_II"
 		},
@@ -177,9 +148,7 @@
 			"from": "-738",
 			"to": "-729",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hiram_II"
 		},
@@ -188,9 +157,7 @@
 			"from": "-729",
 			"to": "-728",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -199,9 +166,7 @@
 			"from": "-728",
 			"to": "-693",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Luli"
 		},
@@ -210,9 +175,7 @@
 			"from": "-693",
 			"to": "-679",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -221,9 +184,7 @@
 			"from": "-679",
 			"to": "-659",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Baal_I"
 		},
@@ -233,9 +194,7 @@
 			"from": "-590",
 			"to": "-572",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ithobaal_III"
 		}

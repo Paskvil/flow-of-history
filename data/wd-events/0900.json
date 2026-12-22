@@ -650,6 +650,17 @@
 		]
 	},
 	{
+		"wd": "Q4871081",
+		"name": "Battle of Gaoliang River",
+		"wiki": "Battle_of_Gaoliang_River",
+		"importance": 5,
+		"kind": "battle",
+		"from": "979",
+		"parts": [
+			"liao-dynasty"
+		]
+	},
+	{
 		"wd": "Q4562817",
 		"name": "Battle of Tara",
 		"wiki": "Battle_of_Tara_(Ireland)",
@@ -695,7 +706,7 @@
 		"wd": "Q703523",
 		"name": "Battle of Stilo",
 		"wiki": "Battle_of_Stilo",
-		"importance": 20,
+		"importance": 21,
 		"kind": "battle",
 		"from": "982-07-19",
 		"parts": [
@@ -764,7 +775,7 @@
 		"wd": "Q1442050",
 		"name": "Battle of Maldon",
 		"wiki": "Battle_of_Maldon",
-		"importance": 22,
+		"importance": 23,
 		"kind": "battle",
 		"from": "991-08-15",
 		"parts": [
@@ -818,6 +829,17 @@
 		],
 		"partOf": [
 			"Q2288144"
+		]
+	},
+	{
+		"wd": "Q15224206",
+		"name": "Battle of Ghazni",
+		"wiki": "Battle_of_Ghazni_(998)",
+		"importance": 8,
+		"kind": "battle",
+		"from": "998-03",
+		"parts": [
+			"ghaznavid-empire"
 		]
 	},
 	{

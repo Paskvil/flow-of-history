@@ -2,7 +2,7 @@
 // usage: node pipeline/fetch.mjs   (results are cached in .cache/wdqs/, delete it to refetch)
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { batched, query } from "./wdqs.mjs";
-import { inRegion, leafRegions, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
+import { byTime, inRegion, leafRegions, moreExact, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
 
 const MIN_SITELINKS = 10; // fetch floor - the build applies its own (higher) cut
 const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q1250464"]; // historical country, sovereign state, empire, kingdom, city-state, realm
@@ -91,7 +91,7 @@ for (const [id, rows] of group(dates, "item")) {
 		const pool = pref.length ? pref : cands;
 		if (!pool.length) continue;
 		// several normal-rank values: take the widest span
-		pool.sort((a, b) => (which === "from" ? 1 : -1) * (Date.parse(a.t) - Date.parse(b.t)) || 0);
+		pool.sort((a, b) => (which === "from" ? 1 : -1) * byTime(a.t, b.t));
 		const d = wdDate(pool[0].t, pool[0].prec, !!pool[0].circa);
 		if (d) polities.get(id)[which] = d;
 	}
@@ -162,15 +162,15 @@ for (const r of await batched(people, 500, (v) => `SELECT ?p ?label ?title ?n WH
 	OPTIONAL { ?p rdfs:label ?label FILTER(LANG(?label) = "en") }
 	OPTIONAL { ?w schema:about ?p ; schema:isPartOf <https://en.wikipedia.org/> ; schema:name ?title } }`))
 	personInfo.set(r.p, { name: r.label ?? r.title ?? r.p, wiki: r.title?.replaceAll(" ", "_"), importance: Number(r.n ?? 0) });
-// birth and death, with precision (several values: the preferred one, else the earliest)
+// birth and death, with precision (several values: the preferred one, else the earliest, as exact as known)
 const lifeRows = await batched(people, 500, (v) => `SELECT ?p ?which ?t ?prec ?rank WHERE { VALUES ?p { ${v} }
 	VALUES (?prop ?psv ?which) { (p:P569 psv:P569 "born") (p:P570 psv:P570 "died") }
 	?p ?prop ?st . ?st ?psv ?v ; wikibase:rank ?rank . ?v wikibase:timeValue ?t ; wikibase:timePrecision ?prec .
 	FILTER(?rank != wikibase:DeprecatedRank) }`);
-lifeRows.sort((a, b) => Number(b.rank.endsWith("PreferredRank")) - Number(a.rank.endsWith("PreferredRank")) || Date.parse(a.t) - Date.parse(b.t));
+lifeRows.sort((a, b) => Number(b.rank.endsWith("PreferredRank")) - Number(a.rank.endsWith("PreferredRank")) || byTime(a.t, b.t));
 for (const r of lifeRows) {
 	const info = personInfo.get(r.p);
-	if (info && !info[r.which]) info[r.which] = wdDate(r.t, r.prec) ?? undefined;
+	if (info) info[r.which] = moreExact(info[r.which], wdDate(r.t, r.prec) ?? undefined);
 }
 for (const h of holders) {
 	const info = personInfo.get(h.person) ?? { name: h.person };

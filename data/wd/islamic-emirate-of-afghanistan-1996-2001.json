@@ -165,7 +165,7 @@
 			"wiki": "Mu'izz_al-Dawla",
 			"importance": 19,
 			"born": "915",
-			"died": "967",
+			"died": "967-04-13",
 			"office": "Q166382",
 			"from": "945",
 			"to": "967"
@@ -668,7 +668,7 @@
 			"name": "Shams al-Din Muhammad ibn al-Muqaddam",
 			"wiki": "Shams_al-Din_Muhammad_ibn_al-Muqaddam",
 			"importance": 5,
-			"died": "1188",
+			"died": "1188-02-16",
 			"office": "Q166382",
 			"from": "1175",
 			"to": "1178"
@@ -819,8 +819,8 @@
 			"name": "Gökböri",
 			"wiki": "Gökböri",
 			"importance": 12,
-			"born": "1154",
-			"died": "1233-06-28",
+			"born": "1154-04-13",
+			"died": "1232-06-29",
 			"office": "Q166382",
 			"from": "1190",
 			"to": "1233"
@@ -893,8 +893,8 @@
 			"name": "Al-Ashraf Musa",
 			"wiki": "Al-Ashraf_Musa_ibn_Adil",
 			"importance": 17,
-			"born": "1182",
-			"died": "1237",
+			"born": "1178",
+			"died": "1237-09-03",
 			"office": "Q166382",
 			"from": "1210",
 			"to": "1220"
@@ -977,8 +977,8 @@
 			"name": "Al-Ashraf Musa",
 			"wiki": "Al-Ashraf_Musa_ibn_Adil",
 			"importance": 17,
-			"born": "1182",
-			"died": "1237",
+			"born": "1178",
+			"died": "1237-09-03",
 			"office": "Q166382",
 			"from": "1230",
 			"to": "1237"
@@ -1070,7 +1070,7 @@
 			"wiki": "Al-Kamil_Muhammad",
 			"importance": 11,
 			"born": "1190~d",
-			"died": "1260",
+			"died": "1260-04-14",
 			"office": "Q166382",
 			"from": "1247",
 			"to": "1260-04-14"
@@ -1410,7 +1410,7 @@
 			"wiki": "Abdullah_bin_Ali_Al_Rashid",
 			"importance": 8,
 			"born": "1790",
-			"died": "1847",
+			"died": "1847-04",
 			"office": "Q166382",
 			"from": "1836",
 			"to": "1847"
@@ -1484,7 +1484,7 @@
 			"wiki": "Bandar_bin_Talal_Al_Rashid",
 			"importance": 5,
 			"born": "1850",
-			"died": "1872",
+			"died": "1869",
 			"office": "Q166382",
 			"from": "1869",
 			"to": "1872"
@@ -1565,7 +1565,7 @@
 			"wiki": "Sultan_bin_Hamoud_Al_Rashid",
 			"importance": 5,
 			"born": "1870",
-			"died": "1908",
+			"died": "1908-01",
 			"office": "Q166382",
 			"from": "1907-01",
 			"to": "1908-01"
@@ -1586,7 +1586,7 @@
 			"name": "Saud bin Abdulaziz",
 			"wiki": "Saud_bin_Abdulaziz_Al_Rashid",
 			"importance": 11,
-			"born": "1898",
+			"born": "1897",
 			"died": "1920-05",
 			"office": "Q166382",
 			"from": "1908-09-14",
@@ -2020,7 +2020,7 @@
 			"wiki": "Khalaf_ibn_Mula'ib",
 			"importance": 8,
 			"born": "1050~c",
-			"died": "1106-02",
+			"died": "1106-02-10",
 			"office": "Q166382",
 			"to": "1106-02-10"
 		},
@@ -2230,7 +2230,7 @@
 			"wiki": "Qazaghan",
 			"importance": 13,
 			"born": "1300~m",
-			"died": "1358",
+			"died": "1357",
 			"office": "Q166382"
 		},
 		{

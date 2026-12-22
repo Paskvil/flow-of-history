@@ -281,7 +281,7 @@
 		"wd": "Q552277",
 		"name": "Siege of Kehl",
 		"wiki": "Siege_of_Kehl_(1703)",
-		"importance": 11,
+		"importance": 12,
 		"kind": "siege",
 		"from": "1703-02-20",
 		"to": "1703-03-10",
@@ -400,6 +400,7 @@
 		"from": "1704-06-04",
 		"to": "1704-07-13",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -523,7 +524,7 @@
 		"wd": "Q2889254",
 		"name": "Battle of Cabrita Point",
 		"wiki": "Battle_of_Cabrita_Point",
-		"importance": 9,
+		"importance": 10,
 		"kind": "battle",
 		"from": "1705-03-21",
 		"parts": [
@@ -670,7 +671,7 @@
 		"wd": "Q2890852",
 		"name": "Action of 2 May 1707",
 		"wiki": "Action_of_2_May_1707",
-		"importance": 9,
+		"importance": 10,
 		"kind": "battle",
 		"from": "1707-05-02",
 		"to": "1707-05-03",
@@ -752,6 +753,7 @@
 		"kind": "battle",
 		"from": "1708-07-14",
 		"parts": [
+			"russia",
 			"sweden"
 		],
 		"partOf": [
@@ -794,6 +796,7 @@
 		"kind": "battle",
 		"from": "1708-09-20",
 		"parts": [
+			"russia",
 			"sweden"
 		],
 		"partOf": [
@@ -889,11 +892,12 @@
 		"wd": "Q2331686",
 		"name": "Treaty of Copenhagen",
 		"wiki": "Treaty_of_Copenhagen_(1709)",
-		"importance": 12,
+		"importance": 13,
 		"kind": "treaty",
 		"from": "1709-10-22",
 		"parts": [
-			"denmark-norway"
+			"denmark-norway",
+			"russian-empire"
 		]
 	},
 	{
@@ -909,6 +913,17 @@
 		],
 		"partOf": [
 			"Q151616"
+		]
+	},
+	{
+		"wd": "Q3823067",
+		"name": "Treaty of Hanover",
+		"wiki": "Treaty_of_Hanover_(1710)",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1710-07-03",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -967,7 +982,7 @@
 		"wd": "Q1328499",
 		"name": "Battle of Brihuega",
 		"wiki": "Battle_of_Brihuega",
-		"importance": 14,
+		"importance": 15,
 		"kind": "battle",
 		"from": "1710-12-08",
 		"parts": [
@@ -1001,6 +1016,22 @@
 		"to": "1711-06-21",
 		"parts": [
 			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q2737628",
+		"name": "Russian–Circassian War",
+		"wiki": "Russo–Circassian_War",
+		"importance": 21,
+		"kind": "war",
+		"from": "1711",
+		"to": "1864-05-21",
+		"parts": [
+			"circassia",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q382116"
 		]
 	},
 	{
@@ -1095,7 +1126,7 @@
 		"wd": "Q30717015",
 		"name": "Rhine campaign of 1713",
 		"wiki": "Rhine_campaign_of_1713",
-		"importance": 5,
+		"importance": 6,
 		"kind": "war",
 		"from": "1713-05",
 		"to": "1713-11",
@@ -1247,7 +1278,7 @@
 		"wd": "Q3636587",
 		"name": "Battle of Preston",
 		"wiki": "Battle_of_Preston_(1715)",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1715-11-09",
 		"to": "1715-11-14",
@@ -1520,7 +1551,7 @@
 		"wd": "Q2477582",
 		"name": "Battle of Francavilla",
 		"wiki": "Battle_of_Francavilla",
-		"importance": 9,
+		"importance": 10,
 		"kind": "battle",
 		"from": "1719-06-20",
 		"parts": [
@@ -1561,6 +1592,7 @@
 		"kind": "battle",
 		"from": "1719-08-24",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -1627,6 +1659,18 @@
 		]
 	},
 	{
+		"wd": "Q21275805",
+		"name": "Chinese expedition to Tibet",
+		"wiki": "Chinese_expedition_to_Tibet_(1720)",
+		"importance": 8,
+		"kind": "war",
+		"from": "1720",
+		"to": "1720-09",
+		"parts": [
+			"dzungar-khanate"
+		]
+	},
+	{
 		"wd": "Q338370",
 		"name": "Battle of Grengam",
 		"wiki": "Battle_of_Grengam",
@@ -1662,6 +1706,7 @@
 		"from": "1722-12",
 		"to": "1723-03-28",
 		"parts": [
+			"russian-empire",
 			"safavid-iran"
 		]
 	},
@@ -1673,6 +1718,7 @@
 		"kind": "treaty",
 		"from": "1723",
 		"parts": [
+			"russian-empire",
 			"safavid-iran"
 		]
 	},
@@ -1684,7 +1730,8 @@
 		"kind": "treaty",
 		"from": "1724-06-12",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -1755,6 +1802,7 @@
 		"kind": "battle",
 		"from": "1729-11-12",
 		"parts": [
+			"hotak-dynasty",
 			"safavid-iran"
 		]
 	},
@@ -1821,6 +1869,7 @@
 		"kind": "treaty",
 		"from": "1732-02-01",
 		"parts": [
+			"russian-empire",
 			"safavid-iran"
 		]
 	},
@@ -1978,7 +2027,8 @@
 		"to": "1739-09-18",
 		"parts": [
 			"habsburg-monarchy",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -1990,7 +2040,8 @@
 		"from": "1737-04",
 		"to": "1738-03-24",
 		"parts": [
-			"afsharid-iran"
+			"afsharid-iran",
+			"hotak-dynasty"
 		]
 	},
 	{
@@ -2107,7 +2158,8 @@
 		"kind": "treaty",
 		"from": "1739-09-18",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -2188,7 +2240,8 @@
 		"kind": "battle",
 		"from": "1740",
 		"parts": [
-			"afsharid-iran"
+			"afsharid-iran",
+			"khanate-of-bukhara"
 		]
 	},
 	{
@@ -2256,6 +2309,7 @@
 		"from": "1741",
 		"to": "1743",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -2342,6 +2396,7 @@
 		"kind": "treaty",
 		"from": "1743-08-07",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -2694,6 +2749,18 @@
 		]
 	},
 	{
+		"wd": "Q23039086",
+		"name": "Indian campaign of Ahmad Shah Durrani",
+		"wiki": "Indian_campaign_of_Ahmad_Shah_Durrani",
+		"importance": 5,
+		"kind": "war",
+		"from": "1748",
+		"to": "1767",
+		"parts": [
+			"durrani-empire"
+		]
+	},
+	{
 		"wd": "Q1136414",
 		"name": "Battle of Havana",
 		"wiki": "Battle_of_Havana_(1748)",
@@ -2849,6 +2916,18 @@
 		]
 	},
 	{
+		"wd": "Q132175133",
+		"name": "Siege of Nishapur",
+		"wiki": "Siege_of_Nishapur_(1755)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1755-06-17",
+		"to": "1755-06-24",
+		"parts": [
+			"durrani-empire"
+		]
+	},
+	{
 		"wd": "Q524828",
 		"name": "Battle of the Monongahela",
 		"wiki": "Battle_of_the_Monongahela",
@@ -2952,6 +3031,7 @@
 			"kingdom-of-prussia",
 			"landgraviate-of-hesse-kassel",
 			"principality-of-brunswick-wolfenbuttel",
+			"russian-empire",
 			"schaumburg-lippe",
 			"spanish-empire",
 			"swedish-empire"
@@ -2998,7 +3078,8 @@
 			"electorate-of-saxony",
 			"habsburg-monarchy",
 			"kingdom-of-france",
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q33143"
@@ -3094,6 +3175,7 @@
 		"to": "1762-05-22",
 		"parts": [
 			"kingdom-of-prussia",
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -3145,7 +3227,7 @@
 		"wd": "Q2888245",
 		"name": "Battle of Cap-Français",
 		"wiki": "Battle_of_Cap-Français",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1757-10-21",
 		"parts": [
@@ -3615,7 +3697,8 @@
 		"from": "1759-08-12",
 		"parts": [
 			"archduchy-of-austria",
-			"prussia"
+			"prussia",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q33143"
@@ -4134,9 +4217,14 @@
 		"to": "1864-06-02",
 		"parts": [
 			"caucasian-imamate",
+			"circassia",
 			"principality-of-guria",
 			"principality-of-mingrelia",
-			"principality-of-svaneti"
+			"principality-of-svaneti",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q23039096"
 		]
 	},
 	{
@@ -4174,7 +4262,8 @@
 			"kingdom-of-imereti",
 			"kingdom-of-kartli-kakheti",
 			"ottoman-empire",
-			"ottoman-greece"
+			"ottoman-greece",
+			"russian-empire"
 		]
 	},
 	{
@@ -4250,7 +4339,8 @@
 		"from": "1770-05-27",
 		"to": "1770-05-28",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123070"
@@ -4312,7 +4402,8 @@
 		"kind": "battle",
 		"from": "1772-11-09",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123070"
@@ -4354,7 +4445,8 @@
 		"kind": "treaty",
 		"from": "1774-07-21",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -5179,7 +5271,8 @@
 		"kind": "treaty",
 		"from": "1779-03-21",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -6070,7 +6163,8 @@
 		"kind": "treaty",
 		"from": "1783-08-04",
 		"parts": [
-			"kingdom-of-kartli-kakheti"
+			"kingdom-of-kartli-kakheti",
+			"russian-empire"
 		]
 	},
 	{
@@ -6137,6 +6231,20 @@
 		]
 	},
 	{
+		"wd": "Q14947002",
+		"name": "Chechen–Russian conflict",
+		"wiki": "Chechen–Russian_conflict",
+		"importance": 30,
+		"kind": "war",
+		"from": "1785",
+		"to": "2017",
+		"parts": [
+			"russia",
+			"russian-empire",
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q2656995",
 		"name": "Northwest Indian War",
 		"wiki": "Northwest_Indian_War",
@@ -6180,7 +6288,8 @@
 		"to": "1792-01-09",
 		"parts": [
 			"holy-roman-empire",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -6203,7 +6312,8 @@
 		"kind": "battle",
 		"from": "1787-10-12",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210"
@@ -6234,6 +6344,7 @@
 		"from": "1788-06",
 		"to": "1790-08",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -6245,7 +6356,8 @@
 		"kind": "battle",
 		"from": "1788",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210"
@@ -6259,7 +6371,8 @@
 		"kind": "battle",
 		"from": "1788-07-14",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210"
@@ -6273,6 +6386,7 @@
 		"kind": "battle",
 		"from": "1788-07-17",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -6329,7 +6443,8 @@
 		"from": "1789-08-01",
 		"parts": [
 			"habsburg-monarchy",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210"
@@ -6343,6 +6458,7 @@
 		"kind": "battle",
 		"from": "1789-08-24",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -6374,7 +6490,8 @@
 		"from": "1789-09-22",
 		"parts": [
 			"habsburg-monarchy",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210",
@@ -6402,7 +6519,8 @@
 		"from": "1790-05-18",
 		"parts": [
 			"ottoman-empire",
-			"regency-of-algiers"
+			"regency-of-algiers",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q123210"
@@ -6443,6 +6561,7 @@
 		"from": "1790-07-09",
 		"to": "1790-07-10",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -6458,7 +6577,8 @@
 		"from": "1790-09-08",
 		"to": "1790-09-09",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q698985"
@@ -6512,7 +6632,8 @@
 		"kind": "treaty",
 		"from": "1792-01-09",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -6530,6 +6651,7 @@
 			"holy-roman-empire",
 			"kingdom-of-great-britain",
 			"kingdom-of-prussia",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -6558,6 +6680,7 @@
 			"kingdom-of-sardinia",
 			"malta",
 			"ottoman-empire",
+			"russian-empire",
 			"spanish-empire"
 		]
 	},
@@ -6570,7 +6693,8 @@
 		"from": "1792-05-18",
 		"to": "1792-07-27",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		]
 	},
 	{
@@ -6581,7 +6705,8 @@
 		"kind": "battle",
 		"from": "1792-05-26",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6594,7 +6719,8 @@
 		"kind": "battle",
 		"from": "1792-06-10",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6608,7 +6734,8 @@
 		"kind": "battle",
 		"from": "1792-06-11",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6622,7 +6749,8 @@
 		"kind": "battle",
 		"from": "1792-06-14",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6636,7 +6764,8 @@
 		"kind": "battle",
 		"from": "1792-06-18",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6650,7 +6779,8 @@
 		"from": "1792-07-04",
 		"to": "1792-07-05",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6663,7 +6793,8 @@
 		"kind": "battle",
 		"from": "1792-07-14",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6677,7 +6808,8 @@
 		"kind": "battle",
 		"from": "1792-07-18",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6691,7 +6823,8 @@
 		"kind": "battle",
 		"from": "1792-07-23",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6704,7 +6837,8 @@
 		"kind": "battle",
 		"from": "1792-07-24",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6717,7 +6851,8 @@
 		"kind": "battle",
 		"from": "1792-07-26",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q1352215"
@@ -6937,7 +7072,8 @@
 		"kind": "battle",
 		"from": "1794-05-07",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		]
 	},
 	{
@@ -7008,7 +7144,8 @@
 		"kind": "battle",
 		"from": "1794-07-29",
 		"parts": [
-			"polish-lithuanian-commonwealth"
+			"polish-lithuanian-commonwealth",
+			"russian-empire"
 		]
 	},
 	{
@@ -7192,6 +7329,21 @@
 			"kingdom-of-imereti",
 			"kingdom-of-kartli-kakheti",
 			"qajar-iran"
+		]
+	},
+	{
+		"wd": "Q525097",
+		"name": "Persian Expedition of 1796",
+		"wiki": "Persian_expedition_of_1796",
+		"importance": 25,
+		"kind": "war",
+		"from": "1796-04",
+		"to": "1796-11",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q11079793"
 		]
 	},
 	{
@@ -7507,6 +7659,7 @@
 			"kingdom-of-sardinia-1720-1861",
 			"ligurian-republic",
 			"ottoman-empire",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -7652,13 +7805,14 @@
 		"wd": "Q4120811",
 		"name": "Siege of Corfu",
 		"wiki": "Siege_of_Corfu_(1798–1799)",
-		"importance": 10,
+		"importance": 11,
 		"kind": "siege",
 		"from": "1798-11-04",
 		"to": "1799-03-03",
 		"parts": [
 			"french-first-republic",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q26749"
@@ -7719,7 +7873,8 @@
 		"parts": [
 			"french-first-republic",
 			"habsburg-monarchy",
-			"helvetic-republic"
+			"helvetic-republic",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q26749"
@@ -7736,7 +7891,8 @@
 			"cisalpine-republic",
 			"french-first-republic",
 			"habsburg-monarchy",
-			"ligurian-republic"
+			"ligurian-republic",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q26749"

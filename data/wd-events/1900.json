@@ -267,6 +267,7 @@
 			"kingdom-of-italy",
 			"kingdom-of-the-netherlands",
 			"restoration-spain",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -373,6 +374,46 @@
 		]
 	},
 	{
+		"wd": "Q159950",
+		"name": "Russo-Japanese War",
+		"wiki": "Russo-Japanese_War",
+		"importance": 93,
+		"kind": "war",
+		"from": "1904-02-08",
+		"to": "1905-09-05",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q1363925",
+		"name": "Battle of Port Arthur",
+		"wiki": "Battle_of_Port_Arthur",
+		"importance": 28,
+		"kind": "battle",
+		"from": "1904-02-08",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q159950"
+		]
+	},
+	{
+		"wd": "Q1192118",
+		"name": "Battle of Chemulpo Bay",
+		"wiki": "Battle_of_Chemulpo_Bay",
+		"importance": 19,
+		"kind": "battle",
+		"from": "1904-02-09",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q159950"
+		]
+	},
+	{
 		"wd": "Q464399",
 		"name": "Entente Cordiale",
 		"wiki": "Entente_Cordiale",
@@ -396,6 +437,20 @@
 		]
 	},
 	{
+		"wd": "Q11481675",
+		"name": "Hitachi Maru Incident",
+		"wiki": "Hitachi_Maru_Incident",
+		"importance": 9,
+		"kind": "battle",
+		"from": "1904-06-15",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q159950"
+		]
+	},
+	{
 		"wd": "Q3536822",
 		"name": "Treaty of Lhasa",
 		"wiki": "Convention_of_Lhasa",
@@ -415,6 +470,17 @@
 		"from": "1904-08-11",
 		"parts": [
 			"german-empire"
+		]
+	},
+	{
+		"wd": "Q548067",
+		"name": "Treaty of Portsmouth",
+		"wiki": "Treaty_of_Portsmouth",
+		"importance": 53,
+		"kind": "treaty",
+		"from": "1905-09-05",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -1035,6 +1101,7 @@
 			"italy",
 			"montenegro",
 			"ottoman-empire",
+			"russia",
 			"serbia"
 		]
 	},
@@ -1100,7 +1167,8 @@
 			"kingdom-of-montenegro",
 			"kingdom-of-romania",
 			"kingdom-of-serbia",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -1179,6 +1247,7 @@
 			"kingdom-of-greece",
 			"kingdom-of-montenegro",
 			"kingdom-of-serbia",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -1189,7 +1258,7 @@
 		"wd": "Q361",
 		"name": "World War I",
 		"wiki": "World_War_I",
-		"importance": 267,
+		"importance": 268,
 		"kind": "war",
 		"from": "1914-07-28",
 		"to": "1918-11-11",
@@ -1412,7 +1481,8 @@
 		"to": "1914-10-31",
 		"parts": [
 			"austria-hungary",
-			"german-empire"
+			"german-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q361"
@@ -1508,7 +1578,8 @@
 		"from": "1914-10-28",
 		"parts": [
 			"french-third-republic",
-			"german-empire"
+			"german-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q361"
@@ -1748,7 +1819,8 @@
 		"from": "1915-02-18",
 		"to": "1915-03-26",
 		"parts": [
-			"german-reich"
+			"german-reich",
+			"russian-empire"
 		]
 	},
 	{
@@ -1764,6 +1836,7 @@
 			"french-third-republic",
 			"german-empire",
 			"ottoman-empire",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -1806,7 +1879,8 @@
 		"from": "1915-03-18",
 		"parts": [
 			"british-empire",
-			"france"
+			"france",
+			"russian-empire"
 		]
 	},
 	{
@@ -1874,7 +1948,8 @@
 			"british-empire",
 			"french-third-republic",
 			"german-reich",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -2094,7 +2169,8 @@
 		"kind": "battle",
 		"from": "1915",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q361"
@@ -2109,7 +2185,8 @@
 		"from": "1915-07-13",
 		"to": "1915-08-24",
 		"parts": [
-			"german-reich"
+			"german-reich",
+			"russian-empire"
 		]
 	},
 	{
@@ -2136,7 +2213,8 @@
 		"from": "1915-07-27",
 		"to": "1915-07-31",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -2210,6 +2288,7 @@
 		"to": "1915-08-19",
 		"parts": [
 			"german-empire",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -2452,7 +2531,8 @@
 		"from": "1916-02-05",
 		"to": "1916-04-15",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q361"
@@ -3125,7 +3205,8 @@
 		"to": "1917-05-09",
 		"parts": [
 			"french-third-republic",
-			"german-empire"
+			"german-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -3220,7 +3301,9 @@
 		"parts": [
 			"finland",
 			"german-empire",
-			"nazi-germany"
+			"nazi-germany",
+			"russian-soviet-federative-socialist-republic",
+			"soviet-union"
 		]
 	},
 	{
@@ -3234,6 +3317,7 @@
 		"parts": [
 			"german-empire",
 			"makhnovshchina",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"ukrainian-people-s-republic",
 			"ukrainian-soviet-socialist-republic"
@@ -3494,6 +3578,18 @@
 		]
 	},
 	{
+		"wd": "Q79911",
+		"name": "Russian Civil War",
+		"wiki": "Russian_Civil_War",
+		"importance": 105,
+		"kind": "war",
+		"from": "1917-11-07",
+		"to": "1922-10-25",
+		"parts": [
+			"russian-soviet-federative-socialist-republic"
+		]
+	},
+	{
 		"wd": "Q4871819",
 		"name": "Battle of Mughar Ridge",
 		"wiki": "Battle_of_Mughar_Ridge",
@@ -3628,10 +3724,12 @@
 		"to": "1918-05-15",
 		"parts": [
 			"finland",
-			"finnish-socialist-workers-republic"
+			"finnish-socialist-workers-republic",
+			"russian-soviet-federative-socialist-republic"
 		],
 		"partOf": [
-			"Q361"
+			"Q361",
+			"Q79911"
 		]
 	},
 	{
@@ -3662,6 +3760,22 @@
 		]
 	},
 	{
+		"wd": "Q673271",
+		"name": "Ice Cruise of the Baltic Fleet",
+		"wiki": "Ice_Cruise_of_the_Baltic_Fleet",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1918-02",
+		"to": "1918-05",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q361",
+			"Q79911"
+		]
+	},
+	{
 		"wd": "Q122371",
 		"name": "Treaty of Brest-Litovsk",
 		"wiki": "Treaty_of_Brest-Litovsk",
@@ -3672,7 +3786,8 @@
 			"austria-hungary",
 			"german-empire",
 			"kingdom-of-bulgaria",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-socialist-federative-soviet-republic"
 		],
 		"partOf": [
 			"Q361"
@@ -3686,7 +3801,11 @@
 		"from": "1918-03",
 		"to": "1920-10-14",
 		"parts": [
-			"finland"
+			"finland",
+			"russian-soviet-federative-socialist-republic"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -3961,6 +4080,7 @@
 		"to": "1920-03",
 		"parts": [
 			"french-third-republic",
+			"russian-soviet-federative-socialist-republic",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -3979,15 +4099,20 @@
 			"commune-of-the-working-people-of-estonia",
 			"czechoslovakia",
 			"estonia",
+			"far-eastern-republic",
 			"french-third-republic",
 			"kingdom-of-greece",
 			"kingdom-of-italy",
 			"kingdom-of-romania",
 			"kingdom-of-serbia",
 			"latvian-socialist-soviet-republic",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"ukrainian-soviet-socialist-republic",
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4000,7 +4125,11 @@
 		"to": "1920",
 		"parts": [
 			"democratic-republic-of-georgia",
+			"russian-soviet-federative-socialist-republic",
 			"transcaucasian-democratic-federative-republic"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4072,14 +4201,31 @@
 		"from": "1918-08",
 		"to": "1920-07",
 		"parts": [
+			"bogd-khanate-of-mongolia",
+			"far-eastern-republic",
 			"first-czechoslovak-republic",
 			"french-third-republic",
 			"kingdom-of-italy",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
 			"Q2001082"
+		]
+	},
+	{
+		"wd": "Q11153274",
+		"name": "Battle of Lake Baikal",
+		"wiki": "Battle_of_Lake_Baikal",
+		"importance": 11,
+		"kind": "battle",
+		"from": "1918-08-16",
+		"parts": [
+			"russian-soviet-federative-socialist-republic"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4549,6 +4695,9 @@
 		"to": "1919-03",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4560,7 +4709,11 @@
 		"from": "1918-11-28",
 		"to": "1920-01-03",
 		"parts": [
-			"estonia"
+			"estonia",
+			"russian-soviet-federative-socialist-republic"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4602,6 +4755,7 @@
 		"to": "1919-08",
 		"parts": [
 			"lithuania",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic"
 		]
 	},
@@ -4615,6 +4769,7 @@
 		"to": "1919-08",
 		"parts": [
 			"lithuania",
+			"russian-soviet-federative-socialist-republic",
 			"socialist-soviet-republic-of-lithuania-and-belorussia",
 			"weimar-republic"
 		],
@@ -4673,9 +4828,13 @@
 		"to": "1921-03",
 		"parts": [
 			"byelorussian-soviet-socialist-republic",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"socialist-soviet-republic-of-lithuania-and-belorussia",
 			"ukrainian-soviet-socialist-republic"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4686,6 +4845,7 @@
 		"kind": "war",
 		"from": "1919-04",
 		"parts": [
+			"russian-socialist-federative-soviet-republic",
 			"ukrainian-people-s-republic"
 		]
 	},
@@ -4698,6 +4858,7 @@
 		"from": "1919-05-06",
 		"to": "1919-08-08",
 		"parts": [
+			"afghanistan",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -4730,7 +4891,11 @@
 		"kind": "war",
 		"from": "1919-06-16",
 		"parts": [
+			"soviet-union",
 			"ukraine"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4772,7 +4937,8 @@
 		"kind": "treaty",
 		"from": "1919-08-08",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"emirate-of-afghanistan"
 		]
 	},
 	{
@@ -4799,6 +4965,9 @@
 		"to": "1919-11-14",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q79911"
 		]
 	},
 	{
@@ -4854,7 +5023,8 @@
 		"kind": "treaty",
 		"from": "1920-02-02",
 		"parts": [
-			"estonia"
+			"estonia",
+			"russian-soviet-federative-socialist-republic"
 		]
 	},
 	{
@@ -4918,7 +5088,8 @@
 		"kind": "treaty",
 		"from": "1920-07-12",
 		"parts": [
-			"lithuania"
+			"lithuania",
+			"russian-soviet-federative-socialist-republic"
 		]
 	},
 	{
@@ -4974,10 +5145,12 @@
 		"from": "1920-09-24",
 		"to": "1920-11-29",
 		"parts": [
-			"first-republic-of-armenia"
+			"first-republic-of-armenia",
+			"russian-soviet-federative-socialist-republic"
 		],
 		"partOf": [
-			"Q234738"
+			"Q234738",
+			"Q79911"
 		]
 	},
 	{
@@ -5000,7 +5173,8 @@
 		"kind": "treaty",
 		"from": "1920-10-14",
 		"parts": [
-			"finland"
+			"finland",
+			"russian-socialist-federative-soviet-republic"
 		]
 	},
 	{
@@ -5048,7 +5222,8 @@
 		"from": "1921-02",
 		"to": "1921-04",
 		"parts": [
-			"republic-of-mountainous-armenia"
+			"republic-of-mountainous-armenia",
+			"russian-soviet-federative-socialist-republic"
 		]
 	},
 	{
@@ -5059,7 +5234,19 @@
 		"kind": "treaty",
 		"from": "1921-02-26",
 		"parts": [
-			"iran"
+			"iran",
+			"russian-soviet-federative-socialist-republic"
+		]
+	},
+	{
+		"wd": "Q60850698",
+		"name": "1921 Russia-Afghanistan Treaty",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "1921-02-28",
+		"parts": [
+			"emirate-of-afghanistan",
+			"russian-soviet-federative-socialist-republic"
 		]
 	},
 	{
@@ -5085,6 +5272,7 @@
 		"kind": "treaty",
 		"from": "1921-03-16",
 		"parts": [
+			"russian-socialist-federative-soviet-republic",
 			"united-kingdom"
 		]
 	},
@@ -5097,6 +5285,7 @@
 		"from": "1921-03-18",
 		"parts": [
 			"byelorussian-soviet-socialist-republic",
+			"russian-soviet-federative-socialist-republic",
 			"second-polish-republic",
 			"ukrainian-soviet-socialist-republic"
 		]
@@ -5227,6 +5416,7 @@
 		"kind": "treaty",
 		"from": "1922-04-16",
 		"parts": [
+			"russian-socialist-federative-soviet-republic",
 			"weimar-republic"
 		]
 	},
@@ -5281,6 +5471,7 @@
 		"to": "1991-12-08",
 		"parts": [
 			"byelorussian-soviet-socialist-republic",
+			"russian-socialist-federative-soviet-republic",
 			"transcaucasian-socialist-federative-soviet-republic",
 			"ukrainian-soviet-socialist-republic"
 		]
@@ -5343,6 +5534,17 @@
 		]
 	},
 	{
+		"wd": "Q2625552",
+		"name": "Soviet–Japanese Basic Convention",
+		"wiki": "Soviet–Japanese_Basic_Convention",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1925-02-26",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q2888031",
 		"name": "Battle of Ouergha",
 		"importance": 6,
@@ -5386,6 +5588,19 @@
 		]
 	},
 	{
+		"wd": "Q65065597",
+		"name": "Urtatagai conflict",
+		"wiki": "Urtatagai_conflict_(1925–1926)",
+		"importance": 6,
+		"kind": "war",
+		"from": "1925-11-27",
+		"to": "1926-09-15",
+		"parts": [
+			"emirate-of-afghanistan",
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q8187831",
 		"name": "Convention of Limits (1926)",
 		"wiki": "Convention_of_Limits_(1926)",
@@ -5422,6 +5637,30 @@
 		]
 	},
 	{
+		"wd": "Q10952572",
+		"name": "Afghan Civil War (1928–1929)",
+		"wiki": "Afghan_Civil_War_(1928–1929)",
+		"importance": 15,
+		"kind": "war",
+		"from": "1928-11-14",
+		"to": "1929-10-13",
+		"parts": [
+			"kingdom-of-afghanistan"
+		]
+	},
+	{
+		"wd": "Q2527587",
+		"name": "Kazym Rebellion",
+		"wiki": "Kazym_rebellion",
+		"importance": 10,
+		"kind": "war",
+		"from": "1931",
+		"to": "1934",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q2633504",
 		"name": "Soviet–Finnish Non-Aggression Pact",
 		"wiki": "Soviet–Finnish_Non-Aggression_Pact",
@@ -5429,7 +5668,21 @@
 		"kind": "treaty",
 		"from": "1932-01-21",
 		"parts": [
-			"finland"
+			"finland",
+			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q696389",
+		"name": "Soviet–Japanese border conflicts",
+		"wiki": "Soviet–Japanese_border_conflicts",
+		"importance": 32,
+		"kind": "war",
+		"from": "1932-03-01",
+		"to": "1939-09-16",
+		"parts": [
+			"mongolian-people-s-republic",
+			"soviet-union"
 		]
 	},
 	{
@@ -5440,7 +5693,8 @@
 		"kind": "treaty",
 		"from": "1932-11-29",
 		"parts": [
-			"france"
+			"france",
+			"soviet-union"
 		]
 	},
 	{
@@ -5462,7 +5716,8 @@
 		"kind": "treaty",
 		"from": "1933-09-02",
 		"parts": [
-			"kingdom-of-italy"
+			"kingdom-of-italy",
+			"soviet-union"
 		]
 	},
 	{
@@ -5513,7 +5768,8 @@
 		"kind": "treaty",
 		"from": "1935-05-02",
 		"parts": [
-			"france"
+			"france",
+			"soviet-union"
 		]
 	},
 	{
@@ -5633,6 +5889,17 @@
 		]
 	},
 	{
+		"wd": "Q716159",
+		"name": "Sino-Soviet Non-Aggression Pact",
+		"wiki": "Sino-Soviet_Non-Aggression_Pact",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1937-08-21",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q1764042",
 		"name": "Battle of Cape Palos",
 		"wiki": "Battle_of_Cape_Palos_(1938)",
@@ -5686,6 +5953,22 @@
 		]
 	},
 	{
+		"wd": "Q188925",
+		"name": "Battles of Khalkhin Gol",
+		"wiki": "Battles_of_Khalkhin_Gol",
+		"importance": 49,
+		"kind": "battle",
+		"from": "1939-05-11",
+		"to": "1939-09-16",
+		"parts": [
+			"mongolian-people-s-republic",
+			"soviet-union"
+		],
+		"partOf": [
+			"Q696389"
+		]
+	},
+	{
 		"wd": "Q2060478",
 		"name": "German–Estonian Non-Aggression Pact",
 		"wiki": "German–Estonian_Non-Aggression_Pact",
@@ -5735,7 +6018,8 @@
 		"from": "1939-08-23",
 		"to": "1941-06-22",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -5757,7 +6041,7 @@
 		"wd": "Q362",
 		"name": "World War II",
 		"wiki": "World_War_II",
-		"importance": 292,
+		"importance": 293,
 		"kind": "war",
 		"from": "1939-09-01",
 		"to": "1945-09-02",
@@ -5828,7 +6112,8 @@
 		"from": "1939-09-17",
 		"to": "1939-10-06",
 		"parts": [
-			"poland"
+			"poland",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q362"
@@ -5843,7 +6128,8 @@
 		"from": "1939-09-28",
 		"parts": [
 			"german-reich",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -5854,7 +6140,8 @@
 		"kind": "treaty",
 		"from": "1939-09-28",
 		"parts": [
-			"estonia"
+			"estonia",
+			"soviet-union"
 		]
 	},
 	{
@@ -5865,7 +6152,8 @@
 		"kind": "treaty",
 		"from": "1939-10-05",
 		"parts": [
-			"latvia"
+			"latvia",
+			"soviet-union"
 		]
 	},
 	{
@@ -5876,7 +6164,8 @@
 		"kind": "treaty",
 		"from": "1939-10-10",
 		"parts": [
-			"lithuania"
+			"lithuania",
+			"soviet-union"
 		]
 	},
 	{
@@ -5888,7 +6177,8 @@
 		"from": "1939-11-30",
 		"to": "1940-03-13",
 		"parts": [
-			"finland"
+			"finland",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q362"
@@ -5927,7 +6217,8 @@
 		"from": "1940-01-01",
 		"to": "1940-01-07",
 		"parts": [
-			"finland"
+			"finland",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q134949"
@@ -5941,7 +6232,8 @@
 		"kind": "treaty",
 		"from": "1940-02-11",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -5981,7 +6273,8 @@
 		"kind": "treaty",
 		"from": "1940-03-12",
 		"parts": [
-			"finland"
+			"finland",
+			"soviet-union"
 		]
 	},
 	{
@@ -6497,7 +6790,8 @@
 		"from": "1940-11",
 		"parts": [
 			"kingdom-of-italy",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -6564,7 +6858,8 @@
 		"kind": "treaty",
 		"from": "1941-01-10",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -6664,6 +6959,17 @@
 		],
 		"partOf": [
 			"Q362"
+		]
+	},
+	{
+		"wd": "Q696256",
+		"name": "Soviet–Japanese Neutrality Pact",
+		"wiki": "Soviet–Japanese_Neutrality_Pact",
+		"importance": 35,
+		"kind": "treaty",
+		"from": "1941-04-13",
+		"parts": [
+			"soviet-union"
 		]
 	},
 	{
@@ -6807,7 +7113,8 @@
 			"hungary",
 			"kingdom-of-romania",
 			"nazi-germany",
-			"slovak-republic-1939-1945"
+			"slovak-republic-1939-1945",
+			"soviet-union"
 		]
 	},
 	{
@@ -6823,7 +7130,8 @@
 			"kingdom-of-hungary",
 			"kingdom-of-romania",
 			"nazi-germany",
-			"slovak-republic-1939-1945"
+			"slovak-republic-1939-1945",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -6839,7 +7147,8 @@
 		"to": "1944-09-19",
 		"parts": [
 			"finland",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266",
@@ -6882,7 +7191,8 @@
 		"from": "1941-07-10",
 		"to": "1941-09-10",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q83055"
@@ -6896,6 +7206,7 @@
 		"kind": "treaty",
 		"from": "1941-07-12",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -6907,7 +7218,8 @@
 		"kind": "treaty",
 		"from": "1941-07-30",
 		"parts": [
-			"poland"
+			"poland",
+			"soviet-union"
 		]
 	},
 	{
@@ -6919,6 +7231,7 @@
 		"from": "1941-08-25",
 		"to": "1941-09-17",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -6949,7 +7262,8 @@
 			"independent-state-of-croatia",
 			"kingdom-of-italy",
 			"kingdom-of-romania",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7002,6 +7316,7 @@
 		"to": "1945-09-02",
 		"parts": [
 			"netherlands",
+			"soviet-union",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -7328,7 +7643,7 @@
 		"wd": "Q669528",
 		"name": "Baedeker Blitz",
 		"wiki": "Baedeker_Blitz",
-		"importance": 12,
+		"importance": 13,
 		"kind": "war",
 		"from": "1942-04",
 		"to": "1942-05",
@@ -7383,6 +7698,7 @@
 		"kind": "treaty",
 		"from": "1942-05-26",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -7395,7 +7711,8 @@
 		"from": "1942-06-01",
 		"to": "1942-11-24",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7437,7 +7754,8 @@
 		"from": "1942-07-23",
 		"to": "1942-08-11",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7469,7 +7787,8 @@
 			"independent-state-of-croatia",
 			"kingdom-of-hungary-1920-1946",
 			"kingdom-of-italy",
-			"kingdom-of-romania"
+			"kingdom-of-romania",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7626,7 +7945,8 @@
 		"kind": "battle",
 		"from": "1943-07-12",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q362"
@@ -7697,7 +8017,8 @@
 			"kingdom-of-hungary-1920-1946",
 			"kingdom-of-italy",
 			"kingdom-of-romania",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7795,6 +8116,7 @@
 		"kind": "treaty",
 		"from": "1943-10-30",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -7887,7 +8209,8 @@
 		"from": "1944-01-24",
 		"to": "1944-02-17",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		]
 	},
 	{
@@ -7899,7 +8222,8 @@
 		"from": "1944-02-02",
 		"to": "1944-08-10",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -7930,6 +8254,18 @@
 		],
 		"partOf": [
 			"Q362"
+		]
+	},
+	{
+		"wd": "Q9173032",
+		"name": "Battle of Gurby",
+		"wiki": "Battle_of_Gurby",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1944-04-21",
+		"to": "1944-04-25",
+		"parts": [
+			"soviet-union"
 		]
 	},
 	{
@@ -8140,7 +8476,8 @@
 		"from": "1944-08-01",
 		"to": "1944-08-10",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -8279,7 +8616,8 @@
 		"to": "1944-11-24",
 		"parts": [
 			"kingdom-of-bulgaria",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -8295,7 +8633,8 @@
 		"to": "1945-04-25",
 		"parts": [
 			"finland",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q362"
@@ -8349,6 +8688,7 @@
 		"from": "1944-09-19",
 		"parts": [
 			"finland",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -8408,7 +8748,8 @@
 		"parts": [
 			"kingdom-of-hungary",
 			"kingdom-of-romania",
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -8423,7 +8764,8 @@
 		"from": "1944-10-07",
 		"to": "1944-10-31",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266",
@@ -8524,7 +8866,8 @@
 		"from": "1945-01-23",
 		"to": "1945-05-06",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -8584,7 +8927,7 @@
 		"wd": "Q192660",
 		"name": "Battle of Okinawa",
 		"wiki": "Battle_of_Okinawa",
-		"importance": 59,
+		"importance": 60,
 		"kind": "battle",
 		"from": "1945-04-01",
 		"to": "1945-06-23",
@@ -8660,7 +9003,8 @@
 		"from": "1945-04-16",
 		"to": "1945-05-02",
 		"parts": [
-			"nazi-germany"
+			"nazi-germany",
+			"soviet-union"
 		],
 		"partOf": [
 			"Q189266"
@@ -8776,6 +9120,18 @@
 		]
 	},
 	{
+		"wd": "Q8683",
+		"name": "Cold War",
+		"wiki": "Cold_War",
+		"importance": 210,
+		"kind": "war",
+		"from": "1945",
+		"to": "1991-12-25",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q151187",
 		"name": "Potsdam Conference",
 		"wiki": "Potsdam_Conference",
@@ -8784,6 +9140,7 @@
 		"from": "1945-07-17",
 		"to": "1945-08-02",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -8795,7 +9152,31 @@
 		"kind": "treaty",
 		"from": "1945-08-08",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q6165880",
+		"name": "Soviet invasion of Manchuria",
+		"wiki": "Soviet_invasion_of_Manchuria",
+		"importance": 44,
+		"kind": "war",
+		"from": "1945-08-09",
+		"to": "1945-08-20",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q844551",
+		"name": "Sino-Soviet Treaty of Friendship and Alliance",
+		"wiki": "Sino-Soviet_Treaty_of_Friendship_and_Alliance",
+		"importance": 13,
+		"kind": "treaty",
+		"from": "1945-08-14",
+		"parts": [
+			"soviet-union"
 		]
 	},
 	{
@@ -8821,6 +9202,7 @@
 		"from": "1945-09-02",
 		"parts": [
 			"netherlands",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -8857,6 +9239,17 @@
 		]
 	},
 	{
+		"wd": "Q9348145",
+		"name": "Polish–Soviet border agreement of August 1945",
+		"wiki": "Polish–Soviet_border_agreement_of_August_1945",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1946-02-05",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q1333894",
 		"name": "Ho–Sainteny agreement",
 		"wiki": "Ho–Sainteny_Agreement",
@@ -8877,6 +9270,9 @@
 		"to": "1949-10-16",
 		"parts": [
 			"kingdom-of-greece"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -8887,7 +9283,8 @@
 		"kind": "battle",
 		"from": "1946-05-27",
 		"parts": [
-			"polish-people-s-republic"
+			"polish-people-s-republic",
+			"soviet-union"
 		]
 	},
 	{
@@ -8914,6 +9311,7 @@
 			"france",
 			"kingdom-of-the-netherlands",
 			"norway",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -8929,7 +9327,8 @@
 			"french-fourth-republic"
 		],
 		"partOf": [
-			"Q2342102"
+			"Q2342102",
+			"Q8683"
 		]
 	},
 	{
@@ -8946,6 +9345,7 @@
 			"hungary",
 			"italy",
 			"romania",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -8961,6 +9361,20 @@
 		],
 		"partOf": [
 			"Q322943"
+		]
+	},
+	{
+		"wd": "Q1413732",
+		"name": "Kashmir conflict",
+		"wiki": "Kashmir_conflict",
+		"importance": 60,
+		"kind": "war",
+		"from": "1947-10-22",
+		"parts": [
+			"pakistan"
+		],
+		"partOf": [
+			"Q3119132"
 		]
 	},
 	{
@@ -8999,7 +9413,8 @@
 		"kind": "treaty",
 		"from": "1948-04-06",
 		"parts": [
-			"finland"
+			"finland",
+			"soviet-union"
 		]
 	},
 	{
@@ -9045,10 +9460,33 @@
 		]
 	},
 	{
+		"wd": "Q4072719",
+		"name": "Afghanistan–Pakistan border skirmishes",
+		"wiki": "Afghanistan–Pakistan_border_skirmishes",
+		"importance": 14,
+		"kind": "war",
+		"from": "1949",
+		"parts": [
+			"afghanistan",
+			"pakistan"
+		]
+	},
+	{
+		"wd": "Q1208440",
+		"name": "Sino-Soviet Treaty of Friendship, Alliance and Mutual Assistance",
+		"wiki": "Sino-Soviet_Treaty_of_Friendship,_Alliance_and_Mutual_Assistance",
+		"importance": 16,
+		"kind": "treaty",
+		"from": "1950-02-14",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q8663",
 		"name": "Korean War",
 		"wiki": "Korean_War",
-		"importance": 145,
+		"importance": 146,
 		"kind": "war",
 		"from": "1950-06-25",
 		"to": "1953-07-27",
@@ -9058,8 +9496,12 @@
 			"greece",
 			"luxembourg",
 			"netherlands",
+			"soviet-union",
 			"turkey",
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -9171,7 +9613,8 @@
 		"kind": "treaty",
 		"from": "1951-02-15",
 		"parts": [
-			"polish-people-s-republic"
+			"polish-people-s-republic",
+			"soviet-union"
 		]
 	},
 	{
@@ -9268,6 +9711,7 @@
 			"hungary",
 			"israel",
 			"italy",
+			"kazakhstan",
 			"kuwait",
 			"lebanon",
 			"liechtenstein",
@@ -9278,9 +9722,11 @@
 			"netherlands",
 			"north-macedonia",
 			"norway",
+			"pakistan",
 			"poland",
 			"portugal",
 			"republic-of-ireland",
+			"russia",
 			"saudi-arabia",
 			"serbia",
 			"slovakia",
@@ -9432,6 +9878,7 @@
 		"parts": [
 			"austria",
 			"france",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -9452,6 +9899,17 @@
 			"poland",
 			"sweden",
 			"switzerland"
+		]
+	},
+	{
+		"wd": "Q1062468",
+		"name": "Soviet–Japanese Joint Declaration of 1956",
+		"wiki": "Soviet–Japanese_Joint_Declaration_of_1956",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1956-10-19",
+		"parts": [
+			"soviet-union"
 		]
 	},
 	{
@@ -9484,7 +9942,7 @@
 		"wd": "Q49101",
 		"name": "Suez Crisis",
 		"wiki": "Suez_Crisis",
-		"importance": 87,
+		"importance": 88,
 		"kind": "war",
 		"from": "1956-10-29",
 		"to": "1956-11-07",
@@ -9493,6 +9951,9 @@
 			"france",
 			"israel",
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -9553,6 +10014,17 @@
 		"to": "1961-04",
 		"parts": [
 			"france"
+		]
+	},
+	{
+		"wd": "Q1661917",
+		"name": "Indus Waters Treaty",
+		"wiki": "Indus_Waters_Treaty",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1960",
+		"parts": [
+			"pakistan"
 		]
 	},
 	{
@@ -9652,6 +10124,7 @@
 		"kind": "treaty",
 		"from": "1963-08-05",
 		"parts": [
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -9681,6 +10154,9 @@
 			"egypt",
 			"federation-of-south-arabia",
 			"yemen-arab-republic"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -9711,6 +10187,33 @@
 		]
 	},
 	{
+		"wd": "Q233583",
+		"name": "Indo-Pakistani War of 1965",
+		"wiki": "India–Pakistan_war_of_1965",
+		"importance": 60,
+		"kind": "war",
+		"from": "1965-08",
+		"to": "1965-09-23",
+		"parts": [
+			"pakistan"
+		],
+		"partOf": [
+			"Q1413732",
+			"Q3119132"
+		]
+	},
+	{
+		"wd": "Q2321680",
+		"name": "Tashkent Declaration",
+		"wiki": "Tashkent_Declaration",
+		"importance": 32,
+		"kind": "treaty",
+		"from": "1966-01-10",
+		"parts": [
+			"pakistan"
+		]
+	},
+	{
 		"wd": "Q4438375",
 		"name": "Battle of Mount Handrin",
 		"wiki": "Battle_of_Mount_Handrin",
@@ -9726,7 +10229,7 @@
 		"wd": "Q49077",
 		"name": "Six-Day War",
 		"wiki": "Six-Day_War",
-		"importance": 110,
+		"importance": 111,
 		"kind": "war",
 		"from": "1967-06-05",
 		"to": "1967-06-10",
@@ -9751,7 +10254,11 @@
 			"egypt",
 			"israel",
 			"jordan",
+			"soviet-union",
 			"syria"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -9796,6 +10303,7 @@
 			"portugal",
 			"republic-of-ireland",
 			"romania",
+			"russia",
 			"spain",
 			"sweden",
 			"switzerland",
@@ -9828,9 +10336,11 @@
 			"bulgaria",
 			"egypt",
 			"kuwait",
+			"pakistan",
 			"poland",
 			"republic-of-ireland",
 			"socialist-federal-republic-of-yugoslavia",
+			"soviet-union",
 			"west-germany"
 		]
 	},
@@ -9857,6 +10367,7 @@
 			"netherlands",
 			"norway",
 			"portugal",
+			"russia",
 			"spain",
 			"sweden",
 			"switzerland"
@@ -9886,12 +10397,28 @@
 			"poland",
 			"portugal",
 			"romania",
+			"russia",
 			"san-marino",
 			"spain",
 			"sweden",
 			"switzerland",
 			"ukraine",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q244932",
+		"name": "Sino-Soviet border conflict",
+		"wiki": "Sino-Soviet_border_conflict",
+		"importance": 46,
+		"kind": "war",
+		"from": "1969-03-02",
+		"to": "1969-09-11",
+		"parts": [
+			"soviet-union"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -9904,6 +10431,19 @@
 		"to": "1969-08-14",
 		"parts": [
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q837755",
+		"name": "Tielieketi military incident",
+		"importance": 6,
+		"kind": "war",
+		"from": "1969-08-13",
+		"parts": [
+			"soviet-union"
+		],
+		"partOf": [
+			"Q244932"
 		]
 	},
 	{
@@ -9931,6 +10471,7 @@
 			"norway",
 			"republic-of-ireland",
 			"romania",
+			"russia",
 			"serbia",
 			"sweden",
 			"switzerland",
@@ -9968,6 +10509,22 @@
 		]
 	},
 	{
+		"wd": "Q371394",
+		"name": "Bangladesh Liberation War",
+		"wiki": "Bangladesh_Liberation_War",
+		"importance": 67,
+		"kind": "war",
+		"from": "1971-03-26",
+		"to": "1971-12-16",
+		"parts": [
+			"pakistan",
+			"soviet-union"
+		],
+		"partOf": [
+			"Q8683"
+		]
+	},
+	{
 		"wd": "Q519875",
 		"name": "Four Power Agreement on Berlin",
 		"wiki": "Four_Power_Agreement_on_Berlin",
@@ -9976,6 +10533,7 @@
 		"from": "1971-09-03",
 		"parts": [
 			"france",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -10005,6 +10563,22 @@
 			"sweden",
 			"switzerland",
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q1922071",
+		"name": "Indo-Pakistani War of 1971",
+		"wiki": "India–Pakistan_war_of_1971",
+		"importance": 51,
+		"kind": "war",
+		"from": "1971-12-03",
+		"to": "1971-12-16",
+		"parts": [
+			"pakistan"
+		],
+		"partOf": [
+			"Q3119132",
+			"Q371394"
 		]
 	},
 	{
@@ -10049,7 +10623,7 @@
 		"wd": "Q49100",
 		"name": "Yom Kippur War",
 		"wiki": "Yom_Kippur_War",
-		"importance": 96,
+		"importance": 97,
 		"kind": "war",
 		"from": "1973-10-06",
 		"to": "1973-10-26",
@@ -10131,10 +10705,23 @@
 			"people-s-socialist-republic-of-albania",
 			"polish-people-s-republic",
 			"socialist-republic-of-romania",
+			"soviet-union",
 			"united-kingdom"
 		],
 		"partOf": [
-			"Q2342102"
+			"Q2342102",
+			"Q8683"
+		]
+	},
+	{
+		"wd": "Q4806265",
+		"name": "Asia-Pacific Trade Agreement",
+		"wiki": "Asia-Pacific_Trade_Agreement",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1975-07-31",
+		"parts": [
+			"mongolia"
 		]
 	},
 	{
@@ -10191,6 +10778,7 @@
 			"luxembourg",
 			"netherlands",
 			"norway",
+			"russia",
 			"spain",
 			"sweden",
 			"switzerland",
@@ -10218,7 +10806,11 @@
 		"from": "1977-07-23",
 		"to": "1978-03-23",
 		"parts": [
-			"south-yemen"
+			"south-yemen",
+			"soviet-union"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -10317,6 +10909,35 @@
 		]
 	},
 	{
+		"wd": "Q83085",
+		"name": "Soviet-Afghan War",
+		"wiki": "Soviet–Afghan_War",
+		"importance": 101,
+		"kind": "war",
+		"from": "1979-12-25",
+		"to": "1989-02-15",
+		"parts": [
+			"democratic-republic-of-afghanistan",
+			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q3080960",
+		"name": "Siege of Khost",
+		"wiki": "Siege_of_Khost",
+		"importance": 10,
+		"kind": "siege",
+		"from": "1980-01",
+		"to": "1991-04-11",
+		"parts": [
+			"democratic-republic-of-afghanistan",
+			"soviet-union"
+		],
+		"partOf": [
+			"Q83085"
+		]
+	},
+	{
 		"wd": "Q7509799",
 		"name": "Siege of Aleppo",
 		"wiki": "Siege_of_Aleppo_(1980)",
@@ -10351,7 +10972,8 @@
 		"parts": [
 			"france",
 			"iran",
-			"iraq"
+			"iraq",
+			"soviet-union"
 		]
 	},
 	{
@@ -10568,6 +11190,7 @@
 			"portugal",
 			"qatar",
 			"romania",
+			"russia",
 			"slovakia",
 			"spain",
 			"switzerland"
@@ -10782,6 +11405,18 @@
 		]
 	},
 	{
+		"wd": "Q169401",
+		"name": "Intermediate-Range Nuclear Forces Treaty",
+		"wiki": "Intermediate-Range_Nuclear_Forces_Treaty",
+		"importance": 46,
+		"kind": "treaty",
+		"from": "1987-12-08",
+		"parts": [
+			"russia",
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q381375",
 		"name": "First Nagorno-Karabakh War",
 		"wiki": "First_Nagorno-Karabakh_War",
@@ -10794,7 +11429,21 @@
 			"armenian-soviet-socialist-republic",
 			"azerbaijan",
 			"azerbaijan-soviet-socialist-republic",
-			"republic-of-artsakh"
+			"republic-of-artsakh",
+			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q957806",
+		"name": "Genuuva Accords",
+		"wiki": "Geneva_Accords_(1988)",
+		"importance": 15,
+		"kind": "treaty",
+		"from": "1988-04-14",
+		"parts": [
+			"afghanistan",
+			"pakistan",
+			"soviet-union"
 		]
 	},
 	{
@@ -10837,10 +11486,21 @@
 		]
 	},
 	{
+		"wd": "Q4585900",
+		"name": "1990 Chemical Weapons Accord",
+		"wiki": "1990_Chemical_Weapons_Accord",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1990",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q37643",
 		"name": "Gulf War",
 		"wiki": "Gulf_War",
-		"importance": 114,
+		"importance": 115,
 		"kind": "war",
 		"from": "1990-08-02",
 		"to": "1991-02-28",
@@ -10879,6 +11539,7 @@
 			"east-germany",
 			"france",
 			"germany",
+			"soviet-union",
 			"united-kingdom",
 			"west-germany"
 		]
@@ -10905,6 +11566,7 @@
 		"to": "1992-07-21",
 		"parts": [
 			"moldova",
+			"russia",
 			"ukraine"
 		]
 	},
@@ -10931,9 +11593,13 @@
 			"poland",
 			"portugal",
 			"romania",
+			"soviet-union",
 			"spain",
 			"turkey",
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -11044,6 +11710,28 @@
 		]
 	},
 	{
+		"wd": "Q4587095",
+		"name": "1991 Sino-Soviet Border Agreement",
+		"wiki": "1991_Sino-Soviet_Border_Agreement",
+		"importance": 7,
+		"kind": "treaty",
+		"from": "1991-05-16",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
+		"wd": "Q931492",
+		"name": "START I",
+		"wiki": "START_I",
+		"importance": 34,
+		"kind": "treaty",
+		"from": "1991-07-31",
+		"parts": [
+			"soviet-union"
+		]
+	},
+	{
 		"wd": "Q15092854",
 		"name": "1991 Paris Peace Accords",
 		"wiki": "1991_Paris_Peace_Agreements",
@@ -11052,6 +11740,7 @@
 		"from": "1991-10-23",
 		"parts": [
 			"france",
+			"soviet-union",
 			"united-kingdom"
 		]
 	},
@@ -11074,6 +11763,23 @@
 		]
 	},
 	{
+		"wd": "Q1122110",
+		"name": "Tajikistani Civil War",
+		"wiki": "Tajikistani_Civil_War",
+		"importance": 44,
+		"kind": "war",
+		"from": "1992-05-05",
+		"to": "1997-06-27",
+		"parts": [
+			"islamic-state-of-afghanistan",
+			"kazakhstan",
+			"kyrgyzstan",
+			"russia",
+			"tajikistan",
+			"uzbekistan"
+		]
+	},
+	{
 		"wd": "Q4263317",
 		"name": "Lisbon Protocol",
 		"wiki": "Lisbon_Protocol",
@@ -11082,6 +11788,8 @@
 		"from": "1992-05-23",
 		"parts": [
 			"belarus",
+			"kazakhstan",
+			"russia",
 			"ukraine"
 		]
 	},
@@ -11107,7 +11815,8 @@
 		"kind": "treaty",
 		"from": "1992-06-24",
 		"parts": [
-			"georgia-country"
+			"georgia-country",
+			"russia"
 		]
 	},
 	{
@@ -11135,7 +11844,8 @@
 		"from": "1992-08-14",
 		"to": "1993-09-27",
 		"parts": [
-			"georgia-country"
+			"georgia-country",
+			"russia"
 		]
 	},
 	{
@@ -11161,6 +11871,7 @@
 		"kind": "treaty",
 		"from": "1993-09-03",
 		"parts": [
+			"russia",
 			"ukraine"
 		]
 	},
@@ -11263,6 +11974,7 @@
 			"netherlands",
 			"poland",
 			"portugal",
+			"russia",
 			"slovakia",
 			"slovenia",
 			"spain",
@@ -11309,6 +12021,7 @@
 		"kind": "treaty",
 		"from": "1994-12-05",
 		"parts": [
+			"russia",
 			"ukraine",
 			"united-kingdom"
 		]
@@ -11322,7 +12035,11 @@
 		"from": "1994-12-11",
 		"to": "1996-08-31",
 		"parts": [
-			"chechen-republic-of-ichkeria"
+			"chechen-republic-of-ichkeria",
+			"russia"
+		],
+		"partOf": [
+			"Q14947002"
 		]
 	},
 	{
@@ -11334,7 +12051,8 @@
 		"from": "1994-12-12",
 		"to": "1994-12-22",
 		"parts": [
-			"chechen-republic-of-ichkeria"
+			"chechen-republic-of-ichkeria",
+			"russia"
 		],
 		"partOf": [
 			"Q29269"
@@ -11348,6 +12066,7 @@
 		"kind": "treaty",
 		"from": "1994-12-17",
 		"parts": [
+			"afghanistan",
 			"albania",
 			"armenia",
 			"austria",
@@ -11366,12 +12085,15 @@
 			"germany",
 			"greece",
 			"hungary",
+			"kazakhstan",
+			"kyrgyzstan",
 			"latvia",
 			"liechtenstein",
 			"lithuania",
 			"luxembourg",
 			"malta",
 			"moldova",
+			"mongolia",
 			"montenegro",
 			"netherlands",
 			"north-macedonia",
@@ -11380,15 +12102,18 @@
 			"portugal",
 			"republic-of-ireland",
 			"romania",
+			"russia",
 			"slovakia",
 			"slovenia",
 			"spain",
 			"sweden",
 			"switzerland",
+			"tajikistan",
 			"turkey",
 			"turkmenistan",
 			"ukraine",
-			"united-kingdom"
+			"united-kingdom",
+			"uzbekistan"
 		]
 	},
 	{
@@ -11478,9 +12203,12 @@
 			"hungary",
 			"israel",
 			"italy",
+			"kazakhstan",
+			"kyrgyzstan",
 			"luxembourg",
 			"moldova",
 			"monaco",
+			"mongolia",
 			"portugal",
 			"republic-of-ireland",
 			"romania",
@@ -11513,9 +12241,11 @@
 			"hungary",
 			"israel",
 			"italy",
+			"kazakhstan",
 			"luxembourg",
 			"moldova",
 			"monaco",
+			"mongolia",
 			"netherlands",
 			"portugal",
 			"republic-of-ireland",
@@ -11581,7 +12311,7 @@
 		"wd": "Q301336",
 		"name": "Aarhus Convention",
 		"wiki": "Aarhus_Convention",
-		"importance": 38,
+		"importance": 39,
 		"kind": "treaty",
 		"from": "1998-06-25",
 		"parts": [
@@ -11601,6 +12331,7 @@
 			"greece",
 			"hungary",
 			"italy",
+			"kazakhstan",
 			"latvia",
 			"liechtenstein",
 			"lithuania",
@@ -11661,6 +12392,22 @@
 		]
 	},
 	{
+		"wd": "Q404517",
+		"name": "Kargil War",
+		"wiki": "Kargil_War",
+		"importance": 54,
+		"kind": "war",
+		"from": "1999-05-03",
+		"to": "1999-07-26",
+		"parts": [
+			"pakistan"
+		],
+		"partOf": [
+			"Q1413732",
+			"Q3119132"
+		]
+	},
+	{
 		"wd": "Q1030724",
 		"name": "Insurgency in the Preševo Valley",
 		"wiki": "Insurgency_in_the_Preševo_Valley",
@@ -11673,6 +12420,35 @@
 		]
 	},
 	{
+		"wd": "Q4079409",
+		"name": "Batken Conflict",
+		"wiki": "Batken_conflict",
+		"importance": 12,
+		"kind": "war",
+		"from": "1999-07-30",
+		"to": "1999-09-27",
+		"parts": [
+			"kyrgyzstan",
+			"russia",
+			"uzbekistan"
+		]
+	},
+	{
+		"wd": "Q643925",
+		"name": "War of Dagestan",
+		"wiki": "1999_war_in_Dagestan",
+		"importance": 32,
+		"kind": "war",
+		"from": "1999-08-02",
+		"to": "1999-09-14",
+		"parts": [
+			"russia"
+		],
+		"partOf": [
+			"Q14947002"
+		]
+	},
+	{
 		"wd": "Q120843",
 		"name": "Second Chechen War",
 		"wiki": "Second_Chechen_War",
@@ -11682,7 +12458,11 @@
 		"to": "2009-04-16",
 		"parts": [
 			"chechen-republic-of-ichkeria",
-			"georgia-country"
+			"georgia-country",
+			"russia"
+		],
+		"partOf": [
+			"Q14947002"
 		]
 	},
 	{

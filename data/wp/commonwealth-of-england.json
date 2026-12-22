@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q44279",
@@ -7,9 +6,7 @@
 			"from": "1653",
 			"to": "1658",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Oliver_Cromwell"
 		},
@@ -19,9 +16,7 @@
 			"from": "1658",
 			"to": "1659",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Richard_Cromwell"
 		}

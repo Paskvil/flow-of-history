@@ -163,7 +163,20 @@
 		"from": "1800-11-07",
 		"parts": [
 			"avar-khanate",
-			"kingdom-of-kartli-kakheti"
+			"kingdom-of-kartli-kakheti",
+			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q23039096",
+		"name": "Russian conquest of the Caucasus",
+		"wiki": "Russian_conquest_of_the_Caucasus",
+		"importance": 7,
+		"kind": "war",
+		"from": "1800-12-18",
+		"to": "1864-06-02",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -340,7 +353,8 @@
 		"kind": "treaty",
 		"from": "1801-10-10",
 		"parts": [
-			"french-first-republic"
+			"french-first-republic",
+			"russian-empire"
 		]
 	},
 	{
@@ -470,7 +484,11 @@
 		"kind": "battle",
 		"from": "1804-01-15",
 		"parts": [
-			"qajar-iran"
+			"qajar-iran",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1139887"
 		]
 	},
 	{
@@ -508,10 +526,41 @@
 		"from": "1804",
 		"to": "1828",
 		"parts": [
-			"qajar-iran"
+			"qajar-iran",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q8543350"
+		]
+	},
+	{
+		"wd": "Q1139887",
+		"name": "Russo-Persian War of 1804–13",
+		"wiki": "Russo-Persian_War_(1804–1813)",
+		"importance": 37,
+		"kind": "war",
+		"from": "1804",
+		"to": "1813-10-24",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q11079793"
+		]
+	},
+	{
+		"wd": "Q48803703",
+		"name": "Siege of Erivan",
+		"wiki": "Siege_of_Erivan_(1804)",
+		"importance": 8,
+		"kind": "siege",
+		"from": "1804-07",
+		"to": "1804-09",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1139887"
 		]
 	},
 	{
@@ -571,7 +620,8 @@
 		"kind": "treaty",
 		"from": "1805-05-14",
 		"parts": [
-			"karabakh-khanate"
+			"karabakh-khanate",
+			"russian-empire"
 		]
 	},
 	{
@@ -601,6 +651,7 @@
 			"holy-roman-empire",
 			"kingdom-of-naples",
 			"kingdom-of-sicily",
+			"russian-empire",
 			"sweden",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -629,7 +680,11 @@
 		"from": "1805-07-06",
 		"to": "1805-07-27",
 		"parts": [
-			"qajar-iran"
+			"qajar-iran",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1139887"
 		]
 	},
 	{
@@ -743,7 +798,8 @@
 		"from": "1805-11-11",
 		"parts": [
 			"austrian-empire",
-			"first-french-empire"
+			"first-french-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q249232"
@@ -758,7 +814,8 @@
 		"from": "1805-12-02",
 		"parts": [
 			"austrian-empire",
-			"french-colonial-empire"
+			"french-colonial-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q249232"
@@ -813,6 +870,7 @@
 			"kingdom-of-italy-napoleonic",
 			"kingdom-of-naples",
 			"kingdom-of-sicily",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -963,7 +1021,8 @@
 		"parts": [
 			"first-french-empire",
 			"kingdom-of-bavaria",
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -1009,7 +1068,8 @@
 		"from": "1807-06-19",
 		"to": "1807-06-22",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -1075,7 +1135,8 @@
 		"kind": "treaty",
 		"from": "1807-07",
 		"parts": [
-			"first-french-empire"
+			"first-french-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -1114,6 +1175,7 @@
 		"from": "1807-09-02",
 		"to": "1812-07-18",
 		"parts": [
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -1151,6 +1213,7 @@
 		"from": "1808-02-21",
 		"to": "1809-09-17",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -1165,6 +1228,7 @@
 		"parts": [
 			"denmark-norway",
 			"first-french-empire",
+			"russian-empire",
 			"sweden",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
@@ -1192,6 +1256,7 @@
 		"kind": "battle",
 		"from": "1808-04-18",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -1414,6 +1479,7 @@
 		"from": "1808-08-02",
 		"to": "1808-08-03",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		],
 		"partOf": [
@@ -1477,6 +1543,21 @@
 		"to": "1833-09-29",
 		"parts": [
 			"spanish-empire"
+		]
+	},
+	{
+		"wd": "Q48804713",
+		"name": "Siege of Erivan",
+		"wiki": "Siege_of_Erivan_(1808)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1808-10",
+		"to": "1808-11",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1139887"
 		]
 	},
 	{
@@ -1638,7 +1719,8 @@
 		"parts": [
 			"first-french-empire",
 			"kingdom-of-italy-napoleonic",
-			"kingdom-of-naples-napoleonic"
+			"kingdom-of-naples-napoleonic",
+			"switzerland-in-the-napoleonic-era"
 		],
 		"partOf": [
 			"Q152499"
@@ -2182,6 +2264,7 @@
 		"kind": "treaty",
 		"from": "1809-09-17",
 		"parts": [
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -3056,7 +3139,8 @@
 		"kind": "treaty",
 		"from": "1812-05-28",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -3094,7 +3178,8 @@
 		"from": "1812-06-24",
 		"to": "1812-12-14",
 		"parts": [
-			"first-french-empire"
+			"first-french-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -3227,7 +3312,8 @@
 		"from": "1812-08-16",
 		"to": "1812-08-18",
 		"parts": [
-			"first-french-empire"
+			"first-french-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q179250"
@@ -3307,7 +3393,8 @@
 		"parts": [
 			"austrian-empire",
 			"first-french-empire",
-			"kingdom-of-saxony"
+			"kingdom-of-saxony",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q179250"
@@ -3322,7 +3409,8 @@
 		"from": "1812-11-15",
 		"to": "1812-11-18",
 		"parts": [
-			"first-french-empire"
+			"first-french-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q179250"
@@ -3350,7 +3438,8 @@
 		"kind": "treaty",
 		"from": "1812-12-30",
 		"parts": [
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -3375,7 +3464,8 @@
 		"kind": "treaty",
 		"from": "1813-02-28",
 		"parts": [
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -3687,6 +3777,7 @@
 			"austrian-empire",
 			"first-french-empire",
 			"kingdom-of-prussia",
+			"russian-empire",
 			"sweden"
 		]
 	},
@@ -3698,7 +3789,8 @@
 		"kind": "treaty",
 		"from": "1813-10-24",
 		"parts": [
-			"iran"
+			"iran",
+			"russian-empire"
 		]
 	},
 	{
@@ -3844,7 +3936,8 @@
 		"from": "1814-03-07",
 		"parts": [
 			"france",
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -3893,7 +3986,8 @@
 		"parts": [
 			"austrian-empire",
 			"first-french-empire",
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -3906,6 +4000,7 @@
 		"parts": [
 			"austrian-empire",
 			"kingdom-of-prussia",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -4091,6 +4186,8 @@
 			"kingdom-of-naples-napoleonic",
 			"kingdom-of-prussia",
 			"kingdom-of-sardinia-1720-1861",
+			"restoration-and-regeneration-in-switzerland",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland",
 			"united-kingdom-of-the-netherlands"
 		]
@@ -4199,6 +4296,7 @@
 			"austrian-empire",
 			"first-french-empire",
 			"kingdom-of-prussia",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -4224,6 +4322,60 @@
 			"regency-of-algiers",
 			"united-kingdom-of-great-britain-and-ireland",
 			"united-kingdom-of-the-netherlands"
+		]
+	},
+	{
+		"wd": "Q2356791",
+		"name": "Portuguese Conquest of the Banda Oriental",
+		"wiki": "Portuguese_conquest_of_the_Banda_Oriental",
+		"importance": 11,
+		"kind": "war",
+		"from": "1816-08-28",
+		"to": "1820-03-03",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		]
+	},
+	{
+		"wd": "Q4872303",
+		"name": "Battle of Santa Ana",
+		"wiki": "Battle_of_Santa_Ana_(1816)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1816-09-22",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		],
+		"partOf": [
+			"Q2356791"
+		]
+	},
+	{
+		"wd": "Q2887992",
+		"name": "Battle of India Muerta",
+		"wiki": "Battle_of_India_Muerta",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1816-11-18",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		],
+		"partOf": [
+			"Q2356791"
+		]
+	},
+	{
+		"wd": "Q5723296",
+		"name": "Battle of Catalán",
+		"wiki": "Battle_of_Catalán",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1817-01-04",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		],
+		"partOf": [
+			"Q2356791"
 		]
 	},
 	{
@@ -4279,7 +4431,8 @@
 			"austrian-empire",
 			"british-empire",
 			"france",
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -4291,6 +4444,20 @@
 		"from": "1818-10-20",
 		"parts": [
 			"british-empire"
+		]
+	},
+	{
+		"wd": "Q166218",
+		"name": "Battle of Tacuarembó",
+		"wiki": "Battle_of_Tacuarembó",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1820-01-22",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		],
+		"partOf": [
+			"Q2356791"
 		]
 	},
 	{
@@ -4489,6 +4656,18 @@
 		]
 	},
 	{
+		"wd": "Q3082702",
+		"name": "Brazilian War of Independence",
+		"wiki": "Brazilian_War_of_Independence",
+		"importance": 20,
+		"kind": "war",
+		"from": "1822-02-18",
+		"to": "1824-03-08",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		]
+	},
+	{
 		"wd": "Q5887690",
 		"name": "Royalist War",
 		"wiki": "Royalist_War",
@@ -4575,6 +4754,20 @@
 		],
 		"partOf": [
 			"Q182062"
+		]
+	},
+	{
+		"wd": "Q29607",
+		"name": "Battle of Pirajá",
+		"wiki": "Battle_of_Pirajá",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1822-11-08",
+		"parts": [
+			"united-kingdom-of-portugal-brazil-and-the-algarves"
+		],
+		"partOf": [
+			"Q3082702"
 		]
 	},
 	{
@@ -4851,6 +5044,21 @@
 		]
 	},
 	{
+		"wd": "Q1420115",
+		"name": "Russo-Persian War of 1826–28",
+		"wiki": "Russo-Persian_War_(1826–1828)",
+		"importance": 40,
+		"kind": "war",
+		"from": "1826-07-31",
+		"to": "1828-02-22",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q11079793"
+		]
+	},
+	{
 		"wd": "Q12883576",
 		"name": "Siege of the Acropolis",
 		"wiki": "Siege_of_the_Acropolis_(1826–1827)",
@@ -4873,7 +5081,11 @@
 		"kind": "battle",
 		"from": "1826-09-15",
 		"parts": [
-			"qajar-iran"
+			"qajar-iran",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1420115"
 		]
 	},
 	{
@@ -4884,7 +5096,11 @@
 		"kind": "battle",
 		"from": "1826-09-26",
 		"parts": [
-			"qajar-iran"
+			"qajar-iran",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1420115"
 		]
 	},
 	{
@@ -4895,7 +5111,8 @@
 		"kind": "treaty",
 		"from": "1826-10-07",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -4959,6 +5176,20 @@
 		]
 	},
 	{
+		"wd": "Q4340762",
+		"name": "Battle of Oshakan",
+		"wiki": "Battle_of_Oshakan",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1827",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1420115"
+		]
+	},
+	{
 		"wd": "Q616951",
 		"name": "Treaty of London",
 		"wiki": "Treaty_of_London_(1827)",
@@ -4967,6 +5198,7 @@
 		"from": "1827",
 		"parts": [
 			"bourbon-restoration-in-france",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -4980,7 +5212,8 @@
 		"parts": [
 			"bourbon-restoration-in-france",
 			"british-empire",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q182062"
@@ -4994,7 +5227,8 @@
 		"kind": "treaty",
 		"from": "1828-02-22",
 		"parts": [
-			"persian-empire"
+			"persian-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -5006,7 +5240,8 @@
 		"from": "1828",
 		"to": "1829",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -5075,7 +5310,8 @@
 		"kind": "treaty",
 		"from": "1829-09-14",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -5087,7 +5323,8 @@
 		"from": "1830-02-03",
 		"parts": [
 			"british-empire",
-			"july-monarchy"
+			"july-monarchy",
+			"russian-empire"
 		]
 	},
 	{
@@ -5123,7 +5360,8 @@
 		"from": "1830-11-29",
 		"to": "1831-10-21",
 		"parts": [
-			"congress-poland"
+			"congress-poland",
+			"russian-empire"
 		]
 	},
 	{
@@ -5173,6 +5411,7 @@
 		"parts": [
 			"france",
 			"ottoman-empire",
+			"russian-empire",
 			"united-kingdom"
 		]
 	},
@@ -5180,7 +5419,7 @@
 		"wd": "Q2981297",
 		"name": "Battle of Konya",
 		"wiki": "Battle_of_Konya",
-		"importance": 16,
+		"importance": 17,
 		"kind": "battle",
 		"from": "1832-12-21",
 		"parts": [
@@ -5206,7 +5445,8 @@
 		"kind": "treaty",
 		"from": "1833-07-08",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -5326,6 +5566,7 @@
 		"from": "1839-03",
 		"to": "1842-10",
 		"parts": [
+			"emirate-of-afghanistan",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -5358,6 +5599,7 @@
 			"austrian-empire",
 			"belgium",
 			"french-second-republic",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland",
 			"united-kingdom-of-the-netherlands"
 		]
@@ -5377,6 +5619,17 @@
 		]
 	},
 	{
+		"wd": "Q25591101",
+		"name": "Russian conquest of Central Asia",
+		"wiki": "Russian_conquest_of_Central_Asia",
+		"importance": 22,
+		"kind": "war",
+		"from": "1839",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q2600326",
 		"name": "Second Egyptian-Ottoman War",
 		"wiki": "Egyptian–Ottoman_War_(1839–1841)",
@@ -5389,6 +5642,7 @@
 			"july-monarchy",
 			"kingdom-of-prussia",
 			"ottoman-empire",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -5527,7 +5781,8 @@
 		"from": "1841-05-22",
 		"to": "1841-09-13",
 		"parts": [
-			"principality-of-mingrelia"
+			"principality-of-mingrelia",
+			"russian-empire"
 		]
 	},
 	{
@@ -5542,6 +5797,7 @@
 			"france",
 			"kingdom-of-prussia",
 			"ottoman-empire",
+			"russian-empire",
 			"united-kingdom"
 		]
 	},
@@ -5642,6 +5898,22 @@
 		],
 		"partOf": [
 			"Q191282"
+		]
+	},
+	{
+		"wd": "Q7382025",
+		"name": "Russian conquest of Bukhara",
+		"wiki": "Russian_conquest_of_Bukhara",
+		"importance": 6,
+		"kind": "war",
+		"from": "1842",
+		"to": "1868",
+		"parts": [
+			"emirate-of-bukhara",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q25591101"
 		]
 	},
 	{
@@ -5944,7 +6216,8 @@
 		"to": "1849-10-04",
 		"parts": [
 			"austrian-empire",
-			"kingdom-of-hungary"
+			"kingdom-of-hungary",
+			"russian-empire"
 		]
 	},
 	{
@@ -6105,7 +6378,8 @@
 		"kind": "treaty",
 		"from": "1849-05-01",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -6117,6 +6391,18 @@
 		"from": "1849-07-06",
 		"parts": [
 			"denmark"
+		]
+	},
+	{
+		"wd": "Q5502258",
+		"name": "French invasion of Honolulu",
+		"wiki": "French_invasion_of_Honolulu",
+		"importance": 5,
+		"kind": "war",
+		"from": "1849-08-22",
+		"to": "1849-09-05",
+		"parts": [
+			"french-second-republic"
 		]
 	},
 	{
@@ -6165,10 +6451,12 @@
 		"parts": [
 			"british-empire",
 			"caucasian-imamate",
+			"circassia",
 			"kingdom-of-greece",
 			"kingdom-of-sardinia",
 			"ottoman-empire",
 			"principality-of-mingrelia",
+			"russian-empire",
 			"second-french-empire"
 		],
 		"partOf": [
@@ -6183,7 +6471,8 @@
 		"kind": "battle",
 		"from": "1853-11-04",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		],
 		"partOf": [
 			"Q254106"
@@ -6197,7 +6486,8 @@
 		"kind": "battle",
 		"from": "1853-11-13",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -6264,6 +6554,7 @@
 		"kind": "war",
 		"from": "1854-04-22",
 		"parts": [
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -6281,6 +6572,7 @@
 		"parts": [
 			"france",
 			"grand-duchy-of-finland",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -6297,6 +6589,7 @@
 		"to": "1854-08-28",
 		"parts": [
 			"france",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -6329,6 +6622,7 @@
 		"parts": [
 			"kingdom-of-sardinia",
 			"ottoman-empire",
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -6445,6 +6739,7 @@
 		"from": "1855-08-07",
 		"to": "1855-08-09",
 		"parts": [
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -6462,6 +6757,7 @@
 		"parts": [
 			"kingdom-of-sardinia",
 			"ottoman-empire",
+			"russian-empire",
 			"second-french-empire"
 		],
 		"partOf": [
@@ -6490,6 +6786,7 @@
 		"kind": "battle",
 		"from": "1855-10-17",
 		"parts": [
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
@@ -6520,6 +6817,7 @@
 		"parts": [
 			"kingdom-of-sardinia",
 			"ottoman-empire",
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
@@ -6549,6 +6847,7 @@
 		"from": "1856-11-01",
 		"to": "1857-04-04",
 		"parts": [
+			"emirate-of-afghanistan",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -6692,6 +6991,17 @@
 		]
 	},
 	{
+		"wd": "Q618292",
+		"name": "Treaty of Aigun",
+		"wiki": "Treaty_of_Aigun",
+		"importance": 40,
+		"kind": "treaty",
+		"from": "1858-05-28",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q1152499",
 		"name": "Ansei Treaties",
 		"wiki": "Ansei_Treaties",
@@ -6701,7 +7011,22 @@
 		"parts": [
 			"british-empire",
 			"netherlands",
+			"russian-empire",
 			"second-french-empire"
+		]
+	},
+	{
+		"wd": "Q11510728",
+		"name": "Treaty of Amity and Commerce between Russia and Japan",
+		"importance": 5,
+		"kind": "treaty",
+		"from": "1858-08-19",
+		"to": "1895",
+		"parts": [
+			"russian-empire"
+		],
+		"partOf": [
+			"Q1152499"
 		]
 	},
 	{
@@ -6883,7 +7208,8 @@
 		"kind": "treaty",
 		"from": "1863-02-08",
 		"parts": [
-			"kingdom-of-prussia"
+			"kingdom-of-prussia",
+			"russian-empire"
 		]
 	},
 	{
@@ -6936,6 +7262,7 @@
 		"parts": [
 			"kingdom-of-greece",
 			"prussia",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -6966,6 +7293,7 @@
 			"austrian-empire",
 			"kingdom-of-prussia",
 			"ottoman-empire",
+			"russian-empire",
 			"second-french-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
@@ -6992,6 +7320,22 @@
 			"austrian-empire",
 			"danish-realm",
 			"kingdom-of-prussia"
+		]
+	},
+	{
+		"wd": "Q12823517",
+		"name": "Battle of Ican",
+		"wiki": "Battle_of_Ican",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1864-12-16",
+		"to": "1864-12-18",
+		"parts": [
+			"khanate-of-kokand",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q25591101"
 		]
 	},
 	{
@@ -7071,6 +7415,17 @@
 		]
 	},
 	{
+		"wd": "Q309029",
+		"name": "Alaska Purchase",
+		"wiki": "Alaska_Purchase",
+		"importance": 57,
+		"kind": "treaty",
+		"from": "1867-03-30",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q1345269",
 		"name": "Treaty of London",
 		"wiki": "Treaty_of_London_(1867)",
@@ -7084,6 +7439,7 @@
 			"kingdom-of-prussia",
 			"luxembourg",
 			"netherlands",
+			"russian-empire",
 			"second-french-empire"
 		]
 	},
@@ -7109,6 +7465,23 @@
 		"to": "1868-04-13",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		]
+	},
+	{
+		"wd": "Q60791909",
+		"name": "Siege of Samarkand",
+		"wiki": "Siege_of_Samarkand_(1868)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1868-06-12",
+		"to": "1868-06-18",
+		"parts": [
+			"emirate-of-bukhara",
+			"khanate-of-kokand",
+			"russian-empire"
+		],
+		"partOf": [
+			"Q7382025"
 		]
 	},
 	{
@@ -7225,7 +7598,8 @@
 		"from": "1873-10-11",
 		"parts": [
 			"austria-hungary",
-			"german-empire"
+			"german-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -7264,6 +7638,17 @@
 		]
 	},
 	{
+		"wd": "Q1197271",
+		"name": "Treaty of Saint Petersburg",
+		"wiki": "Treaty_of_Saint_Petersburg_(1875)",
+		"importance": 23,
+		"kind": "treaty",
+		"from": "1875-05-07",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q217429",
 		"name": "Metre Convention",
 		"wiki": "Metre_Convention",
@@ -7279,6 +7664,7 @@
 			"kingdom-of-italy",
 			"ottoman-empire",
 			"portugal",
+			"russian-empire",
 			"spain",
 			"sweden",
 			"switzerland"
@@ -7326,7 +7712,8 @@
 		"to": "1878-03-03",
 		"parts": [
 			"ottoman-empire",
-			"principality-of-serbia"
+			"principality-of-serbia",
+			"russian-empire"
 		]
 	},
 	{
@@ -7373,6 +7760,7 @@
 		"parts": [
 			"ottoman-empire",
 			"principality-of-bulgaria",
+			"russian-empire",
 			"united-principalities-of-moldavia-and-wallachia"
 		]
 	},
@@ -7561,7 +7949,8 @@
 		"kind": "treaty",
 		"from": "1878-03-03",
 		"parts": [
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -7608,7 +7997,8 @@
 		"from": "1878",
 		"to": "1880",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"emirate-of-afghanistan"
 		],
 		"partOf": [
 			"Q40837"
@@ -7627,7 +8017,8 @@
 			"french-third-republic",
 			"german-empire",
 			"kingdom-of-italy",
-			"ottoman-empire"
+			"ottoman-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -7638,7 +8029,8 @@
 		"kind": "battle",
 		"from": "1878-11-21",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"emirate-of-afghanistan"
 		],
 		"partOf": [
 			"Q233507"
@@ -7779,6 +8171,7 @@
 		"kind": "treaty",
 		"from": "1879-05-26",
 		"parts": [
+			"afghanistan",
 			"british-empire"
 		]
 	},
@@ -7857,7 +8250,8 @@
 		"kind": "battle",
 		"from": "1880-07-27",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"emirate-of-afghanistan"
 		],
 		"partOf": [
 			"Q233507"
@@ -7971,7 +8365,19 @@
 		"from": "1881",
 		"parts": [
 			"austria-hungary",
-			"german-reich"
+			"german-reich",
+			"russian-empire"
+		]
+	},
+	{
+		"wd": "Q716112",
+		"name": "Treaty of Saint Petersburg",
+		"wiki": "Treaty_of_Saint_Petersburg_(1881)",
+		"importance": 21,
+		"kind": "treaty",
+		"from": "1881",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -8215,6 +8621,8 @@
 		"from": "1885-02",
 		"to": "1885-03-30",
 		"parts": [
+			"emirate-of-afghanistan",
+			"russian-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -8339,7 +8747,8 @@
 		"kind": "treaty",
 		"from": "1887-06-18",
 		"parts": [
-			"german-empire"
+			"german-empire",
+			"russian-empire"
 		]
 	},
 	{
@@ -8496,7 +8905,7 @@
 		"wd": "Q1359846",
 		"name": "1893 Franco-Siamese crisis",
 		"wiki": "1893_Franco-Siamese_crisis",
-		"importance": 21,
+		"importance": 22,
 		"kind": "war",
 		"from": "1893-07-13",
 		"to": "1893-10-03",
@@ -8508,7 +8917,7 @@
 		"wd": "Q4924112",
 		"name": "Paknam Incident",
 		"wiki": "Paknam_incident",
-		"importance": 6,
+		"importance": 7,
 		"kind": "battle",
 		"from": "1893-07-13",
 		"parts": [
@@ -8552,7 +8961,8 @@
 		"kind": "treaty",
 		"from": "1894-01-04",
 		"parts": [
-			"french-third-republic"
+			"french-third-republic",
+			"russian-empire"
 		]
 	},
 	{
@@ -8633,6 +9043,17 @@
 		]
 	},
 	{
+		"wd": "Q708385",
+		"name": "Li–Lobanov Treaty",
+		"wiki": "Li–Lobanov_Treaty",
+		"importance": 18,
+		"kind": "treaty",
+		"from": "1896-06-03",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q2237506",
 		"name": "Battle of Ferkeh",
 		"wiki": "Battle_of_Ferkeh",
@@ -8644,6 +9065,17 @@
 		],
 		"partOf": [
 			"Q31944"
+		]
+	},
+	{
+		"wd": "Q1575977",
+		"name": "Yamagata–Lobanov Agreement",
+		"wiki": "Yamagata–Lobanov_Agreement",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1896-06-09",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -8765,6 +9197,17 @@
 		]
 	},
 	{
+		"wd": "Q4400947",
+		"name": "Russia-Qing Convention",
+		"wiki": "Convention_for_the_Lease_of_the_Liaotung_Peninsula",
+		"importance": 12,
+		"kind": "treaty",
+		"from": "1898-03-27",
+		"parts": [
+			"russian-empire"
+		]
+	},
+	{
 		"wd": "Q1276340",
 		"name": "Battle of Atbara",
 		"wiki": "Battle_of_Atbara",
@@ -8792,6 +9235,17 @@
 		],
 		"partOf": [
 			"Q1514908"
+		]
+	},
+	{
+		"wd": "Q1575941",
+		"name": "Nishi–Rosen Agreement",
+		"wiki": "Nishi–Rosen_Agreement",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1898-04-25",
+		"parts": [
+			"russian-empire"
 		]
 	},
 	{
@@ -8967,7 +9421,8 @@
 			"british-empire",
 			"french-third-republic",
 			"german-empire",
-			"kingdom-of-italy"
+			"kingdom-of-italy",
+			"russian-empire"
 		]
 	},
 	{

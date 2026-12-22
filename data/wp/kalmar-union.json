@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q161958",
@@ -7,9 +6,7 @@
 			"from": "1396",
 			"to": "1439-09-24",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Erik_of_Pomerania",
 			"label": "Eric of Pomerania"
@@ -20,9 +17,7 @@
 			"from": "1440-04-09",
 			"to": "1448-01-05",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Christopher_of_Bavaria"
 		},
@@ -32,9 +27,7 @@
 			"from": "1448-09-01",
 			"to": "1481-05-21",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Christian_I_of_Denmark"
 		},
@@ -44,9 +37,7 @@
 			"from": "1482",
 			"to": "1513-02-20",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hans,_King_of_Denmark",
 			"label": "John, King of Denmark"
@@ -57,9 +48,7 @@
 			"from": "1513-07-22",
 			"to": "1523-01-20",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Christian_II_of_Denmark"
 		}

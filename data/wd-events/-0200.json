@@ -20,6 +20,20 @@
 		]
 	},
 	{
+		"wd": "Q3271565",
+		"name": "Battle of Baideng",
+		"wiki": "Battle_of_Baideng",
+		"importance": 10,
+		"kind": "battle",
+		"from": "-199",
+		"parts": [
+			"xiongnu"
+		],
+		"partOf": [
+			"Q744969"
+		]
+	},
+	{
 		"wd": "Q2073517",
 		"name": "War against Nabis",
 		"wiki": "War_against_Nabis",
@@ -537,6 +551,18 @@
 		"to": "-132",
 		"parts": [
 			"roman-republic"
+		]
+	},
+	{
+		"wd": "Q744969",
+		"name": "Han–Xiongnu Wars",
+		"wiki": "Han–Xiongnu_wars",
+		"importance": 16,
+		"kind": "war",
+		"from": "-138",
+		"to": "89",
+		"parts": [
+			"xiongnu"
 		]
 	},
 	{

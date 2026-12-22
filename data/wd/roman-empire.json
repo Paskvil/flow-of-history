@@ -416,7 +416,7 @@
 			"wiki": "Philip_the_Arab",
 			"importance": 76,
 			"born": "204",
-			"died": "249",
+			"died": "249-09",
 			"office": "Q842606",
 			"from": "244-02",
 			"to": "249-09"
@@ -515,7 +515,7 @@
 			"wiki": "Gallienus",
 			"importance": 68,
 			"born": "218",
-			"died": "268",
+			"died": "268-09",
 			"office": "Q842606",
 			"from": "253-10",
 			"to": "268-09"
@@ -636,7 +636,7 @@
 			"wiki": "Probus_(emperor)",
 			"importance": 65,
 			"born": "232-08-09",
-			"died": "282",
+			"died": "282-09",
 			"office": "Q842606",
 			"from": "276-09",
 			"to": "282-09"
@@ -647,7 +647,7 @@
 			"wiki": "Carus",
 			"importance": 60,
 			"born": "222",
-			"died": "283",
+			"died": "283-07",
 			"office": "Q842606",
 			"from": "282-09",
 			"to": "283-07"
@@ -1021,7 +1021,7 @@
 			"wiki": "Magnus_Maximus",
 			"importance": 50,
 			"born": "335",
-			"died": "388-08-29",
+			"died": "388-08-28",
 			"office": "Q842606"
 		},
 		{

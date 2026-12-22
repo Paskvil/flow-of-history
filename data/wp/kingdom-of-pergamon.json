@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q312452",
@@ -7,9 +6,7 @@
 			"from": "-281",
 			"to": "-262",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Philetaerus"
 		},
@@ -19,9 +16,7 @@
 			"from": "-262",
 			"to": "-240",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Eumenes_I"
 		},
@@ -31,9 +26,7 @@
 			"from": "-240",
 			"to": "-196",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Attalus_I"
 		},
@@ -43,9 +36,7 @@
 			"from": "-196",
 			"to": "-158",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Eumenes_II"
 		},
@@ -55,9 +46,7 @@
 			"from": "-158",
 			"to": "-137",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Attalus_II_Philadelphus"
 		},
@@ -67,9 +56,7 @@
 			"from": "-137",
 			"to": "-132",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Attalus_III"
 		}

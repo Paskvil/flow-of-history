@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q2987264",
@@ -7,9 +6,7 @@
 			"from": "1920",
 			"to": "1922",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vilhelm_Knorin"
 		},
@@ -19,9 +16,7 @@
 			"from": "1922",
 			"to": "1924",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Waclaw_Bogucki",
 			"label": "Wacław Bogucki"
@@ -32,9 +27,7 @@
 			"from": "1924",
 			"to": "1924",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Aleksandr_Osatkin-Vladimirsky"
 		},
@@ -44,9 +37,7 @@
 			"from": "1924",
 			"to": "1925",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_Krinitsky",
 			"label": "Aleksandr Krinitsky"
@@ -57,9 +48,7 @@
 			"from": "1925",
 			"to": "1927",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nikolay_Goloded"
 		},
@@ -69,9 +58,7 @@
 			"from": "1927",
 			"to": "1928",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vilhelm_Knorin"
 		},
@@ -81,9 +68,7 @@
 			"from": "1928",
 			"to": "1930",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Yan_Gamarnik"
 		},
@@ -93,9 +78,7 @@
 			"from": "1930",
 			"to": "1932",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Konstantin_Gey"
 		},
@@ -105,9 +88,7 @@
 			"from": "1932",
 			"to": "1937-03",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nikolay_Gikalo"
 		},
@@ -117,9 +98,7 @@
 			"from": "1937-03",
 			"to": "1937-07",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vasily_Sharangovich"
 		},
@@ -129,9 +108,7 @@
 			"from": "1937-07",
 			"to": "1937-08",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Yakov_Yakovlev"
 		},
@@ -140,9 +117,7 @@
 			"from": "1937-08",
 			"to": "1938",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		},
 		{
@@ -151,9 +126,7 @@
 			"from": "1938",
 			"to": "1947",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Panteleimon_Ponomarenko"
 		},
@@ -163,9 +136,7 @@
 			"from": "1947",
 			"to": "1950",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nikolai_Gusarov"
 		},
@@ -175,9 +146,7 @@
 			"from": "1950",
 			"to": "1956",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nikolai_Patolichev"
 		},
@@ -187,9 +156,7 @@
 			"from": "1956",
 			"to": "1965",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Kirill_Mazurov"
 		},
@@ -199,9 +166,7 @@
 			"from": "1965",
 			"to": "1980",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Pyotr_Masherov",
 			"label": "Piotar Mašeraw"
@@ -212,9 +177,7 @@
 			"from": "1980",
 			"to": "1983",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Tikhon_Kiselyov"
 		},
@@ -224,9 +187,7 @@
 			"from": "1983",
 			"to": "1987",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nikolay_Slyunkov",
 			"label": "Mikałaj Śluńkow"
@@ -237,9 +198,7 @@
 			"from": "1987",
 			"to": "1990",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Yefrem_Sokolov",
 			"label": "Jafrem Sakałow"
@@ -250,9 +209,7 @@
 			"from": "1990",
 			"to": "1991",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Anatoly_Malofeyev",
 			"label": "Anatol Małafiejew"

@@ -46,17 +46,6 @@
 		]
 	},
 	{
-		"wd": "Q720100",
-		"name": "Battle of Sepeia",
-		"wiki": "Battle_of_Sepeia",
-		"importance": 12,
-		"kind": "battle",
-		"from": "-493",
-		"parts": [
-			"sparta"
-		]
-	},
-	{
 		"wd": "Q1644792",
 		"name": "Battle of Lake Regillus",
 		"wiki": "Battle_of_Lake_Regillus",
@@ -69,6 +58,17 @@
 		],
 		"partOf": [
 			"Q12356285"
+		]
+	},
+	{
+		"wd": "Q720100",
+		"name": "Battle of Sepeia",
+		"wiki": "Battle_of_Sepeia",
+		"importance": 12,
+		"kind": "battle",
+		"from": "-493",
+		"parts": [
+			"sparta"
 		]
 	},
 	{

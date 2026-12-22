@@ -170,7 +170,11 @@
 		"kind": "battle",
 		"from": "1209",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -200,6 +204,18 @@
 		]
 	},
 	{
+		"wd": "Q1014253",
+		"name": "Mongol conquest of the Jin dynasty",
+		"wiki": "Mongol_conquest_of_the_Jin_dynasty",
+		"importance": 17,
+		"kind": "war",
+		"from": "1211",
+		"to": "1234",
+		"parts": [
+			"mongol-empire"
+		]
+	},
+	{
 		"wd": "Q219697",
 		"name": "Battle of Las Navas de Tolosa",
 		"wiki": "Battle_of_Las_Navas_de_Tolosa",
@@ -213,6 +229,18 @@
 		],
 		"partOf": [
 			"Q2993572"
+		]
+	},
+	{
+		"wd": "Q96177307",
+		"name": "Mongol conquest of Eastern Xia",
+		"wiki": "Mongol_conquest_of_Eastern_Xia",
+		"importance": 5,
+		"kind": "war",
+		"from": "1213",
+		"to": "1243",
+		"parts": [
+			"mongol-empire"
 		]
 	},
 	{
@@ -251,6 +279,19 @@
 		"parts": [
 			"empire-of-nicaea",
 			"latin-empire"
+		]
+	},
+	{
+		"wd": "Q2330335",
+		"name": "Mongol invasion of Central Asia",
+		"wiki": "Mongol_campaigns_in_Central_Asia",
+		"importance": 24,
+		"kind": "war",
+		"from": "1216",
+		"to": "1221",
+		"parts": [
+			"mongol-empire",
+			"qara-khitai"
 		]
 	},
 	{
@@ -315,6 +356,21 @@
 		]
 	},
 	{
+		"wd": "Q431177",
+		"name": "Mongol invasion of Khwarazmian Empire and Eastern Iran",
+		"wiki": "Mongol_invasion_of_the_Khwarazmian_Empire",
+		"importance": 31,
+		"kind": "war",
+		"from": "1219",
+		"to": "1221",
+		"parts": [
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q2330335"
+		]
+	},
+	{
 		"wd": "Q113151289",
 		"name": "Mongol invasion of Persia and Mesopotamia",
 		"wiki": "Mongol_conquest_of_Persia_and_Mesopotamia",
@@ -325,6 +381,7 @@
 		"parts": [
 			"abbasid-caliphate",
 			"khwarazmian-empire",
+			"mongol-empire",
 			"nizari-ismaili-state"
 		]
 	},
@@ -337,7 +394,11 @@
 		"from": "1219-12",
 		"to": "1220-02",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -348,7 +409,11 @@
 		"kind": "siege",
 		"from": "1220-02",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -360,7 +425,11 @@
 		"from": "1220",
 		"to": "1221",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -371,7 +440,11 @@
 		"kind": "siege",
 		"from": "1220",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -383,7 +456,11 @@
 		"from": "1220-10",
 		"to": "1221-04",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -395,7 +472,11 @@
 		"from": "1220-11",
 		"to": "1221-04",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -406,7 +487,11 @@
 		"kind": "siege",
 		"from": "1221-04",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -417,7 +502,11 @@
 		"kind": "battle",
 		"from": "1221",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -429,7 +518,11 @@
 		"from": "1221",
 		"to": "1221",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -453,7 +546,11 @@
 		"kind": "battle",
 		"from": "1221-12-01",
 		"parts": [
-			"khwarazmian-empire"
+			"khwarazmian-empire",
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q431177"
 		]
 	},
 	{
@@ -670,6 +767,17 @@
 		]
 	},
 	{
+		"wd": "Q111944175",
+		"name": "Mongol invasion of Circassia",
+		"wiki": "Mongol_invasion_of_Circassia",
+		"importance": 5,
+		"kind": "war",
+		"from": "1237",
+		"parts": [
+			"mongol-empire"
+		]
+	},
+	{
 		"wd": "Q2890815",
 		"name": "Battle of the Puig",
 		"wiki": "Battle_of_the_Puig",
@@ -736,7 +844,8 @@
 		"from": "1240",
 		"to": "1241",
 		"parts": [
-			"holy-roman-empire"
+			"holy-roman-empire",
+			"mongol-empire"
 		]
 	},
 	{
@@ -755,6 +864,20 @@
 		]
 	},
 	{
+		"wd": "Q9173656",
+		"name": "Battle of Tursko",
+		"wiki": "Battle_of_Tursko",
+		"importance": 8,
+		"kind": "battle",
+		"from": "1241-02-13",
+		"parts": [
+			"mongol-empire"
+		],
+		"partOf": [
+			"Q2667645"
+		]
+	},
+	{
 		"wd": "Q2615532",
 		"name": "Battle of Chmielnik",
 		"wiki": "Battle_of_Chmielnik",
@@ -762,7 +885,8 @@
 		"kind": "battle",
 		"from": "1241-04-01",
 		"parts": [
-			"duchy-of-poland-1138-1227"
+			"duchy-of-poland-1138-1227",
+			"mongol-empire"
 		],
 		"partOf": [
 			"Q2667645"
@@ -810,6 +934,17 @@
 		]
 	},
 	{
+		"wd": "Q16894495",
+		"name": "Mongol invasion of Bulgaria and Serbia",
+		"wiki": "Mongol_invasion_of_Bulgaria_and_Serbia",
+		"importance": 9,
+		"kind": "war",
+		"from": "1242",
+		"parts": [
+			"mongol-empire"
+		]
+	},
+	{
 		"wd": "Q48805821",
 		"name": "Mongol invasion of the Latin Empire",
 		"wiki": "Mongol_invasion_of_the_Latin_Empire",
@@ -817,7 +952,8 @@
 		"kind": "war",
 		"from": "1242",
 		"parts": [
-			"latin-empire"
+			"latin-empire",
+			"mongol-empire"
 		]
 	},
 	{
@@ -841,6 +977,7 @@
 		"from": "1243-07-03",
 		"parts": [
 			"empire-of-trebizond",
+			"mongol-empire",
 			"principality-of-khachen",
 			"sultanate-of-rum"
 		]
@@ -977,7 +1114,7 @@
 		"wd": "Q1876031",
 		"name": "Siege of Damietta",
 		"wiki": "Siege_of_Damietta_(1249)",
-		"importance": 15,
+		"importance": 16,
 		"kind": "siege",
 		"from": "1249-06-12",
 		"to": "1249-06-13",
@@ -1015,7 +1152,9 @@
 		"from": "1253",
 		"to": "1257",
 		"parts": [
+			"chagatai-khanate",
 			"golden-horde",
+			"mongol-empire",
 			"nizari-ismaili-state"
 		]
 	},
@@ -1056,6 +1195,7 @@
 		"kind": "siege",
 		"from": "1256-12",
 		"parts": [
+			"mongol-empire",
 			"nizari-ismaili-state"
 		],
 		"partOf": [
@@ -1105,6 +1245,18 @@
 		],
 		"partOf": [
 			"Q1305130"
+		]
+	},
+	{
+		"wd": "Q48880934",
+		"name": "Siege of Diaoyucheng",
+		"wiki": "Siege_of_Diaoyucheng",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1259-02",
+		"to": "1259-08",
+		"parts": [
+			"mongol-empire"
 		]
 	},
 	{
@@ -1293,6 +1445,18 @@
 		]
 	},
 	{
+		"wd": "Q11344677",
+		"name": "Mongol invasions of Sakhalin",
+		"wiki": "Mongol_invasions_of_Sakhalin",
+		"importance": 9,
+		"kind": "war",
+		"from": "1264",
+		"to": "1308",
+		"parts": [
+			"mongol-empire"
+		]
+	},
+	{
 		"wd": "Q5432145",
 		"name": "Fall of Arsuf",
 		"wiki": "Fall_of_Arsuf",
@@ -1374,6 +1538,7 @@
 		"from": "1268",
 		"to": "1301",
 		"parts": [
+			"chagatai-khanate",
 			"golden-horde",
 			"ilkhanate"
 		]
@@ -1413,6 +1578,17 @@
 		"parts": [
 			"county-of-namur",
 			"prince-bishopric-of-liege"
+		]
+	},
+	{
+		"wd": "Q2237386",
+		"name": "Battle of Bun'ei",
+		"wiki": "Battle_of_Bun'ei",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1274-11",
+		"parts": [
+			"mongol-empire"
 		]
 	},
 	{
@@ -1491,6 +1667,17 @@
 		],
 		"partOf": [
 			"Q79791"
+		]
+	},
+	{
+		"wd": "Q2237622",
+		"name": "Battle of Kōan",
+		"wiki": "Battle_of_Kōan",
+		"importance": 15,
+		"kind": "battle",
+		"from": "1281",
+		"parts": [
+			"mongol-empire"
 		]
 	},
 	{
@@ -1808,6 +1995,18 @@
 		],
 		"partOf": [
 			"Q2471587"
+		]
+	},
+	{
+		"wd": "Q19562959",
+		"name": "Mongol invasion of India",
+		"wiki": "Mongol_invasion_of_India_(1297–1298)",
+		"importance": 5,
+		"kind": "war",
+		"from": "1297",
+		"to": "1298-02-13",
+		"parts": [
+			"chagatai-khanate"
 		]
 	},
 	{

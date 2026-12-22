@@ -93,6 +93,18 @@
 		]
 	},
 	{
+		"wd": "Q17005397",
+		"name": "Battle of Bolchu",
+		"wiki": "Battle_of_Bolchu",
+		"importance": 7,
+		"kind": "battle",
+		"from": "711",
+		"parts": [
+			"second-turkic-khaganate",
+			"turgesh"
+		]
+	},
+	{
 		"wd": "Q504172",
 		"name": "Battle of Guadalete",
 		"wiki": "Battle_of_Guadalete",
@@ -251,6 +263,7 @@
 		"kind": "battle",
 		"from": "724",
 		"parts": [
+			"turgesh",
 			"umayyad-caliphate"
 		]
 	},
@@ -357,6 +370,7 @@
 		"kind": "battle",
 		"from": "737-12",
 		"parts": [
+			"turgesh",
 			"umayyad-caliphate"
 		]
 	},
@@ -597,7 +611,7 @@
 		"wd": "Q3153817",
 		"name": "Abbasid invasion of Asia Minor",
 		"wiki": "Abbasid_invasion_of_Asia_Minor_(782)",
-		"importance": 15,
+		"importance": 16,
 		"kind": "war",
 		"from": "782",
 		"to": "782",

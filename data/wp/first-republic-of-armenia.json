@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q738598",
@@ -7,9 +6,7 @@
 			"from": "1918-06-06",
 			"to": "1919-08-07",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hovhannes_Kajaznuni",
 			"label": "Hovhannes Katchaznouni"
@@ -20,9 +17,7 @@
 			"from": "1919-05-28",
 			"to": "1920-05-05",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_Khatisian"
 		},
@@ -32,9 +27,7 @@
 			"from": "1920-05-05",
 			"to": "1920-11-23",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hamo_Ohanjanyan"
 		},
@@ -44,9 +37,7 @@
 			"from": "1920-11-23",
 			"to": "1920-12-02",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Simon_Vratsian"
 		}

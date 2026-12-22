@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q612727",
@@ -7,9 +6,7 @@
 			"from": "1077",
 			"to": "1097",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Anushtegin_Gharchai"
 		},
@@ -19,9 +16,7 @@
 			"from": "1097",
 			"to": "1097",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ekinchi_(Khwarazm_Shah)",
 			"label": "Ekinchi"
@@ -32,9 +27,7 @@
 			"from": "1097",
 			"to": "1127",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Muhammad_I_of_Khwarazm"
 		},
@@ -44,9 +37,7 @@
 			"from": "1127",
 			"to": "1156-07-30",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Atsiz",
 			"label": "Atsız"
@@ -57,9 +48,7 @@
 			"from": "1156-08-22",
 			"to": "1172-03-18",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Il-Arslan"
 		},
@@ -69,9 +58,7 @@
 			"from": "1172-12-11",
 			"to": "1200-07-03",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ala_al-Din_Tekish",
 			"label": "Ala ad-Din Tekish"
@@ -82,9 +69,7 @@
 			"from": "1172-03-18",
 			"to": "1193-09-29",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Sultan_Shah_of_Khwarazm"
 		},
@@ -94,9 +79,7 @@
 			"from": "1200-08-03",
 			"to": "1220-12",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Muhammad_II_of_Khwarazm"
 		},
@@ -106,9 +89,7 @@
 			"from": "1220-12",
 			"to": "1231-08-15",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Jalal_al-Din_Mangburni",
 			"label": "Jalal ad-Din Mingburnu"

@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q312369",
@@ -7,9 +6,7 @@
 			"from": "1204-05-16",
 			"to": "1207-09-04",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Boniface_I_of_Montferrat",
 			"label": "Boniface I, Marquess of Montferrat"
@@ -20,9 +17,7 @@
 			"from": "1207-09-04",
 			"to": "1224-12",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Demetrius_of_Montferrat"
 		}

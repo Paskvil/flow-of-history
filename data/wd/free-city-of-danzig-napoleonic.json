@@ -541,7 +541,7 @@
 			"name": "Gonzalo Fernández de Oviedo y Valdés",
 			"wiki": "Gonzalo_Fernández_de_Oviedo_y_Valdés",
 			"importance": 23,
-			"born": "1478",
+			"born": "1478-08",
 			"died": "1557-07-16",
 			"office": "Q132050",
 			"from": "1520"
@@ -567,7 +567,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553",
+			"died": "1553-06-15",
 			"office": "Q132050",
 			"from": "1524",
 			"to": "1553"
@@ -683,7 +683,7 @@
 			"name": "Adrien of Croÿ",
 			"importance": 5,
 			"born": "1475",
-			"died": "1553",
+			"died": "1553-06-15",
 			"office": "Q132050",
 			"from": "1540",
 			"to": "1553"
@@ -693,7 +693,7 @@
 			"name": "Álvar Núñez Cabeza de Vaca",
 			"wiki": "Álvar_Núñez_Cabeza_de_Vaca",
 			"importance": 41,
-			"born": "1500~m",
+			"born": "1485~d",
 			"died": "1559",
 			"office": "Q132050",
 			"from": "1541",
@@ -871,7 +871,7 @@
 			"name": "Troilus de Mesqouez",
 			"wiki": "Troilus_de_Mesqouez",
 			"importance": 4,
-			"born": "1536",
+			"born": "1536-07-10",
 			"died": "1606",
 			"office": "Q132050",
 			"from": "1565"
@@ -2147,7 +2147,7 @@
 			"wd": "Q18159368",
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
-			"born": "1754",
+			"born": "1754-09-22",
 			"died": "1822-05-04",
 			"office": "Q132050",
 			"from": "1760",
@@ -2422,7 +2422,7 @@
 			"wd": "Q18159368",
 			"name": "Louis-Pierre Quentin de Richebourg",
 			"importance": 2,
-			"born": "1754",
+			"born": "1754-09-22",
 			"died": "1822-05-04",
 			"office": "Q132050",
 			"from": "1789",
@@ -2496,7 +2496,7 @@
 			"wd": "Q5602672",
 			"name": "Carl Carlheim-Gyllensköld",
 			"importance": 1,
-			"born": "1768",
+			"born": "1768-04-23",
 			"died": "1819-02-18",
 			"office": "Q132050",
 			"from": "1798",
@@ -2685,7 +2685,7 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
-			"born": "1761-10-11",
+			"born": "1761-10-03",
 			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1813-06-17",
@@ -2716,7 +2716,7 @@
 			"name": "Dirk van Hogendorp",
 			"wiki": "Dirk_van_Hogendorp",
 			"importance": 16,
-			"born": "1761-10-11",
+			"born": "1761-10-03",
 			"died": "1822-10-29",
 			"office": "Q132050",
 			"from": "1815",
@@ -4017,7 +4017,7 @@
 			"name": "Nicolas Obolensky",
 			"wiki": "Nikolai_Leonidovich_Obolensky",
 			"importance": 2,
-			"born": "1878",
+			"born": "1878-07-05",
 			"died": "1960-03-11",
 			"office": "Q132050",
 			"from": "1915-09-15",
@@ -5389,7 +5389,7 @@
 			"name": "Peter Cirimwami",
 			"wiki": "Peter_Cirimwami_Nkuba",
 			"importance": 5,
-			"died": "2025-01-24",
+			"died": "2025-01-23",
 			"office": "Q132050",
 			"from": "2023-09-18"
 		},
@@ -5557,7 +5557,7 @@
 			"name": "Alejandro Gancedo",
 			"importance": 1,
 			"born": "1853-05-22",
-			"died": "1926",
+			"died": "1926-11-06",
 			"office": "Q132050"
 		},
 		{
@@ -5586,7 +5586,7 @@
 			"wd": "Q27970981",
 			"name": "Alexander Paszthory",
 			"importance": 2,
-			"born": "1749",
+			"born": "1749-06-09",
 			"died": "1798-05-01",
 			"office": "Q132050"
 		},
@@ -5684,7 +5684,7 @@
 			"name": "Andrés Girón",
 			"importance": 1,
 			"born": "1757-03-01",
-			"died": "1833",
+			"died": "1820-09-10",
 			"office": "Q132050"
 		},
 		{
@@ -6691,7 +6691,7 @@
 			"name": "Guy Le Bouteiller",
 			"importance": 2,
 			"born": "1403",
-			"died": "1438",
+			"died": "1438-11-13",
 			"office": "Q132050"
 		},
 		{

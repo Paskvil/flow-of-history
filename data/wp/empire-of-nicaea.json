@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q37086",
@@ -7,9 +6,7 @@
 			"from": "1205-05",
 			"to": "1221-11",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Theodore_I_Laskaris"
 		},
@@ -19,9 +16,7 @@
 			"from": "1221-12",
 			"to": "1254-11-03",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "John_III_Doukas_Vatatzes"
 		},
@@ -31,9 +26,7 @@
 			"from": "1254-11-04",
 			"to": "1258-08-16",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Theodore_II_Laskaris"
 		},
@@ -43,9 +36,7 @@
 			"from": "1258-08-16",
 			"to": "1261-12-25",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "John_IV_Doukas_Laskaris",
 			"label": "John IV Laskaris"
@@ -56,9 +47,7 @@
 			"from": "1259-01-01",
 			"to": "1261-08-15",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Michael_VIII_Palaiologos"
 		}

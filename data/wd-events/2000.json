@@ -19,6 +19,7 @@
 			"hungary",
 			"israel",
 			"italy",
+			"kyrgyzstan",
 			"latvia",
 			"lebanon",
 			"luxembourg",
@@ -129,6 +130,7 @@
 		"parts": [
 			"france",
 			"islamic-state",
+			"russia",
 			"united-kingdom"
 		]
 	},
@@ -142,7 +144,23 @@
 		"to": "2001-11-12",
 		"parts": [
 			"iran",
+			"islamic-emirate-of-afghanistan-1996-2001",
 			"united-kingdom"
+		],
+		"partOf": [
+			"Q182865"
+		]
+	},
+	{
+		"wd": "Q19646470",
+		"name": "United States invasion of Afghanistan",
+		"wiki": "United_States_invasion_of_Afghanistan",
+		"importance": 18,
+		"kind": "war",
+		"from": "2001-10-07",
+		"to": "2001-12-17",
+		"parts": [
+			"afghanistan"
 		],
 		"partOf": [
 			"Q182865"
@@ -161,6 +179,7 @@
 			"france",
 			"georgia-country",
 			"germany",
+			"islamic-emirate-of-afghanistan-1996-2001",
 			"italy",
 			"norway",
 			"united-kingdom"
@@ -260,6 +279,7 @@
 		"kind": "treaty",
 		"from": "2003-01-28",
 		"parts": [
+			"russia",
 			"ukraine"
 		]
 	},
@@ -301,9 +321,11 @@
 			"hungary",
 			"iraq",
 			"italy",
+			"kazakhstan",
 			"latvia",
 			"lithuania",
 			"moldova",
+			"mongolia",
 			"netherlands",
 			"north-macedonia",
 			"norway",
@@ -410,6 +432,8 @@
 		"from": "2003-09-19",
 		"parts": [
 			"belarus",
+			"kazakhstan",
+			"russia",
 			"ukraine"
 		]
 	},
@@ -421,6 +445,7 @@
 		"kind": "treaty",
 		"from": "2003-12-24",
 		"parts": [
+			"russia",
 			"ukraine"
 		]
 	},
@@ -459,6 +484,7 @@
 		"from": "2004-03-16",
 		"parts": [
 			"islamic-state",
+			"pakistan",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -473,7 +499,8 @@
 		"kind": "war",
 		"from": "2004-06",
 		"parts": [
-			"jordan"
+			"jordan",
+			"pakistan"
 		]
 	},
 	{
@@ -498,6 +525,7 @@
 			"greece",
 			"israel",
 			"italy",
+			"kazakhstan",
 			"kingdom-of-the-netherlands",
 			"latvia",
 			"liechtenstein",
@@ -510,13 +538,15 @@
 			"portugal",
 			"republic-of-ireland",
 			"romania",
+			"russia",
 			"slovakia",
 			"slovenia",
 			"spain",
 			"sweden",
 			"switzerland",
 			"turkmenistan",
-			"ukraine"
+			"ukraine",
+			"uzbekistan"
 		]
 	},
 	{
@@ -538,6 +568,7 @@
 			"france",
 			"hungary",
 			"italy",
+			"kyrgyzstan",
 			"latvia",
 			"lebanon",
 			"lithuania",
@@ -546,11 +577,14 @@
 			"north-macedonia",
 			"portugal",
 			"romania",
+			"russia",
 			"spain",
 			"switzerland",
+			"tajikistan",
 			"turkey",
 			"ukraine",
-			"united-kingdom"
+			"united-kingdom",
+			"uzbekistan"
 		]
 	},
 	{
@@ -640,6 +674,17 @@
 		]
 	},
 	{
+		"wd": "Q5100256",
+		"name": "China–Pakistan Free Trade Agreement",
+		"wiki": "China–Pakistan_Free_Trade_Agreement",
+		"importance": 6,
+		"kind": "treaty",
+		"from": "2007-07",
+		"parts": [
+			"pakistan"
+		]
+	},
+	{
 		"wd": "Q2638382",
 		"name": "Battle of Musa Qala",
 		"wiki": "Battle_of_Musa_Qala",
@@ -690,7 +735,8 @@
 		"from": "2008-08-07",
 		"to": "2008-08-12",
 		"parts": [
-			"georgia-country"
+			"georgia-country",
+			"russia"
 		]
 	},
 	{
@@ -702,6 +748,7 @@
 		"from": "2008-08-18",
 		"to": "2008-08-19",
 		"parts": [
+			"afghanistan",
 			"france"
 		],
 		"partOf": [
@@ -789,7 +836,20 @@
 		"kind": "treaty",
 		"from": "2010-04-21",
 		"parts": [
+			"russia",
 			"ukraine"
+		]
+	},
+	{
+		"wd": "Q2002064",
+		"name": "New START",
+		"wiki": "New_START",
+		"importance": 29,
+		"kind": "treaty",
+		"from": "2011-02-05",
+		"to": "2021-02-05",
+		"parts": [
+			"russia"
 		]
 	},
 	{
@@ -852,6 +912,7 @@
 			"jordan",
 			"luxembourg",
 			"moldova",
+			"mongolia",
 			"montenegro",
 			"netherlands",
 			"poland",
@@ -913,6 +974,7 @@
 		"kind": "treaty",
 		"from": "2013-06-27",
 		"parts": [
+			"afghanistan",
 			"austria",
 			"belgium",
 			"bosnia-and-herzegovina",
@@ -928,6 +990,7 @@
 			"lithuania",
 			"luxembourg",
 			"moldova",
+			"mongolia",
 			"norway",
 			"poland",
 			"republic-of-ireland",
@@ -992,6 +1055,16 @@
 		]
 	},
 	{
+		"wd": "Q15963166",
+		"name": "Treaty on the Adoption of the Republic of Crimea to Russia",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "2014-03-18",
+		"parts": [
+			"russia"
+		]
+	},
+	{
 		"wd": "Q16335075",
 		"name": "War in Donbas",
 		"wiki": "War_in_Donbas",
@@ -1000,6 +1073,7 @@
 		"from": "2014-04-12",
 		"to": "2022-02-24",
 		"parts": [
+			"russia",
 			"ukraine"
 		]
 	},
@@ -1126,6 +1200,7 @@
 			"france",
 			"germany",
 			"iran",
+			"russia",
 			"turkey"
 		]
 	},
@@ -1151,6 +1226,7 @@
 		"to": "2016-04-03",
 		"parts": [
 			"islamic-state",
+			"russia",
 			"syria"
 		]
 	},
@@ -1299,6 +1375,7 @@
 		"parts": [
 			"iran",
 			"islamic-state",
+			"russia",
 			"syria"
 		]
 	},
@@ -1312,6 +1389,7 @@
 		"parts": [
 			"austria",
 			"france",
+			"kazakhstan",
 			"liechtenstein",
 			"malta",
 			"palestine",
@@ -1351,6 +1429,7 @@
 		"kind": "war",
 		"from": "2018-02-18",
 		"parts": [
+			"russia",
 			"syria"
 		]
 	},
@@ -1457,6 +1536,8 @@
 		"parts": [
 			"azerbaijan",
 			"iran",
+			"kazakhstan",
+			"russia",
 			"turkmenistan"
 		]
 	},
@@ -1551,6 +1632,19 @@
 		]
 	},
 	{
+		"wd": "Q106647377",
+		"name": "2021 Kyrgyzstan–Tajikistan clashes",
+		"wiki": "2021_Kyrgyzstan–Tajikistan_clashes",
+		"importance": 24,
+		"kind": "battle",
+		"from": "2021-04-28",
+		"to": "2021-05-01",
+		"parts": [
+			"kyrgyzstan",
+			"tajikistan"
+		]
+	},
+	{
 		"wd": "Q107190583",
 		"name": "Battle of Sambisa Forest (2021)",
 		"wiki": "Battle_of_Sambisa_Forest_(2021)",
@@ -1582,6 +1676,7 @@
 		"from": "2022-02-24",
 		"parts": [
 			"belarus",
+			"russia",
 			"ukraine"
 		]
 	},
@@ -1593,7 +1688,22 @@
 		"kind": "battle",
 		"from": "2022-02-24",
 		"parts": [
+			"russia",
 			"ukraine"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
+		"wd": "Q111528870",
+		"name": "Kramatorsk railway station attack",
+		"wiki": "Kramatorsk_railway_station_attack",
+		"importance": 31,
+		"kind": "war",
+		"from": "2022-04-08",
+		"parts": [
+			"russia"
 		],
 		"partOf": [
 			"Q110999040"
@@ -1611,6 +1721,20 @@
 		]
 	},
 	{
+		"wd": "Q136556880",
+		"name": "2022 Russian invasion of Ukraine",
+		"wiki": "2022_Russian_invasion_of_Ukraine",
+		"importance": 6,
+		"kind": "war",
+		"from": "2022",
+		"parts": [
+			"russia"
+		],
+		"partOf": [
+			"Q110999040"
+		]
+	},
+	{
 		"wd": "Q113295397",
 		"name": "Black Sea Grain Initiative",
 		"wiki": "Black_Sea_Grain_Initiative",
@@ -1618,6 +1742,7 @@
 		"kind": "treaty",
 		"from": "2022-07-22",
 		"parts": [
+			"russia",
 			"turkey",
 			"ukraine"
 		]
@@ -1631,6 +1756,7 @@
 		"from": "2022-09-06",
 		"to": "2022-10-02",
 		"parts": [
+			"russia",
 			"ukraine"
 		],
 		"partOf": [
@@ -1646,6 +1772,7 @@
 		"from": "2022-09-08",
 		"to": "2022-09-16",
 		"parts": [
+			"russia",
 			"ukraine"
 		],
 		"partOf": [
@@ -1820,6 +1947,7 @@
 		"kind": "war",
 		"from": "2025-02-19",
 		"parts": [
+			"russia",
 			"ukraine"
 		],
 		"partOf": [
@@ -1898,7 +2026,8 @@
 		"kind": "battle",
 		"from": "2025-09-09",
 		"parts": [
-			"poland"
+			"poland",
+			"russia"
 		],
 		"partOf": [
 			"Q110999040"
@@ -1912,6 +2041,7 @@
 		"kind": "treaty",
 		"from": "2025-09-17",
 		"parts": [
+			"pakistan",
 			"saudi-arabia"
 		]
 	},
@@ -1923,7 +2053,23 @@
 		"kind": "war",
 		"from": "2026-02-11",
 		"parts": [
+			"russia",
 			"ukraine"
+		]
+	},
+	{
+		"wd": "Q138414208",
+		"name": "2026 Afghanistan–Pakistan War",
+		"wiki": "2026_Afghanistan–Pakistan_war",
+		"importance": 43,
+		"kind": "war",
+		"from": "2026-02-21",
+		"parts": [
+			"afghanistan",
+			"pakistan"
+		],
+		"partOf": [
+			"Q179275"
 		]
 	},
 	{
@@ -1945,8 +2091,20 @@
 		"kind": "war",
 		"from": "2026-10-05",
 		"parts": [
+			"pakistan",
 			"saudi-arabia",
 			"turkey"
+		]
+	},
+	{
+		"wd": "Q3119132",
+		"name": "Indo-Pakistani wars and conflicts",
+		"wiki": "India–Pakistan_wars_and_conflicts",
+		"importance": 47,
+		"kind": "war",
+		"from": "2026-10-10",
+		"parts": [
+			"pakistan"
 		]
 	}
 ]

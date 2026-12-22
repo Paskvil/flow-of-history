@@ -227,7 +227,7 @@
 			"name": "Sieghard von Aquileia",
 			"wiki": "Sigehard_(patriarch_of_Aquileia)",
 			"importance": 7,
-			"died": "1077",
+			"died": "1077-08-12",
 			"office": "Q27981384",
 			"from": "1068",
 			"to": "1077"
@@ -572,7 +572,7 @@
 			"name": "John of Moravia",
 			"importance": 8,
 			"born": "1345",
-			"died": "1394-10-21",
+			"died": "1394-10-20",
 			"office": "Q27981384",
 			"from": "1387"
 		},
@@ -581,7 +581,7 @@
 			"name": "John of Moravia",
 			"importance": 8,
 			"born": "1345",
-			"died": "1394-10-21",
+			"died": "1394-10-20",
 			"office": "Q27981384",
 			"from": "1388-06-21",
 			"to": "1394"
@@ -755,7 +755,7 @@
 			"wiki": "Domenico_Grimani",
 			"importance": 16,
 			"born": "1461-02-28",
-			"died": "1523-09-06",
+			"died": "1523-09-05",
 			"office": "Q27981384",
 			"from": "1497"
 		},
@@ -765,7 +765,7 @@
 			"wiki": "Domenico_Grimani",
 			"importance": 16,
 			"born": "1461-02-28",
-			"died": "1523-09-06",
+			"died": "1523-09-05",
 			"office": "Q27981384",
 			"from": "1497-09-22",
 			"to": "1517-01-29"
@@ -876,7 +876,7 @@
 			"name": "Francesco Barbaro",
 			"wiki": "Francesco_Barbaro_(patriarch_of_Aquileia)",
 			"importance": 4,
-			"born": "1546",
+			"born": "1546-03-26",
 			"died": "1616-04-27",
 			"office": "Q27981384",
 			"from": "1593"
@@ -886,7 +886,7 @@
 			"name": "Francesco Barbaro",
 			"wiki": "Francesco_Barbaro_(patriarch_of_Aquileia)",
 			"importance": 4,
-			"born": "1546",
+			"born": "1546-03-26",
 			"died": "1616-04-27",
 			"office": "Q27981384",
 			"from": "1593-10-03"

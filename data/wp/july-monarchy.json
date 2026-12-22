@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q7771",
@@ -7,9 +6,7 @@
 			"from": "1830-08-09",
 			"to": "1848-02-24",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Louis_Philippe_I",
 			"label": "Louis-Philippe I"

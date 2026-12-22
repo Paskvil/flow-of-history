@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q497773",
@@ -7,9 +6,7 @@
 			"from": "1199",
 			"to": "1205",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Roman_the_Great"
 		},
@@ -19,9 +16,7 @@
 			"from": "1205",
 			"to": "1207",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Daniel_of_Galicia"
 		},
@@ -31,9 +26,7 @@
 			"from": "1211",
 			"to": "1212",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Daniel_of_Galicia"
 		},
@@ -43,9 +36,7 @@
 			"from": "1230",
 			"to": "1232",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Daniel_of_Galicia"
 		},
@@ -55,9 +46,7 @@
 			"from": "1233",
 			"to": "1234",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Daniel_of_Galicia"
 		},
@@ -67,9 +56,7 @@
 			"from": "1238",
 			"to": "1266",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Daniel_of_Galicia"
 		},
@@ -79,9 +66,7 @@
 			"from": "1231",
 			"to": "1269",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vasylko_Romanovych",
 			"label": "Vasilko Romanovich"
@@ -92,9 +77,7 @@
 			"from": "1269",
 			"to": "1288",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vladimir_Vasilkovich"
 		},
@@ -104,9 +87,7 @@
 			"from": "1206",
 			"to": "1208",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vladimir_III_Igorevich"
 		},
@@ -116,9 +97,7 @@
 			"from": "1210",
 			"to": "1211",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Vladimir_III_Igorevich"
 		},
@@ -128,9 +107,7 @@
 			"from": "1208",
 			"to": "1210",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Andrew_II_of_Hungary"
 		},
@@ -140,9 +117,7 @@
 			"from": "1227",
 			"to": "1230",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
 			"label": "Andrew of Hungary"
@@ -153,9 +128,7 @@
 			"from": "1231",
 			"to": "1234",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Andrew_of_Hungary,_Prince_of_Galicia",
 			"label": "Andrew of Hungary"
@@ -166,9 +139,7 @@
 			"from": "1264",
 			"to": "1269",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Leo_I_of_Galicia",
 			"label": "Lev I of Galicia"
@@ -178,9 +149,7 @@
 			"from": "1288",
 			"to": "1292",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			}
 		}
 	]

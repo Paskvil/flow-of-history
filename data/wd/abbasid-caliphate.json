@@ -108,8 +108,8 @@
 			"name": "Al-Amin",
 			"wiki": "Al-Amin",
 			"importance": 43,
-			"born": "787-04",
-			"died": "813",
+			"born": "787-04-14",
+			"died": "813-09-25",
 			"office": "Q28541943",
 			"from": "809-03-28",
 			"to": "813-09-29"
@@ -119,8 +119,8 @@
 			"name": "al-Maʾmun",
 			"wiki": "Al-Ma'mun",
 			"importance": 60,
-			"born": "786",
-			"died": "833",
+			"born": "786-09-17",
+			"died": "833-08-13",
 			"office": "Q28541943",
 			"from": "813-10-01",
 			"to": "833-08-11"
@@ -142,7 +142,7 @@
 			"wiki": "Al-Wathiq",
 			"importance": 42,
 			"born": "812-07-17",
-			"died": "847",
+			"died": "847-08-14",
 			"office": "Q28541943",
 			"from": "842-01-09",
 			"to": "847-08-14"
@@ -208,7 +208,7 @@
 			"wiki": "Al-Mu'tamid",
 			"importance": 41,
 			"born": "843",
-			"died": "892",
+			"died": "892-10-19",
 			"office": "Q28541943",
 			"from": "870-06-20",
 			"to": "892-10-18"
@@ -219,7 +219,7 @@
 			"wiki": "Al-Mu'tadid",
 			"importance": 41,
 			"born": "854",
-			"died": "902",
+			"died": "902-04-10",
 			"office": "Q28541943",
 			"from": "892-10-19",
 			"to": "902-04-10"
@@ -263,7 +263,7 @@
 			"wiki": "Al-Radi",
 			"importance": 36,
 			"born": "909-06-06",
-			"died": "940",
+			"died": "940-12-17",
 			"office": "Q28541943",
 			"from": "934-04-28",
 			"to": "940-12-28"
@@ -296,7 +296,7 @@
 			"wiki": "Al-Muti'",
 			"importance": 33,
 			"born": "913",
-			"died": "974",
+			"died": "974-10-17",
 			"office": "Q28541943",
 			"from": "946-02-02",
 			"to": "974-08-10"
@@ -307,7 +307,7 @@
 			"wiki": "Al-Ta'i'",
 			"importance": 31,
 			"born": "929",
-			"died": "1003",
+			"died": "1003-08-09",
 			"office": "Q28541943",
 			"from": "974-08-09",
 			"to": "991-11-04"
@@ -328,8 +328,8 @@
 			"name": "Al-Qa'im",
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Baghdad)",
 			"importance": 33,
-			"born": "1001",
-			"died": "1075",
+			"born": "1001-10-15",
+			"died": "1075-04-08",
 			"office": "Q28541943",
 			"from": "1031-12-06",
 			"to": "1075-04-08"
@@ -362,7 +362,7 @@
 			"wiki": "Al-Mustarshid",
 			"importance": 33,
 			"born": "1092-04-07",
-			"died": "1135",
+			"died": "1135-09-05",
 			"office": "Q28541943",
 			"from": "1118-08-13",
 			"to": "1135-09-05"
@@ -373,7 +373,7 @@
 			"wiki": "Al-Rashid_Billah",
 			"importance": 32,
 			"born": "1109",
-			"died": "1138",
+			"died": "1138-06-13",
 			"office": "Q28541943",
 			"from": "1135-09-05",
 			"to": "1136-08-24"
@@ -395,7 +395,7 @@
 			"wiki": "Al-Mustanjid",
 			"importance": 29,
 			"born": "1116-08-20",
-			"died": "1170",
+			"died": "1170-12-27",
 			"office": "Q28541943",
 			"from": "1160-03-19",
 			"to": "1170-12-27"
@@ -427,8 +427,8 @@
 			"name": "Az-Zahir",
 			"wiki": "Al-Zahir_bi-Amr_Allah",
 			"importance": 31,
-			"born": "1176",
-			"died": "1226",
+			"born": "1175",
+			"died": "1226-07-17",
 			"office": "Q28541943",
 			"from": "1225-10-12",
 			"to": "1226-07-17"
@@ -461,7 +461,7 @@
 			"wiki": "Al-Mustansir_II",
 			"importance": 31,
 			"born": "1190~d",
-			"died": "1262",
+			"died": "1261-11-27",
 			"office": "Q28541943",
 			"from": "1261-06-20",
 			"to": "1261-12-05"
@@ -526,7 +526,7 @@
 			"wiki": "Al-Mutawakkil_I",
 			"importance": 18,
 			"born": "1330~d",
-			"died": "1406-01-18",
+			"died": "1405",
 			"office": "Q28541943",
 			"from": "1362",
 			"to": "1383"
@@ -558,7 +558,7 @@
 			"wiki": "Al-Mutawakkil_I",
 			"importance": 18,
 			"born": "1330~d",
-			"died": "1406-01-18",
+			"died": "1405",
 			"office": "Q28541943",
 			"from": "1389",
 			"to": "1406"
@@ -580,7 +580,7 @@
 			"wiki": "Al-Mu'tadid_II",
 			"importance": 16,
 			"born": "1354",
-			"died": "1441",
+			"died": "1441-08-01",
 			"office": "Q28541943",
 			"from": "1414",
 			"to": "1441"
@@ -602,7 +602,7 @@
 			"wiki": "Al-Qa'im_(Abbasid_caliph_at_Cairo)",
 			"importance": 16,
 			"born": "1389",
-			"died": "1459",
+			"died": "1458",
 			"office": "Q28541943",
 			"from": "1451",
 			"to": "1455"
@@ -612,8 +612,8 @@
 			"name": "Al-Mustanjid",
 			"wiki": "Al-Mustanjid_(Cairo)",
 			"importance": 17,
-			"born": "1396",
-			"died": "1479",
+			"born": "1389",
+			"died": "1479-04-16",
 			"office": "Q28541943",
 			"from": "1455",
 			"to": "1479"

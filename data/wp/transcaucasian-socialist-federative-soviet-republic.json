@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q1956360",
@@ -7,9 +6,7 @@
 			"from": "1922-03",
 			"to": "1925-03-19",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nariman_Narimanov"
 		},
@@ -19,9 +16,7 @@
 			"from": "1922-03",
 			"to": "1923-01",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Polikarp_Mdivani"
 		},
@@ -31,9 +26,7 @@
 			"from": "1922-03",
 			"to": "1922-12",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_Miasnikian"
 		},
@@ -43,9 +36,7 @@
 			"from": "1925-03-19",
 			"to": "1936-12-05",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Gazanfar_Musabekov"
 		}

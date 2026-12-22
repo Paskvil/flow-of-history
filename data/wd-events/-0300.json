@@ -75,7 +75,7 @@
 		"wiki": "Battle_of_Arretium",
 		"importance": 15,
 		"kind": "battle",
-		"from": "-282",
+		"from": "-283",
 		"parts": [
 			"ancient-rome"
 		],
@@ -543,6 +543,19 @@
 		]
 	},
 	{
+		"wd": "Q18149403",
+		"name": "Battle of Paxos",
+		"wiki": "Battle_of_Paxos",
+		"importance": 8,
+		"kind": "battle",
+		"from": "-228",
+		"parts": [
+			"achaean-league",
+			"aetolian-league",
+			"illyria"
+		]
+	},
+	{
 		"wd": "Q11688183",
 		"name": "Battle of Helike",
 		"wiki": "Battle_of_Helike",
@@ -551,19 +564,6 @@
 		"from": "-227",
 		"parts": [
 			"ancient-carthage"
-		]
-	},
-	{
-		"wd": "Q18149403",
-		"name": "Battle of Paxos",
-		"wiki": "Battle_of_Paxos",
-		"importance": 8,
-		"kind": "battle",
-		"from": "-227",
-		"parts": [
-			"achaean-league",
-			"aetolian-league",
-			"illyria"
 		]
 	},
 	{
@@ -789,6 +789,17 @@
 		]
 	},
 	{
+		"wd": "Q7267754",
+		"name": "Qin's campaign against the Xiongnu",
+		"wiki": "Qin_campaign_against_the_Xiongnu",
+		"importance": 7,
+		"kind": "war",
+		"from": "-214",
+		"parts": [
+			"xiongnu"
+		]
+	},
+	{
 		"wd": "Q17622605",
 		"name": "Battle of Cumae",
 		"wiki": "Battle_of_Cumae_(215_BC)",
@@ -945,6 +956,7 @@
 		"kind": "battle",
 		"from": "-207",
 		"parts": [
+			"greco-bactrian-kingdom",
 			"seleucid-empire"
 		]
 	},

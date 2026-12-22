@@ -28,6 +28,17 @@
 		]
 	},
 	{
+		"wd": "Q4872019",
+		"name": "Battle of Peshawar",
+		"wiki": "Battle_of_Peshawar_(1001)",
+		"importance": 13,
+		"kind": "battle",
+		"from": "1001-12-03",
+		"parts": [
+			"ghaznavid-empire"
+		]
+	},
+	{
 		"wd": "Q1807089",
 		"name": "Battle of Calatañazor",
 		"wiki": "Battle_of_Calatañazor",
@@ -85,6 +96,17 @@
 		]
 	},
 	{
+		"wd": "Q1151686",
+		"name": "Chanyuan Treaty",
+		"wiki": "Chanyuan_Treaty",
+		"importance": 11,
+		"kind": "treaty",
+		"from": "1005~d",
+		"parts": [
+			"liao-dynasty"
+		]
+	},
+	{
 		"wd": "Q3302805",
 		"name": "Battle of Aqbat al-Bakr",
 		"wiki": "Battle_of_Aqbat_al-Bakr",
@@ -96,6 +118,18 @@
 			"county-of-barcelona",
 			"county-of-empuries",
 			"county-of-urgell"
+		]
+	},
+	{
+		"wd": "Q1967193",
+		"name": "Second conflict in the Goryeo–Khitan War",
+		"wiki": "Second_conflict_in_the_Goryeo–Khitan_War",
+		"importance": 13,
+		"kind": "war",
+		"from": "1010",
+		"to": "1011",
+		"parts": [
+			"liao-dynasty"
 		]
 	},
 	{
@@ -454,12 +488,24 @@
 		"wd": "Q938980",
 		"name": "Battle of Ménfő",
 		"wiki": "Battle_of_Ménfő",
-		"importance": 13,
+		"importance": 14,
 		"kind": "battle",
 		"from": "1044-07-12",
 		"parts": [
 			"holy-roman-empire",
 			"kingdom-of-hungary-1000-1301"
+		]
+	},
+	{
+		"wd": "Q115152873",
+		"name": "Battle of Vaspurakan",
+		"wiki": "Battle_of_Vaspurakan",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1046",
+		"parts": [
+			"byzantine-empire",
+			"seljuk-empire"
 		]
 	},
 	{
@@ -612,7 +658,7 @@
 		"wd": "Q1113659",
 		"name": "Battle of Fulford",
 		"wiki": "Battle_of_Fulford",
-		"importance": 31,
+		"importance": 32,
 		"kind": "battle",
 		"from": "1066-09-26",
 		"parts": [
@@ -906,6 +952,18 @@
 		]
 	},
 	{
+		"wd": "Q122853739",
+		"name": "Siege of Mosul",
+		"wiki": "Siege_of_Mosul_(1096)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1096-02",
+		"to": "1096-10",
+		"parts": [
+			"seljuk-empire"
+		]
+	},
+	{
 		"wd": "Q51649",
 		"name": "First Crusade",
 		"wiki": "First_Crusade",
@@ -971,7 +1029,7 @@
 		"wd": "Q42376384",
 		"name": "Expedition to Samosata",
 		"wiki": "Expedition_to_Samosata",
-		"importance": 5,
+		"importance": 6,
 		"kind": "war",
 		"from": "1098",
 		"parts": [

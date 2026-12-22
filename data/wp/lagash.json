@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q1064913",
@@ -7,9 +6,7 @@
 			"from": "-2549?",
 			"to": "-2489?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Ur-Nanshe"
 		},
@@ -19,9 +16,7 @@
 			"from": "-2489?",
 			"to": "-2454?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Akurgal"
 		},
@@ -31,9 +26,7 @@
 			"from": "-2454?",
 			"to": "-2439?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Eannatum"
 		},
@@ -43,9 +36,7 @@
 			"from": "-2439?",
 			"to": "-2414?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Enannatum_I",
 			"label": "En-anna-tum I"
@@ -56,9 +47,7 @@
 			"from": "-2414?",
 			"to": "-2404?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Entemena"
 		},
@@ -68,9 +57,7 @@
 			"from": "-2404?",
 			"to": "-2391?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Enannatum_II",
 			"label": "Eannatum II"
@@ -81,9 +68,7 @@
 			"from": "-2391?",
 			"to": "-2379?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Enentarzi",
 			"label": "Enetarzi"
@@ -94,9 +79,7 @@
 			"from": "-2379?",
 			"to": "-2370?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Lugalanda"
 		},
@@ -106,9 +89,7 @@
 			"from": "-2370?",
 			"to": "-2367?",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Urukagina"
 		}

@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q15193",
@@ -7,9 +6,7 @@
 			"from": "1815",
 			"to": "1825",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_I_of_Russia"
 		},
@@ -19,9 +16,7 @@
 			"from": "1825",
 			"to": "1855",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nicholas_I_of_Russia"
 		},
@@ -31,9 +26,7 @@
 			"from": "1855",
 			"to": "1881",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_II_of_Russia"
 		},
@@ -43,9 +36,7 @@
 			"from": "1881",
 			"to": "1894",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Alexander_III_of_Russia"
 		},
@@ -55,9 +46,7 @@
 			"from": "1894",
 			"to": "1915",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Nicholas_II",
 			"label": "Nicholas II of Russia"

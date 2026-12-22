@@ -1,5 +1,4 @@
 {
-	"manual": true,
 	"rulers": [
 		{
 			"wd": "Q1381636",
@@ -7,9 +6,7 @@
 			"from": "-504",
 			"to": "-497",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Cleander_of_Gela"
 		},
@@ -19,9 +16,7 @@
 			"from": "-497",
 			"to": "-490",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hippocrates_of_Gela"
 		},
@@ -31,9 +26,7 @@
 			"from": "-490",
 			"to": "-484",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Gelon",
 			"label": "Gelo"
@@ -44,9 +37,7 @@
 			"from": "-484",
 			"to": "-477",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Hiero_I_of_Syracuse"
 		},
@@ -56,9 +47,7 @@
 			"from": "-477",
 			"to": "-473",
 			"src": {
-				"page": "",
-				"via": "manual",
-				"note": "from the note in wp-sources.json"
+				"via": "note"
 			},
 			"wiki": "Polyzalus"
 		}
