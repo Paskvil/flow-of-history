@@ -1,0 +1,32 @@
+{
+	"to": "1949-12-07",
+	"rulerFixes": {
+		"drop": ["Q16574", "Q704276"],
+		"add": [
+			{"name":"Sun Yat-sen","wd":"Q8573","wiki":"Sun_Yat-sen","from":"1912-01-01","to":"1912-03-10"},
+			{"name":"Yuan Shikai","wd":"Q210329","wiki":"Yuan_Shikai","from":"1912-03-10","to":"1916-06-06"},
+			{"name":"Li Yuanhong","wd":"Q716136","wiki":"Li_Yuanhong","from":"1916-06-07","to":"1917-07-17"},
+			{"name":"Feng Guozhang","wd":"Q700576","wiki":"Feng_Guozhang","from":"1917-07-17","to":"1918-10-10"},
+			{"name":"Xu Shichang","wd":"Q702428","wiki":"Xu_Shichang","from":"1918-10-10","to":"1922-06-02"},
+			{"name":"Zhou Ziqi","wd":"Q712545","wiki":"Zhou_Ziqi","from":"1922-06-02","to":"1922-06-11"},
+			{"name":"Li Yuanhong","wd":"Q716136","wiki":"Li_Yuanhong","from":"1922-06-11","to":"1923-06-13"},
+			{"name":"Gao Lingwei","wd":"Q701418","wiki":"Gao_Lingwei","from":"1923-06-14","to":"1923-10-10"},
+			{"name":"Cao Kun","wd":"Q699591","wiki":"Cao_Kun","from":"1923-10-10","to":"1924-11-02"},
+			{"name":"Huang Fu","wd":"Q712780","wiki":"Huang_Fu","from":"1924-11-02","to":"1924-11-24"},
+			{"name":"Duan Qirui","wd":"Q706172","wiki":"Duan_Qirui","from":"1924-11-24","to":"1926-04-20"},
+			{"name":"Hu Weide","wd":"Q708933","wiki":"Hu_Weide","from":"1926-04-20","to":"1926-05-13"},
+			{"name":"Yan Huiqing","wd":"Q708819","wiki":"Yan_Huiqing","from":"1926-05-13","to":"1926-06-22"},
+			{"name":"Du Xigui","wd":"Q711191","wiki":"Du_Xigui","from":"1926-06-22","to":"1926-10-01"},
+			{"name":"V. K. Wellington Koo","wd":"Q317462","wiki":"V._K._Wellington_Koo","from":"1926-10-01","to":"1927-06-17"},
+			{"name":"Zhang Zuolin","wd":"Q197358","wiki":"Zhang_Zuolin","from":"1927-06-18","to":"1928-06-04"},
+			{"name":"Tan Yankai","wd":"Q708781","wiki":"Tan_Yankai","from":"1928-02-07","to":"1928-10-10"},
+			{"name":"Chiang Kai-shek","wd":"Q16574","wiki":"Chiang_Kai-shek","from":"1928-10-10","to":"1931-12-15"},
+			{"name":"Lin Sen","wd":"Q705872","wiki":"Lin_Sen","from":"1931-12-15","to":"1943-08-01"},
+			{"name":"Chiang Kai-shek","wd":"Q16574","wiki":"Chiang_Kai-shek","from":"1943-08-01","to":"1949-01-21"},
+			{"name":"Li Zongren","wd":"Q20297","wiki":"Li_Zongren","from":"1949-01-21","to":"1949-11-20"},
+			{"name":"Yan Xishan","wd":"Q699698","wiki":"Yan_Xishan","from":"1949-11-20","to":"1949-12-07"}
+		],
+		"why": "all heads of state from Wikipedia's List_of_presidents_of_the_Republic_of_China (Wikidata has only Chiang Kai-shek); Chen Gongbo led the Wang Jingwei regime (Jo)"
+	},
+	"why": "until the government moved to Taipei, then Taiwan (Jo); Wikidata runs it to 1971, when it lost its UN seat"
+}

@@ -1,0 +1,15 @@
+{
+	"rel": [
+		{"type":"follows","wd":"Q1062546"},
+		{"type":"replaces","wd":"Q1062546"},
+		{"type":"replaces","wd":"Q1178974"},
+		{"type":"replaces","wd":"Q1198163"},
+		{"type":"replaces","wd":"Q152855"},
+		{"type":"replaces","wd":"Q15903902"},
+		{"type":"replaces","wd":"Q1923401"},
+		{"type":"replaces","wd":"Q2370784"},
+		{"type":"replaces","wd":"Q3486676"},
+		{"type":"replaces","wd":"Q9903"}
+	],
+	"why": "Wikidata's links without Taiwan, which follows the Republic of China from 1949 (Jo)"
+}

@@ -1,0 +1,14 @@
+{
+	"rulers": [
+		{
+			"wd": "Q5816",
+			"name": "Mao Zedong",
+			"from": "1931",
+			"to": "1937",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Mao_Zedong"
+		}
+	]
+}

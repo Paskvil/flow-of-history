@@ -1,0 +1,13 @@
+{
+	"from": "1949-12-07",
+	"rel": [{ "type": "follows", "wd": "Q13426199" }],
+	"rulerFixes": {
+		"drop": ["Q700576", "Q702428", "Q699591", "Q197358", "Q20297", "Q16574", "Q22303"],
+		"add": [
+			{ "name": "Yan Xishan", "wd": "Q699698", "wiki": "Yan_Xishan", "from": "1949-12-07", "to": "1950-03-01", "why": "acting, Li Zongren had left for the United States" },
+			{ "name": "Chiang Kai-shek", "wd": "Q16574", "wiki": "Chiang_Kai-shek", "from": "1950-03-01", "to": "1975-04-05" }
+		],
+		"why": "presidents before 1949 belong to the Republic of China on the mainland, Wang Jingwei led a regime of his own (Jo)"
+	},
+	"why": "a lane of its own since the government moved to Taipei (Jo); Wikidata starts it with the Republic of China in 1912"
+}

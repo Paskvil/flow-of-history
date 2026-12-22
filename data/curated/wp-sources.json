@@ -41,7 +41,7 @@
 	"chaldea": { "status": "none", "note": "basically always ruled over by, or part of, Babylonia" },
 	"chen-dynasty": { "page": "List_of_Chinese_monarchs", "status": "ok", "section": "Chen dynasty", "note": "a table preceded by 'Chen dynasty' in bold", "name": "Posthumous name", "note": "on their WP pages, the emperors have 'of Chen' following their title" },
 	"chersonesus": { "status": "none", "note": "greek, then roman, then byzantine colony" },
-	"chinese-soviet-republic": { "new": true, "status": "todo", "note": "no list page found" },
+	"chinese-soviet-republic": { "status": "manual", "note": "Mao Zedong (1931–1937)" },
 	"chu-state": { "new": true, "status": "todo", "note": "no list page found" },
 	"circassia": { "page": "Rulers_of_Circassia", "status": "ok", "sections": ["De-facto Confederation Leaders / List"] },
 	"classical-athens": { "status": "none", "note": "power shared by the citizen assembly, council, courts, rotating annual archons, and elected generals" },

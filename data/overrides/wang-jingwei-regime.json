@@ -1,0 +1,7 @@
+{ "rulerFixes": {
+	"add": [
+		{ "name": "Wang Jingwei", "wd": "Q22303", "wiki": "Wang_Jingwei", "from": "1940-03-30", "to": "1944-11-10" },
+		{ "name": "Chen Gongbo", "wd": "Q704276", "wiki": "Chen_Gongbo", "from": "1944-11-10", "to": "1945-08-16" }
+	],
+	"why": "Wikidata lists them under Taiwan and the Republic of China (Jo)"
+} }
