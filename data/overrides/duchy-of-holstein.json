@@ -2,5 +2,8 @@
 	"rel": [
 		{"type":"replacedBy","wd":"Q286977"}
 	],
-	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire"}
+	],
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo); member of the Holy Roman Empire 1474-1806, the duchy was an imperial fief (then in the German Confederation), missing on Wikidata (Jo)"
 }

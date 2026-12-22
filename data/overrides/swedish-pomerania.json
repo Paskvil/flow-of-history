@@ -2,5 +2,8 @@
 	"rel": [
 		{"type":"followedBy","wd":"Q27306"}
 	],
-	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire"}
+	],
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo); member of the Holy Roman Empire 1648-1806, the Swedish kings held it as princes of the empire, missing on Wikidata (Jo)"
 }

@@ -1,4 +1,7 @@
 {
 	"rel": [],
-	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire"}
+	],
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo); member of the Holy Roman Empire 1803-1806, missing on Wikidata (Jo)"
 }
