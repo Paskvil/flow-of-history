@@ -1,0 +1,163 @@
+{
+	"rulers": [
+		{
+			"wd": "Q560157",
+			"name": "Kujula Kadphises",
+			"wiki": "Kujula_Kadphises",
+			"from": "50?",
+			"to": "90?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q1280448",
+			"name": "Vima Takto",
+			"wiki": "Vima_Takto",
+			"from": "90?",
+			"to": "113?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q1275140",
+			"name": "Vima Kadphises",
+			"wiki": "Vima_Kadphises",
+			"from": "113?",
+			"to": "127?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q312544",
+			"name": "Kanishka the Great",
+			"wiki": "Kanishka_the_Great",
+			"from": "127",
+			"to": "151?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			},
+			"label": "Kanishka"
+		},
+		{
+			"wd": "Q1396420",
+			"name": "Huvishka",
+			"wiki": "Huvishka",
+			"from": "151?",
+			"to": "190?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q1282366",
+			"name": "Vasudeva I",
+			"wiki": "Vasudeva_I",
+			"from": "190?",
+			"to": "230?",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q977830",
+			"name": "Kanishka II",
+			"wiki": "Kanishka_II",
+			"from": "230?",
+			"to": "247",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			}
+		},
+		{
+			"wd": "Q2511011",
+			"name": "Vashishka",
+			"wiki": "Vashishka",
+			"from": "247?",
+			"to": "267",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Great Kushans"
+			},
+			"label": "Vāsishka"
+		},
+		{
+			"wd": "Q1723774",
+			"name": "Kanishka III",
+			"wiki": "Kanishka_III",
+			"from": "267?",
+			"to": "270",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Little Kushans"
+			}
+		},
+		{
+			"wd": "Q15148314",
+			"name": "Vasudeva II",
+			"wiki": "Vasudeva_II",
+			"from": "270?",
+			"to": "300",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Little Kushans"
+			}
+		},
+		{
+			"wd": "Q85783215",
+			"name": "Mahi",
+			"wiki": "Mahi_(Kushan)",
+			"from": "300?",
+			"to": "305",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Little Kushans"
+			}
+		},
+		{
+			"wd": "Q7462528",
+			"name": "Shaka",
+			"wiki": "Shaka_(Kushan)",
+			"from": "305?",
+			"to": "335",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Little Kushans"
+			},
+			"label": "Shaka Kushan"
+		},
+		{
+			"wd": "Q6414719",
+			"name": "Kipunada",
+			"wiki": "Kipunada",
+			"from": "335?",
+			"to": "350",
+			"src": {
+				"page": "Kushan_Empire",
+				"rev": 1390250061,
+				"section": "Rulers / Little Kushans"
+			}
+		}
+	]
+}

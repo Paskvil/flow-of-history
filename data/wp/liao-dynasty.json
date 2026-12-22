@@ -1,0 +1,120 @@
+{
+	"rulers": [
+		{
+			"wd": "Q4989",
+			"name": "Taizu",
+			"wiki": "Emperor_Taizu_of_Liao",
+			"from": "916",
+			"to": "926",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Taizu of Liao"
+		},
+		{
+			"wd": "Q4991",
+			"name": "Taizong",
+			"wiki": "Emperor_Taizong_of_Liao",
+			"from": "926",
+			"to": "947",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Taizong of Liao"
+		},
+		{
+			"wd": "Q4992",
+			"name": "Shizong",
+			"wiki": "Emperor_Shizong_of_Liao",
+			"from": "947",
+			"to": "951",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Shizong of Liao"
+		},
+		{
+			"wd": "Q4993",
+			"name": "Muzong",
+			"wiki": "Emperor_Muzong_of_Liao",
+			"from": "951",
+			"to": "969",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Muzong of Liao"
+		},
+		{
+			"wd": "Q4997",
+			"name": "Jingzong",
+			"wiki": "Emperor_Jingzong_of_Liao",
+			"from": "969",
+			"to": "982",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Jingzong of Liao"
+		},
+		{
+			"wd": "Q5000",
+			"name": "Shengzong",
+			"wiki": "Emperor_Shengzong_of_Liao",
+			"from": "982",
+			"to": "1031",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Shengzong of Liao"
+		},
+		{
+			"wd": "Q5005",
+			"name": "Xingzong",
+			"wiki": "Emperor_Xingzong_of_Liao",
+			"from": "1031",
+			"to": "1055",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Xingzong of Liao"
+		},
+		{
+			"wd": "Q5007",
+			"name": "Daozong",
+			"wiki": "Emperor_Daozong_of_Liao",
+			"from": "1055",
+			"to": "1101",
+			"src": {
+				"page": "List_of_emperors_of_the_Liao_dynasty",
+				"rev": 1344948842,
+				"section": "Emperors table"
+			},
+			"label": "Emperor Daozong of Liao"
+		},
+		{
+			"wd": "Q5009",
+			"name": "Tianzuodi",
+			"wiki": "Emperor_Tianzuo_of_Liao",
+			"from": "1101",
+			"to": "1125",
+			"src": {
+				"via": "added",
+				"why": "no temple name on the page"
+			},
+			"label": "Emperor Tianzuo of Liao"
+		}
+	]
+}

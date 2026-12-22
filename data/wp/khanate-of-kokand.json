@@ -1,0 +1,288 @@
+{
+	"rulers": [
+		{
+			"wd": "Q4521373",
+			"name": "Shahrukh Biy",
+			"wiki": "Shahrukh_of_Kokand",
+			"from": "1709",
+			"to": "1722",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q4054629",
+			"name": "Abd al-Rahim Biy",
+			"wiki": "Abd_al-Rahim_Biy",
+			"from": "1722",
+			"to": "1734",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Abdul Rahim Beg"
+		},
+		{
+			"name": "Abd al-Karim Biy",
+			"from": "1734",
+			"to": "1751",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q4203121",
+			"name": "Irdana Biy",
+			"wiki": "Irdana_Biy",
+			"from": "1751",
+			"to": "1752",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Erdeni Beg"
+		},
+		{
+			"name": "Baba Biy",
+			"from": "1752",
+			"to": "1753",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q4203121",
+			"name": "Irdana Biy",
+			"wiki": "Irdana_Biy",
+			"from": "1753",
+			"to": "1769",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Erdeni Beg"
+		},
+		{
+			"name": "Sulayman Biy",
+			"from": "1769",
+			"to": "1770",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q3826591",
+			"name": "Narbuta Biy",
+			"wiki": "Narbuta_Biy",
+			"from": "1770",
+			"to": "1799",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q3826595",
+			"name": "Alim Khan",
+			"wiki": "Alim_Khan_(Kokand)",
+			"from": "1799",
+			"to": "1811",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q4475317",
+			"name": "Muhammad Umar Khan",
+			"wiki": "Muhammad_Umar_Khan",
+			"from": "1811",
+			"to": "1822",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q7223516",
+			"name": "Muhammad Ali Khan",
+			"wiki": "Muhammad_Ali_Khan_(Kokand)",
+			"from": "1822",
+			"to": "1842",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q20102266",
+			"name": "Shir Ali Khan",
+			"wiki": "Shir_Ali_Khan_(Kokand)",
+			"from": "1842",
+			"to": "1844",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q11938006",
+			"name": "Murad Beg Khan",
+			"wiki": "Murad_Beg_Khan",
+			"from": "1844",
+			"to": "1844",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q6402843",
+			"name": "Muhammad Khudayar Khan",
+			"wiki": "Muhammad_Khudayar_Khan",
+			"from": "1844",
+			"to": "1852",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q6402843",
+			"name": "Muhammad Khudayar Khan",
+			"wiki": "Muhammad_Khudayar_Khan",
+			"from": "1852",
+			"to": "1858",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q11937810",
+			"name": "Muhammad Mallya Beg Khan",
+			"wiki": "Muhammad_Mallya_Beg_Khan",
+			"from": "1858",
+			"to": "1862",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Muhammad Malla Beg Khan"
+		},
+		{
+			"wd": "Q11938006",
+			"name": "Shah Murad Khan",
+			"wiki": "Shah_Murad_Khan",
+			"from": "1862",
+			"to": "1862",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Murad Beg Khan"
+		},
+		{
+			"wd": "Q6402843",
+			"name": "Muhammad Khudayar Khan",
+			"wiki": "Muhammad_Khudayar_Khan",
+			"from": "1862",
+			"to": "1863",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"name": "Bil Bahchi Khan",
+			"from": "1865",
+			"to": "1865",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q6402843",
+			"name": "Muhammad Khudayar Khan",
+			"wiki": "Muhammad_Khudayar_Khan",
+			"from": "1865",
+			"to": "1875",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q11938431",
+			"name": "Nasruddin Khan",
+			"wiki": "Nasruddin_Khan",
+			"from": "1875",
+			"to": "1875",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Nasrudin Khan"
+		},
+		{
+			"wd": "Q11937813",
+			"name": "Muhammad Pulad Beg Khan",
+			"wiki": "Muhammad_Pulad_Beg_Khan",
+			"from": "1875",
+			"to": "1875",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			}
+		},
+		{
+			"wd": "Q11938431",
+			"name": "Nasruddin Khan",
+			"wiki": "Nasruddin_Khan",
+			"from": "1876",
+			"to": "1876",
+			"src": {
+				"page": "Khanate_of_Kokand",
+				"rev": 1392754140,
+				"section": "List of khans"
+			},
+			"label": "Nasrudin Khan"
+		},
+		{
+			"name": "Sultan Sayyid Khan",
+			"from": "1863",
+			"to": "1865",
+			"src": {
+				"via": "added",
+				"why": "the page links Alimqul, whose puppet he was"
+			}
+		}
+	]
+}

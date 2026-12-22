@@ -230,7 +230,7 @@ function grid(tableHtml) {
 
 /** without sidebars and other navigation tables ("History of Uzbekistan" lists khanates with dates), nested tables included */
 function withoutNavigation(html) {
-	for (let m; (m = /<table[^>]*role="navigation"[^>]*>/.exec(html)); ) {
+	for (let m; (m = /<table[^>]*(?:role="navigation"|class="[^"]*navbox)[^>]*>/.exec(html)); ) {
 		let depth = 0;
 		let end = html.length;
 		for (const t of html.slice(m.index).matchAll(/<(\/?)table\b[^>]*>/g)) {
@@ -302,10 +302,11 @@ function rulersFromList(html) {
 }
 
 /** rulers from the wikitables of a page (optionally only some sections), bullet lists where a section has no table rows: [{ name, wiki?, from, to, section }] */
-export function rulersFromPage(html, filters, where, nameHead) {
+export function rulersFromPage(html, filters, where, nameHead, title = "") {
 	const out = [];
 	for (const sec of sections(withoutNavigation(html))) {
-		if (!inSections(sec.path, filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
+		// the page's own title names the part above the first heading (List of Kazakh khans)
+		if (!inSections(sec.path.length ? sec.path : [title], filters) || sec.path.some((h) => NOT_RULERS.test(h))) continue;
 		const before = out.length;
 		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes; innermost only
 		// (a layout table holds West and East Francia side by side)
@@ -349,6 +350,7 @@ export function rulersFromPage(html, filters, where, nameHead) {
 				const nc = r[ni];
 				const rc = r[ri];
 				if (!nc || !rc || (nc === rc && ri !== ni)) continue;
+				if (fi >= 0 && ti >= 0 && rc === r[ti] && rc.text.length > 60) continue; // a description across the date columns (Kazakh SSR), not a term
 				let span = reign(ri === ni ? afterName(nc) : rc.text);
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text)?.to ?? span.to };
 				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc) span = { from: span.from, to: reign(r[ri + 1].text)?.to ?? span.to };

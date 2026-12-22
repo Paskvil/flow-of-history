@@ -59,3 +59,20 @@ test("a bullet without brackets keeps its month, and the month stays out of the 
 	const html = `<ul><li>${a("Nikolay Matveyev")} December 1921 – 15 November 1922</li><li>Boris Shumyatsky November 1920 – April 1921</li></ul>`;
 	assert.deepEqual(short(rulersFromPage(html)), ["Nikolay Matveyev 1921-12..1922-11-15", "Boris Shumyatsky 1920-11..1921-04"]);
 });
+
+test("the page title as section: only the part above the first heading", () => {
+	const t = (n) => table(["Name", "Reign"], [a(n), "1100–1110"]);
+	const html = `${t("A")}${h(2, "Family")}${t("B")}`;
+	assert.deepEqual(rulersFromPage(html, ["List of khans"], undefined, undefined, "List of khans").map((r) => r.name), ["A"]);
+	assert.deepEqual(rulersFromPage(html, undefined, undefined, undefined, "List of khans").map((r) => r.name), ["A", "B"]);
+});
+
+test("a description under a term, across the date columns, is no second term", () => {
+	const html = table(["Name", "Took office", "Left office"], [`<td rowspan="2">${a("A")}</td>`, "23 April 1937", "23 May 1938"], [`<td colspan="2">Oversaw early famine relief; arrested in 1938 during the purge and executed in February 1939.</td>`]);
+	assert.deepEqual(short(rulersFromPage(html)), ["A 1937-04-23..1938-05-23"]);
+});
+
+test("a navbox next to a bullet list is left out", () => {
+	const html = `<ul><li>${a("Mahi")} (300–305)</li></ul><div class="navbox"><table class="nowraplinks navbox-inner"><tr><td>${table(["Dates", "India"], ["100–120 CE", a("Abhiraka")])}</td></tr></table></div>`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Mahi 300..305"]);
+});

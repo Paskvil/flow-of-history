@@ -1,0 +1,157 @@
+{
+	"rulers": [
+		{
+			"wd": "Q2395682",
+			"name": "Taibuga",
+			"wiki": "Taibuga",
+			"from": "1220",
+			"to": "1220",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"wd": "Q309585",
+			"name": "Tokhtamysh",
+			"wiki": "Tokhtamysh",
+			"from": "1396",
+			"to": "1406",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"wd": "Q4517090",
+			"name": "Chekre Khan",
+			"wiki": "Chekre",
+			"from": "1407",
+			"to": "1413",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			},
+			"label": "Tjekre Khan"
+		},
+		{
+			"wd": "Q4494530",
+			"name": "Hajji Muhammad",
+			"wiki": "Hajji_Muhammad_(Golden_Horde)",
+			"from": "1420",
+			"to": "1428",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			},
+			"label": "Hadji Mohammed khan"
+		},
+		{
+			"wd": "Q1149056",
+			"name": "Abu'l-Khayr Khan",
+			"wiki": "Abu'l-Khayr_Khan",
+			"from": "1428",
+			"to": "1468",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Mar",
+			"from": "1468",
+			"to": "1480",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"wd": "Q2360773",
+			"name": "Ibak Khan",
+			"wiki": "Ibak_Khan",
+			"from": "1468",
+			"to": "1495",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Mamuq of Kazan",
+			"wiki": "Mamuq_of_Kazan",
+			"from": "1495",
+			"to": "1496",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Muhammad Taibuga",
+			"from": "1495",
+			"to": "1502",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Abalak of Sibir",
+			"from": "1496",
+			"to": "1501",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Aguish",
+			"from": "1502",
+			"to": "1503",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Kuluk Sultan",
+			"from": "1502",
+			"to": "1530",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Qasim",
+			"from": "1504",
+			"to": "1530",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"name": "Yadgar bin Qasim",
+			"from": "1530",
+			"to": "1563",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			}
+		},
+		{
+			"wd": "Q138237",
+			"name": "Kuchum Khan",
+			"wiki": "Kuchum_Khan",
+			"from": "1563",
+			"to": "1598",
+			"src": {
+				"page": "List_of_Sibir_khans",
+				"rev": 1382731847
+			},
+			"label": "Kuchum"
+		}
+	]
+}

@@ -1,0 +1,341 @@
+{
+	"rulers": [
+		{
+			"wd": "Q3826541",
+			"name": "Kerei",
+			"wiki": "Kerei_Khan",
+			"from": "1456",
+			"to": "1473",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Karai Khan"
+		},
+		{
+			"wd": "Q2658842",
+			"name": "Janibek",
+			"wiki": "Janibek_Khan",
+			"from": "1473",
+			"to": "1480",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Janybek Khan"
+		},
+		{
+			"wd": "Q3826469",
+			"name": "Burunduk",
+			"wiki": "Burunduk_Khan",
+			"from": "1480",
+			"to": "1511",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Burunduk Khan"
+		},
+		{
+			"wd": "Q2467956",
+			"name": "Qasim",
+			"wiki": "Kasym_Khan",
+			"from": "1511",
+			"to": "1518",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Kasym"
+		},
+		{
+			"wd": "Q3826487",
+			"name": "Muhammed",
+			"wiki": "Mamash_Khan",
+			"from": "1518",
+			"to": "1523",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Mamash Khan"
+		},
+		{
+			"wd": "Q3826480",
+			"name": "Tahir",
+			"wiki": "Taiyr_Khan",
+			"from": "1523",
+			"to": "1533",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Taiyr Khan"
+		},
+		{
+			"name": "Buidash",
+			"from": "1533",
+			"to": "1538",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q12531114",
+			"name": "Ahmed",
+			"wiki": "Ahmet_Khan",
+			"from": "1533",
+			"to": "1535",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Ahmet Khan"
+		},
+		{
+			"name": "Toghym",
+			"from": "1535",
+			"to": "1537",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q4494877",
+			"name": "Haqnazar",
+			"wiki": "Haqnazar_Khan",
+			"from": "1538",
+			"to": "1580",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Khaqnazar Khan"
+		},
+		{
+			"name": "Tauekel",
+			"from": "1582",
+			"to": "1598",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q4178087",
+			"name": "Jangir",
+			"wiki": "Salqam_Jangir_Khan",
+			"from": "1628",
+			"to": "1652",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Zhangir Khan"
+		},
+		{
+			"name": "Batyr Khan",
+			"from": "1652",
+			"to": "1680",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q2497155",
+			"name": "Tauke",
+			"wiki": "Tauke_khan",
+			"from": "1680",
+			"to": "1715",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Tauke Khan"
+		},
+		{
+			"name": "Qaiyp",
+			"from": "1715",
+			"to": "1718",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Bolat",
+			"from": "1718",
+			"to": "1729",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Abulmambet Khan",
+			"from": "1729",
+			"to": "1771",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q322100",
+			"name": "Ablai Khan",
+			"wiki": "Ablai_Khan",
+			"from": "1771",
+			"to": "1781",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q2997636",
+			"name": "Kenesary Khan",
+			"wiki": "Kenesary_Kasymov",
+			"from": "1841",
+			"to": "1847",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q2498819",
+			"name": "Abu'l-Khair",
+			"wiki": "Abul_Khair_Khan",
+			"from": "1718",
+			"to": "1748",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Abul Khair Khan"
+		},
+		{
+			"wd": "Q11044703",
+			"name": "Nur Ali",
+			"wiki": "Nuraly_khan",
+			"from": "1748",
+			"to": "1786",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Nurali Khan"
+		},
+		{
+			"name": "Eraly",
+			"from": "1791",
+			"to": "1794",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Aishuaq",
+			"from": "1797",
+			"to": "1805",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Sher Ghazi",
+			"from": "1812",
+			"to": "1824",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Sameke",
+			"from": "1719",
+			"to": "1734",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q322100",
+			"name": "Abu'l-Mansur",
+			"wiki": "Ablai_Khan",
+			"from": "1771",
+			"to": "1781",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Ablai Khan"
+		},
+		{
+			"name": "Wäli",
+			"from": "1781",
+			"to": "1819",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"name": "Gubaidullah",
+			"from": "1819",
+			"to": "1822",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			}
+		},
+		{
+			"wd": "Q2997636",
+			"name": "Kenesary",
+			"wiki": "Kenesary_Kasymov",
+			"from": "1841",
+			"to": "1847",
+			"src": {
+				"page": "List_of_Kazakh_khans",
+				"rev": 1373176039
+			},
+			"label": "Kenesary Khan"
+		},
+		{
+			"name": "Shygai Khan",
+			"from": "1580",
+			"to": "1582",
+			"src": {
+				"via": "added",
+				"why": "another Shygai ruled the Bokei Horde"
+			}
+		},
+		{
+			"wd": "Q1433867",
+			"name": "Esim Khan",
+			"from": "1598",
+			"to": "1628",
+			"src": {
+				"via": "added",
+				"why": "two different Esims on the page"
+			},
+			"wiki": "Esim_Khan",
+			"label": "Kazakh Khanate"
+		},
+		{
+			"name": "Esim (Junior jüz)",
+			"from": "1795",
+			"to": "1797",
+			"src": {
+				"via": "added",
+				"why": "two different Esims on the page"
+			}
+		}
+	]
+}

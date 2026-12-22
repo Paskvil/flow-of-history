@@ -120,7 +120,7 @@ async function fromPages(s) {
 	// "also": more pages with their own sections/where, where one page ends and another goes on (Free State of Prussia)
 	for (const src of [s, ...(s.also ?? [])].filter((x) => x.page)) {
 		const p = await parsePage(src.page);
-		for (const r of rulersFromPage(p.text, sectionsOf(src), src.where, src.name)) {
+		for (const r of rulersFromPage(p.text, sectionsOf(src), src.where, src.name, p.title)) {
 			const { section, ...rest } = r;
 			rulers.push({ ...rest, src: { page: p.title.replaceAll(" ", "_"), rev: p.revid, ...(section && { section }) } });
 		}
