@@ -11,7 +11,9 @@
 		"test": "node --test \"test/*.test.mjs\"",
 		"data:fetch": "node pipeline/fetch.mjs && node pipeline/fetch-events.mjs",
 		"data:wp": "node pipeline/fetch-wp.mjs fetch",
-		"data:build": "node pipeline/build.mjs"
+		"data:build": "node pipeline/build.mjs",
+		"data:show": "node pipeline/show.mjs",
+		"data:diff": "node pipeline/diff.mjs"
 	},
 	"devDependencies": {
 		"paskvil-design": "github:Paskvil/paskvil-design#semver:^1.2.0",
