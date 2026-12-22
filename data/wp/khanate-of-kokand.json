@@ -191,17 +191,14 @@
 			"label": "Muhammad Malla Beg Khan"
 		},
 		{
-			"wd": "Q11938006",
 			"name": "Shah Murad Khan",
-			"wiki": "Shah_Murad_Khan",
 			"from": "1862",
 			"to": "1862",
 			"src": {
 				"page": "Khanate_of_Kokand",
 				"rev": 1392754140,
 				"section": "List of khans"
-			},
-			"label": "Murad Beg Khan"
+			}
 		},
 		{
 			"wd": "Q6402843",

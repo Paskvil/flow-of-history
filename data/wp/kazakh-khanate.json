@@ -317,16 +317,13 @@
 			}
 		},
 		{
-			"wd": "Q1433867",
 			"name": "Esim Khan",
 			"from": "1598",
 			"to": "1628",
 			"src": {
 				"via": "added",
 				"why": "two different Esims on the page"
-			},
-			"wiki": "Esim_Khan",
-			"label": "Kazakh Khanate"
+			}
 		},
 		{
 			"name": "Esim (Junior jüz)",
