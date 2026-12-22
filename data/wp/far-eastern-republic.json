@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1965220",
+			"name": "Alexander Krasnoshchyokov",
+			"wiki": "Alexander_Krasnoshchyokov",
+			"from": "1920-04-06",
+			"to": "1921-12",
+			"src": {
+				"page": "Far_Eastern_Republic",
+				"rev": 1387462478,
+				"section": "Government / Chairmen of the Government (heads of state)"
+			}
+		},
+		{
+			"wd": "Q4284550",
+			"name": "Nikolay Matveyev",
+			"wiki": "Nikolay_Matveyev",
+			"from": "1921-12",
+			"to": "1922-11-15",
+			"src": {
+				"page": "Far_Eastern_Republic",
+				"rev": 1387462478,
+				"section": "Government / Chairmen of the Government (heads of state)"
+			}
+		}
+	]
+}

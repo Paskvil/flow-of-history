@@ -1,0 +1,474 @@
+{
+	"rulers": [
+		{
+			"wd": "Q6673079",
+			"name": "Bilge Kul Qadir Khan",
+			"wiki": "Bilge_Kul_Qadir_Khan",
+			"from": "840",
+			"to": "893",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q11058605",
+			"name": "Bazir Arslan Khan",
+			"wiki": "Bazir_Arslan_Khan",
+			"from": "893",
+			"to": "920",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q10942485",
+			"name": "Oghulcak Khan",
+			"wiki": "Oghulcak_Khan",
+			"from": "893",
+			"to": "940",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q3239600",
+			"name": "Satuk Bughra Khan",
+			"wiki": "Sultan_Satuq_Bughra_Khan",
+			"from": "920",
+			"to": "955",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			},
+			"label": "Sultan Satuq Bughra Khan"
+		},
+		{
+			"wd": "Q11093149",
+			"name": "Musa Bughra Khan",
+			"wiki": "Musa_Bughra_Khan",
+			"from": "955",
+			"to": "971",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Suleyman Arslan Khan",
+			"from": "958",
+			"to": "970",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q10942510",
+			"name": "Ali Arslan Khan",
+			"wiki": "Ali_Arslan_Khan",
+			"from": "970",
+			"to": "998",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ahmad Arslan Qara Khan",
+			"from": "998",
+			"to": "1017",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Mansur Arslan Khan",
+			"from": "1017",
+			"to": "1024",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Muhammad Toghan Khan",
+			"from": "1024",
+			"to": "1026",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Yusuf Qadir Khan",
+			"from": "1026",
+			"to": "1032",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q11244566",
+			"name": "Ali Tigin Bughra Khan",
+			"wiki": "Ali_Tigin_Bughra_Khan",
+			"from": "1020",
+			"to": "1034",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			},
+			"label": "Ali-Tegin"
+		},
+		{
+			"name": "Abu Shuja' Sulayman",
+			"from": "1034",
+			"to": "1042",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q4195415",
+			"name": "Tamghach Khan Ibrahim",
+			"wiki": "Tamghach_Khan_Ibrahim",
+			"from": "1040?",
+			"to": "1068",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			},
+			"label": "Böritigin"
+		},
+		{
+			"wd": "Q16903766",
+			"name": "Shams al-Mulk Nasr",
+			"wiki": "Shams_al-Mulk_Nasr",
+			"from": "1068",
+			"to": "1080",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Khidr",
+			"from": "1080",
+			"to": "1081",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ahmad",
+			"from": "1081",
+			"to": "1089",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ya'qub Qadir Khan",
+			"from": "1089",
+			"to": "1095",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Mas'ud",
+			"from": "1095",
+			"to": "1097",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Sulayman Qadir Tamghach",
+			"from": "1097",
+			"to": "1097",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Mahmud Arslan Khan",
+			"from": "1097",
+			"to": "1099",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Jibrail Arslan Khan",
+			"from": "1099",
+			"to": "1102",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Muhammad Arslan Khan",
+			"from": "1102",
+			"to": "1129",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Nasr",
+			"from": "1129",
+			"to": "1129",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ahmad Qadir Khan",
+			"from": "1129",
+			"to": "1130",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Hasan Jalal ad-Dunya",
+			"from": "1130",
+			"to": "1132",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ibrahim Rukn ad-Dunya",
+			"from": "1132",
+			"to": "1132",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ibrahim Tabghach Khan",
+			"from": "1141",
+			"to": "1156",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ali Chaghri Khan",
+			"from": "1156",
+			"to": "1161",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Mas'ud Tabghach Khan",
+			"from": "1161",
+			"to": "1171",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Muhammad Tabghach Khan",
+			"from": "1171",
+			"to": "1178",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ibrahim Arslan Khan",
+			"from": "1178",
+			"to": "1202",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"wd": "Q10942611",
+			"name": "Uthman ibn Ibrahim",
+			"wiki": "Uthman_ibn_Ibrahim",
+			"from": "1202",
+			"to": "1212",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ebu Shuca Sulayman",
+			"from": "1042",
+			"to": "1056",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Muhammad bin Yusuph",
+			"from": "1056",
+			"to": "1057",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "İbrahim bin Muhammad Khan",
+			"from": "1057",
+			"to": "1059",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Umar",
+			"from": "1075",
+			"to": "1075",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ebu Ali el-Hasan",
+			"from": "1075",
+			"to": "1102",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ahmad Khan",
+			"from": "1102",
+			"to": "1128",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "İbrahim bin Ahmad",
+			"from": "1128",
+			"to": "1158",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Muhammad bin İbrahim",
+			"from": "1158",
+			"to": "1158",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Ebul Feth Muhammad",
+			"from": "1205",
+			"to": "1211",
+			"src": {
+				"page": "Kara-Khanid_Khanate",
+				"rev": 1387907786,
+				"section": "Monarchs"
+			}
+		},
+		{
+			"name": "Yusuph bin Muhammad",
+			"from": "1205",
+			"to": "1205",
+			"src": {
+				"via": "added",
+				"why": "the page has ?–1205"
+			}
+		},
+		{
+			"name": "Mahmud (Western)",
+			"from": "1132",
+			"to": "1141",
+			"src": {
+				"via": "added",
+				"why": "two different Mahmuds on the page"
+			}
+		},
+		{
+			"name": "Mahmud (Eastern)",
+			"from": "1059",
+			"to": "1075",
+			"src": {
+				"via": "added",
+				"why": "two different Mahmuds on the page"
+			}
+		}
+	]
+}

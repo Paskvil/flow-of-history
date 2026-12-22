@@ -273,6 +273,7 @@ const inSections = (path, filters) =>
 	}));
 
 const INTERLANG = /\s*\[\s*[a-z]{2,3}(?:\s*;\s*[a-z]{2,3})*\s*\]/g; // "Göran Boije [ et ; sv ]": links to other languages
+const MONTH_BEFORE = /(?:\d{1,2} )?(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+$/i;
 const NOT_RULERS = /^(references|sources|bibliography|see also|further reading|external links|notes|citations|footnotes|literature)/i;
 
 /** bullet lists ("Ziaelas 254–228 BC", "Hülëgü (1256–1265)"): a name first, then its reign */
@@ -287,11 +288,12 @@ function rulersFromList(html) {
 		const at = t.search(/\d/);
 		if (at < 2 || at > 70) continue;
 		const open = t.lastIndexOf("(", at);
-		const from = open >= 0 && at - open < 14 ? open : Math.max(at - 6, 0); // "(November 1568 – 1570)" with its month
+		const month = MONTH_BEFORE.exec(t.slice(0, at))?.index; // "Nikolay Matveyev December 1921 – ..."
+		const from = open >= 0 && at - open < 14 ? open : (month ?? Math.max(at - 6, 0)); // "(November 1568 – 1570)" with its month
 		const span = reign(t.slice(from, at + 60));
 		if (!span) continue;
 		const l = link(item);
-		const head = t.slice(0, at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
+		const head = t.slice(0, open < 0 && month ? month : at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
 		const name = (l && t.startsWith(l.name) ? l.name : head).replace(INTERLANG, ""); // "Hipparinus [ de ]"
 		if (!name || name.length > 60 || /^(unknown|interregnum)/i.test(name)) continue;
 		out.push({ name, ...(l && t.startsWith(l.name) && { wiki: l.wiki }), ...span });

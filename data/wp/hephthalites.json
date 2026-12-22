@@ -1,0 +1,71 @@
+{
+	"rulers": [
+		{
+			"wd": "Q23614964",
+			"name": "Akhshunwar",
+			"wiki": "Akhshunwar",
+			"from": "453?",
+			"to": "463?",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			},
+			"label": "Khushnavaz"
+		},
+		{
+			"name": "Kun-khi",
+			"from": "479?",
+			"to": "489?",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			}
+		},
+		{
+			"name": "Yandai Yilituo",
+			"from": "511?",
+			"to": "521?",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			}
+		},
+		{
+			"name": "Ghadfar/Ghatifar",
+			"from": "567?",
+			"to": "568",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			}
+		},
+		{
+			"wd": "Q61696057",
+			"name": "Faghanish",
+			"wiki": "Faghanish",
+			"from": "568",
+			"to": "568",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			}
+		},
+		{
+			"wd": "Q104880199",
+			"name": "Nezak Tarkan",
+			"wiki": "Nezak_Tarkan",
+			"from": "650?",
+			"to": "710",
+			"src": {
+				"page": "Hephthalites",
+				"rev": 1388544958,
+				"section": "Hephthalite rulers"
+			}
+		}
+	]
+}

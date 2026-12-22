@@ -3,7 +3,7 @@
 //   node pipeline/fetch-wp.mjs fetch [polity-id ...]        "ok" (from the page) and "manual" (from the note) entries -> data/wp/<polity>.json, all or only the given ones
 // requests are cached in .cache/wp/ and paced (WP_PAUSE ms, default 2000)
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
-import { linkProblems, markShared } from "./checks.mjs";
+import { circaDecades, linkProblems, markShared, sectionsOf } from "./checks.mjs";
 import { byTime, parseDate, wdDate } from "./lib.mjs";
 import { noteRulers } from "./notes.mjs";
 import { batched } from "./wdqs.mjs";
@@ -90,9 +90,10 @@ async function fetchAll(only) {
 			if (old) await rm(file); // no longer has a list
 			continue;
 		}
-		const rulers = s.status === "manual" ? fromNote(id, s) : await fromPages(s);
+		let rulers = s.status === "manual" ? fromNote(id, s) : await fromPages(s);
 		// "ends": "next": the page gives only the start of each reign (Mitanni) - without an end the build runs a term to the next one
 		if (s.ends === "next") for (const r of rulers) if (r.to === r.from) delete r.to;
+		if (s.ends === "decade") rulers = circaDecades(rulers);
 		await patch(id, s, rulers);
 		done.push({ id, s, file, rulers, old: old?.rulers ?? [] });
 	}
@@ -119,7 +120,7 @@ async function fromPages(s) {
 	// "also": more pages with their own sections/where, where one page ends and another goes on (Free State of Prussia)
 	for (const src of [s, ...(s.also ?? [])].filter((x) => x.page)) {
 		const p = await parsePage(src.page);
-		for (const r of rulersFromPage(p.text, src.sections, src.where, src.name)) {
+		for (const r of rulersFromPage(p.text, sectionsOf(src), src.where, src.name)) {
 			const { section, ...rest } = r;
 			rulers.push({ ...rest, src: { page: p.title.replaceAll(" ", "_"), rev: p.revid, ...(section && { section }) } });
 		}

@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { linkProblems, markShared } from "../pipeline/checks.mjs";
+import { circaDecades, linkProblems, markShared, sectionsOf } from "../pipeline/checks.mjs";
 import { buildIndex, search } from "../src/search.ts";
 
 test("linkProblems: the reign has to fall into the person's life", () => {
@@ -33,4 +33,19 @@ test("search: one row per person, not per name; accents don't matter", () => {
 	assert.equal(search(index, "antonio").top.length, 2);
 	assert.deepEqual(search(index, "franz").top.map((e) => e.also), [2]);
 	assert.equal(search(index, "glogow").top[0].name, "Głogów");
+});
+
+test("section is sections with one title", () => {
+	assert.deepEqual(sectionsOf({ section: "Monarchs" }), ["Monarchs"]);
+	assert.deepEqual(sectionsOf({ sections: ["A", "B"] }), ["A", "B"]);
+	assert.equal(sectionsOf({}), undefined);
+	const sources = { a: { page: "P", section: "A" }, b: { page: "P", section: "B" } };
+	markShared(sources, new Set(["a", "b"]));
+	assert.equal(sources.a.status, undefined);
+});
+
+test("ends: decade - only single circa dates, never into another ruler", () => {
+	const r = (from, to = from) => ({ from, to });
+	const out = circaDecades([r("458?"), r("484?"), r("490?"), r("567?", "568"), r("570?"), r("600")]).map((x) => `${x.from}..${x.to}`);
+	assert.deepEqual(out, ["453?..463?", "479?..487?", "487?..495?", "567?..568", "568?..575?", "600..600"]);
 });

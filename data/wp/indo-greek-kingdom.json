@@ -1,0 +1,341 @@
+{
+	"rulers": [
+		{
+			"wd": "Q347916",
+			"name": "Demetrius I of Bactria",
+			"from": "-199?",
+			"to": "-179?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Demetrius_I_of_Bactria"
+		},
+		{
+			"wd": "Q724307",
+			"name": "Pantaleon",
+			"from": "-189",
+			"to": "-179",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Pantaleon"
+		},
+		{
+			"wd": "Q211426",
+			"name": "Agathocles of Bactria",
+			"from": "-189",
+			"to": "-179",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Agathocles_of_Bactria"
+		},
+		{
+			"wd": "Q619196",
+			"name": "Apollodotus I",
+			"from": "-179",
+			"to": "-159",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Apollodotus_I"
+		},
+		{
+			"wd": "Q577747",
+			"name": "Antimachus I",
+			"from": "-170",
+			"to": "-159",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Antimachus_I"
+		},
+		{
+			"wd": "Q888286",
+			"name": "Demetrius II of India",
+			"from": "-174",
+			"to": "-169",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Demetrius_II_of_India"
+		},
+		{
+			"wd": "Q577756",
+			"name": "Antimachus II",
+			"from": "-173",
+			"to": "-164",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Antimachus_II"
+		},
+		{
+			"wd": "Q347878",
+			"name": "Menander I",
+			"from": "-164",
+			"to": "-129",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Menander_I"
+		},
+		{
+			"wd": "Q391427",
+			"name": "Agathoclea",
+			"from": "-129",
+			"to": "-119",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Agathoclea"
+		},
+		{
+			"wd": "Q118612",
+			"name": "Zoilus I",
+			"from": "-129",
+			"to": "-119",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zoilus_I"
+		},
+		{
+			"wd": "Q1387170",
+			"name": "Lysias Anicetus",
+			"from": "-129",
+			"to": "-119",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Lysias_Anicetus"
+		},
+		{
+			"wd": "Q724127",
+			"name": "Strato I",
+			"from": "-124",
+			"to": "-109",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Strato_I"
+		},
+		{
+			"wd": "Q574812",
+			"name": "Antialcidas",
+			"from": "-114",
+			"to": "-94",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Antialcidas"
+		},
+		{
+			"wd": "Q366125",
+			"name": "Heliocles II",
+			"from": "-94",
+			"to": "-79",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Heliocles_II",
+			"label": "Heliokles II"
+		},
+		{
+			"wd": "Q365918",
+			"name": "Polyxenus Epiphanes Soter",
+			"from": "-99?",
+			"to": "-99?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Polyxenus_Epiphanes_Soter",
+			"label": "Polyxenos Epiphanes Soter"
+		},
+		{
+			"wd": "Q1257343",
+			"name": "Demetrius III Aniketos",
+			"from": "-99?",
+			"to": "-99?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Demetrius_III_Aniketos",
+			"label": "Demetrius III"
+		},
+		{
+			"wd": "Q926097",
+			"name": "Philoxenus Anicetus",
+			"from": "-99",
+			"to": "-94",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Philoxenus_Anicetus"
+		},
+		{
+			"wd": "Q365953",
+			"name": "Diomedes Soter",
+			"from": "-94",
+			"to": "-89",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Diomedes_Soter"
+		},
+		{
+			"wd": "Q482098",
+			"name": "Amyntas Nicator",
+			"from": "-94",
+			"to": "-89",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Amyntas_Nicator",
+			"label": "Amyntas Nikator"
+		},
+		{
+			"wd": "Q366021",
+			"name": "Epander",
+			"from": "-94",
+			"to": "-89",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Epander"
+		},
+		{
+			"wd": "Q3822345",
+			"name": "Menander II",
+			"from": "-89",
+			"to": "-84",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Menander_II"
+		},
+		{
+			"wd": "Q1610219",
+			"name": "Hermaeus",
+			"from": "-89",
+			"to": "-69",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Hermaeus"
+		},
+		{
+			"wd": "Q632540",
+			"name": "Archebius",
+			"from": "-89",
+			"to": "-79",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Archebius"
+		},
+		{
+			"wd": "Q1911068",
+			"name": "Maues",
+			"from": "-84",
+			"to": "-56",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Maues"
+		},
+		{
+			"wd": "Q919774",
+			"name": "Telephus Euergetes",
+			"from": "-74",
+			"to": "-69",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Telephus_Euergetes",
+			"label": "King Telephos"
+		},
+		{
+			"wd": "Q337828",
+			"name": "Apollodotus II",
+			"from": "-79",
+			"to": "-64",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Apollodotus_II"
+		},
+		{
+			"wd": "Q1387449",
+			"name": "Hippostratus",
+			"from": "-64",
+			"to": "-54",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Hippostratus"
+		},
+		{
+			"wd": "Q926524",
+			"name": "Dionysius Soter",
+			"from": "-64",
+			"to": "-54",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Dionysius_Soter",
+			"label": "Dionysios Soter"
+		},
+		{
+			"wd": "Q793703",
+			"name": "Azes I",
+			"from": "-47",
+			"to": "-24",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Azes_I"
+		},
+		{
+			"wd": "Q218441",
+			"name": "Zoilus II",
+			"from": "-54",
+			"to": "-34",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zoilus_II"
+		},
+		{
+			"wd": "Q619488",
+			"name": "Apollophanes",
+			"from": "-34",
+			"to": "-24",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Apollophanes"
+		},
+		{
+			"wd": "Q1387135",
+			"name": "Strato II",
+			"from": "-24",
+			"to": "10",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Strato_II"
+		},
+		{
+			"wd": "Q19999387",
+			"name": "Strato III",
+			"from": "-24",
+			"to": "10",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Strato_III",
+			"label": "Straton III"
+		}
+	]
+}

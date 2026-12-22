@@ -54,3 +54,8 @@ test("where: only the rows whose column matches", () => {
 	const html = table(["Name", "Reign", "Ruling part"], [a("A"), "1100–1110", "Kingdom of Georgia"], [a("B"), "1100–1110", "Kakheti"]);
 	assert.deepEqual(rulersFromPage(html, undefined, { "Ruling part": "^Kingdom of Georgia" }).map((r) => r.name), ["A"]);
 });
+
+test("a bullet without brackets keeps its month, and the month stays out of the name", () => {
+	const html = `<ul><li>${a("Nikolay Matveyev")} December 1921 – 15 November 1922</li><li>Boris Shumyatsky November 1920 – April 1921</li></ul>`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Nikolay Matveyev 1921-12..1922-11-15", "Boris Shumyatsky 1920-11..1921-04"]);
+});
