@@ -1,1 +1,1 @@
-{ "rel": [{ "type": "follows", "wd": "Q1154406" }], "to": "1603", "why": "until the Tokugawa shogunate (Jo); Wikidata ends it in 1600" }
+{ "rel": [{ "type": "follows", "wd": "Q1154406" }, { "type": "followedBy", "wd": "Q205662" }], "to": "1603", "why": "between the Ashikaga and Tokugawa shogunates (Jo); Wikidata ends it in 1600" }
