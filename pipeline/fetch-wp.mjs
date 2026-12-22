@@ -1,10 +1,10 @@
 // the Wikipedia layer: rulers for polities Wikidata has none for, from ruler lists, categories or a hand-filled CSV
-//   node pipeline/fetch-wp.mjs map [--min-importance 50]   seed data/curated/wp-sources.json (existing entries are kept, added ones get "new": true)
+//   node pipeline/fetch-wp.mjs map [--min-importance 50] [--region asia.china,asia.korea]   seed data/curated/wp-sources.json (existing entries are kept, added ones get "new": true)
 //   node pipeline/fetch-wp.mjs fetch [polity-id ...]        "ok" (from the page) and "manual" (from the note) entries -> data/wp/<polity>.json, all or only the given ones
 // requests are cached in .cache/wp/ and paced (WP_PAUSE ms, default 2000)
 import { mkdir, readdir, readFile, rm, writeFile } from "node:fs/promises";
 import { circaDecades, linkProblems, markShared, sectionsOf } from "./checks.mjs";
-import { byTime, parseDate, wdDate } from "./lib.mjs";
+import { byTime, inRegion, leafRegions, parseDate, wdDate } from "./lib.mjs";
 import { noteRulers } from "./notes.mjs";
 import { batched } from "./wdqs.mjs";
 import { api, existing, infoboxReign, pageWikitext, parsePage, reign, rulersFromPage, wikidataIds } from "./wikipedia.mjs";
@@ -35,11 +35,15 @@ const writeSources = (s) =>
 			"\n}\n",
 	);
 
-/** the polities of data/wd/ that have no rulers there */
-async function gaps(minImportance) {
+/** the polities of data/wd/ that have no rulers there and show on the timeline, optionally only those of some leaf regions */
+async function gaps(minImportance, regions) {
 	const out = [];
+	const leaves = leafRegions((await readJson(new URL("data/regions.json", root))).regions).filter((l) => regions?.includes(l.id));
+	if (regions && leaves.length < regions.length) throw new Error(`no such region: ${regions.filter((r) => !leaves.some((l) => l.id === r)).join(", ")}`);
 	for (const f of await readdir(new URL("data/wd/", root))) {
-		const p = JSON.parse(await readFile(new URL(`data/wd/${f}`, root), "utf8"));
+		const p = { ...JSON.parse(await readFile(new URL(`data/wd/${f}`, root), "utf8")), ...(await readJson(new URL(`data/overrides/${f}`, root), {})) };
+		if (p.exclude || (!p.to && !p.state && !p.keep)) continue; // a city today (Hong Kong): the build leaves it out
+		if (regions && !leaves.some((l) => (p.regions ? p.regions.includes(l.id) : p.point && inRegion(p.point, l)))) continue;
 		if (!p.rulers?.length && p.from && p.importance >= minImportance) out.push({ id: f.slice(0, -5), ...p });
 	}
 	return out.sort((a, b) => b.importance - a.importance);
@@ -52,7 +56,7 @@ const SUFFIX = / (empire|kingdom|khaganate|caliphate|dynasty|sultanate)$/i;
 
 async function map() {
 	const sources = await readJson(SOURCES, {});
-	const todo = (await gaps(Number(arg("min-importance", 50)))).filter((p) => !sources[p.id]);
+	const todo = (await gaps(Number(arg("min-importance", 50)), arg("region")?.split(","))).filter((p) => !sources[p.id]);
 	const stems = new Map(todo.map((p) => [p.id, [...new Set([p.name, p.name.replace(PREFIX, ""), p.name.replace(SUFFIX, ""), p.name.replace(SUFFIX, "").replace(PREFIX, "")])]]));
 	const cands = new Map(); // title -> polity ids
 	for (const p of todo) for (const st of stems.get(p.id)) for (const k of KINDS) (cands.get(`List of ${k} of ${st}`) ?? cands.set(`List of ${k} of ${st}`, []).get(`List of ${k} of ${st}`)).push(p.id);
