@@ -1,0 +1,13 @@
+{
+	"rel": [
+		{"type":"replaces","wd":"Q211274"},
+		{"type":"replaces","wd":"Q221457"},
+		{"type":"replaces","wd":"Q303836"},
+		{"type":"replaces","wd":"Q7308003"},
+		{"type":"replaces","wd":"Q9301958"},
+		{"type":"follows","wd":"Q696908"},
+		{"type":"follows","wd":"Q28513"},
+		{"type":"follows","wd":"Q523380"}
+	],
+	"why": "Wikidata's links plus: the regency kingdom and Galicia in 1918, Central Lithuania joined in 1922 (Jo); Wikidata has them on a period of this polity"
+}

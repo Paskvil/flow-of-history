@@ -1,0 +1,8 @@
+{
+	"rel": [
+		{"type":"replaces","wd":"Q17765809"},
+		{"type":"follows","wd":"Q1063498"},
+		{"type":"follows","wd":"Q1131500"}
+	],
+	"why": "Wikidata's links plus: joined Greece in 1864 and 1912 (Jo); Wikidata has them on a period of this polity"
+}

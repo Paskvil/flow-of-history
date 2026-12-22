@@ -1,4 +1,14 @@
-{ "rulerFixes": {
+{
+	"rel": [
+		{"type":"replaces","wd":"Q2313140"},
+		{"type":"replaces","wd":"Q3446152"},
+		{"type":"replaces","wd":"Q3559284"},
+		{"type":"replaces","wd":"Q684430"},
+		{"type":"replaces","wd":"Q70972"},
+		{"type":"follows","wd":"Q69323"}
+	],
+	"why": "Wikidata's links plus: the constitutional monarchy became the Republic in September 1792 (Jo); Wikidata has them on a period of this polity",
+	"rulerFixes": {
 	"drop": ["via:french-first-republic", "Q1663883", "Q707712", "Q290045"],
 	"add": [{ "name": "Charles de Gaulle", "wd": "Q2042", "wiki": "Charles_de_Gaulle", "from": "1944-08-20", "to": "1946-01-26", "why": "head of the Provisional Government - Wikidata gives it no head; starts at Pétain's end (Jo)" }],
 	"why": "the National Convention's presidents rotated every two weeks - officials, not rulers (like the Roman consuls); the 2nd and 3rd consuls (Ducos, Lebrun, Cambacérès) - Napoleon ruled (Jo)"

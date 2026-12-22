@@ -1,0 +1,10 @@
+{
+	"rel": [
+		{"type":"replacedBy","wd":"Q10860602"},
+		{"type":"replacedBy","wd":"Q838261"},
+		{"type":"follows","wd":"Q718374"},
+		{"type":"follows","wd":"Q241748"},
+		{"type":"follows","wd":"Q386496"}
+	],
+	"why": "Wikidata's links plus: the states that united in December 1918 (Jo); Wikidata has them on a period of this polity"
+}
