@@ -53,5 +53,10 @@ export function buildPolities({ sources, byWd, redirects }) {
 		if (rulers.length) (rulerChunks.get(chunk) ?? rulerChunks.set(chunk, {}).get(chunk))[s.id] = rulers;
 	}
 	polities.sort((a, b) => a.f - b.f || a.id.localeCompare(b.id));
+	// a successor older than its predecessor: a parent that took the land back, or a wrong link, or really a period of it - to review
+	const byId = new Map(polities.map((p) => [p.id, p]));
+	report.olderSuccessors = polities.flatMap((p) =>
+		(p.after ?? []).map((id) => byId.get(id)).filter((q) => q && p.f < q.f).map((q) => `${q.id} (${q.from} .. ${q.to ?? ""}) -> ${p.id} (${p.from} .. ${p.to ?? ""})`),
+	);
 	return { polities, rulerChunks };
 }
