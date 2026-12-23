@@ -99,6 +99,8 @@ test("Chinese tables: BCE in the header, eras below the reign, no temple name", 
 	const han = table(["Posthumous name", "Personal name", "Reign"], [a("Guangwu"), "Liu Xiu", "5 August 25 – 29 March 57 CE<br>(31 years)"], [a("He"), "Liu Zhao", "9 April 88 – 13 February 106 CE"], [a("Ai"), "Liu Xin", "7 May 7 – 15 August 1 BCE<br>Era(s)<br>Yuanshou 2 BCE – 1 CE"], ["—", a("Wang Mang"), "10 January 9 – 6 October 23 CE"], ["Prince of Hongnong", a("Liu Bian"), "15 May – 28 September 189 CE"]);
 	assert.deepEqual(short(rulersFromPage(han)), ["Guangwu 25-08-05..57-03-29", "He 88-04-09..106-02-13", "Ai -6..0", "Wang Mang 9-01-10..23-10-06", "Prince of Hongnong 189-05-15..189-09-28"]);
 	assert.equal(rulersFromPage(han)[4].wiki, "Liu_Bian");
+	const balhae = table(["Posthumous name", "Personal name", "Reign"], [a("Seon"), "Dae In-su", "818–830"], ["Unknown", a("Dae Ijin"), "830–857"]);
+	assert.deepEqual(short(rulersFromPage(balhae)), ["Seon 818..830", "Dae Ijin 830..857"]);
 });
 
 test("a reign header over two cells: start and end, or two chronologies (the first counts)", () => {

@@ -376,10 +376,10 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 				let span = reign(ri === ni ? afterName(nc) : rc.text, bcCol(ri));
 				if (span && fi >= 0 && ti >= 0 && ri === fi && r[ti]) span = { from: span.from, to: reign(r[ti].text, bcCol(ti))?.to ?? span.to };
 				else if (span && wide && r[ri + 1] && r[ri + 1] !== rc && span.from === span.to && !/^fl\./.test(rc.text)) span = { from: span.from, to: reign(r[ri + 1].text, bcCol(ri + 1))?.to ?? span.to };
-				// "None, known by his personal name", "—": a Chinese emperor without a temple or posthumous name
+				// "None, known by his personal name", "Unknown", "—": a Chinese or Balhae ruler without a temple or posthumous name
 				const other = pi >= 0 && r[pi] && r[pi] !== nc ? r[pi] : null;
 				const own = link(nc.html);
-				const from = !own && other && /^(none\b|[—–-]$)/i.test(nc.text) ? other : nc;
+				const from = !own && other && /^(none\b|unknown$|[—–-]$)/i.test(nc.text.trim()) ? other : nc;
 				const l = own ?? (other && link(other.html));
 				const name = ((own ?? link(from.html))?.name || from.text.split("\n")[0]).replace(/\s*\(.*$/, "").replace(INTERLANG, "").trim(); // "Nikolay Georgiev [ bg ]": a link to another language
 				if (!span || !name || name.length > 80 || TITLE_ONLY.test(name)) continue;
