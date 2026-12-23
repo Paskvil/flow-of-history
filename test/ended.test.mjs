@@ -32,7 +32,7 @@ test("ended: warns about an override that links the pair, not about a fetched li
 });
 
 test("ended: an unknown kind stops the build, an unknown conqueror warns", () => {
-	assert.throws(() => endings(run([polity("a", "Q1", "900", "950", { ended: { how: "crushed" } })])), /use conquered, annexed, dissolved/);
+	assert.throws(() => endings(run([polity("a", "Q1", "900", "950", { ended: { how: "crushed" } })])), /use conquered, annexed, overthrown, dissolved/);
 	const { ended, warnings } = endings(run([polity("a", "Q1", "900", "950", { ended: { how: "conquered", by: "Q9" } })]));
 	assert.match(warnings[0], /Q9, which isn't built/);
 	assert.deepEqual(ended.get("a"), { how: "conquered" });
