@@ -1,0 +1,54 @@
+{
+	"rulers": [
+		{
+			"wd": "Q701895",
+			"name": "Zhao Tuo",
+			"from": "-202",
+			"to": "-136",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zhao_Tuo"
+		},
+		{
+			"wd": "Q888526",
+			"name": "Zhao Mo",
+			"from": "-136",
+			"to": "-121",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zhao_Mo"
+		},
+		{
+			"wd": "Q839134",
+			"name": "Zhao Yingqi",
+			"from": "-121",
+			"to": "-112",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zhao_Yingqi"
+		},
+		{
+			"wd": "Q839161",
+			"name": "Zhao Xing",
+			"from": "-112",
+			"to": "-111",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zhao_Xing"
+		},
+		{
+			"wd": "Q839130",
+			"name": "Zhao Jiande",
+			"from": "-111",
+			"to": "-110",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zhao_Jiande"
+		}
+	]
+}

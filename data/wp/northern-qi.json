@@ -1,0 +1,80 @@
+{
+	"rulers": [
+		{
+			"wd": "Q712338",
+			"name": "Emperor Wenxuan",
+			"wiki": "Emperor_Wenxuan_of_Northern_Qi",
+			"from": "550",
+			"to": "559",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			},
+			"label": "Emperor Wenxuan of Northern Qi"
+		},
+		{
+			"wd": "Q708368",
+			"name": "Emperor Fei",
+			"wiki": "Emperor_Fei_of_Northern_Qi",
+			"from": "559",
+			"to": "560",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			},
+			"label": "Emperor Fei of Northern Qi"
+		},
+		{
+			"wd": "Q708325",
+			"name": "Emperor Xiaozhao",
+			"wiki": "Emperor_Xiaozhao_of_Northern_Qi",
+			"from": "560",
+			"to": "561",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			},
+			"label": "Emperor Xiaozhao of Northern Qi"
+		},
+		{
+			"wd": "Q718243",
+			"name": "Emperor Wucheng",
+			"wiki": "Emperor_Wucheng_of_Northern_Qi",
+			"from": "561",
+			"to": "565",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			},
+			"label": "Emperor Wucheng of Northern Qi"
+		},
+		{
+			"wd": "Q718181",
+			"name": "Gao Wei",
+			"wiki": "Gao_Wei",
+			"from": "565",
+			"to": "577",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			}
+		},
+		{
+			"wd": "Q288135",
+			"name": "Gao Heng",
+			"wiki": "Gao_Heng",
+			"from": "577",
+			"to": "577",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Northern dynasties (420–581)"
+			}
+		}
+	]
+}

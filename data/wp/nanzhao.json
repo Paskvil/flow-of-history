@@ -1,0 +1,86 @@
+{
+	"rulers": [
+		{
+			"wd": "Q19840568",
+			"name": "Piluoge",
+			"from": "738",
+			"to": "748",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Piluoge"
+		},
+		{
+			"name": "Geluofeng",
+			"from": "748",
+			"to": "779",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Yimouxun",
+			"from": "779",
+			"to": "808",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Xungequan",
+			"from": "808",
+			"to": "809",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Quanlongcheng",
+			"from": "809",
+			"to": "816",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Quanlisheng",
+			"from": "816",
+			"to": "823",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Quanfengyou",
+			"from": "823",
+			"to": "859",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Shilong",
+			"from": "859",
+			"to": "877",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Longshun",
+			"from": "878",
+			"to": "897",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Shunhuazhen",
+			"from": "897",
+			"to": "902",
+			"src": {
+				"via": "note"
+			}
+		}
+	]
+}
