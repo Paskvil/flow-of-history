@@ -1,0 +1,335 @@
+{
+	"rulers": [
+		{
+			"wd": "Q360116",
+			"name": "Bořivoj I of Bohemia",
+			"from": "867?",
+			"to": "889",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bořivoj_I_of_Bohemia",
+			"label": "Bořivoj I"
+		},
+		{
+			"wd": "Q508602",
+			"name": "Spytihněv I of Bohemia",
+			"from": "889",
+			"to": "915",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Spytihněv_I_of_Bohemia",
+			"label": "Spytihněv I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q552696",
+			"name": "Vratislaus I of Bohemia",
+			"from": "915",
+			"to": "921-02-13",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vratislaus_I_of_Bohemia",
+			"label": "Vratislaus I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q196527",
+			"name": "Wenceslaus I, Duke of Bohemia",
+			"from": "921-02-13",
+			"to": "935-09-28",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wenceslaus_I,_Duke_of_Bohemia",
+			"label": "Saint Wenceslaus I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q360112",
+			"name": "Boleslaus I of Bohemia",
+			"from": "935-09-28",
+			"to": "967-07-15",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Boleslaus_I_of_Bohemia",
+			"label": "Boleslaus I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q456174",
+			"name": "Boleslaus II of Bohemia",
+			"from": "967-07-15",
+			"to": "999-02-07",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Boleslaus_II_of_Bohemia",
+			"label": "Boleslaus II, Duke of Bohemia"
+		},
+		{
+			"wd": "Q266737",
+			"name": "Boleslaus III of Bohemia",
+			"from": "999-02-07",
+			"to": "1002-05",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Boleslaus_III_of_Bohemia",
+			"label": "Boleslaus III, Duke of Bohemia"
+		},
+		{
+			"wd": "Q387912",
+			"name": "Vladivoj, Duke of Bohemia",
+			"from": "1002-05",
+			"to": "1003-01",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vladivoj,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q53436",
+			"name": "Bolesław I the Brave",
+			"from": "1003-01",
+			"to": "1004",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bolesław_I_the_Brave"
+		},
+		{
+			"wd": "Q387368",
+			"name": "Jaromír, Duke of Bohemia",
+			"from": "1004",
+			"to": "1012",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Jaromír,_Duke_of_Bohemia",
+			"label": "Jaromír"
+		},
+		{
+			"wd": "Q454577",
+			"name": "Oldřich, Duke of Bohemia",
+			"from": "1012",
+			"to": "1034",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Oldřich,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q355013",
+			"name": "Bretislav I",
+			"from": "1034",
+			"to": "1055-01-10",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bretislav_I",
+			"label": "Bretislaus I"
+		},
+		{
+			"wd": "Q454258",
+			"name": "Spytihněv II of Bohemia",
+			"from": "1055-01-10",
+			"to": "1061-01-28",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Spytihněv_II_of_Bohemia",
+			"label": "Spytihněv II, Duke of Bohemia"
+		},
+		{
+			"wd": "Q347013",
+			"name": "Vratislaus II of Bohemia",
+			"from": "1061-01-28",
+			"to": "1092-01-14",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vratislaus_II_of_Bohemia"
+		},
+		{
+			"wd": "Q506317",
+			"name": "Conrad I of Bohemia",
+			"from": "1092-01-14",
+			"to": "1092-09-06",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Conrad_I_of_Bohemia",
+			"label": "Conrad I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q251752",
+			"name": "Bretislav II",
+			"from": "1092-09-06",
+			"to": "1100-12-22",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bretislav_II",
+			"label": "Bretislaus II"
+		},
+		{
+			"wd": "Q453056",
+			"name": "Bořivoj II, Duke of Bohemia",
+			"from": "1100-12-25",
+			"to": "1107-05",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bořivoj_II,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q506339",
+			"name": "Svatopluk, Duke of Bohemia",
+			"from": "1107-05",
+			"to": "1109-09-21",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Svatopluk,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q454827",
+			"name": "Vladislaus I, Duke of Bohemia",
+			"from": "1109-09-21",
+			"to": "1117-12",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vladislaus_I,_Duke_of_Bohemia",
+			"label": "Vladislaus I"
+		},
+		{
+			"wd": "Q453056",
+			"name": "Bořivoj II, Duke of Bohemia",
+			"from": "1117-12",
+			"to": "1120-08-16",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bořivoj_II,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q454827",
+			"name": "Vladislaus I, Duke of Bohemia",
+			"from": "1120-08-16",
+			"to": "1125-04-12",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vladislaus_I,_Duke_of_Bohemia",
+			"label": "Vladislaus I"
+		},
+		{
+			"wd": "Q506071",
+			"name": "Soběslav I of Bohemia",
+			"from": "1125-04-12",
+			"to": "1140-02-14",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Soběslav_I_of_Bohemia",
+			"label": "Soběslav I, Duke of Bohemia"
+		},
+		{
+			"wd": "Q367578",
+			"name": "Vladislaus II, Duke and King of Bohemia",
+			"from": "1140-02",
+			"to": "1172",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vladislaus_II,_Duke_and_King_of_Bohemia",
+			"label": "Vladislaus II of Bohemia"
+		},
+		{
+			"wd": "Q703833",
+			"name": "Frederick, Duke of Bohemia",
+			"from": "1172",
+			"to": "1173",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Frederick,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q552686",
+			"name": "Soběslav II of Bohemia",
+			"from": "1173",
+			"to": "1178",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Soběslav_II_of_Bohemia",
+			"label": "Soběslav II, Duke of Bohemia"
+		},
+		{
+			"wd": "Q703833",
+			"name": "Frederick, Duke of Bohemia",
+			"from": "1178",
+			"to": "1189-03-25",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Frederick,_Duke_of_Bohemia"
+		},
+		{
+			"wd": "Q371390",
+			"name": "Conrad II of Bohemia",
+			"from": "1189-03-25",
+			"to": "1191-09-09",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Conrad_II_of_Bohemia",
+			"label": "Conrad II, Duke of Bohemia"
+		},
+		{
+			"wd": "Q703838",
+			"name": "Wenceslaus II, Duke of Bohemia",
+			"from": "1191-09-09",
+			"to": "1191-12",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wenceslaus_II,_Duke_of_Bohemia",
+			"label": "Wenceslaus II"
+		},
+		{
+			"wd": "Q312938",
+			"name": "Ottokar I of Bohemia",
+			"from": "1192",
+			"to": "1193",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Ottokar_I_of_Bohemia"
+		},
+		{
+			"wd": "Q506635",
+			"name": "Bretislav III",
+			"from": "1193",
+			"to": "1197-06-19",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Bretislav_III",
+			"label": "Bretislaus III, Duke of Bohemia"
+		},
+		{
+			"wd": "Q506060",
+			"name": "Vladislaus III of Bohemia",
+			"from": "1197-06-22",
+			"to": "1197-12-06",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Vladislaus_III_of_Bohemia",
+			"label": "Vladislaus III, Duke of Bohemia"
+		}
+	]
+}
