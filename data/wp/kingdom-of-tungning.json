@@ -1,0 +1,61 @@
+{
+	"rulers": [
+		{
+			"wd": "Q197615",
+			"name": "Koxinga",
+			"wiki": "Koxinga",
+			"from": "1661-06-14",
+			"to": "1662-06-23",
+			"src": {
+				"page": "List_of_rulers_of_Taiwan",
+				"rev": 1390248597,
+				"section": "Kingdom of Tungning (1661–1683)"
+			}
+		},
+		{
+			"wd": "Q84018",
+			"name": "Zheng Jing",
+			"wiki": "Zheng_Jing",
+			"from": "1662-11",
+			"to": "1681-03-17",
+			"src": {
+				"page": "List_of_rulers_of_Taiwan",
+				"rev": 1390248597,
+				"section": "Kingdom of Tungning (1661–1683)"
+			}
+		},
+		{
+			"wd": "Q84031",
+			"name": "Zheng Kezang",
+			"wiki": "Zheng_Kezang",
+			"from": "1681-03-17",
+			"to": "1681-03-19",
+			"src": {
+				"page": "List_of_rulers_of_Taiwan",
+				"rev": 1390248597,
+				"section": "Kingdom of Tungning (1661–1683)"
+			}
+		},
+		{
+			"wd": "Q84015",
+			"name": "Zheng Keshuang",
+			"wiki": "Zheng_Keshuang",
+			"from": "1681-03-19",
+			"to": "1683-09-05",
+			"src": {
+				"page": "List_of_rulers_of_Taiwan",
+				"rev": 1390248597,
+				"section": "Kingdom of Tungning (1661–1683)"
+			}
+		},
+		{
+			"name": "Zheng Xi",
+			"from": "1662-06-23",
+			"to": "1662-11",
+			"src": {
+				"via": "added",
+				"why": "has no article, the parser takes the link to the language"
+			}
+		}
+	]
+}

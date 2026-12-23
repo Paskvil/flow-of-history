@@ -1,0 +1,29 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1189495",
+			"name": "Shi Jingtang",
+			"wiki": "Shi_Jingtang",
+			"from": "936",
+			"to": "942",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Gaozu of Later Jin"
+		},
+		{
+			"wd": "Q1319472",
+			"name": "Shi Chonggui",
+			"wiki": "Shi_Chonggui",
+			"from": "942",
+			"to": "947",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			}
+		}
+	]
+}

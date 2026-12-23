@@ -1,0 +1,154 @@
+{
+	"rulers": [
+		{
+			"name": "Wuzi",
+			"from": "-423",
+			"to": "-408",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q574230",
+			"name": "Marquess Jing",
+			"wiki": "Marquess_Jing_of_Han",
+			"from": "-407",
+			"to": "-399",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "Marquess Jing of Han"
+		},
+		{
+			"wd": "Q2890091",
+			"name": "Marquess Lie",
+			"wiki": "Marquess_Lie_of_Han",
+			"from": "-398",
+			"to": "-386",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "Marquess Lie of Han"
+		},
+		{
+			"wd": "Q575628",
+			"name": "Marquess Wen",
+			"wiki": "Marquess_Wen_of_Han",
+			"from": "-385",
+			"to": "-376",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "Marquess Wen of Han"
+		},
+		{
+			"wd": "Q575286",
+			"name": "Marquess Ai",
+			"wiki": "Marquess_Ai_of_Han",
+			"from": "-375",
+			"to": "-373",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "Duke Ai of Han"
+		},
+		{
+			"wd": "Q2888519",
+			"name": "Marquess Gong",
+			"wiki": "Marquess_Gong_of_Han",
+			"from": "-373",
+			"to": "-362",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "Marquess Gong of Han"
+		},
+		{
+			"name": "Marquess Xi",
+			"from": "-361",
+			"to": "-332",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q3082166",
+			"name": "King Xuanhui",
+			"wiki": "King_Xuanhui_of_Han",
+			"from": "-331",
+			"to": "-311",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "King Xuanhui of Han"
+		},
+		{
+			"wd": "Q3178575",
+			"name": "King Xiang",
+			"wiki": "King_Xiang_of_Han",
+			"from": "-310",
+			"to": "-295",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "King Xiang of Han"
+		},
+		{
+			"wd": "Q6412160",
+			"name": "King Xi",
+			"wiki": "King_Xi_of_Han",
+			"from": "-294",
+			"to": "-272",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "King Xi of Han"
+		},
+		{
+			"wd": "Q575290",
+			"name": "King Huanhui",
+			"wiki": "King_Huanhui_of_Han",
+			"from": "-271",
+			"to": "-238",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "King Huanhui of Han"
+		},
+		{
+			"wd": "Q387311",
+			"name": "King An",
+			"wiki": "King_An_of_Han",
+			"from": "-237",
+			"to": "-229",
+			"src": {
+				"page": "Han_(Warring_States)",
+				"rev": 1387521752,
+				"section": "Rulers"
+			},
+			"label": "King An of Han"
+		}
+	]
+}

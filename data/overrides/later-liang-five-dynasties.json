@@ -1,0 +1,12 @@
+{
+	"rel": [
+		{"type":"follows","wd":"Q9683"},
+		{"type":"replacedBy","wd":"Q1192067"},
+		{"type":"replacedBy","wd":"Q1192347"},
+		{"type":"replacedBy","wd":"Q1193822"},
+		{"type":"replacedBy","wd":"Q1198071"},
+		{"type":"replacedBy","wd":"Q571453"},
+		{"type":"replaces","wd":"Q9683"}
+	],
+	"why": "Wikidata's links without conquests (Jo): conquered by the Later Tang"
+}

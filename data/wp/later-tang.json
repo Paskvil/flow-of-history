@@ -1,0 +1,54 @@
+{
+	"rulers": [
+		{
+			"wd": "Q706815",
+			"name": "Li Cunxu",
+			"wiki": "Li_Cunxu",
+			"from": "923",
+			"to": "926",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Zhuangzong of Later Tang"
+		},
+		{
+			"wd": "Q703646",
+			"name": "Li Siyuan",
+			"wiki": "Li_Siyuan",
+			"from": "926",
+			"to": "933",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			}
+		},
+		{
+			"wd": "Q708431",
+			"name": "Li Conghou",
+			"wiki": "Li_Conghou",
+			"from": "934",
+			"to": "934",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Min of Later Tang"
+		},
+		{
+			"wd": "Q713115",
+			"name": "Li Congke",
+			"wiki": "Li_Congke",
+			"from": "934",
+			"to": "937",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			}
+		}
+	]
+}

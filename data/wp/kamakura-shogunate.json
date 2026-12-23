@@ -1,0 +1,213 @@
+{
+	"rulers": [
+		{
+			"wd": "Q589811",
+			"name": "Hōjō Tokimasa",
+			"wiki": "Hōjō_Tokimasa",
+			"from": "1203",
+			"to": "1205",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q1028811",
+			"name": "Hōjō Yoshitoki",
+			"wiki": "Hōjō_Yoshitoki",
+			"from": "1205",
+			"to": "1224",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q1188359",
+			"name": "Hōjō Yasutoki",
+			"wiki": "Hōjō_Yasutoki",
+			"from": "1224",
+			"to": "1242",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2008076",
+			"name": "Hōjō Tsunetoki",
+			"wiki": "Hōjō_Tsunetoki",
+			"from": "1242",
+			"to": "1246",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2408959",
+			"name": "Hōjō Masamura",
+			"wiki": "Hōjō_Masamura",
+			"from": "1264",
+			"to": "1268",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q430964",
+			"name": "Hōjō Tokimune",
+			"wiki": "Hōjō_Tokimune",
+			"from": "1268",
+			"to": "1284",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2037124",
+			"name": "Hōjō Munenobu",
+			"wiki": "Hōjō_Munenobu",
+			"from": "1311",
+			"to": "1312",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2331538",
+			"name": "Hōjō Hirotoki",
+			"wiki": "Hōjō_Hirotoki",
+			"from": "1312",
+			"to": "1315",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2490704",
+			"name": "Hōjō Mototoki",
+			"wiki": "Hōjō_Mototoki",
+			"from": "1315",
+			"to": "1316",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2355334",
+			"name": "Hōjō Takatoki",
+			"wiki": "Hōjō_Takatoki",
+			"from": "1316",
+			"to": "1326",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q1083385",
+			"name": "Hōjō Sadaaki",
+			"wiki": "Hōjō_Sadaaki",
+			"from": "1326",
+			"to": "1326",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q1083395",
+			"name": "Hōjō Moritoki",
+			"wiki": "Hōjō_Moritoki",
+			"from": "1326",
+			"to": "1333",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q2539353",
+			"name": "Hōjō Sadayuki",
+			"wiki": "Hōjō_Sadayuki",
+			"from": "1333",
+			"to": "1333",
+			"src": {
+				"page": "Kamakura_shogunate",
+				"rev": 1392317400,
+				"section": "List of Kamakura shōguns / List of Kamakura shikken"
+			}
+		},
+		{
+			"wd": "Q242800",
+			"name": "Minamoto no Yoritomo",
+			"wiki": "Minamoto_no_Yoritomo",
+			"from": "1192",
+			"to": "1199",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q431052",
+			"name": "Minamoto no Yoriie",
+			"wiki": "Minamoto_no_Yoriie",
+			"from": "1202",
+			"to": "1203",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q1354410",
+			"name": "Hōjō Tokiyori",
+			"wiki": "Hōjō_Tokiyori",
+			"from": "1246",
+			"to": "1263",
+			"src": {
+				"via": "added",
+				"why": "resigned as regent in 1256, kept the power until his death"
+			}
+		},
+		{
+			"wd": "Q2906574",
+			"name": "Hōjō Nagatoki",
+			"wiki": "Hōjō_Nagatoki",
+			"from": "1263",
+			"to": "1264",
+			"src": {
+				"via": "added",
+				"why": "regent from 1256 under Tokiyori"
+			}
+		},
+		{
+			"wd": "Q3136681",
+			"name": "Hōjō Sadatoki",
+			"wiki": "Hōjō_Sadatoki",
+			"from": "1284",
+			"to": "1311",
+			"src": {
+				"via": "added",
+				"why": "resigned as regent in 1301, kept the power until his death (Morotoki was regent)"
+			}
+		}
+	]
+}

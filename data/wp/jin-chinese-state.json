@@ -1,0 +1,439 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1052091",
+			"name": "Shu Yu of Tang",
+			"wiki": "Shu_Yu_of_Tang",
+			"from": "-1041",
+			"to": "-1041",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			},
+			"label": "Yu of Tang"
+		},
+		{
+			"wd": "Q1051783",
+			"name": "Marquis Li of Jin",
+			"wiki": "Marquis_Li_of_Jin",
+			"from": "-858",
+			"to": "-858",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052075",
+			"name": "Marquis Jing of Jin",
+			"wiki": "Marquis_Jing_of_Jin",
+			"from": "-857",
+			"to": "-840",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1136509",
+			"name": "Marquis Xi of Jin",
+			"wiki": "Marquis_Xi_of_Jin",
+			"from": "-839",
+			"to": "-822",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1136503",
+			"name": "Marquis Xian of Jin",
+			"wiki": "Marquis_Xian_of_Jin",
+			"from": "-821",
+			"to": "-811",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052101",
+			"name": "Marquis Mu of Jin",
+			"wiki": "Marquis_Mu_of_Jin",
+			"from": "-810",
+			"to": "-784",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052078",
+			"name": "Shang Shu",
+			"wiki": "Shang_Shu_(Jin)",
+			"from": "-783",
+			"to": "-780",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1187802",
+			"name": "Marquis Wen of Jin",
+			"wiki": "Marquis_Wen_of_Jin",
+			"from": "-779",
+			"to": "-745",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1051793",
+			"name": "Marquis Zhao of Jin",
+			"wiki": "Marquis_Zhao_of_Jin",
+			"from": "-744",
+			"to": "-739",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1136808",
+			"name": "Marquis Xiao of Jin",
+			"wiki": "Marquis_Xiao_of_Jin",
+			"from": "-738",
+			"to": "-723",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052217",
+			"name": "Marquis E of Jin",
+			"wiki": "Marquis_E_of_Jin",
+			"from": "-722",
+			"to": "-717",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052192",
+			"name": "Marquis Ai of Jin",
+			"wiki": "Marquis_Ai_of_Jin",
+			"from": "-716",
+			"to": "-708",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052168",
+			"name": "Marquis Xiaozi of Jin",
+			"wiki": "Marquis_Xiaozi_of_Jin",
+			"from": "-707",
+			"to": "-704",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052176",
+			"name": "Min, Marquis of Jin",
+			"wiki": "Min,_Marquis_of_Jin",
+			"from": "-703",
+			"to": "-677",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1136357",
+			"name": "Duke Xian of Jin",
+			"wiki": "Duke_Xian_of_Jin",
+			"from": "-675",
+			"to": "-650",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1051369",
+			"name": "Duke Shao of Jin",
+			"wiki": "Xiqi",
+			"from": "-650",
+			"to": "-650",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			},
+			"label": "Xiqi"
+		},
+		{
+			"wd": "Q870356",
+			"name": "Zhuozi",
+			"wiki": "Zhuozi_(Jin)",
+			"from": "-650",
+			"to": "-650",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1053226",
+			"name": "Duke Hui of Jin",
+			"wiki": "Duke_Hui_of_Jin",
+			"from": "-649",
+			"to": "-636",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1133572",
+			"name": "Duke Huai of Jin",
+			"wiki": "Duke_Huai_of_Jin",
+			"from": "-636",
+			"to": "-636",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q561973",
+			"name": "Duke Wen of Jin",
+			"wiki": "Duke_Wen_of_Jin",
+			"from": "-635",
+			"to": "-627",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1045321",
+			"name": "Duke Xiang of Jin",
+			"wiki": "Duke_Xiang_of_Jin",
+			"from": "-626",
+			"to": "-620",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1052924",
+			"name": "Duke Ling of Jin",
+			"wiki": "Duke_Ling_of_Jin",
+			"from": "-619",
+			"to": "-606",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1053200",
+			"name": "Duke Cheng of Jin",
+			"wiki": "Duke_Cheng_of_Jin",
+			"from": "-605",
+			"to": "-599",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q839166",
+			"name": "Duke Jing of Jin",
+			"wiki": "Duke_Jing_of_Jin_(Ju)",
+			"from": "-598",
+			"to": "-580",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q855693",
+			"name": "Duke Li of Jin",
+			"wiki": "Duke_Li_of_Jin",
+			"from": "-579",
+			"to": "-572",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q985696",
+			"name": "Duke Dao of Jin",
+			"wiki": "Duke_Dao_of_Jin",
+			"from": "-572",
+			"to": "-557",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q985692",
+			"name": "Duke Ping of Jin",
+			"wiki": "Duke_Ping_of_Jin",
+			"from": "-556",
+			"to": "-531",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312924",
+			"name": "Duke Zhao of Jin",
+			"wiki": "Duke_Zhao_of_Jin",
+			"from": "-530",
+			"to": "-525",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312850",
+			"name": "Duke Qing of Jin",
+			"wiki": "Duke_Qing_of_Jin",
+			"from": "-524",
+			"to": "-511",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312758",
+			"name": "Duke Ding of Jin",
+			"wiki": "Duke_Ding_of_Jin",
+			"from": "-510",
+			"to": "-474",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312752",
+			"name": "Duke Chu of Jin",
+			"wiki": "Duke_Chu_of_Jin",
+			"from": "-473",
+			"to": "-451",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312802",
+			"name": "Duke Jing",
+			"wiki": "Duke_Jing_of_Jin_(Jiao)",
+			"from": "-450",
+			"to": "-433",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			},
+			"label": "Duke Jing of Jin"
+		},
+		{
+			"wd": "Q5312921",
+			"name": "Duke You of Jin",
+			"wiki": "Duke_You_of_Jin",
+			"from": "-432",
+			"to": "-415",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312818",
+			"name": "Duke Lie of Jin",
+			"wiki": "Duke_Lie_of_Jin",
+			"from": "-414",
+			"to": "-388",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q5312793",
+			"name": "Duke Huan",
+			"wiki": "Duke_Huan_of_Jin",
+			"from": "-387",
+			"to": "-368",
+			"src": {
+				"page": "Jin_(Chinese_state)",
+				"rev": 1355681775,
+				"section": "Rulers"
+			},
+			"label": "Duke Huan of Jin"
+		},
+		{
+			"wd": "Q1052199",
+			"name": "Duke Wu of Jin",
+			"wiki": "Duke_Wu_of_Jin",
+			"from": "-677",
+			"to": "-676",
+			"src": {
+				"via": "added",
+				"why": "ruled the breakaway Quwo from 715 BC, took over Jin in 678 BC"
+			}
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1188860",
+			"name": "Guo Wei",
+			"wiki": "Guo_Wei",
+			"from": "951",
+			"to": "954",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Taizu of Later Zhou"
+		},
+		{
+			"wd": "Q1319646",
+			"name": "Chai Rong",
+			"wiki": "Chai_Rong",
+			"from": "954",
+			"to": "959",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Guo Rong"
+		},
+		{
+			"wd": "Q1195669",
+			"name": "Chai Zongxun",
+			"wiki": "Chai_Zongxun",
+			"from": "959",
+			"to": "960",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Gongdi of Later Zhou"
+		}
+	]
+}

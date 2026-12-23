@@ -1,0 +1,88 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1196190",
+			"name": "Shi Le",
+			"wiki": "Shi_Le",
+			"from": "319",
+			"to": "333",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q1199590",
+			"name": "Shi Hong",
+			"wiki": "Shi_Hong",
+			"from": "333",
+			"to": "334",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q1149441",
+			"name": "Shi Hu",
+			"wiki": "Shi_Hu",
+			"from": "334",
+			"to": "349",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q1152762",
+			"name": "Shi Shi",
+			"wiki": "Shi_Shi_(emperor)",
+			"from": "349",
+			"to": "349",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q1152755",
+			"name": "Shi Zun",
+			"wiki": "Shi_Zun",
+			"from": "349",
+			"to": "349",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q283828",
+			"name": "Shi Jian",
+			"wiki": "Shi_Jian",
+			"from": "349",
+			"to": "350",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		},
+		{
+			"wd": "Q1199583",
+			"name": "Shi Zhi",
+			"wiki": "Shi_Zhi",
+			"from": "350",
+			"to": "351",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Sixteen Kingdoms (304–439)"
+			}
+		}
+	]
+}

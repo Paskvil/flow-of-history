@@ -1,0 +1,15 @@
+{
+	"rulers": [
+		{
+			"wd": "Q313942",
+			"name": "Emperor Go-Daigo",
+			"from": "1333",
+			"to": "1336",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Emperor_Go-Daigo",
+			"label": "Go-Daigo"
+		}
+	]
+}

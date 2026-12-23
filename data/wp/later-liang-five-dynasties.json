@@ -1,0 +1,42 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1275305",
+			"name": "Zhu Wen",
+			"wiki": "Zhu_Wen",
+			"from": "907",
+			"to": "912",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Taizu of Later Liang"
+		},
+		{
+			"wd": "Q1138520",
+			"name": "Zhu Yougui",
+			"wiki": "Zhu_Yougui",
+			"from": "912",
+			"to": "913",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			}
+		},
+		{
+			"wd": "Q1319637",
+			"name": "Zhu Youzhen",
+			"wiki": "Zhu_Youzhen",
+			"from": "913",
+			"to": "923",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Zhu Zhen"
+		}
+	]
+}

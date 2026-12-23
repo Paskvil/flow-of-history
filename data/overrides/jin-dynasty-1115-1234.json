@@ -1,0 +1,8 @@
+{
+	"rel": [
+		{"type":"replaces","wd":"Q2214985"},
+		{"type":"replaces","wd":"Q319460"},
+		{"type":"replaces","wd":"Q4958"}
+	],
+	"why": "Wikidata's links without conquests (Jo): conquered by the Mongol Empire"
+}

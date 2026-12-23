@@ -1,0 +1,131 @@
+{
+	"rulers": [
+		{
+			"wd": "Q5060",
+			"name": "Taizu",
+			"wiki": "Emperor_Taizu_of_Jin",
+			"from": "1115-01-28",
+			"to": "1123-09-19",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Taizu of Jin"
+		},
+		{
+			"wd": "Q5070",
+			"name": "Taizong",
+			"wiki": "Emperor_Taizong_of_Jin",
+			"from": "1123-09-27",
+			"to": "1135-02-07",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Taizong of Jin"
+		},
+		{
+			"wd": "Q5071",
+			"name": "Xizong",
+			"wiki": "Emperor_Xizong_of_Jin",
+			"from": "1135-02-08",
+			"to": "1150-01-09",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Xizong of Jin"
+		},
+		{
+			"name": "Wanyan Liang",
+			"from": "1150-01-09",
+			"to": "1161-12-15",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			}
+		},
+		{
+			"wd": "Q5073",
+			"name": "Shizong",
+			"wiki": "Emperor_Shizong_of_Jin",
+			"from": "1161-10-27",
+			"to": "1189-01-20",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Shizong of Jin"
+		},
+		{
+			"wd": "Q5074",
+			"name": "Zhangzong",
+			"wiki": "Emperor_Zhangzong_of_Jin",
+			"from": "1189-01-20",
+			"to": "1208-12-29",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Zhangzong of Jin"
+		},
+		{
+			"wd": "Q5076",
+			"name": "Prince Shao of Wei",
+			"wiki": "Wanyan_Yongji",
+			"from": "1208-12-29",
+			"to": "1213-09-11",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Wanyan Yongji"
+		},
+		{
+			"wd": "Q5080",
+			"name": "Xuanzong",
+			"wiki": "Emperor_Xuanzong_of_Jin",
+			"from": "1213-09-22",
+			"to": "1224-01-14",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Xuanzong of Jin"
+		},
+		{
+			"wd": "Q5081",
+			"name": "Aizong",
+			"wiki": "Emperor_Aizong_of_Jin",
+			"from": "1224-01-15",
+			"to": "1234-02-08",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Aizong of Jin"
+		},
+		{
+			"wd": "Q5069",
+			"name": "Mo",
+			"wiki": "Emperor_Mo_of_Jin",
+			"from": "1234-02-09",
+			"to": "1234-02-09",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Jin dynasty (1115–1234)"
+			},
+			"label": "Emperor Modi of Jin"
+		}
+	]
+}

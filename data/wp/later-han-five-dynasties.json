@@ -1,0 +1,30 @@
+{
+	"rulers": [
+		{
+			"wd": "Q708522",
+			"name": "Liu Zhiyuan",
+			"wiki": "Liu_Zhiyuan",
+			"from": "947",
+			"to": "948",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Gaozu of Later Han"
+		},
+		{
+			"wd": "Q713108",
+			"name": "Liu Chengyou",
+			"wiki": "Liu_Chengyou",
+			"from": "948",
+			"to": "951",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Five Dynasties and Ten Kingdoms / Five Dynasties (907–912)"
+			},
+			"label": "Emperor Yin of Later Han"
+		}
+	]
+}
