@@ -1,10 +1,7 @@
 {
 	"rel": [
 		{"type":"replacedBy","wd":"Q9903"},
-		{"type":"replaces","wd":"Q486918"},
-		{"type":"replaces","wd":"Q6563843"},
-		{"type":"replaces","wd":"Q7427"},
-		{"type":"replaces","wd":"Q862304"}
+		{"type":"replaces","wd":"Q486918"}
 	],
-	"why": "Wikidata's links without conquests (Jo): conquered the Jin dynasty"
+	"why": "Wikidata's links without conquests (Jo): conquered the Jin dynasty; nor Western Xia, Qara Khitai and the Nizari state"
 }
