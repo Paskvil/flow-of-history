@@ -1,6 +1,1 @@
-{
-	"rel": [
-		{"type":"replaces","wd":"Q912043"}
-	],
-	"why": "Wikidata's links without conquests (Jo): conquered by Qin; conquered Zheng"
-}
+{ "ended": { "how": "conquered", "by": "Q34756" } }

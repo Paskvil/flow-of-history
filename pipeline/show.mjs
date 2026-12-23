@@ -23,7 +23,7 @@ const [wd, wp, overrides] = await Promise.all([load("data/wd/"), load("data/wp/"
 const idOf = new Map([...wd].map(([id, p]) => [p.wd, id]));
 
 const cut = (t) => (t.length > 300 ? `${t.slice(0, 300)} ...` : t);
-const line = (k, v) => v && console.log(`  ${k.padEnd(11)}${v}`);
+const line = (k, v) => v && console.log(`  ${k.padEnd(12)}${v}`);
 
 function show(id) {
 	const src = wd.get(id);
@@ -39,6 +39,8 @@ function show(id) {
 		line("regions", p.regions.join(", "));
 		line("after", p.after?.join(", "));
 		line("before", [...built.polities.values()].filter((q) => q.after?.includes(id)).map((q) => q.id).join(", "));
+		line("ended", p.ended && `${p.ended.how}${p.ended.by ? ` by ${p.ended.by}` : ""}${p.ended.note ? ` (${p.ended.note})` : ""}`);
+		line("ended these", [...built.polities.values()].filter((q) => q.ended?.by === id).map((q) => `${q.id} (${q.ended.how}, ${q.to})`).join(", "));
 		line("periods", p.periods?.map((per) => `${per.name} (${range(per)})`).join("; "));
 		const by = { Wikidata: 0, Wikipedia: 0, override: 0 };
 		for (const r of p.rulers) by[r.src === "wp" ? "Wikipedia" : r.src === "fix" ? "override" : "Wikidata"]++;

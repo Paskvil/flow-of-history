@@ -1,11 +1,14 @@
 // step 3: the polities as the app gets them, and their rulers per top region
 import { report, span } from "./common.mjs";
+import { endings } from "./ended.mjs";
 import { buildRulers } from "./rulers.mjs";
 
 const topOf = (leafId) => leafId.split(".")[0];
 
 /** -> { polities, rulerChunks: top region -> { polity id: rulers[] } } */
-export function buildPolities({ sources, byWd, redirects }) {
+export function buildPolities({ sources, overrides, byWd, redirects }) {
+	const { ended, warnings } = endings({ sources, byWd, overrides });
+	for (const w of warnings) console.warn(`  warning: ${w}`);
 	const polities = [];
 	const redirectedWd = new Set([...redirects.values()].map((r) => r.wd)); // "member of Ancient Rome" (Byzantium) is dropped
 	// a folded period's membership of its own polity (DFY "member of" Yugoslavia) would make the polity a member of itself
@@ -29,6 +32,7 @@ export function buildPolities({ sources, byWd, redirects }) {
 		for (const r of s.rel ?? []) if ((r.type === "replaces" || r.type === "follows") && byWd.has(r.wd)) after.add(byWd.get(r.wd).id);
 		for (const o of sources) for (const r of o.rel ?? []) if ((r.type === "replacedBy" || r.type === "followedBy") && r.wd === s.wd) after.add(o.id);
 		after.delete(s.id);
+		for (const id of after) if (ended.get(id)?.by === s.id) after.delete(id);
 
 		const rulers = buildRulers(s, sp);
 		const chunk = topOf(s.regions[0]);
@@ -42,6 +46,7 @@ export function buildPolities({ sources, byWd, redirects }) {
 			...sp,
 			regions: s.regions,
 			...(after.size && { after: [...after].sort() }),
+			...(ended.has(s.id) && { ended: ended.get(s.id) }),
 			...(rulers.length && { rc: chunk }),
 			// folded periods (Francoist Spain in Spain), kept for display later
 			...(s.periods && { periods: s.periods.map((per) => ({ ...per, ...span(per.from, per.to) })).sort((a, b) => a.f - b.f) }),

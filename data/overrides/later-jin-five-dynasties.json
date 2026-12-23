@@ -1,7 +1,1 @@
-{
-	"rel": [
-		{"type":"replacedBy","wd":"Q1069829"},
-		{"type":"replaces","wd":"Q1143126"}
-	],
-	"why": "Wikidata's links without conquests (Jo): conquered by the Liao dynasty, the Later Han followed"
-}
+{ "ended": { "how": "conquered", "by": "Q4958" } }

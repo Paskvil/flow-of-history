@@ -1,1 +1,5 @@
-{ "to": "776", "why": "the Lombard duchy fell to the Franks in 776; Wikidata's 1829 is wrong" }
+{
+	"to": "776",
+	"ended": { "how": "conquered", "by": "Q146246" },
+	"why": "the Lombard duchy fell to the Franks in 776; Wikidata's 1829 is wrong"
+}

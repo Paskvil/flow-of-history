@@ -42,6 +42,7 @@ changed("dates", (p) => range(p) + (p.nominalTo ? ` (in name ${p.nominalTo})` : 
 changed("names", (p) => p.name);
 changed("regions", (p) => p.regions.join(","));
 changed("predecessors", (p) => (p.after ?? []).join(","));
+changed("ended", (p) => (p.ended ? [p.ended.how, p.ended.by && `by ${p.ended.by}`, p.ended.note && `(${p.ended.note})`].filter(Boolean).join(" ") : ""));
 changed("periods", (p) => (p.periods ?? []).map((x) => x.name).join(", "));
 
 const term = (r) => `${r.name} ${range(r)}`;

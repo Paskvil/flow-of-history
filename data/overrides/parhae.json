@@ -1,6 +1,1 @@
-{
-	"rel": [
-		{"type":"replacedBy","wd":"Q28208"}
-	],
-	"why": "Wikidata's links without conquests (Jo): conquered by the Liao dynasty"
-}
+{ "ended": { "how": "conquered", "by": "Q4958" } }

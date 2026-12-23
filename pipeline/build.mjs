@@ -18,7 +18,7 @@ const MIN_IMPORTANCE = Number(arg("min-importance", 10)); // the app filters fur
 const regions = (await readJson("data/regions.json")).regions;
 const { sources, overrides, wpSources, redirects, wpLost } = await loadSources(regions, MIN_IMPORTANCE);
 const { folded, byWd } = curate({ sources, overrides, wpSources });
-const { polities, rulerChunks } = buildPolities({ sources, byWd, redirects });
+const { polities, rulerChunks } = buildPolities({ sources, overrides, byWd, redirects });
 const events = await buildEvents({ polities, folded, redirects });
 
 // the time axes: era-defining wars and key dates, hand-curated

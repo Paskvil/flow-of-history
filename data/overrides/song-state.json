@@ -1,6 +1,1 @@
-{
-	"rel": [
-		{"type":"replacedBy","wd":"Q1077538"}
-	],
-	"why": "Wikidata's links without Western Xia (1038, a mix-up) and Cao, conquered by Song (Jo)"
-}
+{ "ended": { "how": "conquered", "by": "Q837855" } }

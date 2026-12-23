@@ -1,1 +1,6 @@
-{ "to": "630", "nominalTo": "745", "why": "conquered by the Tang in 630; Wikidata runs it to the end of the Second Khaganate" }
+{
+	"to": "630",
+	"nominalTo": "745",
+	"ended": { "how": "conquered", "by": "Q9683" },
+	"why": "conquered by the Tang in 630; Wikidata runs it to the end of the Second Khaganate"
+}

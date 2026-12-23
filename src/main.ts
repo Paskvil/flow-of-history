@@ -286,6 +286,9 @@ function onAxis(item: AxisItem, e: MouseEvent) {
 	});
 }
 
+/** names that read wrong without an article: "conquered by the Mongol Empire", but "by Han" */
+const THE = /\b(empire|dynasty|republic|kingdom|khaganate|khanate|horde|union|confederation|confederacy|league|order|sultanate|caliphate|emirate|shogunate|duchy|principality|commonwealth|state)\b/i;
+
 function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	selected = p.id;
 	focused = null;
@@ -304,6 +307,14 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 	);
 	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
 	if (succ.length) parts.push(el("p", { className: "rel" }, "succeeded by: ", ...join(succ.map(polityLink))));
+	if (p.ended) {
+		const by = p.ended.by ? byId.get(p.ended.by) : undefined;
+		parts.push(el("p", { className: "rel" }, `ended: ${p.ended.how}`, ...(by ? [` by ${THE.test(by.name) ? "the " : ""}`, polityLink(by)] : []), p.ended.note ? ` (${p.ended.note})` : ""));
+	}
+	for (const how of ["conquered", "annexed"] as const) {
+		const lost = polities.filter((q) => q.ended?.by === p.id && q.ended.how === how).sort((a, b) => endOf(a) - endOf(b));
+		if (lost.length) parts.push(el("p", { className: "rel" }, `${how}: `, ...join(lost.map((q) => el("span", {}, polityLink(q), ` (${formatYear(Math.floor(endOf(q)))})`)))));
+	}
 	if (p.periods?.length) {
 		const list = el("ul", { className: "members" });
 		for (const per of p.periods) {

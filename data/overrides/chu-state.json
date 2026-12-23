@@ -1,5 +1,6 @@
 {
 	"from": "-847",
+	"ended": { "how": "conquered", "by": "Q34756" },
 	"rel": [
 		{"type":"replaces","wd":"Q1056772"},
 		{"type":"replaces","wd":"Q2208130"},

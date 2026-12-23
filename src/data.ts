@@ -31,6 +31,7 @@ export interface Polity extends Span {
 	imp: number; // number of Wikipedia languages with an article
 	regions: string[];
 	after?: string[]; // predecessors
+	ended?: { how: "conquered" | "annexed" | "dissolved"; by?: string; note?: string }; // no successor in `by` (a polity id): a conquest is no link
 	rc?: string; // rulers chunk
 	memberOf?: Membership[];
 	periods?: Period[]; // folded periods (Francoist Spain in Spain), not drawn yet
