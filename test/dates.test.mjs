@@ -1,7 +1,7 @@
 // the source date format, both ways: parseDate (pipeline) and formatDate (app)
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { byTime, moreExact, parseDate, wdDate } from "../pipeline/lib.mjs";
+import { byTime, moreExact, parseDate, polityId, wdDate } from "../pipeline/lib.mjs";
 import { formatDate } from "../src/data.ts";
 
 test("parseDate: the middle of the interval and its width", () => {
@@ -56,4 +56,9 @@ test("formatDate", () => {
 	])
 		assert.equal(formatDate(s), shown);
 	assert.equal(formatDate(null), "today");
+});
+
+test("a polity whose title has no Latin letters gets its Q id", () => {
+	assert.equal(polityId("Kingdom_of_France", "Q142"), "kingdom-of-france");
+	assert.equal(polityId("南宋", "Q1147043"), "q1147043");
 });

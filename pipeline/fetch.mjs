@@ -2,7 +2,7 @@
 // usage: node pipeline/fetch.mjs   (results are cached in .cache/wdqs/, delete it to refetch)
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { batched, query } from "./wdqs.mjs";
-import { byTime, inRegion, leafRegions, moreExact, parseDate, parsePoint, slugify, wdDate } from "./lib.mjs";
+import { byTime, inRegion, leafRegions, moreExact, parseDate, parsePoint, polityId, wdDate } from "./lib.mjs";
 
 const MIN_SITELINKS = 10; // fetch floor - the build applies its own (higher) cut
 const ROOT_CLASSES = ["Q3024240", "Q3624078", "Q48349", "Q417175", "Q133442", "Q1250464"]; // historical country, sovereign state, empire, kingdom, city-state, realm
@@ -134,7 +134,7 @@ for (const r of viaJur)
 		add(r.office, r.item, "P1001");
 // offices added by hand where Wikidata's own link is broken (data/curated/offices.json, each with the reason - fixes to submit later)
 const curated = JSON.parse(await readFile(new URL("../data/curated/offices.json", import.meta.url), "utf8").catch(() => "{}"));
-const bySlug = new Map(scope.map((id) => [slugify(polities.get(id).wiki ?? ""), id]));
+const bySlug = new Map(scope.map((id) => [polityId(polities.get(id).wiki, id), id]));
 for (const [slug, { add: extra = [] }] of Object.entries(curated)) {
 	const id = bySlug.get(slug);
 	if (!id) {
@@ -241,6 +241,6 @@ for (const p of polities.values()) {
 	p.memberOf?.sort((a, b) => yearOf(a.from) - yearOf(b.from) || a.name.localeCompare(b.name));
 	const { wd, name, wiki, importance, state, from, to, point, pointFrom, regions: rg, offices: o, rel: r, memberOf, rulers } = p;
 	const doc = { wd, name, wiki, importance, state, from, to, point, pointFrom, regions: rg, rel: r, memberOf, offices: o, rulers };
-	await writeFile(new URL(`${slugify(wiki)}.json`, OUT), JSON.stringify(doc, null, "\t") + "\n");
+	await writeFile(new URL(`${polityId(wiki, wd)}.json`, OUT), JSON.stringify(doc, null, "\t") + "\n");
 }
 log(`wrote ${polities.size} polities to data/wd/`);

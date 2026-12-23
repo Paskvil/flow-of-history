@@ -1,0 +1,222 @@
+{
+	"rulers": [
+		{
+			"wd": "Q9957",
+			"name": "Hongwu",
+			"wiki": "Hongwu_Emperor",
+			"from": "1368-01-23",
+			"to": "1398-06-24",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Hongwu Emperor"
+		},
+		{
+			"wd": "Q9961",
+			"name": "Jianwen",
+			"wiki": "Jianwen_Emperor",
+			"from": "1398-06-30",
+			"to": "1402-07-13",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Jianwen Emperor"
+		},
+		{
+			"wd": "Q9965",
+			"name": "Yongle",
+			"wiki": "Yongle_Emperor",
+			"from": "1402-07-17",
+			"to": "1424-08-12",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Yongle Emperor"
+		},
+		{
+			"wd": "Q9972",
+			"name": "Hongxi",
+			"wiki": "Hongxi_Emperor",
+			"from": "1424-09-07",
+			"to": "1425-05-29",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Hongxi Emperor"
+		},
+		{
+			"wd": "Q9977",
+			"name": "Xuande",
+			"wiki": "Xuande_Emperor",
+			"from": "1425-06-27",
+			"to": "1435-01-31",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Xuande Emperor"
+		},
+		{
+			"wd": "Q9983",
+			"name": "Yingzong",
+			"wiki": "Emperor_Yingzong_of_Ming",
+			"from": "1435-02-07",
+			"to": "1449-09-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Zhengtong Emperor"
+		},
+		{
+			"wd": "Q9983",
+			"name": "Yingzong",
+			"wiki": "Emperor_Yingzong_of_Ming",
+			"from": "1457-02-11",
+			"to": "1464-02-23",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Zhengtong Emperor"
+		},
+		{
+			"wd": "Q9991",
+			"name": "Chenghua",
+			"wiki": "Chenghua_Emperor",
+			"from": "1464-02-28",
+			"to": "1487-09-09",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Chenghua Emperor"
+		},
+		{
+			"wd": "Q9994",
+			"name": "Hongzhi",
+			"wiki": "Hongzhi_Emperor",
+			"from": "1487-09-22",
+			"to": "1505-06-08",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Hongzhi Emperor"
+		},
+		{
+			"wd": "Q10007",
+			"name": "Zhengde",
+			"wiki": "Zhengde_Emperor",
+			"from": "1505-06-19",
+			"to": "1521-04-20",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Zhengde Emperor"
+		},
+		{
+			"wd": "Q10011",
+			"name": "Jiajing",
+			"wiki": "Jiajing_Emperor",
+			"from": "1521-05-27",
+			"to": "1567-01-23",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Jiajing Emperor of Ming"
+		},
+		{
+			"wd": "Q10059",
+			"name": "Longqing",
+			"wiki": "Longqing_Emperor",
+			"from": "1567-02-04",
+			"to": "1572-07-05",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Longqing Emperor"
+		},
+		{
+			"wd": "Q10061",
+			"name": "Wanli",
+			"wiki": "Wanli_Emperor",
+			"from": "1572-07-19",
+			"to": "1620-08-18",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			}
+		},
+		{
+			"wd": "Q10065",
+			"name": "Taichang",
+			"wiki": "Taichang_Emperor",
+			"from": "1620-08-28",
+			"to": "1620-09-26",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Taichang Emperor"
+		},
+		{
+			"wd": "Q10066",
+			"name": "Tianqi",
+			"wiki": "Tianqi_Emperor",
+			"from": "1620-10-01",
+			"to": "1627-09-30",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Tianqi Emperor"
+		},
+		{
+			"wd": "Q10069",
+			"name": "Chongzhen",
+			"wiki": "Chongzhen_Emperor",
+			"from": "1627-10-02",
+			"to": "1644-04-25",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Ming dynasty (1368–1644)"
+			},
+			"label": "Chongzhen Emperor"
+		},
+		{
+			"wd": "Q9988",
+			"name": "Jingtai Emperor",
+			"wiki": "Jingtai_Emperor",
+			"from": "1449-09-22",
+			"to": "1457-02-11",
+			"src": {
+				"via": "added",
+				"why": "the page ends the reign on 24 February, after Yingzong was back on the throne; its era dates end on the 11th"
+			}
+		}
+	]
+}

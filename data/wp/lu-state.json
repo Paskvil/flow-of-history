@@ -1,0 +1,416 @@
+{
+	"rulers": [
+		{
+			"wd": "Q630150",
+			"name": "Duke Tai",
+			"wiki": "Bo_Qin",
+			"from": "-1041?",
+			"to": "-996",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Boqin"
+		},
+		{
+			"wd": "Q646291",
+			"name": "Duke Kao",
+			"wiki": "Duke_Kao_of_Lu",
+			"from": "-997",
+			"to": "-994",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lu Kaogong"
+		},
+		{
+			"wd": "Q646282",
+			"name": "Duke Yang",
+			"wiki": "Duke_Yang_of_Lu",
+			"from": "-993",
+			"to": "-988",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lu Yanggong"
+		},
+		{
+			"wd": "Q646298",
+			"name": "Duke You",
+			"wiki": "Duke_You_of_Lu",
+			"from": "-987",
+			"to": "-974",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lu Yougong"
+		},
+		{
+			"name": "Duke Wei",
+			"from": "-973",
+			"to": "-924",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Li",
+			"from": "-923",
+			"to": "-887",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Xian",
+			"from": "-886",
+			"to": "-855",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Shen",
+			"from": "-854",
+			"to": "-825",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q646370",
+			"name": "Duke Wu",
+			"wiki": "Duke_Wu_of_Lu",
+			"from": "-824",
+			"to": "-815",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Wu of Lu"
+		},
+		{
+			"wd": "Q632549",
+			"name": "Duke Yi",
+			"wiki": "Duke_Yi_of_Lu",
+			"from": "-814",
+			"to": "-806",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Yi of Lu"
+		},
+		{
+			"name": "Duke Xiao",
+			"from": "-794",
+			"to": "-768",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Hui",
+			"from": "-767",
+			"to": "-722",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q626901",
+			"name": "Duke Yin",
+			"wiki": "Duke_Yin_of_Lu",
+			"from": "-721",
+			"to": "-711",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Yin of Lu"
+		},
+		{
+			"wd": "Q1044443",
+			"name": "Duke Huan",
+			"wiki": "Duke_Huan_of_Lu",
+			"from": "-710",
+			"to": "-693",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Huan of Lu"
+		},
+		{
+			"wd": "Q622873",
+			"name": "Duke Zhuang",
+			"wiki": "Duke_Zhuang_of_Lu",
+			"from": "-692",
+			"to": "-661",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Zhuang of Lu"
+		},
+		{
+			"wd": "Q625182",
+			"name": "Ziban",
+			"wiki": "Ziban",
+			"from": "-661",
+			"to": "-661",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q625186",
+			"name": "Duke Min",
+			"wiki": "Duke_Min_of_Lu",
+			"from": "-660",
+			"to": "-659",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lu Min Gong"
+		},
+		{
+			"wd": "Q625174",
+			"name": "Duke Xi",
+			"wiki": "Duke_Xi_of_Lu",
+			"from": "-658",
+			"to": "-626",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Xi of Lu"
+		},
+		{
+			"wd": "Q626363",
+			"name": "Duke Wen I",
+			"wiki": "Duke_Wen_of_Lu_(Spring_and_Autumn_period)",
+			"from": "-625",
+			"to": "-608",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lǔwén gōng"
+		},
+		{
+			"wd": "Q646378",
+			"name": "Duke Xuan",
+			"wiki": "Duke_Xuan_of_Lu",
+			"from": "-607",
+			"to": "-590",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Xuan of Lu"
+		},
+		{
+			"wd": "Q719412",
+			"name": "Duke Cheng",
+			"wiki": "Duke_Cheng_of_Lu",
+			"from": "-589",
+			"to": "-572",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Cheng of Lu"
+		},
+		{
+			"wd": "Q719400",
+			"name": "Duke Xiang",
+			"wiki": "Duke_Xiang_of_Lu",
+			"from": "-571",
+			"to": "-541",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Duke Xiang of Lu"
+		},
+		{
+			"name": "Ziye",
+			"from": "-541",
+			"to": "-541",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Zhao",
+			"from": "-540",
+			"to": "-509",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q766788",
+			"name": "Duke Ding",
+			"wiki": "Duke_Ding_of_Lu",
+			"from": "-508",
+			"to": "-494",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lu Dinggong"
+		},
+		{
+			"wd": "Q795885",
+			"name": "Duke Ai",
+			"wiki": "Duke_Ai_of_Lu",
+			"from": "-493",
+			"to": "-466",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			},
+			"label": "Lǔ āigōng"
+		},
+		{
+			"name": "Duke Dao",
+			"from": "-465",
+			"to": "-428",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Yuan",
+			"from": "-427",
+			"to": "-407",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Mu",
+			"from": "-406",
+			"to": "-376",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Gong",
+			"from": "-375",
+			"to": "-352",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Kang",
+			"from": "-351",
+			"to": "-343",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Jing",
+			"from": "-342",
+			"to": "-322",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Ping",
+			"from": "-321",
+			"to": "-302",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Wen II",
+			"from": "-301",
+			"to": "-277",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Duke Qing",
+			"from": "-276",
+			"to": "-248",
+			"src": {
+				"page": "Lu_(state)",
+				"rev": 1382212094,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Boyu",
+			"from": "-805",
+			"to": "-795",
+			"src": {
+				"via": "added",
+				"why": "no title on the page, only the personal name"
+			}
+		}
+	]
+}

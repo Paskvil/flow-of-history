@@ -1,0 +1,77 @@
+{
+	"rulers": [
+		{
+			"wd": "Q736726",
+			"name": "Emperor Wu of Liang",
+			"wiki": "Emperor_Wu_of_Liang",
+			"from": "502",
+			"to": "549",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			},
+			"label": "Wu"
+		},
+		{
+			"wd": "Q1140994",
+			"name": "Emperor Jianwen of Liang",
+			"wiki": "Emperor_Jianwen_of_Liang",
+			"from": "549",
+			"to": "551",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			}
+		},
+		{
+			"wd": "Q1059882",
+			"name": "Xiao Dong",
+			"wiki": "Xiao_Dong",
+			"from": "551",
+			"to": "552",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			}
+		},
+		{
+			"wd": "Q1149114",
+			"name": "Emperor Yuan of Liang",
+			"wiki": "Emperor_Yuan_of_Liang",
+			"from": "552",
+			"to": "555",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			}
+		},
+		{
+			"wd": "Q1059874",
+			"name": "Xiao Yuanming",
+			"wiki": "Xiao_Yuanming",
+			"from": "555",
+			"to": "555",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			}
+		},
+		{
+			"wd": "Q1059979",
+			"name": "Emperor Jing of Liang",
+			"wiki": "Emperor_Jing_of_Liang",
+			"from": "555",
+			"to": "557",
+			"src": {
+				"page": "Liang_dynasty",
+				"rev": 1375279227,
+				"section": "Emperors"
+			}
+		}
+	]
+}

@@ -1,0 +1,120 @@
+{
+	"rulers": [
+		{
+			"wd": "Q49699",
+			"name": "Emperor Wu",
+			"wiki": "Emperor_Wu_of_Song",
+			"from": "420",
+			"to": "422",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Wu of Liu Song"
+		},
+		{
+			"wd": "Q49701",
+			"name": "Emperor Shao",
+			"wiki": "Emperor_Shao_of_Song",
+			"from": "422",
+			"to": "424",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Shao of Liu Song"
+		},
+		{
+			"wd": "Q49702",
+			"name": "Emperor Wen",
+			"wiki": "Emperor_Wen_of_Song",
+			"from": "424",
+			"to": "453",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Wen of Liu Song"
+		},
+		{
+			"wd": "Q717895",
+			"name": "Liu Shao",
+			"wiki": "Liu_Shao_(Liu_Song)",
+			"from": "453",
+			"to": "453",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			}
+		},
+		{
+			"wd": "Q718246",
+			"name": "Emperor Xiaowu",
+			"wiki": "Emperor_Xiaowu_of_Song",
+			"from": "453",
+			"to": "464",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Xiaowu of Liu Song"
+		},
+		{
+			"wd": "Q718258",
+			"name": "Emperor Qianfei",
+			"wiki": "Emperor_Qianfei_of_Song",
+			"from": "464",
+			"to": "465",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Qianfei of Liu Song"
+		},
+		{
+			"wd": "Q718195",
+			"name": "Emperor Ming",
+			"wiki": "Emperor_Ming_of_Song",
+			"from": "466",
+			"to": "472",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Ming of Liu Song"
+		},
+		{
+			"wd": "Q717946",
+			"name": "Emperor Houfei",
+			"wiki": "Emperor_Houfei_of_Song",
+			"from": "472",
+			"to": "477",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Houfei of Liu Song"
+		},
+		{
+			"wd": "Q718210",
+			"name": "Emperor Shun",
+			"wiki": "Emperor_Shun_of_Song",
+			"from": "477",
+			"to": "479",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Shun of Liu Song"
+		}
+	]
+}

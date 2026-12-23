@@ -9,6 +9,9 @@ export const slugify = (title) =>
 		.replace(/[^a-z0-9]+/g, "-")
 		.replace(/^-|-$/g, "");
 
+/** a polity's id: its page as a slug, or the Q id when nothing of the title is left ("南宋" -> "q1147043") */
+export const polityId = (wiki, wd) => slugify(wiki ?? "") || wd.toLowerCase();
+
 /** "Point(2.35 48.85)" -> [2.35, 48.85] */
 export function parsePoint(wkt) {
 	const m = /^Point\(([-\d.eE]+) ([-\d.eE]+)\)$/.exec(wkt);
