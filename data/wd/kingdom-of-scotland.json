@@ -215,21 +215,21 @@
 			"to": "1040"
 		},
 		{
+			"wd": "Q3841958",
+			"name": "Macbeth",
+			"wiki": "Macbeth_(Gargoyles)",
+			"importance": 2,
+			"office": "Q12716207",
+			"from": "1040",
+			"to": "1057"
+		},
+		{
 			"wd": "Q244403",
 			"name": "Macbeth",
 			"wiki": "Macbeth,_King_of_Scotland",
 			"importance": 56,
 			"born": "1005",
 			"died": "1057-08-21",
-			"office": "Q12716207",
-			"from": "1040",
-			"to": "1057"
-		},
-		{
-			"wd": "Q3841958",
-			"name": "Macbeth",
-			"wiki": "Macbeth_(Gargoyles)",
-			"importance": 2,
 			"office": "Q12716207",
 			"from": "1040",
 			"to": "1057"

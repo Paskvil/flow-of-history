@@ -1,0 +1,22 @@
+{
+	"wd": "Q5790",
+	"name": "Seuna Dynasty",
+	"wiki": "Seuna_dynasty",
+	"importance": 23,
+	"from": "1173",
+	"to": "1317",
+	"pointFrom": "curated",
+	"regions": [
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14624218"
+		}
+	]
+}

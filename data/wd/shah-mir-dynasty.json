@@ -1,0 +1,19 @@
+{
+	"wd": "Q11057724",
+	"name": "Shah Mir dynasty",
+	"wiki": "Shah_Mir_dynasty",
+	"importance": 15,
+	"from": "1339",
+	"to": "1589",
+	"point": [
+		74.806111111,
+		34.091111111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q107144425"
+		}
+	]
+}

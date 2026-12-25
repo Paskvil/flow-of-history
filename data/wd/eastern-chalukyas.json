@@ -1,0 +1,30 @@
+{
+	"wd": "Q3765117",
+	"name": "Eastern Chalukyas",
+	"wiki": "Eastern_Chalukyas",
+	"importance": 19,
+	"from": "624",
+	"to": "1189",
+	"point": [
+		83,
+		22.8
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q151148"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1395011"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q466803"
+		}
+	]
+}

@@ -1,0 +1,69 @@
+{
+	"wd": "Q33296",
+	"name": "Mughal Empire",
+	"wiki": "Mughal_Empire",
+	"importance": 125,
+	"from": "1526",
+	"to": "1857-09-21",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus",
+		"south.east",
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q129286"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q2001966"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q4083684"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q467627"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q83572"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q83618"
+		},
+		{
+			"type": "follows",
+			"wd": "Q1183649"
+		},
+		{
+			"type": "follows",
+			"wd": "Q229411"
+		},
+		{
+			"type": "follows",
+			"wd": "Q4083686"
+		},
+		{
+			"type": "follows",
+			"wd": "Q61995075"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q16839606"
+		}
+	]
+}

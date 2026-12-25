@@ -1,0 +1,19 @@
+{
+	"wd": "Q1381495",
+	"name": "Garhwal Kingdom",
+	"wiki": "Garhwal_kingdom",
+	"importance": 17,
+	"from": "1358",
+	"to": "1949",
+	"point": [
+		78.48,
+		30.38
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

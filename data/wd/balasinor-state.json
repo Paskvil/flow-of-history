@@ -1,0 +1,19 @@
+{
+	"wd": "Q17514653",
+	"name": "Balasinor State",
+	"wiki": "Balasinor_State",
+	"importance": 10,
+	"from": "1758",
+	"to": "1948",
+	"point": [
+		73.33,
+		22.95
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

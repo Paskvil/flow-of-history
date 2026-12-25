@@ -1,0 +1,19 @@
+{
+	"wd": "Q809955",
+	"name": "Bashahr State",
+	"wiki": "Bushahr_(princely_state)",
+	"importance": 10,
+	"from": "1412",
+	"to": "1948",
+	"point": [
+		78.333333333,
+		31.866666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

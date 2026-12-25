@@ -1,0 +1,23 @@
+{
+	"wd": "Q859966",
+	"name": "Bikaner State",
+	"wiki": "Bikaner_State",
+	"importance": 16,
+	"from": "1465",
+	"to": "1947",
+	"point": [
+		73.3,
+		28.01
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q111016259"
+		}
+	]
+}

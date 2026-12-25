@@ -1,0 +1,27 @@
+{
+	"wd": "Q3249587",
+	"name": "Khairpur State",
+	"wiki": "Khairpur_(princely_state)",
+	"importance": 19,
+	"from": "1775",
+	"to": "1955-10-14",
+	"point": [
+		68.46666667,
+		27.31666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2342822"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6352367"
+		}
+	]
+}

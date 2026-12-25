@@ -9,7 +9,10 @@
 		71,
 		30
 	],
-	"pointFrom": "own",
+	"pointFrom": "curated",
+	"regions": [
+		"south.indus"
+	],
 	"rel": [
 		{
 			"type": "follows",

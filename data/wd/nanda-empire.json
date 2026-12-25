@@ -1,0 +1,27 @@
+{
+	"wd": "Q949268",
+	"name": "Nanda Empire",
+	"wiki": "Nanda_Empire",
+	"importance": 34,
+	"from": "-344",
+	"to": "-320",
+	"point": [
+		85.144,
+		25.611
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q62943"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q234009"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q846025"
+		}
+	]
+}

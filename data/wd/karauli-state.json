@@ -1,0 +1,23 @@
+{
+	"wd": "Q6368814",
+	"name": "Karauli State",
+	"wiki": "Karauli_State",
+	"importance": 13,
+	"from": "1348",
+	"to": "1948-03-17",
+	"point": [
+		77.23,
+		26.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1745385"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

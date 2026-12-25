@@ -1,0 +1,18 @@
+{
+	"wd": "Q1620265",
+	"name": "Tripura",
+	"wiki": "Twipra_Kingdom",
+	"importance": 12,
+	"from": "1400~c",
+	"to": "1809",
+	"pointFrom": "curated",
+	"regions": [
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q17342164"
+		}
+	]
+}

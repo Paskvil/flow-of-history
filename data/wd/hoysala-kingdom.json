@@ -1,0 +1,23 @@
+{
+	"wd": "Q466581",
+	"name": "Hoysala Empire",
+	"wiki": "Hoysala_Kingdom",
+	"importance": 43,
+	"from": "1026",
+	"to": "1343",
+	"point": [
+		75.991666666,
+		13.216944444
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q167639"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14624218"
+		}
+	]
+}

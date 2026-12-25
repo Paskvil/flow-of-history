@@ -1,0 +1,32 @@
+{
+	"wd": "Q2001966",
+	"name": "Company rule in India",
+	"wiki": "Company_rule_in_India",
+	"importance": 32,
+	"from": "1757",
+	"to": "1858",
+	"point": [
+		88.37,
+		22.5675
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.east",
+		"south.north",
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2122988"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

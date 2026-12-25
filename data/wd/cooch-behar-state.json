@@ -1,0 +1,19 @@
+{
+	"wd": "Q509572",
+	"name": "Cooch Behar",
+	"wiki": "Cooch_Behar_State",
+	"importance": 20,
+	"from": "1586",
+	"to": "1949",
+	"point": [
+		89,
+		26.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

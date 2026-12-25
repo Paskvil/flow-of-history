@@ -1,0 +1,43 @@
+{
+	"wd": "Q2086556",
+	"name": "Kakatiya dynasty",
+	"wiki": "Kakatiya_dynasty",
+	"importance": 28,
+	"from": "1163",
+	"to": "1323",
+	"point": [
+		79.601111111,
+		17.975555555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q167639"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3523666"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q374521"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5102103"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q6943543"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14624218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3765117"
+		}
+	]
+}

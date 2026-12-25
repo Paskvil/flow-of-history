@@ -1,0 +1,79 @@
+{
+	"wd": "Q167639",
+	"name": "Vijayanagara Empire",
+	"wiki": "Vijayanagara_Empire",
+	"importance": 69,
+	"from": "1336",
+	"to": "1646",
+	"point": [
+		77.5,
+		12.75
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1148042"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1529905"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1530838"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1587991"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1588434"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q266923"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q609288"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q83821"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1446192"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2086556"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q466581"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5102103"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q630910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6943543"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7409124"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q844910"
+		}
+	]
+}

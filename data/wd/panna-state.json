@@ -1,0 +1,19 @@
+{
+	"wd": "Q1588594",
+	"name": "Panna State",
+	"wiki": "Panna_State",
+	"importance": 11,
+	"from": "1731",
+	"to": "1950",
+	"point": [
+		80.17,
+		24.27
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

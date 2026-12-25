@@ -1,0 +1,27 @@
+{
+	"wd": "Q800236",
+	"name": "Bahawalpur State",
+	"wiki": "Bahawalpur_(princely_state)",
+	"importance": 23,
+	"from": "1690",
+	"to": "1955",
+	"point": [
+		71.7167,
+		28.8333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2342822"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

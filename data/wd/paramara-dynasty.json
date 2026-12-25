@@ -1,0 +1,25 @@
+{
+	"wd": "Q7135130",
+	"name": "Paramara dynasty",
+	"wiki": "Paramara_dynasty",
+	"importance": 22,
+	"to": "1305",
+	"point": [
+		83,
+		22.8
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5324"
+		}
+	]
+}

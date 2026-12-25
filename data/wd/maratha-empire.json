@@ -1,0 +1,27 @@
+{
+	"wd": "Q83618",
+	"name": "Maratha Empire",
+	"wiki": "Maratha_Empire",
+	"importance": 78,
+	"from": "1674",
+	"to": "1818",
+	"point": [
+		73.445463,
+		18.235352
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4311709"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q914031"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6156427"
+		}
+	]
+}

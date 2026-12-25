@@ -1,0 +1,1306 @@
+{
+	"wd": "Q668",
+	"name": "India",
+	"wiki": "India",
+	"importance": 404,
+	"state": true,
+	"from": "1947-08-15",
+	"point": [
+		83,
+		22.8
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.deccan",
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q101242375"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1028095"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104151568"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104151575"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104151601"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152096"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152097"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152099"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152100"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152101"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152102"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152103"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152104"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152105"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152106"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152107"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152108"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152109"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152110"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152111"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152246"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152343"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1060520"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1071493"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q10797411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1172600"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11905286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11909106"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11909259"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11916643"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11916665"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11916768"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11917045"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11923882"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11925661"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927113"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927151"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927206"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927430"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927544"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11927549"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11929623"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11929645"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11929746"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11929762"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11931118"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11934705"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11937172"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11937876"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11939770"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11940483"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11944481"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11944509"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11944704"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11946883"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11949691"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11951827"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11952191"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11953949"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11954352"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1207105"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1207561"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1207641"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q122955960"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1240096"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1252744"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1261339"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1261743"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q12816977"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q13389050"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1375154"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1381495"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1396700"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1400780"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14491604"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14552167"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1457519"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1476723"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q150056"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q150058"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1534153"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1535236"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1541353"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1545942"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1553143"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1557792"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q15630982"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1588594"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1604981"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1607154"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1620265"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1678784"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1678787"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1681450"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16829581"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1683106"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1683780"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16838406"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16839606"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16849282"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16852121"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1688822"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16932578"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17198610"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1720882"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17244162"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17267634"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1728782"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17297442"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17298275"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17311418"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17315177"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17318475"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17319155"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17342164"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17399594"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17513023"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17513838"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17514653"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q175934"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17618911"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q176466"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1776972"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1778255"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1784316"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1785349"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17986421"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1798703"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17991935"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18008280"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q180235"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18111824"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18126183"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18126222"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18126687"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18126780"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18127026"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18127028"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18127558"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18127719"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18127928"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18129046"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18164260"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18164343"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1951726"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1951905"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19605411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1963593"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1964552"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19669126"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19792051"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2056970"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q21075471"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2128542"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2128715"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2128743"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2221701"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2276431"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2290502"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q23136942"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2368545"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2548416"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2571484"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2624304"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q266923"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28179897"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2869051"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2871819"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2879034"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2884562"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2902467"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2963204"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3016348"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3025690"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3192661"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3195357"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3200690"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3241025"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3258086"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3277580"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3315863"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3454186"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3488924"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3503368"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3530610"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3535371"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3963975"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4726842"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4726858"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4837532"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4857117"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4997536"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q509572"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5105376"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q520403"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5269129"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5301066"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q532048"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5915498"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6124144"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6156427"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6164350"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6206774"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6207845"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6368814"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6401617"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6416549"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q642037"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6448442"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q649310"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6503547"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q65063637"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q65085646"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q657861"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q657946"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q668415"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6747689"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6748050"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7037080"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7126114"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7126720"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7127047"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7127625"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q716890"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7180358"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7197455"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7286362"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7403120"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7422962"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7423761"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7530545"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7825423"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7905915"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q806019"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q806963"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q807069"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q807288"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q808575"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q809652"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q809955"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q810432"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q810557"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q854850"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q854917"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q855044"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q855058"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q85774522"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q859966"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q860407"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q889030"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q892061"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q894995"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q914031"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q917553"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q918204"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q918500"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q922317"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q929357"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q932359"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q932370"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q932393"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q932487"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q933413"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q973433"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q976913"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q999297"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q838116",
+			"name": "G4 nations",
+			"wiki": "G4_nations"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q313383",
+			"name": "President of India",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q197736",
+			"name": "Rajendra Prasad",
+			"wiki": "Rajendra_Prasad",
+			"importance": 83,
+			"born": "1884-12-03",
+			"died": "1963-02-28",
+			"office": "Q313383",
+			"from": "1950-01-24",
+			"to": "1962-05-12"
+		},
+		{
+			"wd": "Q156349",
+			"name": "Sarvepalli Radhakrishnan",
+			"wiki": "Sarvepalli_Radhakrishnan",
+			"importance": 88,
+			"born": "1888-09-05",
+			"died": "1975-04-17",
+			"office": "Q313383",
+			"from": "1962-05-13",
+			"to": "1967-05-13"
+		},
+		{
+			"wd": "Q144732",
+			"name": "Zakir Husain",
+			"wiki": "Zakir_Husain",
+			"importance": 67,
+			"born": "1897-02-08",
+			"died": "1969-05-03",
+			"office": "Q313383",
+			"from": "1967-05-13",
+			"to": "1969-05-03"
+		},
+		{
+			"wd": "Q312557",
+			"name": "V. V. Giri",
+			"wiki": "V._V._Giri",
+			"importance": 63,
+			"born": "1894-08-10",
+			"died": "1980-06-24",
+			"office": "Q313383",
+			"from": "1969-05-03",
+			"to": "1969-07-20"
+		},
+		{
+			"wd": "Q557749",
+			"name": "Mohammad Hidayatullah",
+			"wiki": "Mohammad_Hidayatullah",
+			"importance": 42,
+			"born": "1905-12-17",
+			"died": "1992-09-18",
+			"office": "Q313383",
+			"from": "1969-07-20",
+			"to": "1969-08-24"
+		},
+		{
+			"wd": "Q312557",
+			"name": "V. V. Giri",
+			"wiki": "V._V._Giri",
+			"importance": 63,
+			"born": "1894-08-10",
+			"died": "1980-06-24",
+			"office": "Q313383",
+			"from": "1969-08-24",
+			"to": "1974-08-24"
+		},
+		{
+			"wd": "Q317778",
+			"name": "Fakhruddin Ali Ahmed",
+			"wiki": "Fakhruddin_Ali_Ahmed",
+			"importance": 61,
+			"born": "1905-05-13",
+			"died": "1977-02-11",
+			"office": "Q313383",
+			"from": "1974-08-24",
+			"to": "1977-02-11"
+		},
+		{
+			"wd": "Q555247",
+			"name": "Basappa Danappa Jatti",
+			"wiki": "B._D._Jatti",
+			"importance": 42,
+			"born": "1912-09-10",
+			"died": "2002-06-07",
+			"office": "Q313383",
+			"from": "1977-02-11",
+			"to": "1977-07-25"
+		},
+		{
+			"wd": "Q336913",
+			"name": "Neelam Sanjiva Reddy",
+			"wiki": "Neelam_Sanjiva_Reddy",
+			"importance": 55,
+			"born": "1913-05-19",
+			"died": "1996-06-01",
+			"office": "Q313383",
+			"from": "1977-07-25",
+			"to": "1982-07-25"
+		},
+		{
+			"wd": "Q334851",
+			"name": "Zail Singh",
+			"wiki": "Zail_Singh",
+			"importance": 57,
+			"born": "1916-05-05",
+			"died": "1994-12-25",
+			"office": "Q313383",
+			"from": "1982-07-25",
+			"to": "1987-07-25"
+		},
+		{
+			"wd": "Q297950",
+			"name": "R. Venkataraman",
+			"wiki": "Ramaswamy_Venkataraman",
+			"importance": 60,
+			"born": "1910-12-04",
+			"died": "2009-01-27",
+			"office": "Q313383",
+			"from": "1987-07-25",
+			"to": "1992-07-25"
+		},
+		{
+			"wd": "Q332157",
+			"name": "Shankar Dayal Sharma",
+			"wiki": "Shankar_Dayal_Sharma",
+			"importance": 57,
+			"born": "1918-08-19",
+			"died": "1999-12-26",
+			"office": "Q313383",
+			"from": "1992-07-25",
+			"to": "1997-07-25"
+		},
+		{
+			"wd": "Q235454",
+			"name": "K. R. Narayanan",
+			"wiki": "K._R._Narayanan",
+			"importance": 62,
+			"born": "1920-10-27",
+			"died": "2005-11-09",
+			"office": "Q313383",
+			"from": "1997-07-25",
+			"to": "2002-07-25"
+		},
+		{
+			"wd": "Q9513",
+			"name": "A. P. J. Abdul Kalam",
+			"wiki": "A._P._J._Abdul_Kalam",
+			"importance": 102,
+			"born": "1931-10-15",
+			"died": "2015-07-27",
+			"office": "Q313383",
+			"from": "2002-07-25",
+			"to": "2007-07-25"
+		},
+		{
+			"wd": "Q47854",
+			"name": "Pratibha Patil",
+			"wiki": "Pratibha_Patil",
+			"importance": 95,
+			"born": "1934-12-19",
+			"office": "Q313383",
+			"from": "2007-07-25",
+			"to": "2012-07-25"
+		},
+		{
+			"wd": "Q57446",
+			"name": "Pranab Mukherjee",
+			"wiki": "Pranab_Mukherjee",
+			"importance": 98,
+			"born": "1935-12-11",
+			"died": "2020-08-31",
+			"office": "Q313383",
+			"from": "2012-07-25",
+			"to": "2017-07-25"
+		},
+		{
+			"wd": "Q16845347",
+			"name": "Ram Nath Kovind",
+			"wiki": "Ram_Nath_Kovind",
+			"importance": 87,
+			"born": "1945-10-01",
+			"office": "Q313383",
+			"from": "2017-07-25",
+			"to": "2022-07-25"
+		},
+		{
+			"wd": "Q19901232",
+			"name": "Droupadi Murmu",
+			"wiki": "Droupadi_Murmu",
+			"importance": 95,
+			"born": "1958-06-20",
+			"office": "Q313383",
+			"from": "2022-07-25"
+		}
+	]
+}

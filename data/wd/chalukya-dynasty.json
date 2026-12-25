@@ -1,0 +1,23 @@
+{
+	"wd": "Q1395011",
+	"name": "Chalukya dynasty",
+	"wiki": "Chalukya_dynasty",
+	"importance": 47,
+	"from": "543",
+	"to": "1200",
+	"point": [
+		77.160833333,
+		17.195
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q856691"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1479952"
+		}
+	]
+}

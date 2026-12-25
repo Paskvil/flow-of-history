@@ -1,0 +1,23 @@
+{
+	"wd": "Q374521",
+	"name": "Bahmani Sultanate",
+	"wiki": "Bahmani_Kingdom",
+	"importance": 43,
+	"from": "1347",
+	"to": "1527",
+	"point": [
+		76.833333333,
+		17.333333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q400998"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2086556"
+		}
+	]
+}

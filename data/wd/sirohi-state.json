@@ -1,0 +1,19 @@
+{
+	"wd": "Q7530545",
+	"name": "Sirohi State",
+	"wiki": "Sirohi_State",
+	"importance": 13,
+	"from": "1405",
+	"to": "1949",
+	"point": [
+		72.86666667,
+		24.88333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

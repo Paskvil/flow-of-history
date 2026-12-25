@@ -1,0 +1,618 @@
+{
+	"wd": "Q918153",
+	"name": "British Ceylon",
+	"wiki": "British_Ceylon",
+	"importance": 31,
+	"from": "1815-03-10",
+	"to": "1948-02-04",
+	"point": [
+		80,
+		7
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.lanka"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2670092"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1530762"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2739017",
+			"name": "Governor of British Ceylon",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q333623",
+			"name": "Frederick North, 5th Earl of Guilford",
+			"wiki": "Frederick_North,_5th_Earl_of_Guilford",
+			"importance": 10,
+			"born": "1766-02-07",
+			"died": "1827-10-14",
+			"office": "Q2739017",
+			"from": "1798-10-12",
+			"to": "1805-07-19"
+		},
+		{
+			"wd": "Q3104280",
+			"name": "Thomas Maitland",
+			"wiki": "Thomas_Maitland_(British_Army_officer)",
+			"importance": 13,
+			"born": "1760-03-10",
+			"died": "1824-01-17",
+			"office": "Q2739017",
+			"from": "1805-07-19",
+			"to": "1811-03-19"
+		},
+		{
+			"wd": "Q16850621",
+			"name": "John Wilson",
+			"wiki": "John_Wilson_(British_Army_officer,_died_1856)",
+			"importance": 2,
+			"born": "1780",
+			"died": "1856",
+			"office": "Q2739017",
+			"from": "1811-03-19",
+			"to": "1812-03-11"
+		},
+		{
+			"wd": "Q7342428",
+			"name": "Sir Robert Brownrigg, 1st Baronet",
+			"wiki": "Robert_Brownrigg",
+			"importance": 3,
+			"born": "1758-02-08",
+			"died": "1833-04-27",
+			"office": "Q2739017",
+			"from": "1812-03-11",
+			"to": "1820-02-01"
+		},
+		{
+			"wd": "Q4078432",
+			"name": "Sir Edward Barnes",
+			"wiki": "Edward_Barnes_(British_Army_officer)",
+			"importance": 7,
+			"born": "1776-10-28",
+			"died": "1838-03-19",
+			"office": "Q2739017",
+			"from": "1820-02-01",
+			"to": "1822-02-02"
+		},
+		{
+			"wd": "Q4385579",
+			"name": "Edward Paget",
+			"wiki": "Edward_Paget",
+			"importance": 8,
+			"born": "1775-11-03",
+			"died": "1849-05-13",
+			"office": "Q2739017",
+			"from": "1822-02-02",
+			"to": "1822-11-06"
+		},
+		{
+			"wd": "Q16849413",
+			"name": "James Campbell",
+			"wiki": "James_Campbell_(British_Army_officer,_died_1835)",
+			"importance": 2,
+			"born": "1778",
+			"died": "1835",
+			"office": "Q2739017",
+			"from": "1822-11-06",
+			"to": "1824-01-18"
+		},
+		{
+			"wd": "Q4078432",
+			"name": "Sir Edward Barnes",
+			"wiki": "Edward_Barnes_(British_Army_officer)",
+			"importance": 7,
+			"born": "1776-10-28",
+			"died": "1838-03-19",
+			"office": "Q2739017",
+			"from": "1824-01-18",
+			"to": "1831-10-13"
+		},
+		{
+			"wd": "Q16850621",
+			"name": "John Wilson",
+			"wiki": "John_Wilson_(British_Army_officer,_died_1856)",
+			"importance": 2,
+			"born": "1780",
+			"died": "1856",
+			"office": "Q2739017",
+			"from": "1831-10-13",
+			"to": "1831-10-23"
+		},
+		{
+			"wd": "Q7528875",
+			"name": "Sir Robert Wilmot-Horton, 3rd Baronet",
+			"wiki": "Robert_Wilmot-Horton",
+			"importance": 3,
+			"born": "1784-12-21",
+			"died": "1841-05-31",
+			"office": "Q2739017",
+			"from": "1831-10-23",
+			"to": "1837-11-07"
+		},
+		{
+			"wd": "Q3160899",
+			"name": "James Alexander Stewart-Mackenzie",
+			"wiki": "James_Alexander_Stewart-Mackenzie",
+			"importance": 3,
+			"born": "1784-09-23",
+			"died": "1843-09-24",
+			"office": "Q2739017",
+			"from": "1837-11-07",
+			"to": "1841-04-15"
+		},
+		{
+			"wd": "Q5144954",
+			"name": "Colin Campbell",
+			"wiki": "Colin_Campbell_(British_Army_officer,_born_1776)",
+			"importance": 2,
+			"born": "1776-04-18",
+			"died": "1847-06-13",
+			"office": "Q2739017",
+			"from": "1841-04-15",
+			"to": "1847-04-19"
+		},
+		{
+			"wd": "Q3161065",
+			"name": "James Emerson Tennent",
+			"wiki": "James_Emerson_Tennent",
+			"importance": 9,
+			"born": "1804-04-07",
+			"died": "1869-03-06",
+			"office": "Q2739017",
+			"from": "1847-04-19",
+			"to": "1847-05-29"
+		},
+		{
+			"wd": "Q5537519",
+			"name": "George Byng, 7th Viscount Torrington",
+			"wiki": "George_Byng,_7th_Viscount_Torrington",
+			"importance": 4,
+			"born": "1812-09-09",
+			"died": "1884-04-27",
+			"office": "Q2739017",
+			"from": "1847-05-29",
+			"to": "1850-10-08"
+		},
+		{
+			"wd": "Q16826323",
+			"name": "Charles Justin MacCarthy",
+			"wiki": "Charles_Justin_MacCarthy",
+			"importance": 2,
+			"born": "1811",
+			"died": "1864-08-15",
+			"office": "Q2739017",
+			"from": "1850-10-18",
+			"to": "1850-11-27"
+		},
+		{
+			"wd": "Q5546296",
+			"name": "George William Anderson",
+			"wiki": "George_William_Anderson",
+			"importance": 4,
+			"born": "1791",
+			"died": "1857-03-12",
+			"office": "Q2739017",
+			"from": "1850-11-27",
+			"to": "1855-01-18"
+		},
+		{
+			"wd": "Q16826323",
+			"name": "Charles Justin MacCarthy",
+			"wiki": "Charles_Justin_MacCarthy",
+			"importance": 2,
+			"born": "1811",
+			"died": "1864-08-15",
+			"office": "Q2739017",
+			"from": "1855-01-18",
+			"to": "1855-05-11"
+		},
+		{
+			"wd": "Q3132799",
+			"name": "Henry George Ward",
+			"wiki": "Henry_George_Ward",
+			"importance": 7,
+			"born": "1797-02-17",
+			"died": "1860-08-02",
+			"office": "Q2739017",
+			"from": "1855-05-11",
+			"to": "1860-06-30"
+		},
+		{
+			"wd": "Q16842457",
+			"name": "Henry Frederick Lockyer",
+			"wiki": "Henry_Frederick_Lockyer",
+			"importance": 2,
+			"born": "1797",
+			"died": "1860-08-30",
+			"office": "Q2739017",
+			"from": "1860-06-30",
+			"to": "1860-07-30"
+		},
+		{
+			"wd": "Q14919646",
+			"name": "Charles Edmund Wilkinson",
+			"wiki": "Charles_Edmund_Wilkinson",
+			"importance": 2,
+			"born": "1807",
+			"died": "1870-06-03",
+			"office": "Q2739017",
+			"from": "1860-07-30",
+			"to": "1860-10-22"
+		},
+		{
+			"wd": "Q16826323",
+			"name": "Charles Justin MacCarthy",
+			"wiki": "Charles_Justin_MacCarthy",
+			"importance": 2,
+			"born": "1811",
+			"died": "1864-08-15",
+			"office": "Q2739017",
+			"from": "1860-10-22",
+			"to": "1863-12-01"
+		},
+		{
+			"wd": "Q7701976",
+			"name": "Terence O'Brien",
+			"wiki": "Terence_O'Brien_(colonial_administrator)",
+			"importance": 3,
+			"born": "1830-04-23",
+			"died": "1903-02-25",
+			"office": "Q2739017",
+			"from": "1863-12-01",
+			"to": "1865-03-21"
+		},
+		{
+			"wd": "Q336750",
+			"name": "Hercules Robinson, 1st Baron Rosmead",
+			"wiki": "Hercules_Robinson,_1st_Baron_Rosmead",
+			"importance": 16,
+			"born": "1824-12-19",
+			"died": "1897-10-28",
+			"office": "Q2739017",
+			"from": "1865-03-21",
+			"to": "1872-01-04"
+		},
+		{
+			"wd": "Q5729371",
+			"name": "Henry Turner Irving",
+			"wiki": "Henry_Turner_Irving",
+			"importance": 3,
+			"born": "1833",
+			"died": "1923",
+			"office": "Q2739017",
+			"from": "1872-01-04",
+			"to": "1872-03-04"
+		},
+		{
+			"wd": "Q20823179",
+			"name": "William Henry Gregory",
+			"wiki": "William_Henry_Gregory",
+			"importance": 5,
+			"born": "1817-06-13",
+			"died": "1892-03-06",
+			"office": "Q2739017",
+			"from": "1872-03-04",
+			"to": "1877-09-04"
+		},
+		{
+			"wd": "Q6142212",
+			"name": "James Robert Longden",
+			"wiki": "James_Robert_Longden",
+			"importance": 3,
+			"born": "1827-07-07",
+			"died": "1891-10-09",
+			"office": "Q2739017",
+			"from": "1877-09-04",
+			"to": "1883-07-10"
+		},
+		{
+			"wd": "Q16198636",
+			"name": "John Douglas",
+			"wiki": "John_Douglas_(colonial_administrator)",
+			"importance": 2,
+			"born": "1836-12-05",
+			"died": "1885-08-22",
+			"office": "Q2739017",
+			"from": "1883-07-10",
+			"to": "1883-12-03"
+		},
+		{
+			"wd": "Q335510",
+			"name": "Arthur Hamilton-Gordon, 1st Baron Stanmore",
+			"wiki": "Arthur_Hamilton-Gordon,_1st_Baron_Stanmore",
+			"importance": 10,
+			"born": "1829-11-26",
+			"died": "1912-01-30",
+			"office": "Q2739017",
+			"from": "1883-12-03",
+			"to": "1890-05-28"
+		},
+		{
+			"wd": "Q709735",
+			"name": "Arthur Havelock",
+			"wiki": "Arthur_Havelock",
+			"importance": 5,
+			"born": "1844-05-07",
+			"died": "1908-06-25",
+			"office": "Q2739017",
+			"from": "1890-05-28",
+			"to": "1895-10-24"
+		},
+		{
+			"wd": "Q16031814",
+			"name": "Edward Noël Walker",
+			"wiki": "Edward_Noël_Walker",
+			"importance": 3,
+			"born": "1842-04-28",
+			"died": "1908-09-20",
+			"office": "Q2739017",
+			"from": "1895-10-24",
+			"to": "1896-02-10"
+		},
+		{
+			"wd": "Q527319",
+			"name": "West Ridgeway",
+			"wiki": "Joseph_West_Ridgeway",
+			"importance": 6,
+			"born": "1844-05-16",
+			"died": "1930-04-16",
+			"office": "Q2739017",
+			"from": "1896-02-10",
+			"to": "1903-11-19"
+		},
+		{
+			"wd": "Q717391",
+			"name": "Everard F. im Thurn",
+			"wiki": "Everard_im_Thurn",
+			"importance": 11,
+			"born": "1852-05-09",
+			"died": "1932-10-09",
+			"office": "Q2739017",
+			"from": "1903-11-19",
+			"to": "1903-12-03"
+		},
+		{
+			"wd": "Q2607896",
+			"name": "Henry Arthur Blake",
+			"wiki": "Henry_Arthur_Blake",
+			"importance": 15,
+			"born": "1840-01-08",
+			"died": "1918-02-23",
+			"office": "Q2739017",
+			"from": "1903-12-03",
+			"to": "1907-07-11"
+		},
+		{
+			"wd": "Q957756",
+			"name": "Hugh Clifford",
+			"wiki": "Hugh_Clifford_(colonial_administrator)",
+			"importance": 12,
+			"born": "1866-03-05",
+			"died": "1941-12-18",
+			"office": "Q2739017",
+			"from": "1907-07-11",
+			"to": "1907-08-24"
+		},
+		{
+			"wd": "Q5720760",
+			"name": "Henry Edward McCallum",
+			"wiki": "Henry_McCallum",
+			"importance": 4,
+			"born": "1852-10-28",
+			"died": "1919-11-24",
+			"office": "Q2739017",
+			"from": "1907-08-24",
+			"to": "1913-01-24"
+		},
+		{
+			"wd": "Q2607987",
+			"name": "Reginald Edward Stubbs",
+			"wiki": "Edward_Stubbs",
+			"importance": 11,
+			"born": "1876-10-13",
+			"died": "1947-12-07",
+			"office": "Q2739017",
+			"from": "1913-01-24",
+			"to": "1913-10-18"
+		},
+		{
+			"wd": "Q3815649",
+			"name": "Robert Chalmers, 1st Baron Chalmers",
+			"wiki": "Robert_Chalmers,_1st_Baron_Chalmers",
+			"importance": 5,
+			"born": "1858-08-18",
+			"died": "1938-11-17",
+			"office": "Q2739017",
+			"from": "1913-10-18",
+			"to": "1915-12-04"
+		},
+		{
+			"wd": "Q2607987",
+			"name": "Reginald Edward Stubbs",
+			"wiki": "Edward_Stubbs",
+			"importance": 11,
+			"born": "1876-10-13",
+			"died": "1947-12-07",
+			"office": "Q2739017",
+			"from": "1915-12-04",
+			"to": "1916-04-15"
+		},
+		{
+			"wd": "Q6218961",
+			"name": "John Anderson",
+			"wiki": "John_Anderson_(colonial_administrator)",
+			"importance": 6,
+			"born": "1858-06-23",
+			"died": "1918-03-24",
+			"office": "Q2739017",
+			"from": "1916-04-15",
+			"to": "1918-03-24"
+		},
+		{
+			"wd": "Q2607987",
+			"name": "Reginald Edward Stubbs",
+			"wiki": "Edward_Stubbs",
+			"importance": 11,
+			"born": "1876-10-13",
+			"died": "1947-12-07",
+			"office": "Q2739017",
+			"from": "1918-03-24",
+			"to": "1918-09-10"
+		},
+		{
+			"wd": "Q15072961",
+			"name": "William Manning",
+			"wiki": "William_Manning_(colonial_administrator)",
+			"importance": 3,
+			"born": "1863-07-19",
+			"died": "1932-01-01",
+			"office": "Q2739017",
+			"from": "1918-09-10",
+			"to": "1925-04-01"
+		},
+		{
+			"wd": "Q839225",
+			"name": "Cecil Clementi",
+			"wiki": "Cecil_Clementi",
+			"importance": 12,
+			"born": "1875-09-01",
+			"died": "1947-04-05",
+			"office": "Q2739017",
+			"from": "1925-04-01",
+			"to": "1925-10-18"
+		},
+		{
+			"wd": "Q16834687",
+			"name": "Edward Bruce Alexander",
+			"wiki": "Edward_Bruce_Alexander",
+			"importance": 2,
+			"born": "1872-03-03",
+			"died": "1955-03-21",
+			"office": "Q2739017",
+			"from": "1925-10-18",
+			"to": "1925-11-30"
+		},
+		{
+			"wd": "Q957756",
+			"name": "Hugh Clifford",
+			"wiki": "Hugh_Clifford_(colonial_administrator)",
+			"importance": 12,
+			"born": "1866-03-05",
+			"died": "1941-12-18",
+			"office": "Q2739017",
+			"from": "1925-11-30",
+			"to": "1927-06"
+		},
+		{
+			"wd": "Q709480",
+			"name": "Arthur George Murchison Fletcher",
+			"wiki": "Murchison_Fletcher",
+			"importance": 4,
+			"born": "1878-09-27",
+			"died": "1954-04-09",
+			"office": "Q2739017",
+			"from": "1927-06",
+			"to": "1928-08-20"
+		},
+		{
+			"wd": "Q14945531",
+			"name": "Herbert Stanley",
+			"wiki": "Herbert_Stanley",
+			"importance": 4,
+			"born": "1872-07-25",
+			"died": "1955-06-05",
+			"office": "Q2739017",
+			"from": "1928-08-20",
+			"to": "1931-02-11"
+		},
+		{
+			"wd": "Q822463",
+			"name": "Bernard Henry Bourdillon",
+			"wiki": "Bernard_Henry_Bourdillon",
+			"importance": 4,
+			"born": "1883-12-03",
+			"died": "1948-02-16",
+			"office": "Q2739017",
+			"from": "1931-02-11",
+			"to": "1931-04-11"
+		},
+		{
+			"wd": "Q1541336",
+			"name": "Graeme Thomson",
+			"wiki": "Graeme_Thomson",
+			"importance": 5,
+			"born": "1875-08-09",
+			"died": "1933-09-28",
+			"office": "Q2739017",
+			"from": "1931-04-11",
+			"to": "1933-09-20"
+		},
+		{
+			"wd": "Q16003769",
+			"name": "Francis Graeme Tyrrell",
+			"wiki": "Francis_Graeme_Tyrrell",
+			"importance": 2,
+			"born": "1876",
+			"died": "1964",
+			"office": "Q2739017",
+			"from": "1933-09-20",
+			"to": "1933-12-23"
+		},
+		{
+			"wd": "Q2607987",
+			"name": "Reginald Edward Stubbs",
+			"wiki": "Edward_Stubbs",
+			"importance": 11,
+			"born": "1876-10-13",
+			"died": "1947-12-07",
+			"office": "Q2739017",
+			"from": "1933-12-23",
+			"to": "1937-06-30"
+		},
+		{
+			"wd": "Q16932828",
+			"name": "Maxwell MacLagan Wedderburn",
+			"wiki": "Maxwell_MacLagan_Wedderburn",
+			"importance": 2,
+			"born": "1883-03-25",
+			"died": "1953-06-30",
+			"office": "Q2739017",
+			"from": "1937-06-30",
+			"to": "1937-10-16"
+		},
+		{
+			"wd": "Q839237",
+			"name": "Andrew Caldecott",
+			"wiki": "Andrew_Caldecott",
+			"importance": 11,
+			"born": "1884-10-26",
+			"died": "1951-07-14",
+			"office": "Q2739017",
+			"from": "1937-10-16",
+			"to": "1944-09-19"
+		},
+		{
+			"wd": "Q3522563",
+			"name": "Henry Monck-Mason Moore",
+			"wiki": "Henry_Monck-Mason_Moore",
+			"importance": 7,
+			"born": "1887-03-18",
+			"died": "1964-03-26",
+			"office": "Q2739017",
+			"from": "1944-09-19",
+			"to": "1948-02-04"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q11709",
+	"name": "Lodi dynasty",
+	"wiki": "Lodi_dynasty",
+	"importance": 43,
+	"from": "1451",
+	"to": "1526",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus"
+	]
+}

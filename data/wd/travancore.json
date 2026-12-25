@@ -1,0 +1,27 @@
+{
+	"wd": "Q150058",
+	"name": "Kingdom of Thiruvithamkoor",
+	"wiki": "Travancore",
+	"importance": 39,
+	"from": "1729",
+	"to": "1949",
+	"point": [
+		76.916666666,
+		8.433333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1538311"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3532158"
+		}
+	]
+}

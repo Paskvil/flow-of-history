@@ -1,0 +1,333 @@
+{
+	"wd": "Q1078602",
+	"name": "Kingdom of Nepal",
+	"wiki": "Kingdom_of_Nepal",
+	"importance": 39,
+	"from": "1768-09-25",
+	"to": "2008-05-28",
+	"point": [
+		85.316666666,
+		27.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q837"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2366229"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q19700527",
+			"name": "King of Nepal",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q4667341",
+			"name": "Abhaya Malla",
+			"wiki": "Abhaya_Malla",
+			"importance": 5,
+			"died": "1255-06-14",
+			"office": "Q19700527",
+			"from": "1216",
+			"to": "1255"
+		},
+		{
+			"wd": "Q574450",
+			"name": "Prithvi Narayan Shah",
+			"wiki": "Prithvi_Narayan_Shah",
+			"importance": 39,
+			"born": "1723-01-07",
+			"died": "1775-01-11",
+			"office": "Q19700527",
+			"from": "1768-09-25",
+			"to": "1775-01-11"
+		},
+		{
+			"wd": "Q2482931",
+			"name": "Pratap Singh Shah",
+			"wiki": "Pratap_Singh_Shah",
+			"importance": 19,
+			"born": "1751-04-16",
+			"died": "1777-11-17",
+			"office": "Q19700527",
+			"from": "1775-01-11",
+			"to": "1777-11-17"
+		},
+		{
+			"wd": "Q2714575",
+			"name": "Rana Bahadur Shah",
+			"wiki": "Rana_Bahadur_Shah",
+			"importance": 21,
+			"born": "1775-05-25",
+			"died": "1806-04-25",
+			"office": "Q19700527",
+			"from": "1777-11-17",
+			"to": "1806-03-08"
+		},
+		{
+			"wd": "Q2714587",
+			"name": "Girvan Yuddha Bikram Shah Deva",
+			"wiki": "Girvan_Yuddha_Bikram_Shah",
+			"importance": 17,
+			"born": "1797-10-19",
+			"died": "1816-11-20",
+			"office": "Q19700527",
+			"from": "1799-03-08",
+			"to": "1816-11-20"
+		},
+		{
+			"wd": "Q788541",
+			"name": "Rajendra of Nepal",
+			"wiki": "Rajendra_Bikram_Shah",
+			"importance": 17,
+			"born": "1813-12-03",
+			"died": "1881-07-10",
+			"office": "Q19700527",
+			"from": "1816-11-20",
+			"to": "1847-05-12"
+		},
+		{
+			"wd": "Q2523476",
+			"name": "Surendra of Nepal",
+			"wiki": "Surendra_Bikram_Shah",
+			"importance": 17,
+			"born": "1829-10-20",
+			"died": "1881-05-17",
+			"office": "Q19700527",
+			"from": "1847-05-12",
+			"to": "1881-05-17"
+		},
+		{
+			"wd": "Q886987",
+			"name": "Prithvi of Nepal",
+			"wiki": "Prithvi_Bir_Bikram_Shah",
+			"importance": 20,
+			"born": "1875-08-18",
+			"died": "1911-12-11",
+			"office": "Q19700527",
+			"from": "1881-05-17",
+			"to": "1911-12-01"
+		},
+		{
+			"wd": "Q381928",
+			"name": "Tribhuvan I of Nepal",
+			"wiki": "Tribhuvan_of_Nepal",
+			"importance": 34,
+			"born": "1906-06-30",
+			"died": "1955-03-13",
+			"office": "Q19700527",
+			"from": "1911-12-11",
+			"to": "1950-11-07"
+		},
+		{
+			"wd": "Q201327",
+			"name": "Gyanendra of Nepal",
+			"wiki": "Gyanendra_of_Nepal",
+			"importance": 54,
+			"born": "1947-07-07",
+			"office": "Q19700527",
+			"from": "1950-11-07",
+			"to": "1951-02-18"
+		},
+		{
+			"wd": "Q381928",
+			"name": "Tribhuvan I of Nepal",
+			"wiki": "Tribhuvan_of_Nepal",
+			"importance": 34,
+			"born": "1906-06-30",
+			"died": "1955-03-13",
+			"office": "Q19700527",
+			"from": "1951-02-18",
+			"to": "1955-03-13"
+		},
+		{
+			"wd": "Q313110",
+			"name": "Mahendra I of Nepal",
+			"wiki": "Mahendra_of_Nepal",
+			"importance": 37,
+			"born": "1920-06-11",
+			"died": "1972-01-31",
+			"office": "Q19700527",
+			"from": "1955-03-13",
+			"to": "1972-01-31"
+		},
+		{
+			"wd": "Q162306",
+			"name": "Birendra of Nepal",
+			"wiki": "Birendra_of_Nepal",
+			"importance": 53,
+			"born": "1945-12-28",
+			"died": "2001-06-01",
+			"office": "Q19700527",
+			"from": "1972-01-31",
+			"to": "2001-06-01"
+		},
+		{
+			"wd": "Q311235",
+			"name": "Dipendra of Nepal",
+			"wiki": "Dipendra_of_Nepal",
+			"importance": 43,
+			"born": "1971-06-27",
+			"died": "2001-06-04",
+			"office": "Q19700527",
+			"from": "2001-06-01",
+			"to": "2001-06-03"
+		},
+		{
+			"wd": "Q201327",
+			"name": "Gyanendra of Nepal",
+			"wiki": "Gyanendra_of_Nepal",
+			"importance": 54,
+			"born": "1947-07-07",
+			"office": "Q19700527",
+			"from": "2001-06-04",
+			"to": "2008-05-28"
+		},
+		{
+			"wd": "Q2844526",
+			"name": "Amshuverma",
+			"wiki": "Amshuverma",
+			"importance": 14,
+			"born": "600~c",
+			"died": "621",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q4790682",
+			"name": "Arimalla",
+			"wiki": "Arimalla",
+			"importance": 5,
+			"died": "1216",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q13184445",
+			"name": "Bhupatindra Malla",
+			"wiki": "Bhupatindra_Malla",
+			"importance": 9,
+			"born": "1695",
+			"died": "1722-04-15",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q27536479",
+			"name": "Budhhi Karna Raya Khewang",
+			"wiki": "Buddhi_Karna_Raya_Khebang_Limbu",
+			"importance": 2,
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q1061786",
+			"name": "Chandra Shumsher Jung Bahadur Rana",
+			"wiki": "Chandra_Shumsher_Jung_Bahadur_Rana",
+			"importance": 16,
+			"born": "1863-07-08",
+			"died": "1929-11-26",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q5618487",
+			"name": "Gunakamadeva",
+			"wiki": "Gunakamadeva",
+			"importance": 4,
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q6203234",
+			"name": "Jitamitra Malla",
+			"wiki": "Jitamitra_Malla",
+			"importance": 3,
+			"born": "1663",
+			"died": "1696",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q6378942",
+			"name": "Kaushalyawati Shah",
+			"wiki": "Kaushalyavati_Devi",
+			"importance": 1,
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q6411902",
+			"name": "King Mānadeva",
+			"wiki": "Manadeva",
+			"importance": 4,
+			"born": "464",
+			"died": "505",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q4965003",
+			"name": "Maharani Raj Rajeshwari Devi",
+			"wiki": "Raj_Rajeshwari_Devi",
+			"importance": 8,
+			"born": "1750~c",
+			"died": "1806-05-05",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q19561360",
+			"name": "Mansingh Khadka Magar",
+			"wiki": "Mansingh_Khadka_Magar",
+			"importance": 1,
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q135260886",
+			"name": "Narahari Shah",
+			"importance": 1,
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q21069461",
+			"name": "Rajendra Rajya Lakshmi Devi",
+			"wiki": "Rajendra_Rajya_Laxmi_Devi",
+			"importance": 7,
+			"born": "1750~c",
+			"died": "1785-07-13",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q21182517",
+			"name": "Rajya Lakshmi Devi",
+			"wiki": "Rajya_Lakshmi_Devi",
+			"importance": 4,
+			"born": "1814",
+			"died": "1900",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q7290704",
+			"name": "Ranajit Malla",
+			"wiki": "Ranajit_Malla",
+			"importance": 6,
+			"died": "1770",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q24952300",
+			"name": "Subarna Prabha Devi",
+			"wiki": "Subarna_Prabha_Devi",
+			"importance": 7,
+			"born": "1779",
+			"died": "1806",
+			"office": "Q19700527"
+		},
+		{
+			"wd": "Q226488",
+			"name": "Śuddhodana",
+			"wiki": "Śuddhodana",
+			"importance": 38,
+			"born": "-600~c",
+			"office": "Q19700527"
+		}
+	]
+}

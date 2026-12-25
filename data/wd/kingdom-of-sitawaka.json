@@ -1,0 +1,22 @@
+{
+	"wd": "Q3136850",
+	"name": "Kingdom of Sitawaka",
+	"wiki": "Kingdom_of_Sitawaka",
+	"importance": 15,
+	"from": "1521",
+	"to": "1594",
+	"pointFrom": "curated",
+	"regions": [
+		"south.lanka"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1530762"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1589163"
+		}
+	]
+}

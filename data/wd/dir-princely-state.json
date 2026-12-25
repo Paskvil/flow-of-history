@@ -1,0 +1,19 @@
+{
+	"wd": "Q3243592",
+	"name": "Dir State",
+	"wiki": "Dir_(princely_state)",
+	"importance": 12,
+	"from": "1900~c",
+	"to": "1969-07-28",
+	"point": [
+		71.875555555,
+		35.205833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

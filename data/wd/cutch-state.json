@@ -1,0 +1,27 @@
+{
+	"wd": "Q1720882",
+	"name": "Cutch State",
+	"wiki": "Cutch_State",
+	"importance": 20,
+	"from": "1147",
+	"to": "1948",
+	"point": [
+		70.367,
+		23.915
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q18211496"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5088561"
+		}
+	]
+}

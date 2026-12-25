@@ -1,0 +1,19 @@
+{
+	"wd": "Q240123",
+	"name": "Indo-Scythians",
+	"wiki": "Indo-Scythian_Kingdom",
+	"importance": 49,
+	"from": "-199",
+	"to": "400",
+	"point": [
+		74.48,
+		28.49
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q62943"
+		}
+	]
+}

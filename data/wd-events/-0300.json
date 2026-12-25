@@ -354,6 +354,19 @@
 		]
 	},
 	{
+		"wd": "Q714557",
+		"name": "Kalinga War",
+		"wiki": "Kalinga_War",
+		"importance": 29,
+		"kind": "war",
+		"from": "-261",
+		"to": "-260",
+		"parts": [
+			"kalinga-region",
+			"maurya-empire"
+		]
+	},
+	{
 		"wd": "Q917376",
 		"name": "Battle of Agrigentum",
 		"wiki": "Battle_of_Agrigentum",

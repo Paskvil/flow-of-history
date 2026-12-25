@@ -1,0 +1,23 @@
+{
+	"wd": "Q1588434",
+	"name": "Thanjavur Nayak kingdom",
+	"wiki": "Thanjavur_Nayak_kingdom",
+	"importance": 11,
+	"from": "1532",
+	"to": "1673",
+	"point": [
+		79.137806,
+		10.787
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3530610"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q167639"
+		}
+	]
+}

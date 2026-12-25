@@ -1,0 +1,12 @@
+{
+	"wd": "Q1329944",
+	"name": "Chedi Kingdom",
+	"wiki": "Chedi_kingdom",
+	"importance": 27,
+	"from": "-600~c",
+	"to": "-300~c",
+	"pointFrom": "curated",
+	"regions": [
+		"south.north"
+	]
+}

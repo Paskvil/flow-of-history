@@ -1,0 +1,19 @@
+{
+	"wd": "Q199443",
+	"name": "Ghurid dynasty",
+	"wiki": "Ghurid_dynasty",
+	"importance": 53,
+	"from": "1011",
+	"to": "1215",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.central",
+		"south.north"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		}
+	]
+}

@@ -1,0 +1,17 @@
+{
+	"wd": "Q11980573",
+	"name": "Khasa Kingdom",
+	"wiki": "Khasa_Kingdom",
+	"importance": 10,
+	"point": [
+		81.62,
+		28.86
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q4848669"
+		}
+	]
+}

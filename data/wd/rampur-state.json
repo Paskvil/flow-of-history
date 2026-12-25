@@ -1,0 +1,19 @@
+{
+	"wd": "Q3454186",
+	"name": "Rampur State",
+	"wiki": "Rampur_State",
+	"importance": 14,
+	"from": "1719",
+	"to": "1949",
+	"point": [
+		79,
+		28.8
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

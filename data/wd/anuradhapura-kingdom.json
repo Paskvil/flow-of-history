@@ -1,0 +1,1168 @@
+{
+	"wd": "Q1965597",
+	"name": "Anuradhapura Kingdom",
+	"wiki": "Anuradhapura_kingdom",
+	"importance": 21,
+	"from": "-376",
+	"to": "1017",
+	"point": [
+		80.383611,
+		8.35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3167772"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3932084"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q48605742",
+			"name": "King of Anuradhapura",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q7130763",
+			"name": "Pandukabhaya of Anuradhapura",
+			"wiki": "Pandukabhaya",
+			"importance": 11,
+			"born": "-473",
+			"died": "-375",
+			"office": "Q48605742",
+			"from": "-436",
+			"to": "-366"
+		},
+		{
+			"wd": "Q12033704",
+			"name": "Mutasiva",
+			"wiki": "Mutasiva",
+			"importance": 8,
+			"born": "-350~c",
+			"died": "-307~m",
+			"office": "Q48605742",
+			"from": "-366",
+			"to": "-306"
+		},
+		{
+			"wd": "Q3025383",
+			"name": "Devanampiya Tissa of Anuradhapura",
+			"wiki": "Devanampiya_Tissa",
+			"importance": 16,
+			"born": "-301~c",
+			"died": "-266",
+			"office": "Q48605742",
+			"from": "-306",
+			"to": "-266"
+		},
+		{
+			"wd": "Q4006868",
+			"name": "Uttiya of Anuradhapura",
+			"wiki": "Uttiya",
+			"importance": 7,
+			"office": "Q48605742",
+			"from": "-266",
+			"to": "-256"
+		},
+		{
+			"wd": "Q16931951",
+			"name": "Mahasiva of Anuradhapura",
+			"wiki": "Mahasiva",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "-256",
+			"to": "-246"
+		},
+		{
+			"wd": "Q7645465",
+			"name": "Suratissa of Anuradhapura",
+			"wiki": "Suratissa",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "-246",
+			"to": "-236"
+		},
+		{
+			"wd": "Q7449928",
+			"name": "Sena and Guttika",
+			"wiki": "Sena_and_Guttika",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "-236",
+			"to": "-214"
+		},
+		{
+			"wd": "Q4804127",
+			"name": "Asela of Anuradhapura",
+			"wiki": "Asela_of_Anuradhapura",
+			"importance": 6,
+			"born": "-250~c",
+			"died": "-204",
+			"office": "Q48605742",
+			"from": "-214",
+			"to": "-204"
+		},
+		{
+			"wd": "Q540008",
+			"name": "Elara",
+			"wiki": "Ellalan",
+			"importance": 13,
+			"born": "-234",
+			"died": "-160",
+			"office": "Q48605742",
+			"from": "-204",
+			"to": "-160"
+		},
+		{
+			"wd": "Q1284871",
+			"name": "Dutugamunu",
+			"wiki": "Dutugamunu_the_Great",
+			"importance": 10,
+			"born": "-164",
+			"died": "-136",
+			"office": "Q48605742",
+			"from": "-160",
+			"to": "-136"
+		},
+		{
+			"wd": "Q7397678",
+			"name": "Saddha Tissa of Anuradhapura",
+			"wiki": "Saddha_Tissa_of_Anuradhapura",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "-136",
+			"to": "-118"
+		},
+		{
+			"wd": "Q6487129",
+			"name": "Lanja Tissa of Anuradhapura",
+			"wiki": "Lanja_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "-118",
+			"to": "-108"
+		},
+		{
+			"wd": "Q7798752",
+			"name": "Thulatthana of Anuradhapura",
+			"wiki": "Thulatthana",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "-118",
+			"to": "-118"
+		},
+		{
+			"wd": "Q6399816",
+			"name": "Khallata Naga of Anuradhapura",
+			"wiki": "Khallata_Naga",
+			"importance": 4,
+			"born": "-101~c",
+			"died": "-102",
+			"office": "Q48605742",
+			"from": "-108",
+			"to": "-103"
+		},
+		{
+			"wd": "Q7909202",
+			"name": "Valagamba",
+			"wiki": "Valagamba",
+			"importance": 5,
+			"died": "-76",
+			"office": "Q48605742",
+			"from": "-103",
+			"to": "-102"
+		},
+		{
+			"wd": "Q48610503",
+			"name": "Pulahatta",
+			"office": "Q48605742",
+			"from": "-102",
+			"to": "-99"
+		},
+		{
+			"wd": "Q48610699",
+			"name": "Bahiya",
+			"office": "Q48605742",
+			"from": "-99",
+			"to": "-97"
+		},
+		{
+			"wd": "Q48610801",
+			"name": "Panya Mara",
+			"office": "Q48605742",
+			"from": "-97",
+			"to": "-90"
+		},
+		{
+			"wd": "Q48610811",
+			"name": "Pilaya Mara",
+			"office": "Q48605742",
+			"from": "-90",
+			"to": "-89"
+		},
+		{
+			"wd": "Q48610820",
+			"name": "Dathika",
+			"office": "Q48605742",
+			"from": "-89",
+			"to": "-87"
+		},
+		{
+			"wd": "Q7909202",
+			"name": "Valagamba",
+			"wiki": "Valagamba",
+			"importance": 5,
+			"died": "-76",
+			"office": "Q48605742",
+			"from": "-87",
+			"to": "-76"
+		},
+		{
+			"wd": "Q16931923",
+			"name": "Mahakuli Mahatissa of Anuradhapura",
+			"wiki": "Mahakuli_Mahatissa",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "-75",
+			"to": "-61"
+		},
+		{
+			"wd": "Q16826665",
+			"name": "Chora Naga of Anuradhapura",
+			"wiki": "Chora_Naga",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "-61",
+			"to": "-49"
+		},
+		{
+			"wd": "Q15116394",
+			"name": "Kuda Tissa of Anuradhapura",
+			"wiki": "Kuda_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "-49",
+			"to": "-46"
+		},
+		{
+			"wd": "Q3610668",
+			"name": "Anula of Anuradhapura",
+			"wiki": "Anula_of_Anuradhapura",
+			"importance": 11,
+			"born": "-99~c",
+			"died": "-41",
+			"office": "Q48605742",
+			"from": "-46",
+			"to": "-41"
+		},
+		{
+			"wd": "Q15125244",
+			"name": "Darubhatika Tissa of Anuradhapura",
+			"wiki": "Darubhatika_Tissa",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "-46",
+			"to": "-46"
+		},
+		{
+			"wd": "Q15125257",
+			"name": "Niliya of Anuradhapura",
+			"wiki": "Niliya_of_Anuradhapura",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "-46",
+			"to": "-46"
+		},
+		{
+			"wd": "Q16931690",
+			"name": "Siva I of Anuradhapura",
+			"wiki": "Siva_I",
+			"importance": 2,
+			"office": "Q48605742",
+			"from": "-46",
+			"to": "-46"
+		},
+		{
+			"wd": "Q15152727",
+			"name": "Vatuka of Anuradhapura",
+			"wiki": "Vatuka_of_Anuradhapura",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "-46",
+			"to": "-46"
+		},
+		{
+			"wd": "Q15125238",
+			"name": "Kutakanna Tissa of Anuradhapura",
+			"wiki": "Kutakanna_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "-41",
+			"to": "-19"
+		},
+		{
+			"wd": "Q15125167",
+			"name": "Bhatikabhaya Abhaya",
+			"wiki": "Bhatika_Abhaya",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "-19",
+			"to": "9"
+		},
+		{
+			"wd": "Q16931918",
+			"name": "Mahadathika Mahanaga of Anuradhapura",
+			"wiki": "Mahadathika_Mahanaga",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "9",
+			"to": "21"
+		},
+		{
+			"wd": "Q16821363",
+			"name": "Amandagamani Abhaya of Anuradhapura",
+			"wiki": "Amandagamani_Abhaya",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "21",
+			"to": "30"
+		},
+		{
+			"wd": "Q15125249",
+			"name": "Kanirajanu Tissa of Anuradhapura",
+			"wiki": "Kanirajanu_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "30",
+			"to": "33"
+		},
+		{
+			"wd": "Q16309576",
+			"name": "Chulabhaya of Anuradhapura",
+			"wiki": "Chulabhaya",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "33",
+			"to": "35"
+		},
+		{
+			"wd": "Q16931701",
+			"name": "Sivali of Anuradhapura",
+			"wiki": "Sivali_of_Anuradhapura",
+			"importance": 6,
+			"died": "93",
+			"office": "Q48605742",
+			"from": "35",
+			"to": "35"
+		},
+		{
+			"wd": "Q15707067",
+			"name": "Ilanaga of Anuradhapura",
+			"wiki": "Ilanaga",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "38",
+			"to": "44"
+		},
+		{
+			"wd": "Q15410852",
+			"name": "Chandamukha of Anuradhapura",
+			"wiki": "Chandamukha",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "44",
+			"to": "52"
+		},
+		{
+			"wd": "Q15410836",
+			"name": "Yassalalaka Tissa of Anuradhapura",
+			"wiki": "Yassalalaka_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "52",
+			"to": "60"
+		},
+		{
+			"wd": "Q16933362",
+			"name": "Subharaja of Anuradhapura",
+			"wiki": "Subharaja",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "60",
+			"to": "66"
+		},
+		{
+			"wd": "Q7916299",
+			"name": "Vasabha of Anuradhapura",
+			"wiki": "Vasabha",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "66",
+			"to": "110"
+		},
+		{
+			"wd": "Q16228746",
+			"name": "Vankanasika Tissa of Anuradhapura",
+			"wiki": "Vankanasika_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "110",
+			"to": "113"
+		},
+		{
+			"wd": "Q5517531",
+			"name": "Gajabahu I of Anuradhapura",
+			"wiki": "Gajabahu_I",
+			"importance": 6,
+			"died": "136",
+			"office": "Q48605742",
+			"from": "113",
+			"to": "136"
+		},
+		{
+			"wd": "Q16314444",
+			"name": "Mahallaka Naga of Anuradhapura",
+			"wiki": "Mahallaka_Naga",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "136",
+			"to": "141"
+		},
+		{
+			"wd": "Q16312096",
+			"name": "Bhatika Tissa of Anuradhapura",
+			"wiki": "Bhatika_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "141",
+			"to": "165"
+		},
+		{
+			"wd": "Q16851553",
+			"name": "Kanittha Tissa of Anuradhapura",
+			"wiki": "Kanittha_Tissa",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "165",
+			"to": "193"
+		},
+		{
+			"wd": "Q16931088",
+			"name": "Cula Naga of Anuradhapura",
+			"wiki": "Cula_Naga",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "193",
+			"to": "195"
+		},
+		{
+			"wd": "Q15708287",
+			"name": "Kuda Naga of Anuradhapura",
+			"wiki": "Kuda_Naga",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "195",
+			"to": "196"
+		},
+		{
+			"wd": "Q16309563",
+			"name": "Siri Naga I of Anuradhapura",
+			"wiki": "Siri_Naga_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "196",
+			"to": "215"
+		},
+		{
+			"wd": "Q12975863",
+			"name": "Voharika Tissa of Anuradhapura",
+			"wiki": "Voharika_Tissa",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "215",
+			"to": "237"
+		},
+		{
+			"wd": "Q12982051",
+			"name": "Abhaya Naga of Anuradhapura",
+			"wiki": "Abhaya_Naga",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "237",
+			"to": "245"
+		},
+		{
+			"wd": "Q12974592",
+			"name": "Siri Naga II of Anuradhapura",
+			"wiki": "Siri_Naga_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "245",
+			"to": "247"
+		},
+		{
+			"wd": "Q15059008",
+			"name": "Vijaya Kumara of Anuradhapura",
+			"wiki": "Vijaya_Kumara",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "247",
+			"to": "248"
+		},
+		{
+			"wd": "Q12987873",
+			"name": "Sangha Tissa I of Anuradhapura",
+			"wiki": "Sangha_Tissa_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "248",
+			"to": "252"
+		},
+		{
+			"wd": "Q12978358",
+			"name": "Siri Sangha Bodhi I of Anuradhapura",
+			"wiki": "Siri_Sangha_Bodhi_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "252",
+			"to": "254"
+		},
+		{
+			"wd": "Q5587781",
+			"name": "Gothabhaya of Anuradhapura",
+			"wiki": "Gothabhaya_of_Anuradhapura",
+			"importance": 4,
+			"died": "262",
+			"office": "Q48605742",
+			"from": "254",
+			"to": "267"
+		},
+		{
+			"wd": "Q6189240",
+			"name": "Jettha Tissa I of Anuradhapura",
+			"wiki": "Jettha_Tissa_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "267",
+			"to": "277"
+		},
+		{
+			"wd": "Q5967591",
+			"name": "Mahasena of Anuradhapura",
+			"wiki": "Mahasena_of_Anuradhapura",
+			"importance": 9,
+			"born": "250~c",
+			"died": "301",
+			"office": "Q48605742",
+			"from": "277",
+			"to": "304"
+		},
+		{
+			"wd": "Q12978364",
+			"name": "Sirimeghavanna of Anuradhapura",
+			"wiki": "Sirimeghavanna",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "304",
+			"to": "322"
+		},
+		{
+			"wd": "Q12974584",
+			"name": "Jettha Tissa II of Anuradhapura",
+			"wiki": "Jettha_Tissa_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "332",
+			"to": "341"
+		},
+		{
+			"wd": "Q16824883",
+			"name": "Buddhadasa of Anuradhapura",
+			"wiki": "Buddhadasa_of_Anuradhapura",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "341",
+			"to": "370"
+		},
+		{
+			"wd": "Q12979514",
+			"name": "Upatissa I of Anuradhapura",
+			"wiki": "Upatissa_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "370",
+			"to": "412"
+		},
+		{
+			"wd": "Q15059050",
+			"name": "Mahanama of Anuradhapura",
+			"wiki": "King_Mahanama",
+			"importance": 7,
+			"office": "Q48605742",
+			"from": "412",
+			"to": "434"
+		},
+		{
+			"wd": "Q16826377",
+			"name": "Chattagahaka Jantu of Anuradhapura",
+			"wiki": "Chattagahaka_Jantu",
+			"importance": 3,
+			"office": "Q48605742",
+			"from": "434",
+			"to": "435"
+		},
+		{
+			"wd": "Q16932155",
+			"name": "Soththisena of Anuradhapura",
+			"wiki": "Soththisena",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "434",
+			"to": "434"
+		},
+		{
+			"wd": "Q12987719",
+			"name": "Mittasena of Anuradhapura",
+			"wiki": "Mittasena",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "435",
+			"to": "436"
+		},
+		{
+			"wd": "Q49274658",
+			"name": "Pandu of Anuradhapura",
+			"office": "Q48605742",
+			"from": "436",
+			"to": "441"
+		},
+		{
+			"wd": "Q49275230",
+			"name": "Khudda Parinda of Anuradhapura",
+			"office": "Q48605742",
+			"from": "441",
+			"to": "447"
+		},
+		{
+			"wd": "Q49275156",
+			"name": "Parindu of Anuradhapura",
+			"office": "Q48605742",
+			"from": "441",
+			"to": "441"
+		},
+		{
+			"wd": "Q49275302",
+			"name": "Dathiya of Anuradhapura",
+			"office": "Q48605742",
+			"from": "447",
+			"to": "450"
+		},
+		{
+			"wd": "Q49275261",
+			"name": "Tiritara of Anuradhapura",
+			"office": "Q48605742",
+			"from": "447",
+			"to": "447"
+		},
+		{
+			"wd": "Q49275326",
+			"name": "Pithiya of Anuradhapura",
+			"office": "Q48605742",
+			"from": "450",
+			"to": "452"
+		},
+		{
+			"wd": "Q3522815",
+			"name": "Dhatusena",
+			"wiki": "Dhatusena",
+			"importance": 6,
+			"born": "429",
+			"died": "473",
+			"office": "Q48605742",
+			"from": "455",
+			"to": "473"
+		},
+		{
+			"wd": "Q6374490",
+			"name": "Kashyapa I of Anuradhapura",
+			"wiki": "Kashyapa_I",
+			"importance": 7,
+			"born": "448",
+			"died": "495",
+			"office": "Q48605742",
+			"from": "473",
+			"to": "495"
+		},
+		{
+			"wd": "Q16934186",
+			"name": "Moggallana I of Anuradhapura",
+			"wiki": "Moggallana_I",
+			"importance": 4,
+			"born": "450",
+			"office": "Q48605742",
+			"from": "497",
+			"to": "515"
+		},
+		{
+			"wd": "Q16931661",
+			"name": "Kumara Dhatusena of Anuradhapura",
+			"wiki": "Kumara_Dhatusena",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "515",
+			"to": "524"
+		},
+		{
+			"wd": "Q16852632",
+			"name": "Kittisena of Anuradhapura",
+			"wiki": "Kittisena",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "524",
+			"to": "524"
+		},
+		{
+			"wd": "Q16931696",
+			"name": "Siva II of Anuradhapura",
+			"wiki": "Siva_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "524",
+			"to": "525"
+		},
+		{
+			"wd": "Q17028464",
+			"name": "Upatissa II of Anuradhapura",
+			"wiki": "Upatissa_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "525",
+			"to": "526"
+		},
+		{
+			"wd": "Q16931534",
+			"name": "Silakala Ambosamanera of Anuradhapura",
+			"wiki": "Silakala_Ambasamanera",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "526",
+			"to": "539"
+		},
+		{
+			"wd": "Q16828959",
+			"name": "Dathappabhuti of Anuradhapura",
+			"wiki": "Dathappabhuti",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "539",
+			"to": "540"
+		},
+		{
+			"wd": "Q6890517",
+			"name": "Moggallana II",
+			"wiki": "Moggallana_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "540",
+			"to": "560"
+		},
+		{
+			"wd": "Q16852638",
+			"name": "Kittisiri Meghavanna of Anuradhapura",
+			"wiki": "Kittisiri_Meghavanna",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "560",
+			"to": "561"
+		},
+		{
+			"wd": "Q16931913",
+			"name": "Maha Naga of Anuradhapura",
+			"wiki": "Maha_Naga_of_Anuradhapura",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "561",
+			"to": "564"
+		},
+		{
+			"wd": "Q16058203",
+			"name": "Aggabodhi I of Anuradhapura",
+			"wiki": "Aggabodhi_I",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "564",
+			"to": "598"
+		},
+		{
+			"wd": "Q16058205",
+			"name": "Aggabodhi II of Anuradhapura",
+			"wiki": "Aggabodhi_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "598",
+			"to": "608"
+		},
+		{
+			"wd": "Q16934190",
+			"name": "Moggallana III of Anuradhapura",
+			"wiki": "Moggallana_III",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "608",
+			"to": "614"
+		},
+		{
+			"wd": "Q16933194",
+			"name": "Sangha Tissa II of Anuradhapura",
+			"wiki": "Sangha_Tissa_II",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "608",
+			"to": "608"
+		},
+		{
+			"wd": "Q16931542",
+			"name": "Silameghavanna of Anuradhapura",
+			"wiki": "Silameghavanna",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "614",
+			"to": "623"
+		},
+		{
+			"wd": "Q16058207",
+			"name": "Aggabodhi III of Anuradhapura",
+			"wiki": "Aggabodhi_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "623",
+			"to": "623"
+		},
+		{
+			"wd": "Q16850114",
+			"name": "Jettha Tissa III of Anuradhapura",
+			"wiki": "Jettha_Tissa_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "623",
+			"to": "624"
+		},
+		{
+			"wd": "Q16058207",
+			"name": "Aggabodhi III of Anuradhapura",
+			"wiki": "Aggabodhi_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "624",
+			"to": "640"
+		},
+		{
+			"wd": "Q16828964",
+			"name": "Dathopa Tissa I of Anuradhapura",
+			"wiki": "Dathopa_Tissa_I",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "640",
+			"to": "652"
+		},
+		{
+			"wd": "Q16851769",
+			"name": "Kassapa II of Anuradhapura",
+			"wiki": "Kassapa_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "652",
+			"to": "661"
+		},
+		{
+			"wd": "Q16828881",
+			"name": "Dappula I of Anuradhapura",
+			"wiki": "Dappula_I",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "661",
+			"to": "664"
+		},
+		{
+			"wd": "Q16828967",
+			"name": "Dathopa Tissa II of Anuradhapura",
+			"wiki": "Dathopa_Tissa_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "664",
+			"to": "673"
+		},
+		{
+			"wd": "Q16058208",
+			"name": "Aggabodhi IV of Anuradhapura",
+			"wiki": "Aggabodhi_IV",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "673",
+			"to": "689"
+		},
+		{
+			"wd": "Q16932203",
+			"name": "Manavanna of Anuradhapura",
+			"wiki": "Manavanna_of_Anuradhapura",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "691",
+			"to": "726"
+		},
+		{
+			"wd": "Q17056499",
+			"name": "Unhanagara Hatthadatha Sirimannage of Anuradhapura",
+			"wiki": "Unhanagara_Hatthadatha",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "691",
+			"to": "691"
+		},
+		{
+			"wd": "Q16058211",
+			"name": "Aggabodhi V of Anuradhapura",
+			"wiki": "Aggabodhi_V",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "726",
+			"to": "732"
+		},
+		{
+			"wd": "Q16851775",
+			"name": "Kassapa III of Anuradhapura",
+			"wiki": "Kassapa_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "732",
+			"to": "738"
+		},
+		{
+			"wd": "Q16931970",
+			"name": "Mahinda I of Anuradhapura",
+			"wiki": "Mahinda_I",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "738",
+			"to": "741"
+		},
+		{
+			"wd": "Q16058212",
+			"name": "Aggabodhi VI of Anuradhapura",
+			"wiki": "Aggabodhi_VI",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "741",
+			"to": "781"
+		},
+		{
+			"wd": "Q16058213",
+			"name": "Aggabodhi VII of Anuradhapura",
+			"wiki": "Aggabodhi_VII",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "781",
+			"to": "787"
+		},
+		{
+			"wd": "Q16931976",
+			"name": "Mahinda II of Anuradhapura",
+			"wiki": "Mahinda_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "787",
+			"to": "807"
+		},
+		{
+			"wd": "Q16828885",
+			"name": "Dappula II of Anuradhapura",
+			"wiki": "Dappula_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "807",
+			"to": "812"
+		},
+		{
+			"wd": "Q16931982",
+			"name": "Mahinda III of Anuradhapura",
+			"wiki": "Mahinda_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "812",
+			"to": "816"
+		},
+		{
+			"wd": "Q16058214",
+			"name": "Aggabodhi VIII of Anuradhapura",
+			"wiki": "Aggabodhi_VIII",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "816",
+			"to": "827"
+		},
+		{
+			"wd": "Q16828889",
+			"name": "Dappula III of Anuradhapura",
+			"wiki": "Dappula_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "827",
+			"to": "843"
+		},
+		{
+			"wd": "Q16058210",
+			"name": "Aggabodhi IX of Anuradhapura",
+			"wiki": "Aggabodhi_IX",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "843",
+			"to": "846"
+		},
+		{
+			"wd": "Q16933966",
+			"name": "Sena I of Anuradhapura",
+			"wiki": "Sena_I",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "846",
+			"to": "866"
+		},
+		{
+			"wd": "Q16933973",
+			"name": "Sena II of Anuradhapura",
+			"wiki": "Sena_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "866",
+			"to": "901"
+		},
+		{
+			"wd": "Q17039216",
+			"name": "Udaya I of Anuradhapura",
+			"wiki": "Udaya_I",
+			"importance": 4,
+			"office": "Q48605742",
+			"from": "901",
+			"to": "912"
+		},
+		{
+			"wd": "Q16851784",
+			"name": "Kassapa IV of Anuradhapura",
+			"wiki": "Kassapa_IV",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "912",
+			"to": "929"
+		},
+		{
+			"wd": "Q16931551",
+			"name": "Kassapa V of Anuradhapura",
+			"wiki": "Kassapa_V",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "929",
+			"to": "939"
+		},
+		{
+			"wd": "Q16828891",
+			"name": "Dappula IV of Anuradhapura",
+			"wiki": "Dappula_IV",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "939",
+			"to": "940"
+		},
+		{
+			"wd": "Q16931093",
+			"name": "Dappula V of Anuradhapura",
+			"wiki": "Dappula_V",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "940",
+			"to": "952"
+		},
+		{
+			"wd": "Q17039225",
+			"name": "Udaya II of Anuradhapura",
+			"wiki": "Udaya_II",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "952",
+			"to": "955"
+		},
+		{
+			"wd": "Q16933981",
+			"name": "Sena III of Anuradhapura",
+			"wiki": "Sena_III",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "955",
+			"to": "964"
+		},
+		{
+			"wd": "Q17039231",
+			"name": "Udaya III of Anuradhapura",
+			"wiki": "Udaya_III",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "964",
+			"to": "972"
+		},
+		{
+			"wd": "Q16933988",
+			"name": "Sena IV of Anuradhapura",
+			"wiki": "Sena_IV",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "972",
+			"to": "975"
+		},
+		{
+			"wd": "Q16931988",
+			"name": "Mahinda IV of Anuradhapura",
+			"wiki": "Mahinda_IV",
+			"importance": 6,
+			"office": "Q48605742",
+			"from": "975",
+			"to": "991"
+		},
+		{
+			"wd": "Q16933993",
+			"name": "Sena V of Anuradhapura",
+			"wiki": "Sena_V",
+			"importance": 5,
+			"office": "Q48605742",
+			"from": "991",
+			"to": "1001"
+		},
+		{
+			"wd": "Q6734027",
+			"name": "Mahinda V of Anuradhapura",
+			"wiki": "Mahinda_V",
+			"importance": 6,
+			"born": "982",
+			"died": "1029",
+			"office": "Q48605742",
+			"from": "1001",
+			"to": "1017"
+		},
+		{
+			"wd": "Q16310016",
+			"name": "Q16310016",
+			"importance": 1,
+			"office": "Q48605742"
+		},
+		{
+			"wd": "Q19547601",
+			"name": "Q19547601",
+			"importance": 1,
+			"office": "Q48605742"
+		}
+	]
+}

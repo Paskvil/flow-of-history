@@ -1,0 +1,23 @@
+{
+	"wd": "Q27260",
+	"name": "Samma dynasty",
+	"wiki": "Samma_dynasty",
+	"importance": 14,
+	"from": "1335",
+	"to": "1520",
+	"point": [
+		67.92433611,
+		24.74611667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4789547"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3042057"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q150069",
+	"name": "United Suvadive Republic",
+	"wiki": "United_Suvadive_Republic",
+	"importance": 20,
+	"from": "1959-01-03",
+	"to": "1963-09-23",
+	"point": [
+		73.08888889,
+		-0.60277778
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q826"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11344632"
+		}
+	]
+}

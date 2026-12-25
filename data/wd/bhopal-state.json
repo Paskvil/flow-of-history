@@ -1,0 +1,23 @@
+{
+	"wd": "Q855044",
+	"name": "Bhopal State",
+	"wiki": "Bhopal_State",
+	"importance": 19,
+	"from": "1723",
+	"to": "1947-08-14",
+	"point": [
+		77.4,
+		23.25
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4100821"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

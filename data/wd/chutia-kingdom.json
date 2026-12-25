@@ -1,0 +1,18 @@
+{
+	"wd": "Q7650054",
+	"name": "Chutia Kingdom",
+	"wiki": "Chutia_kingdom",
+	"importance": 11,
+	"to": "1523?",
+	"point": [
+		95.67,
+		27.83
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2308237"
+		}
+	]
+}

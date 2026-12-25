@@ -1,0 +1,27 @@
+{
+	"wd": "Q3963975",
+	"name": "Akkalkot State",
+	"wiki": "Akkalkot_State",
+	"importance": 11,
+	"from": "1725",
+	"to": "1948",
+	"point": [
+		76.2048938,
+		17.5223064
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

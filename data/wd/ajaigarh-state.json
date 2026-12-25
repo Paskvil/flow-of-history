@@ -1,0 +1,19 @@
+{
+	"wd": "Q5301066",
+	"name": "Ajaigarh State",
+	"wiki": "Ajaigarh_State",
+	"importance": 15,
+	"from": "1765",
+	"to": "1949-12-31",
+	"point": [
+		80.2667,
+		24.9
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

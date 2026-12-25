@@ -1,0 +1,31 @@
+{
+	"wd": "Q466803",
+	"name": "Pallava dynasty",
+	"wiki": "Pallava_dynasty",
+	"importance": 47,
+	"from": "275",
+	"to": "897",
+	"point": [
+		79.707777777,
+		12.830833333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q151148"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3765117"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2572901"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5257"
+		}
+	]
+}

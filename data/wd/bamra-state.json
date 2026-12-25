@@ -1,0 +1,19 @@
+{
+	"wd": "Q806019",
+	"name": "Bamra State",
+	"wiki": "Bamra_State",
+	"importance": 11,
+	"from": "1545",
+	"to": "1948",
+	"point": [
+		84.73,
+		21.53
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

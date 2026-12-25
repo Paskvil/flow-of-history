@@ -1,0 +1,16 @@
+{
+	"wd": "Q3359147",
+	"name": "Videha",
+	"wiki": "Videha",
+	"importance": 28,
+	"from": "-850~d",
+	"to": "-500~c",
+	"point": [
+		83,
+		22.8
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north"
+	]
+}

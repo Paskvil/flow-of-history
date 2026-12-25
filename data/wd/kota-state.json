@@ -1,0 +1,19 @@
+{
+	"wd": "Q1785349",
+	"name": "Kota State",
+	"wiki": "Kota_State",
+	"importance": 14,
+	"from": "1613",
+	"to": "1949",
+	"point": [
+		75.83,
+		25.18
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

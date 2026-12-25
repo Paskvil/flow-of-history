@@ -182,7 +182,7 @@
 			"wd": "Q1301749",
 			"name": "Artuk Bey",
 			"wiki": "Artuk_Bey",
-			"importance": 15,
+			"importance": 16,
 			"born": "1100~c",
 			"died": "1091",
 			"office": "Q132050",
@@ -525,6 +525,14 @@
 			"office": "Q132050",
 			"from": "1516",
 			"to": "1521"
+		},
+		{
+			"wd": "Q142924815",
+			"name": "Nuno Gato",
+			"importance": 1,
+			"office": "Q132050",
+			"from": "1516",
+			"to": "1516"
 		},
 		{
 			"wd": "Q25430518",
@@ -5388,7 +5396,7 @@
 			"wd": "Q131384454",
 			"name": "Peter Cirimwami",
 			"wiki": "Peter_Cirimwami_Nkuba",
-			"importance": 5,
+			"importance": 6,
 			"died": "2025-01-23",
 			"office": "Q132050",
 			"from": "2023-09-18"
@@ -7244,7 +7252,7 @@
 		{
 			"wd": "Q16011508",
 			"name": "Joseph de Montesquiou d'Artagnan",
-			"importance": 1,
+			"importance": 2,
 			"born": "1651-03-27",
 			"died": "1729-01-04",
 			"office": "Q132050"

@@ -1,0 +1,23 @@
+{
+	"wd": "Q657946",
+	"name": "Kolhapur State",
+	"wiki": "Kolhapur_State",
+	"importance": 14,
+	"from": "1707",
+	"to": "1949",
+	"point": [
+		74.233333333,
+		16.683333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

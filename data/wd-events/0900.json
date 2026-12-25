@@ -326,7 +326,7 @@
 		"wd": "Q2246615",
 		"name": "Battle of Brunanburh",
 		"wiki": "Battle_of_Brunanburh",
-		"importance": 25,
+		"importance": 26,
 		"kind": "battle",
 		"from": "937",
 		"parts": [
@@ -482,7 +482,7 @@
 		"wd": "Q28717575",
 		"name": "Sack of Aleppo",
 		"wiki": "Sack_of_Aleppo_(962)",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "962-12-27",
 		"parts": [
@@ -610,7 +610,7 @@
 		"wd": "Q737655",
 		"name": "Siege of Dorostolon",
 		"wiki": "Siege_of_Dorostolon",
-		"importance": 19,
+		"importance": 20,
 		"kind": "battle",
 		"from": "971-04-30",
 		"to": "971-07-29",

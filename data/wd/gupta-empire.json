@@ -1,0 +1,59 @@
+{
+	"wd": "Q11774",
+	"name": "Gupta Empire",
+	"wiki": "Gupta_Empire",
+	"importance": 120,
+	"from": "320",
+	"to": "550",
+	"point": [
+		88.731111111,
+		23.988888888
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q20732380"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q26576"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5324"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668412"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q856691"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q17150787"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2086608"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q25979"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6733051"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q784974"
+		}
+	]
+}

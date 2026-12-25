@@ -1,0 +1,23 @@
+{
+	"wd": "Q6352367",
+	"name": "Kalhora dynasty",
+	"wiki": "Kalhora_dynasty",
+	"importance": 13,
+	"from": "1701",
+	"to": "1782",
+	"point": [
+		67.05,
+		24.87
+	],
+	"pointFrom": "location",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q19569014"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

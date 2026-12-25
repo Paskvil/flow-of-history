@@ -1,0 +1,253 @@
+{
+	"wd": "Q3167772",
+	"name": "Kingdom of Polonnaruwa",
+	"wiki": "Kingdom_of_Polonnaruwa",
+	"importance": 14,
+	"from": "1017",
+	"to": "1236",
+	"point": [
+		81,
+		7.933333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3136869"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1965597"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q47528365",
+			"name": "King of Polonnaruwa",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3536135",
+			"name": "Vijayabahu I of Polonnaruwa",
+			"wiki": "Vijayabahu_I",
+			"importance": 10,
+			"born": "1039",
+			"died": "1110",
+			"office": "Q47528365",
+			"from": "1056",
+			"to": "1111"
+		},
+		{
+			"wd": "Q16849807",
+			"name": "Jayabahu I of Polonnaruwa",
+			"wiki": "Jayabahu_I",
+			"importance": 4,
+			"office": "Q47528365",
+			"from": "1111",
+			"to": "1111"
+		},
+		{
+			"wd": "Q7929586",
+			"name": "Vikramabahu I of Polonnaruwa",
+			"wiki": "Vikramabahu_I",
+			"importance": 4,
+			"died": "1132",
+			"office": "Q47528365",
+			"from": "1111",
+			"to": "1132"
+		},
+		{
+			"wd": "Q5517528",
+			"name": "Gajabahu II of Polonnaruwa",
+			"wiki": "Gajabahu_II",
+			"importance": 4,
+			"died": "1187",
+			"office": "Q47528365",
+			"from": "1132",
+			"to": "1153"
+		},
+		{
+			"wd": "Q3610015",
+			"name": "Parakramabahu I",
+			"wiki": "Parakramabahu_I",
+			"importance": 11,
+			"born": "1123",
+			"died": "1186",
+			"office": "Q47528365",
+			"from": "1153",
+			"to": "1186"
+		},
+		{
+			"wd": "Q7929254",
+			"name": "Vijayabahu II of Polonnaruwa",
+			"wiki": "Vijayabahu_II",
+			"importance": 5,
+			"died": "1187",
+			"office": "Q47528365",
+			"from": "1186",
+			"to": "1187"
+		},
+		{
+			"wd": "Q6734025",
+			"name": "Mahinda VI of Polonnaruwa",
+			"wiki": "Mahinda_VI",
+			"importance": 4,
+			"died": "1187",
+			"office": "Q47528365",
+			"from": "1187",
+			"to": "1187"
+		},
+		{
+			"wd": "Q13567262",
+			"name": "Nissanka Malla of Polonnaruwa",
+			"wiki": "Nissanka_Malla",
+			"importance": 9,
+			"born": "1157",
+			"died": "1196",
+			"office": "Q47528365",
+			"from": "1187",
+			"to": "1196"
+		},
+		{
+			"wd": "Q5103752",
+			"name": "Chodaganga of Polonnaruwa",
+			"wiki": "Chodaganga_of_Polonnaruwa",
+			"importance": 3,
+			"office": "Q47528365",
+			"from": "1196",
+			"to": "1197"
+		},
+		{
+			"wd": "Q7929585",
+			"name": "Vikramabahu II of Polonnaruwa",
+			"wiki": "Vikramabahu_II",
+			"importance": 3,
+			"died": "1196",
+			"office": "Q47528365",
+			"from": "1196",
+			"to": "1196"
+		},
+		{
+			"wd": "Q7933543",
+			"name": "Vira Bahu I of Polonnaruwa",
+			"wiki": "Vira_Bahu_I",
+			"importance": 3,
+			"born": "1179",
+			"died": "1196",
+			"office": "Q47528365",
+			"from": "1196",
+			"to": "1196"
+		},
+		{
+			"wd": "Q3610594",
+			"name": "Lilavati of Polonnaruwa",
+			"wiki": "Queen_Lilavati",
+			"importance": 8,
+			"born": "1150~c",
+			"died": "1201~c",
+			"office": "Q47528365",
+			"from": "1197",
+			"to": "1200"
+		},
+		{
+			"wd": "Q7399540",
+			"name": "Sahassa Malla of Polonnaruwa",
+			"wiki": "Sahassa_Malla",
+			"importance": 3,
+			"office": "Q47528365",
+			"from": "1200",
+			"to": "1202"
+		},
+		{
+			"wd": "Q16851447",
+			"name": "Kalyanavati of Polonnaruwa",
+			"wiki": "Kalyanavati",
+			"importance": 6,
+			"born": "1150~c",
+			"office": "Q47528365",
+			"from": "1202",
+			"to": "1208"
+		},
+		{
+			"wd": "Q5269333",
+			"name": "Dharmasoka of Polonnaruwa",
+			"wiki": "Dharmasoka",
+			"importance": 4,
+			"born": "1208",
+			"died": "1209",
+			"office": "Q47528365",
+			"from": "1208",
+			"to": "1209"
+		},
+		{
+			"wd": "Q4764604",
+			"name": "Anikanga of Polonnaruwa",
+			"wiki": "Anikanga",
+			"importance": 4,
+			"died": "1209",
+			"office": "Q47528365",
+			"from": "1209",
+			"to": "1209"
+		},
+		{
+			"wd": "Q3610594",
+			"name": "Lilavati of Polonnaruwa",
+			"wiki": "Queen_Lilavati",
+			"importance": 8,
+			"born": "1150~c",
+			"died": "1201~c",
+			"office": "Q47528365",
+			"from": "1209",
+			"to": "1210"
+		},
+		{
+			"wd": "Q6668686",
+			"name": "Lokissara",
+			"wiki": "Lokissara",
+			"importance": 4,
+			"office": "Q47528365",
+			"from": "1210",
+			"to": "1211"
+		},
+		{
+			"wd": "Q3610594",
+			"name": "Lilavati of Polonnaruwa",
+			"wiki": "Queen_Lilavati",
+			"importance": 8,
+			"born": "1150~c",
+			"died": "1201~c",
+			"office": "Q47528365",
+			"from": "1211",
+			"to": "1212"
+		},
+		{
+			"wd": "Q7134850",
+			"name": "Parakrama Pandyan II",
+			"wiki": "Parakrama_Pandyan_II",
+			"importance": 4,
+			"office": "Q47528365",
+			"from": "1212",
+			"to": "1215"
+		},
+		{
+			"wd": "Q3534920",
+			"name": "Kalinga Magha",
+			"wiki": "Kalinga_Magha",
+			"importance": 9,
+			"office": "Q47528365",
+			"from": "1215",
+			"to": "1236"
+		},
+		{
+			"wd": "Q7134838",
+			"name": "Parakkamabahu III of Dambadeniya",
+			"wiki": "Parakramabahu_III",
+			"importance": 4,
+			"office": "Q47528365",
+			"from": "1286",
+			"to": "1293"
+		}
+	]
+}

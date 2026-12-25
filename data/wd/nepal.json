@@ -1,0 +1,68 @@
+{
+	"wd": "Q837",
+	"name": "Nepal",
+	"wiki": "Nepal",
+	"importance": 325,
+	"state": true,
+	"from": "2008-05-28",
+	"point": [
+		84,
+		28
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1078602"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q153756",
+			"name": "President of Nepal",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q220991",
+			"name": "Girija Prasad Koirala",
+			"wiki": "Girija_Prasad_Koirala",
+			"importance": 51,
+			"born": "1924-07-04",
+			"died": "2010-03-20",
+			"office": "Q153756",
+			"from": "2007-01-15",
+			"to": "2008-07-23"
+		},
+		{
+			"wd": "Q57441",
+			"name": "Ram Baran Yadav",
+			"wiki": "Ram_Baran_Yadav",
+			"importance": 61,
+			"born": "1948-02-04",
+			"office": "Q153756",
+			"from": "2008-07-23",
+			"to": "2015-10-28"
+		},
+		{
+			"wd": "Q16193958",
+			"name": "Bidya Devi Bhandari",
+			"wiki": "Bidya_Devi_Bhandari",
+			"importance": 82,
+			"born": "1961-06-19",
+			"office": "Q153756",
+			"from": "2015-10-29",
+			"to": "2023-03-12"
+		},
+		{
+			"wd": "Q3183124",
+			"name": "Ram Chandra Poudel",
+			"wiki": "Ram_Chandra_Paudel",
+			"importance": 48,
+			"born": "1944-10-15",
+			"office": "Q153756",
+			"from": "2023-03-13"
+		}
+	]
+}

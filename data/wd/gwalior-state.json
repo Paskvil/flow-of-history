@@ -1,0 +1,19 @@
+{
+	"wd": "Q1557792",
+	"name": "Gwalior State",
+	"wiki": "Gwalior_State",
+	"importance": 19,
+	"from": "1761",
+	"to": "1948",
+	"point": [
+		78.17,
+		26.22
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1240096",
+	"name": "Hyderabad State",
+	"wiki": "Hyderabad_State",
+	"importance": 49,
+	"from": "1724",
+	"to": "1948-09-17",
+	"point": [
+		78.833333333,
+		17
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q4494730"
+		}
+	]
+}

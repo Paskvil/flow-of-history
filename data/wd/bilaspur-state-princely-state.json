@@ -1,0 +1,19 @@
+{
+	"wd": "Q860407",
+	"name": "Kahlur State",
+	"wiki": "Bilaspur_State_(princely_state)",
+	"importance": 10,
+	"from": "697",
+	"to": "1948",
+	"point": [
+		76.83333333,
+		31.31666667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

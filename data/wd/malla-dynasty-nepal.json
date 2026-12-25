@@ -1,0 +1,20 @@
+{
+	"wd": "Q2366229",
+	"name": "Malla",
+	"wiki": "Malla_dynasty_(Nepal)",
+	"importance": 17,
+	"pointFrom": "curated",
+	"regions": [
+		"south.himalaya"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1078602"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3274200"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"wd": "Q808575",
+	"name": "Baroda State",
+	"wiki": "Baroda_State",
+	"importance": 22,
+	"from": "1721",
+	"to": "1949",
+	"point": [
+		73.12,
+		22.18
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q19605411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

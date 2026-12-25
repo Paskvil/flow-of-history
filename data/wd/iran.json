@@ -30,33 +30,22 @@
 	],
 	"offices": [
 		{
-			"wd": "Q838380",
-			"name": "President of Iran",
+			"wd": "Q332486",
+			"name": "Supreme Leader of Iran",
 			"via": "P1906"
 		}
 	],
 	"rulers": [
 		{
-			"wd": "Q273866",
-			"name": "Abolhassan Banisadr",
-			"wiki": "Abolhassan_Banisadr",
-			"importance": 67,
-			"born": "1933-03-22",
-			"died": "2021-10-09",
-			"office": "Q838380",
-			"from": "1980-02-05",
-			"to": "1981-06-22"
-		},
-		{
-			"wd": "Q310592",
-			"name": "Mohammad-Ali Rajai",
-			"wiki": "Mohammad-Ali_Rajai",
-			"importance": 61,
-			"born": "1933-06-15",
-			"died": "1981-08-30",
-			"office": "Q838380",
-			"from": "1981-08-02",
-			"to": "1981-08-30"
+			"wd": "Q38823",
+			"name": "Ruhollah Khomeini",
+			"wiki": "Ruhollah_Khomeini",
+			"importance": 134,
+			"born": "1900-05-17",
+			"died": "1989-03-03",
+			"office": "Q332486",
+			"from": "1979-12-03",
+			"to": "1989-06-03"
 		},
 		{
 			"wd": "Q57336",
@@ -65,80 +54,18 @@
 			"importance": 162,
 			"born": "1939-04-19",
 			"died": "2026-02-28",
-			"office": "Q838380",
-			"from": "1981-10-09",
-			"to": "1989-08-16"
+			"office": "Q332486",
+			"from": "1989-06-04",
+			"to": "2026-02-28"
 		},
 		{
-			"wd": "Q186111",
-			"name": "Akbar Hashemi Rafsanjani",
-			"wiki": "Akbar_Hashemi_Rafsanjani",
-			"importance": 84,
-			"born": "1934-08-25",
-			"died": "2017-01-08",
-			"office": "Q838380",
-			"from": "1989-08-17",
-			"to": "1997-08-02"
-		},
-		{
-			"wd": "Q180795",
-			"name": "Mohammad Khatami",
-			"wiki": "Mohammad_Khatami",
-			"importance": 114,
-			"born": "1943-10-14",
-			"office": "Q838380",
-			"from": "1997-08-02",
-			"to": "2005-08-03"
-		},
-		{
-			"wd": "Q34448",
-			"name": "Mahmoud Ahmadinejad",
-			"wiki": "Mahmoud_Ahmadinejad",
-			"importance": 147,
-			"born": "1956-10-28",
-			"office": "Q838380",
-			"from": "2005-08-03",
-			"to": "2013-08-03"
-		},
-		{
-			"wd": "Q348144",
-			"name": "Hassan Rouhani",
-			"wiki": "Hassan_Rouhani",
-			"importance": 123,
-			"born": "1948-11-12",
-			"office": "Q838380",
-			"from": "2013-08-03",
-			"to": "2021-08-03"
-		},
-		{
-			"wd": "Q5947347",
-			"name": "Ebrahim Raisi",
-			"wiki": "Ebrahim_Raisi",
-			"importance": 100,
-			"born": "1960-12-14",
-			"died": "2024-05-19",
-			"office": "Q838380",
-			"from": "2021-08-03",
-			"to": "2024-05-19"
-		},
-		{
-			"wd": "Q5703610",
-			"name": "Mohammad Mokhber",
-			"wiki": "Mohammad_Mokhber",
-			"importance": 44,
-			"born": "1955-06-26",
-			"office": "Q838380",
-			"from": "2024-05-19",
-			"to": "2024-07-28"
-		},
-		{
-			"wd": "Q5933752",
-			"name": "Masoud Pezeshkian",
-			"wiki": "Masoud_Pezeshkian",
+			"wd": "Q2919350",
+			"name": "Mojtaba Khamenei",
+			"wiki": "Mojtaba_Khamenei",
 			"importance": 92,
-			"born": "1954-09-29",
-			"office": "Q838380",
-			"from": "2024-07-28"
+			"born": "1969-09-08",
+			"office": "Q332486",
+			"from": "2026-03-08"
 		}
 	]
 }

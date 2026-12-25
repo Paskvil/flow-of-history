@@ -1,0 +1,18 @@
+{
+	"wd": "Q3932084",
+	"name": "Kingdom of Tambapanni",
+	"wiki": "Kingdom_of_Tambapanni",
+	"importance": 13,
+	"from": "-542",
+	"to": "-436",
+	"pointFrom": "curated",
+	"regions": [
+		"south.lanka"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1965597"
+		}
+	]
+}

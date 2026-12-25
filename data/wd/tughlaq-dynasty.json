@@ -1,0 +1,23 @@
+{
+	"wd": "Q1124402",
+	"name": "Tughlaq dynasty",
+	"wiki": "Tughlaq_dynasty",
+	"importance": 43,
+	"from": "1320",
+	"to": "1413",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1331421"
+		}
+	]
+}

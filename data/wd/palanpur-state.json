@@ -1,0 +1,19 @@
+{
+	"wd": "Q7126720",
+	"name": "Palanpur State",
+	"wiki": "Palanpur_State",
+	"importance": 10,
+	"from": "1370",
+	"to": "1948",
+	"point": [
+		72.43,
+		24.17
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

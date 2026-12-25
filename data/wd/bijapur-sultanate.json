@@ -1,0 +1,125 @@
+{
+	"wd": "Q83821",
+	"name": "Bijapur Sultanate",
+	"wiki": "Bijapur_Sultanate",
+	"importance": 41,
+	"from": "1490",
+	"to": "1686",
+	"point": [
+		75.71,
+		16.83
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q167639"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q27678248",
+			"name": "Sultan of Bijapur",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q961890",
+			"name": "Yusuf Adil Shah",
+			"wiki": "Yusuf_Adil_Shah",
+			"importance": 20,
+			"born": "1459",
+			"died": "1510",
+			"office": "Q27678248",
+			"from": "1489",
+			"to": "1511"
+		},
+		{
+			"wd": "Q6084664",
+			"name": "Ismail Adil Shah",
+			"wiki": "Ismail_Adil_Shah",
+			"importance": 8,
+			"born": "1498",
+			"died": "1534-09-06",
+			"office": "Q27678248",
+			"from": "1511",
+			"to": "1534-09-06"
+		},
+		{
+			"wd": "Q5984420",
+			"name": "Ibrahim Adil Shah I",
+			"wiki": "Ibrahim_Adil_Shah_I",
+			"importance": 13,
+			"born": "1534",
+			"died": "1558",
+			"office": "Q27678248",
+			"from": "1534",
+			"to": "1558"
+		},
+		{
+			"wd": "Q6744313",
+			"name": "Mallu Adil Shah",
+			"wiki": "Mallu_Adil_Shah",
+			"importance": 7,
+			"died": "1534",
+			"office": "Q27678248",
+			"from": "1534",
+			"to": "1534"
+		},
+		{
+			"wd": "Q4724557",
+			"name": "Ali Adil Shah",
+			"wiki": "Ali_Adil_Shah_I",
+			"importance": 17,
+			"died": "1579",
+			"office": "Q27678248",
+			"from": "1558",
+			"to": "1579"
+		},
+		{
+			"wd": "Q3631019",
+			"name": "Ibrahim Adil Shah II",
+			"wiki": "Ibrahim_Adil_Shah_II",
+			"importance": 18,
+			"born": "1570",
+			"died": "1627-09-12",
+			"office": "Q27678248",
+			"from": "1580",
+			"to": "1627-09-12"
+		},
+		{
+			"wd": "Q2646551",
+			"name": "Mohammed Adil Shah",
+			"wiki": "Mohammed_Adil_Shah_of_Bijapur",
+			"importance": 13,
+			"born": "1601",
+			"died": "1656-11-04",
+			"office": "Q27678248",
+			"from": "1627-11-12",
+			"to": "1656-11-04"
+		},
+		{
+			"wd": "Q4724556",
+			"name": "Ali Adil Shah II",
+			"wiki": "Ali_Adil_Shah_II",
+			"importance": 11,
+			"born": "1638",
+			"died": "1672-11-24",
+			"office": "Q27678248",
+			"from": "1656",
+			"to": "1672"
+		},
+		{
+			"wd": "Q7513543",
+			"name": "Sikandar Adil Shah",
+			"wiki": "Sikandar_Adil_Shah",
+			"importance": 8,
+			"born": "1668",
+			"died": "1700",
+			"office": "Q27678248",
+			"from": "1672-11-25",
+			"to": "1686"
+		}
+	]
+}

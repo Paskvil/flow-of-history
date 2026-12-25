@@ -1,0 +1,18 @@
+{
+	"wd": "Q2637089",
+	"name": "Nawab of Bengal",
+	"wiki": "Nawabs_of_Bengal",
+	"importance": 22,
+	"from": "1717",
+	"to": "1880",
+	"pointFrom": "curated",
+	"regions": [
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q115819811"
+		}
+	]
+}

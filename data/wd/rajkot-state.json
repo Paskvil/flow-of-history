@@ -1,0 +1,19 @@
+{
+	"wd": "Q2128743",
+	"name": "Rajkot State",
+	"wiki": "Rajkot_State",
+	"importance": 10,
+	"from": "1620",
+	"to": "1948",
+	"point": [
+		70.7833,
+		22.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

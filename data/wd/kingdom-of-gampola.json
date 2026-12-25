@@ -1,0 +1,95 @@
+{
+	"wd": "Q6412581",
+	"name": "Kingdom of Gampola",
+	"wiki": "Kingdom_of_Gampola",
+	"importance": 10,
+	"to": "1406",
+	"point": [
+		80.576666666,
+		7.164722222
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1589163"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3136869"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q47520157",
+			"name": "King of Gampola",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q16419700",
+			"name": "Bhuvanaikabahu IV of Gampola",
+			"wiki": "Bhuvanekabahu_IV",
+			"importance": 4,
+			"office": "Q47520157",
+			"from": "1344",
+			"to": "1354"
+		},
+		{
+			"wd": "Q7134842",
+			"name": "Parakkamabahu V of Gampola",
+			"wiki": "Parakramabahu_V",
+			"importance": 4,
+			"born": "1311",
+			"office": "Q47520157",
+			"from": "1344",
+			"to": "1353"
+		},
+		{
+			"wd": "Q7929584",
+			"name": "Vikramabahu III of Gampola",
+			"wiki": "Vikramabahu_III",
+			"importance": 4,
+			"office": "Q47520157",
+			"from": "1357",
+			"to": "1374"
+		},
+		{
+			"wd": "Q4902297",
+			"name": "Bhuvanaikabahu V of Gampola",
+			"wiki": "Bhuvanekabahu_V",
+			"importance": 4,
+			"office": "Q47520157",
+			"from": "1373",
+			"to": "1391"
+		},
+		{
+			"wd": "Q7933544",
+			"name": "Vira Bahu II of Gampola",
+			"wiki": "Virabahu_Āpāna",
+			"importance": 3,
+			"office": "Q47520157",
+			"from": "1391",
+			"to": "1397"
+		},
+		{
+			"wd": "Q28708544",
+			"name": "Vira Alakesvara of Gampola",
+			"wiki": "Vira_Alakesvara",
+			"importance": 4,
+			"office": "Q47520157",
+			"from": "1397",
+			"to": "1409"
+		},
+		{
+			"wd": "Q7134848",
+			"name": "Parakrama Bahu Epa of Gampola",
+			"wiki": "Parakramabahu_Āpāna",
+			"importance": 3,
+			"office": "Q47520157",
+			"from": "1409",
+			"to": "1412"
+		}
+	]
+}

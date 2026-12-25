@@ -1,0 +1,13 @@
+{
+	"wd": "Q2337275",
+	"name": "Kingdom of Rajarata",
+	"wiki": "Rajarata",
+	"importance": 11,
+	"from": "-600~c",
+	"to": "1300~c",
+	"point": [
+		80.75,
+		7.5
+	],
+	"pointFrom": "terrain"
+}

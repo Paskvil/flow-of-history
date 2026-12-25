@@ -557,7 +557,7 @@
 		"wd": "Q3269760",
 		"name": "Battle of Indus",
 		"wiki": "Battle_of_the_Indus",
-		"importance": 20,
+		"importance": 21,
 		"kind": "battle",
 		"from": "1221-12-01",
 		"parts": [
@@ -1271,8 +1271,8 @@
 		"from": "1259-02",
 		"to": "1259-08",
 		"parts": [
-			"q1147043",
-			"mongol-empire"
+			"mongol-empire",
+			"southern-song-dynasty"
 		]
 	},
 	{
@@ -2082,7 +2082,8 @@
 		"from": "1297",
 		"to": "1298-02-13",
 		"parts": [
-			"chagatai-khanate"
+			"chagatai-khanate",
+			"delhi-sultanate"
 		]
 	},
 	{

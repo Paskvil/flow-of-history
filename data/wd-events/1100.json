@@ -99,7 +99,7 @@
 		"wd": "Q4870985",
 		"name": "Battle of Ertsukhi",
 		"wiki": "Battle_of_Ertsukhi",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1104",
 		"parts": [
@@ -828,7 +828,8 @@
 		"kind": "battle",
 		"from": "1148",
 		"parts": [
-			"ghaznavid-empire"
+			"ghaznavid-empire",
+			"ghurid-dynasty"
 		]
 	},
 	{
@@ -888,7 +889,8 @@
 		"kind": "battle",
 		"from": "1151",
 		"parts": [
-			"ghaznavid-empire"
+			"ghaznavid-empire",
+			"ghurid-dynasty"
 		]
 	},
 	{
@@ -953,8 +955,8 @@
 		"from": "1161-12-03",
 		"to": "1161-12-04",
 		"parts": [
-			"q1147043",
-			"jin-dynasty-1115-1234"
+			"jin-dynasty-1115-1234",
+			"southern-song-dynasty"
 		]
 	},
 	{
@@ -1398,7 +1400,7 @@
 		"wd": "Q60524433",
 		"name": "Battle of Philomelion",
 		"wiki": "Battle_of_Philomelion_(1190)",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1190-05-14",
 		"parts": [
@@ -1410,7 +1412,7 @@
 		"wd": "Q657913",
 		"name": "Battle of Iconium",
 		"wiki": "Battle_of_Iconium_(1190)",
-		"importance": 19,
+		"importance": 20,
 		"kind": "battle",
 		"from": "1190-05-25",
 		"parts": [
@@ -1520,6 +1522,7 @@
 		"importance": 35,
 		"kind": "war",
 		"from": "1198-07-31",
+		"to": "1290~d",
 		"parts": [
 			"denmark",
 			"sweden"

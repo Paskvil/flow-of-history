@@ -1,0 +1,19 @@
+{
+	"wd": "Q2225895",
+	"name": "Satara state",
+	"wiki": "Satara_State",
+	"importance": 10,
+	"from": "1818",
+	"to": "1849",
+	"point": [
+		73.99288,
+		17.688423
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1135612"
+		}
+	]
+}

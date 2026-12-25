@@ -1,0 +1,23 @@
+{
+	"wd": "Q5257",
+	"name": "Satavahana dynasty",
+	"wiki": "Satavahana_dynasty",
+	"importance": 46,
+	"from": "-229",
+	"to": "220",
+	"point": [
+		79.5,
+		16.52
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1501306"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62943"
+		}
+	]
+}

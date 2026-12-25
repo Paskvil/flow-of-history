@@ -1,0 +1,19 @@
+{
+	"wd": "Q6124144",
+	"name": "Jaipur State",
+	"wiki": "Kingdom_of_Amber",
+	"importance": 20,
+	"from": "1128",
+	"to": "1949-04-07",
+	"point": [
+		75.85,
+		26.985
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

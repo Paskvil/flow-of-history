@@ -1,0 +1,19 @@
+{
+	"wd": "Q372426",
+	"name": "Nagar State",
+	"wiki": "Nagar_(princely_state)",
+	"importance": 18,
+	"from": "1400~c",
+	"to": "1974-09-25",
+	"point": [
+		73.8,
+		35.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

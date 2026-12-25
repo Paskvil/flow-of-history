@@ -1,0 +1,18 @@
+{
+	"wd": "Q1147823",
+	"name": "Gahadavala",
+	"wiki": "Gahadavala_dynasty",
+	"importance": 14,
+	"from": "1089",
+	"to": "1197",
+	"pointFrom": "curated",
+	"regions": [
+		"south.north"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		}
+	]
+}

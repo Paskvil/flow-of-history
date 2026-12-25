@@ -1,0 +1,296 @@
+{
+	"wd": "Q229411",
+	"name": "Delhi Sultanate",
+	"wiki": "Delhi_Sultanate",
+	"importance": 80,
+	"from": "1206",
+	"to": "1526-04-21",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q33296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1147823"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q199443"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2039087"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2086556"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28171797"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q4156330"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5790"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6943543"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7135130"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7908475"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q844910"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q15501900",
+			"name": "Sultan of Hindustan (Sultan of Delhi)",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q311151",
+			"name": "Qutb-ud-din Aibak",
+			"wiki": "Qutb_ud-Din_Aibak",
+			"importance": 44,
+			"born": "1150",
+			"died": "1210-11-11",
+			"office": "Q15501900",
+			"from": "1206-07-02",
+			"to": "1210-11-11"
+		},
+		{
+			"wd": "Q2349158",
+			"name": "Aram Shah",
+			"wiki": "Aram_Shah",
+			"importance": 31,
+			"born": "1176",
+			"died": "1211-05",
+			"office": "Q15501900",
+			"from": "1210-11-11",
+			"to": "1211-06"
+		},
+		{
+			"wd": "Q336312",
+			"name": "Iltutmish",
+			"wiki": "Iltutmish",
+			"importance": 41,
+			"born": "1192",
+			"died": "1236-05-05",
+			"office": "Q15501900",
+			"from": "1211-05",
+			"to": "1236-05-05"
+		},
+		{
+			"wd": "Q2360374",
+			"name": "Rukn ud din Firuz",
+			"wiki": "Ruknuddin_Firuz",
+			"importance": 22,
+			"died": "1236-11-27",
+			"office": "Q15501900",
+			"from": "1236-05-07",
+			"to": "1236-11-27"
+		},
+		{
+			"wd": "Q465076",
+			"name": "Razia Sultana",
+			"wiki": "Razia_Sultan",
+			"importance": 61,
+			"born": "1205",
+			"died": "1240-10-22",
+			"office": "Q15501900",
+			"from": "1236-11-17",
+			"to": "1240-10-20"
+		},
+		{
+			"wd": "Q337442",
+			"name": "Muiz ud din Bahram",
+			"wiki": "Muiz_ud_din_Bahram",
+			"importance": 21,
+			"born": "1212-07-16",
+			"died": "1242-05-22",
+			"office": "Q15501900",
+			"from": "1240-10-22",
+			"to": "1242-05-17"
+		},
+		{
+			"wd": "Q3826620",
+			"name": "Ala-ud-Din Masud Shah",
+			"wiki": "Masud_Shah",
+			"importance": 18,
+			"born": "1300~c",
+			"died": "1245-06-17",
+			"office": "Q15501900",
+			"from": "1242-05-17",
+			"to": "1245-06-17"
+		},
+		{
+			"wd": "Q2410810",
+			"name": "Nasir ud din Mahmud",
+			"wiki": "Mahmud_I_of_Delhi",
+			"importance": 22,
+			"born": "1228",
+			"died": "1266-02-18",
+			"office": "Q15501900",
+			"from": "1245-06-17",
+			"to": "1266-02-25"
+		},
+		{
+			"wd": "Q374288",
+			"name": "Ghiyas ud din Balban",
+			"wiki": "Balban",
+			"importance": 33,
+			"born": "1201",
+			"died": "1287-01-20",
+			"office": "Q15501900",
+			"from": "1266-02-25",
+			"to": "1287-01-20"
+		},
+		{
+			"wd": "Q2168115",
+			"name": "Muiz ud din Qaiqabad",
+			"wiki": "Muiz_ud_din_Qaiqabad",
+			"importance": 21,
+			"born": "1269",
+			"died": "1290-02-08",
+			"office": "Q15501900",
+			"from": "1287-01-21",
+			"to": "1290-02-08"
+		},
+		{
+			"wd": "Q3695807",
+			"name": "Kayumars of Delhi",
+			"wiki": "Shamsuddin_Kayumars",
+			"importance": 18,
+			"born": "1285",
+			"died": "1290-06-20",
+			"office": "Q15501900",
+			"from": "1290-02-08",
+			"to": "1290-06-20"
+		},
+		{
+			"wd": "Q2691885",
+			"name": "Jalal ud din Firuz Khalji",
+			"wiki": "Jalal-ud-Din_Khalji",
+			"importance": 33,
+			"born": "1220-10-14",
+			"died": "1296-07-19",
+			"office": "Q15501900",
+			"from": "1290-06-20",
+			"to": "1296-07-26"
+		},
+		{
+			"wd": "Q3028975",
+			"name": "Nasir ud din Muhammad Shah III",
+			"wiki": "Muhammad_Shah_III",
+			"importance": 17,
+			"born": "1352-06-25",
+			"died": "1394-01-20",
+			"office": "Q15501900",
+			"from": "1389-02-27",
+			"to": "1394-01-28"
+		},
+		{
+			"wd": "Q3483768",
+			"name": "Sikandar-Xah Tughluq",
+			"importance": 2,
+			"died": "1394-03-08",
+			"office": "Q15501900",
+			"from": "1394-01-28",
+			"to": "1394-08-11"
+		},
+		{
+			"wd": "Q3277857",
+			"name": "Nàssir-ad-Din Mahmud Xah Tughluq",
+			"wiki": "Mahmud_Shah_II",
+			"importance": 17,
+			"born": "1350~c",
+			"died": "1413-02",
+			"office": "Q15501900",
+			"from": "1394",
+			"to": "1413-02"
+		},
+		{
+			"wd": "Q28036606",
+			"name": "Mubarak Shah",
+			"office": "Q15501900",
+			"from": "1421",
+			"to": "1434"
+		},
+		{
+			"wd": "Q11947897",
+			"name": "Muhammad Shah",
+			"wiki": "Muhammad_Shah_IV",
+			"importance": 20,
+			"born": "1397",
+			"died": "1445-01-10",
+			"office": "Q15501900",
+			"from": "1434-03-01",
+			"to": "1446-01"
+		},
+		{
+			"wd": "Q28036622",
+			"name": "Alauddin Shah",
+			"office": "Q15501900",
+			"from": "1445",
+			"to": "1451"
+		},
+		{
+			"wd": "Q2747189",
+			"name": "Bahlul Khan Lodi",
+			"wiki": "Bahlul_Lodi",
+			"importance": 31,
+			"born": "1400~d",
+			"died": "1489-07-21",
+			"office": "Q15501900",
+			"from": "1451-04-28",
+			"to": "1489-07-21"
+		},
+		{
+			"wd": "Q2597227",
+			"name": "Sikandar Khan Lodi",
+			"wiki": "Sikandar_Lodi",
+			"importance": 27,
+			"born": "1458-07-26",
+			"died": "1517-11-21",
+			"office": "Q15501900",
+			"from": "1489-07-26",
+			"to": "1517-12-01"
+		},
+		{
+			"wd": "Q381754",
+			"name": "Ibrahim Khan Lodi",
+			"wiki": "Ibrahim_Lodi",
+			"importance": 42,
+			"born": "1480",
+			"died": "1526-04-21",
+			"office": "Q15501900",
+			"from": "1517-12-02",
+			"to": "1526-05-01"
+		}
+	]
+}

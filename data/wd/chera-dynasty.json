@@ -1,0 +1,27 @@
+{
+	"wd": "Q877155",
+	"name": "Chera dynasty",
+	"wiki": "Chera_dynasty",
+	"importance": 32,
+	"from": "800",
+	"to": "1102",
+	"point": [
+		76.2064,
+		10.2103
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q150056"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2122988"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3532158"
+		}
+	]
+}

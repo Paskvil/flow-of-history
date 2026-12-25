@@ -1,0 +1,629 @@
+{
+	"wd": "Q1775277",
+	"name": "Dominion of India",
+	"wiki": "Dominion_of_India",
+	"importance": 47,
+	"from": "1947-08-15",
+	"to": "1950-01-26",
+	"point": [
+		77.208888888,
+		28.613888888
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.deccan",
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q129286"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q116195778",
+			"name": "King of India",
+			"via": "P1906"
+		},
+		{
+			"wd": "Q641589",
+			"name": "Governor-General of India",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q9588397",
+			"name": "Agostinho da Anunciação",
+			"importance": 2,
+			"born": "1649",
+			"died": "1713-07-06",
+			"office": "Q641589",
+			"from": "1691-01-09",
+			"to": "1693-05-28"
+		},
+		{
+			"wd": "Q9588397",
+			"name": "Agostinho da Anunciação",
+			"importance": 2,
+			"born": "1649",
+			"died": "1713-07-06",
+			"office": "Q641589",
+			"from": "1701-09-17",
+			"to": "1702-10-02"
+		},
+		{
+			"wd": "Q333994",
+			"name": "Warren Hastings",
+			"wiki": "Warren_Hastings",
+			"importance": 45,
+			"born": "1732-12-06",
+			"died": "1818-08-22",
+			"office": "Q641589",
+			"from": "1773-10-20",
+			"to": "1785-02-08"
+		},
+		{
+			"wd": "Q2034722",
+			"name": "Sir John Macpherson, 1st Baronet",
+			"wiki": "Sir_John_Macpherson,_1st_Baronet",
+			"importance": 11,
+			"born": "1745",
+			"died": "1821-01-12",
+			"office": "Q641589",
+			"from": "1785-02-08",
+			"to": "1786-09-12"
+		},
+		{
+			"wd": "Q164723",
+			"name": "Charles Cornwallis, 1st Marquess Cornwallis",
+			"wiki": "Charles_Cornwallis,_1st_Marquess_Cornwallis",
+			"importance": 48,
+			"born": "1738-12-31",
+			"died": "1805-10-05",
+			"office": "Q641589",
+			"from": "1786-09-12",
+			"to": "1793-10-28"
+		},
+		{
+			"wd": "Q1390829",
+			"name": "John Shore, 1st Baron Teignmouth",
+			"wiki": "John_Shore,_1st_Baron_Teignmouth",
+			"importance": 19,
+			"born": "1751-10-05",
+			"died": "1834-02-14",
+			"office": "Q641589",
+			"from": "1793-10",
+			"to": "1798-03"
+		},
+		{
+			"wd": "Q335205",
+			"name": "Richard Wellesley, 1st Marquess Wellesley",
+			"wiki": "Richard_Wellesley,_1st_Marquess_Wellesley",
+			"importance": 34,
+			"born": "1760-06-20",
+			"died": "1842-09-26",
+			"office": "Q641589",
+			"from": "1798-05-18",
+			"to": "1805-07-30"
+		},
+		{
+			"wd": "Q440404",
+			"name": "Sir George Barlow, 1st Baronet",
+			"wiki": "Sir_George_Barlow,_1st_Baronet",
+			"importance": 13,
+			"born": "1762",
+			"died": "1846-11-18",
+			"office": "Q641589",
+			"from": "1805-10-10",
+			"to": "1807-07-31"
+		},
+		{
+			"wd": "Q332513",
+			"name": "Gilbert Elliot-Murray-Kynynmound, 1st Earl of Minto",
+			"wiki": "Gilbert_Elliot-Murray-Kynynmound,_1st_Earl_of_Minto",
+			"importance": 24,
+			"born": "1751-04-23",
+			"died": "1814-06-21",
+			"office": "Q641589",
+			"from": "1807-07-31",
+			"to": "1813-10-04"
+		},
+		{
+			"wd": "Q692434",
+			"name": "Francis Rawdon-Hastings, 1st Marquess of Hastings",
+			"wiki": "Francis_Rawdon-Hastings,_1st_Marquess_of_Hastings",
+			"importance": 25,
+			"born": "1754-12-09",
+			"died": "1826-11-28",
+			"office": "Q641589",
+			"from": "1813-10-04",
+			"to": "1823-01-09"
+		},
+		{
+			"wd": "Q441081",
+			"name": "John Adam",
+			"wiki": "John_Adam_(administrator)",
+			"importance": 10,
+			"born": "1779-05-04",
+			"died": "1825-06-04",
+			"office": "Q641589",
+			"from": "1823-01-09",
+			"to": "1823-08-01"
+		},
+		{
+			"wd": "Q142609",
+			"name": "William Amherst, 1st Earl Amherst",
+			"wiki": "William_Amherst,_1st_Earl_Amherst",
+			"importance": 27,
+			"born": "1773-01-14",
+			"died": "1857-03-13",
+			"office": "Q641589",
+			"from": "1823-08-01",
+			"to": "1828-03-13"
+		},
+		{
+			"wd": "Q1595000",
+			"name": "Butterworth Bayley",
+			"wiki": "William_Butterworth_Bayley",
+			"importance": 7,
+			"born": "1781-11-03",
+			"died": "1860-05-20",
+			"office": "Q641589",
+			"from": "1828-03-13",
+			"to": "1828-07-04"
+		},
+		{
+			"wd": "Q138559",
+			"name": "Lord William Bentinck",
+			"wiki": "Lord_William_Bentinck",
+			"importance": 28,
+			"born": "1774-09-14",
+			"died": "1839-06-17",
+			"office": "Q641589",
+			"from": "1828-07-04",
+			"to": "1835-03-20"
+		},
+		{
+			"wd": "Q335501",
+			"name": "Charles Metcalfe, 1st Baron Metcalfe",
+			"wiki": "Charles_Metcalfe,_1st_Baron_Metcalfe",
+			"importance": 17,
+			"born": "1785-01-30",
+			"died": "1846-09-05",
+			"office": "Q641589",
+			"from": "1835-03-20",
+			"to": "1836-03-04"
+		},
+		{
+			"wd": "Q335224",
+			"name": "George Eden, 1st Earl of Auckland",
+			"wiki": "George_Eden,_1st_Earl_of_Auckland",
+			"importance": 23,
+			"born": "1784-08-25",
+			"died": "1849-01-01",
+			"office": "Q641589",
+			"from": "1836-03-04",
+			"to": "1842-02-28"
+		},
+		{
+			"wd": "Q333207",
+			"name": "Edward Law, 1st Earl of Ellenborough",
+			"wiki": "Edward_Law,_1st_Earl_of_Ellenborough",
+			"importance": 21,
+			"born": "1790-09-08",
+			"died": "1871-12-22",
+			"office": "Q641589",
+			"from": "1842-02-28",
+			"to": "1844-06"
+		},
+		{
+			"wd": "Q8020346",
+			"name": "William Wilberforce Bird",
+			"wiki": "William_Wilberforce_Bird_(governor)",
+			"importance": 8,
+			"born": "1784",
+			"died": "1857-06-01",
+			"office": "Q641589",
+			"from": "1844-06-15",
+			"to": "1844-07-23"
+		},
+		{
+			"wd": "Q332793",
+			"name": "Henry Hardinge, 1st Viscount Hardinge",
+			"wiki": "Henry_Hardinge,_1st_Viscount_Hardinge",
+			"importance": 25,
+			"born": "1785-03-30",
+			"died": "1856-09-24",
+			"office": "Q641589",
+			"from": "1844",
+			"to": "1848"
+		},
+		{
+			"wd": "Q332793",
+			"name": "Henry Hardinge, 1st Viscount Hardinge",
+			"wiki": "Henry_Hardinge,_1st_Viscount_Hardinge",
+			"importance": 25,
+			"born": "1785-03-30",
+			"died": "1856-09-24",
+			"office": "Q641589",
+			"from": "1844-07-23",
+			"to": "1848-01-12"
+		},
+		{
+			"wd": "Q333117",
+			"name": "James Broun-Ramsay, 1st Marquess of Dalhousie",
+			"wiki": "James_Broun-Ramsay,_1st_Marquess_of_Dalhousie",
+			"importance": 29,
+			"born": "1812-04-22",
+			"died": "1860-12-19",
+			"office": "Q641589",
+			"from": "1848-01-12",
+			"to": "1856-02-28"
+		},
+		{
+			"wd": "Q335786",
+			"name": "Charles Canning, 1st Earl Canning",
+			"wiki": "Charles_Canning,_1st_Earl_Canning",
+			"importance": 30,
+			"born": "1812-12-14",
+			"died": "1862-06-17",
+			"office": "Q641589",
+			"from": "1856-02-28",
+			"to": "1862-03-21"
+		},
+		{
+			"wd": "Q335230",
+			"name": "James Bruce, 8th Earl of Elgin",
+			"wiki": "James_Bruce,_8th_Earl_of_Elgin",
+			"importance": 27,
+			"born": "1811-07-20",
+			"died": "1863-11-20",
+			"office": "Q641589",
+			"from": "1862-03-21",
+			"to": "1863-11-20"
+		},
+		{
+			"wd": "Q335230",
+			"name": "James Bruce, 8th Earl of Elgin",
+			"wiki": "James_Bruce,_8th_Earl_of_Elgin",
+			"importance": 27,
+			"born": "1811-07-20",
+			"died": "1863-11-20",
+			"office": "Q641589",
+			"from": "1862-03-21",
+			"to": "1863-11-20"
+		},
+		{
+			"wd": "Q336474",
+			"name": "Robert Napier, 1st Baron Napier of Magdala",
+			"wiki": "Robert_Napier,_1st_Baron_Napier_of_Magdala",
+			"importance": 18,
+			"born": "1810-12-06",
+			"died": "1890-01-14",
+			"office": "Q641589",
+			"from": "1863-11-21",
+			"to": "1863-12-02"
+		},
+		{
+			"wd": "Q2614140",
+			"name": "Richard Bourke, 6th Earl of Mayo",
+			"wiki": "Richard_Bourke,_6th_Earl_of_Mayo",
+			"importance": 17,
+			"born": "1822-02-21",
+			"died": "1872-02-08",
+			"office": "Q641589",
+			"from": "1869-01-12",
+			"to": "1872-02-08"
+		},
+		{
+			"wd": "Q6191751",
+			"name": "John Strachey",
+			"wiki": "John_Strachey_(civil_servant)",
+			"importance": 13,
+			"born": "1823-06-05",
+			"died": "1907-12-19",
+			"office": "Q641589",
+			"from": "1872-02-09",
+			"to": "1872-02-23"
+		},
+		{
+			"wd": "Q5482017",
+			"name": "Francis Napier, 10th Lord Napier",
+			"wiki": "Francis_Napier,_10th_Lord_Napier",
+			"importance": 14,
+			"born": "1819-09-15",
+			"died": "1898-12-19",
+			"office": "Q641589",
+			"from": "1872-02-24",
+			"to": "1872-05-03"
+		},
+		{
+			"wd": "Q337771",
+			"name": "Thomas Baring, 1st Earl of Northbrook",
+			"wiki": "Thomas_Baring,_1st_Earl_of_Northbrook",
+			"importance": 16,
+			"born": "1826-01-22",
+			"died": "1904-11-15",
+			"office": "Q641589",
+			"from": "1872",
+			"to": "1876"
+		},
+		{
+			"wd": "Q335493",
+			"name": "Robert Bulwer-Lytton, 1st Earl of Lytton",
+			"wiki": "Robert_Bulwer-Lytton,_1st_Earl_of_Lytton",
+			"importance": 28,
+			"born": "1831-11-08",
+			"died": "1891-11-24",
+			"office": "Q641589",
+			"from": "1876-04-12",
+			"to": "1880-06-08"
+		},
+		{
+			"wd": "Q333111",
+			"name": "George Robinson, 1st Marquess of Ripon",
+			"wiki": "George_Robinson,_1st_Marquess_of_Ripon",
+			"importance": 25,
+			"born": "1827-10-24",
+			"died": "1909-07-09",
+			"office": "Q641589",
+			"from": "1880",
+			"to": "1884"
+		},
+		{
+			"wd": "Q336374",
+			"name": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava",
+			"wiki": "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava",
+			"importance": 25,
+			"born": "1826-06-21",
+			"died": "1902-02-12",
+			"office": "Q641589",
+			"from": "1884-12-13",
+			"to": "1888-12-10"
+		},
+		{
+			"wd": "Q337386",
+			"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne",
+			"wiki": "Henry_Petty-Fitzmaurice,_5th_Marquess_of_Lansdowne",
+			"importance": 30,
+			"born": "1845-01-14",
+			"died": "1927-06-03",
+			"office": "Q641589",
+			"from": "1888-12-10",
+			"to": "1894-10-11"
+		},
+		{
+			"wd": "Q336771",
+			"name": "Victor Bruce, 9th Earl of Elgin",
+			"wiki": "Victor_Bruce,_9th_Earl_of_Elgin",
+			"importance": 22,
+			"born": "1849-05-16",
+			"died": "1917-01-18",
+			"office": "Q641589",
+			"from": "1894-01-21",
+			"to": "1899-01-06"
+		},
+		{
+			"wd": "Q271878",
+			"name": "George Curzon, 1st Marquess Curzon of Kedleston",
+			"wiki": "George_Curzon,_1st_Marquess_Curzon_of_Kedleston",
+			"importance": 63,
+			"born": "1859-01-11",
+			"died": "1925-03-20",
+			"office": "Q641589",
+			"from": "1899-01-06",
+			"to": "1905-11-18"
+		},
+		{
+			"wd": "Q12451642",
+			"name": "Q12451642",
+			"importance": 1,
+			"office": "Q641589",
+			"from": "1904"
+		},
+		{
+			"wd": "Q336280",
+			"name": "Gilbert Elliot-Murray-Kynynmound, 4th Earl of Minto",
+			"wiki": "Gilbert_Elliot-Murray-Kynynmound,_4th_Earl_of_Minto",
+			"importance": 22,
+			"born": "1845-07-09",
+			"died": "1914-03-01",
+			"office": "Q641589",
+			"from": "1905-11-18",
+			"to": "1910-11-23"
+		},
+		{
+			"wd": "Q335903",
+			"name": "Charles Hardinge, 1st Baron Hardinge of Penshurst",
+			"wiki": "Charles_Hardinge,_1st_Baron_Hardinge_of_Penshurst",
+			"importance": 22,
+			"born": "1858-06-20",
+			"died": "1944-08-02",
+			"office": "Q641589",
+			"from": "1910-11-23",
+			"to": "1916-04-04"
+		},
+		{
+			"wd": "Q336268",
+			"name": "Frederic Thesiger, 1st Viscount Chelmsford",
+			"wiki": "Frederic_Thesiger,_1st_Viscount_Chelmsford",
+			"importance": 23,
+			"born": "1868-08-12",
+			"died": "1933-04-01",
+			"office": "Q641589",
+			"from": "1916-04-04",
+			"to": "1921-04-02"
+		},
+		{
+			"wd": "Q336036",
+			"name": "Rufus Isaacs, 1st Marquess of Reading",
+			"wiki": "Rufus_Isaacs,_1st_Marquess_of_Reading",
+			"importance": 25,
+			"born": "1860-10-10",
+			"died": "1935-12-30",
+			"office": "Q641589",
+			"from": "1921-04-02",
+			"to": "1926-04-03"
+		},
+		{
+			"wd": "Q333426",
+			"name": "Edward Wood, 1st Earl of Halifax",
+			"wiki": "Edward_Wood,_1st_Earl_of_Halifax",
+			"importance": 44,
+			"born": "1881-04-16",
+			"died": "1959-12-23",
+			"office": "Q641589",
+			"from": "1926-04-03",
+			"to": "1931-04-18"
+		},
+		{
+			"wd": "Q603107",
+			"name": "Freeman Freeman-Thomas, 1st Marquess of Willingdon",
+			"wiki": "Freeman_Freeman-Thomas,_1st_Marquess_of_Willingdon",
+			"importance": 23,
+			"born": "1866-09-12",
+			"died": "1941-08-12",
+			"office": "Q641589",
+			"from": "1931-04-18",
+			"to": "1936-04-18"
+		},
+		{
+			"wd": "Q2914941",
+			"name": "Victor Hope, 2nd Marquess of Linlithgow",
+			"wiki": "Victor_Hope,_2nd_Marquess_of_Linlithgow",
+			"importance": 27,
+			"born": "1887-09-24",
+			"died": "1952-01-05",
+			"office": "Q641589",
+			"from": "1936-04-18",
+			"to": "1943-10-01"
+		},
+		{
+			"wd": "Q315540",
+			"name": "Archibald Wavell, 1st Earl Wavell",
+			"wiki": "Archibald_Wavell,_1st_Earl_Wavell",
+			"importance": 50,
+			"born": "1883-05-05",
+			"died": "1950-05-24",
+			"office": "Q641589",
+			"from": "1943-10-01",
+			"to": "1947-02-21"
+		},
+		{
+			"wd": "Q280856",
+			"name": "George VI",
+			"wiki": "George_VI",
+			"importance": 121,
+			"born": "1895-12-14",
+			"died": "1952-02-06",
+			"office": "Q116195778",
+			"from": "1947-08-15",
+			"to": "1950-01-26"
+		},
+		{
+			"wd": "Q157068",
+			"name": "Louis Mountbatten, 1st Earl Mountbatten of Burma",
+			"wiki": "Lord_Mountbatten",
+			"importance": 66,
+			"born": "1900-06-25",
+			"died": "1979-08-27",
+			"office": "Q641589",
+			"from": "1947-08-15",
+			"to": "1948-06-21"
+		},
+		{
+			"wd": "Q378404",
+			"name": "C. Rajagopalachari",
+			"wiki": "C._Rajagopalachari",
+			"importance": 48,
+			"born": "1878-12-10",
+			"died": "1972-12-25",
+			"office": "Q641589",
+			"from": "1948-06-21",
+			"to": "1950-01-26"
+		},
+		{
+			"wd": "Q336268",
+			"name": "Frederic Thesiger, 1st Viscount Chelmsford",
+			"wiki": "Frederic_Thesiger,_1st_Viscount_Chelmsford",
+			"importance": 23,
+			"born": "1868-08-12",
+			"died": "1933-04-01",
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q335224",
+			"name": "George Eden, 1st Earl of Auckland",
+			"wiki": "George_Eden,_1st_Earl_of_Auckland",
+			"importance": 23,
+			"born": "1784-08-25",
+			"died": "1849-01-01",
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q337386",
+			"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne",
+			"wiki": "Henry_Petty-Fitzmaurice,_5th_Marquess_of_Lansdowne",
+			"importance": 30,
+			"born": "1845-01-14",
+			"died": "1927-06-03",
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q12451644",
+			"name": "Q12451644",
+			"importance": 1,
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q12451650",
+			"name": "Q12451650",
+			"importance": 1,
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q12451653",
+			"name": "Q12451653",
+			"importance": 1,
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q12451655",
+			"name": "Q12451655",
+			"importance": 1,
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q25585784",
+			"name": "Q25585784",
+			"importance": 1,
+			"born": "1738",
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q594881",
+			"name": "William Denison",
+			"wiki": "William_Denison",
+			"importance": 15,
+			"born": "1804-05-03",
+			"died": "1871-01-19",
+			"office": "Q641589"
+		},
+		{
+			"wd": "Q8020346",
+			"name": "William Wilberforce Bird",
+			"wiki": "William_Wilberforce_Bird_(governor)",
+			"importance": 8,
+			"born": "1784",
+			"died": "1857-06-01",
+			"office": "Q641589"
+		}
+	]
+}

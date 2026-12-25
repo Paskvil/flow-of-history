@@ -1,0 +1,23 @@
+{
+	"wd": "Q2039087",
+	"name": "Chandelas of Jejakabhukti",
+	"wiki": "Chandela_Empire",
+	"importance": 27,
+	"from": "831",
+	"to": "1311",
+	"point": [
+		79.925493888,
+		24.852796111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5324"
+		}
+	]
+}

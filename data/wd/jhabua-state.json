@@ -1,0 +1,23 @@
+{
+	"wd": "Q1688822",
+	"name": "Jhabua State",
+	"wiki": "Jhabua_State",
+	"importance": 10,
+	"from": "1584",
+	"to": "1948",
+	"point": [
+		74.6,
+		22.77
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

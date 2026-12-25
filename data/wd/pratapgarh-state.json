@@ -1,0 +1,19 @@
+{
+	"wd": "Q175934",
+	"name": "Pratapgarh State",
+	"wiki": "Pratapgarh_State",
+	"importance": 10,
+	"from": "1775",
+	"to": "1949",
+	"point": [
+		74.8,
+		24.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

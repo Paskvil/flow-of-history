@@ -211,6 +211,17 @@
 		]
 	},
 	{
+		"wd": "Q7510123",
+		"name": "Siege of Kabul",
+		"wiki": "Siege_of_Kabul_(1504)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1504",
+		"parts": [
+			"arghun-dynasty"
+		]
+	},
+	{
 		"wd": "Q4373383",
 		"name": "Mamluk–Portuguese conflicts",
 		"wiki": "Mamluk–Portuguese_conflicts",
@@ -353,6 +364,7 @@
 		"kind": "battle",
 		"from": "1508-03",
 		"parts": [
+			"gujarat-sultanate",
 			"kingdom-of-portugal",
 			"mamluk-sultanate"
 		],
@@ -379,6 +391,7 @@
 		"kind": "battle",
 		"from": "1509-02-03",
 		"parts": [
+			"gujarat-sultanate",
 			"mamluk-sultanate",
 			"portugal"
 		]
@@ -716,7 +729,7 @@
 		"wd": "Q4203073",
 		"name": "Ottoman–Persian Wars",
 		"wiki": "Ottoman–Persian_Wars",
-		"importance": 28,
+		"importance": 29,
 		"kind": "war",
 		"from": "1514",
 		"to": "1823",
@@ -1224,6 +1237,18 @@
 		"to": "1526-09",
 		"parts": [
 			"hispanic-monarchy-political-entity"
+		]
+	},
+	{
+		"wd": "Q605321",
+		"name": "Battle of Panipat",
+		"wiki": "First_Battle_of_Panipat",
+		"importance": 47,
+		"kind": "battle",
+		"from": "1526-05-11",
+		"parts": [
+			"delhi-sultanate",
+			"mughal-empire"
 		]
 	},
 	{
@@ -1863,6 +1888,7 @@
 		"to": "1557",
 		"parts": [
 			"ethiopian-empire",
+			"gujarat-sultanate",
 			"kingdom-of-hormuz",
 			"ottoman-empire",
 			"portuguese-empire"
@@ -1893,6 +1919,7 @@
 		"from": "1538-08",
 		"to": "1538-11",
 		"parts": [
+			"gujarat-sultanate",
 			"ottoman-empire",
 			"portuguese-empire"
 		],
@@ -3951,6 +3978,7 @@
 		"kind": "war",
 		"from": "1591",
 		"parts": [
+			"jaffna-kingdom",
 			"portuguese-empire"
 		]
 	},

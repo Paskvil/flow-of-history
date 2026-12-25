@@ -1,0 +1,23 @@
+{
+	"wd": "Q917553",
+	"name": "Patiala State",
+	"wiki": "Patiala_State",
+	"importance": 21,
+	"from": "1761-03-29",
+	"to": "1947-08-15",
+	"point": [
+		77.6333,
+		31.1167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

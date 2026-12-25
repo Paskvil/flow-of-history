@@ -1,0 +1,127 @@
+{
+	"wd": "Q1589163",
+	"name": "Kingdom of Kotte",
+	"wiki": "Kingdom_of_Kotte",
+	"importance": 19,
+	"from": "1412",
+	"to": "1597",
+	"point": [
+		79.916388888,
+		6.9
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1530762"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q3136850"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6412581"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q47494268",
+			"name": "King of Kotte",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q7134858",
+			"name": "Parakramabahu VI",
+			"wiki": "Parakramabahu_VI",
+			"importance": 7,
+			"born": "1412",
+			"died": "1467",
+			"office": "Q47494268",
+			"from": "1410",
+			"to": "1467"
+		},
+		{
+			"wd": "Q6167442",
+			"name": "Jayabahu II of Kotte",
+			"wiki": "Jayabahu_II",
+			"importance": 4,
+			"died": "1472",
+			"office": "Q47494268",
+			"from": "1467",
+			"to": "1470"
+		},
+		{
+			"wd": "Q4902303",
+			"name": "Bhuvanekabahu VI of Kotte",
+			"wiki": "Bhuvanekabahu_VI",
+			"importance": 6,
+			"died": "1480",
+			"office": "Q47494268",
+			"from": "1470",
+			"to": "1478"
+		},
+		{
+			"wd": "Q7134857",
+			"name": "Parakramabahu VII of Kotte",
+			"wiki": "Parakramabahu_VII",
+			"importance": 3,
+			"office": "Q47494268",
+			"from": "1478",
+			"to": "1484"
+		},
+		{
+			"wd": "Q7134856",
+			"name": "Parakramabahu VIII of Kotte",
+			"wiki": "Parakramabahu_VIII",
+			"importance": 3,
+			"office": "Q47494268",
+			"from": "1484",
+			"to": "1518"
+		},
+		{
+			"wd": "Q5269240",
+			"name": "Dharma Parakramabahu IX of Kotte",
+			"wiki": "Parakramabahu_IX",
+			"importance": 4,
+			"office": "Q47494268",
+			"from": "1508",
+			"to": "1528"
+		},
+		{
+			"wd": "Q7929256",
+			"name": "Vijayabahu VII of Kotte",
+			"wiki": "Vijayabahu_VI",
+			"importance": 6,
+			"born": "1445",
+			"died": "1521",
+			"office": "Q47494268",
+			"from": "1509",
+			"to": "1521"
+		},
+		{
+			"wd": "Q4902299",
+			"name": "Bhuvanekabahu VII of Kotte",
+			"wiki": "Bhuvanaikabahu_VII",
+			"importance": 4,
+			"born": "1468",
+			"died": "1551-01",
+			"office": "Q47494268",
+			"from": "1521",
+			"to": "1551"
+		},
+		{
+			"wd": "Q370824",
+			"name": "Dharmapala of Kotte",
+			"wiki": "Dharmapala_of_Kotte",
+			"importance": 5,
+			"born": "1541",
+			"died": "1597-05-27",
+			"office": "Q47494268",
+			"from": "1551",
+			"to": "1597"
+		}
+	]
+}

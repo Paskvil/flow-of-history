@@ -24,6 +24,12 @@
 			"from": "1949-04-04"
 		},
 		{
+			"wd": "Q7184",
+			"name": "NATO",
+			"wiki": "NATO",
+			"from": "1949-08-24"
+		},
+		{
 			"wd": "Q458",
 			"name": "European Union",
 			"wiki": "European_Union",
@@ -34,12 +40,6 @@
 			"name": "eurozone",
 			"wiki": "Eurozone",
 			"from": "1999-01-01"
-		},
-		{
-			"wd": "Q7184",
-			"name": "NATO",
-			"wiki": "NATO",
-			"from": "2004-03-29"
 		},
 		{
 			"wd": "Q329888",

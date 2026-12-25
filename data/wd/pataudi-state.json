@@ -1,0 +1,30 @@
+{
+	"wd": "Q17991935",
+	"name": "Pataudi",
+	"wiki": "Pataudi_State",
+	"importance": 15,
+	"from": "1804",
+	"to": "1947",
+	"point": [
+		76.78,
+		28.32
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q6982785",
+			"name": "Nawab of Pataudi",
+			"via": "P1906"
+		}
+	]
+}

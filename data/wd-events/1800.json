@@ -410,6 +410,18 @@
 		]
 	},
 	{
+		"wd": "Q233642",
+		"name": "Second Anglo-Maratha War",
+		"wiki": "Second_Anglo-Maratha_War",
+		"importance": 26,
+		"kind": "war",
+		"from": "1803",
+		"to": "1805",
+		"parts": [
+			"maratha-empire"
+		]
+	},
+	{
 		"wd": "Q4197178",
 		"name": "Irish Rebellion of 1803",
 		"wiki": "Irish_rebellion_of_1803",
@@ -429,6 +441,9 @@
 		"from": "1803-09-11",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -440,6 +455,9 @@
 		"from": "1803-09-23",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -463,6 +481,9 @@
 		"from": "1803-11-01",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -474,6 +495,9 @@
 		"from": "1803-11-29",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -598,6 +622,9 @@
 		"from": "1804-11-13",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -610,6 +637,9 @@
 		"to": "1805-02-22",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q233642"
 		]
 	},
 	{
@@ -4005,6 +4035,21 @@
 		]
 	},
 	{
+		"wd": "Q195378",
+		"name": "Anglo-Nepalese War",
+		"wiki": "Anglo-Nepalese_War",
+		"importance": 34,
+		"kind": "war",
+		"from": "1814",
+		"to": "1816",
+		"parts": [
+			"garhwal-kingdom",
+			"kingdom-of-nepal",
+			"kingdom-of-sikkim",
+			"patiala-state"
+		]
+	},
+	{
 		"wd": "Q1793109",
 		"name": "Battle of Chippawa",
 		"wiki": "Battle_of_Chippawa",
@@ -4151,6 +4196,9 @@
 		"to": "1814-11-30",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q195378"
 		]
 	},
 	{
@@ -4308,7 +4356,8 @@
 		"kind": "treaty",
 		"from": "1815-12-02",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"kingdom-of-nepal"
 		]
 	},
 	{
@@ -4417,7 +4466,22 @@
 		"from": "1817-11",
 		"to": "1818-02",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"maratha-empire"
+		]
+	},
+	{
+		"wd": "Q3630511",
+		"name": "Battle of Koregaon",
+		"wiki": "Battle_of_Koregaon",
+		"importance": 14,
+		"kind": "battle",
+		"from": "1818-01-01",
+		"parts": [
+			"maratha-empire"
+		],
+		"partOf": [
+			"Q617210"
 		]
 	},
 	{
@@ -5494,7 +5558,7 @@
 		"wd": "Q7510082",
 		"name": "First Herat War",
 		"wiki": "First_Herat_War",
-		"importance": 6,
+		"importance": 7,
 		"kind": "siege",
 		"from": "1837-11-13",
 		"to": "1838-09-09",
@@ -5651,7 +5715,7 @@
 		"wd": "Q1010245",
 		"name": "Battle of Ghazni",
 		"wiki": "Battle_of_Ghazni",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1839-07-23",
 		"parts": [
@@ -6109,6 +6173,18 @@
 		]
 	},
 	{
+		"wd": "Q582584",
+		"name": "First Anglo-Sikh War",
+		"wiki": "First_Anglo-Sikh_War",
+		"importance": 36,
+		"kind": "war",
+		"from": "1845-12-11",
+		"to": "1846-03-09",
+		"parts": [
+			"sikh-empire"
+		]
+	},
+	{
 		"wd": "Q910528",
 		"name": "Battle of Mudki",
 		"wiki": "Battle_of_Mudki",
@@ -6117,6 +6193,24 @@
 		"from": "1845-12-18",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q582584"
+		]
+	},
+	{
+		"wd": "Q116222",
+		"name": "Battle of Ferozeshah",
+		"wiki": "Battle_of_Ferozeshah",
+		"importance": 10,
+		"kind": "battle",
+		"from": "1845-12-21",
+		"to": "1845-12-22",
+		"parts": [
+			"sikh-empire"
+		],
+		"partOf": [
+			"Q582584"
 		]
 	},
 	{
@@ -6127,7 +6221,11 @@
 		"kind": "battle",
 		"from": "1846-01-28",
 		"parts": [
+			"sikh-empire",
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q582584"
 		]
 	},
 	{
@@ -6139,6 +6237,9 @@
 		"from": "1846-02-10",
 		"parts": [
 			"united-kingdom-of-great-britain-and-ireland"
+		],
+		"partOf": [
+			"Q582584"
 		]
 	},
 	{
@@ -6350,6 +6451,7 @@
 		"kind": "battle",
 		"from": "1849-01-13",
 		"parts": [
+			"sikh-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
 	},
@@ -6725,6 +6827,7 @@
 		"from": "1855-04",
 		"to": "1856-03",
 		"parts": [
+			"kingdom-of-nepal",
 			"tibet-1912-1951"
 		]
 	},
@@ -6900,7 +7003,10 @@
 		"from": "1857-05-10",
 		"to": "1858-06-20",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"gwalior-state",
+			"kingdom-of-nepal",
+			"oudh-state"
 		]
 	},
 	{
@@ -6912,6 +7018,7 @@
 		"from": "1857-06-08",
 		"to": "1857-09-21",
 		"parts": [
+			"mughal-empire",
 			"united-kingdom-of-great-britain-and-ireland"
 		],
 		"partOf": [
@@ -7361,6 +7468,19 @@
 		],
 		"partOf": [
 			"Q154981"
+		]
+	},
+	{
+		"wd": "Q2564664",
+		"name": "Bhutan War",
+		"wiki": "Duar_War",
+		"importance": 17,
+		"kind": "battle",
+		"from": "1864",
+		"to": "1865",
+		"parts": [
+			"bhutan",
+			"british-raj"
 		]
 	},
 	{
@@ -8412,7 +8532,7 @@
 		"wd": "Q370307",
 		"name": "Battle of Kandahar",
 		"wiki": "Battle_of_Kandahar_(1880)",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1880-09-01",
 		"parts": [
@@ -8554,6 +8674,7 @@
 		"to": "1882-09",
 		"parts": [
 			"british-empire",
+			"british-raj",
 			"egypt",
 			"united-kingdom-of-great-britain-and-ireland"
 		]
@@ -8772,7 +8893,7 @@
 		"wd": "Q2993585",
 		"name": "Panjdeh Incident",
 		"wiki": "Panjdeh_incident",
-		"importance": 14,
+		"importance": 15,
 		"kind": "war",
 		"from": "1885-02",
 		"to": "1885-03-30",
@@ -9384,6 +9505,41 @@
 		]
 	},
 	{
+		"wd": "Q17025641",
+		"name": "Tirah Campaign",
+		"wiki": "Tirah_campaign",
+		"importance": 6,
+		"kind": "war",
+		"from": "1897",
+		"to": "1898",
+		"parts": [
+			"british-raj"
+		]
+	},
+	{
+		"wd": "Q64879",
+		"name": "Siege of Malakand",
+		"wiki": "Siege_of_Malakand",
+		"importance": 16,
+		"kind": "siege",
+		"from": "1897-07-26",
+		"to": "1897-08-02",
+		"parts": [
+			"british-raj"
+		]
+	},
+	{
+		"wd": "Q383067",
+		"name": "Battle of Saragarhi",
+		"wiki": "Battle_of_Saragarhi",
+		"importance": 25,
+		"kind": "battle",
+		"from": "1897-09-12",
+		"parts": [
+			"british-raj"
+		]
+	},
+	{
 		"wd": "Q495833",
 		"name": "Treaty of Constantinople",
 		"wiki": "Treaty_of_Constantinople_(1897)",
@@ -9701,7 +9857,9 @@
 		"from": "1899-10-23",
 		"to": "1902-05-31",
 		"parts": [
-			"british-empire"
+			"british-ceylon",
+			"british-empire",
+			"british-raj"
 		]
 	},
 	{

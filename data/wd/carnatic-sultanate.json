@@ -1,0 +1,27 @@
+{
+	"wd": "Q3277580",
+	"name": "Carnatic state",
+	"wiki": "Carnatic_Sultanate",
+	"importance": 22,
+	"from": "1692",
+	"to": "1855",
+	"point": [
+		79,
+		10.18
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1795328"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q955977"
+		}
+	]
+}

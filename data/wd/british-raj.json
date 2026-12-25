@@ -1,0 +1,138 @@
+{
+	"wd": "Q129286",
+	"name": "British Raj",
+	"wiki": "British_Raj",
+	"importance": 109,
+	"from": "1858",
+	"to": "1947-08-15",
+	"point": [
+		88.337777777,
+		22.541111111
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus",
+		"south.east",
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2376315"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q843"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1335260"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1678787"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2001966"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28913445"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q6427080"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5352166",
+			"name": "Emperor of India",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q9439",
+			"name": "Victoria",
+			"wiki": "Queen_Victoria",
+			"importance": 178,
+			"born": "1819-05-24",
+			"died": "1901-01-22",
+			"office": "Q5352166",
+			"from": "1876-05-01",
+			"to": "1901-01-22"
+		},
+		{
+			"wd": "Q20875",
+			"name": "Edward VII",
+			"wiki": "Edward_VII",
+			"importance": 108,
+			"born": "1841-11-09",
+			"died": "1910-05-06",
+			"office": "Q5352166",
+			"from": "1901-01-22",
+			"to": "1910-05-06"
+		},
+		{
+			"wd": "Q269412",
+			"name": "George V",
+			"wiki": "George_V",
+			"importance": 109,
+			"born": "1865-06-03",
+			"died": "1936-01-20",
+			"office": "Q5352166",
+			"from": "1910-05-06",
+			"to": "1936-01-20"
+		},
+		{
+			"wd": "Q590227",
+			"name": "Edward VIII",
+			"wiki": "Edward_VIII",
+			"importance": 109,
+			"born": "1894-06-23",
+			"died": "1972-05-28",
+			"office": "Q5352166",
+			"from": "1936-01-20",
+			"to": "1936-12-11"
+		},
+		{
+			"wd": "Q280856",
+			"name": "George VI",
+			"wiki": "George_VI",
+			"importance": 121,
+			"born": "1895-12-14",
+			"died": "1952-02-06",
+			"office": "Q5352166",
+			"from": "1936-12-11",
+			"to": "1948-06"
+		},
+		{
+			"wd": "Q2724621",
+			"name": "Mayurasharma",
+			"wiki": "Mayuravarma",
+			"importance": 7,
+			"born": "345",
+			"died": "365",
+			"office": "Q5352166"
+		}
+	]
+}

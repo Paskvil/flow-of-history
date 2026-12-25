@@ -1,0 +1,19 @@
+{
+	"wd": "Q810557",
+	"name": "Bastar State",
+	"wiki": "Bastar_State",
+	"importance": 10,
+	"from": "1853",
+	"to": "1948",
+	"point": [
+		83.2,
+		20.083
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

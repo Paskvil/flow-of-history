@@ -1,0 +1,23 @@
+{
+	"wd": "Q1172600",
+	"name": "Datia State",
+	"wiki": "Datia_State",
+	"importance": 12,
+	"from": "1626",
+	"to": "1950",
+	"point": [
+		78.46666667,
+		25.68333333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2206266"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

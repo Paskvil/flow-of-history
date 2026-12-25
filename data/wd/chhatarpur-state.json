@@ -1,0 +1,19 @@
+{
+	"wd": "Q1071493",
+	"name": "Chhatarpur State",
+	"wiki": "Chhatarpur_State",
+	"importance": 10,
+	"from": "1785",
+	"to": "1950",
+	"point": [
+		79.5822,
+		24.9157
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

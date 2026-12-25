@@ -1,0 +1,19 @@
+{
+	"wd": "Q11927544",
+	"name": "Jhansi State",
+	"wiki": "Jhansi_State",
+	"importance": 11,
+	"from": "1804",
+	"to": "1853",
+	"point": [
+		78.575555555,
+		25.458055555
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

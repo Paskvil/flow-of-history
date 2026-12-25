@@ -157,7 +157,7 @@
 		"wd": "Q19646470",
 		"name": "United States invasion of Afghanistan",
 		"wiki": "United_States_invasion_of_Afghanistan",
-		"importance": 18,
+		"importance": 19,
 		"kind": "war",
 		"from": "2001-10-07",
 		"to": "2001-12-17",
@@ -199,7 +199,8 @@
 		"from": "2001-11-08",
 		"parts": [
 			"israel",
-			"japan"
+			"japan",
+			"sri-lanka"
 		]
 	},
 	{
@@ -538,6 +539,7 @@
 			"liechtenstein",
 			"lithuania",
 			"luxembourg",
+			"maldives",
 			"malta",
 			"monaco",
 			"norway",
@@ -1022,6 +1024,7 @@
 			"france",
 			"germany",
 			"greece",
+			"india",
 			"iran",
 			"jordan",
 			"lebanon",
@@ -1029,6 +1032,7 @@
 			"luxembourg",
 			"moldova",
 			"mongolia",
+			"nepal",
 			"north-korea",
 			"norway",
 			"poland",
@@ -1240,6 +1244,7 @@
 			"czech-republic",
 			"france",
 			"germany",
+			"india",
 			"iran",
 			"japan",
 			"russia",
@@ -1442,10 +1447,13 @@
 		"from": "2017-09-20",
 		"parts": [
 			"austria",
+			"bangladesh",
 			"france",
 			"kazakhstan",
 			"liechtenstein",
+			"maldives",
 			"malta",
+			"nepal",
 			"palestine",
 			"republic-of-ireland",
 			"san-marino"
@@ -1785,6 +1793,7 @@
 		"kind": "treaty",
 		"from": "2022-05-23",
 		"parts": [
+			"india",
 			"japan",
 			"south-korea"
 		]
@@ -1879,6 +1888,7 @@
 		"from": "2023-03-04",
 		"parts": [
 			"austria",
+			"bangladesh",
 			"belgium",
 			"bulgaria",
 			"china",
@@ -1892,13 +1902,16 @@
 			"germany",
 			"greece",
 			"hungary",
+			"india",
 			"italy",
 			"kingdom-of-the-netherlands",
 			"latvia",
 			"lithuania",
 			"luxembourg",
+			"maldives",
 			"malta",
 			"monaco",
+			"nepal",
 			"norway",
 			"palestine",
 			"poland",
@@ -2186,7 +2199,19 @@
 		"kind": "war",
 		"from": "2026-10-10",
 		"parts": [
+			"india",
 			"pakistan"
+		]
+	},
+	{
+		"wd": "Q137911198",
+		"name": "India–European Union Free Trade Agreement",
+		"wiki": "India–European_Union_Free_Trade_Agreement",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "2026-12-16",
+		"parts": [
+			"india"
 		]
 	}
 ]

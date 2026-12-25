@@ -1,0 +1,183 @@
+{
+	"wd": "Q1530762",
+	"name": "Kingdom of Kandy",
+	"wiki": "Kingdom_of_Kandy",
+	"importance": 24,
+	"from": "1469",
+	"to": "1815",
+	"point": [
+		80.635,
+		7.293055555
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q918153"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1589163"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3136850"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q47494356",
+			"name": "King of Kandy",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3522578",
+			"name": "Sena Sammatha Wickramabahu of Kandy",
+			"wiki": "Senasammata_Vikramabahu",
+			"importance": 6,
+			"office": "Q47494356",
+			"from": "1469",
+			"to": "1511"
+		},
+		{
+			"wd": "Q16849834",
+			"name": "Jayaweera Astana of Kandy",
+			"wiki": "Jayavira",
+			"importance": 5,
+			"died": "1552",
+			"office": "Q47494356",
+			"from": "1511",
+			"to": "1552"
+		},
+		{
+			"wd": "Q6368216",
+			"name": "Karaliyadde Bandara of Kandy",
+			"wiki": "Karalliyadde_Bandara",
+			"importance": 7,
+			"died": "1592",
+			"office": "Q47494356",
+			"from": "1552",
+			"to": "1582"
+		},
+		{
+			"wd": "Q5293787",
+			"name": "Dona Catherina of Kandy",
+			"wiki": "Kusumasana_Devi",
+			"importance": 11,
+			"born": "1560~d",
+			"died": "1613-07-10",
+			"office": "Q47494356",
+			"from": "1581",
+			"to": "1581"
+		},
+		{
+			"wd": "Q3289754",
+			"name": "Rajasinha I of Sitawaka",
+			"wiki": "Rajasinha_I",
+			"importance": 9,
+			"born": "1544",
+			"died": "1593-03-17",
+			"office": "Q47494356",
+			"from": "1581",
+			"to": "1591"
+		},
+		{
+			"wd": "Q3529329",
+			"name": "Vimaladharmasuriya I of Kandy",
+			"wiki": "Vimaladharmasuriya_I",
+			"importance": 9,
+			"born": "1550~c",
+			"died": "1604",
+			"office": "Q47494356",
+			"from": "1592",
+			"to": "1604"
+		},
+		{
+			"wd": "Q7449987",
+			"name": "Senarat of Kandy",
+			"wiki": "Senarat",
+			"importance": 5,
+			"died": "1635",
+			"office": "Q47494356",
+			"from": "1604",
+			"to": "1635"
+		},
+		{
+			"wd": "Q3454159",
+			"name": "Rajasinghe II of Kandy",
+			"wiki": "Rajasinha_II",
+			"importance": 8,
+			"born": "1608",
+			"died": "1687-12-06",
+			"office": "Q47494356",
+			"from": "1635",
+			"to": "1687"
+		},
+		{
+			"wd": "Q7931265",
+			"name": "Vimaladharmasurya II of Kandy",
+			"wiki": "Vimaladharmasuriya_II",
+			"importance": 6,
+			"born": "1650~c",
+			"died": "1707-06-04",
+			"office": "Q47494356",
+			"from": "1687",
+			"to": "1707"
+		},
+		{
+			"wd": "Q7933552",
+			"name": "Vira Narendra Sinha of Kandy",
+			"wiki": "Vira_Narendra_Sinha",
+			"importance": 5,
+			"born": "1707",
+			"died": "1739-05-13",
+			"office": "Q47494356",
+			"from": "1707",
+			"to": "1739"
+		},
+		{
+			"wd": "Q7586336",
+			"name": "Sri Vijaya Rajasinha of Kandy",
+			"wiki": "Sri_Vijaya_Rajasinha",
+			"importance": 6,
+			"died": "1747-08-11",
+			"office": "Q47494356",
+			"from": "1739-05-13",
+			"to": "1747-08-11"
+		},
+		{
+			"wd": "Q6416215",
+			"name": "Kirti Sri Rajasinha of Kandy",
+			"wiki": "Kirti_Sri_Rajasinha",
+			"importance": 5,
+			"born": "1734",
+			"died": "1782-01-02",
+			"office": "Q47494356",
+			"from": "1747-08-11",
+			"to": "1782-01-02"
+		},
+		{
+			"wd": "Q7285609",
+			"name": "Rajadhi Rajasinha of Kandy",
+			"wiki": "Sri_Rajadhi_Rajasinha",
+			"importance": 6,
+			"died": "1798-07-26",
+			"office": "Q47494356",
+			"from": "1782-01-02",
+			"to": "1798-07-26"
+		},
+		{
+			"wd": "Q785131",
+			"name": "Sri Vikrama Rajasinha of Kandy",
+			"wiki": "Sri_Vikrama_Rajasinha",
+			"importance": 14,
+			"born": "1780",
+			"died": "1832-01-30",
+			"office": "Q47494356",
+			"from": "1798-08-12",
+			"to": "1815-02-10"
+		}
+	]
+}

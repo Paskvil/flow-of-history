@@ -1,0 +1,19 @@
+{
+	"wd": "Q807288",
+	"name": "Baraundha State",
+	"wiki": "Baraundha",
+	"importance": 10,
+	"from": "1169",
+	"to": "1950",
+	"point": [
+		80.63333333,
+		25.05
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

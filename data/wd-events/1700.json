@@ -35,6 +35,17 @@
 		]
 	},
 	{
+		"wd": "Q5452501",
+		"name": "Battle of Anandpur",
+		"wiki": "Battle_of_Anandpur_(1700)",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1700",
+		"parts": [
+			"mughal-empire"
+		]
+	},
+	{
 		"wd": "Q732064",
 		"name": "Treaty of Constantinople",
 		"wiki": "Treaty_of_Constantinople_(1700)",
@@ -99,7 +110,7 @@
 	},
 	{
 		"wd": "Q30742449",
-		"name": "Battle of Chelif",
+		"name": "battle of Chelif",
 		"wiki": "Battle_of_Chelif",
 		"importance": 5,
 		"kind": "battle",
@@ -916,10 +927,21 @@
 		]
 	},
 	{
+		"wd": "Q21244901",
+		"name": "Battle of Chappar Chiri",
+		"wiki": "Battle_of_Chappar_Chiri",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1710-05-12",
+		"parts": [
+			"mughal-empire"
+		]
+	},
+	{
 		"wd": "Q3823067",
 		"name": "Treaty of Hanover",
 		"wiki": "Treaty_of_Hanover_(1710)",
-		"importance": 7,
+		"importance": 8,
 		"kind": "treaty",
 		"from": "1710-07-03",
 		"parts": [
@@ -1260,10 +1282,23 @@
 		]
 	},
 	{
+		"wd": "Q85801095",
+		"name": "Siege of Nauplia",
+		"wiki": "Siege_of_Nauplia_(1715)",
+		"importance": 5,
+		"kind": "siege",
+		"from": "1715-07-12",
+		"to": "1715-07-20",
+		"parts": [
+			"ottoman-empire",
+			"republic-of-venice"
+		]
+	},
+	{
 		"wd": "Q819975",
 		"name": "Battle of Rügen",
 		"wiki": "Battle_of_Rügen_(1715)",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1715-08-08",
 		"parts": [
@@ -1603,7 +1638,7 @@
 		"wd": "Q5037074",
 		"name": "Capture of Vigo and Pontevedra",
 		"wiki": "Capture_of_Vigo_and_Pontevedra",
-		"importance": 9,
+		"importance": 10,
 		"kind": "battle",
 		"from": "1719-10-10",
 		"parts": [
@@ -2069,7 +2104,10 @@
 		"from": "1738-05-10",
 		"to": "1740",
 		"parts": [
-			"afsharid-iran"
+			"afsharid-iran",
+			"hyderabad-state",
+			"mughal-empire",
+			"oudh-state"
 		]
 	},
 	{
@@ -2092,7 +2130,8 @@
 		"kind": "battle",
 		"from": "1738-11-26",
 		"parts": [
-			"afsharid-iran"
+			"afsharid-iran",
+			"mughal-empire"
 		],
 		"partOf": [
 			"Q6957844"
@@ -2107,6 +2146,7 @@
 		"from": "1739-02-17",
 		"to": "1739-05-16",
 		"parts": [
+			"maratha-empire",
 			"portuguese-empire"
 		]
 	},
@@ -2174,6 +2214,18 @@
 		"parts": [
 			"kingdom-of-great-britain",
 			"spain"
+		]
+	},
+	{
+		"wd": "Q1849379",
+		"name": "Travancore–Dutch War",
+		"wiki": "Travancore–Dutch_War",
+		"importance": 7,
+		"kind": "war",
+		"from": "1739-11-12",
+		"to": "1753-08-15",
+		"parts": [
+			"travancore"
 		]
 	},
 	{
@@ -2312,6 +2364,20 @@
 		"parts": [
 			"russian-empire",
 			"sweden"
+		]
+	},
+	{
+		"wd": "Q2663849",
+		"name": "Battle of Colachel",
+		"wiki": "Battle_of_Colachel",
+		"importance": 7,
+		"kind": "battle",
+		"from": "1741-08-10",
+		"parts": [
+			"travancore"
+		],
+		"partOf": [
+			"Q1849379"
 		]
 	},
 	{
@@ -2639,7 +2705,8 @@
 		"to": "1763",
 		"parts": [
 			"kingdom-of-france",
-			"kingdom-of-great-britain"
+			"kingdom-of-great-britain",
+			"mughal-empire"
 		],
 		"partOf": [
 			"Q33143"
@@ -2671,6 +2738,17 @@
 		"parts": [
 			"france",
 			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q4870217",
+		"name": "Battle of Adyar",
+		"wiki": "Battle_of_Adyar",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1746-10-24",
+		"parts": [
+			"carnatic-sultanate"
 		]
 	},
 	{
@@ -2758,7 +2836,11 @@
 		"from": "1748",
 		"to": "1767",
 		"parts": [
-			"durrani-empire"
+			"durrani-empire",
+			"kingdom-of-amber",
+			"maratha-empire",
+			"mughal-empire",
+			"sikh-confederacy"
 		]
 	},
 	{
@@ -2804,6 +2886,21 @@
 		"parts": [
 			"kingdom-of-france",
 			"kingdom-of-great-britain"
+		]
+	},
+	{
+		"wd": "Q233601",
+		"name": "Second Carnatic War",
+		"wiki": "Second_Carnatic_War",
+		"importance": 7,
+		"kind": "war",
+		"from": "1749",
+		"to": "1754",
+		"parts": [
+			"mughal-empire"
+		],
+		"partOf": [
+			"Q976827"
 		]
 	},
 	{
@@ -3020,6 +3117,7 @@
 		"from": "1756-05-17",
 		"to": "1763-02-15",
 		"parts": [
+			"bengal-sultanate",
 			"electorate-of-bavaria",
 			"electorate-of-hanover",
 			"electorate-of-saxony",
@@ -3031,6 +3129,7 @@
 			"kingdom-of-portugal",
 			"kingdom-of-prussia",
 			"landgraviate-of-hesse-kassel",
+			"mughal-empire",
 			"principality-of-brunswick-wolfenbuttel",
 			"russian-empire",
 			"schaumburg-lippe",
@@ -3164,6 +3263,18 @@
 		],
 		"partOf": [
 			"Q33143"
+		]
+	},
+	{
+		"wd": "Q17016230",
+		"name": "Batte of Delhi",
+		"wiki": "Battle_of_Delhi_(1757)",
+		"importance": 6,
+		"kind": "siege",
+		"from": "1757-08-11",
+		"to": "1757-08",
+		"parts": [
+			"maratha-empire"
 		]
 	},
 	{
@@ -3781,6 +3892,17 @@
 		]
 	},
 	{
+		"wd": "Q9385673",
+		"name": "Battle of Barari Ghat",
+		"wiki": "Battle_of_Barari_Ghat",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1760-01-09",
+		"parts": [
+			"maratha-empire"
+		]
+	},
+	{
 		"wd": "Q658845",
 		"name": "Battle of Wandiwash",
 		"wiki": "Battle_of_Wandiwash",
@@ -4264,6 +4386,37 @@
 		]
 	},
 	{
+		"wd": "Q617321",
+		"name": "Anglo-Mysore wars",
+		"wiki": "Anglo-Mysore_wars",
+		"importance": 29,
+		"kind": "war",
+		"from": "1767",
+		"to": "1799",
+		"parts": [
+			"kingdom-of-mysore",
+			"maratha-empire"
+		]
+	},
+	{
+		"wd": "Q617070",
+		"name": "First Anglo-Mysore War",
+		"wiki": "First_Anglo-Mysore_War",
+		"importance": 22,
+		"kind": "war",
+		"from": "1767",
+		"to": "1769",
+		"parts": [
+			"carnatic-sultanate",
+			"hyderabad-state",
+			"kingdom-of-mysore",
+			"maratha-empire"
+		],
+		"partOf": [
+			"Q617321"
+		]
+	},
+	{
 		"wd": "Q123070",
 		"name": "Sixth Russo-Turkish War",
 		"wiki": "Russo-Turkish_War_(1768–1774)",
@@ -4558,7 +4711,8 @@
 		"from": "1775",
 		"to": "1782",
 		"parts": [
-			"british-empire"
+			"british-empire",
+			"maratha-empire"
 		]
 	},
 	{
@@ -4662,7 +4816,7 @@
 		"wd": "Q2113284",
 		"name": "Battle of the Rice Boats",
 		"wiki": "Battle_of_the_Rice_Boats",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1776-03-02",
 		"to": "1776-03-03",
@@ -5537,7 +5691,7 @@
 		"wd": "Q178912",
 		"name": "Battle of Cape St. Vincent",
 		"wiki": "Battle_of_Cape_St._Vincent_(1780)",
-		"importance": 17,
+		"importance": 18,
 		"kind": "battle",
 		"from": "1780-01-16",
 		"parts": [
@@ -5616,7 +5770,11 @@
 			"dutch-republic",
 			"electorate-of-hanover",
 			"kingdom-of-france",
-			"kingdom-of-great-britain"
+			"kingdom-of-great-britain",
+			"kingdom-of-mysore"
+		],
+		"partOf": [
+			"Q617321"
 		]
 	},
 	{
@@ -6033,6 +6191,17 @@
 		]
 	},
 	{
+		"wd": "Q2985337",
+		"name": "Treaty of Salbai",
+		"wiki": "Treaty_of_Salbai",
+		"importance": 14,
+		"kind": "treaty",
+		"from": "1782-05-17",
+		"parts": [
+			"maratha-empire"
+		]
+	},
+	{
 		"wd": "Q2601178",
 		"name": "Battle of Negapatam",
 		"wiki": "Battle_of_Negapatam_(1782)",
@@ -6135,7 +6304,8 @@
 		"parts": [
 			"electorate-of-hanover",
 			"kingdom-of-france",
-			"kingdom-of-great-britain"
+			"kingdom-of-great-britain",
+			"kingdom-of-mysore"
 		],
 		"partOf": [
 			"Q233663"
@@ -6559,7 +6729,13 @@
 		"from": "1790",
 		"to": "1792-03-18",
 		"parts": [
-			"kingdom-of-france"
+			"hyderabad-state",
+			"kingdom-of-france",
+			"kingdom-of-mysore",
+			"maratha-empire"
+		],
+		"partOf": [
+			"Q617321"
 		]
 	},
 	{
@@ -6698,6 +6874,7 @@
 			"holy-roman-empire",
 			"kingdom-of-france",
 			"kingdom-of-great-britain",
+			"kingdom-of-mysore",
 			"kingdom-of-naples",
 			"kingdom-of-portugal",
 			"kingdom-of-prussia",
@@ -6705,7 +6882,8 @@
 			"malta",
 			"ottoman-empire",
 			"russian-empire",
-			"spanish-empire"
+			"spanish-empire",
+			"travancore"
 		]
 	},
 	{
@@ -7688,6 +7866,25 @@
 		],
 		"partOf": [
 			"Q15053704"
+		]
+	},
+	{
+		"wd": "Q617782",
+		"name": "Fourth Anglo-Mysore War",
+		"wiki": "Fourth_Anglo-Mysore_War",
+		"importance": 24,
+		"kind": "war",
+		"from": "1798",
+		"to": "1799",
+		"parts": [
+			"carnatic-sultanate",
+			"hyderabad-state",
+			"kingdom-of-mysore",
+			"mughal-empire",
+			"travancore"
+		],
+		"partOf": [
+			"Q617321"
 		]
 	},
 	{

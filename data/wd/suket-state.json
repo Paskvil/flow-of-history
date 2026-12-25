@@ -1,0 +1,23 @@
+{
+	"wd": "Q3503368",
+	"name": "Suket State",
+	"wiki": "Suket_State",
+	"importance": 11,
+	"from": "765",
+	"to": "1948",
+	"point": [
+		76.88,
+		31.53
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

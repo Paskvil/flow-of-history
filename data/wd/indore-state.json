@@ -1,0 +1,19 @@
+{
+	"wd": "Q716890",
+	"name": "Indore State",
+	"wiki": "Indore_State",
+	"importance": 21,
+	"from": "1732",
+	"to": "1948",
+	"point": [
+		75.8655,
+		22.7252
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

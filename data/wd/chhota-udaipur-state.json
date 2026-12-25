@@ -1,0 +1,23 @@
+{
+	"wd": "Q17986421",
+	"name": "Chhota Udaipur State",
+	"wiki": "Chhota_Udaipur_State",
+	"importance": 10,
+	"from": "1743",
+	"to": "1948",
+	"point": [
+		74.01,
+		22.32
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

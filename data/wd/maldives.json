@@ -1,0 +1,124 @@
+{
+	"wd": "Q826",
+	"name": "Maldives",
+	"wiki": "Maldives",
+	"importance": 290,
+	"state": true,
+	"from": "1965-07-26",
+	"point": [
+		73.51,
+		4.18
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11344632"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q150069"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1064606",
+			"name": "President of the Maldives",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q601491",
+			"name": "Mohamed Amin Didi",
+			"wiki": "Mohamed_Amin_Didi",
+			"importance": 21,
+			"born": "1910-07-20",
+			"died": "1954-01-19",
+			"office": "Q1064606",
+			"from": "1953-01-01",
+			"to": "1953-08-21"
+		},
+		{
+			"wd": "Q3279791",
+			"name": "Ibrahim Muhammad Didi",
+			"wiki": "Ibrahim_Muhammad_Didi",
+			"importance": 14,
+			"born": "1901-04-03",
+			"died": "1981-10-06",
+			"office": "Q1064606",
+			"from": "1953-09-02",
+			"to": "1954-03-07"
+		},
+		{
+			"wd": "Q558802",
+			"name": "Ibrahim Nasir",
+			"wiki": "Ibrahim_Nasir",
+			"importance": 28,
+			"born": "1926-09-02",
+			"died": "2008-11-22",
+			"office": "Q1064606",
+			"from": "1968-11-11",
+			"to": "1978-11-11"
+		},
+		{
+			"wd": "Q297957",
+			"name": "Maumoon Abdul Gayoom",
+			"wiki": "Maumoon_Abdul_Gayoom",
+			"importance": 55,
+			"born": "1936-12-29",
+			"office": "Q1064606",
+			"from": "1978-11-11",
+			"to": "2008-11-11"
+		},
+		{
+			"wd": "Q152381",
+			"name": "Mohamed Nasheed",
+			"wiki": "Mohamed_Nasheed",
+			"importance": 53,
+			"born": "1967-05-17",
+			"office": "Q1064606",
+			"from": "2008-11-11",
+			"to": "2012-02-07"
+		},
+		{
+			"wd": "Q57515",
+			"name": "Mohamed Waheed Hassan",
+			"wiki": "Mohamed_Waheed_Hassan",
+			"importance": 38,
+			"born": "1953-01-03",
+			"office": "Q1064606",
+			"from": "2012-02-07",
+			"to": "2013-11-17"
+		},
+		{
+			"wd": "Q4665896",
+			"name": "Abdulla Yameen",
+			"wiki": "Abdulla_Yameen",
+			"importance": 53,
+			"born": "1959-05-21",
+			"office": "Q1064606",
+			"from": "2013-11-17",
+			"to": "2018-11-17"
+		},
+		{
+			"wd": "Q55614252",
+			"name": "Ibrahim Mohamed Solih",
+			"wiki": "Ibrahim_Mohamed_Solih",
+			"importance": 40,
+			"born": "1964-05-04",
+			"office": "Q1064606",
+			"from": "2018-11-17",
+			"to": "2023-11-17"
+		},
+		{
+			"wd": "Q116293030",
+			"name": "Mohamed Muizzu",
+			"wiki": "Mohamed_Muizzu",
+			"importance": 46,
+			"born": "1978-06-15",
+			"office": "Q1064606",
+			"from": "2023-11-17"
+		}
+	]
+}

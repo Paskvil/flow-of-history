@@ -1,0 +1,19 @@
+{
+	"wd": "Q668412",
+	"name": "Pala Empire",
+	"wiki": "Pala_Empire",
+	"importance": 49,
+	"from": "750",
+	"to": "1174",
+	"point": [
+		85.144,
+		25.611
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q11774"
+		}
+	]
+}

@@ -1,0 +1,39 @@
+{
+	"wd": "Q5324",
+	"name": "Gurjara-Pratihara",
+	"wiki": "Pratihara_dynasty",
+	"importance": 33,
+	"from": "800~c",
+	"to": "1036",
+	"point": [
+		79.922019444,
+		27.031336111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q18211496"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2039087"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5088561"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7135130"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11774"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q20732380"
+		}
+	]
+}

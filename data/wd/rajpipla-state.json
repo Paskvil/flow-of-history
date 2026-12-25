@@ -1,0 +1,19 @@
+{
+	"wd": "Q918204",
+	"name": "Rajpipla State",
+	"wiki": "Rajpipla_State",
+	"importance": 11,
+	"from": "1340",
+	"to": "1948",
+	"point": [
+		73.57,
+		21.78
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

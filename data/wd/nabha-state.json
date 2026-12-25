@@ -1,0 +1,23 @@
+{
+	"wd": "Q929357",
+	"name": "Nabha State",
+	"wiki": "Nabha_State",
+	"importance": 13,
+	"from": "1763",
+	"to": "1947",
+	"point": [
+		76.15,
+		30.37
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

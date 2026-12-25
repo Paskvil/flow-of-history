@@ -1,0 +1,31 @@
+{
+	"wd": "Q14624218",
+	"name": "Western Chalukya Empire",
+	"wiki": "Western_Chalukya_Empire",
+	"importance": 26,
+	"from": "973",
+	"to": "1189",
+	"point": [
+		76.949,
+		17.872
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2086556"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q466581"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5790"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q856691"
+		}
+	]
+}

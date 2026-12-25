@@ -1,0 +1,122 @@
+{
+	"wd": "Q2006542",
+	"name": "Dominion of Pakistan",
+	"wiki": "Dominion_of_Pakistan",
+	"importance": 42,
+	"from": "1947",
+	"to": "1956",
+	"point": [
+		67.01,
+		24.86
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.indus",
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q843"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q104152114"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11317232"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q129286"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q139948"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q14957246"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1806438"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q28172756"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2841472"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2989469"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2989491"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3243592"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3246260"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3246273"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3249587"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q372426"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q7260195"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q800236"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q34518933",
+			"name": "monarch of the Dominion of Pakistan",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q280856",
+			"name": "George VI",
+			"wiki": "George_VI",
+			"importance": 121,
+			"born": "1895-12-14",
+			"died": "1952-02-06",
+			"office": "Q34518933",
+			"from": "1947",
+			"to": "1952-02-06"
+		},
+		{
+			"wd": "Q9682",
+			"name": "Elizabeth II",
+			"wiki": "Elizabeth_II",
+			"importance": 257,
+			"born": "1926-04-21",
+			"died": "2022-09-08",
+			"office": "Q34518933",
+			"from": "1952-02-06",
+			"to": "1956"
+		}
+	]
+}

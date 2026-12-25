@@ -104,6 +104,19 @@
 		]
 	},
 	{
+		"wd": "Q98078069",
+		"name": "Magadha-Vajji War",
+		"wiki": "Magadha–Vajji_war",
+		"importance": 5,
+		"kind": "war",
+		"from": "-483",
+		"to": "-467",
+		"parts": [
+			"magadha",
+			"vajjika-league"
+		]
+	},
+	{
 		"wd": "Q1122337",
 		"name": "Second Persian invasion of Greece",
 		"wiki": "Second_Persian_invasion_of_Greece",

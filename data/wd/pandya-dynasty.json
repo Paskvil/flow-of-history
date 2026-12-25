@@ -1,0 +1,39 @@
+{
+	"wd": "Q844910",
+	"name": "Pandya dynasty",
+	"wiki": "Pandya_dynasty",
+	"importance": 44,
+	"from": "-299",
+	"to": "1650",
+	"point": [
+		78.119394444,
+		9.919661111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1311219"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q1530838"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q229411"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7409124"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151148"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2572901"
+		}
+	]
+}

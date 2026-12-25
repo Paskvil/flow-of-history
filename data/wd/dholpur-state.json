@@ -1,0 +1,23 @@
+{
+	"wd": "Q657861",
+	"name": "Dholpur State",
+	"wiki": "Dholpur_State",
+	"importance": 11,
+	"from": "1806",
+	"to": "1948-03-17",
+	"point": [
+		77.9,
+		26.7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1745385"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

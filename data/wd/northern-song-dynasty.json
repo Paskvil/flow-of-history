@@ -1,0 +1,60 @@
+{
+	"wd": "Q319460",
+	"name": "Northern Song dynasty",
+	"wiki": "Northern_Song_dynasty",
+	"importance": 11,
+	"from": "960",
+	"to": "1127",
+	"point": [
+		114.340277777,
+		34.793611111
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1147043"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q5066"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1141471"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1154556"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1193822"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1198071"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1325075"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1326742"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q526507"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q7462",
+			"name": "Song dynasty",
+			"wiki": "Song_dynasty",
+			"from": "960",
+			"to": "1127"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q21050766",
+	"name": "Alchon Huns",
+	"wiki": "Alchon_Huns",
+	"importance": 20,
+	"from": "380",
+	"to": "560",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.central",
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q26996"
+		}
+	]
+}

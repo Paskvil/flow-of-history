@@ -1,0 +1,16 @@
+{
+	"wd": "Q3042057",
+	"name": "Soomra dynasty",
+	"wiki": "Soomra_dynasty",
+	"importance": 13,
+	"pointFrom": "curated",
+	"regions": [
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q27260"
+		}
+	]
+}

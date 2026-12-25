@@ -1,0 +1,141 @@
+{
+	"wd": "Q854",
+	"name": "Sri Lanka",
+	"wiki": "Sri_Lanka",
+	"importance": 311,
+	"state": true,
+	"from": "1972-05-22",
+	"point": [
+		81,
+		7
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q2670092"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q2914380",
+			"name": "President of Sri Lanka",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q205993",
+			"name": "William Gopallawa",
+			"wiki": "William_Gopallawa",
+			"importance": 28,
+			"born": "1897-09-17",
+			"died": "1981-01-31",
+			"office": "Q2914380",
+			"from": "1972-05-22",
+			"to": "1978-02-04"
+		},
+		{
+			"wd": "Q469661",
+			"name": "Junius Richard Jayewardene",
+			"wiki": "J._R._Jayewardene",
+			"importance": 37,
+			"born": "1906-09-17",
+			"died": "1996-11-01",
+			"office": "Q2914380",
+			"from": "1978-02-04",
+			"to": "1989-01-02"
+		},
+		{
+			"wd": "Q472323",
+			"name": "Ranasinghe Premadasa",
+			"wiki": "Ranasinghe_Premadasa",
+			"importance": 30,
+			"born": "1924-06-23",
+			"died": "1993-05-01",
+			"office": "Q2914380",
+			"from": "1989-01-02",
+			"to": "1993-05-01"
+		},
+		{
+			"wd": "Q469036",
+			"name": "Dingiri Banda Wijetunga",
+			"wiki": "D._B._Wijetunga",
+			"importance": 26,
+			"born": "1916-02-15",
+			"died": "2008-09-21",
+			"office": "Q2914380",
+			"from": "1993-05-01",
+			"to": "1994-11-12"
+		},
+		{
+			"wd": "Q207432",
+			"name": "Chandrika Kumaratunga",
+			"wiki": "Chandrika_Kumaratunga",
+			"importance": 66,
+			"born": "1945-06-29",
+			"office": "Q2914380",
+			"from": "1994-11-12",
+			"to": "2005-11-19"
+		},
+		{
+			"wd": "Q57338",
+			"name": "Mahinda Rajapaksa",
+			"wiki": "Mahinda_Rajapaksa",
+			"importance": 73,
+			"born": "1945-11-18",
+			"office": "Q2914380",
+			"from": "2005-11-19",
+			"to": "2015-01-09"
+		},
+		{
+			"wd": "Q6737124",
+			"name": "Maithripala Sirisena",
+			"wiki": "Maithripala_Sirisena",
+			"importance": 57,
+			"born": "1951-09-03",
+			"office": "Q2914380",
+			"from": "2015-01-09",
+			"to": "2019-11-18"
+		},
+		{
+			"wd": "Q1538702",
+			"name": "Gotabaya Rajapaksa",
+			"wiki": "Gotabaya_Rajapaksa",
+			"importance": 50,
+			"born": "1949-06-20",
+			"office": "Q2914380",
+			"from": "2019-11-18",
+			"to": "2022-07-14"
+		},
+		{
+			"wd": "Q983402",
+			"name": "Ranil Wickremesinghe",
+			"wiki": "Ranil_Wickremesinghe",
+			"importance": 56,
+			"born": "1949-03-24",
+			"office": "Q2914380",
+			"from": "2022-07-14",
+			"to": "2022-07-21"
+		},
+		{
+			"wd": "Q983402",
+			"name": "Ranil Wickremesinghe",
+			"wiki": "Ranil_Wickremesinghe",
+			"importance": 56,
+			"born": "1949-03-24",
+			"office": "Q2914380",
+			"from": "2022-07-15",
+			"to": "2024-09-23"
+		},
+		{
+			"wd": "Q4777855",
+			"name": "Anura Kurankan Dissanayake",
+			"wiki": "Anura_Kumara_Dissanayake",
+			"importance": 50,
+			"born": "1968-11-24",
+			"office": "Q2914380",
+			"from": "2024-09-23"
+		}
+	]
+}

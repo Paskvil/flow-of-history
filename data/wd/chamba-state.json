@@ -1,0 +1,19 @@
+{
+	"wd": "Q1060520",
+	"name": "Chamba State",
+	"wiki": "Chamba_State",
+	"importance": 12,
+	"from": "550~d",
+	"to": "1948",
+	"point": [
+		76.13,
+		32.57
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

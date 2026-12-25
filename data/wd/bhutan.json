@@ -1,0 +1,80 @@
+{
+	"wd": "Q917",
+	"name": "Bhutan",
+	"wiki": "Bhutan",
+	"importance": 306,
+	"state": true,
+	"from": "1949-08-08",
+	"point": [
+		90.5,
+		27.45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q1336152"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q1261215",
+			"name": "King of Bhutan",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q333866",
+			"name": "Ugyen Wangchuck",
+			"wiki": "Ugyen_Wangchuck",
+			"importance": 41,
+			"born": "1862-06-11",
+			"died": "1926-08-21",
+			"office": "Q1261215",
+			"from": "1907-12-17",
+			"to": "1926-08-21"
+		},
+		{
+			"wd": "Q318177",
+			"name": "Jigme Wangchuck",
+			"wiki": "Jigme_Wangchuck",
+			"importance": 36,
+			"born": "1905",
+			"died": "1952-03-30",
+			"office": "Q1261215",
+			"from": "1926-08-21",
+			"to": "1952-03-30"
+		},
+		{
+			"wd": "Q298020",
+			"name": "Jigme Dorji Wangchuck",
+			"wiki": "Jigme_Dorji_Wangchuck",
+			"importance": 47,
+			"born": "1929-05-02",
+			"died": "1972-07-21",
+			"office": "Q1261215",
+			"from": "1952-10-27",
+			"to": "1972-07-21"
+		},
+		{
+			"wd": "Q200273",
+			"name": "Jigme Singye Wangchuck",
+			"wiki": "Jigme_Singye_Wangchuck",
+			"importance": 60,
+			"born": "1955-11-11",
+			"office": "Q1261215",
+			"from": "1972-07-21",
+			"to": "2006-12-14"
+		},
+		{
+			"wd": "Q57376",
+			"name": "Jigme Khesar Namgyel Wangchuck",
+			"wiki": "Jigme_Khesar_Namgyel_Wangchuck",
+			"importance": 96,
+			"born": "1980-02-21",
+			"office": "Q1261215",
+			"from": "2006-12-14"
+		}
+	]
+}

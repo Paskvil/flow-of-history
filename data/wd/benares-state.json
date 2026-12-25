@@ -1,0 +1,19 @@
+{
+	"wd": "Q1375154",
+	"name": "Benares State",
+	"wiki": "Benares_State",
+	"importance": 17,
+	"from": "1770",
+	"to": "1948-10-15",
+	"point": [
+		82.9563,
+		25.282
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

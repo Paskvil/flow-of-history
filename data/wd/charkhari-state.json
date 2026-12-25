@@ -1,0 +1,19 @@
+{
+	"wd": "Q2624304",
+	"name": "Charkhari State",
+	"wiki": "Charkhari_State",
+	"importance": 10,
+	"from": "1765",
+	"to": "1947-08-15",
+	"point": [
+		79.75,
+		25.4
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

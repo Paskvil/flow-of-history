@@ -34,6 +34,21 @@
 	],
 	"offices": [
 		{
+			"wd": "Q142873450",
+			"name": "1685 election of the Doge of Genoa",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q142873614",
+			"name": "1652 election of the Doge of Genoa",
+			"via": "P1001"
+		},
+		{
+			"wd": "Q142873619",
+			"name": "1648 election of the Doge of Genoa",
+			"via": "P1001"
+		},
+		{
 			"wd": "Q3712541",
 			"name": "Doge of Genoa",
 			"via": "P1001"

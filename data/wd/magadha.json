@@ -1,0 +1,19 @@
+{
+	"wd": "Q234009",
+	"name": "Magadha",
+	"wiki": "Magadha",
+	"importance": 71,
+	"from": "-1200~c",
+	"to": "-344",
+	"point": [
+		85.42,
+		25.03
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q949268"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q18127928",
+	"name": "Mayurbhanj State",
+	"wiki": "Mayurbhanj_State",
+	"importance": 12,
+	"from": "1790~d",
+	"to": "1949",
+	"point": [
+		86.72,
+		21.94
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

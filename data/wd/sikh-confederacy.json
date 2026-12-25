@@ -1,0 +1,19 @@
+{
+	"wd": "Q2578028",
+	"name": "Sikh Confederacy",
+	"wiki": "Sikh_Confederacy",
+	"importance": 20,
+	"from": "1748-03-29",
+	"to": "1799-07-07",
+	"point": [
+		74.87704,
+		31.626917
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1728782"
+		}
+	]
+}

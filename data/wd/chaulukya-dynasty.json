@@ -1,0 +1,34 @@
+{
+	"wd": "Q18211496",
+	"name": "Chaulukya dynasty",
+	"wiki": "Chaulukya_dynasty",
+	"importance": 21,
+	"from": "940~d",
+	"to": "1244",
+	"point": [
+		71.838,
+		23.156444444
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1720882"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q7908475"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5088561"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q5324"
+		}
+	]
+}

@@ -338,7 +338,8 @@
 		"parts": [
 			"achaemenid-empire",
 			"league-of-corinth",
-			"macedonia-ancient-kingdom"
+			"macedonia-ancient-kingdom",
+			"pauravas"
 		]
 	},
 	{
@@ -443,7 +444,9 @@
 		"from": "-326",
 		"to": "-324",
 		"parts": [
-			"league-of-corinth"
+			"gandhara-kingdom",
+			"league-of-corinth",
+			"pauravas"
 		],
 		"partOf": [
 			"Q551888"
@@ -457,7 +460,9 @@
 		"kind": "battle",
 		"from": "-325-05",
 		"parts": [
-			"league-of-corinth"
+			"gandhara",
+			"league-of-corinth",
+			"pauravas"
 		],
 		"partOf": [
 			"Q4200795"
@@ -602,6 +607,7 @@
 		"from": "-304",
 		"to": "-302",
 		"parts": [
+			"maurya-empire",
 			"seleucid-empire"
 		]
 	},

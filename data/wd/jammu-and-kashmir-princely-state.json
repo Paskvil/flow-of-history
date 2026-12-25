@@ -1,0 +1,34 @@
+{
+	"wd": "Q2571484",
+	"name": "Jammu and Kashmir",
+	"wiki": "Jammu_and_Kashmir_(princely_state)",
+	"importance": 34,
+	"from": "1846",
+	"to": "1947-10-26",
+	"point": [
+		74.79,
+		34.09
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q1180"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q200130"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q5990010",
+			"name": "Maharaja of Jammu and Kashmir",
+			"via": "P1906"
+		}
+	]
+}

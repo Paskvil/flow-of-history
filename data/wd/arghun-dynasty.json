@@ -1,0 +1,16 @@
+{
+	"wd": "Q4789547",
+	"name": "Arghun Dynasty",
+	"wiki": "Arghun_dynasty",
+	"importance": 15,
+	"pointFrom": "curated",
+	"regions": [
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q27260"
+		}
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"wd": "Q79655",
+	"name": "Gajapati Empire",
+	"wiki": "Gajapati_Empire",
+	"importance": 18,
+	"from": "1434",
+	"to": "1541",
+	"point": [
+		85.788055555,
+		20.523611111
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q105563983"
+		},
+		{
+			"type": "followedBy",
+			"wd": "Q33296"
+		},
+		{
+			"type": "follows",
+			"wd": "Q250515"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q250515"
+		}
+	]
+}

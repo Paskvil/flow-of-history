@@ -1,0 +1,19 @@
+{
+	"wd": "Q18126222",
+	"name": "Janjira State",
+	"wiki": "Janjira_State",
+	"importance": 15,
+	"from": "1489",
+	"to": "1948",
+	"point": [
+		73,
+		18.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

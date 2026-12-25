@@ -1,0 +1,23 @@
+{
+	"wd": "Q818666",
+	"name": "Berar Sultanate",
+	"wiki": "Berar_Sultanate",
+	"importance": 23,
+	"from": "1490",
+	"to": "1574",
+	"point": [
+		77.508611,
+		21.257222
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q400998"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q374521"
+		}
+	]
+}

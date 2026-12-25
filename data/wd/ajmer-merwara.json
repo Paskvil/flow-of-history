@@ -1,0 +1,23 @@
+{
+	"wd": "Q412980",
+	"name": "Ajmer-Merwara",
+	"wiki": "Ajmer-Merwara",
+	"importance": 10,
+	"from": "1818",
+	"to": "1936",
+	"point": [
+		74.64,
+		26.45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q16158529"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

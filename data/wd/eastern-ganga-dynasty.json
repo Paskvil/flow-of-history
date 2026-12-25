@@ -1,0 +1,18 @@
+{
+	"wd": "Q250515",
+	"name": "Eastern Ganga dynasty",
+	"wiki": "Eastern_Ganga_dynasty",
+	"importance": 20,
+	"from": "1078",
+	"to": "1434",
+	"pointFrom": "curated",
+	"regions": [
+		"south.east"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q79655"
+		}
+	]
+}

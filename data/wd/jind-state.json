@@ -1,0 +1,23 @@
+{
+	"wd": "Q1252744",
+	"name": "Jind State",
+	"wiki": "Jind_State",
+	"importance": 14,
+	"from": "1763",
+	"to": "1948-08-20",
+	"point": [
+		77.6333,
+		31.1167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

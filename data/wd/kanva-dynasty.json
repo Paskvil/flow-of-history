@@ -1,0 +1,22 @@
+{
+	"wd": "Q784974",
+	"name": "Kanva dynasty",
+	"wiki": "Kanva_dynasty",
+	"importance": 35,
+	"from": "-69",
+	"to": "-24",
+	"pointFrom": "curated",
+	"regions": [
+		"south.north"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q11774"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q651377"
+		}
+	]
+}

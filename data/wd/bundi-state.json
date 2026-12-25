@@ -1,0 +1,23 @@
+{
+	"wd": "Q4997536",
+	"name": "Bundi State",
+	"wiki": "Bundi_State",
+	"importance": 15,
+	"from": "1342",
+	"to": "1949",
+	"point": [
+		75.64,
+		25.44
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1775277"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

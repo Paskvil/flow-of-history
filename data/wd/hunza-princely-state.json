@@ -1,0 +1,27 @@
+{
+	"wd": "Q14957246",
+	"name": "Hunza State",
+	"wiki": "Hunza_(princely_state)",
+	"importance": 21,
+	"from": "1600~c",
+	"to": "1974-09-24",
+	"point": [
+		74.666,
+		36.333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q843"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q843"
+		}
+	]
+}

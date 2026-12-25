@@ -1,0 +1,23 @@
+{
+	"wd": "Q1951726",
+	"name": "Mudhol State",
+	"wiki": "Mudhol_State",
+	"importance": 10,
+	"from": "1465",
+	"to": "1948",
+	"point": [
+		75.32222222,
+		16.33055556
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

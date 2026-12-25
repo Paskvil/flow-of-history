@@ -1,0 +1,19 @@
+{
+	"wd": "Q1476723",
+	"name": "Sachin State",
+	"wiki": "Sachin_State",
+	"importance": 14,
+	"from": "1791-06-06",
+	"to": "1948-03-08",
+	"point": [
+		72.88,
+		21.08
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

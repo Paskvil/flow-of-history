@@ -1,0 +1,19 @@
+{
+	"wd": "Q1207561",
+	"name": "Dhar State",
+	"wiki": "Dhar_State",
+	"importance": 10,
+	"from": "1728",
+	"to": "1947",
+	"point": [
+		75.3,
+		22.6
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

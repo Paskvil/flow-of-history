@@ -1,0 +1,19 @@
+{
+	"wd": "Q507796",
+	"name": "Gujarat Sultanate",
+	"wiki": "Gujarat_Sultanate",
+	"importance": 27,
+	"from": "1407",
+	"to": "1573",
+	"point": [
+		72.58,
+		23.03
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q25226947"
+		}
+	]
+}

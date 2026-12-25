@@ -1,0 +1,27 @@
+{
+	"wd": "Q846025",
+	"name": "Mahajanapada",
+	"wiki": "Mahajanapadas",
+	"importance": 53,
+	"from": "-599",
+	"to": "-344",
+	"point": [
+		81,
+		26
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q62943"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q949268"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1039325"
+		}
+	]
+}

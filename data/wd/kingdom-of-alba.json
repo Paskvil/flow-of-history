@@ -12,6 +12,10 @@
 	"pointFrom": "own",
 	"rel": [
 		{
+			"type": "follows",
+			"wd": "Q10000378"
+		},
+		{
 			"type": "replaces",
 			"wd": "Q111471"
 		},

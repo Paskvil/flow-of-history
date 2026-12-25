@@ -1,0 +1,19 @@
+{
+	"wd": "Q176466",
+	"name": "Rewa State",
+	"wiki": "Rewa_(princely_state)",
+	"importance": 12,
+	"from": "1755",
+	"to": "1947",
+	"point": [
+		81.3,
+		24.53
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q1396700",
+	"name": "Faridkot State",
+	"wiki": "Faridkot_State",
+	"importance": 15,
+	"from": "1803",
+	"to": "1947",
+	"point": [
+		77.633333333,
+		31.116666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q668"
+		}
+	]
+}

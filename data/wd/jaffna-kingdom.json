@@ -1,0 +1,262 @@
+{
+	"wd": "Q1311219",
+	"name": "Jaffna kingdom",
+	"wiki": "Jaffna_kingdom",
+	"importance": 23,
+	"from": "1215",
+	"to": "1624",
+	"point": [
+		80.03333333,
+		9.66666667
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q844910"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q51090576",
+			"name": "King of Jaffna",
+			"via": "P1906"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3534920",
+			"name": "Kalinga Magha",
+			"wiki": "Kalinga_Magha",
+			"importance": 9,
+			"office": "Q51090576",
+			"from": "1215",
+			"to": "1255"
+		},
+		{
+			"wd": "Q1570421",
+			"name": "Chandrabhanu",
+			"wiki": "Chandrabhanu",
+			"importance": 10,
+			"died": "1262",
+			"office": "Q51090576",
+			"from": "1255",
+			"to": "1263"
+		},
+		{
+			"wd": "Q6442820",
+			"name": "Kulasekara Cinkaiariyan",
+			"wiki": "Kulasekara_Cinkaiariyan",
+			"importance": 4,
+			"died": "1284",
+			"office": "Q51090576",
+			"from": "1262",
+			"to": "1284"
+		},
+		{
+			"wd": "Q7427801",
+			"name": "Savakanmaindan",
+			"wiki": "Savakanmaindan",
+			"importance": 4,
+			"died": "1277",
+			"office": "Q51090576",
+			"from": "1262",
+			"to": "1277"
+		},
+		{
+			"wd": "Q12980391",
+			"name": "Kulotunga Cinkaiariyan",
+			"wiki": "Kulotunga_Cinkaiariyan",
+			"importance": 4,
+			"office": "Q51090576",
+			"from": "1284",
+			"to": "1292"
+		},
+		{
+			"wd": "Q14312969",
+			"name": "Vickrama Cinkaiariyan",
+			"wiki": "Vickrama_Cinkaiariyan",
+			"importance": 4,
+			"office": "Q51090576",
+			"from": "1292",
+			"to": "1302"
+		},
+		{
+			"wd": "Q7916065",
+			"name": "Varodaya Cinkaiariyan",
+			"wiki": "Varodaya_Cinkaiariyan",
+			"importance": 4,
+			"died": "1325",
+			"office": "Q51090576",
+			"from": "1302",
+			"to": "1325"
+		},
+		{
+			"wd": "Q6774206",
+			"name": "Martanda Cinkaiariyan",
+			"wiki": "Martanda_Cinkaiariyan",
+			"importance": 4,
+			"died": "1348",
+			"office": "Q51090576",
+			"from": "1325",
+			"to": "1347"
+		},
+		{
+			"wd": "Q12977110",
+			"name": "Gunabhooshana Cinkaiariyan",
+			"wiki": "Gunabhooshana_Cinkaiariyan",
+			"importance": 4,
+			"office": "Q51090576",
+			"from": "1347",
+			"to": "1371"
+		},
+		{
+			"wd": "Q12989281",
+			"name": "Virodaya Cinkaiariyan",
+			"wiki": "Virodaya_Cinkaiariyan",
+			"importance": 4,
+			"office": "Q51090576",
+			"from": "1371",
+			"to": "1380"
+		},
+		{
+			"wd": "Q6190248",
+			"name": "Jeyaveera Cinkaiariyan",
+			"wiki": "Jeyaveera_Cinkaiariyan",
+			"importance": 5,
+			"died": "1410",
+			"office": "Q51090576",
+			"from": "1380",
+			"to": "1410"
+		},
+		{
+			"wd": "Q12977112",
+			"name": "Gunaveera Cinkaiariyan",
+			"wiki": "Gunaveera_Cinkaiariyan",
+			"importance": 4,
+			"office": "Q51090576",
+			"from": "1410",
+			"to": "1440"
+		},
+		{
+			"wd": "Q12982381",
+			"name": "Kanakasooriya Cinkaiariyan",
+			"wiki": "Kanakasooriya_Cinkaiariyan",
+			"importance": 4,
+			"died": "1478",
+			"office": "Q51090576",
+			"from": "1440",
+			"to": "1450"
+		},
+		{
+			"wd": "Q4902303",
+			"name": "Bhuvanekabahu VI of Kotte",
+			"wiki": "Bhuvanekabahu_VI",
+			"importance": 6,
+			"died": "1480",
+			"office": "Q51090576",
+			"from": "1450",
+			"to": "1467"
+		},
+		{
+			"wd": "Q12982381",
+			"name": "Kanakasooriya Cinkaiariyan",
+			"wiki": "Kanakasooriya_Cinkaiariyan",
+			"importance": 4,
+			"died": "1478",
+			"office": "Q51090576",
+			"from": "1467",
+			"to": "1478"
+		},
+		{
+			"wd": "Q7522808",
+			"name": "Singai Pararasasegaram",
+			"wiki": "Singai_Pararasasegaram",
+			"importance": 4,
+			"died": "1519",
+			"office": "Q51090576",
+			"from": "1478",
+			"to": "1519"
+		},
+		{
+			"wd": "Q5032506",
+			"name": "Cankili I",
+			"wiki": "Cankili_I",
+			"importance": 5,
+			"died": "1565",
+			"office": "Q51090576",
+			"from": "1519",
+			"to": "1561"
+		},
+		{
+			"wd": "Q7262545",
+			"name": "Puviraja Pandaram",
+			"wiki": "Puviraja_Pandaram",
+			"importance": 4,
+			"died": "1591",
+			"office": "Q51090576",
+			"from": "1561",
+			"to": "1565"
+		},
+		{
+			"wd": "Q12980139",
+			"name": "Kasi Nayinar Pararacacekaran",
+			"wiki": "Kasi_Nayinar_Pararacacekaran",
+			"importance": 4,
+			"died": "1570",
+			"office": "Q51090576",
+			"from": "1565",
+			"to": "1570"
+		},
+		{
+			"wd": "Q7168974",
+			"name": "Periyapillai",
+			"wiki": "Periyapillai",
+			"importance": 4,
+			"died": "1582",
+			"office": "Q51090576",
+			"from": "1565",
+			"to": "1582"
+		},
+		{
+			"wd": "Q7262545",
+			"name": "Puviraja Pandaram",
+			"wiki": "Puviraja_Pandaram",
+			"importance": 4,
+			"died": "1591",
+			"office": "Q51090576",
+			"from": "1582",
+			"to": "1591"
+		},
+		{
+			"wd": "Q5403710",
+			"name": "Ethirimana Cinkam",
+			"wiki": "Ethirimana_Cinkam",
+			"importance": 6,
+			"died": "1617",
+			"office": "Q51090576",
+			"from": "1591",
+			"to": "1616"
+		},
+		{
+			"wd": "Q3535110",
+			"name": "Cankili II",
+			"wiki": "Cankili_II",
+			"importance": 7,
+			"died": "1619",
+			"office": "Q51090576",
+			"from": "1617",
+			"to": "1619"
+		},
+		{
+			"wd": "Q16198295",
+			"name": "Don Constantine",
+			"wiki": "Don_Constantine",
+			"importance": 3,
+			"died": "1619",
+			"office": "Q51090576",
+			"from": "1619",
+			"to": "1624"
+		}
+	]
+}

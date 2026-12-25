@@ -1,0 +1,33 @@
+{
+	"wd": "Q62943",
+	"name": "Maurya empire",
+	"wiki": "Maurya_Empire",
+	"importance": 96,
+	"from": "-321",
+	"to": "-184",
+	"point": [
+		85.141388888,
+		25.61
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus",
+		"south.east",
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q651377"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q846025"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q949268"
+		}
+	]
+}

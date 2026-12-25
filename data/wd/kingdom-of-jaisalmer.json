@@ -1,0 +1,23 @@
+{
+	"wd": "Q1678784",
+	"name": "Kingdom of Jaisalmer",
+	"wiki": "Kingdom_of_Jaisalmer",
+	"importance": 13,
+	"from": "1156",
+	"to": "1947-08-15",
+	"point": [
+		70.9,
+		26.92
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1395011"
+		}
+	]
+}

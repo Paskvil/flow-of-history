@@ -512,6 +512,17 @@
 			"to": "1438"
 		},
 		{
+			"wd": "Q9263",
+			"name": "Esen Taishi",
+			"wiki": "Esen_Taishi",
+			"importance": 24,
+			"born": "1407",
+			"died": "1454",
+			"office": "Q187878",
+			"from": "1438",
+			"to": "1455"
+		},
+		{
 			"wd": "Q9250",
 			"name": "Tayisung Khan Toghtoa Bukha",
 			"wiki": "Taisun_Khan",
@@ -521,6 +532,50 @@
 			"office": "Q187878",
 			"from": "1438",
 			"to": "1452"
+		},
+		{
+			"wd": "Q9257",
+			"name": "Agbarjin",
+			"wiki": "Agbarjin",
+			"importance": 12,
+			"born": "1423",
+			"died": "1453",
+			"office": "Q187878",
+			"from": "1453",
+			"to": "1453"
+		},
+		{
+			"wd": "Q9281",
+			"name": "Mahakörgis Khan",
+			"wiki": "Mahakörgis_Khan",
+			"importance": 12,
+			"born": "1446",
+			"died": "1465",
+			"office": "Q187878",
+			"from": "1455",
+			"to": "1465"
+		},
+		{
+			"wd": "Q9293",
+			"name": "Molon Khan",
+			"wiki": "Molon_Khan",
+			"importance": 11,
+			"born": "1437",
+			"died": "1466",
+			"office": "Q187878",
+			"from": "1465",
+			"to": "1466"
+		},
+		{
+			"wd": "Q9295",
+			"name": "Manduul Khan",
+			"wiki": "Manduul_Khan",
+			"importance": 11,
+			"born": "1438",
+			"died": "1479",
+			"office": "Q187878",
+			"from": "1475",
+			"to": "1479"
 		},
 		{
 			"wd": "Q9304",
@@ -534,6 +589,39 @@
 			"to": "1517"
 		},
 		{
+			"wd": "Q9308",
+			"name": "Bars Bolud Jinong",
+			"wiki": "Bars_Bolud_Jinong",
+			"importance": 12,
+			"born": "1490",
+			"died": "1531",
+			"office": "Q187878",
+			"from": "1517",
+			"to": "1519"
+		},
+		{
+			"wd": "Q9324",
+			"name": "Bodi Alagh Khan",
+			"wiki": "Bodi_Alagh_Khan",
+			"importance": 11,
+			"born": "1504",
+			"died": "1547",
+			"office": "Q187878",
+			"from": "1519",
+			"to": "1547"
+		},
+		{
+			"wd": "Q9329",
+			"name": "Daraisung Guden Khan",
+			"wiki": "Daraisung_Guden_Khan",
+			"importance": 11,
+			"born": "1520",
+			"died": "1557",
+			"office": "Q187878",
+			"from": "1547",
+			"to": "1557"
+		},
+		{
 			"wd": "Q9335",
 			"name": "Tümen Jasagtu Khan",
 			"wiki": "Tümen_Zasagt_Khan",
@@ -543,6 +631,17 @@
 			"office": "Q187878",
 			"from": "1558",
 			"to": "1592"
+		},
+		{
+			"wd": "Q9339",
+			"name": "Buyan Sechen Khan",
+			"wiki": "Buyan_Sechen_Khan",
+			"importance": 10,
+			"born": "1554",
+			"died": "1603",
+			"office": "Q187878",
+			"from": "1592",
+			"to": "1604"
 		},
 		{
 			"wd": "Q9341",
@@ -607,42 +706,6 @@
 			"office": "Q187878"
 		},
 		{
-			"wd": "Q9324",
-			"name": "Bodi Alagh Khan",
-			"wiki": "Bodi_Alagh_Khan",
-			"importance": 11,
-			"born": "1504",
-			"died": "1547",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9339",
-			"name": "Buyan Sechen Khan",
-			"wiki": "Buyan_Sechen_Khan",
-			"importance": 10,
-			"born": "1554",
-			"died": "1603",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9329",
-			"name": "Daraisung Guden Khan",
-			"wiki": "Daraisung_Guden_Khan",
-			"importance": 11,
-			"born": "1520",
-			"died": "1557",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9263",
-			"name": "Esen Taishi",
-			"wiki": "Esen_Taishi",
-			"importance": 24,
-			"born": "1407",
-			"died": "1454",
-			"office": "Q187878"
-		},
-		{
 			"wd": "Q2670230",
 			"name": "Ishbara Qaghan",
 			"wiki": "Ishbara_Qaghan",
@@ -657,33 +720,6 @@
 			"wiki": "Qutluq_II",
 			"importance": 10,
 			"died": "805",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9281",
-			"name": "Mahakörgis Khan",
-			"wiki": "Mahakörgis_Khan",
-			"importance": 12,
-			"born": "1446",
-			"died": "1465",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9295",
-			"name": "Manduul Khan",
-			"wiki": "Manduul_Khan",
-			"importance": 11,
-			"born": "1438",
-			"died": "1479",
-			"office": "Q187878"
-		},
-		{
-			"wd": "Q9293",
-			"name": "Molon Khan",
-			"wiki": "Molon_Khan",
-			"importance": 11,
-			"born": "1437",
-			"died": "1466",
 			"office": "Q187878"
 		},
 		{

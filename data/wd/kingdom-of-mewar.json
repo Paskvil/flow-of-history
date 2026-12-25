@@ -1,0 +1,26 @@
+{
+	"wd": "Q17319155",
+	"name": "Kingdom of Mewar",
+	"wiki": "Kingdom_of_Mewar",
+	"importance": 25,
+	"from": "1666-01-23",
+	"to": "1949",
+	"point": [
+		73.68,
+		24.58
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	],
+	"memberOf": [
+		{
+			"wd": "Q1518229",
+			"name": "Mewar",
+			"wiki": "Mewar"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q5102103",
+	"name": "Reddy mahto dynasty",
+	"wiki": "Reddi_Kingdom",
+	"importance": 12,
+	"from": "1325",
+	"to": "1448",
+	"point": [
+		79.9738,
+		15.811
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q167639"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q2086556"
+		}
+	]
+}

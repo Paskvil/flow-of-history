@@ -1,0 +1,19 @@
+{
+	"wd": "Q973433",
+	"name": "Dungarpur State",
+	"wiki": "Dungarpur_State",
+	"importance": 13,
+	"from": "1197",
+	"to": "1947",
+	"point": [
+		73.72,
+		23.83
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

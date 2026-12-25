@@ -1,0 +1,19 @@
+{
+	"wd": "Q6207845",
+	"name": "Kingdom of Marwar",
+	"wiki": "Kingdom_of_Marwar",
+	"importance": 18,
+	"from": "1250",
+	"to": "1949",
+	"point": [
+		73.0333,
+		26.4667
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

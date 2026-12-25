@@ -1,0 +1,27 @@
+{
+	"wd": "Q856691",
+	"name": "Rashtrakuta dynasty",
+	"wiki": "Rashtrakuta_Empire",
+	"importance": 43,
+	"from": "753",
+	"to": "982",
+	"point": [
+		77.160833333,
+		17.195
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q14624218"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q11774"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1395011"
+		}
+	]
+}

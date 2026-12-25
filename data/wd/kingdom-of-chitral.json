@@ -1,0 +1,19 @@
+{
+	"wd": "Q11317232",
+	"name": "Chitral State",
+	"wiki": "Kingdom_of_Chitral",
+	"importance": 17,
+	"from": "1571",
+	"to": "1969",
+	"point": [
+		71.78388889,
+		35.83777778
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

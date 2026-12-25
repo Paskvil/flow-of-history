@@ -1,0 +1,23 @@
+{
+	"wd": "Q1553143",
+	"name": "Alwar State",
+	"wiki": "State_of_Alwar",
+	"importance": 13,
+	"from": "1770",
+	"to": "1949-04-07",
+	"point": [
+		76.1,
+		27.95
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1745385"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

@@ -557,8 +557,8 @@
 	},
 	{
 		"wd": "Q77458574",
-		"name": "Ottoman Invasion of Northwestern Iran (1905–1912)",
-		"wiki": "Ottoman_invasion_of_Persia_(1906)",
+		"name": "Ottoman occupation of northwestern Iran (1905–1912)",
+		"wiki": "Ottoman_invasion_of_Iran_(1906)",
 		"importance": 7,
 		"kind": "war",
 		"from": "1906-08",
@@ -627,7 +627,7 @@
 		"wd": "Q759986",
 		"name": "Sokehs Rebellion",
 		"wiki": "Sokehs_rebellion",
-		"importance": 5,
+		"importance": 6,
 		"kind": "war",
 		"from": "1910-10-18",
 		"to": "1911-02-23",
@@ -1814,7 +1814,7 @@
 		"wd": "Q250652",
 		"name": "Battle of Sarikamish",
 		"wiki": "Battle_of_Sarikamish",
-		"importance": 37,
+		"importance": 38,
 		"kind": "battle",
 		"from": "1914-12-22",
 		"to": "1915-01-17",
@@ -2020,6 +2020,7 @@
 		"parts": [
 			"austria-hungary",
 			"british-empire",
+			"british-raj",
 			"french-third-republic",
 			"german-reich",
 			"ottoman-empire",
@@ -2183,7 +2184,7 @@
 		"wd": "Q2888212",
 		"name": "Battle of Bukoba",
 		"wiki": "Battle_of_Bukoba",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1915-06-21",
 		"to": "1915-06-23",
@@ -2295,7 +2296,7 @@
 		"wd": "Q3636490",
 		"name": "Battle of Krithia Vineyard",
 		"wiki": "Battle_of_Krithia_Vineyard",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1915-08-06",
 		"to": "1915-08-13",
@@ -2311,7 +2312,7 @@
 		"wd": "Q3636509",
 		"name": "Battle of Lone Pine",
 		"wiki": "Battle_of_Lone_Pine",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1915-08-06",
 		"to": "1915-08-10",
@@ -2385,7 +2386,7 @@
 		"wd": "Q12297894",
 		"name": "Battle of Hill 60 (Gallipoli)",
 		"wiki": "Battle_of_Hill_60_(Gallipoli)",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1915-08-21",
 		"to": "1915-08-29",
@@ -2672,7 +2673,7 @@
 		"wd": "Q4871540",
 		"name": "Battle of Latema Nek",
 		"wiki": "Battle_of_Latema_Nek",
-		"importance": 6,
+		"importance": 7,
 		"kind": "battle",
 		"from": "1916-03-11",
 		"to": "1916-03-12",
@@ -4687,7 +4688,7 @@
 		"wd": "Q4870258",
 		"name": "Battle of Aleppo",
 		"wiki": "Battle_of_Aleppo_(1918)",
-		"importance": 8,
+		"importance": 9,
 		"kind": "battle",
 		"from": "1918-10-25",
 		"parts": [
@@ -5085,7 +5086,7 @@
 	},
 	{
 		"wd": "Q16932098",
-		"name": "Fifth Expedition",
+		"name": "Somaliland campaign",
 		"wiki": "Somaliland_campaign_(1920)",
 		"importance": 5,
 		"kind": "war",
@@ -6267,7 +6268,7 @@
 		"wd": "Q362",
 		"name": "World War II",
 		"wiki": "World_War_II",
-		"importance": 293,
+		"importance": 294,
 		"kind": "war",
 		"from": "1939-09-01",
 		"to": "1945-09-02",
@@ -6727,6 +6728,7 @@
 		"from": "1940-06-10",
 		"to": "1943-05-16",
 		"parts": [
+			"british-raj",
 			"french-protectorate-of-tunisia",
 			"kingdom-of-greece",
 			"nazi-germany",
@@ -7797,6 +7799,7 @@
 		"from": "1942-02-08",
 		"to": "1942-02-15",
 		"parts": [
+			"british-raj",
 			"empire-of-japan",
 			"united-kingdom"
 		],
@@ -8831,7 +8834,9 @@
 		"from": "1944-04-04",
 		"to": "1944-06-22",
 		"parts": [
+			"british-raj",
 			"empire-of-japan",
+			"nepal",
 			"united-kingdom"
 		],
 		"partOf": [
@@ -9648,7 +9653,7 @@
 	{
 		"wd": "Q379433",
 		"name": "Operation Ten-Go",
-		"wiki": "Operation_Kikusui_I",
+		"wiki": "Operation_Ten-Go",
 		"importance": 39,
 		"kind": "battle",
 		"from": "1945-04-07",
@@ -10076,6 +10081,18 @@
 		]
 	},
 	{
+		"wd": "Q3380689",
+		"name": "Telangana Rebellion",
+		"wiki": "Telangana_Rebellion",
+		"importance": 13,
+		"kind": "war",
+		"from": "1946-07-04",
+		"to": "1951-10-25",
+		"parts": [
+			"hyderabad-state"
+		]
+	},
+	{
 		"wd": "Q19840944",
 		"name": "Treaty of Friendship, Commerce and Navigation between the United States of America and the Republic of China",
 		"wiki": "Treaty_of_Friendship,_Commerce_and_Navigation_between_the_United_States_of_America_and_the_Republic_of_China",
@@ -10135,6 +10152,23 @@
 		]
 	},
 	{
+		"wd": "Q652285",
+		"name": "Indo-Pakistani War of 1947–1948",
+		"wiki": "India–Pakistan_war_of_1947–1948",
+		"importance": 50,
+		"kind": "war",
+		"from": "1947-10-22",
+		"to": "1949-01-01",
+		"parts": [
+			"dominion-of-india",
+			"dominion-of-pakistan"
+		],
+		"partOf": [
+			"Q1413732",
+			"Q3119132"
+		]
+	},
+	{
 		"wd": "Q1413732",
 		"name": "Kashmir conflict",
 		"wiki": "Kashmir_conflict",
@@ -10142,6 +10176,7 @@
 		"kind": "war",
 		"from": "1947-10-22",
 		"parts": [
+			"india",
 			"pakistan"
 		],
 		"partOf": [
@@ -10333,6 +10368,18 @@
 		"parts": [
 			"east-germany",
 			"poland"
+		]
+	},
+	{
+		"wd": "Q16986110",
+		"name": "1950 Indo-Nepal Treaty of Peace and Friendship",
+		"wiki": "India–Nepal_Treaty_of_Peace_and_Friendship",
+		"importance": 9,
+		"kind": "treaty",
+		"from": "1950-07-31",
+		"parts": [
+			"india",
+			"kingdom-of-nepal"
 		]
 	},
 	{
@@ -10547,6 +10594,7 @@
 		"parts": [
 			"andorra",
 			"austria",
+			"bangladesh",
 			"belgium",
 			"bosnia-and-herzegovina",
 			"bulgaria",
@@ -10560,6 +10608,7 @@
 			"greece",
 			"hong-kong",
 			"hungary",
+			"india",
 			"israel",
 			"italy",
 			"japan",
@@ -10585,6 +10634,7 @@
 			"slovenia",
 			"south-korea",
 			"spain",
+			"sri-lanka",
 			"sweden",
 			"switzerland",
 			"ukraine",
@@ -10924,6 +10974,7 @@
 		"kind": "treaty",
 		"from": "1960",
 		"parts": [
+			"india",
 			"pakistan"
 		]
 	},
@@ -11026,7 +11077,8 @@
 		"from": "1962-10-20",
 		"to": "1962-11-21",
 		"parts": [
-			"china"
+			"china",
+			"india"
 		],
 		"partOf": [
 			"Q8683"
@@ -11111,6 +11163,7 @@
 		"from": "1965-08",
 		"to": "1965-09-23",
 		"parts": [
+			"india",
 			"pakistan"
 		],
 		"partOf": [
@@ -11126,6 +11179,7 @@
 		"kind": "treaty",
 		"from": "1966-01-10",
 		"parts": [
+			"india",
 			"pakistan"
 		]
 	},
@@ -11183,6 +11237,20 @@
 			"jordan",
 			"lebanon",
 			"syria"
+		]
+	},
+	{
+		"wd": "Q28406875",
+		"name": "Naxalbari uprising",
+		"wiki": "Naxalbari_uprising",
+		"importance": 9,
+		"kind": "war",
+		"from": "1967",
+		"parts": [
+			"india"
+		],
+		"partOf": [
+			"Q8683"
 		]
 	},
 	{
@@ -11264,7 +11332,9 @@
 		"from": "1967-09-11",
 		"to": "1967-10-01",
 		"parts": [
-			"china"
+			"china",
+			"india",
+			"kingdom-of-sikkim"
 		]
 	},
 	{
@@ -11493,6 +11563,7 @@
 		"from": "1971-03-26",
 		"to": "1971-12-16",
 		"parts": [
+			"india",
 			"pakistan",
 			"soviet-union"
 		],
@@ -11527,6 +11598,7 @@
 			"finland",
 			"france",
 			"germany",
+			"india",
 			"iran",
 			"israel",
 			"italy",
@@ -11551,6 +11623,7 @@
 		"from": "1971-12-03",
 		"to": "1971-12-16",
 		"parts": [
+			"india",
 			"pakistan"
 		],
 		"partOf": [
@@ -11675,6 +11748,7 @@
 			"austria",
 			"azerbaijan",
 			"bahrain",
+			"bangladesh",
 			"belarus",
 			"belgium",
 			"bulgaria",
@@ -11694,6 +11768,7 @@
 			"czechoslovak-socialist-republic",
 			"east-germany",
 			"hungarian-people-s-republic",
+			"india",
 			"north-korea",
 			"people-s-republic-of-bulgaria",
 			"people-s-socialist-republic-of-albania",
@@ -11715,16 +11790,19 @@
 		"kind": "treaty",
 		"from": "1975-07-31",
 		"parts": [
+			"bangladesh",
 			"china",
+			"india",
 			"mongolia",
-			"south-korea"
+			"south-korea",
+			"sri-lanka"
 		]
 	},
 	{
 		"wd": "Q870684",
 		"name": "Green March",
 		"wiki": "Green_March",
-		"importance": 32,
+		"importance": 33,
 		"kind": "war",
 		"from": "1975-11-06",
 		"to": "1975-11-09",
@@ -12195,6 +12273,7 @@
 			"czech-republic",
 			"greece",
 			"hungary",
+			"india",
 			"israel",
 			"italy",
 			"north-korea",
@@ -12205,7 +12284,35 @@
 			"russia",
 			"slovakia",
 			"spain",
+			"sri-lanka",
 			"switzerland"
+		]
+	},
+	{
+		"wd": "Q1814745",
+		"name": "Eelam War I",
+		"wiki": "Eelam_War_I",
+		"importance": 7,
+		"kind": "war",
+		"from": "1983-07-23",
+		"to": "1987-07-29",
+		"parts": [
+			"sri-lanka"
+		],
+		"partOf": [
+			"Q213394"
+		]
+	},
+	{
+		"wd": "Q213394",
+		"name": "Sri Lankan Civil War",
+		"wiki": "Sri_Lankan_civil_war",
+		"importance": 55,
+		"kind": "war",
+		"from": "1983-07-23",
+		"to": "2009-05-18",
+		"parts": [
+			"sri-lanka"
 		]
 	},
 	{
@@ -12395,6 +12502,21 @@
 		]
 	},
 	{
+		"wd": "Q6022577",
+		"name": "Indian intervention in the Sri Lankan civil war",
+		"wiki": "Indian_intervention_in_the_Sri_Lankan_civil_war",
+		"importance": 6,
+		"kind": "war",
+		"from": "1987-07-29",
+		"to": "1990-03-24",
+		"parts": [
+			"sri-lanka"
+		],
+		"partOf": [
+			"Q213394"
+		]
+	},
+	{
 		"wd": "Q26833072",
 		"name": "Dominica–France Maritime Delimitation Agreement",
 		"wiki": "Dominica–France_Maritime_Delimitation_Agreement",
@@ -12496,6 +12618,7 @@
 		"parts": [
 			"china",
 			"egypt",
+			"india",
 			"serbia"
 		]
 	},
@@ -12509,6 +12632,21 @@
 		"to": "1997-03",
 		"parts": [
 			"united-kingdom"
+		]
+	},
+	{
+		"wd": "Q11050383",
+		"name": "Eelam War II",
+		"wiki": "Eelam_War_II",
+		"importance": 6,
+		"kind": "war",
+		"from": "1990-06-10",
+		"to": "1995-01-09",
+		"parts": [
+			"sri-lanka"
+		],
+		"partOf": [
+			"Q213394"
 		]
 	},
 	{
@@ -12768,6 +12906,7 @@
 		"parts": [
 			"china",
 			"france",
+			"india",
 			"japan",
 			"soviet-union",
 			"united-kingdom"
@@ -13163,6 +13302,21 @@
 		]
 	},
 	{
+		"wd": "Q11154636",
+		"name": "Eelam War III",
+		"wiki": "Eelam_War_III",
+		"importance": 7,
+		"kind": "war",
+		"from": "1995-04-19",
+		"to": "2002-02-22",
+		"parts": [
+			"sri-lanka"
+		],
+		"partOf": [
+			"Q213394"
+		]
+	},
+	{
 		"wd": "Q3540932",
 		"name": "Split Agreement",
 		"wiki": "Split_Agreement",
@@ -13204,7 +13358,7 @@
 		"wd": "Q190315",
 		"name": "Dayton Agreement",
 		"wiki": "Dayton_Agreement",
-		"importance": 61,
+		"importance": 62,
 		"kind": "treaty",
 		"from": "1995-11-21",
 		"parts": [
@@ -13342,7 +13496,7 @@
 		"wd": "Q301336",
 		"name": "Aarhus Convention",
 		"wiki": "Aarhus_Convention",
-		"importance": 39,
+		"importance": 40,
 		"kind": "treaty",
 		"from": "1998-06-25",
 		"parts": [
@@ -13431,6 +13585,7 @@
 		"from": "1999-05-03",
 		"to": "1999-07-26",
 		"parts": [
+			"india",
 			"pakistan"
 		],
 		"partOf": [

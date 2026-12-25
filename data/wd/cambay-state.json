@@ -1,0 +1,23 @@
+{
+	"wd": "Q1028095",
+	"name": "Cambay State",
+	"wiki": "Cambay_State",
+	"importance": 15,
+	"from": "1730",
+	"to": "1948",
+	"point": [
+		72.62,
+		22.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

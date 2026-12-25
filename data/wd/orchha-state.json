@@ -1,0 +1,19 @@
+{
+	"wd": "Q668415",
+	"name": "Orchha State",
+	"wiki": "Orchha_State",
+	"importance": 13,
+	"from": "1501",
+	"to": "1950-01-01",
+	"point": [
+		78.64,
+		25.35
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

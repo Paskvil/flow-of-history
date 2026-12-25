@@ -1,0 +1,23 @@
+{
+	"wd": "Q16839606",
+	"name": "Gondal State",
+	"wiki": "Gondal_State",
+	"importance": 10,
+	"from": "1634",
+	"to": "1949",
+	"point": [
+		70.8,
+		21.97
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q33296"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q1155818",
+	"name": "Anga Kingdom",
+	"wiki": "Anga",
+	"importance": 38,
+	"from": "-1100~c",
+	"to": "-500~c",
+	"point": [
+		86.941694,
+		25.237417
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "follows",
+			"wd": "Q4272186"
+		}
+	]
+}

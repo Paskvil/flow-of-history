@@ -1,0 +1,19 @@
+{
+	"wd": "Q918500",
+	"name": "Bantva Manavadar State",
+	"wiki": "Bantva_Manavadar",
+	"importance": 11,
+	"from": "1760",
+	"to": "1947",
+	"point": [
+		70.13,
+		21.5
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

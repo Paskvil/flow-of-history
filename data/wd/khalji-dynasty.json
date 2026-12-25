@@ -1,0 +1,23 @@
+{
+	"wd": "Q919071",
+	"name": "Khalji dynasty",
+	"wiki": "Khalji_dynasty",
+	"importance": 44,
+	"from": "1290",
+	"to": "1320",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus"
+	],
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q7908475"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q14491604",
+	"name": "Junagadh State",
+	"wiki": "Junagadh_State",
+	"importance": 26,
+	"from": "1748",
+	"to": "1948-02-10",
+	"point": [
+		70.47,
+		21.52
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q2841472",
+	"name": "Amb State",
+	"wiki": "Amb_(princely_state)",
+	"importance": 14,
+	"from": "1900~c",
+	"to": "1969-07-28",
+	"point": [
+		72.859433,
+		34.364606
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

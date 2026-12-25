@@ -1,0 +1,19 @@
+{
+	"wd": "Q1541353",
+	"name": "Sirmoor State",
+	"wiki": "Sirmur_State",
+	"importance": 15,
+	"from": "1616",
+	"to": "1948",
+	"point": [
+		77.3,
+		30.55
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

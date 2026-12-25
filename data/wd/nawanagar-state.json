@@ -1,0 +1,19 @@
+{
+	"wd": "Q1545942",
+	"name": "Nawanagar State",
+	"wiki": "Nawanagar_State",
+	"importance": 15,
+	"from": "1540",
+	"to": "1948",
+	"point": [
+		70.07,
+		22.47
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

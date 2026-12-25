@@ -1,0 +1,163 @@
+{
+	"wd": "Q889030",
+	"name": "Manipur State",
+	"wiki": "Manipur_(princely_state)",
+	"importance": 15,
+	"from": "1110",
+	"to": "1949",
+	"point": [
+		93.95,
+		24.8167
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q28166264",
+			"name": "King of Manipur",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q3032996",
+			"name": "Pamheiba",
+			"wiki": "Gharib_Niwaz_(Manipur)",
+			"importance": 6,
+			"born": "1690",
+			"died": "1751",
+			"office": "Q28166264",
+			"from": "1720",
+			"to": "1751"
+		},
+		{
+			"wd": "Q2541445",
+			"name": "Bodhachandra Singh",
+			"wiki": "Bodhchandra_Singh",
+			"importance": 5,
+			"born": "1909",
+			"died": "1955-12-09",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5100975",
+			"name": "Ching-Thang Khomba",
+			"wiki": "Bhagya_Chandra",
+			"importance": 7,
+			"born": "1748",
+			"died": "1799",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5101028",
+			"name": "Chinglen Nongdrenkhomba",
+			"wiki": "Gambhir_Singh",
+			"importance": 7,
+			"born": "1788-03-05",
+			"died": "1834-01-09",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5102369",
+			"name": "Chitsai",
+			"wiki": "Chitsai",
+			"importance": 2,
+			"born": "1720-01-06",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5105467",
+			"name": "Chourajit Singh",
+			"wiki": "Chourajit_Singh",
+			"importance": 4,
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q2122790",
+			"name": "Churachand",
+			"wiki": "Churachand_Singh",
+			"importance": 5,
+			"born": "1883",
+			"died": "1941-11-06",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5248099",
+			"name": "Debindro Singh",
+			"wiki": "Debindro_Singh",
+			"importance": 4,
+			"died": "1871",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q5527801",
+			"name": "Gaurisiam",
+			"wiki": "Gaurisiam",
+			"importance": 3,
+			"born": "1701~c",
+			"died": "1763",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q6443094",
+			"name": "Kullachandra",
+			"wiki": "Kulachandra_Singh",
+			"importance": 4,
+			"died": "1934",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q6466865",
+			"name": "Labeinya Chandra",
+			"wiki": "Rabinchandra",
+			"importance": 4,
+			"died": "1801",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q6728757",
+			"name": "Maduchandra Singh",
+			"wiki": "Madhuchandra",
+			"importance": 2,
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q6733226",
+			"name": "Maharaja Chandrakriti",
+			"wiki": "Chandrakirti_Singh",
+			"importance": 4,
+			"born": "1831",
+			"died": "1886-05-20",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q6733243",
+			"name": "Maharaja Nara Singh",
+			"wiki": "Nara_Singh",
+			"importance": 5,
+			"born": "1792",
+			"died": "1850-04-11",
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q16228449",
+			"name": "Marjit Singh",
+			"wiki": "Marjit_Singh",
+			"importance": 3,
+			"office": "Q28166264"
+		},
+		{
+			"wd": "Q16885964",
+			"name": "Surachandra Singh",
+			"wiki": "Surachandra_Singh",
+			"importance": 4,
+			"died": "1891",
+			"office": "Q28166264"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"wd": "Q2572901",
+	"name": "Kalabhra",
+	"wiki": "Kalabhra_dynasty",
+	"importance": 16,
+	"from": "250",
+	"to": "600",
+	"point": [
+		79.855,
+		11.144
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q466803"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q844910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q151148"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q844910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q877155"
+		}
+	]
+}

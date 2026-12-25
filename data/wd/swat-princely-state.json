@@ -1,0 +1,19 @@
+{
+	"wd": "Q3246260",
+	"name": "Swat State",
+	"wiki": "Swat_(princely_state)",
+	"importance": 14,
+	"from": "1849",
+	"to": "1969",
+	"point": [
+		72.357222222,
+		34.75
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

@@ -1,0 +1,19 @@
+{
+	"wd": "Q3960459",
+	"name": "Kingdom of Sikkim",
+	"wiki": "Kingdom_of_Sikkim",
+	"importance": 31,
+	"from": "1642",
+	"to": "1975-05-16",
+	"point": [
+		88.5,
+		27.55
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1505"
+		}
+	]
+}

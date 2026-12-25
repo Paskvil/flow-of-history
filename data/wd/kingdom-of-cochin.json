@@ -1,0 +1,27 @@
+{
+	"wd": "Q150056",
+	"name": "Kingdom of Cochin",
+	"wiki": "Kingdom_of_Cochin",
+	"importance": 23,
+	"from": "1500~c",
+	"to": "1949",
+	"point": [
+		76.338611111,
+		9.952777777
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1538311"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q877155"
+		}
+	]
+}

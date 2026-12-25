@@ -1,0 +1,23 @@
+{
+	"wd": "Q2989491",
+	"name": "Kharan State",
+	"wiki": "Kharan_(princely_state)",
+	"importance": 16,
+	"from": "1697",
+	"to": "1955",
+	"point": [
+		65.416666666,
+		28.583333333
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q2342822"
+		}
+	]
+}

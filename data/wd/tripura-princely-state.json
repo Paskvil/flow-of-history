@@ -1,0 +1,23 @@
+{
+	"wd": "Q17342164",
+	"name": "Tripura",
+	"wiki": "Tripura_(princely_state)",
+	"importance": 10,
+	"from": "1809",
+	"to": "1949-10-15",
+	"point": [
+		91.2833,
+		23.8333
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q1620265"
+		}
+	]
+}

@@ -1,0 +1,23 @@
+{
+	"wd": "Q651377",
+	"name": "Shunga Empire",
+	"wiki": "Shunga_Empire",
+	"importance": 47,
+	"from": "-184",
+	"to": "-74",
+	"point": [
+		85.1413,
+		25.5923
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q784974"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q62943"
+		}
+	]
+}

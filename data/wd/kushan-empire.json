@@ -9,7 +9,12 @@
 		69.3,
 		34.98333333
 	],
-	"pointFrom": "own",
+	"pointFrom": "curated",
+	"regions": [
+		"asia.central",
+		"south.indus",
+		"south.north"
+	],
 	"rel": [
 		{
 			"type": "replacedBy",

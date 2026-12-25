@@ -1,0 +1,47 @@
+{
+	"wd": "Q266923",
+	"name": "Kingdom of Mysore",
+	"wiki": "Kingdom_of_Mysore",
+	"importance": 53,
+	"from": "1399?",
+	"to": "1950",
+	"point": [
+		76.65,
+		12.3
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q3374892"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q167639"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q62576627",
+			"name": "sultan of Mysore",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q10088",
+			"name": "Tipu Sultan",
+			"wiki": "Tipu_Sultan",
+			"importance": 66,
+			"born": "1751-11-20",
+			"died": "1799-05-04",
+			"office": "Q62576627",
+			"from": "1782-12-10",
+			"to": "1799-05-04"
+		}
+	]
+}

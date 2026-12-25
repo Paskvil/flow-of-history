@@ -1,0 +1,19 @@
+{
+	"wd": "Q400998",
+	"name": "Ahmadnagar Sultanate",
+	"wiki": "Ahmadnagar_Sultanate",
+	"importance": 31,
+	"from": "1490",
+	"to": "1636",
+	"point": [
+		74.7333,
+		19.0833
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q374521"
+		}
+	]
+}

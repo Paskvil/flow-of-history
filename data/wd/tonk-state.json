@@ -1,0 +1,23 @@
+{
+	"wd": "Q914031",
+	"name": "Tonk State",
+	"wiki": "Tonk_State",
+	"importance": 12,
+	"from": "1817",
+	"to": "1949-04-07",
+	"point": [
+		75.783333333,
+		26.166666666
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q83618"
+		}
+	]
+}

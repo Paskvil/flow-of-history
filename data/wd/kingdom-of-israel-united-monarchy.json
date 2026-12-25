@@ -62,7 +62,7 @@
 			"wd": "Q362942",
 			"name": "Shu-Sin",
 			"wiki": "Shu-Sin",
-			"importance": 32,
+			"importance": 33,
 			"office": "Q12097",
 			"from": "-1971",
 			"to": "-1963"
@@ -474,7 +474,8 @@
 		{
 			"wd": "Q27786529",
 			"name": "Arsaces XVI",
-			"importance": 1,
+			"wiki": "Arsaces_XVI",
+			"importance": 2,
 			"died": "-60",
 			"office": "Q12097",
 			"from": "-76",
@@ -828,7 +829,7 @@
 			"wd": "Q5433550",
 			"name": "Bhadravarman I",
 			"wiki": "Bhadravarman_I",
-			"importance": 11,
+			"importance": 12,
 			"born": "350~c",
 			"died": "420~c",
 			"office": "Q12097",
@@ -904,7 +905,7 @@
 			"wd": "Q11617135",
 			"name": "Gangaraja",
 			"wiki": "Gangaraja",
-			"importance": 8,
+			"importance": 9,
 			"born": "350~c",
 			"office": "Q12097",
 			"from": "413",
@@ -922,7 +923,7 @@
 			"wd": "Q11617136",
 			"name": "Manorathavarman",
 			"wiki": "Manorathavarman",
-			"importance": 5,
+			"importance": 6,
 			"born": "350~c",
 			"died": "420",
 			"office": "Q12097",
@@ -1176,7 +1177,7 @@
 			"wd": "Q6140549",
 			"name": "Rudravarman I",
 			"wiki": "Rudravarman_I",
-			"importance": 7,
+			"importance": 8,
 			"office": "Q12097",
 			"from": "529",
 			"to": "565"
@@ -1215,7 +1216,7 @@
 			"wd": "Q10806981",
 			"name": "Sambhuvarman",
 			"wiki": "Sambhuvarman",
-			"importance": 9,
+			"importance": 10,
 			"born": "550~c",
 			"office": "Q12097",
 			"from": "572",
@@ -1247,7 +1248,7 @@
 			"wiki": "Al-Nu'man_III_ibn_al-Mundhir",
 			"importance": 20,
 			"born": "552",
-			"died": "609",
+			"died": "602",
 			"office": "Q12097",
 			"from": "580",
 			"to": "602"
@@ -1317,7 +1318,7 @@
 			"wd": "Q8007606",
 			"name": "Kanharpadharma",
 			"wiki": "Kandarpadharma",
-			"importance": 8,
+			"importance": 10,
 			"office": "Q12097",
 			"from": "629",
 			"to": "640"
@@ -1337,7 +1338,7 @@
 			"wd": "Q8006937",
 			"name": "Prabhasadharma",
 			"wiki": "Prabhasadharma",
-			"importance": 6,
+			"importance": 7,
 			"died": "645",
 			"office": "Q12097",
 			"from": "640",
@@ -1378,7 +1379,7 @@
 			"wd": "Q11352012",
 			"name": "Vikrantavarman I",
 			"wiki": "Vikrantavarman_I",
-			"importance": 8,
+			"importance": 9,
 			"born": "650~c",
 			"office": "Q12097",
 			"from": "653",
@@ -1883,7 +1884,7 @@
 		{
 			"wd": "Q10925622",
 			"name": "Indravarman III",
-			"importance": 6,
+			"importance": 7,
 			"born": "850~c",
 			"office": "Q12097",
 			"from": "916",
@@ -2836,6 +2837,15 @@
 			"to": "1421"
 		},
 		{
+			"wd": "Q116501993",
+			"name": "Jayajyotir Malla",
+			"wiki": "Jayajyotir_Malla",
+			"importance": 2,
+			"office": "Q12097",
+			"from": "1408",
+			"to": "1428"
+		},
+		{
 			"wd": "Q1372130",
 			"name": "Shō Hashi",
 			"wiki": "Shō_Hashi",
@@ -3721,7 +3731,7 @@
 			"wd": "Q320807",
 			"name": "Ntare IV Rutaganzwa Rugamba",
 			"wiki": "Ntare_II_of_Burundi",
-			"importance": 9,
+			"importance": 10,
 			"born": "1750~c",
 			"died": "1850",
 			"office": "Q12097",
@@ -4333,7 +4343,7 @@
 			"wd": "Q575219",
 			"name": "Alaksandu",
 			"wiki": "Alaksandu",
-			"importance": 16,
+			"importance": 17,
 			"born": "-1300~c",
 			"died": "-1300~c",
 			"office": "Q12097"
@@ -5603,7 +5613,7 @@
 			"wd": "Q1333775",
 			"name": "Güshi Khan",
 			"wiki": "Güshi_Khan",
-			"importance": 16,
+			"importance": 17,
 			"born": "1582",
 			"died": "1655",
 			"office": "Q12097"
@@ -5734,9 +5744,9 @@
 			"wd": "Q660336",
 			"name": "Hermanafrid",
 			"wiki": "Hermanafrid",
-			"importance": 16,
+			"importance": 17,
 			"born": "450~c",
-			"died": "534",
+			"died": "532",
 			"office": "Q12097"
 		},
 		{
@@ -5970,7 +5980,7 @@
 			"wd": "Q232871",
 			"name": "Kaʻahumanu",
 			"wiki": "Kaʻahumanu",
-			"importance": 41,
+			"importance": 42,
 			"born": "1768-03-17",
 			"died": "1832-06-05",
 			"office": "Q12097"
@@ -5994,15 +6004,6 @@
 			"wiki": "Kaya_Magan_Cissé",
 			"importance": 5,
 			"born": "500~m",
-			"office": "Q12097"
-		},
-		{
-			"wd": "Q6382362",
-			"name": "Keaweikekahialiʻiokamoku",
-			"wiki": "Keaweʻīkekahialiʻiokamoku",
-			"importance": 7,
-			"born": "1665",
-			"died": "1725",
 			"office": "Q12097"
 		},
 		{
@@ -6200,6 +6201,15 @@
 			"office": "Q12097"
 		},
 		{
+			"wd": "Q6454637",
+			"name": "Kīwalaʻō",
+			"wiki": "Kīwalaʻō",
+			"importance": 5,
+			"born": "1760",
+			"died": "1782-07",
+			"office": "Q12097"
+		},
+		{
 			"wd": "Q6432644",
 			"name": "Korrek",
 			"office": "Q12097"
@@ -6215,7 +6225,7 @@
 			"wd": "Q21707280",
 			"name": "Kukkunni",
 			"wiki": "Kukkunni",
-			"importance": 8,
+			"importance": 9,
 			"born": "-1400~c",
 			"office": "Q12097"
 		},

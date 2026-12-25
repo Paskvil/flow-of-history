@@ -1,0 +1,22 @@
+{
+	"wd": "Q1501306",
+	"name": "Vakataka empire",
+	"wiki": "Vakataka_dynasty",
+	"importance": 28,
+	"from": "250?",
+	"to": "500?",
+	"point": [
+		77.233333333,
+		23.466666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.deccan"
+	],
+	"rel": [
+		{
+			"type": "replaces",
+			"wd": "Q5257"
+		}
+	]
+}

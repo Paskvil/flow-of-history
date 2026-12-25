@@ -1,0 +1,23 @@
+{
+	"wd": "Q854850",
+	"name": "Bharatpur State",
+	"wiki": "Bharatpur_State",
+	"importance": 19,
+	"from": "1680",
+	"to": "1948-03-17",
+	"point": [
+		77.48,
+		27.22
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q1745385"
+		},
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

@@ -417,6 +417,7 @@
 		"from": "1605-11",
 		"to": "1606-01",
 		"parts": [
+			"mughal-empire",
 			"safavid-iran"
 		]
 	},
@@ -519,7 +520,7 @@
 		"wd": "Q4110458",
 		"name": "Siege of Pärnu",
 		"wiki": "Siege_of_Pärnu",
-		"importance": 6,
+		"importance": 7,
 		"kind": "battle",
 		"from": "1609-02-28",
 		"to": "1609-03-02",
@@ -547,7 +548,7 @@
 		"wd": "Q748173",
 		"name": "Battle of Salis",
 		"wiki": "Battle_of_Salis",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1609-03-23",
 		"to": "1609-03-24",
@@ -628,7 +629,7 @@
 		"wd": "Q1008542",
 		"name": "Battle of Daugavgriva",
 		"wiki": "Battle_of_Daugavgrīva_(1609)",
-		"importance": 5,
+		"importance": 6,
 		"kind": "battle",
 		"from": "1609-10-06",
 		"parts": [
@@ -1318,6 +1319,7 @@
 		"from": "1622",
 		"to": "1623",
 		"parts": [
+			"mughal-empire",
 			"safavid-iran"
 		]
 	},
@@ -2057,6 +2059,17 @@
 		]
 	},
 	{
+		"wd": "Q4870296",
+		"name": "Battle of Amritsar",
+		"wiki": "Battle_of_Amritsar_(1634)",
+		"importance": 5,
+		"kind": "battle",
+		"from": "1634-04-14",
+		"parts": [
+			"mughal-empire"
+		]
+	},
+	{
 		"wd": "Q1383153",
 		"name": "Treaty of Polyanovka",
 		"wiki": "Treaty_of_Polyanovka",
@@ -2181,6 +2194,7 @@
 		"from": "1637",
 		"to": "1638",
 		"parts": [
+			"mughal-empire",
 			"safavid-iran"
 		]
 	},
@@ -3006,7 +3020,7 @@
 		"wd": "Q3494380",
 		"name": "Battle of Prague",
 		"wiki": "Battle_of_Prague_(1648)",
-		"importance": 15,
+		"importance": 16,
 		"kind": "battle",
 		"from": "1648-07-25",
 		"to": "1648-11-01",
@@ -3106,6 +3120,8 @@
 		"to": "1653",
 		"parts": [
 			"khanate-of-bukhara",
+			"kingdom-of-amber",
+			"mughal-empire",
 			"safavid-iran"
 		]
 	},
@@ -4088,7 +4104,7 @@
 		"wd": "Q12113288",
 		"name": "Treaty of Korsun",
 		"wiki": "Treaty_of_Korsun",
-		"importance": 6,
+		"importance": 7,
 		"kind": "treaty",
 		"from": "1657-10-16",
 		"parts": [
@@ -5322,6 +5338,19 @@
 		]
 	},
 	{
+		"wd": "Q139845",
+		"name": "Deccan wars",
+		"wiki": "Deccan_wars",
+		"importance": 15,
+		"kind": "war",
+		"from": "1681-09",
+		"to": "1707-05",
+		"parts": [
+			"maratha-empire",
+			"mughal-empire"
+		]
+	},
+	{
 		"wd": "Q1453186",
 		"name": "Action of 30 September 1681",
 		"wiki": "Action_of_30_September_1681",
@@ -5576,10 +5605,22 @@
 		]
 	},
 	{
+		"wd": "Q4122573",
+		"name": "Child's War",
+		"wiki": "Anglo-Mughal_war_(1686–1690)",
+		"importance": 14,
+		"kind": "war",
+		"from": "1686-01",
+		"to": "1690-04",
+		"parts": [
+			"mughal-empire"
+		]
+	},
+	{
 		"wd": "Q697654",
 		"name": "Battle of Buda",
 		"wiki": "Siege_of_Buda_(1686)",
-		"importance": 24,
+		"importance": 25,
 		"kind": "battle",
 		"from": "1686-06-18",
 		"to": "1686-09-02",
@@ -5982,6 +6023,18 @@
 		],
 		"partOf": [
 			"Q152218"
+		]
+	},
+	{
+		"wd": "Q4871844",
+		"name": "Battle of Nadaun",
+		"wiki": "Battle_of_Nadaun",
+		"importance": 6,
+		"kind": "battle",
+		"from": "1691",
+		"parts": [
+			"bilaspur-state-princely-state",
+			"mughal-empire"
 		]
 	},
 	{

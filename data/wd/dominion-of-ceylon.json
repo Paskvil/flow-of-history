@@ -1,0 +1,54 @@
+{
+	"wd": "Q2670092",
+	"name": "Dominion of Ceylon",
+	"wiki": "Dominion_of_Ceylon",
+	"importance": 28,
+	"from": "1948-02-04",
+	"to": "1972-05-22",
+	"point": [
+		79.842777777,
+		6.934444444
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q854"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q918153"
+		}
+	],
+	"offices": [
+		{
+			"wd": "Q34518803",
+			"name": "monarch of the Dominion of Ceylon",
+			"via": "P1001"
+		}
+	],
+	"rulers": [
+		{
+			"wd": "Q280856",
+			"name": "George VI",
+			"wiki": "George_VI",
+			"importance": 121,
+			"born": "1895-12-14",
+			"died": "1952-02-06",
+			"office": "Q34518803",
+			"from": "1948",
+			"to": "1952-02-06"
+		},
+		{
+			"wd": "Q9682",
+			"name": "Elizabeth II",
+			"wiki": "Elizabeth_II",
+			"importance": 257,
+			"born": "1926-04-21",
+			"died": "2022-09-08",
+			"office": "Q34518803",
+			"from": "1952-02-06",
+			"to": "1972"
+		}
+	]
+}

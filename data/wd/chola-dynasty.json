@@ -1,0 +1,27 @@
+{
+	"wd": "Q151148",
+	"name": "Chola dynasty",
+	"wiki": "Chola_dynasty",
+	"importance": 70,
+	"from": "-299",
+	"to": "1279",
+	"point": [
+		79.855,
+		11.144
+	],
+	"pointFrom": "capital",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q844910"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q3765117"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q466803"
+		}
+	]
+}

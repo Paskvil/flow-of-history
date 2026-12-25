@@ -1,0 +1,23 @@
+{
+	"wd": "Q18129046",
+	"name": "Oudh State",
+	"wiki": "Oudh_State",
+	"importance": 19,
+	"from": "1732",
+	"to": "1859",
+	"point": [
+		82.13,
+		26.78
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		},
+		{
+			"type": "replaces",
+			"wd": "Q16626428"
+		}
+	]
+}

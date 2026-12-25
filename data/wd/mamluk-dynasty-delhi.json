@@ -1,0 +1,17 @@
+{
+	"wd": "Q847420",
+	"name": "Mamluk Sultanate",
+	"wiki": "Mamluk_dynasty_(Delhi)",
+	"importance": 47,
+	"from": "1206",
+	"to": "1290",
+	"point": [
+		77.216666666,
+		28.666666666
+	],
+	"pointFrom": "curated",
+	"regions": [
+		"south.north",
+		"south.indus"
+	]
+}

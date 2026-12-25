@@ -1,0 +1,19 @@
+{
+	"wd": "Q1806438",
+	"name": "Las Bela State",
+	"wiki": "Lasbela_(princely_state)",
+	"importance": 16,
+	"from": "1742",
+	"to": "1955-10-14",
+	"point": [
+		66.333333,
+		26.2
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q2006542"
+		}
+	]
+}

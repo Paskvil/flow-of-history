@@ -1,0 +1,19 @@
+{
+	"wd": "Q3258086",
+	"name": "Loharu State",
+	"wiki": "Loharu_State",
+	"importance": 12,
+	"from": "1806",
+	"to": "1947",
+	"point": [
+		75.82,
+		28.45
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q668"
+		}
+	]
+}

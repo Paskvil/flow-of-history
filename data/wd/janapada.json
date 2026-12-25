@@ -1,0 +1,19 @@
+{
+	"wd": "Q1039325",
+	"name": "Janapada",
+	"wiki": "Janapada",
+	"importance": 13,
+	"from": "-1100~c",
+	"to": "-600~c",
+	"point": [
+		77,
+		27
+	],
+	"pointFrom": "own",
+	"rel": [
+		{
+			"type": "replacedBy",
+			"wd": "Q846025"
+		}
+	]
+}
