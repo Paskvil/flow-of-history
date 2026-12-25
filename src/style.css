@@ -340,6 +340,28 @@ button:focus-visible {
 	display: none;
 }
 
+#kinds {
+	display: flex;
+	gap: 1rem;
+	margin-top: 0.4rem;
+}
+
+#kinds label {
+	display: flex;
+	gap: 0.5rem;
+	align-items: center;
+	cursor: pointer;
+}
+
+#kinds label:hover span {
+	color: var(--text-strong);
+}
+
+#kinds input {
+	accent-color: var(--gold);
+	margin: 0;
+}
+
 #search > kbd {
 	position: absolute;
 	right: 0.6rem;

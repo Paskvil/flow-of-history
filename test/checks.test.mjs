@@ -35,6 +35,14 @@ test("search: one row per person, not per name; accents don't matter", () => {
 	assert.equal(search(index, "glogow").top[0].name, "Głogów");
 });
 
+test("search: polities only (their periods count as well), rulers only", () => {
+	const index = buildIndex([{ name: "Han", imp: 90, periods: [{ name: "Western Han" }], rulers: [{ wd: "Q1", name: "Emperor Wu of Han" }] }]);
+	const names = (polities, rulers) => search(index, "han", { polities, rulers }).all.map((e) => e.name);
+	assert.deepEqual(names(true, false), ["Han", "Western Han"]);
+	assert.deepEqual(names(false, true), ["Emperor Wu of Han"]);
+	assert.equal(names(true, true).length, 3);
+});
+
 test("section is sections with one title", () => {
 	assert.deepEqual(sectionsOf({ section: "Monarchs" }), ["Monarchs"]);
 	assert.deepEqual(sectionsOf({ sections: ["A", "B"] }), ["A", "B"]);

@@ -494,6 +494,8 @@ const join = (nodes: Node[]) => nodes.flatMap((n, i) => (i ? [", ", n] : [n]));
 // --- search ----------------------------------------------------------------------
 const q = $<HTMLInputElement>("#q");
 const results = $<HTMLOListElement>("#results");
+const findPolities = $<HTMLInputElement>("#find-polities");
+const findRulers = $<HTMLInputElement>("#find-rulers");
 let index: Entry[] | null = null;
 let shown: Entry[] = [];
 let active = 0;
@@ -518,10 +520,25 @@ q.addEventListener("keydown", (e) => {
 	} else return;
 	e.preventDefault();
 });
-q.addEventListener("blur", () => setTimeout(() => (results.hidden = true), 150));
+q.addEventListener("blur", () =>
+	setTimeout(() => {
+		if (document.activeElement !== q) results.hidden = true; // a click on "polities"/"rulers" gives the focus back
+	}, 150),
+);
+
+$("#kinds").addEventListener("mousedown", (e) => e.preventDefault()); // keep the focus (and the list) in the search box
+for (const [box, other] of [
+	[findPolities, findRulers],
+	[findRulers, findPolities],
+])
+	box.addEventListener("change", () => {
+		if (!box.checked) other.checked = true; // never both off, that would find nothing
+		q.focus();
+		ensureIndex().then(update);
+	});
 
 function update() {
-	const { top, all } = search(index ?? [], q.value);
+	const { top, all } = search(index ?? [], q.value, { polities: findPolities.checked, rulers: findRulers.checked });
 	shown = top;
 	active = 0;
 	timeline.matches = new Set(all.slice(0, 500).map((e) => e.ruler ?? e.polity));

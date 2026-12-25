@@ -32,11 +32,12 @@ export function buildIndex(polities: Polity[]): Entry[] {
 }
 
 /** best matches first: whole-name prefix, then word prefixes, then substrings; ties go to the more important (more Wikipedia languages) */
-export function search(index: Entry[], query: string, limit = 40) {
+export function search(index: Entry[], query: string, kinds = { polities: true, rulers: true }, limit = 40) {
 	const words = normalize(query).split(/\s+/).filter(Boolean);
 	if (!words.length) return { top: [], all: [] };
 	const scored: [Entry, number][] = [];
 	for (const e of index) {
+		if (!(e.ruler ? kinds.rulers : kinds.polities)) continue; // a folded period counts as a polity
 		let score = 0;
 		for (const w of words) {
 			const at = e.key.indexOf(w);
