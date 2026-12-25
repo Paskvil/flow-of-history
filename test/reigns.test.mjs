@@ -1,6 +1,7 @@
 // reigns as Wikipedia writes them, and as they're written by hand into a note. each case broke something once
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { buildRulers } from "../pipeline/build/rulers.mjs";
 import { handRange, noteRulers } from "../pipeline/notes.mjs";
 import { reign } from "../pipeline/wikipedia.mjs";
 
@@ -55,4 +56,17 @@ test("noteRulers: the ways a note lists rulers", () => {
 	assert.deepEqual(names("a union, sharing rulers -- Christian III (1537–1559), Frederick II (1559–1588)"), ["Christian III", "Frederick II"]);
 	assert.deepEqual(names("Mieszko: 960-992, Bolesław: 992-1025"), ["Mieszko", "Bolesław"]);
 	assert.deepEqual(names("only a city, no rulers"), []);
+});
+
+test("two reigns of one person less than a year apart are one, unless somebody else ruled in between", () => {
+	const r = (wd, from, to) => ({ wd, name: wd, from, to });
+	const terms = (...rulers) => buildRulers({ rulers }, { f: 1400, t: 1800 }).map((t) => `${t.wd} ${t.from}..${t.to}`);
+	assert.deepEqual(terms(r("Edward IV", "1461-03-04", "1470-10-03"), r("Henry VI", "1470-10-03", "1471-04-11"), r("Edward IV", "1471-04-11", "1483-04-09")), [
+		"Edward IV 1461-03-04..1470-10-03",
+		"Henry VI 1470-10-03..1471-04-11",
+		"Edward IV 1471-04-11..1483-04-09",
+	]);
+	// nobody in the gap, and a co-ruler whose reign is longer than the gap
+	assert.deepEqual(terms(r("A", "1500", "1510"), r("A", "1511", "1520")), ["A 1500..1520"]);
+	assert.deepEqual(terms(r("A", "1500", "1510"), r("B", "1505", "1515"), r("A", "1511", "1520")), ["A 1500..1520", "B 1505..1515"]);
 });

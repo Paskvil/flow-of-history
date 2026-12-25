@@ -4,6 +4,17 @@ import { NOW, report, span } from "./common.mjs";
 
 const RULER_SLACK = 25; // years a ruler's term may stick out of its polity's span (fuzzy dates)
 
+/** did somebody else rule in the gap between two terms of one person? (Henry VI in 1470-71, between Edward IV's reigns) */
+function someoneBetween(terms, wd, end, start) {
+	if (end === null || start <= end) return false; // no gap
+	const DAYS = 0.02; // a week: lists count the day of a handover differently
+	return terms.some((o) => {
+		if (o.wd === wd || !o.to) return false;
+		const { f, t } = span(o.from, o.to);
+		return f >= end - DAYS && t <= start + DAYS && t > f;
+	});
+}
+
 /** a polity's ruler terms: outside ones dropped, missing ends inferred, one person's adjacent terms merged */
 export function buildRulers(s, sp) {
 	// Wikipedia lists often cover more than the polity (all presidents of Czechoslovakia): there only overlapping terms count
@@ -31,9 +42,10 @@ export function buildRulers(s, sp) {
 			report.rulersDropped++; // outside the polity (shared office) or broken dates
 			continue;
 		}
-		// the same person again (several office items, re-dated terms): merge overlapping or adjacent terms
+		// the same person again (several office items, re-dated terms): merge overlapping or adjacent terms,
+		// unless somebody else ruled in between
 		const prev = out.findLast((o) => o.wd === r.wd);
-		if (prev && rs.f <= (prev.t ?? Infinity) + 1) {
+		if (prev && rs.f <= (prev.t ?? Infinity) + 1 && !someoneBetween(terms, r.wd, prev.t, rs.f)) {
 			if (prev.t !== null && (rs.t === null || rs.t > prev.t)) Object.assign(prev, { to: rs.to, t: rs.t, tf: rs.tf });
 			report.rulersMerged++;
 			continue;
