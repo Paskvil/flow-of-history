@@ -1,0 +1,298 @@
+{
+	"rulers": [
+		{
+			"wd": "Q9700",
+			"name": "Gaozu",
+			"wiki": "Emperor_Gaozu_of_Tang",
+			"from": "618-06-18",
+			"to": "626-09-04",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Early Tang (618–690)"
+			},
+			"label": "Emperor Gaozu of Tang"
+		},
+		{
+			"wd": "Q9701",
+			"name": "Taizong",
+			"wiki": "Emperor_Taizong_of_Tang",
+			"from": "626-09-04",
+			"to": "649-07-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Early Tang (618–690)"
+			},
+			"label": "Emperor Taizong of Tang"
+		},
+		{
+			"wd": "Q9703",
+			"name": "Gaozong",
+			"wiki": "Emperor_Gaozong_of_Tang",
+			"from": "649-07-15",
+			"to": "683-12-27",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Early Tang (618–690)"
+			},
+			"label": "Emperor Gaozong of Tang"
+		},
+		{
+			"wd": "Q9717",
+			"name": "Zhongzong",
+			"wiki": "Emperor_Zhongzong_of_Tang",
+			"from": "684-01-03",
+			"to": "684-02-26",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Early Tang (618–690)"
+			},
+			"label": "Emperor Zhongzong of Tang"
+		},
+		{
+			"wd": "Q9717",
+			"name": "Zhongzong",
+			"wiki": "Emperor_Zhongzong_of_Tang",
+			"from": "705-02-23",
+			"to": "710-07-03",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Zhongzong of Tang"
+		},
+		{
+			"wd": "Q9743",
+			"name": "Emperor Shang",
+			"wiki": "Emperor_Shang_of_Tang",
+			"from": "710-07-08",
+			"to": "710-07-25",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Shang of Tang"
+		},
+		{
+			"wd": "Q9746",
+			"name": "Xuanzong",
+			"wiki": "Emperor_Xuanzong_of_Tang",
+			"from": "712-09-08",
+			"to": "756-08-12",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Xuanzong of Tang"
+		},
+		{
+			"wd": "Q9749",
+			"name": "Suzong",
+			"wiki": "Emperor_Suzong_of_Tang",
+			"from": "756-08-12",
+			"to": "762-05-16",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Suzong of Tang"
+		},
+		{
+			"wd": "Q9753",
+			"name": "Daizong",
+			"wiki": "Emperor_Daizong_of_Tang",
+			"from": "762-05-18",
+			"to": "779-06-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Daizong of Tang"
+		},
+		{
+			"wd": "Q9755",
+			"name": "Dezong",
+			"wiki": "Emperor_Dezong_of_Tang",
+			"from": "779-06-12",
+			"to": "805-02-25",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Dezong of Tang"
+		},
+		{
+			"wd": "Q9760",
+			"name": "Shunzong",
+			"wiki": "Emperor_Shunzong_of_Tang",
+			"from": "805-02-28",
+			"to": "805-08-28",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Shunzong of Tang"
+		},
+		{
+			"wd": "Q9761",
+			"name": "Xianzong",
+			"wiki": "Emperor_Xianzong_of_Tang",
+			"from": "805-09-05",
+			"to": "820-02-14",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Xianzong of Tang"
+		},
+		{
+			"wd": "Q9763",
+			"name": "Muzong",
+			"wiki": "Emperor_Muzong_of_Tang",
+			"from": "820-02-20",
+			"to": "824-02-25",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Muzong of Tang"
+		},
+		{
+			"wd": "Q9776",
+			"name": "Jingzong",
+			"wiki": "Emperor_Jingzong_of_Tang",
+			"from": "824-02-29",
+			"to": "827-01-09",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Jingzong of Tang"
+		},
+		{
+			"wd": "Q9790",
+			"name": "Wenzong",
+			"wiki": "Emperor_Wenzong_of_Tang",
+			"from": "827-01-13",
+			"to": "840-02-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Wenzong of Tang"
+		},
+		{
+			"wd": "Q9801",
+			"name": "Wuzong",
+			"wiki": "Emperor_Wuzong_of_Tang",
+			"from": "840-02-20",
+			"to": "846-04-22",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Wuzong of Tang"
+		},
+		{
+			"wd": "Q9825",
+			"name": "Xuanzong",
+			"wiki": "Emperor_Xuanzong_of_Tang_(9th_century)",
+			"from": "846-04-25",
+			"to": "859-09-07",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Xuánzong of Tang"
+		},
+		{
+			"wd": "Q9886",
+			"name": "Yizong",
+			"wiki": "Emperor_Yizong_of_Tang",
+			"from": "859-09-13",
+			"to": "873-08-15",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Yizong of Tang"
+		},
+		{
+			"wd": "Q9889",
+			"name": "Xizong",
+			"wiki": "Emperor_Xizong_of_Tang",
+			"from": "873-08-16",
+			"to": "888-04-20",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Xizong of Tang"
+		},
+		{
+			"wd": "Q9891",
+			"name": "Zhaozong",
+			"wiki": "Emperor_Zhaozong_of_Tang",
+			"from": "888-04-20",
+			"to": "904-09-22",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Tang and Zhou dynasties (618–907) / Tang restoration (705–907)"
+			},
+			"label": "Emperor Zhaozong of Tang"
+		},
+		{
+			"wd": "Q9738",
+			"name": "Wu Zetian",
+			"wiki": "Wu_Zetian",
+			"from": "684-02-27",
+			"to": "690-10-16",
+			"src": {
+				"via": "added",
+				"why": "held the power, Ruizong was her puppet"
+			}
+		},
+		{
+			"wd": "Q9722",
+			"name": "Emperor Ruizong of Tang",
+			"wiki": "Emperor_Ruizong_of_Tang",
+			"from": "710-07-25",
+			"to": "712-09-08",
+			"src": {
+				"via": "added",
+				"why": "his second reign only"
+			}
+		},
+		{
+			"wd": "Q1275305",
+			"name": "Zhu Wen",
+			"wiki": "Zhu_Wen",
+			"from": "904-09-26",
+			"to": "907-06-01",
+			"src": {
+				"via": "added",
+				"why": "held the power, Emperor Ai was his puppet"
+			},
+			"label": "Emperor Taizu of Later Liang"
+		}
+	]
+}

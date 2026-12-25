@@ -1,0 +1,180 @@
+{
+	"rulers": [
+		{
+			"wd": "Q323422",
+			"name": "Tokugawa Ietsuna",
+			"wiki": "Tokugawa_Ietsuna",
+			"from": "1651",
+			"to": "1680",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q313745",
+			"name": "Tokugawa Tsunayoshi",
+			"wiki": "Tokugawa_Tsunayoshi",
+			"from": "1680",
+			"to": "1709",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q366734",
+			"name": "Tokugawa Ienobu",
+			"wiki": "Tokugawa_Ienobu",
+			"from": "1709",
+			"to": "1712",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q366722",
+			"name": "Tokugawa Ietsugu",
+			"wiki": "Tokugawa_Ietsugu",
+			"from": "1713",
+			"to": "1716",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q319664",
+			"name": "Tokugawa Yoshimune",
+			"wiki": "Tokugawa_Yoshimune",
+			"from": "1716",
+			"to": "1745",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q323443",
+			"name": "Tokugawa Ieshige",
+			"wiki": "Tokugawa_Ieshige",
+			"from": "1745",
+			"to": "1760",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q437518",
+			"name": "Tokugawa Ieharu",
+			"wiki": "Tokugawa_Ieharu",
+			"from": "1760",
+			"to": "1786",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q439717",
+			"name": "Tokugawa Ienari",
+			"wiki": "Tokugawa_Ienari",
+			"from": "1787",
+			"to": "1837",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q439675",
+			"name": "Tokugawa Ieyoshi",
+			"wiki": "Tokugawa_Ieyoshi",
+			"from": "1837",
+			"to": "1853",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q336383",
+			"name": "Tokugawa Iesada",
+			"wiki": "Tokugawa_Iesada",
+			"from": "1853",
+			"to": "1858",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q348466",
+			"name": "Tokugawa Iemochi",
+			"wiki": "Tokugawa_Iemochi",
+			"from": "1858",
+			"to": "1866",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q287657",
+			"name": "Tokugawa Yoshinobu",
+			"wiki": "Tokugawa_Yoshinobu",
+			"from": "1866",
+			"to": "1867",
+			"src": {
+				"page": "Tokugawa_shogunate",
+				"rev": 1392861176,
+				"section": "List of Tokugawa shōgun"
+			}
+		},
+		{
+			"wd": "Q171977",
+			"name": "Tokugawa Ieyasu",
+			"wiki": "Tokugawa_Ieyasu",
+			"from": "1603-03-24",
+			"to": "1616-06-01",
+			"src": {
+				"via": "added",
+				"why": "retired in 1605, but kept the power until his death"
+			}
+		},
+		{
+			"wd": "Q314464",
+			"name": "Tokugawa Hidetada",
+			"wiki": "Tokugawa_Hidetada",
+			"from": "1616-06-01",
+			"to": "1632-03-14",
+			"src": {
+				"via": "added",
+				"why": "retired in 1623, but kept the power until his death"
+			}
+		},
+		{
+			"wd": "Q314481",
+			"name": "Tokugawa Iemitsu",
+			"wiki": "Tokugawa_Iemitsu",
+			"from": "1632-03-14",
+			"to": "1651",
+			"src": {
+				"via": "added"
+			}
+		}
+	]
+}

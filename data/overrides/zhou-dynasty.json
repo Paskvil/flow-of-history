@@ -1,4 +1,6 @@
-{ "rulerFixes": {
+{ "ended": { "how": "conquered", "by": "Q34756", "note": "the Qin dynasty was only founded in 221 BC" },
+"rel": [],
+"rulerFixes": {
 	"drop": ["Q55247", "Q887580"],
 	"add": [
 		{ "name": "King Xuan of Zhou", "wd": "Q55247", "wiki": "King_Xuan_of_Zhou", "from": "-826", "to": "-781" },

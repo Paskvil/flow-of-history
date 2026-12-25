@@ -1,0 +1,30 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7418",
+			"name": "Wen",
+			"wiki": "Emperor_Wen_of_Sui",
+			"from": "581-03-04",
+			"to": "604-08-13",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Sui dynasty (581–619)"
+			},
+			"label": "Emperor Wen of Sui"
+		},
+		{
+			"wd": "Q7419",
+			"name": "Yang",
+			"wiki": "Emperor_Yang_of_Sui",
+			"from": "604-08-21",
+			"to": "618-04-11",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Mid-imperial China / Sui dynasty (581–619)"
+			},
+			"label": "Emperor Yang of Sui"
+		}
+	]
+}

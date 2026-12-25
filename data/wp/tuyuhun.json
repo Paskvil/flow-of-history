@@ -1,0 +1,203 @@
+{
+	"rulers": [
+		{
+			"name": "Mùróng Tǔyùhún",
+			"from": "284",
+			"to": "317",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Tǔyán",
+			"from": "317",
+			"to": "329",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Yèyán",
+			"from": "329",
+			"to": "351",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Suìxī",
+			"from": "351",
+			"to": "371",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Shìlián",
+			"from": "371",
+			"to": "390",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Shìpí",
+			"from": "390",
+			"to": "400",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Wūgētí",
+			"from": "400",
+			"to": "405",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Shùluògān",
+			"from": "405",
+			"to": "417",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Āchái",
+			"from": "417",
+			"to": "424",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Mùguī",
+			"from": "424",
+			"to": "436",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Mùlìyán",
+			"from": "436",
+			"to": "452",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Shíyín",
+			"from": "452",
+			"to": "481",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Dùyìhóu",
+			"from": "481",
+			"to": "490",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Fúliánchóu",
+			"from": "490",
+			"to": "540",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Kuālǔ",
+			"from": "540",
+			"to": "591",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Mùróng Shìfú",
+			"from": "591",
+			"to": "597",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q6938836",
+			"name": "Mùróng Fúyǔn",
+			"wiki": "Murong_Fuyun",
+			"from": "597",
+			"to": "635",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			},
+			"label": "Murong Fuyun"
+		},
+		{
+			"wd": "Q8479149",
+			"name": "Mùróng Shùn",
+			"wiki": "Murong_Shun",
+			"from": "635",
+			"to": "635",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			},
+			"label": "Murong Shun"
+		},
+		{
+			"wd": "Q6938841",
+			"name": "Mùróng Nuòhébō",
+			"wiki": "Murong_Nuohebo",
+			"from": "635",
+			"to": "672",
+			"src": {
+				"page": "Tuyuhun",
+				"rev": 1377566384,
+				"section": "Rulers"
+			},
+			"label": "Murong Nuohebo"
+		}
+	]
+}

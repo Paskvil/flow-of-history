@@ -1,0 +1,732 @@
+{
+	"rulers": [
+		{
+			"wd": "Q484898",
+			"name": "Hyeokgeose Geoseogan",
+			"wiki": "Hyeokgeose_of_Silla",
+			"from": "-56",
+			"to": "4",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Hyeokgeose of Silla"
+		},
+		{
+			"wd": "Q496504",
+			"name": "Namhae Chachaung",
+			"wiki": "Namhae_of_Silla",
+			"from": "4",
+			"to": "24",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Namhae"
+		},
+		{
+			"wd": "Q485107",
+			"name": "Yuri Isageum",
+			"wiki": "Yuri_of_Silla",
+			"from": "24",
+			"to": "57",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Yuri of Silla"
+		},
+		{
+			"wd": "Q485572",
+			"name": "Talhae Isageum",
+			"wiki": "Talhae_of_Silla",
+			"from": "57",
+			"to": "80",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Sok Talhae of Silla"
+		},
+		{
+			"wd": "Q485616",
+			"name": "Pasa Isageum",
+			"wiki": "Pasa_of_Silla",
+			"from": "80",
+			"to": "112",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Pasa of Silla"
+		},
+		{
+			"wd": "Q494883",
+			"name": "Jima Isageum",
+			"wiki": "Jima_of_Silla",
+			"from": "112",
+			"to": "134",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jima of Silla"
+		},
+		{
+			"wd": "Q485563",
+			"name": "Ilseong Isageum",
+			"wiki": "Ilseong_of_Silla",
+			"from": "134",
+			"to": "154",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Ilseong of Silla"
+		},
+		{
+			"wd": "Q485807",
+			"name": "Adalla Isageum",
+			"wiki": "Adalla_of_Silla",
+			"from": "154",
+			"to": "184",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Adalla of Silla"
+		},
+		{
+			"wd": "Q496592",
+			"name": "Beolhyu Isageum",
+			"wiki": "Beolhyu_of_Silla",
+			"from": "184",
+			"to": "196",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Beolhyu of Silla"
+		},
+		{
+			"wd": "Q496614",
+			"name": "Naehae Isageum",
+			"wiki": "Naehae_of_Silla",
+			"from": "196",
+			"to": "230",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Naehae"
+		},
+		{
+			"wd": "Q485125",
+			"name": "Jobun Isageum",
+			"wiki": "Jobun_of_Silla",
+			"from": "230",
+			"to": "247",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jobun of Silla"
+		},
+		{
+			"wd": "Q485584",
+			"name": "Cheomhae Isageum",
+			"wiki": "Cheomhae_of_Silla",
+			"from": "247",
+			"to": "261",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Cheomhae of Silla"
+		},
+		{
+			"wd": "Q488160",
+			"name": "Michu Isageum",
+			"wiki": "Michu_of_Silla",
+			"from": "262",
+			"to": "284",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Michu of Silla"
+		},
+		{
+			"wd": "Q485837",
+			"name": "Yurye Isageum",
+			"wiki": "Yurye_of_Silla",
+			"from": "284",
+			"to": "298",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Yurye of Silla"
+		},
+		{
+			"wd": "Q485627",
+			"name": "Girim Isageum",
+			"wiki": "Girim_of_Silla",
+			"from": "298",
+			"to": "310",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Girim of Silla"
+		},
+		{
+			"wd": "Q496697",
+			"name": "Heulhae Isageum",
+			"wiki": "Heulhae_of_Silla",
+			"from": "310",
+			"to": "356",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Heulhae"
+		},
+		{
+			"wd": "Q492831",
+			"name": "Naemul Maripgan",
+			"wiki": "Naemul_of_Silla",
+			"from": "356",
+			"to": "402",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Naemul of Silla"
+		},
+		{
+			"wd": "Q485621",
+			"name": "Silseong Maripgan",
+			"wiki": "Silseong_of_Silla",
+			"from": "402",
+			"to": "417",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Silseong of Silla"
+		},
+		{
+			"wd": "Q485851",
+			"name": "Nulji Maripgan",
+			"wiki": "Nulji_of_Silla",
+			"from": "417",
+			"to": "458",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Nulji of Silla"
+		},
+		{
+			"wd": "Q488591",
+			"name": "Jabi Maripgan",
+			"wiki": "Jabi_of_Silla",
+			"from": "458",
+			"to": "479",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jabi of Silla"
+		},
+		{
+			"wd": "Q488382",
+			"name": "Soji Maripgan",
+			"wiki": "Soji_of_Silla",
+			"from": "479",
+			"to": "500",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Soji of Silla"
+		},
+		{
+			"wd": "Q491142",
+			"name": "King Jijeung",
+			"wiki": "Jijeung_of_Silla",
+			"from": "500",
+			"to": "514",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jijeung of Silla"
+		},
+		{
+			"wd": "Q488390",
+			"name": "King Beopheung",
+			"wiki": "Beopheung_of_Silla",
+			"from": "514",
+			"to": "540",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Beopheung of Silla"
+		},
+		{
+			"wd": "Q488385",
+			"name": "King Jinheung",
+			"wiki": "Jinheung_of_Silla",
+			"from": "540",
+			"to": "576",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jinheung of Silla"
+		},
+		{
+			"wd": "Q488216",
+			"name": "King Jinji",
+			"wiki": "Jinji_of_Silla",
+			"from": "576",
+			"to": "579",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jinji of Silla"
+		},
+		{
+			"wd": "Q485802",
+			"name": "King Jinpyeong",
+			"wiki": "Jinpyeong_of_Silla",
+			"from": "579",
+			"to": "632",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jinpyeong of Silla"
+		},
+		{
+			"wd": "Q485131",
+			"name": "Queen Seondeok",
+			"wiki": "Queen_Seondeok_of_Silla",
+			"from": "632",
+			"to": "647",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Queen Seondeok of Silla"
+		},
+		{
+			"wd": "Q488377",
+			"name": "Queen Jindeok",
+			"wiki": "Jindeok_of_Silla",
+			"from": "647",
+			"to": "654",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jindeok of Silla"
+		},
+		{
+			"wd": "Q494525",
+			"name": "King Taejong Muyeol",
+			"wiki": "Muyeol_of_Silla",
+			"from": "654",
+			"to": "661",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Muyeol of Silla"
+		},
+		{
+			"wd": "Q494532",
+			"name": "King Munmu",
+			"wiki": "Munmu_of_Silla",
+			"from": "661",
+			"to": "681",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Munmu of Silla"
+		},
+		{
+			"wd": "Q485818",
+			"name": "King Sinmun",
+			"wiki": "Sinmun_of_Silla",
+			"from": "681",
+			"to": "692",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Sinmun of Silla"
+		},
+		{
+			"wd": "Q486842",
+			"name": "King Hyoso",
+			"wiki": "Hyoso_of_Silla",
+			"from": "692",
+			"to": "702",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Hyoso of Silla"
+		},
+		{
+			"wd": "Q484700",
+			"name": "King Seongdeok",
+			"wiki": "Seongdeok_of_Silla",
+			"from": "702",
+			"to": "737",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Seongdeok of Silla"
+		},
+		{
+			"wd": "Q485847",
+			"name": "King Hyoseong",
+			"wiki": "Hyoseong_of_Silla",
+			"from": "737",
+			"to": "742",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Hyoseong of Silla"
+		},
+		{
+			"wd": "Q485815",
+			"name": "King Gyeongdeok",
+			"wiki": "Gyeongdeok_of_Silla",
+			"from": "742",
+			"to": "765",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Gyeongdeok of Silla"
+		},
+		{
+			"wd": "Q496772",
+			"name": "King Hyegong",
+			"wiki": "Hyegong_of_Silla",
+			"from": "765",
+			"to": "780",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Hyegong of Silla"
+		},
+		{
+			"wd": "Q484914",
+			"name": "King Seondeok",
+			"wiki": "King_Seondeok_of_Silla",
+			"from": "780",
+			"to": "785",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "King Seondeok of Silla"
+		},
+		{
+			"wd": "Q485591",
+			"name": "King Wonseong",
+			"wiki": "Wonseong_of_Silla",
+			"from": "785",
+			"to": "798",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Wonseong of Silla"
+		},
+		{
+			"wd": "Q488358",
+			"name": "King Soseong",
+			"wiki": "Soseong_of_Silla",
+			"from": "798",
+			"to": "800",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Soseong of Silla"
+		},
+		{
+			"wd": "Q485632",
+			"name": "King Aejang",
+			"wiki": "Aejang_of_Silla",
+			"from": "800",
+			"to": "809",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Aejang of Silla"
+		},
+		{
+			"wd": "Q488141",
+			"name": "King Heondeok",
+			"wiki": "Heondeok_of_Silla",
+			"from": "809",
+			"to": "826",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Heondeok of Silla"
+		},
+		{
+			"wd": "Q488397",
+			"name": "King Heungdeok",
+			"wiki": "Heungdeok_of_Silla",
+			"from": "826",
+			"to": "836",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Heungdeok of Silla"
+		},
+		{
+			"wd": "Q488155",
+			"name": "King Huigang",
+			"wiki": "Huigang_of_Silla",
+			"from": "836",
+			"to": "838",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Huigang of Silla"
+		},
+		{
+			"wd": "Q488408",
+			"name": "King Minae",
+			"wiki": "Minae_of_Silla",
+			"from": "838",
+			"to": "839",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Minae of Silla"
+		},
+		{
+			"wd": "Q488209",
+			"name": "King Sinmu",
+			"wiki": "Sinmu_of_Silla",
+			"from": "839",
+			"to": "839",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Sinmu of Silla"
+		},
+		{
+			"wd": "Q488185",
+			"name": "King Munseong",
+			"wiki": "Munseong_of_Silla",
+			"from": "839",
+			"to": "857",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Munseong of Silla"
+		},
+		{
+			"wd": "Q488241",
+			"name": "King Heonan",
+			"wiki": "Heonan_of_Silla",
+			"from": "857",
+			"to": "861",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Heonan of Silla"
+		},
+		{
+			"wd": "Q488179",
+			"name": "King Gyeongmun",
+			"wiki": "Gyeongmun_of_Silla",
+			"from": "861",
+			"to": "875",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Gyeongmun of Silla"
+		},
+		{
+			"wd": "Q484891",
+			"name": "King Heongang",
+			"wiki": "Heongang_of_Silla",
+			"from": "875",
+			"to": "886",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Heongang of Silla"
+		},
+		{
+			"wd": "Q485645",
+			"name": "King Jeonggang",
+			"wiki": "Jeonggang_of_Silla",
+			"from": "886",
+			"to": "887",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jeonggang of Silla"
+		},
+		{
+			"wd": "Q484705",
+			"name": "Queen Jinseong",
+			"wiki": "Jinseong_of_Silla",
+			"from": "887",
+			"to": "897",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Jinseong of Silla"
+		},
+		{
+			"wd": "Q485601",
+			"name": "King Hyogong",
+			"wiki": "Hyogong_of_Silla",
+			"from": "897",
+			"to": "912",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Hyogong of Silla"
+		},
+		{
+			"wd": "Q485609",
+			"name": "King Sindeok",
+			"wiki": "Sindeok_of_Silla",
+			"from": "912",
+			"to": "917",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Sindeok of Silla"
+		},
+		{
+			"wd": "Q485798",
+			"name": "King Gyeongmyeong",
+			"wiki": "Gyeongmyeong_of_Silla",
+			"from": "917",
+			"to": "924",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Gyeongmyeong of Silla"
+		},
+		{
+			"wd": "Q485832",
+			"name": "King Gyeongae",
+			"wiki": "Gyeongae_of_Silla",
+			"from": "924",
+			"to": "927",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Gyeongae of Silla"
+		},
+		{
+			"wd": "Q485578",
+			"name": "King Gyeongsun",
+			"wiki": "Gyeongsun_of_Silla",
+			"from": "927",
+			"to": "935",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Silla"
+			},
+			"label": "Gyeongsun of Silla"
+		}
+	]
+}

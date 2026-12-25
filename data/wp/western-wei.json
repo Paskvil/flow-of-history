@@ -1,0 +1,24 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1071587",
+			"name": "Yuwen Tai",
+			"from": "535-02-18",
+			"to": "556-11-21",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Yuwen_Tai"
+		},
+		{
+			"wd": "Q1036315",
+			"name": "Yuwen Hu",
+			"from": "556-11-21",
+			"to": "557",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Yuwen_Hu"
+		}
+	]
+}

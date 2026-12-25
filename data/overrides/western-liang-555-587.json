@@ -1,7 +1,7 @@
 {
 	"rel": [
-		{"type":"follows","wd":"Q1069868"},
-		{"type":"replacedBy","wd":"Q7405"}
+		{"type":"follows","wd":"Q1069868"}
 	],
-	"why": "split off the Liang dynasty in 555, missing on Wikidata"
+	"why": "split off the Liang dynasty in 555, missing on Wikidata",
+	"ended": {"how":"annexed","by":"Q7405"}
 }

@@ -1,0 +1,14 @@
+{
+	"rulers": [
+		{
+			"wd": "Q9738",
+			"name": "Wu Zetian",
+			"from": "690-10-16",
+			"to": "705-03-07",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wu_Zetian"
+		}
+	]
+}

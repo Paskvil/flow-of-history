@@ -1,0 +1,101 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1140999",
+			"name": "Marquess Wen of Wei",
+			"wiki": "Marquess_Wen_of_Wei",
+			"from": "-444",
+			"to": "-395",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q1058997",
+			"name": "Marquess Wu of Wei",
+			"wiki": "Marquess_Wu_of_Wei",
+			"from": "-395",
+			"to": "-369",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q477291",
+			"name": "King Hui of Wei",
+			"wiki": "King_Hui_of_Wei",
+			"from": "-369",
+			"to": "-318",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q2650186",
+			"name": "King Xiang of Wei",
+			"wiki": "King_Xiang_of_Wei",
+			"from": "-318",
+			"to": "-295",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q2650580",
+			"name": "King Zhao of Wei",
+			"wiki": "King_Zhao_of_Wei",
+			"from": "-295",
+			"to": "-276",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q6656338",
+			"name": "King Anxi of Wei",
+			"wiki": "King_Anxi_of_Wei",
+			"from": "-276",
+			"to": "-242",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q2650093",
+			"name": "King Jingmin of Wei",
+			"wiki": "King_Jingmin_of_Wei",
+			"from": "-242",
+			"to": "-227",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q2650577",
+			"name": "King Jia",
+			"wiki": "King_Jia_of_Wei",
+			"from": "-227",
+			"to": "-224",
+			"src": {
+				"page": "Wei_(state)",
+				"rev": 1384281264,
+				"section": "Rulers"
+			},
+			"label": "Jia of Wei"
+		}
+	]
+}

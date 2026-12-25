@@ -1,0 +1,97 @@
+{
+	"rulers": [
+		{
+			"wd": "Q320122",
+			"name": "Songtsen Gampo",
+			"from": "618",
+			"to": "650",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Songtsen_Gampo",
+			"label": "Songtsän Gampo"
+		},
+		{
+			"wd": "Q2535686",
+			"name": "Mangsong Mangtsen",
+			"from": "650",
+			"to": "676",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Mangsong_Mangtsen"
+		},
+		{
+			"wd": "Q2666817",
+			"name": "Tridu Songtsen",
+			"from": "676",
+			"to": "704",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tridu_Songtsen"
+		},
+		{
+			"wd": "Q2187385",
+			"name": "Mé Aktsom",
+			"from": "705",
+			"to": "755",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Mé_Aktsom",
+			"label": "Me Agtsom"
+		},
+		{
+			"wd": "Q366661",
+			"name": "Trisong Detsen",
+			"from": "755",
+			"to": "797",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Trisong_Detsen"
+		},
+		{
+			"wd": "Q2420583",
+			"name": "Muné Tsenpo",
+			"from": "797",
+			"to": "799",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Muné_Tsenpo"
+		},
+		{
+			"wd": "Q1910177",
+			"name": "Sadnalegs",
+			"from": "800",
+			"to": "815",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Sadnalegs"
+		},
+		{
+			"wd": "Q2353150",
+			"name": "Ralpachen",
+			"from": "815",
+			"to": "838",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Ralpachen",
+			"label": "Ralpacan"
+		},
+		{
+			"wd": "Q558271",
+			"name": "Langdarma",
+			"from": "841",
+			"to": "842",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Langdarma"
+		}
+	]
+}

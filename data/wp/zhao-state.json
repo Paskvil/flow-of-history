@@ -1,0 +1,157 @@
+{
+	"rulers": [
+		{
+			"wd": "Q3454841",
+			"name": "Marquess Xian",
+			"wiki": "Marquess_Xian_of_Zhao",
+			"from": "-423",
+			"to": "-408",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "Marquess Xian of Zhao"
+		},
+		{
+			"wd": "Q5291592",
+			"name": "Marquess Lie",
+			"wiki": "Marquess_Lie_of_Zhao",
+			"from": "-408",
+			"to": "-386",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "Marquess Lie of Zhao"
+		},
+		{
+			"wd": "Q5918038",
+			"name": "Marquess Jing",
+			"wiki": "Marquess_Jing_of_Zhao",
+			"from": "-386",
+			"to": "-374",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "Marquess Jing of Zhao"
+		},
+		{
+			"wd": "Q6398446",
+			"name": "Marquess Cheng",
+			"wiki": "Marquess_Cheng_of_Zhao",
+			"from": "-374",
+			"to": "-349",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "Marquess Cheng of Zhao"
+		},
+		{
+			"wd": "Q589259",
+			"name": "Marquess Su",
+			"wiki": "Marquess_Su_of_Zhao",
+			"from": "-349",
+			"to": "-325",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "Marquess Su of Zhao"
+		},
+		{
+			"wd": "Q575375",
+			"name": "King Wuling",
+			"wiki": "King_Wuling_of_Zhao",
+			"from": "-325",
+			"to": "-298",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Wuling of Zhao"
+		},
+		{
+			"wd": "Q589275",
+			"name": "King Huiwen",
+			"wiki": "King_Huiwen_of_Zhao",
+			"from": "-298",
+			"to": "-265",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Huiwen of Zhao"
+		},
+		{
+			"wd": "Q855000",
+			"name": "King Xiaocheng",
+			"wiki": "King_Xiaocheng_of_Zhao",
+			"from": "-265",
+			"to": "-244",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Xiaocheng of Zhao"
+		},
+		{
+			"wd": "Q575298",
+			"name": "King Daoxiang",
+			"wiki": "King_Daoxiang_of_Zhao",
+			"from": "-244",
+			"to": "-235",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Daoxiang of Zhao"
+		},
+		{
+			"wd": "Q603372",
+			"name": "King Youmiao",
+			"wiki": "King_Youmiao",
+			"from": "-235",
+			"to": "-227",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Youmiu"
+		},
+		{
+			"wd": "Q5291672",
+			"name": "Jia, King of Zhao",
+			"wiki": "Jia,_King_of_Zhao",
+			"from": "-227",
+			"to": "-221",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			},
+			"label": "King Jia of Dai"
+		},
+		{
+			"name": "Xie",
+			"from": "-208",
+			"to": "-204",
+			"src": {
+				"page": "Zhao_(state)",
+				"rev": 1340073056,
+				"section": "List of Zhao rulers / After the partition of Jin"
+			}
+		}
+	]
+}

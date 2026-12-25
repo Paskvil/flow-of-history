@@ -1,0 +1,56 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1333775",
+			"name": "Güshi Khan",
+			"from": "1642",
+			"to": "1655-01",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Güshi_Khan"
+		},
+		{
+			"wd": "Q464461",
+			"name": "Dayan Khan (Khoshut)",
+			"from": "1655",
+			"to": "1668-04-22",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Dayan_Khan_(Khoshut)",
+			"label": "Dayan Otschir Khan"
+		},
+		{
+			"wd": "Q510978",
+			"name": "Tenzin Dalai Khan",
+			"from": "1668",
+			"to": "1701",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tenzin_Dalai_Khan",
+			"label": "Gonchig Dalai Khan"
+		},
+		{
+			"wd": "Q2183009",
+			"name": "Tenzin Wangchuk Khan",
+			"from": "1701",
+			"to": "1703",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Tenzin_Wangchuk_Khan"
+		},
+		{
+			"wd": "Q881387",
+			"name": "Lha-bzang Khan",
+			"from": "1703",
+			"to": "1717",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Lha-bzang_Khan"
+		}
+	]
+}

@@ -1,0 +1,134 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7438",
+			"name": "Jingzong",
+			"wiki": "Emperor_Jingzong_of_Western_Xia",
+			"from": "1038",
+			"to": "1048",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Jingzong of Western Xia"
+		},
+		{
+			"wd": "Q7443",
+			"name": "Yizong",
+			"wiki": "Emperor_Yizong_of_Western_Xia",
+			"from": "1048",
+			"to": "1068-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Yizong of Western Xia"
+		},
+		{
+			"wd": "Q7448",
+			"name": "Huizong",
+			"wiki": "Emperor_Huizong_of_Western_Xia",
+			"from": "1068-01",
+			"to": "1086-08-21",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Huizong of Western Xia"
+		},
+		{
+			"wd": "Q7451",
+			"name": "Chongzong",
+			"wiki": "Emperor_Chongzong_of_Western_Xia",
+			"from": "1086-11-11",
+			"to": "1139-07-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Chongzong of Western Xia"
+		},
+		{
+			"wd": "Q7453",
+			"name": "Renzong",
+			"wiki": "Emperor_Renzong_of_Western_Xia",
+			"from": "1139-07",
+			"to": "1193-10-16",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Renzong of Western Xia"
+		},
+		{
+			"wd": "Q7454",
+			"name": "Huanzong",
+			"wiki": "Emperor_Huanzong_of_Western_Xia",
+			"from": "1193",
+			"to": "1206-03-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Huanzong of Western Xia"
+		},
+		{
+			"wd": "Q7456",
+			"name": "Xiangzong",
+			"wiki": "Emperor_Xiangzong_of_Western_Xia",
+			"from": "1206-03",
+			"to": "1211-09-13",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Xiangzong of Western Xia"
+		},
+		{
+			"wd": "Q7457",
+			"name": "Shenzong",
+			"wiki": "Emperor_Shenzong_of_Western_Xia",
+			"from": "1211-08-12",
+			"to": "1223",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Shenzong of Western Xia"
+		},
+		{
+			"wd": "Q7458",
+			"name": "Xianzong",
+			"wiki": "Emperor_Xianzong_of_Western_Xia",
+			"from": "1223",
+			"to": "1226-08",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Xianzong of Western Xia"
+		},
+		{
+			"wd": "Q7459",
+			"name": "Li Xian",
+			"wiki": "Emperor_Mo_of_Western_Xia",
+			"from": "1226",
+			"to": "1227",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Northern regimes (916–1234) / Western Xia (1038–1227)"
+			},
+			"label": "Emperor Mozhu of Western Xia"
+		}
+	]
+}

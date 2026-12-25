@@ -1,0 +1,142 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7523",
+			"name": "Setsen Khan",
+			"wiki": "Kublai_Khan",
+			"from": "1271-12-18",
+			"to": "1294-02-18",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Kublai Khan"
+		},
+		{
+			"wd": "Q8468",
+			"name": "Öljeytü Khan",
+			"wiki": "Temür_Khan",
+			"from": "1294-05-10",
+			"to": "1307-02-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Temür Khan"
+		},
+		{
+			"wd": "Q8532",
+			"name": "Külüg Khan",
+			"wiki": "Külüg_Khan",
+			"from": "1307-06-21",
+			"to": "1311-01-27",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			}
+		},
+		{
+			"wd": "Q8540",
+			"name": "Buyantu Khan",
+			"wiki": "Ayurbarwada_Buyantu_Khan",
+			"from": "1311-04-07",
+			"to": "1320-03-01",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Ayurbarwada Buyantu Khan"
+		},
+		{
+			"wd": "Q8549",
+			"name": "Gegeen Khan",
+			"wiki": "Gegeen_Khan",
+			"from": "1320-04-19",
+			"to": "1323-09-04",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			}
+		},
+		{
+			"wd": "Q8560",
+			"name": "Yesün Temür",
+			"wiki": "Yesün_Temür_(Yuan_dynasty)",
+			"from": "1323-10-04",
+			"to": "1328-08-15",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Yesün Temür Khan"
+		},
+		{
+			"wd": "Q8655",
+			"name": "Jayaatu Khan",
+			"wiki": "Jayaatu_Khan_Tugh_Temür",
+			"from": "1328-10-16",
+			"to": "1329-02-26",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			}
+		},
+		{
+			"wd": "Q8659",
+			"name": "Khutughtu Khan",
+			"wiki": "Khutughtu_Khan_Kusala",
+			"from": "1329-02-27",
+			"to": "1329-08-30",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			}
+		},
+		{
+			"wd": "Q8655",
+			"name": "Jayaatu Khan",
+			"wiki": "Jayaatu_Khan_Tugh_Temür",
+			"from": "1329-09-08",
+			"to": "1332-09-02",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			}
+		},
+		{
+			"wd": "Q8664",
+			"name": "Rinchinbal",
+			"wiki": "Rinchinbal_Khan",
+			"from": "1332-10-23",
+			"to": "1332-12-14",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Rinchinbal Khan"
+		},
+		{
+			"wd": "Q8666",
+			"name": "Ukhaghatu Khan",
+			"wiki": "Toghon_Temür",
+			"from": "1333-07-19",
+			"to": "1368-09-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Late imperial China / Yuan dynasty (1271–1368)"
+			},
+			"label": "Toghon Temür"
+		}
+	]
+}

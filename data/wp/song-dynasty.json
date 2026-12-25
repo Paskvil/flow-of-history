@@ -1,0 +1,238 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7471",
+			"name": "Taizu",
+			"wiki": "Emperor_Taizu_of_Song",
+			"from": "960",
+			"to": "976",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Taizu of Song"
+		},
+		{
+			"wd": "Q7473",
+			"name": "Taizong",
+			"wiki": "Emperor_Taizong_of_Song",
+			"from": "976",
+			"to": "997",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Taizong of Song"
+		},
+		{
+			"wd": "Q7475",
+			"name": "Zhenzong",
+			"wiki": "Emperor_Zhenzong",
+			"from": "997",
+			"to": "1022",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Zhenzong of Song"
+		},
+		{
+			"wd": "Q7477",
+			"name": "Renzong",
+			"wiki": "Emperor_Renzong_of_Song",
+			"from": "1022",
+			"to": "1063",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Renzong of Song"
+		},
+		{
+			"wd": "Q7479",
+			"name": "Yingzong",
+			"wiki": "Emperor_Yingzong_of_Song",
+			"from": "1063",
+			"to": "1067",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Yingzong of Song"
+		},
+		{
+			"wd": "Q7483",
+			"name": "Shenzong",
+			"wiki": "Emperor_Shenzong_of_Song",
+			"from": "1067",
+			"to": "1085",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Shenzong of Song"
+		},
+		{
+			"wd": "Q7484",
+			"name": "Zhezong",
+			"wiki": "Emperor_Zhezong",
+			"from": "1085",
+			"to": "1100",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Zhezong of Song"
+		},
+		{
+			"wd": "Q7486",
+			"name": "Huizong",
+			"wiki": "Emperor_Huizong_of_Song",
+			"from": "1100",
+			"to": "1125",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Huizong of Song"
+		},
+		{
+			"wd": "Q7488",
+			"name": "Qinzong",
+			"wiki": "Emperor_Qinzong",
+			"from": "1126",
+			"to": "1127",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Qinzong of Song"
+		},
+		{
+			"wd": "Q7489",
+			"name": "Gaozong",
+			"wiki": "Emperor_Gaozong_of_Song",
+			"from": "1127",
+			"to": "1162",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Gaozong of Song"
+		},
+		{
+			"wd": "Q7492",
+			"name": "Xiaozong",
+			"wiki": "Emperor_Xiaozong_of_Song",
+			"from": "1162",
+			"to": "1189",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Xiaozong of Song"
+		},
+		{
+			"wd": "Q7494",
+			"name": "Guangzong",
+			"wiki": "Emperor_Guangzong_of_Song",
+			"from": "1189",
+			"to": "1194",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Guangzong of Song"
+		},
+		{
+			"wd": "Q7496",
+			"name": "Ningzong",
+			"wiki": "Emperor_Ningzong",
+			"from": "1194",
+			"to": "1224",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Ningzong of Song"
+		},
+		{
+			"wd": "Q7497",
+			"name": "Lizong",
+			"wiki": "Emperor_Lizong",
+			"from": "1224",
+			"to": "1264",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Lizong of Song"
+		},
+		{
+			"wd": "Q7498",
+			"name": "Duzong",
+			"wiki": "Emperor_Duzong",
+			"from": "1264",
+			"to": "1274",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Duzong of Song"
+		},
+		{
+			"wd": "Q7500",
+			"name": "Gong",
+			"wiki": "Emperor_Gong_of_Song",
+			"from": "1275",
+			"to": "1276",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Gong of Song"
+		},
+		{
+			"wd": "Q7501",
+			"name": "Duanzong",
+			"wiki": "Emperor_Duanzong",
+			"from": "1276",
+			"to": "1278",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Duanzong of Song"
+		},
+		{
+			"wd": "Q7503",
+			"name": "Huaizong",
+			"wiki": "Zhao_Bing",
+			"from": "1278",
+			"to": "1279",
+			"src": {
+				"page": "List_of_emperors_of_the_Song_dynasty",
+				"rev": 1387311801,
+				"section": "List"
+			},
+			"label": "Emperor Bing of Song"
+		}
+	]
+}

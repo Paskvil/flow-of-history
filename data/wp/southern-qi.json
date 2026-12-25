@@ -1,0 +1,94 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1194981",
+			"name": "Emperor Gao",
+			"wiki": "Emperor_Gao_of_Southern_Qi",
+			"from": "479",
+			"to": "482",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Gao of Southern Qi"
+		},
+		{
+			"wd": "Q940037",
+			"name": "Emperor Wu",
+			"wiki": "Emperor_Wu_of_Southern_Qi",
+			"from": "482",
+			"to": "493",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Wu of Southern Qi"
+		},
+		{
+			"wd": "Q1141013",
+			"name": "Prince of Yulin",
+			"wiki": "Xiao_Zhaoye",
+			"from": "493",
+			"to": "494",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Xiao Zhaoye"
+		},
+		{
+			"wd": "Q1190405",
+			"name": "Xiao Zhaowen",
+			"wiki": "Xiao_Zhaowen",
+			"from": "494",
+			"to": "494",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			}
+		},
+		{
+			"wd": "Q1149132",
+			"name": "Emperor Ming",
+			"wiki": "Emperor_Ming_of_Southern_Qi",
+			"from": "494",
+			"to": "498",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor Ming of Southern Qi"
+		},
+		{
+			"wd": "Q1336575",
+			"name": "Marquess of Donghun",
+			"wiki": "Marquess_of_Donghun",
+			"from": "498",
+			"to": "501",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Xiao Baojuan"
+		},
+		{
+			"wd": "Q1190420",
+			"name": "Emperor He",
+			"wiki": "Emperor_He_of_Southern_Qi",
+			"from": "501",
+			"to": "502",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Northern and Southern dynasties (420–589) / Southern dynasties (420–589)"
+			},
+			"label": "Emperor He of Southern Qi"
+		}
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"rulers": [
+		{
+			"wd": "Q245315",
+			"name": "Liu Bei",
+			"wiki": "Liu_Bei",
+			"from": "221-05-15",
+			"to": "223-06-10",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Shu Han (221–263)"
+			}
+		},
+		{
+			"wd": "Q468780",
+			"name": "Liu Shan",
+			"wiki": "Liu_Shan",
+			"from": "223-06",
+			"to": "263-12",
+			"src": {
+				"page": "List_of_Chinese_monarchs",
+				"rev": 1390131871,
+				"section": "Six Dynasties / Three Kingdoms (220–280) / Shu Han (221–263)"
+			}
+		}
+	]
+}

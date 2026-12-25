@@ -1,0 +1,97 @@
+{
+	"rulers": [
+		{
+			"wd": "Q369159",
+			"name": "Wu Ding",
+			"from": "-1249?",
+			"to": "-1188",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wu_Ding"
+		},
+		{
+			"wd": "Q291267",
+			"name": "Zu Geng of Shang",
+			"from": "-1187",
+			"to": "-1177",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zu_Geng_of_Shang",
+			"label": "King Zu Geng"
+		},
+		{
+			"wd": "Q878444",
+			"name": "Zu Jia",
+			"from": "-1176",
+			"to": "-1157",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Zu_Jia"
+		},
+		{
+			"wd": "Q878432",
+			"name": "Lin Xin",
+			"from": "-1156",
+			"to": "-1148",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Lin_Xin"
+		},
+		{
+			"wd": "Q878469",
+			"name": "Geng Ding",
+			"from": "-1147",
+			"to": "-1131",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Geng_Ding"
+		},
+		{
+			"wd": "Q878473",
+			"name": "Wu Yi of Shang",
+			"from": "-1130",
+			"to": "-1116",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wu_Yi_of_Shang"
+		},
+		{
+			"wd": "Q878441",
+			"name": "Wen Wu Ding",
+			"from": "-1115",
+			"to": "-1105",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Wen_Wu_Ding",
+			"label": "Wen Ding"
+		},
+		{
+			"wd": "Q735420",
+			"name": "Di Yi",
+			"from": "-1104",
+			"to": "-1086",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Di_Yi"
+		},
+		{
+			"wd": "Q470072",
+			"name": "Di Xin",
+			"from": "-1085",
+			"to": "-1045",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Di_Xin",
+			"label": "King Zhou of Shang"
+		}
+	]
+}

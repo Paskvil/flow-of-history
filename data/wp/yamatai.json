@@ -1,0 +1,25 @@
+{
+	"rulers": [
+		{
+			"wd": "Q234451",
+			"name": "Himiko",
+			"from": "190?",
+			"to": "248?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Himiko"
+		},
+		{
+			"wd": "Q5358937",
+			"name": "Toyo (queen)",
+			"from": "248?",
+			"to": "270?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Toyo_(queen)",
+			"label": "Toyo"
+		}
+	]
+}

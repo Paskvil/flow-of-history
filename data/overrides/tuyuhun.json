@@ -1,7 +1,9 @@
 {
 	"rel": [
-		{"type":"replacedBy","wd":"Q2431480"},
 		{"type":"replaces","wd":"Q1145470"}
 	],
-	"why": "Wikidata's links without Xia, they only captured its last emperor"
+	"why": "Wikidata's links without Xia, they only captured its last emperor; Tibet destroyed it in 663 (Jo)",
+	"to": "663",
+	"nominalTo": "672",
+	"ended": {"how":"conquered","by":"Q2431480","note":"its khan fled to the Tang"}
 }

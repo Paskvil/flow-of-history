@@ -1,0 +1,83 @@
+{
+	"rulers": [
+		{
+			"wd": "Q5962901",
+			"name": "Shoumeng",
+			"wiki": "Shoumeng",
+			"from": "-584",
+			"to": "-560",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		},
+		{
+			"name": "Zhufan",
+			"from": "-559",
+			"to": "-547",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		},
+		{
+			"name": "Yuji",
+			"from": "-546",
+			"to": "-543",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		},
+		{
+			"name": "Yumei",
+			"from": "-542",
+			"to": "-526",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		},
+		{
+			"wd": "Q1265711",
+			"name": "Liao",
+			"wiki": "King_Liao_of_Wu",
+			"from": "-525",
+			"to": "-514",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			},
+			"label": "King Liao of Wu"
+		},
+		{
+			"wd": "Q1279924",
+			"name": "Helü",
+			"wiki": "King_Helü_of_Wu",
+			"from": "-514",
+			"to": "-495",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		},
+		{
+			"wd": "Q1269349",
+			"name": "Fuchai",
+			"wiki": "Fuchai_of_Wu",
+			"from": "-494",
+			"to": "-472",
+			"src": {
+				"page": "King_of_Wu",
+				"rev": 1356229229,
+				"section": "Titleholders / Wu state"
+			}
+		}
+	]
+}

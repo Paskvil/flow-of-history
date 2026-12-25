@@ -1,0 +1,75 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1829643",
+			"name": "King Yi of Yan",
+			"from": "-330",
+			"to": "-320",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "King_Yi_of_Yan"
+		},
+		{
+			"wd": "Q2156815",
+			"name": "Kuai, King of Yan",
+			"from": "-319",
+			"to": "-317",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Kuai,_King_of_Yan",
+			"label": "King Kuai of Yan"
+		},
+		{
+			"wd": "Q1581229",
+			"name": "King Zhao of Yan",
+			"from": "-310",
+			"to": "-278",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "King_Zhao_of_Yan"
+		},
+		{
+			"wd": "Q1829658",
+			"name": "King Hui of Yan",
+			"from": "-277",
+			"to": "-271",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "King_Hui_of_Yan"
+		},
+		{
+			"wd": "Q2031216",
+			"name": "King Wucheng of Yan",
+			"from": "-270",
+			"to": "-257",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "King_Wucheng_of_Yan"
+		},
+		{
+			"wd": "Q3883252",
+			"name": "King Xiao of Yan",
+			"from": "-256",
+			"to": "-254",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "King_Xiao_of_Yan"
+		},
+		{
+			"wd": "Q3813172",
+			"name": "Xi of Yan",
+			"from": "-254",
+			"to": "-221",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Xi_of_Yan"
+		}
+	]
+}
