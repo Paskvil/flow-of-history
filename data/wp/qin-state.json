@@ -1,0 +1,466 @@
+{
+	"rulers": [
+		{
+			"wd": "Q556234",
+			"name": "Feizi",
+			"wiki": "Feizi",
+			"from": "-857",
+			"to": "-857",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q553776",
+			"name": "Marquis of Qin",
+			"wiki": "Marquis_of_Qin",
+			"from": "-856",
+			"to": "-847",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q553791",
+			"name": "Gongbo",
+			"wiki": "Gongbo",
+			"from": "-846",
+			"to": "-844",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q564135",
+			"name": "Qin Zhong",
+			"wiki": "Qin_Zhong",
+			"from": "-843",
+			"to": "-821",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q564531",
+			"name": "Duke Zhuang",
+			"wiki": "Duke_Zhuang_of_Qin",
+			"from": "-820",
+			"to": "-777",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Zhuang of Qin"
+		},
+		{
+			"wd": "Q549872",
+			"name": "Duke Xiang",
+			"wiki": "Duke_Xiang_of_Qin",
+			"from": "-776",
+			"to": "-765",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Xiang of Qin"
+		},
+		{
+			"wd": "Q552740",
+			"name": "Duke Wen",
+			"wiki": "Duke_Wen_of_Qin",
+			"from": "-764",
+			"to": "-715",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Wen of Qin"
+		},
+		{
+			"wd": "Q567033",
+			"name": "Duke Xian",
+			"wiki": "Duke_Xian_of_Qin_(725–704_BC)",
+			"from": "-714",
+			"to": "-703",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Xian of Qin"
+		},
+		{
+			"wd": "Q848799",
+			"name": "Chuzi I",
+			"wiki": "Chuzi_I",
+			"from": "-702",
+			"to": "-697",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q564140",
+			"name": "Duke Wu",
+			"wiki": "Duke_Wu_of_Qin",
+			"from": "-696",
+			"to": "-677",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Wu of Qin"
+		},
+		{
+			"wd": "Q552729",
+			"name": "Duke De",
+			"wiki": "Duke_De_of_Qin",
+			"from": "-676",
+			"to": "-675",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke De of Qin"
+		},
+		{
+			"wd": "Q552733",
+			"name": "Duke Xuan",
+			"wiki": "Duke_Xuan_of_Qin",
+			"from": "-674",
+			"to": "-663",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Xuan of Qin"
+		},
+		{
+			"wd": "Q552744",
+			"name": "Duke Cheng",
+			"wiki": "Duke_Cheng_of_Qin",
+			"from": "-662",
+			"to": "-659",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Cheng of Qin"
+		},
+		{
+			"wd": "Q1146646",
+			"name": "Duke Mu",
+			"wiki": "Duke_Mu_of_Qin",
+			"from": "-658",
+			"to": "-620",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Mu of Qin"
+		},
+		{
+			"wd": "Q552737",
+			"name": "Duke Kang",
+			"wiki": "Duke_Kang_of_Qin",
+			"from": "-619",
+			"to": "-608",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Kang of Qin"
+		},
+		{
+			"wd": "Q564147",
+			"name": "Duke Gong",
+			"wiki": "Duke_Gong_of_Qin",
+			"from": "-607",
+			"to": "-603",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Gong of Qin"
+		},
+		{
+			"wd": "Q549162",
+			"name": "Duke Huan",
+			"wiki": "Duke_Huan_of_Qin",
+			"from": "-602",
+			"to": "-576",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Huan of Qin"
+		},
+		{
+			"wd": "Q550122",
+			"name": "Duke Jing",
+			"wiki": "Duke_Jing_of_Qin",
+			"from": "-575",
+			"to": "-536",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Jing of Qin"
+		},
+		{
+			"wd": "Q565979",
+			"name": "Duke Ai",
+			"wiki": "Duke_Ai_of_Qin",
+			"from": "-535",
+			"to": "-500",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Ai of Qin"
+		},
+		{
+			"wd": "Q549133",
+			"name": "Duke Hui I",
+			"wiki": "Duke_Hui_I_of_Qin",
+			"from": "-499",
+			"to": "-491",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Hui I of Qin"
+		},
+		{
+			"wd": "Q553763",
+			"name": "Duke Dao",
+			"wiki": "Duke_Dao_of_Qin",
+			"from": "-490",
+			"to": "-476",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Dao of Qin"
+		},
+		{
+			"wd": "Q553771",
+			"name": "Duke Ligong",
+			"wiki": "Duke_Ligong_of_Qin",
+			"from": "-475",
+			"to": "-442",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Ligong of Qin"
+		},
+		{
+			"wd": "Q553781",
+			"name": "Duke Zao",
+			"wiki": "Duke_Zao_of_Qin",
+			"from": "-441",
+			"to": "-428",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Zao of Qin"
+		},
+		{
+			"wd": "Q553786",
+			"name": "Duke Huai",
+			"wiki": "Duke_Huai_of_Qin",
+			"from": "-427",
+			"to": "-424",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Huai of Qin"
+		},
+		{
+			"wd": "Q553746",
+			"name": "Duke Ling",
+			"wiki": "Duke_Ling_of_Qin",
+			"from": "-423",
+			"to": "-414",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Ling of Qin"
+		},
+		{
+			"wd": "Q553753",
+			"name": "Duke Jian",
+			"wiki": "Duke_Jian_of_Qin",
+			"from": "-413",
+			"to": "-399",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Jian of Qin"
+		},
+		{
+			"wd": "Q553758",
+			"name": "Duke Hui II",
+			"wiki": "Duke_Hui_II_of_Qin",
+			"from": "-398",
+			"to": "-386",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Hui II of Qin"
+		},
+		{
+			"wd": "Q556181",
+			"name": "Chuzi II",
+			"wiki": "Chuzi_II",
+			"from": "-385",
+			"to": "-384",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q553840",
+			"name": "Duke Xian",
+			"wiki": "Duke_Xian_of_Qin_(424–362_BC)",
+			"from": "-383",
+			"to": "-361",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Xian of Qin"
+		},
+		{
+			"wd": "Q553245",
+			"name": "Duke Xiao",
+			"wiki": "Duke_Xiao_of_Qin",
+			"from": "-360",
+			"to": "-337",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Duke Xiao of Qin"
+		},
+		{
+			"wd": "Q564282",
+			"name": "King Huiwen",
+			"wiki": "King_Huiwen_of_Qin",
+			"from": "-336",
+			"to": "-310",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "King Huiwen of Qin"
+		},
+		{
+			"wd": "Q564288",
+			"name": "King Wu",
+			"wiki": "King_Wu_of_Qin",
+			"from": "-309",
+			"to": "-306",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "King Wu of Qin"
+		},
+		{
+			"wd": "Q553240",
+			"name": "King Zhaoxiang",
+			"wiki": "King_Zhaoxiang_of_Qin",
+			"from": "-305",
+			"to": "-250",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "King Zhaoxiang of Qin"
+		},
+		{
+			"wd": "Q1372297",
+			"name": "King Xiaowen",
+			"wiki": "King_Xiaowen_of_Qin",
+			"from": "-249",
+			"to": "-249",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "King Xiaowen of Qin"
+		},
+		{
+			"wd": "Q1327607",
+			"name": "King Zhuangxiang",
+			"wiki": "King_Zhuangxiang_of_Qin",
+			"from": "-249",
+			"to": "-246",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "King Zhuangxiang of Qin"
+		},
+		{
+			"wd": "Q7192",
+			"name": "Shi Huangdi",
+			"wiki": "Qin_Shi_Huang",
+			"from": "-245",
+			"to": "-220",
+			"src": {
+				"page": "Qin_(state)",
+				"rev": 1383337722,
+				"section": "Rulers"
+			},
+			"label": "Qin Shi Huang"
+		}
+	]
+}

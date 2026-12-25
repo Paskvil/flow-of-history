@@ -1,0 +1,381 @@
+{
+	"rulers": [
+		{
+			"wd": "Q497285",
+			"name": "Onjo",
+			"wiki": "Onjo_of_Baekje",
+			"from": "-17",
+			"to": "28",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497305",
+			"name": "Daru",
+			"wiki": "Daru_of_Baekje",
+			"from": "28",
+			"to": "77",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497336",
+			"name": "Giru",
+			"wiki": "Giru_of_Baekje",
+			"from": "77",
+			"to": "128",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497364",
+			"name": "Gaeru",
+			"wiki": "Gaeru_of_Baekje",
+			"from": "128",
+			"to": "166",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497399",
+			"name": "Chogo",
+			"wiki": "Chogo_of_Baekje",
+			"from": "166",
+			"to": "214",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497432",
+			"name": "Gusu",
+			"wiki": "Gusu_of_Baekje",
+			"from": "214",
+			"to": "234",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497460",
+			"name": "Saban",
+			"wiki": "Saban_of_Baekje",
+			"from": "234",
+			"to": "234",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497490",
+			"name": "Goi",
+			"wiki": "Goi_of_Baekje",
+			"from": "234",
+			"to": "286",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497509",
+			"name": "Chaekgye",
+			"wiki": "Chaekgye_of_Baekje",
+			"from": "286",
+			"to": "298",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497533",
+			"name": "Bunseo",
+			"wiki": "Bunseo_of_Baekje",
+			"from": "298",
+			"to": "304",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497553",
+			"name": "Biryu",
+			"wiki": "Biryu_of_Baekje",
+			"from": "304",
+			"to": "344",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497579",
+			"name": "Gye",
+			"wiki": "Gye_of_Baekje",
+			"from": "344",
+			"to": "346",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497601",
+			"name": "Geunchogo",
+			"wiki": "Geunchogo_of_Baekje",
+			"from": "346",
+			"to": "375",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497625",
+			"name": "Geun-gusu",
+			"wiki": "Geungusu_of_Baekje",
+			"from": "375",
+			"to": "384",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			},
+			"label": "Geungusu"
+		},
+		{
+			"wd": "Q497647",
+			"name": "Chimnyu",
+			"wiki": "Chimnyu_of_Baekje",
+			"from": "384",
+			"to": "385",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497667",
+			"name": "Jinsa",
+			"wiki": "Jinsa_of_Baekje",
+			"from": "385",
+			"to": "392",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497688",
+			"name": "Asin",
+			"wiki": "Asin_of_Baekje",
+			"from": "392",
+			"to": "405",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497705",
+			"name": "Jeonji",
+			"wiki": "Jeonji_of_Baekje",
+			"from": "405",
+			"to": "420",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497730",
+			"name": "Gu-isin",
+			"wiki": "Guisin_of_Baekje",
+			"from": "420",
+			"to": "427",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			},
+			"label": "Guisin"
+		},
+		{
+			"wd": "Q497755",
+			"name": "Biyu",
+			"wiki": "Biyu_of_Baekje",
+			"from": "427",
+			"to": "455",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497775",
+			"name": "Gaero",
+			"wiki": "Gaero_of_Baekje",
+			"from": "455",
+			"to": "475",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497796",
+			"name": "Munju",
+			"wiki": "Munju_of_Baekje",
+			"from": "475",
+			"to": "477",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497821",
+			"name": "Samgeun",
+			"wiki": "Samgeun_of_Baekje",
+			"from": "477",
+			"to": "479",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497846",
+			"name": "Dongseong",
+			"wiki": "Dongseong_of_Baekje",
+			"from": "479",
+			"to": "501",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			},
+			"label": "Dongseong of Baekje"
+		},
+		{
+			"wd": "Q497878",
+			"name": "Muryeong",
+			"wiki": "Muryeong_of_Baekje",
+			"from": "501",
+			"to": "523",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			},
+			"label": "Muryeong of Baekje"
+		},
+		{
+			"wd": "Q497911",
+			"name": "Seong",
+			"wiki": "Seong_of_Baekje",
+			"from": "523",
+			"to": "554",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q498134",
+			"name": "Wideok",
+			"wiki": "Wideok_of_Baekje",
+			"from": "554",
+			"to": "598",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497959",
+			"name": "Hye",
+			"wiki": "Hye_of_Baekje",
+			"from": "598",
+			"to": "599",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q497983",
+			"name": "Beop",
+			"wiki": "Beop_of_Baekje",
+			"from": "599",
+			"to": "600",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q498007",
+			"name": "Mu",
+			"wiki": "Mu_of_Baekje",
+			"from": "600",
+			"to": "641",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			}
+		},
+		{
+			"wd": "Q498030",
+			"name": "Buyeo Uija",
+			"wiki": "Uija_of_Baekje",
+			"from": "641",
+			"to": "660",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Baekje"
+			},
+			"label": "Uija"
+		}
+	]
+}

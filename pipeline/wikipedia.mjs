@@ -351,7 +351,8 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 			const ti = headRow.findIndex((c, i) => i > fi && UNTIL_HEAD.test(c.text));
 			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
 			const bcCol = (i) => /\bBCE?\b/.test(headRow[i]?.text ?? "") && !/\b(CE|AD)\b/.test(headRow[i].text); // "Tentative reign (BCE)"
-			const pi = headRow.findIndex((c, i) => i !== ni && /personal name|birth name/i.test(c.text));
+			let pi = headRow.findIndex((c, i) => i !== ni && /personal name|birth name/i.test(c.text));
+			if (pi < 0 && nameHead) pi = headRow.findIndex((c, i) => i !== ni && /^name$/i.test(c.text.trim())); // "Title" chosen, the personal name is just "Name" (Qi)
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
 			if (ri < 0 || yearScore[ri] < body.length / 3) ri = fi >= 0 ? fi : yearScore.indexOf(Math.max(...yearScore));
 			// "Pier Luigi / 16 September 1545 – 10 September 1547": the reign in the name cell, no other column has it

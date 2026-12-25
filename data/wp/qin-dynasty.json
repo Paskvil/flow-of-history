@@ -1,0 +1,42 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7192",
+			"name": "Shi Huangdi",
+			"wiki": "Shi_Huangdi",
+			"from": "-220",
+			"to": "-209",
+			"src": {
+				"page": "Qin_dynasty",
+				"rev": 1392275615,
+				"section": "Sovereigns"
+			},
+			"label": "Qin Shi Huang"
+		},
+		{
+			"wd": "Q7196",
+			"name": "Er Shi Huangdi",
+			"wiki": "Er_Shi_Huangdi",
+			"from": "-209",
+			"to": "-206",
+			"src": {
+				"page": "Qin_dynasty",
+				"rev": 1392275615,
+				"section": "Sovereigns"
+			},
+			"label": "Qin Er Shi"
+		},
+		{
+			"wd": "Q7203",
+			"name": "Ziying",
+			"wiki": "Ziying",
+			"from": "-206",
+			"to": "-206",
+			"src": {
+				"page": "Qin_dynasty",
+				"rev": 1392275615,
+				"section": "Sovereigns"
+			}
+		}
+	]
+}

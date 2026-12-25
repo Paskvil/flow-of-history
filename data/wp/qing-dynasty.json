@@ -73,30 +73,6 @@
 			}
 		},
 		{
-			"wd": "Q19133",
-			"name": "Qianlong Emperor",
-			"wiki": "Qianlong_Emperor",
-			"from": "1735-10-18",
-			"to": "1796-02-09",
-			"src": {
-				"page": "List_of_emperors_of_the_Qing_dynasty",
-				"rev": 1391747960,
-				"section": "List of emperors"
-			}
-		},
-		{
-			"wd": "Q333178",
-			"name": "Jiaqing Emperor",
-			"wiki": "Jiaqing_Emperor",
-			"from": "1796-02-09",
-			"to": "1820-09-02",
-			"src": {
-				"page": "List_of_emperors_of_the_Qing_dynasty",
-				"rev": 1391747960,
-				"section": "List of emperors"
-			}
-		},
-		{
 			"wd": "Q334351",
 			"name": "Daoguang Emperor",
 			"wiki": "Daoguang_Emperor",
@@ -114,30 +90,6 @@
 			"wiki": "Xianfeng_Emperor",
 			"from": "1850-03-09",
 			"to": "1861-08-22",
-			"src": {
-				"page": "List_of_emperors_of_the_Qing_dynasty",
-				"rev": 1391747960,
-				"section": "List of emperors"
-			}
-		},
-		{
-			"wd": "Q318811",
-			"name": "Tongzhi Emperor",
-			"wiki": "Tongzhi_Emperor",
-			"from": "1861-11-11",
-			"to": "1875-01-12",
-			"src": {
-				"page": "List_of_emperors_of_the_Qing_dynasty",
-				"rev": 1391747960,
-				"section": "List of emperors"
-			}
-		},
-		{
-			"wd": "Q299710",
-			"name": "Guangxu Emperor",
-			"wiki": "Guangxu_Emperor",
-			"from": "1875-02-25",
-			"to": "1908-11-14",
 			"src": {
 				"page": "List_of_emperors_of_the_Qing_dynasty",
 				"rev": 1391747960,
@@ -169,6 +121,61 @@
 				"section": "List of emperors"
 			},
 			"label": "Puyi"
+		},
+		{
+			"wd": "Q19133",
+			"name": "Qianlong Emperor",
+			"wiki": "Qianlong_Emperor",
+			"from": "1735-10-18",
+			"to": "1799-02-07",
+			"src": {
+				"via": "added",
+				"why": "abdicated in 1796, but kept the power until his death"
+			}
+		},
+		{
+			"wd": "Q333178",
+			"name": "Jiaqing Emperor",
+			"wiki": "Jiaqing_Emperor",
+			"from": "1799-02-07",
+			"to": "1820-09-02",
+			"src": {
+				"via": "added",
+				"why": "in power from Qianlong's death"
+			}
+		},
+		{
+			"wd": "Q47842",
+			"name": "Empress Dowager Cixi",
+			"wiki": "Empress_Dowager_Cixi",
+			"from": "1861-11-11",
+			"to": "1889-03-04",
+			"src": {
+				"via": "added",
+				"why": "the de facto ruler under Tongzhi and the young Guangxu"
+			}
+		},
+		{
+			"wd": "Q299710",
+			"name": "Guangxu Emperor",
+			"wiki": "Guangxu_Emperor",
+			"from": "1889-03-04",
+			"to": "1898-09-21",
+			"src": {
+				"via": "added",
+				"why": "his own rule, up to the end of the Hundred Days' Reform"
+			}
+		},
+		{
+			"wd": "Q47842",
+			"name": "Empress Dowager Cixi",
+			"wiki": "Empress_Dowager_Cixi",
+			"from": "1898-09-21",
+			"to": "1908-11-15",
+			"src": {
+				"via": "added",
+				"why": "Guangxu under house arrest"
+			}
 		}
 	]
 }

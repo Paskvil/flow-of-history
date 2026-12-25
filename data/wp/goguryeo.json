@@ -1,0 +1,345 @@
+{
+	"rulers": [
+		{
+			"wd": "Q378502",
+			"name": "Dongmyeong",
+			"wiki": "Dongmyeong_of_Goguryeo",
+			"from": "-36",
+			"to": "-18",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			},
+			"label": "King Dongmyeong of Goguryeo"
+		},
+		{
+			"wd": "Q498412",
+			"name": "Yuri",
+			"wiki": "Yuri_of_Goguryeo",
+			"from": "-18",
+			"to": "18",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498345",
+			"name": "Daemusin",
+			"wiki": "Daemusin_of_Goguryeo",
+			"from": "18",
+			"to": "44",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498441",
+			"name": "Minjung",
+			"wiki": "Minjung_of_Goguryeo",
+			"from": "44",
+			"to": "48",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498458",
+			"name": "Mobon",
+			"wiki": "Mobon_of_Goguryeo",
+			"from": "48",
+			"to": "53",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498481",
+			"name": "Taejo [the Great]",
+			"wiki": "Taejo_of_Goguryeo",
+			"from": "53",
+			"to": "146",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			},
+			"label": "Taejo"
+		},
+		{
+			"wd": "Q498506",
+			"name": "Chadae",
+			"wiki": "Chadae_of_Goguryeo",
+			"from": "146",
+			"to": "165",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498530",
+			"name": "Sindae",
+			"wiki": "Sindae_of_Goguryeo",
+			"from": "165",
+			"to": "179",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498549",
+			"name": "Gogukcheon",
+			"wiki": "Gogukcheon_of_Goguryeo",
+			"from": "179",
+			"to": "197",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498568",
+			"name": "Sansang",
+			"wiki": "Sansang_of_Goguryeo",
+			"from": "197",
+			"to": "227",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498590",
+			"name": "Dongcheon",
+			"wiki": "Dongcheon_of_Goguryeo",
+			"from": "227",
+			"to": "248",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498618",
+			"name": "Jungcheon",
+			"wiki": "Jungcheon_of_Goguryeo",
+			"from": "248",
+			"to": "270",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498644",
+			"name": "Seocheon",
+			"wiki": "Seocheon_of_Goguryeo",
+			"from": "270",
+			"to": "292",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498667",
+			"name": "Bongsang",
+			"wiki": "Bongsang_of_Goguryeo",
+			"from": "292",
+			"to": "300",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498693",
+			"name": "Micheon",
+			"wiki": "Micheon_of_Goguryeo",
+			"from": "300",
+			"to": "331",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498716",
+			"name": "Gogugwon",
+			"wiki": "Gogugwon_of_Goguryeo",
+			"from": "331",
+			"to": "371",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498741",
+			"name": "Sosurim",
+			"wiki": "Sosurim_of_Goguryeo",
+			"from": "371",
+			"to": "384",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498770",
+			"name": "Gogugyang",
+			"wiki": "Gogugyang_of_Goguryeo",
+			"from": "384",
+			"to": "391",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498791",
+			"name": "Gwanggaeto",
+			"wiki": "Gwanggaeto_the_Great_of_Goguryeo",
+			"from": "391",
+			"to": "412",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			},
+			"label": "Gwanggaeto the Great"
+		},
+		{
+			"wd": "Q498810",
+			"name": "Jangsu",
+			"wiki": "Jangsu_of_Goguryeo",
+			"from": "412",
+			"to": "491",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498827",
+			"name": "Munjamyeong",
+			"wiki": "Munjamyeong_of_Goguryeo",
+			"from": "491",
+			"to": "519",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498846",
+			"name": "Anjang",
+			"wiki": "Anjang_of_Goguryeo",
+			"from": "519",
+			"to": "531",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498863",
+			"name": "Anwon",
+			"wiki": "Anwon_of_Goguryeo",
+			"from": "531",
+			"to": "545",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498883",
+			"name": "Yangwon",
+			"wiki": "Yangwon_of_Goguryeo",
+			"from": "545",
+			"to": "559",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498904",
+			"name": "Pyeongwon",
+			"wiki": "Pyeongwon_of_Goguryeo",
+			"from": "559",
+			"to": "590",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498927",
+			"name": "Yeongyang",
+			"wiki": "Yeongyang_of_Goguryeo",
+			"from": "590",
+			"to": "618",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			},
+			"label": "Yeongyang of Goguryeo"
+		},
+		{
+			"wd": "Q498952",
+			"name": "Yeongnyu",
+			"wiki": "Yeongnyu_of_Goguryeo",
+			"from": "618",
+			"to": "642",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			}
+		},
+		{
+			"wd": "Q498974",
+			"name": "Go Bojang",
+			"wiki": "Bojang_of_Goguryeo",
+			"from": "642",
+			"to": "668",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Goguryeo"
+			},
+			"label": "Bojang"
+		}
+	]
+}

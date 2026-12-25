@@ -1,0 +1,440 @@
+{
+	"rulers": [
+		{
+			"wd": "Q709729",
+			"name": "Duke Xian",
+			"wiki": "Duke_Xian_of_Qi",
+			"from": "-858",
+			"to": "-850",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Xian of Qi"
+		},
+		{
+			"wd": "Q709696",
+			"name": "Duke Wu",
+			"wiki": "Duke_Wu_of_Qi",
+			"from": "-849",
+			"to": "-824",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Wu of Qi"
+		},
+		{
+			"wd": "Q709452",
+			"name": "Duke Li",
+			"wiki": "Duke_Li_of_Qi",
+			"from": "-823",
+			"to": "-815",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Li of Qi"
+		},
+		{
+			"wd": "Q709444",
+			"name": "Duke Wen",
+			"wiki": "Duke_Wen_of_Qi",
+			"from": "-814",
+			"to": "-803",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Wen of Qi"
+		},
+		{
+			"wd": "Q709425",
+			"name": "Duke Cheng",
+			"wiki": "Duke_Cheng_of_Qi",
+			"from": "-802",
+			"to": "-794",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Cheng of Qi"
+		},
+		{
+			"wd": "Q855660",
+			"name": "Duke Zhuang I",
+			"wiki": "Duke_Zhuang_I_of_Qi",
+			"from": "-793",
+			"to": "-730",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Zhuang I of Qi"
+		},
+		{
+			"wd": "Q708168",
+			"name": "Duke Xi",
+			"wiki": "Duke_Xi_of_Qi",
+			"from": "-729",
+			"to": "-697",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Xi of Qi"
+		},
+		{
+			"wd": "Q708272",
+			"name": "Duke Xiang",
+			"wiki": "Duke_Xiang_of_Qi",
+			"from": "-696",
+			"to": "-685",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Xiang of Qi"
+		},
+		{
+			"wd": "Q709466",
+			"name": "Wuzhi",
+			"wiki": "Wuzhi_(Qi)",
+			"from": "-685",
+			"to": "-685",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			}
+		},
+		{
+			"wd": "Q470108",
+			"name": "Duke Huan",
+			"wiki": "Duke_Huan_of_Qi",
+			"from": "-684",
+			"to": "-642",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Huan of Qi"
+		},
+		{
+			"wd": "Q709433",
+			"name": "Wukui",
+			"wiki": "Wukui",
+			"from": "-642",
+			"to": "-642",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			}
+		},
+		{
+			"wd": "Q709693",
+			"name": "Duke Xiao",
+			"wiki": "Duke_Xiao_of_Qi",
+			"from": "-641",
+			"to": "-632",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Xiao of Qi"
+		},
+		{
+			"wd": "Q700221",
+			"name": "Duke Zhao",
+			"wiki": "Duke_Zhao_of_Qi",
+			"from": "-631",
+			"to": "-612",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Zhao of Qi"
+		},
+		{
+			"wd": "Q700257",
+			"name": "She",
+			"wiki": "She_(Qi)",
+			"from": "-612",
+			"to": "-612",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			}
+		},
+		{
+			"wd": "Q700369",
+			"name": "Duke Yì",
+			"wiki": "Duke_Yì_of_Qi",
+			"from": "-611",
+			"to": "-608",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Yì of Qi"
+		},
+		{
+			"wd": "Q700390",
+			"name": "Duke Hui",
+			"wiki": "Duke_Hui_of_Qi",
+			"from": "-607",
+			"to": "-598",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Hui of Qi"
+		},
+		{
+			"wd": "Q709711",
+			"name": "Duke Qing",
+			"wiki": "Duke_Qing_of_Qi",
+			"from": "-597",
+			"to": "-581",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Qing of Qi"
+		},
+		{
+			"wd": "Q713902",
+			"name": "Duke Ling",
+			"wiki": "Duke_Ling_of_Qi",
+			"from": "-580",
+			"to": "-553",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Ling of Qi"
+		},
+		{
+			"wd": "Q709690",
+			"name": "Duke Zhuang II",
+			"wiki": "Duke_Zhuang_II_of_Qi",
+			"from": "-552",
+			"to": "-547",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Zhuang II of Qi"
+		},
+		{
+			"wd": "Q709736",
+			"name": "Duke Jing",
+			"wiki": "Duke_Jing_of_Qi",
+			"from": "-546",
+			"to": "-489",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Jing of Qi"
+		},
+		{
+			"wd": "Q4750213",
+			"name": "An Ruzi",
+			"wiki": "An_Ruzi",
+			"from": "-488",
+			"to": "-488",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			}
+		},
+		{
+			"wd": "Q700215",
+			"name": "Duke Dao",
+			"wiki": "Duke_Dao_of_Qi",
+			"from": "-487",
+			"to": "-484",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Dao of Qi"
+		},
+		{
+			"wd": "Q700358",
+			"name": "Duke Jian",
+			"wiki": "Duke_Jian_of_Qi",
+			"from": "-483",
+			"to": "-480",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Jian of Qi"
+		},
+		{
+			"wd": "Q855862",
+			"name": "Duke Ping",
+			"wiki": "Duke_Ping_of_Qi",
+			"from": "-479",
+			"to": "-455",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Ping of Qi"
+		},
+		{
+			"wd": "Q700246",
+			"name": "Duke Xuan",
+			"wiki": "Duke_Xuan_of_Qi",
+			"from": "-454",
+			"to": "-404",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Xuan of Qi"
+		},
+		{
+			"wd": "Q709741",
+			"name": "Duke Kang",
+			"wiki": "Duke_Kang_of_Qi",
+			"from": "-403",
+			"to": "-385",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Jiang"
+			},
+			"label": "Duke Kang of Qi"
+		},
+		{
+			"wd": "Q589235",
+			"name": "Tian Yan",
+			"wiki": "Yan,_Marquis_of_Tian",
+			"from": "-382",
+			"to": "-374",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "Yan, Marquis of Tian"
+		},
+		{
+			"wd": "Q589297",
+			"name": "Duke Huan",
+			"wiki": "Duke_Huan_of_Tian_Qi",
+			"from": "-373",
+			"to": "-356",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "Duke Huan of Tian Qi"
+		},
+		{
+			"wd": "Q579767",
+			"name": "King Wei",
+			"wiki": "King_Wei_of_Qi",
+			"from": "-355",
+			"to": "-319",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "King Wei of Qi"
+		},
+		{
+			"wd": "Q580333",
+			"name": "King Xuan",
+			"wiki": "King_Xuan_of_Qi",
+			"from": "-318",
+			"to": "-299",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "King Xuan of Qi"
+		},
+		{
+			"wd": "Q1059310",
+			"name": "King Min",
+			"wiki": "King_Min_of_Qi",
+			"from": "-299",
+			"to": "-282",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "King Min of Qi"
+		},
+		{
+			"wd": "Q589289",
+			"name": "King Xiang",
+			"wiki": "King_Xiang_of_Qi",
+			"from": "-282",
+			"to": "-264",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "King Xiang of Qi"
+		},
+		{
+			"wd": "Q589231",
+			"name": "Tian Jian",
+			"wiki": "Jian_of_Qi",
+			"from": "-263",
+			"to": "-220",
+			"src": {
+				"page": "Qi_(state)",
+				"rev": 1388684954,
+				"section": "Rulers / House of Tian"
+			},
+			"label": "Jian of Qi"
+		},
+		{
+			"wd": "Q1053216",
+			"name": "Duke Tai of Tian Qi",
+			"wiki": "Duke_Tai_of_Tian_Qi",
+			"from": "-385",
+			"to": "-383",
+			"src": {
+				"via": "added",
+				"why": "the page counts him from 404 BC, next to Duke Kang; the Zhou king recognised him in 386 BC"
+			}
+		}
+	]
+}

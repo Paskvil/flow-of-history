@@ -101,6 +101,8 @@ test("Chinese tables: BCE in the header, eras below the reign, no temple name", 
 	assert.equal(rulersFromPage(han)[4].wiki, "Liu_Bian");
 	const balhae = table(["Posthumous name", "Personal name", "Reign"], [a("Seon"), "Dae In-su", "818–830"], ["Unknown", a("Dae Ijin"), "830–857"]);
 	assert.deepEqual(short(rulersFromPage(balhae)), ["Seon 818..830", "Dae Ijin 830..857"]);
+	const qi = table(["Title", "Name", "Reign (BCE)"], [a("Duke Xiang"), "Zhu'er", "697–686"], ["none", a("Wuzhi"), "686"]);
+	assert.deepEqual(short(rulersFromPage(qi, undefined, undefined, "Title")), ["Duke Xiang -696..-685", "Wuzhi -685..-685"]);
 });
 
 test("a reign header over two cells: start and end, or two chronologies (the first counts)", () => {

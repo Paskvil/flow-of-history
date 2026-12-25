@@ -1,0 +1,9 @@
+{
+	"ended": { "how": "conquered", "by": "Q9683", "note": "together with Silla" },
+	"rel": [{"type":"replaces","wd":"Q28511"}],
+	"rulerFixes": {
+		"drop": ["Q498791"],
+		"add": [{"name":"Gwanggaeto the Great","wd":"Q498791","wiki":"Gwanggaeto_the_Great","from":"391","to":"412","why":"Wikidata has 413, after Jangsu's start"}]
+	},
+	"why": "Wikidata's links without Unified Silla, a conquest"
+}

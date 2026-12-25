@@ -1,0 +1,193 @@
+{
+	"rulers": [
+		{
+			"wd": "Q702079",
+			"name": "Go",
+			"wiki": "Go_of_Balhae",
+			"from": "698",
+			"to": "719",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Go of Balhae"
+		},
+		{
+			"wd": "Q704083",
+			"name": "Mu",
+			"wiki": "Mu_of_Balhae",
+			"from": "719",
+			"to": "737",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Mu of Balhae"
+		},
+		{
+			"wd": "Q706537",
+			"name": "Mun",
+			"wiki": "Mun_of_Balhae",
+			"from": "737",
+			"to": "793",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "King Mun of Balhae"
+		},
+		{
+			"wd": "Q707114",
+			"name": "Dae Won-ui",
+			"wiki": "Dae_Won-ui",
+			"from": "793",
+			"to": "793",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		},
+		{
+			"wd": "Q707782",
+			"name": "Seong",
+			"wiki": "Seong_of_Balhae",
+			"from": "793",
+			"to": "794",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Seong of Balhae"
+		},
+		{
+			"wd": "Q703263",
+			"name": "Gang",
+			"wiki": "Gang_of_Balhae",
+			"from": "794",
+			"to": "809",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Gang of Balhae"
+		},
+		{
+			"wd": "Q707077",
+			"name": "Jeong",
+			"wiki": "Jeong_of_Balhae",
+			"from": "809",
+			"to": "812",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Jeong of Balhae"
+		},
+		{
+			"wd": "Q707061",
+			"name": "Hui",
+			"wiki": "Hui_of_Balhae",
+			"from": "812",
+			"to": "817",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Hui of Balhae"
+		},
+		{
+			"wd": "Q707122",
+			"name": "Gan",
+			"wiki": "Gan_of_Balhae",
+			"from": "817",
+			"to": "818",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Gan of Balhae"
+		},
+		{
+			"wd": "Q706413",
+			"name": "Seon",
+			"wiki": "Seon_of_Balhae",
+			"from": "818",
+			"to": "830",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			},
+			"label": "Seon of Balhae"
+		},
+		{
+			"wd": "Q703673",
+			"name": "Dae Ijin",
+			"wiki": "Dae_Ijin",
+			"from": "830",
+			"to": "857",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		},
+		{
+			"wd": "Q706419",
+			"name": "Dae Geonhwang",
+			"wiki": "Dae_Geonhwang",
+			"from": "857",
+			"to": "871",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		},
+		{
+			"wd": "Q703199",
+			"name": "Dae Hyeonseok",
+			"wiki": "Dae_Hyeonseok",
+			"from": "871",
+			"to": "895",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		},
+		{
+			"wd": "Q703361",
+			"name": "Dae Wihae",
+			"wiki": "Dae_Wihae",
+			"from": "895",
+			"to": "906",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		},
+		{
+			"wd": "Q706397",
+			"name": "Dae Inseon",
+			"wiki": "Dae_Inseon",
+			"from": "906",
+			"to": "926",
+			"src": {
+				"page": "List_of_monarchs_of_Korea",
+				"rev": 1387188188,
+				"section": "Balhae"
+			}
+		}
+	]
+}
