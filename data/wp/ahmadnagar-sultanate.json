@@ -1,0 +1,133 @@
+{
+	"rulers": [
+		{
+			"wd": "Q24950832",
+			"name": "Ahmad Nizam Shah I",
+			"wiki": "Ahmad_Nizam_Shah_I",
+			"from": "1490",
+			"to": "1510",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			},
+			"label": "Malik Ahmad Nizam Shah I"
+		},
+		{
+			"wd": "Q4998758",
+			"name": "Burhan Nizam Shah I",
+			"wiki": "Burhan_Shah_I",
+			"from": "1510",
+			"to": "1553",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			},
+			"label": "Burhan Shah I"
+		},
+		{
+			"wd": "Q20639228",
+			"name": "Hussain Nizam Shah I",
+			"wiki": "Hussain_Nizam_Shah_I",
+			"from": "1553",
+			"to": "1565",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q25345027",
+			"name": "Murtaza Nizam Shah I",
+			"wiki": "Murtaza_Nizam_Shah_I",
+			"from": "1565",
+			"to": "1588",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"name": "Hussain Nizam Shah II",
+			"from": "1588",
+			"to": "1589",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"name": "Ismail Nizam Shah",
+			"from": "1589",
+			"to": "1591",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q4998756",
+			"name": "Burhan Nizam Shah II",
+			"wiki": "Burhan_Nizam_Shah_II",
+			"from": "1591",
+			"to": "1595",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q65041342",
+			"name": "Bahadur Nizam Shah",
+			"wiki": "Bahadur_Nizam_Shah",
+			"from": "1595",
+			"to": "1600",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q6939725",
+			"name": "Murtaza Nizam Shah III",
+			"wiki": "Murtaza_Nizam_Shah_III",
+			"from": "1633",
+			"to": "1636",
+			"src": {
+				"page": "Ahmadnagar_Sultanate",
+				"rev": 1378544001,
+				"section": "List of rulers"
+			},
+			"label": "Murtaza Shah III"
+		},
+		{
+			"wd": "Q1854686",
+			"name": "Malik Ambar",
+			"wiki": "Malik_Ambar",
+			"from": "1600",
+			"to": "1626-05-14",
+			"src": {
+				"via": "added",
+				"why": "de facto ruler, the sultans were his puppets"
+			}
+		},
+		{
+			"wd": "Q128792408",
+			"name": "Fath Khan",
+			"wiki": "Fath_Khan",
+			"from": "1626-05-14",
+			"to": "1633-06",
+			"src": {
+				"via": "added",
+				"why": "de facto ruler after his father Malik Ambar"
+			}
+		}
+	]
+}

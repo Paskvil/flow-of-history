@@ -1,0 +1,451 @@
+{
+	"rulers": [
+		{
+			"wd": "Q4921391",
+			"name": "Sukapha",
+			"wiki": "Sukapha",
+			"from": "1228",
+			"to": "1268",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7649934",
+			"name": "Suteupha",
+			"wiki": "Suteupha",
+			"from": "1268",
+			"to": "1281",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			},
+			"label": "Suteuphaa"
+		},
+		{
+			"wd": "Q7631339",
+			"name": "Subinpha",
+			"wiki": "Subinpha",
+			"from": "1281",
+			"to": "1293",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q6660613",
+			"name": "Sukhangpha",
+			"wiki": "Sukhangpha",
+			"from": "1293",
+			"to": "1332",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7635829",
+			"name": "Sukhrangpha",
+			"wiki": "Sukhrangpha",
+			"from": "1332",
+			"to": "1364",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7650372",
+			"name": "Sutupha",
+			"wiki": "Sutupha",
+			"from": "1369",
+			"to": "1376",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			},
+			"label": "Sutuphaa"
+		},
+		{
+			"wd": "Q7859682",
+			"name": "Tyao Khamti",
+			"wiki": "Tyao_Khamti",
+			"from": "1380",
+			"to": "1389",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7633414",
+			"name": "Sudangpha",
+			"wiki": "Sudangpha",
+			"from": "1397",
+			"to": "1407",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q16933411",
+			"name": "Sujangpha",
+			"wiki": "Sujangpha",
+			"from": "1407",
+			"to": "1422",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7644373",
+			"name": "Suphakpha",
+			"wiki": "Suphakpha",
+			"from": "1422",
+			"to": "1439",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7648863",
+			"name": "Susenpha",
+			"wiki": "Susenpha",
+			"from": "1439",
+			"to": "1488",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7635242",
+			"name": "Suhenpha",
+			"wiki": "Suhenpha",
+			"from": "1488",
+			"to": "1493",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7644388",
+			"name": "Supimpha",
+			"wiki": "Supimpha",
+			"from": "1493",
+			"to": "1497",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q17379605",
+			"name": "Suhungmung",
+			"wiki": "Suhungmung",
+			"from": "1497",
+			"to": "1539",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7635882",
+			"name": "Suklenmung",
+			"wiki": "Suklenmung",
+			"from": "1539",
+			"to": "1552",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7635767",
+			"name": "Sukhampha",
+			"wiki": "Sukhampha",
+			"from": "1552",
+			"to": "1603",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7645368",
+			"name": "Surampha",
+			"wiki": "Surampha",
+			"from": "1641",
+			"to": "1644",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7650048",
+			"name": "Sutyinpha",
+			"wiki": "Sutyinpha",
+			"from": "1644",
+			"to": "1648",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q16933407",
+			"name": "Suhung",
+			"wiki": "Suhung",
+			"from": "1674",
+			"to": "1675",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7635667",
+			"name": "Sujinpha",
+			"wiki": "Sujinpha",
+			"from": "1675",
+			"to": "1677",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7633906",
+			"name": "Sudaipha",
+			"wiki": "Sudaipha",
+			"from": "1677",
+			"to": "1679",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q17081991",
+			"name": "Sulikpha",
+			"wiki": "Sulikpha",
+			"from": "1679",
+			"to": "1681",
+			"src": {
+				"page": "Ahom_dynasty",
+				"rev": 1386622718,
+				"section": "List of rulers"
+			}
+		},
+		{
+			"wd": "Q7648856",
+			"name": "Pratap Singha",
+			"wiki": "Pratap_Singha",
+			"from": "1603",
+			"to": "1641",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7649889",
+			"name": "Jayadhwaj Singha",
+			"wiki": "Jayadhwaj_Singha",
+			"from": "1648",
+			"to": "1663",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q16205702",
+			"name": "Chakradhwaj Singha",
+			"wiki": "Chakradhwaj_Singha",
+			"from": "1663",
+			"to": "1670",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7641766",
+			"name": "Udayaditya Singha",
+			"wiki": "Udayaditya_Singha",
+			"from": "1670",
+			"to": "1672",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7635881",
+			"name": "Ramadhwaj Singha",
+			"wiki": "Ramadhwaj_Singha",
+			"from": "1672",
+			"to": "1674",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7641881",
+			"name": "Gadadhar Singha",
+			"wiki": "Gadadhar_Singha",
+			"from": "1681",
+			"to": "1696",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7635831",
+			"name": "Rudra Singha",
+			"wiki": "Rudra_Singha",
+			"from": "1696",
+			"to": "1714",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7649896",
+			"name": "Siva Singha",
+			"wiki": "Siva_Singha",
+			"from": "1714",
+			"to": "1744",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q1261435",
+			"name": "Pramatta Singha",
+			"wiki": "Pramatta_Singha",
+			"from": "1744",
+			"to": "1751",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7645625",
+			"name": "Rajeswar Singha",
+			"wiki": "Rajeswar_Singha",
+			"from": "1751",
+			"to": "1769",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q16859584",
+			"name": "Lakshmi Singha",
+			"wiki": "Lakshmi_Singha",
+			"from": "1769",
+			"to": "1780",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7635246",
+			"name": "Gaurinath Singha",
+			"wiki": "Gaurinath_Singha",
+			"from": "1780",
+			"to": "1795",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q14629037",
+			"name": "Kamaleswar Singha",
+			"wiki": "Kamaleswar_Singha",
+			"from": "1795",
+			"to": "1811",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7633837",
+			"name": "Chandrakanta Singha",
+			"wiki": "Chandrakanta_Singha",
+			"from": "1811",
+			"to": "1818",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7633837",
+			"name": "Chandrakanta Singha",
+			"wiki": "Chandrakanta_Singha",
+			"from": "1819",
+			"to": "1821",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q85967742",
+			"name": "Gobar Raja",
+			"wiki": "Gobar_Raja",
+			"from": "1675",
+			"to": "1675",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7260835",
+			"name": "Purandar Singha",
+			"wiki": "Purandar_Singha",
+			"from": "1818",
+			"to": "1819",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q6214739",
+			"name": "Jogeswar Singha",
+			"wiki": "Jogeswar_Singha",
+			"from": "1821",
+			"to": "1822",
+			"src": {
+				"via": "added",
+				"why": "puppet of the Burmese"
+			}
+		}
+	]
+}
