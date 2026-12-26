@@ -3,5 +3,9 @@
 		{"type":"replacedBy","wd":"Q1205"},
 		{"type":"replacedBy","wd":"Q541199"}
 	],
-	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)",
+	"memberOf": [
+		{"wd":"Q1206012","name":"German Reich","wiki":"German_Reich"},
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1778","to":"1806"}
+	]
 }

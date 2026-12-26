@@ -1,5 +1,6 @@
 {
 	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1364","to":"1806","why":"missing on Wikidata (Jo)"},
 		{"wd":"Q153136","name":"Habsburg monarchy","wiki":"Habsburg_monarchy","from":"1526","to":"1804"},
 		{"wd":"Q131964","name":"Austrian Empire","wiki":"Austrian_Empire","from":"1804","to":"1867"},
 		{"wd":"Q28513","name":"Austria-Hungary","wiki":"Austria-Hungary","from":"1867","to":"1918"}

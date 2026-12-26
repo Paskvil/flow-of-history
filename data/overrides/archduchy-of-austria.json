@@ -2,6 +2,7 @@
 	"to": "1804-08-11",
 	"nominalTo": "1918",
 	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"},
 		{"wd":"Q153136","name":"Habsburg monarchy","wiki":"Habsburg_monarchy","from":"1526","to":"1804"}
 	],
 	"why": "the Austrian Empire proclaimed, from then on only one of its crown lands (Jo); a land of the Habsburgs: a member of their monarchy and empires, not a period or a successor (Jo)"

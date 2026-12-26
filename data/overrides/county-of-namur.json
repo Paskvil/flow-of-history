@@ -1,1 +1,5 @@
-{ "to": "1196", "nominalTo": "1795", "rel": [{ "type": "followedBy", "wd": "Q157070" }], "why": "Henry the Blind was its last count of its own, then Flanders/Hainaut (Jo)" }
+{ "to": "1196", "nominalTo": "1795", "rel": [{ "type": "followedBy", "wd": "Q157070" }], "why": "Henry the Blind was its last count of its own, then Flanders/Hainaut (Jo)",
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"}
+	]
+}

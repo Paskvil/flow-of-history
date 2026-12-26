@@ -3,7 +3,7 @@
 		{"type":"replacedBy","wd":"Q286977"}
 	],
 	"memberOf": [
-		{"wd":"Q12548","name":"Holy Roman Empire"}
+		{"wd":"Q12548","name":"Holy Roman Empire","from":"1474","to":"1806"}
 	],
 	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo); member of the Holy Roman Empire 1474-1806, the duchy was an imperial fief (then in the German Confederation), missing on Wikidata (Jo)"
 }

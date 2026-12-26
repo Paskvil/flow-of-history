@@ -1,1 +1,6 @@
-{ "ended": { "how": "annexed", "by": "Q637238", "note": "secularised, 1803" }, "unlink": ["Q70972"] }
+{ "ended": { "how": "annexed", "by": "Q637238", "note": "secularised, 1803" }, "unlink": ["Q70972"],
+	"memberOf": [
+		{"wd":"Q731814","name":"Catholic League","wiki":"Catholic_League_(German)"},
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"}
+	]
+}

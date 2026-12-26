@@ -8,5 +8,8 @@
 		{"type":"followedBy","wd":"Q659312"},
 		{"type":"replaces","wd":"Q854415"}
 	],
-	"why": "Wikidata's links without France, which annexed parts of it (Jo)"
+	"why": "Wikidata's links without France, which annexed parts of it (Jo)",
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"962","to":"1806","why":"missing on Wikidata (Jo)"}
+	]
 }

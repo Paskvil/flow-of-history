@@ -1,1 +1,5 @@
-{ "ended": { "how": "annexed", "by": "Q256961", "note": "secularised, 1803" }, "unlink": ["Q131964"] }
+{ "ended": { "how": "annexed", "by": "Q256961", "note": "secularised, 1803" }, "unlink": ["Q131964"],
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"}
+	]
+}

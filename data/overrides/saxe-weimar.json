@@ -3,5 +3,8 @@
 		{"type":"follows","wd":"Q67865"},
 		{"type":"replacedBy","wd":"Q155570"}
 	],
-	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)"
+	"why": "Wikidata's links without the Holy Roman Empire: being part of it is membership, not succession (Jo)",
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1572","to":"1806"}
+	]
 }

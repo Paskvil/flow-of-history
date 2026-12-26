@@ -1,1 +1,5 @@
-{ "ended": { "how": "annexed", "by": "Q170174" }}
+{ "ended": { "how": "annexed", "by": "Q170174" },
+	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"962","to":"1203","why":"missing on Wikidata (Jo)"}
+	]
+}

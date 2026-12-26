@@ -1,5 +1,6 @@
 {
 	"memberOf": [
+		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"},
 		{"wd":"Q47014250","name":"League of Cognac"},
 		{"wd":"Q153136","name":"Habsburg monarchy","wiki":"Habsburg_monarchy","from":"1706","to":"1797"}
 	],
