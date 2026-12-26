@@ -81,7 +81,51 @@ button:focus-visible {
 }
 
 #filters section {
+	margin-bottom: 0.25rem;
+}
+
+#filters ul:not([hidden]) {
 	margin-bottom: 0.75rem;
+}
+
+#filters .head {
+	display: flex;
+}
+
+/* the rest of the row after the name: the region's count and a chevron */
+#filters .fold {
+	flex: 1;
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--text-dim);
+}
+
+#filters .fold::after {
+	content: "";
+	width: 0.35rem;
+	height: 0.35rem;
+	margin-right: 0.15rem;
+	border: solid currentColor;
+	border-width: 0 1.5px 1.5px 0;
+	transform: rotate(-45deg);
+}
+
+#filters .fold[aria-expanded="true"]::after {
+	transform: rotate(45deg);
+}
+
+#filters .fold:hover,
+#filters .fold:hover small {
+	color: var(--text-strong);
+}
+
+#filters .fold:focus-visible,
+#filters .fold:focus-visible small {
+	color: var(--gold);
 }
 
 #filters ul {

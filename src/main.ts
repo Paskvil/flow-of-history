@@ -178,7 +178,7 @@ function buildFilters() {
 			all.indeterminate = n > 0 && n < kids.length;
 		};
 		sync.push(syncAll);
-		const list = el("ul");
+		const list = el("ul", { id: `sub-${r.id}`, hidden: true }); // collapsed on every load
 		for (const k of kids) {
 			const cb = el("input", { type: "checkbox", checked: checked.has(k.id) });
 			cb.addEventListener("change", () => {
@@ -193,7 +193,17 @@ function buildFilters() {
 		}
 		const swatch = el("i", { className: "swatch" });
 		swatch.style.background = `hsl(${r.hue} 34% 35%)`;
-		box.append(el("section", {}, el("label", { className: "top" }, all, swatch, el("span", { textContent: r.name })), list));
+		const total = el("small");
+		counters.push(() => (total.textContent = String(polities.filter((p) => passes(p) && kids.some((k) => p.regions.includes(k.id))).length)));
+		const fold = el("button", { className: "fold", type: "button", title: `show or hide the parts of ${r.name}` }, total);
+		fold.setAttribute("aria-controls", list.id);
+		fold.setAttribute("aria-expanded", "false");
+		fold.addEventListener("click", () => {
+			list.hidden = !list.hidden;
+			fold.setAttribute("aria-expanded", String(!list.hidden));
+		});
+		const top = el("label", { className: "top" }, all, swatch, el("span", { textContent: r.name }));
+		box.append(el("section", {}, el("div", { className: "head" }, top, fold), list));
 	}
 	syncFilters = () => sync.forEach((f) => f());
 	syncFilters();
