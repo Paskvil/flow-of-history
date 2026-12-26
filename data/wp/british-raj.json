@@ -1,0 +1,302 @@
+{
+	"rulers": [
+		{
+			"wd": "Q335786",
+			"name": "Charles Canning, 2nd Viscount Canning",
+			"wiki": "Charles_Canning,_1st_Earl_Canning",
+			"from": "1858-11-01",
+			"to": "1862-03-21",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Charles Canning, 1st Earl Canning"
+		},
+		{
+			"wd": "Q335230",
+			"name": "James Bruce, 8th Earl of Elgin",
+			"wiki": "James_Bruce,_8th_Earl_of_Elgin",
+			"from": "1862-03-21",
+			"to": "1863-11-20",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336474",
+			"name": "Robert Napier",
+			"wiki": "Robert_Napier,_1st_Baron_Napier_of_Magdala",
+			"from": "1863-11-21",
+			"to": "1863-12-02",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Robert Napier, 1st Baron Napier of Magdala"
+		},
+		{
+			"wd": "Q594881",
+			"name": "William Denison",
+			"wiki": "William_Denison",
+			"from": "1863-12-02",
+			"to": "1864-01-12",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336449",
+			"name": "Sir John Lawrence, 1st Baronet",
+			"wiki": "John_Lawrence,_1st_Baron_Lawrence",
+			"from": "1864-01-12",
+			"to": "1869-01-12",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "John Lawrence"
+		},
+		{
+			"wd": "Q2614140",
+			"name": "Richard Bourke, 6th Earl of Mayo",
+			"wiki": "Richard_Bourke,_6th_Earl_of_Mayo",
+			"from": "1869-01-12",
+			"to": "1872-02-08",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q6191751",
+			"name": "John Strachey",
+			"wiki": "John_Strachey_(civil_servant)",
+			"from": "1872-02-09",
+			"to": "1872-02-23",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q5482017",
+			"name": "Francis Napier, 10th Lord Napier",
+			"wiki": "Francis_Napier,_10th_Lord_Napier",
+			"from": "1872-02-24",
+			"to": "1872-05-03",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q337771",
+			"name": "Thomas Baring, 2nd Baron Northbrook",
+			"wiki": "Thomas_Baring,_1st_Earl_of_Northbrook",
+			"from": "1872-05-03",
+			"to": "1876-04-12",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Thomas Baring, 1st Earl of Northbrook"
+		},
+		{
+			"wd": "Q335493",
+			"name": "Robert Bulwer-Lytton, 1st Earl of Lytton",
+			"wiki": "Robert_Bulwer-Lytton,_1st_Earl_of_Lytton",
+			"from": "1876-04-12",
+			"to": "1880-06-08",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q333111",
+			"name": "George Robinson, 1st Marquess of Ripon",
+			"wiki": "George_Robinson,_1st_Marquess_of_Ripon",
+			"from": "1880-06-08",
+			"to": "1884-12-13",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336374",
+			"name": "Frederick Hamilton-Temple-Blackwood, 1st Earl of Dufferin",
+			"wiki": "Frederick_Hamilton-Temple-Blackwood,_1st_Marquess_of_Dufferin_and_Ava",
+			"from": "1884-12-13",
+			"to": "1888-12-10",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Frederick Hamilton-Temple-Blackwood, 1st Marquess of Dufferin and Ava"
+		},
+		{
+			"wd": "Q337386",
+			"name": "Henry Petty-Fitzmaurice, 5th Marquess of Lansdowne",
+			"wiki": "Henry_Petty-Fitzmaurice,_5th_Marquess_of_Lansdowne",
+			"from": "1888-12-10",
+			"to": "1894-01-21",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336771",
+			"name": "Victor Bruce, 9th Earl of Elgin",
+			"wiki": "Victor_Bruce,_9th_Earl_of_Elgin",
+			"from": "1894-01-21",
+			"to": "1899-01-06",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q271878",
+			"name": "George Curzon, 1st Baron Curzon of Kedleston",
+			"wiki": "George_Curzon,_1st_Marquess_Curzon_of_Kedleston",
+			"from": "1899-01-06",
+			"to": "1905-11-18",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "George Curzon, 1st Marquess Curzon of Kedleston"
+		},
+		{
+			"wd": "Q336280",
+			"name": "Gilbert Elliot-Murray-Kynynmound, 4th Earl of Minto",
+			"wiki": "Gilbert_Elliot-Murray-Kynynmound,_4th_Earl_of_Minto",
+			"from": "1905-11-18",
+			"to": "1910-11-23",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q335903",
+			"name": "Charles Hardinge, 1st Baron Hardinge of Penshurst",
+			"wiki": "Charles_Hardinge,_1st_Baron_Hardinge_of_Penshurst",
+			"from": "1910-11-23",
+			"to": "1916-04-04",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336268",
+			"name": "Frederic Thesiger, 1st Viscount Chelmsford",
+			"wiki": "Frederic_Thesiger,_1st_Viscount_Chelmsford",
+			"from": "1916-04-04",
+			"to": "1921-04-02",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q336036",
+			"name": "Rufus Isaacs, 1st Marquess of Reading",
+			"wiki": "Rufus_Isaacs,_1st_Marquess_of_Reading",
+			"from": "1921-04-02",
+			"to": "1926-04-03",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q333426",
+			"name": "E. F. L. Wood, 1st Baron Irwin",
+			"wiki": "E._F._L._Wood,_1st_Earl_of_Halifax",
+			"from": "1926-04-03",
+			"to": "1931-04-18",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Edward Wood, 1st Earl of Halifax"
+		},
+		{
+			"wd": "Q603107",
+			"name": "Freeman Freeman-Thomas, 1st Earl of Willingdon",
+			"wiki": "Freeman_Freeman-Thomas,_1st_Marquess_of_Willingdon",
+			"from": "1931-04-18",
+			"to": "1936-04-18",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Freeman Freeman-Thomas, 1st Marquess of Willingdon"
+		},
+		{
+			"wd": "Q2914941",
+			"name": "Victor Hope, 2nd Marquess of Linlithgow",
+			"wiki": "Victor_Hope,_2nd_Marquess_of_Linlithgow",
+			"from": "1936-04-18",
+			"to": "1943-10-01",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			}
+		},
+		{
+			"wd": "Q315540",
+			"name": "Archibald Wavell, 1st Viscount Wavell",
+			"wiki": "Archibald_Wavell,_1st_Earl_Wavell",
+			"from": "1943-10-01",
+			"to": "1947-02-21",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Archibald Wavell, 1st Earl Wavell"
+		},
+		{
+			"wd": "Q157068",
+			"name": "Louis Mountbatten, 1st Viscount Mountbatten of Burma",
+			"wiki": "Louis_Mountbatten,_1st_Earl_Mountbatten_of_Burma",
+			"from": "1947-02-21",
+			"to": "1947-08-15",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Governors-General and Viceroys of India, 1858–1947"
+			},
+			"label": "Louis Mountbatten, 1st Earl Mountbatten of Burma"
+		}
+	]
+}

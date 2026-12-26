@@ -1,0 +1,264 @@
+{
+	"rulers": [
+		{
+			"wd": "Q333994",
+			"name": "Warren Hastings",
+			"wiki": "Warren_Hastings",
+			"from": "1773-10-20",
+			"to": "1785-02-08",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q2034722",
+			"name": "Sir John Macpherson, 1st Baronet",
+			"wiki": "Sir_John_Macpherson,_1st_Baronet",
+			"from": "1785-02-08",
+			"to": "1786-09-12",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q164723",
+			"name": "Charles Cornwallis, 2nd Earl Cornwallis",
+			"wiki": "Charles_Cornwallis,_1st_Marquess_Cornwallis",
+			"from": "1786-09-12",
+			"to": "1793-10-28",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Charles Cornwallis, 1st Marquess Cornwallis"
+		},
+		{
+			"wd": "Q1390829",
+			"name": "Sir John Shore",
+			"wiki": "John_Shore,_1st_Baron_Teignmouth",
+			"from": "1793-10-28",
+			"to": "1798-03-18",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "John Shore, 1st Baron Teignmouth"
+		},
+		{
+			"wd": "Q335205",
+			"name": "Richard Wellesley, 1st Marquess Wellesley",
+			"wiki": "Richard_Wellesley,_1st_Marquess_Wellesley",
+			"from": "1798-05-18",
+			"to": "1805-07-30",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q164723",
+			"name": "Charles Cornwallis, 1st Marquess Cornwallis",
+			"wiki": "Charles_Cornwallis,_1st_Marquess_Cornwallis",
+			"from": "1805-07-30",
+			"to": "1805-10-05",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q440404",
+			"name": "Sir George Barlow, 1st Baronet",
+			"wiki": "Sir_George_Barlow,_1st_Baronet",
+			"from": "1805-10-10",
+			"to": "1807-07-31",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q332513",
+			"name": "Gilbert Elliot-Murray-Kynynmound, 1st Baron Minto",
+			"wiki": "Gilbert_Elliot-Murray-Kynynmound,_1st_Earl_of_Minto",
+			"from": "1807-07-31",
+			"to": "1813-10-04",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Gilbert Elliot-Murray-Kynynmound, 1st Earl of Minto"
+		},
+		{
+			"wd": "Q692434",
+			"name": "Francis Rawdon-Hastings",
+			"wiki": "Francis_Rawdon-Hastings",
+			"from": "1813-10-04",
+			"to": "1823-01-09",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Francis Rawdon-Hastings, 1st Marquess of Hastings"
+		},
+		{
+			"wd": "Q441081",
+			"name": "John Adam",
+			"wiki": "John_Adam_(administrator)",
+			"from": "1823-01-09",
+			"to": "1823-08-01",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q142609",
+			"name": "William Amherst, 1st Earl Amherst",
+			"wiki": "William_Amherst,_1st_Earl_Amherst",
+			"from": "1823-08-01",
+			"to": "1828-03-13",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q1595000",
+			"name": "William Butterworth Bayley",
+			"wiki": "William_Butterworth_Bayley",
+			"from": "1828-03-13",
+			"to": "1828-07-04",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Butterworth Bayley"
+		},
+		{
+			"wd": "Q138559",
+			"name": "Lord William Bentinck",
+			"wiki": "Lord_William_Bentinck",
+			"from": "1828-07-04",
+			"to": "1835-03-20",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q335501",
+			"name": "Charles Metcalfe, Baronet",
+			"wiki": "Charles_Metcalfe,_1st_Baron_Metcalfe",
+			"from": "1835-03-20",
+			"to": "1836-03-04",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Charles Metcalfe, 1st Baron Metcalfe"
+		},
+		{
+			"wd": "Q335224",
+			"name": "George Eden, 1st Earl of Auckland",
+			"wiki": "George_Eden,_1st_Earl_of_Auckland",
+			"from": "1836-03-04",
+			"to": "1842-02-28",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q333207",
+			"name": "Edward Law, 2nd Baron Ellenborough",
+			"wiki": "Edward_Law,_1st_Earl_of_Ellenborough",
+			"from": "1842-02-28",
+			"to": "1844-06",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Edward Law, 1st Earl of Ellenborough"
+		},
+		{
+			"wd": "Q8020346",
+			"name": "William Wilberforce Bird",
+			"wiki": "William_Wilberforce_Bird_(governor)",
+			"from": "1844-06",
+			"to": "1844-07-23",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			}
+		},
+		{
+			"wd": "Q332793",
+			"name": "Henry Hardinge",
+			"wiki": "Henry_Hardinge,_1st_Viscount_Hardinge",
+			"from": "1844-07-23",
+			"to": "1848-01-12",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Henry Hardinge, 1st Viscount Hardinge"
+		},
+		{
+			"wd": "Q333117",
+			"name": "James Broun-Ramsay, 10th Earl of Dalhousie",
+			"wiki": "James_Broun-Ramsay,_1st_Marquess_of_Dalhousie",
+			"from": "1848-01-12",
+			"to": "1856-02-28",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "James Broun-Ramsay, 1st Marquess of Dalhousie"
+		},
+		{
+			"wd": "Q335786",
+			"name": "Charles Canning, 2nd Viscount Canning",
+			"wiki": "Charles_Canning,_1st_Earl_Canning",
+			"from": "1856-02-28",
+			"to": "1858-10-31",
+			"src": {
+				"page": "List_of_governors-general_of_India",
+				"rev": 1381929723,
+				"section": "List of governors-general / Fort William (Bengal) and India, 1773–1857"
+			},
+			"label": "Charles Canning, 1st Earl Canning"
+		},
+		{
+			"wd": "Q2614047",
+			"name": "Alured Clarke",
+			"wiki": "Alured_Clarke",
+			"from": "1798-03-18",
+			"to": "1798-05-18",
+			"src": {
+				"via": "added"
+			}
+		}
+	]
+}
