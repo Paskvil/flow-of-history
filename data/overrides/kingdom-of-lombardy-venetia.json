@@ -1,1 +1,6 @@
-{ "ended": { "how": "conquered", "by": "Q172579", "note": "ceded after the war of 1866" }}
+{
+	"ended": { "how": "conquered", "by": "Q172579", "note": "ceded after the war of 1866" },
+	"memberOf": [
+		{"wd":"Q131964","name":"Austrian Empire","wiki":"Austrian_Empire","from":"1815","to":"1866"}
+	]
+}
