@@ -144,6 +144,7 @@ export function reign(s, bcHead = false) {
 			const e = a.slice(0, a.length - b.length) + b;
 			return +e > +a ? a + d + e : m;
 		}) // "1255-56" ends in 1256, "109-89 BC" is two years
+		.replace(new RegExp(`((?<!\\d)\\d{1,2}\\s+${MON})\\s+(?=\\d{1,2}\\s+${MON}\\s+\\d{3,4})`, "gi"), "$1 - ") // "20 March 9 October 1619", the dash lost to a line break
 		// "8 February - 2 September 421", "March 17 - May 31, 455", "c. April - 2 November 472": the start takes the
 		// end's year (the one before if its month comes later, "November - February 1920"). AD only
 		.replace(new RegExp(`\\b((?:\\d{1,2}\\s+)?${MON}|(?<!\\d\\s)${MON}\\s+\\d{1,2})(\\s*-\\s*)((?:\\d{1,2}\\s+)?${MON}\\s+|${MON}\\s+\\d{1,2},?\\s+)(\\d{3,4})\\b(?!\\s*BC)`, "gi"), (m, a, d, b, y) => {
@@ -171,7 +172,7 @@ export function reign(s, bcHead = false) {
 		const a = bc ? 1 - y : y;
 		// "21 March 1919", "March 21, 1919", "March 1919": keep the day and month (AD only)
 		const before = t.slice(Math.max(0, m.index - 24), m.index + m[0].indexOf(m[3]));
-		const eu = /(\d{1,2})\s+\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s*$/i.exec(before); // "21 March"
+		const eu = /(?<!\d)(\d{1,2})\s+\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s*$/i.exec(before); // "21 March", not the "76" of "November 1276 / December 1282" on two lines
 		const us = /\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?\s+(\d{1,2}),?\s*$/i.exec(before); // "March 21,"
 		const day = bc ? null : eu ? [eu[1], eu[2]] : us ? [us[2], us[1]] : null;
 		const mon = (x) => MONTHS.indexOf(x.slice(0, 3).toLowerCase()) + 1;

@@ -9,6 +9,14 @@ const cases = (fn, list) => {
 	for (const [text, from, to] of list) assert.deepEqual(fn(text), from === null ? null : { from, to }, text);
 };
 
+test("reign: two dates on two lines", () =>
+	cases(reign, [
+		["November 1276\nDecember 1282", "1276-11", "1282-12"], // not the 76th of December
+		["January 1430\nMarch 1440", "1430-01", "1440-03"],
+		["20 March\n9 October 1619", "1619-03-20", "1619-10-09"], // not the year 9
+		["20 March 9 October 1619", "1619-03-20", "1619-10-09"],
+	]));
+
 test("reign: years, eras, circa", () =>
 	cases(reign, [
 		["1255–1260", "1255", "1260"],
