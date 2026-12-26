@@ -1,1 +1,1 @@
-{ "unlink": ["Q133356"], "to": "1947-12-30" }
+{ "unlink": ["Q133356"], "to": "1947-12-30", "rulerFixes": { "drop": ["Q526518", "Q930013"], "add": [{ "name": "Michael I of Romania", "wd": "Q930013", "wiki": "Michael_I_of_Romania", "from": "1927-07-20", "to": "1930-06-08" }, { "name": "Ion Antonescu", "wd": "Q152030", "wiki": "Ion_Antonescu", "from": "1940-09-06", "to": "1944-08-23" }, { "name": "Michael I of Romania", "wd": "Q930013", "wiki": "Michael_I_of_Romania", "from": "1944-08-23", "to": "1947-12-30" }], "why": "Antonescu, dictator 1940-44 (Jo)" }}

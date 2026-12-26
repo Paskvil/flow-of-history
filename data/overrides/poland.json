@@ -1,13 +1,1 @@
-{
-	"rel": [
-		{"type":"replaces","wd":"Q211274"},
-		{"type":"replaces","wd":"Q221457"},
-		{"type":"replaces","wd":"Q303836"},
-		{"type":"replaces","wd":"Q7308003"},
-		{"type":"replaces","wd":"Q9301958"},
-		{"type":"follows","wd":"Q696908"},
-		{"type":"follows","wd":"Q28513"},
-		{"type":"follows","wd":"Q523380"}
-	],
-	"why": "Wikidata's links plus: the regency kingdom and Galicia in 1918, Central Lithuania joined in 1922 (Jo); Wikidata has them on a period of this polity"
-}
+{ "rel": [{ "type": "replaces", "wd": "Q211274" }, { "type": "replaces", "wd": "Q221457" }, { "type": "replaces", "wd": "Q303836" }, { "type": "replaces", "wd": "Q7308003" }, { "type": "replaces", "wd": "Q9301958" }, { "type": "follows", "wd": "Q696908" }, { "type": "follows", "wd": "Q28513" }, { "type": "follows", "wd": "Q523380" }], "why": "Wikidata's links plus: the regency kingdom and Galicia in 1918, Central Lithuania joined in 1922 (Jo); Wikidata has them on a period of this polity", "rulerFixes": { "drop": ["Q246296", "Q310594", "Q55840", "Q60087", "Q55832", "Q712459", "Q545740", "Q706178", "Q434797", "Q315701", "Q55834", "Q55842", "Q55835"], "add": [{ "name": "Maciej Rataj", "wd": "Q246296", "wiki": "Maciej_Rataj", "from": "1922-12-16", "to": "1922-12-22" }, { "name": "Józef Piłsudski", "wd": "Q885", "wiki": "Józef_Piłsudski", "from": "1926-05-14", "to": "1935-05-12" }, { "name": "Ignacy Mościcki", "wd": "Q310594", "wiki": "Ignacy_Mościcki", "from": "1935-05-12", "to": "1939-09-30" }, { "name": "Bolesław Bierut", "wd": "Q55832", "wiki": "Bolesław_Bierut", "from": "1944-12-31", "to": "1956-03-12" }, { "name": "Edward Ochab", "wd": "Q545740", "wiki": "Edward_Ochab", "from": "1956-03-20", "to": "1956-10-21" }, { "name": "Władysław Gomułka", "wd": "Q159603", "wiki": "Władysław_Gomułka", "from": "1956-10-21", "to": "1970-12-20" }, { "name": "Edward Gierek", "wd": "Q312185", "wiki": "Edward_Gierek", "from": "1970-12-20", "to": "1980-09-06" }, { "name": "Stanisław Kania", "wd": "Q318370", "wiki": "Stanisław_Kania", "from": "1980-09-06", "to": "1981-10-18" }, { "name": "Wojciech Jaruzelski", "wd": "Q55834", "wiki": "Wojciech_Jaruzelski", "from": "1981-10-18", "to": "1990-12-22" }], "why": "Piłsudski after his coup, the party leaders after 1944, no exile presidents (Jo)" }}

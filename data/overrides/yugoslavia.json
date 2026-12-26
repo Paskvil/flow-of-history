@@ -1,10 +1,1 @@
-{
-	"rel": [
-		{"type":"replacedBy","wd":"Q10860602"},
-		{"type":"replacedBy","wd":"Q838261"},
-		{"type":"follows","wd":"Q718374"},
-		{"type":"follows","wd":"Q241748"},
-		{"type":"follows","wd":"Q386496"}
-	],
-	"why": "Wikidata's links plus: the states that united in December 1918 (Jo); Wikidata has them on a period of this polity"
-}
+{ "rel": [{ "type": "replacedBy", "wd": "Q10860602" }, { "type": "replacedBy", "wd": "Q838261" }, { "type": "follows", "wd": "Q718374" }, { "type": "follows", "wd": "Q241748" }, { "type": "follows", "wd": "Q386496" }], "why": "Wikidata's links plus: the states that united in December 1918 (Jo); Wikidata has them on a period of this polity", "rulerFixes": { "drop": ["Q223183", "Q149090", "Q9161"], "add": [{ "name": "Peter II of Yugoslavia", "wd": "Q223183", "wiki": "Peter_II_of_Yugoslavia", "from": "1941-03-27", "to": "1945-11-29" }, { "name": "Josip Broz Tito", "wd": "Q9161", "wiki": "Josip_Broz_Tito", "from": "1945-11-29", "to": "1980-05-04" }], "why": "Prince Paul as regent, Tito from 1945 (Jo)" }}
