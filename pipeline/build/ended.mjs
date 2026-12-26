@@ -1,8 +1,8 @@
 // how a polity ended, from its override: "ended": { "how": "conquered", "by": "<Q id>", "note": "..." }
 // a conquest is no succession: the link from a polity to who ended it is dropped, whichever side it comes from
 const HOW = ["conquered", "annexed", "overthrown", "dissolved"]; // overthrown: from within, by someone not on the timeline
-const FORWARD = ["replacedBy", "followedBy"];
-const BACK = ["replaces", "follows"];
+export const FORWARD = ["replacedBy", "followedBy"];
+export const BACK = ["replaces", "follows"];
 
 /** -> { ended: polity id -> { how, by?: polity id, note? }, warnings } */
 export function endings({ sources, byWd, overrides }) {

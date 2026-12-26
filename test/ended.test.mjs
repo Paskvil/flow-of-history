@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { unlink } from "../pipeline/build/curate.mjs";
 import { endings } from "../pipeline/build/ended.mjs";
 import { buildPolities } from "../pipeline/build/polities.mjs";
 
@@ -36,4 +37,13 @@ test("ended: an unknown kind stops the build, an unknown conqueror warns", () =>
 	const { ended, warnings } = endings(run([polity("a", "Q1", "900", "950", { ended: { how: "conquered", by: "Q9" } })]));
 	assert.match(warnings[0], /Q9, which isn't built/);
 	assert.deepEqual(ended.get("a"), { how: "conquered" });
+});
+
+test("unlink: the successor goes from both sides, the opposite direction stays", () => {
+	const republic = polity("republic", "Q1", "1918", "1919", { rel: [{ type: "replacedBy", wd: "Q2" }, { type: "replaces", wd: "Q2" }] });
+	const soviet = polity("soviet", "Q2", "1919", "1919", { unlink: ["Q1"], rel: [{ type: "replacedBy", wd: "Q1" }, { type: "follows", wd: "Q1" }] });
+	unlink([republic, soviet]);
+	const built = buildPolities(run([republic, soviet]));
+	assert.deepEqual(after(built, "republic"), []);
+	assert.deepEqual(after(built, "soviet"), ["republic"]);
 });

@@ -1,1 +1,1 @@
-{ "to": "1922-12-30", "nominalTo": "1991-12-25", "rulerFixes": { "drop": ["Q34453", "Q190884", "Q7747", "Q23530"], "why": "presidents of today's Russia (shared office)" }, "why": "independent until the Soviet Union's founding, a union republic afterwards" }
+{ "to": "1922-12-30", "nominalTo": "1991-12-25", "rulerFixes": { "drop": ["Q34453", "Q190884", "Q7747", "Q23530"], "why": "presidents of today's Russia (shared office)" }, "why": "independent until the Soviet Union's founding, a union republic afterwards", "unlink": ["Q4533605", "Q159"] }

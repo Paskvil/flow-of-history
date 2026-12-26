@@ -1,1 +1,1 @@
-{"rel":[{"type":"replaces","wd":"Q2458532"},{"type":"followedBy","wd":"Q34266"}],"why":"Wikidata: replaced by the Governorate of Estonia (Q620851), a part of the Russian Empire"}
+{ "ended": { "how": "conquered", "by": "Q34266", "note": "the Great Northern War" }, "rel": [{ "type": "replaces", "wd": "Q2458532" }], "why": "Wikidata: replaced by the Governorate of Estonia (Q620851), a part of the Russian Empire" }

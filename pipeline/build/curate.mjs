@@ -1,9 +1,27 @@
 // step 2: ruler fixes, periods folded into their polity, current states that start later than Wikidata says
 import { parseDate } from "../lib.mjs";
 import { report } from "./common.mjs";
+import { BACK, FORWARD } from "./ended.mjs";
+
+/** "unlink": ["<Q id>"] in an override: that polity was no successor of this one (lost territory, a mix-up), the fetched link goes,
+ * whichever side it comes from; the opposite direction stays (a republic and the coup that interrupted it). before everything
+ * else, as a wrong predecessor also moves a current state's start (Andorra) */
+export function unlink(sources) {
+	const drop = (s, types, wd) => {
+		const n = s?.rel?.length ?? 0;
+		if (n) s.rel = s.rel.filter((r) => !(types.includes(r.type) && r.wd === wd));
+		return n - (s?.rel?.length ?? 0);
+	};
+	for (const s of sources)
+		for (const wd of s.unlink ?? []) {
+			const other = sources.find((o) => o.wd === wd);
+			if (!(drop(s, FORWARD, wd) + drop(other, BACK, s.wd))) console.warn(`  warning: ${s.id}: unlink matches no successor: ${wd}`);
+		}
+}
 
 /** changes `sources` in place -> { folded: period id -> its polity, byWd: Wikidata id (periods too) -> polity } */
 export function curate({ sources, overrides, wpSources }) {
+	unlink(sources);
 	// ruler fixes in an override, applied to the track as shown (after the periods fold in, a period's own before it does): "rulerFixes": { "drop": [...],
 	// "move": { key: "<polity id>" }, "add": [{ name, from, to?, wd?, wiki?, why? }] }. a key is a Wikidata id (safer, labels
 	// change), the name as shown, or "via:<period id>" for all rulers a folded period brought (the Convention's presidents)
