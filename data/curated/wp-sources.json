@@ -15,7 +15,7 @@
 	"anshan-persia": { "new": true, "status": "todo", "note": "List_of_rulers_of_the_pre-Achaemenid_kingdoms_of_Iran, the \"Achaemenid Kings of Anshan\" - maybe part of the Achaemenids / Elam instead" },
 	"aq-qoyunlu": { "page": "List_of_rulers_of_Aq_Qoyunlu", "status": "ok", "note": "shared with timurid-empire - add \"sections\"" },
 	"arab-kingdom-of-syria": { "new": true, "status": "manual", "note": "Faisal I of Iraq (8 March 1920 – 25 July 1920)" },
-	"archduchy-of-austria": { "new": true, "page": "List_of_rulers_of_Austria", "status": "suggested", "section": "House of Habsburg / Table of rulers", "where": {"Ruling part": "^(Archduchy of |Duchy of )?Austria|Lower"}, "add": [{ "name": "Frederick V the Peaceful", "wiki": "Frederick_III,_Holy_Roman_Emperor", "from": "1457-11-23", "to": "1490" }] },
+	"archduchy-of-austria": { "new": true, "page": "List_of_rulers_of_Austria", "status": "suggested", "section": "House of Habsburg / Table of rulers", "where": {"Ruling part": "^(Archduchy of |Duchy of )?Austria|Lower"}, "drop": ["Albert VII"], "add": [{ "name": "Albert VII", "wiki": "Albert_VII,_Archduke_of_Austria", "from": "1619-03-20", "to": "1619-10-09" }, { "name": "Frederick V the Peaceful", "wiki": "Frederick_III,_Holy_Roman_Emperor", "from": "1457-11-23", "to": "1490" }] },
 	"arezzo": { "status": "none", "note": "no list page found" },
 	"armenian-kingdom-of-cilicia": { "new": true, "page": "List_of_Armenian_monarchs", "status": "suggested", "section": "Armenian Kingdom of Cilicia (1080–1375)" },
 	"armenian-soviet-socialist-republic": { "page": "List_of_leaders_of_Armenia", "status": "ok", "sections": ["Armenian Soviet Socialist Republic"], "note": "search hit - check it" },
