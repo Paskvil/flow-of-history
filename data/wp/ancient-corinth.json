@@ -1,0 +1,153 @@
+{
+	"rulers": [
+		{
+			"name": "Aletes",
+			"from": "-1072",
+			"to": "-1034",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Ixion",
+			"from": "-1034",
+			"to": "-996",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Agelas I",
+			"from": "-996",
+			"to": "-959",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Prymnis",
+			"from": "-959",
+			"to": "-924",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Bacchis",
+			"from": "-924",
+			"to": "-889",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Agelas II",
+			"from": "-889",
+			"to": "-859",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Eudemus",
+			"from": "-859",
+			"to": "-834",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Aristomedes",
+			"from": "-834",
+			"to": "-799",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Agemon",
+			"from": "-799",
+			"to": "-783",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Alexander",
+			"from": "-783",
+			"to": "-758",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"name": "Telestes",
+			"from": "-758",
+			"to": "-746",
+			"src": {
+				"page": "Bacchiadae",
+				"rev": 1385098861,
+				"section": "List of the Bacchiad kings of Corinth"
+			}
+		},
+		{
+			"wd": "Q430688",
+			"name": "Cypselus",
+			"wiki": "Cypselus",
+			"from": "-656",
+			"to": "-626",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q328793",
+			"name": "Periander",
+			"wiki": "Periander",
+			"from": "-626",
+			"to": "-584",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"name": "Psammetichus",
+			"wiki": "Psammetichus_(Corinthian_tyrant)",
+			"from": "-584",
+			"to": "-580",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q2643839",
+			"name": "Alexander of Corinth",
+			"wiki": "Alexander_of_Corinth",
+			"from": "-252",
+			"to": "-246",
+			"src": {
+				"via": "added"
+			}
+		}
+	]
+}

@@ -1,0 +1,43 @@
+{
+	"rulers": [
+		{
+			"wd": "Q102140",
+			"name": "Henry II",
+			"wiki": "Henry_II_of_England",
+			"from": "1154-12-19",
+			"to": "1189-07-06",
+			"src": {
+				"page": "List_of_English_monarchs",
+				"rev": 1393186924,
+				"section": "House of Plantagenet (1154–1485) / Angevin kings of England"
+			},
+			"label": "Henry II of England"
+		},
+		{
+			"wd": "Q42305",
+			"name": "Richard I",
+			"wiki": "Richard_I_of_England",
+			"from": "1189-09-03",
+			"to": "1199-04-06",
+			"src": {
+				"page": "List_of_English_monarchs",
+				"rev": 1393186924,
+				"section": "House of Plantagenet (1154–1485) / Angevin kings of England"
+			},
+			"label": "Richard I of England"
+		},
+		{
+			"wd": "Q129308",
+			"name": "John",
+			"wiki": "John,_King_of_England",
+			"from": "1199-05-27",
+			"to": "1216-10-19",
+			"src": {
+				"page": "List_of_English_monarchs",
+				"rev": 1393186924,
+				"section": "House of Plantagenet (1154–1485) / Angevin kings of England"
+			},
+			"label": "John, King of England"
+		}
+	]
+}

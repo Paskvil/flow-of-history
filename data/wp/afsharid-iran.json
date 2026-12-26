@@ -1,0 +1,69 @@
+{
+	"rulers": [
+		{
+			"wd": "Q192868",
+			"name": "Nader",
+			"wiki": "Nader_Shah",
+			"from": "1736-03-08",
+			"to": "1747-06-20",
+			"src": {
+				"page": "List_of_monarchs_of_Iran",
+				"rev": 1393378372,
+				"section": "Modern Iran (1501–1979) / Intermediate period (1722–1796) / Afsharids (1736–1796)"
+			},
+			"label": "Nader Shah"
+		},
+		{
+			"wd": "Q197881",
+			"name": "Adel",
+			"wiki": "Adel_Shah",
+			"from": "1747-07-06",
+			"to": "1748-09-24",
+			"src": {
+				"page": "List_of_monarchs_of_Iran",
+				"rev": 1393378372,
+				"section": "Modern Iran (1501–1979) / Intermediate period (1722–1796) / Afsharids (1736–1796)"
+			},
+			"label": "Adil Shah"
+		},
+		{
+			"wd": "Q197884",
+			"name": "Shahrokh",
+			"wiki": "Shahrokh_Shah",
+			"from": "1748-10-01",
+			"to": "1750-01-13",
+			"src": {
+				"page": "List_of_monarchs_of_Iran",
+				"rev": 1393378372,
+				"section": "Modern Iran (1501–1979) / Intermediate period (1722–1796) / Afsharids (1736–1796)"
+			},
+			"label": "Shahrukh Afshar"
+		},
+		{
+			"wd": "Q197731",
+			"name": "Ebrahim",
+			"wiki": "Ebrahim_Afshar",
+			"from": "1748-12-08",
+			"to": "1749-12",
+			"src": {
+				"page": "List_of_monarchs_of_Iran",
+				"rev": 1393378372,
+				"section": "Modern Iran (1501–1979) / Intermediate period (1722–1796) / Afsharids (1736–1796)"
+			},
+			"label": "Ibrahim Afshar"
+		},
+		{
+			"wd": "Q197884",
+			"name": "Shahrokh",
+			"wiki": "Shahrokh_Shah",
+			"from": "1750-03",
+			"to": "1796",
+			"src": {
+				"page": "List_of_monarchs_of_Iran",
+				"rev": 1393378372,
+				"section": "Modern Iran (1501–1979) / Intermediate period (1722–1796) / Afsharids (1736–1796)"
+			},
+			"label": "Shahrukh Afshar"
+		}
+	]
+}

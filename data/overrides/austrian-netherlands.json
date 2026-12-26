@@ -1,7 +1,9 @@
 {
+	"to": "1794-09-18", "nominalTo": "1797",
+	"ended": { "how": "conquered", "by": "Q142", "note": "1794, ceded in the Treaty of Campo Formio, 1797" },
 	"memberOf": [
 		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"},
-		{"wd":"Q153136","name":"Habsburg monarchy","wiki":"Habsburg_monarchy","from":"1714","to":"1797"}
+		{"wd":"Q153136","name":"Habsburg monarchy","wiki":"Habsburg_monarchy","from":"1714","to":"1794"}
 	],
-	"why": "a land of the Habsburgs: a member of their monarchy and empires, not a period or a successor (Jo)"
+	"why": "the battle of Sprimont, the last Austrian army driven out; a land of the Habsburgs: a member of their monarchy and empires, not a period or a successor (Jo)"
 }

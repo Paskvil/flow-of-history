@@ -1,0 +1,362 @@
+{
+	"rulers": [
+		{
+			"wd": "Q2299851",
+			"name": "Ruben I",
+			"wiki": "Ruben_I,_Prince_of_Armenia",
+			"from": "1080",
+			"to": "1095",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Ruben I, Prince of Armenia"
+		},
+		{
+			"wd": "Q2299869",
+			"name": "Constantine I",
+			"wiki": "Constantine_I,_Prince_of_Armenia",
+			"from": "1095",
+			"to": "1099",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Constantine I, Prince of Armenia"
+		},
+		{
+			"wd": "Q2422946",
+			"name": "Thoros I",
+			"wiki": "Thoros_I,_Prince_of_Armenia",
+			"from": "1100",
+			"to": "1129",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Thoros I, Prince of Armenia"
+		},
+		{
+			"wd": "Q2299801",
+			"name": "Leo I",
+			"wiki": "Leo_I,_Prince_of_Armenia",
+			"from": "1129",
+			"to": "1138",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Leo I, Prince of Armenia"
+		},
+		{
+			"wd": "Q960183",
+			"name": "Thoros II",
+			"wiki": "Thoros_II,_Prince_of_Armenia",
+			"from": "1145",
+			"to": "1169",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Thoros II, Prince of Armenia"
+		},
+		{
+			"wd": "Q614187",
+			"name": "Ruben II",
+			"wiki": "Ruben_II,_Prince_of_Armenia",
+			"from": "1169",
+			"to": "1170",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Ruben II, Prince of Armenia"
+		},
+		{
+			"wd": "Q962744",
+			"name": "Mleh",
+			"wiki": "Mleh,_Prince_of_Armenia",
+			"from": "1170",
+			"to": "1175",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q992945",
+			"name": "Ruben III",
+			"wiki": "Ruben_III,_Prince_of_Armenia",
+			"from": "1175",
+			"to": "1186",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Ruben III, Prince of Armenia"
+		},
+		{
+			"wd": "Q541848",
+			"name": "Leo I",
+			"wiki": "Leo_I,_King_of_Armenia",
+			"from": "1186",
+			"to": "1198",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Leo I, King of Armenia"
+		},
+		{
+			"wd": "Q4924",
+			"name": "Isabella",
+			"wiki": "Isabella,_Queen_of_Armenia",
+			"from": "1219",
+			"to": "1252",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			},
+			"label": "Isabella I, Queen of Armenia"
+		},
+		{
+			"wd": "Q888108",
+			"name": "Philip of Antioch",
+			"wiki": "Philip_of_Antioch",
+			"from": "1222",
+			"to": "1224",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Rubenid dynasty (1080–1252)"
+			}
+		},
+		{
+			"wd": "Q733854",
+			"name": "Hethum I",
+			"wiki": "Hethum_I_of_Armenia",
+			"from": "1226",
+			"to": "1269",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q743783",
+			"name": "Leo II",
+			"wiki": "Leo_II,_King_of_Armenia",
+			"from": "1269",
+			"to": "1289",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q888141",
+			"name": "Thoros",
+			"wiki": "Thoros_III_of_Armenia",
+			"from": "1293",
+			"to": "1294",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			},
+			"label": "Thoros III"
+		},
+		{
+			"wd": "Q888135",
+			"name": "Smbat IV",
+			"wiki": "Smbat_I_Hetumian",
+			"from": "1296",
+			"to": "1298",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			},
+			"label": "Sempad"
+		},
+		{
+			"wd": "Q888130",
+			"name": "Constantine I",
+			"wiki": "Constantine_I,_King_of_Armenia",
+			"from": "1298",
+			"to": "1299",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			},
+			"label": "Constantine I, King of Armenia"
+		},
+		{
+			"wd": "Q888092",
+			"name": "Leo III",
+			"wiki": "Leo_III_of_Armenia",
+			"from": "1305",
+			"to": "1308",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q628509",
+			"name": "Oshin",
+			"wiki": "Oshin,_King_of_Armenia",
+			"from": "1308",
+			"to": "1320",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q777333",
+			"name": "Leo IV",
+			"wiki": "Leo_IV_of_Armenia",
+			"from": "1320",
+			"to": "1341",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Hethumid dynasty (1226–1341)"
+			}
+		},
+		{
+			"wd": "Q735233",
+			"name": "Constantine II",
+			"wiki": "Constantine_II,_King_of_Armenia",
+			"from": "1342",
+			"to": "1344",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q888123",
+			"name": "Constantine III",
+			"wiki": "Constantine_III_of_Armenia",
+			"from": "1344",
+			"to": "1363",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q117007781",
+			"name": "Leo ( V )",
+			"wiki": "Leo_the_Usurper",
+			"from": "1363",
+			"to": "1365",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			},
+			"label": "Leo the Usurper"
+		},
+		{
+			"wd": "Q248781",
+			"name": "Constantine IV",
+			"wiki": "Constantine_IV_of_Armenia",
+			"from": "1365",
+			"to": "1373",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q285840",
+			"name": "Marie of Korikos",
+			"wiki": "Marie_of_Korikos",
+			"from": "1373",
+			"to": "1374",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			},
+			"label": "Marie of Korikos, Queen of Armenia"
+		},
+		{
+			"wd": "Q718640",
+			"name": "Leo V",
+			"wiki": "Leo_V_of_Armenia",
+			"from": "1374",
+			"to": "1375",
+			"src": {
+				"page": "List_of_Armenian_monarchs",
+				"rev": 1387188737,
+				"section": "Armenian Kingdom of Cilicia (1080–1375) / Lusignan and Neghir dynasties (1342–1375)"
+			}
+		},
+		{
+			"wd": "Q541848",
+			"name": "Leo I",
+			"wiki": "Leo_I,_King_of_Armenia",
+			"from": "1198",
+			"to": "1219",
+			"src": {
+				"via": "added"
+			},
+			"label": "Leo I, King of Armenia"
+		},
+		{
+			"wd": "Q887899",
+			"name": "Hethum II",
+			"wiki": "Hethum_II_of_Armenia",
+			"from": "1289",
+			"to": "1293",
+			"src": {
+				"via": "added"
+			},
+			"label": "Hethum II, King of Armenia"
+		},
+		{
+			"wd": "Q887899",
+			"name": "Hethum II",
+			"wiki": "Hethum_II_of_Armenia",
+			"from": "1294",
+			"to": "1296",
+			"src": {
+				"via": "added"
+			},
+			"label": "Hethum II, King of Armenia"
+		},
+		{
+			"wd": "Q887899",
+			"name": "Hethum II",
+			"wiki": "Hethum_II_of_Armenia",
+			"from": "1299",
+			"to": "1305",
+			"src": {
+				"via": "added"
+			},
+			"label": "Hethum II, King of Armenia"
+		}
+	]
+}

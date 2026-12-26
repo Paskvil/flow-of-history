@@ -1,0 +1,539 @@
+{
+	"rulers": [
+		{
+			"wd": "Q76080",
+			"name": "Engelbert II of Nassau",
+			"wiki": "Engelbert_II_of_Nassau",
+			"from": "1501",
+			"to": "1504",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q698123",
+			"name": "William de Croÿ",
+			"wiki": "William_de_Croÿ",
+			"from": "1504",
+			"to": "1507",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q157100",
+			"name": "Margaret of Austria, Duchess of Savoy",
+			"wiki": "Margaret_of_Austria,_Duchess_of_Savoy",
+			"from": "1507",
+			"to": "1530-12-01",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q157077",
+			"name": "Mary of Hungary",
+			"wiki": "Mary_of_Hungary_(governor_of_the_Netherlands)",
+			"from": "1531-01",
+			"to": "1555-10",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q76508",
+			"name": "Emmanuel Philibert, Duke of Savoy",
+			"wiki": "Emmanuel_Philibert,_Duke_of_Savoy",
+			"from": "1555",
+			"to": "1559",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Emanuele Filiberto I, Duke of Savoy"
+		},
+		{
+			"wd": "Q307815",
+			"name": "Margaret of Parma",
+			"wiki": "Margaret_of_Parma",
+			"from": "1559",
+			"to": "1567",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q80847",
+			"name": "Fernando Álvarez de Toledo, 3rd Duke of Alba",
+			"wiki": "Fernando_Álvarez_de_Toledo,_3rd_Duke_of_Alba",
+			"from": "1567",
+			"to": "1573",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q182094",
+			"name": "Luis de Requesens y Zúñiga",
+			"wiki": "Luis_de_Requesens_y_Zúñiga",
+			"from": "1573",
+			"to": "1576-03-05",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Luis de Requesens y de Zúñiga"
+		},
+		{
+			"wd": "Q157107",
+			"name": "John of Austria",
+			"wiki": "John_of_Austria",
+			"from": "1576",
+			"to": "1578-10-01",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q312903",
+			"name": "Alexander Farnese, Duke of Parma",
+			"wiki": "Alexander_Farnese,_Duke_of_Parma",
+			"from": "1578",
+			"to": "1592-12-03",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q701932",
+			"name": "Peter Ernst I von Mansfeld-Vorderort",
+			"wiki": "Peter_Ernst_I_von_Mansfeld-Vorderort",
+			"from": "1592",
+			"to": "1594",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Peter Ernest I of Mansfeld-Vorderort"
+		},
+		{
+			"wd": "Q327156",
+			"name": "Archduke Ernest of Austria",
+			"wiki": "Archduke_Ernest_of_Austria",
+			"from": "1594",
+			"to": "1595-02-20",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q645414",
+			"name": "Pedro Henriquez de Acevedo, Count of Fuentes",
+			"wiki": "Pedro_Henriquez_de_Acevedo,_Count_of_Fuentes",
+			"from": "1595",
+			"to": "1596",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q311452",
+			"name": "Albert VII, Archduke of Austria",
+			"wiki": "Albert_VII,_Archduke_of_Austria",
+			"from": "1596",
+			"to": "1598",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q158256",
+			"name": "Isabella Clara Eugenia",
+			"wiki": "Isabella_Clara_Eugenia",
+			"from": "1621",
+			"to": "1633-12-01",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Isabella Clara Eugenia of Spain"
+		},
+		{
+			"wd": "Q559041",
+			"name": "Cardinal-Infante Ferdinand of Austria",
+			"wiki": "Cardinal-Infante_Ferdinand_of_Austria",
+			"from": "1633",
+			"to": "1641-11-09",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q252902",
+			"name": "Francisco de Melo",
+			"wiki": "Francisco_de_Melo",
+			"from": "1641",
+			"to": "1644",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q3178222",
+			"name": "Manuel de Moura Corte Real, 2nd Marquis of Castelo Rodrigo",
+			"wiki": "Manuel_de_Moura_Corte_Real,_2nd_Marquis_of_Castelo_Rodrigo",
+			"from": "1644",
+			"to": "1647",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Manuel de Moura, 2nd Marquis of Castelo Rodrigo"
+		},
+		{
+			"wd": "Q437295",
+			"name": "Archduke Leopold Wilhelm of Austria",
+			"wiki": "Archduke_Leopold_Wilhelm_of_Austria",
+			"from": "1647",
+			"to": "1656",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q442594",
+			"name": "John Joseph of Austria",
+			"wiki": "John_Joseph_of_Austria",
+			"from": "1656",
+			"to": "1659",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q764596",
+			"name": "Luis de Benavides Carrillo, Marquis of Caracena",
+			"wiki": "Luis_de_Benavides_Carrillo,_Marquis_of_Caracena",
+			"from": "1659",
+			"to": "1664",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q2734383",
+			"name": "Francisco de Moura Corte Real, 3rd Marquis of Castelo Rodrigo",
+			"wiki": "Francisco_de_Moura_Corte_Real,_3rd_Marquis_of_Castelo_Rodrigo",
+			"from": "1664",
+			"to": "1668",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Francisco de Moura, 3rd Marquis of Castelo Rodrigo"
+		},
+		{
+			"wd": "Q2734383",
+			"name": "Francisco de Moura Corte Real, 3rd Marquis of Castelo Rodrigo",
+			"wiki": "Francisco_de_Moura_Corte_Real,_3rd_Marquis_of_Castelo_Rodrigo",
+			"from": "1664",
+			"to": "1668",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Francisco de Moura, 3rd Marquis of Castelo Rodrigo"
+		},
+		{
+			"wd": "Q291882",
+			"name": "Íñigo Melchor de Velasco, 7th Duke of Frías",
+			"wiki": "Íñigo_Melchor_de_Velasco,_7th_Duke_of_Frías",
+			"from": "1668",
+			"to": "1670",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q2944596",
+			"name": "Juan Domingo de Zuñiga y Fonseca",
+			"wiki": "Juan_Domingo_de_Zuñiga_y_Fonseca",
+			"from": "1670",
+			"to": "1675",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Juan Domingo Méndez de Haro y Fernández de Córdoba"
+		},
+		{
+			"wd": "Q2551465",
+			"name": "Carlos de Aragón de Gurrea, 9th Duke of Villahermosa",
+			"wiki": "Carlos_de_Aragón_de_Gurrea,_9th_Duke_of_Villahermosa",
+			"from": "1675",
+			"to": "1677",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Carlos de Aragón de Gurrea, 9th duke of Villahermosa"
+		},
+		{
+			"wd": "Q554961",
+			"name": "Alexander Farnese, Prince of Parma",
+			"wiki": "Alexander_Farnese,_Prince_of_Parma",
+			"from": "1678",
+			"to": "1682",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Alessandro Farnese"
+		},
+		{
+			"wd": "Q541365",
+			"name": "Ottone Enrico del Caretto, Marquis of Savona",
+			"wiki": "Ottone_Enrico_del_Caretto,_Marquis_of_Savona",
+			"from": "1682",
+			"to": "1685",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q2267383",
+			"name": "Francisco Antonio de Agurto, 1st Marquess of Gastañaga",
+			"wiki": "Francisco_Antonio_de_Agurto,_1st_Marquess_of_Gastañaga",
+			"from": "1685",
+			"to": "1692",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Francisco Antonio de Agurto, Marquis of Gastañaga"
+		},
+		{
+			"wd": "Q57628",
+			"name": "Maximilian II Emanuel",
+			"wiki": "Maximilian_II_Emanuel",
+			"from": "1692",
+			"to": "1706",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Maximilian II Emanuel, Elector of Bavaria"
+		},
+		{
+			"wd": "Q57628",
+			"name": "Maximilian II Emanuel",
+			"wiki": "Maximilian_II_Emanuel",
+			"from": "1692",
+			"to": "1706",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Maximilian II Emanuel, Elector of Bavaria"
+		},
+		{
+			"wd": "Q526111",
+			"name": "Isidoro de la Cueva y Benavides",
+			"wiki": "Isidoro_de_la_Cueva_y_Benavides",
+			"from": "1701",
+			"to": "1704",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Isidro de la Cueva y Benavides"
+		},
+		{
+			"wd": "Q152428",
+			"name": "Prince Eugene of Savoy",
+			"wiki": "Prince_Eugene_of_Savoy",
+			"from": "1716",
+			"to": "1724",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Eugene of Savoy"
+		},
+		{
+			"wd": "Q385148",
+			"name": "Wirich Philipp von Daun",
+			"wiki": "Wirich_Philipp_von_Daun",
+			"from": "1725-02",
+			"to": "1725-10",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Count Wirich Philipp von Daun"
+		},
+		{
+			"wd": "Q78598",
+			"name": "Archduchess Maria Elisabeth of Austria",
+			"wiki": "Archduchess_Maria_Elisabeth_of_Austria_(governor)",
+			"from": "1725",
+			"to": "1741-08-26",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q78598",
+			"name": "Archduchess Maria Elisabeth of Austria",
+			"wiki": "Archduchess_Maria_Elisabeth_of_Austria_(governor)",
+			"from": "1725",
+			"to": "1741-08-26",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q24429",
+			"name": "Friedrich August von Harrach-Rohrau",
+			"wiki": "Friedrich_August_von_Harrach-Rohrau",
+			"from": "1741",
+			"to": "1744",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q236927",
+			"name": "Archduchess Maria Anna of Austria",
+			"wiki": "Archduchess_Maria_Anna_of_Austria_(governor)",
+			"from": "1744",
+			"to": "1744-12-16",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q158232",
+			"name": "Prince Charles Alexander of Lorraine",
+			"wiki": "Prince_Charles_Alexander_of_Lorraine",
+			"from": "1744",
+			"to": "1780-07-04",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		},
+		{
+			"wd": "Q167439",
+			"name": "Maria Christina, Duchess of Teschen",
+			"wiki": "Maria_Christina,_Duchess_of_Teschen",
+			"from": "1781",
+			"to": "1793",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Maria Christina of Austria, Duchess of Teschen"
+		},
+		{
+			"wd": "Q167439",
+			"name": "Maria Christina, Duchess of Teschen",
+			"wiki": "Maria_Christina,_Duchess_of_Teschen",
+			"from": "1781",
+			"to": "1793",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Maria Christina of Austria, Duchess of Teschen"
+		},
+		{
+			"wd": "Q167439",
+			"name": "Maria Christina, Duchess of Teschen",
+			"wiki": "Maria_Christina,_Duchess_of_Teschen",
+			"from": "1781",
+			"to": "1793",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			},
+			"label": "Maria Christina of Austria, Duchess of Teschen"
+		},
+		{
+			"wd": "Q84201",
+			"name": "Archduke Charles, Duke of Teschen",
+			"wiki": "Archduke_Charles,_Duke_of_Teschen",
+			"from": "1793",
+			"to": "1794",
+			"src": {
+				"page": "List_of_governors_of_the_Habsburg_Netherlands",
+				"rev": 1373317555,
+				"section": "List of governors"
+			}
+		}
+	]
+}
