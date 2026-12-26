@@ -1,0 +1,48 @@
+{
+	"rulers": [
+		{
+			"wd": "Q310095",
+			"name": "Teispes of Anshan",
+			"from": "-634?",
+			"to": "-609?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Teispes_of_Anshan",
+			"label": "Teispes"
+		},
+		{
+			"wd": "Q295225",
+			"name": "Cyrus I of Anshan",
+			"from": "-609?",
+			"to": "-584?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Cyrus_I_of_Anshan",
+			"label": "Cyrus I"
+		},
+		{
+			"wd": "Q299428",
+			"name": "Cambyses I of Anshan",
+			"from": "-584?",
+			"to": "-558",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Cambyses_I_of_Anshan",
+			"label": "Cambyses I"
+		},
+		{
+			"wd": "Q8423",
+			"name": "Cyrus II of Persia",
+			"from": "-558",
+			"to": "-549",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Cyrus_II_of_Persia",
+			"label": "Cyrus the Great"
+		}
+	]
+}

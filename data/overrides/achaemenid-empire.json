@@ -1,1 +1,14 @@
-{ "ended": { "how": "conquered", "by": "Q83958", "note": "Alexander, 330 BC" }}
+{
+	"ended": { "how": "conquered", "by": "Q83958", "note": "Alexander, 330 BC" },
+	"rulerFixes": {
+		"drop": ["Q8423", "Q202236"],
+		"add": [
+			{ "name": "Cyrus the Great", "wd": "Q8423", "wiki": "Cyrus_the_Great", "from": "-549", "to": "-529" },
+			{ "name": "Artaxerxes I", "wd": "Q189689", "wiki": "Artaxerxes_I", "from": "-464-08", "to": "-423" },
+			{ "name": "Darius II", "wd": "Q202236", "wiki": "Darius_II", "from": "-422", "to": "-403" },
+			{ "name": "Artaxerxes II", "wd": "Q188472", "wiki": "Artaxerxes_II", "from": "-403", "to": "-357" },
+			{ "name": "Artaxerxes III", "wd": "Q192867", "wiki": "Artaxerxes_III", "from": "-357", "to": "-337" }
+		],
+		"why": "the three Artaxerxes have no usable dates on Wikidata; Cyrus was king of Anshan before 550 BC (Jo)"
+	}
+}
