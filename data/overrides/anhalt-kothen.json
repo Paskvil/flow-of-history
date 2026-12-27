@@ -1,5 +1,19 @@
 {
 	"memberOf": [
-		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1396","to":"1806"}
-	]
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"from": "1396",
+			"to": "1806"
+		}
+	],
+	"to": "1853",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q278874"
+		}
+	],
+	"why": "line extinct 1847, merged into Anhalt-Dessau on 22 May 1853; Wikidata has 1863 (Jo)"
 }
