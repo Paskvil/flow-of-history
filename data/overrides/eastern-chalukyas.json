@@ -1,1 +1,26 @@
-{ "to": "1061", "nominalTo": "1189", "why": "governors for the Cholas afterwards, whose throne the dynasty took in 1070 (Jo)" }
+{
+	"to": "1061",
+	"nominalTo": "1189",
+	"why": "governors for the Cholas afterwards, whose throne the dynasty took in 1070 (Jo)",
+	"rulerFixes": {
+		"drop": [
+			"Q115537718",
+			"Shaktivarman I Chalukyacandra"
+		],
+		"add": [
+			{
+				"name": "Vijayaditya III",
+				"wd": "Q115537718",
+				"wiki": "Vijayaditya_III",
+				"from": "849",
+				"to": "892-04-17"
+			},
+			{
+				"name": "Shaktivarman I Chalukyacandra",
+				"from": "999",
+				"to": "1011-05-10"
+			}
+		],
+		"why": "end on the day their successors start, the page has only the year (Jo)"
+	}
+}
