@@ -105,3 +105,16 @@ test("a bare year meets the exact date of its neighbour, the text stays", () => 
 	t = build(r("A", "1500", "1510"), r("B", "1510-03-01", "1510-07-01"), r("C", "1510-07-01", "1520"));
 	assert.equal(get(t, "A").t, get(t, "B").f);
 });
+
+test("a reign that ends in the year (or month) of the ruler's death ends on that day", () => {
+	const r = (wd, from, to, died) => ({ wd, name: wd, from, to, ...(died && { died }) });
+	const terms = (...rulers) => buildRulers({ rulers }, { f: 600, t: 1900 }).map((t) => `${t.wd} ${t.from}..${t.to}`);
+	// elected successors start months later: the gap stays
+	assert.deepEqual(terms(r("Joseph", "1765", "1790", "1790-02-20"), r("Leopold", "1790-10-06", "1792")), ["Joseph 1765..1790-02-20", "Leopold 1790-10-06..1792"]);
+	assert.deepEqual(terms(r("Constantine", "668", "685-07", "685-07-13")), ["Constantine 668..685-07-13"]);
+	// deposed first, died later that year
+	assert.deepEqual(terms(r("A", "1500", "1510", "1510-11-01"), r("B", "1510-03-01", "1520")), ["A 1500..1510", "B 1510-03-01..1520"]);
+	// died in another year, or only the year is known
+	assert.deepEqual(terms(r("A", "1500", "1510", "1511-01-05")), ["A 1500..1510"]);
+	assert.deepEqual(terms(r("A", "1500", "1510", "1510")), ["A 1500..1510"]);
+});

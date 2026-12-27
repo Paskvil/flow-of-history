@@ -15,6 +15,20 @@ function someoneBetween(terms, wd, end, start) {
 	});
 }
 
+/** "..1790" of somebody who died on 1790-02-20: the reign ended that day (nobody had to be elected yet). also "..0685-07". not if the
+ * successor came earlier that year (deposed, killed later) or the person came back. calendar mix-ups shift dates by up to 11 days */
+function endAtDeath(terms, id) {
+	for (const r of terms) {
+		if (!r.died || !r.to || r.from === r.to || r.died === r.to || !/^-?\d+-\d\d-\d\d$/.test(r.died) || !r.died.startsWith(`${r.to}-`)) continue;
+		const d = parseDate(r.died).y;
+		if (d <= r.f) continue;
+		if (terms.some((o) => o !== r && (o.wd === r.wd ? o.f > r.f && o.f < d + 1 : EXACT.test(o.from) && yearOf(o.from) === yearOf(r.to) && o.f < d - 12 / 365.25))) continue;
+		if (!r.src) (report.endsFromDeath ??= []).push(`${id}: ${r.name} (${r.wd}) ${r.from} .. ${r.to} -> ${r.died}`); // Wikidata could have the date too
+		Object.assign(r, span(r.from, r.died));
+	}
+	return terms;
+}
+
 const YEAR_ONLY = /^-?\d+$/;
 const EXACT = /^-?\d+-\d\d/; // a month is enough
 const yearOf = (d) => (d ? /^-?\d+/.exec(d)[0] : null);
@@ -85,5 +99,5 @@ export function buildRulers(s, sp) {
 		const origin = { ...(r.via && { via: r.via }), ...(r.fix ? { src: "fix" } : r.wp ? { src: "wp" } : {}) };
 		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...origin, ...rs });
 	}
-	return meetNeighbours(out);
+	return meetNeighbours(endAtDeath(out, s.id));
 }
