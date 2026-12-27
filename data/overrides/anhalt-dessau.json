@@ -1,5 +1,19 @@
 {
 	"memberOf": [
-		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1396","to":"1806"}
-	]
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"from": "1396",
+			"to": "1806"
+		}
+	],
+	"to": "1863",
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16550783"
+		}
+	],
+	"why": "Köthen joined it in 1853, reunited as the Duchy of Anhalt in 1863"
 }

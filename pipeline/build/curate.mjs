@@ -58,6 +58,7 @@ export function curate({ sources, overrides, wpSources }) {
 		const of = s.periodOf ?? wpSources[s.id]?.period;
 		const parent = of && sources.find((p) => p.id === of);
 		if (of && !parent) report.dropped.push(`${s.id}: period of ${of}, which isn't built - kept as its own polity`);
+		if (of && !parent && /^Q\d+$/.test(of)) console.warn(`  warning: ${s.id}: periodOf takes the polity's id, not its Q id: ${of}`);
 		if (!parent) continue;
 		// a period outside its polity's bar (Italian Social Republic before the Republic of Italy) would hang out of it: keep its lane
 		const end = (x) => (x.to ? parseDate(x.to).y : Infinity);

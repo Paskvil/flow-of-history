@@ -1,5 +1,14 @@
 {
 	"memberOf": [
-		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","why":"missing on Wikidata (Jo)"}
-	]
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"why": "missing on Wikidata (Jo)"
+		}
+	],
+	"unlink": [
+		"Q16550783"
+	],
+	"why": "split into duchies until 1863"
 }

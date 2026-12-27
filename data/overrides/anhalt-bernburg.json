@@ -1,5 +1,18 @@
 {
 	"memberOf": [
-		{"wd":"Q12548","name":"Holy Roman Empire","wiki":"Holy_Roman_Empire","from":"1252","to":"1806"}
-	]
+		{
+			"wd": "Q12548",
+			"name": "Holy Roman Empire",
+			"wiki": "Holy_Roman_Empire",
+			"from": "1252",
+			"to": "1806"
+		}
+	],
+	"rel": [
+		{
+			"type": "followedBy",
+			"wd": "Q16550783"
+		}
+	],
+	"why": "line extinct 1863, inherited by Anhalt-Dessau: the reunited Duchy of Anhalt"
 }
