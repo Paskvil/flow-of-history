@@ -1,1 +1,11 @@
-{ "from": "1918-02-16", "why": "independent in 1918, like Latvia and Estonia (Jo); Wikidata starts in 1990" }
+{
+	"from": "1918-02-16",
+	"rulerFixes": {
+		"drop": ["Q887802"],
+		"add": [
+			{ "name": "Vytautas Landsbergis", "wiki": "Vytautas_Landsbergis", "wd": "Q164582", "from": "1990-03-11", "to": "1992-11-25", "why": "chairman of the Supreme Council, head of state" },
+			{ "name": "Algirdas Brazauskas", "wiki": "Algirdas_Brazauskas", "wd": "Q212751", "from": "1992-11-25", "to": "1993-02-25", "why": "acting president until his own term" }
+		]
+	},
+	"why": "independent in 1918, like Latvia and Estonia (Jo); Wikidata starts in 1990; Jonas Žemaitis (1949-54) led the partisans, never governed the country, recognised as president only in 2009 (Jo)"
+}
