@@ -1,0 +1,235 @@
+{
+	"rulers": [
+		{
+			"wd": "Q211663",
+			"name": "Rehoboam",
+			"from": "-930",
+			"to": "-912",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Rehoboam"
+		},
+		{
+			"wd": "Q273517",
+			"name": "Abijah of Judah",
+			"from": "-912",
+			"to": "-910",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Abijah_of_Judah",
+			"label": "Abijah"
+		},
+		{
+			"wd": "Q313415",
+			"name": "Asa of Judah",
+			"from": "-910",
+			"to": "-869",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Asa_of_Judah",
+			"label": "Asa"
+		},
+		{
+			"wd": "Q126689",
+			"name": "Jehoshaphat",
+			"from": "-869",
+			"to": "-847",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoshaphat"
+		},
+		{
+			"wd": "Q313215",
+			"name": "Jehoram of Judah",
+			"from": "-847",
+			"to": "-840",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoram_of_Judah",
+			"label": "Jehoram"
+		},
+		{
+			"wd": "Q313214",
+			"name": "Ahaziah of Judah",
+			"from": "-840",
+			"to": "-840",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Ahaziah_of_Judah",
+			"label": "Ahaziah"
+		},
+		{
+			"wd": "Q463934",
+			"name": "Athaliah",
+			"from": "-840",
+			"to": "-834",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Athaliah"
+		},
+		{
+			"wd": "Q313229",
+			"name": "Jehoash of Judah",
+			"from": "-834",
+			"to": "-795",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoash_of_Judah",
+			"label": "Jehoash"
+		},
+		{
+			"wd": "Q313237",
+			"name": "Amaziah of Judah",
+			"from": "-795",
+			"to": "-766",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Amaziah_of_Judah",
+			"label": "Amaziah"
+		},
+		{
+			"wd": "Q313216",
+			"name": "Uzziah of Judah",
+			"from": "-766",
+			"to": "-739",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Uzziah_of_Judah",
+			"label": "Uzziah"
+		},
+		{
+			"wd": "Q109920",
+			"name": "Jotham",
+			"from": "-739",
+			"to": "-731",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jotham"
+		},
+		{
+			"wd": "Q30914",
+			"name": "Ahaz",
+			"from": "-731",
+			"to": "-715",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Ahaz"
+		},
+		{
+			"wd": "Q244912",
+			"name": "Hezekiah",
+			"from": "-715",
+			"to": "-686",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Hezekiah"
+		},
+		{
+			"wd": "Q156328",
+			"name": "Manasseh of Judah",
+			"from": "-686",
+			"to": "-642",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Manasseh_of_Judah",
+			"label": "Manasseh"
+		},
+		{
+			"wd": "Q313423",
+			"name": "Amon of Judah",
+			"from": "-642",
+			"to": "-640",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Amon_of_Judah",
+			"label": "Amon"
+		},
+		{
+			"wd": "Q313228",
+			"name": "Josiah",
+			"from": "-640",
+			"to": "-608",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Josiah"
+		},
+		{
+			"wd": "Q336832",
+			"name": "Jehoahaz of Judah",
+			"from": "-608",
+			"to": "-608",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoahaz_of_Judah",
+			"label": "Jehoahaz"
+		},
+		{
+			"wd": "Q319034",
+			"name": "Jehoiakim",
+			"from": "-608",
+			"to": "-597",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoiakim"
+		},
+		{
+			"wd": "Q319049",
+			"name": "Jehoiachin",
+			"from": "-597",
+			"to": "-597",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Jehoiachin",
+			"label": "Jeconiah"
+		},
+		{
+			"wd": "Q184273",
+			"name": "Zedekiah",
+			"from": "-596",
+			"to": "-585",
+			"src": {
+				"via": "note",
+				"page": "Kings_of_Judah"
+			},
+			"wiki": "Zedekiah"
+		}
+	]
+}

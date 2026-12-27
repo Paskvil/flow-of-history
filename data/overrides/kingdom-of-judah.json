@@ -1,1 +1,1 @@
-{ "ended": { "how": "conquered", "by": "Q624887", "note": "587 BC" }}
+{ "ended": {"how": "conquered", "by": "Q624887", "note": "587 BC"}, "rulerFixes": {"drop": ["office:Q12097"], "why": "Wikidata's office is just \"king\", it brought the kings of other places"} }

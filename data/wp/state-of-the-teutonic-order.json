@@ -1,0 +1,450 @@
+{
+	"rulers": [
+		{
+			"wd": "Q571817",
+			"name": "Heinrich Walpot von Bassenheim",
+			"wiki": "Heinrich_Walpot_von_Bassenheim",
+			"from": "1198",
+			"to": "1208",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q644755",
+			"name": "Otto von Kerpen",
+			"wiki": "Otto_von_Kerpen",
+			"from": "1208",
+			"to": "1208",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q722011",
+			"name": "Heinrich von Tunna",
+			"wiki": "Heinrich_von_Tunna",
+			"from": "1208",
+			"to": "1209",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q57994",
+			"name": "Hermann von Salza",
+			"wiki": "Hermann_von_Salza",
+			"from": "1209",
+			"to": "1239",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q61952",
+			"name": "Konrad von Thüringen",
+			"wiki": "Konrad_von_Thüringen",
+			"from": "1239",
+			"to": "1240",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q65456",
+			"name": "Gerhard von Malberg",
+			"wiki": "Gerhard_von_Malberg",
+			"from": "1240",
+			"to": "1244",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q65412",
+			"name": "Heinrich von Hohenlohe",
+			"wiki": "Heinrich_von_Hohenlohe",
+			"from": "1244",
+			"to": "1249",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q115458284",
+			"name": "Gunther von Wüllersleben",
+			"wiki": "Gunther_von_Wüllersleben",
+			"from": "1249",
+			"to": "1252",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q65440",
+			"name": "Poppo von Osterna",
+			"wiki": "Poppo_von_Osterna",
+			"from": "1252",
+			"to": "1256",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q64252",
+			"name": "Anno von Sangershausen",
+			"wiki": "Anno_von_Sangershausen",
+			"from": "1256",
+			"to": "1273",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q615579",
+			"name": "Hartmann von Heldrungen",
+			"wiki": "Hartmann_von_Heldrungen",
+			"from": "1273",
+			"to": "1282",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q64283",
+			"name": "Konrad von Feuchtwangen",
+			"wiki": "Konrad_von_Feuchtwangen",
+			"from": "1290",
+			"to": "1297",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q693907",
+			"name": "Gottfried von Hohenlohe",
+			"wiki": "Gottfried_von_Hohenlohe",
+			"from": "1297",
+			"to": "1303",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q278914",
+			"name": "Siegfried von Feuchtwangen",
+			"wiki": "Siegfried_von_Feuchtwangen",
+			"from": "1303",
+			"to": "1311",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q698963",
+			"name": "Karl von Trier",
+			"wiki": "Karl_von_Trier",
+			"from": "1311",
+			"to": "1324",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q240032",
+			"name": "Werner von Orseln",
+			"wiki": "Werner_von_Orseln",
+			"from": "1324",
+			"to": "1330",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q677345",
+			"name": "Luther von Braunschweig",
+			"wiki": "Luther_von_Braunschweig",
+			"from": "1331",
+			"to": "1335",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q590388",
+			"name": "Dietrich von Altenburg",
+			"wiki": "Dietrich_von_Altenburg",
+			"from": "1335",
+			"to": "1341",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q672408",
+			"name": "Ludolf König von Wattzau",
+			"wiki": "Ludolf_König_von_Wattzau",
+			"from": "1342",
+			"to": "1345",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			},
+			"label": "Ludolf König"
+		},
+		{
+			"wd": "Q684184",
+			"name": "Heinrich Dusemer",
+			"wiki": "Heinrich_Dusemer",
+			"from": "1345",
+			"to": "1351",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q683621",
+			"name": "Winrich von Kniprode",
+			"wiki": "Winrich_von_Kniprode",
+			"from": "1351",
+			"to": "1382",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q819564",
+			"name": "Konrad Zöllner von Rotenstein",
+			"wiki": "Konrad_Zöllner_von_Rotenstein",
+			"from": "1382",
+			"to": "1390",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			},
+			"label": "Conrad Zöllner von Rothenstein"
+		},
+		{
+			"wd": "Q65442",
+			"name": "Konrad von Wallenrode",
+			"wiki": "Konrad_von_Wallenrode",
+			"from": "1391",
+			"to": "1393",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q508965",
+			"name": "Konrad von Jungingen",
+			"wiki": "Konrad_von_Jungingen",
+			"from": "1393",
+			"to": "1407",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q330895",
+			"name": "Ulrich von Jungingen",
+			"wiki": "Ulrich_von_Jungingen",
+			"from": "1407",
+			"to": "1410",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q221559",
+			"name": "Heinrich von Plauen",
+			"wiki": "Heinrich_von_Plauen",
+			"from": "1410",
+			"to": "1413",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q684456",
+			"name": "Michael Küchmeister von Sternberg",
+			"wiki": "Michael_Küchmeister_von_Sternberg",
+			"from": "1414",
+			"to": "1422",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q77415",
+			"name": "Paul von Rusdorf",
+			"wiki": "Paul_von_Rusdorf",
+			"from": "1422",
+			"to": "1441",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q65425",
+			"name": "Konrad von Erlichshausen",
+			"wiki": "Konrad_von_Erlichshausen",
+			"from": "1441",
+			"to": "1449",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q65458",
+			"name": "Heinrich Reuß von Plauen",
+			"wiki": "Heinrich_Reuß_von_Plauen",
+			"from": "1467",
+			"to": "1470",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q695484",
+			"name": "Heinrich Reffle von Richtenberg",
+			"wiki": "Heinrich_Reffle_von_Richtenberg",
+			"from": "1470",
+			"to": "1477",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q700189",
+			"name": "Martin Truchseß von Wetzhausen",
+			"wiki": "Martin_Truchseß_von_Wetzhausen",
+			"from": "1477",
+			"to": "1489",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q702822",
+			"name": "Johann von Tiefen",
+			"wiki": "Johann_von_Tiefen",
+			"from": "1489",
+			"to": "1497",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			}
+		},
+		{
+			"wd": "Q262986",
+			"name": "Frederick, Duke of Saxony",
+			"wiki": "Frederick_of_Saxony_(Teutonic_Knight)",
+			"from": "1497",
+			"to": "1510",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			},
+			"label": "Frederick of Saxony"
+		},
+		{
+			"wd": "Q40433",
+			"name": "Albert of Brandenburg-Ansbach",
+			"wiki": "Albert,_Duke_of_Prussia",
+			"from": "1510",
+			"to": "1525",
+			"src": {
+				"page": "Grand_Master_of_the_Teutonic_Order",
+				"rev": 1389141950,
+				"section": "Before the Reformation / Grand Masters of the Order, 1198–1525"
+			},
+			"label": "Albert, Duke in Prussia"
+		},
+		{
+			"wd": "Q704511",
+			"name": "Burchard von Schwanden",
+			"wiki": "Burchard_von_Schwanden",
+			"from": "1283",
+			"to": "1290",
+			"src": {
+				"via": "added",
+				"why": "\"1282 or 1283–1290\" is misread"
+			}
+		},
+		{
+			"wd": "Q684194",
+			"name": "Ludwig von Erlichshausen",
+			"wiki": "Ludwig_von_Erlichshausen",
+			"from": "1450",
+			"to": "1467-04-04",
+			"src": {
+				"via": "added",
+				"why": "\"1449 or 1450–1467\" is misread"
+			}
+		}
+	]
+}

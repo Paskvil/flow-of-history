@@ -1,1 +1,1 @@
-{ "unlink": ["Q228"] }
+{ "unlink": ["Q228"], "rulerFixes": {"drop": ["office:Q2747456"], "why": "Wikidata's office is just \"prince\""} }

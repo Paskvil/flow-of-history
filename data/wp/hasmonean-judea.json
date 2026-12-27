@@ -1,0 +1,127 @@
+{
+	"rulers": [
+		{
+			"wd": "Q359711",
+			"name": "Simon Thassi",
+			"wiki": "Simon_Thassi",
+			"from": "-141",
+			"to": "-133",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q319043",
+			"name": "John Hyrcanus I",
+			"wiki": "John_Hyrcanus",
+			"from": "-133",
+			"to": "-103",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			},
+			"label": "John Hyrcanus"
+		},
+		{
+			"wd": "Q335124",
+			"name": "Aristobulus I",
+			"wiki": "Aristobulus_I",
+			"from": "-103",
+			"to": "-102",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q319107",
+			"name": "Alexander Jannaeus",
+			"wiki": "Alexander_Jannaeus",
+			"from": "-102",
+			"to": "-75",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q266591",
+			"name": "Salome Alexandra",
+			"wiki": "Salome_Alexandra",
+			"from": "-75",
+			"to": "-66",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q359684",
+			"name": "Hyrcanus II",
+			"wiki": "Hyrcanus_II",
+			"from": "-66",
+			"to": "-65",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q359679",
+			"name": "Aristobulus II",
+			"wiki": "Aristobulus_II",
+			"from": "-65",
+			"to": "-62",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q359684",
+			"name": "Hyrcanus II",
+			"wiki": "Hyrcanus_II",
+			"from": "-62",
+			"to": "-39",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			}
+		},
+		{
+			"wd": "Q359687",
+			"name": "Antigonus",
+			"wiki": "Antigonus_the_Hasmonean",
+			"from": "-39",
+			"to": "-36",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			},
+			"label": "Antigonus II Mattathias"
+		},
+		{
+			"wd": "Q666152",
+			"name": "Aristobulus III",
+			"wiki": "Aristobulus_III_of_Israel",
+			"from": "-35",
+			"to": "-35",
+			"src": {
+				"page": "Hasmonean_dynasty",
+				"rev": 1393260496,
+				"section": "Hasmonean leaders / Monarchs (ethnarchs and kings) and high priests"
+			},
+			"label": "Aristobulus III of Judea"
+		}
+	]
+}
