@@ -1,0 +1,188 @@
+{
+	"rulers": [
+		{
+			"wd": "Q55614972",
+			"name": "Jayasimha I",
+			"wiki": "Jayasimha_(Vatapi_Chalukya_dynasty)",
+			"from": "500",
+			"to": "520",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Jayasimha"
+		},
+		{
+			"wd": "Q55631166",
+			"name": "Ranaraga",
+			"wiki": "Ranaraga",
+			"from": "520",
+			"to": "540",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7259171",
+			"name": "Pulakeshin I",
+			"wiki": "Pulakeshin_I",
+			"from": "540",
+			"to": "567",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Pulakesi I"
+		},
+		{
+			"wd": "Q6416224",
+			"name": "Kirtivarman I",
+			"wiki": "Kirtivarman_I",
+			"from": "567",
+			"to": "592",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q12444610",
+			"name": "Mangalesha",
+			"wiki": "Mangalesha",
+			"from": "592",
+			"to": "610",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Mangalesa"
+		},
+		{
+			"wd": "Q708370",
+			"name": "Pulakeshin II",
+			"wiki": "Pulakeshin_II",
+			"from": "610",
+			"to": "642",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Pulakeshi II"
+		},
+		{
+			"wd": "Q60787100",
+			"name": "Adityavarman",
+			"wiki": "Adityavarman_(Chalukya_dynasty)",
+			"from": "642",
+			"to": "645",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q61748238",
+			"name": "Abhinavaditya",
+			"wiki": "Abhinavaditya",
+			"from": "645",
+			"to": "646",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q61749233",
+			"name": "Chandraditya",
+			"wiki": "Chandraditya_(Chalukya_dynasty)",
+			"from": "646",
+			"to": "649",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"name": "A son of Chandraditya",
+			"from": "649",
+			"to": "655",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q3576629",
+			"name": "Vikramaditya I",
+			"wiki": "Vikramaditya_I",
+			"from": "655",
+			"to": "680",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7931393",
+			"name": "Vinayaditya",
+			"wiki": "Vinayaditya_of_Vatapi",
+			"from": "680",
+			"to": "696",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7929259",
+			"name": "Vijayaditya I",
+			"wiki": "Vijayaditya",
+			"from": "696",
+			"to": "733",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Vijayaditya"
+		},
+		{
+			"wd": "Q5477720",
+			"name": "Vikramaditya II",
+			"wiki": "Vikramaditya_II",
+			"from": "733",
+			"to": "746",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q707430",
+			"name": "Kirtivarman II Rahappa",
+			"wiki": "Kirtivarman_II",
+			"from": "746",
+			"to": "757",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Kirtivarman II"
+		}
+	]
+}

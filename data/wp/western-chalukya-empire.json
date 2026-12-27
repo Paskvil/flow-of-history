@@ -1,0 +1,155 @@
+{
+	"rulers": [
+		{
+			"wd": "Q7676089",
+			"name": "Tailapa II Ahvamalla",
+			"wiki": "Tailapa_II",
+			"from": "973",
+			"to": "997",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Tailapa II"
+		},
+		{
+			"wd": "Q7426940",
+			"name": "Satyashraya",
+			"wiki": "Satyashraya",
+			"from": "997",
+			"to": "1008",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Satyasraya"
+		},
+		{
+			"wd": "Q7929592",
+			"name": "Vikramaditya V",
+			"wiki": "Vikramaditya_V",
+			"from": "1008",
+			"to": "1015",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q6167670",
+			"name": "Jayasimha II",
+			"wiki": "Jayasimha_II_(Western_Chalukya_dynasty)",
+			"from": "1015",
+			"to": "1043",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7559999",
+			"name": "Someshvara I Trilokyamalla",
+			"wiki": "Someshvara_I",
+			"from": "1042",
+			"to": "1068",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Somesvara I"
+		},
+		{
+			"wd": "Q2600359",
+			"name": "Someshvara II Bhuvanaikamalla",
+			"wiki": "Someshvara_II",
+			"from": "1068",
+			"to": "1076",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Someshvara II"
+		},
+		{
+			"wd": "Q2600532",
+			"name": "Vikramaditya VI Tribhuvanamalla",
+			"wiki": "Vikramaditya_VI",
+			"from": "1076",
+			"to": "1126",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Vikramaditya VI"
+		},
+		{
+			"wd": "Q36210",
+			"name": "Someshvara III",
+			"wiki": "Someshvara_III",
+			"from": "1126",
+			"to": "1138",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "King Somesvara III"
+		},
+		{
+			"wd": "Q12427790",
+			"name": "Jagadhekamalla II",
+			"wiki": "Jagadhekamalla_II",
+			"from": "1138",
+			"to": "1151",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7676090",
+			"name": "Tailapa III",
+			"wiki": "Tailapa_III",
+			"from": "1151",
+			"to": "1164",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q6122085",
+			"name": "Jagadhekamalla III",
+			"wiki": "Jagadhekamalla_III",
+			"from": "1164",
+			"to": "1183",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			}
+		},
+		{
+			"wd": "Q7560000",
+			"name": "Someshvara IV",
+			"wiki": "Someshvara_IV",
+			"from": "1183",
+			"to": "1200",
+			"src": {
+				"page": "List_of_Chalukya_kings",
+				"rev": 1305142796,
+				"section": "List of kings"
+			},
+			"label": "Somesvara IV"
+		}
+	]
+}
