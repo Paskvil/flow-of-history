@@ -490,8 +490,12 @@ export class Timeline {
 		const { ctx } = this;
 		for (const id of p.after!) {
 			const from = this.layout.laneOf.get(id);
-			if (!from || from.group.pinned !== to.group.pinned || (from.group === to.group && from.lane === to.lane)) continue;
-			const pred = from.group.lanes[from.lane].polities.find((q) => q.id === id)!;
+			if (!from || from.group.pinned !== to.group.pinned) continue;
+			const lane = from.group.lanes[from.lane].polities;
+			const pred = lane.find((q) => q.id === id)!;
+			// in one lane: a straight line across the gap, unless a third polity sits in it (it would look like a part of the chain)
+			const sameLane = from.group === to.group && from.lane === to.lane;
+			if (sameLane && (p.f <= endOf(pred) || lane.some((q) => q !== p && q !== pred && q.f < p.f && endOf(q) > endOf(pred)))) continue;
 			// split off while the predecessor lived on: straight down (or up) from its bar in that year, not from its end
 			// centuries later. a successor older than its predecessor took it back (Latin Empire -> Byzantium 1261): at the predecessor's end
 			const split = p.f < endOf(pred);
