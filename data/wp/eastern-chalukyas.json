@@ -4,12 +4,12 @@
 			"wd": "Q3635454",
 			"name": "Kubja Vishnuvardhana I",
 			"wiki": "Kubja_Vishnuvardhana",
-			"from": "615",
+			"from": "624",
 			"to": "641",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			},
 			"label": "Kubja Vishnuvardhana"
 		},
@@ -20,9 +20,9 @@
 			"from": "641",
 			"to": "673",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -32,9 +32,9 @@
 			"from": "673",
 			"to": "673",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -44,9 +44,9 @@
 			"from": "673",
 			"to": "682",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -54,29 +54,29 @@
 			"from": "682",
 			"to": "706",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Jayasimha III",
+			"name": "Jayasimha II",
 			"from": "706",
 			"to": "718",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Kokkli",
+			"name": "Kokkili",
 			"from": "718",
 			"to": "719",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -84,41 +84,42 @@
 			"from": "719",
 			"to": "755",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Vijayaditya I",
+			"name": "Vijayaditya I Bhattaraka",
 			"from": "755",
 			"to": "772",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
 			"wd": "Q104864748",
-			"name": "Vishnuvardhana IV",
+			"name": "Vishnuvardhana IV Vishnuraja",
 			"wiki": "Vishnuvardhana_IV",
-			"from": "755",
+			"from": "772",
 			"to": "808",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
-			}
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
+			},
+			"label": "Vishnuvardhana IV"
 		},
 		{
 			"name": "Vijayaditya II",
 			"from": "808",
 			"to": "847",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -126,89 +127,62 @@
 			"from": "847",
 			"to": "849",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Vijayaditya III",
+			"wd": "Q115537718",
+			"name": "Gunaga Vijayaditya III",
+			"wiki": "Vijayaditya_III",
 			"from": "849",
 			"to": "892",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
-			}
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
+			},
+			"label": "Vijayaditya III"
 		},
 		{
-			"name": "Vikramaditya I",
-			"from": "849",
-			"to": "892",
-			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
-			}
-		},
-		{
-			"name": "Yuddhamalla I",
-			"from": "849",
-			"to": "892",
-			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
-			}
-		},
-		{
-			"name": "Bhima I",
-			"from": "892",
+			"name": "Bhima I Dronarjuna",
+			"from": "892-04-17",
 			"to": "921",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Vijayaditya IV",
+			"name": "Vijayaditya IV Kollabiganda",
 			"from": "921",
 			"to": "921",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Amma I",
+			"name": "Amma I Vishnuvardhana VI",
 			"from": "921",
 			"to": "927",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Vishnuvardhana VI",
-			"from": "921",
-			"to": "927",
-			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
-			}
-		},
-		{
-			"name": "Vijayaditya V",
+			"name": "Vijayaditya V Beta",
 			"from": "927",
 			"to": "927",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -216,9 +190,9 @@
 			"from": "927",
 			"to": "927",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -226,9 +200,9 @@
 			"from": "927",
 			"to": "928",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -236,39 +210,39 @@
 			"from": "928",
 			"to": "929",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
 			"name": "Yuddhamalla II",
 			"from": "929",
-			"to": "935",
+			"to": "934",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Bhima III",
-			"from": "935",
-			"to": "947",
+			"name": "Bhima III Vishnuvardhana VII",
+			"from": "934",
+			"to": "945",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Amma II",
-			"from": "947",
+			"name": "Amma II Vijayaditya VI",
+			"from": "945-12-05",
 			"to": "970",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -276,9 +250,9 @@
 			"from": "970",
 			"to": "973",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
@@ -286,41 +260,73 @@
 			"from": "973",
 			"to": "999",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
-			"name": "Shaktivarman I",
+			"name": "Shaktivarman I Chalukyacandra",
 			"from": "999",
 			"to": "1011",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
 			"name": "Vimaladitya",
-			"from": "1011",
+			"from": "1011-05-10",
 			"to": "1018",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		},
 		{
 			"wd": "Q13551327",
 			"name": "Rajaraja Narendra",
 			"wiki": "Rajaraja_Narendra",
-			"from": "1018",
+			"from": "1022-08-16",
 			"to": "1061",
 			"src": {
-				"page": "List_of_Chalukya_kings",
-				"rev": 1305142796,
-				"section": "List of kings"
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Vijayaditya VII",
+			"from": "1063",
+			"to": "1068",
+			"src": {
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
+			}
+		},
+		{
+			"wd": "Q7285772",
+			"name": "Rajaraja II",
+			"wiki": "Rajaraja_II",
+			"from": "1075",
+			"to": "1079",
+			"src": {
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
+			}
+		},
+		{
+			"name": "Virachola Vishnuvardhana IX",
+			"from": "1079",
+			"to": "1102",
+			"src": {
+				"page": "Eastern_Chalukyas",
+				"rev": 1388123994,
+				"section": "Rulers"
 			}
 		}
 	]
