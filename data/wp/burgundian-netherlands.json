@@ -1,0 +1,55 @@
+{
+	"rulers": [
+		{
+			"wd": "Q298892",
+			"name": "Philip the Bold",
+			"from": "1384",
+			"to": "1404-04-27",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Philip_the_Bold"
+		},
+		{
+			"wd": "Q298901",
+			"name": "John the Fearless",
+			"from": "1404-04-27",
+			"to": "1419-09-10",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "John_the_Fearless"
+		},
+		{
+			"wd": "Q239337",
+			"name": "Philip the Good",
+			"from": "1419-09-10",
+			"to": "1467-06-15",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Philip_the_Good",
+			"label": "Philip III the Good"
+		},
+		{
+			"wd": "Q151120",
+			"name": "Charles the Bold",
+			"from": "1467-06-15",
+			"to": "1477-01-05",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Charles_the_Bold"
+		},
+		{
+			"wd": "Q157073",
+			"name": "Mary of Burgundy",
+			"from": "1477-01-05",
+			"to": "1482-03-27",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Mary_of_Burgundy"
+		}
+	]
+}

@@ -1,0 +1,207 @@
+{
+	"rulers": [
+		{
+			"wd": "Q2749271",
+			"name": "Ala-ud-Din Bahman Shah",
+			"wiki": "Ala-ud-Din_Bahman_Shah",
+			"from": "1347-08-03",
+			"to": "1358-02-11",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			}
+		},
+		{
+			"wd": "Q3327500",
+			"name": "Mohammad Shah I",
+			"wiki": "Mohammed_Shah_I",
+			"from": "1358-02-11",
+			"to": "1375-04-21",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Mohammed Shah I"
+		},
+		{
+			"wd": "Q16579566",
+			"name": "Mujahid Shah",
+			"wiki": "Mujahid_Shah",
+			"from": "1375-04-21",
+			"to": "1378-04-16",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			}
+		},
+		{
+			"wd": "Q3017007",
+			"name": "Daud Shah Bahmani",
+			"wiki": "Daud_Shah_Bahmani",
+			"from": "1378-04-16",
+			"to": "1378-05-21",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Dawud Shah I"
+		},
+		{
+			"name": "Mohammad Shah II",
+			"from": "1378-05-21",
+			"to": "1397-04-20",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			}
+		},
+		{
+			"name": "Ghiyath-ad-din Shah",
+			"from": "1397-04-20",
+			"to": "1397-06-14",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			}
+		},
+		{
+			"name": "Shams-ud-Din Shah",
+			"from": "1397-06-14",
+			"to": "1397-11-15",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			}
+		},
+		{
+			"wd": "Q7676751",
+			"name": "Feroze Shah",
+			"wiki": "Taj_ud-Din_Firuz_Shah",
+			"from": "1397-11-24",
+			"to": "1422-10-01",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Taj ud-Din Firuz Shah"
+		},
+		{
+			"wd": "Q3482078",
+			"name": "Ahmed Shah Wali Bahmani",
+			"wiki": "Ahmad_Shah_I_Wali",
+			"from": "1422-10-01",
+			"to": "1436-04-17",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Ahmad Shah I Wali"
+		},
+		{
+			"wd": "Q121189946",
+			"name": "Ala-ud-Din II Ahmed Shah Bahmani",
+			"wiki": "Alau'd-din_Ahmad_Shah",
+			"from": "1436-04-17",
+			"to": "1458-05-06",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Alau'd-din Ahmad Shah"
+		},
+		{
+			"wd": "Q16558737",
+			"name": "Humayun Shah Zalim Bahmani",
+			"wiki": "Humayun_Shah",
+			"from": "1458-05-07",
+			"to": "1461-09-04",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Humajun Szach"
+		},
+		{
+			"wd": "Q29167243",
+			"name": "Nizam Shah Bahmani",
+			"wiki": "Nizam_Shah_Bahmani",
+			"from": "1461-09-04",
+			"to": "1463-07-30",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Nizam-Ud-Din Ahmad III"
+		},
+		{
+			"wd": "Q4519937",
+			"name": "Muhammad Shah Bahmani III",
+			"wiki": "Muhammad_Shah_III_Lashkari",
+			"from": "1463-07-30",
+			"to": "1482-03-26",
+			"src": {
+				"page": "Bahmani_Kingdom",
+				"rev": 1391374348,
+				"section": "List of Bahmani rulers"
+			},
+			"label": "Muhammad Shah Lashkari"
+		},
+		{
+			"wd": "Q126768769",
+			"name": "Malik Hasan Bahri",
+			"wiki": "Malik_Hasan_Bahri",
+			"from": "1482-03-26",
+			"to": "1486",
+			"src": {
+				"via": "added",
+				"why": "de facto ruler, the sultans were his puppets"
+			}
+		},
+		{
+			"wd": "Q16574021",
+			"name": "Mahmood Shah Bahmani II",
+			"wiki": "Mahmood_Shah_Bahmani_II",
+			"from": "1486",
+			"to": "1489",
+			"src": {
+				"via": "added",
+				"why": "nobody held the power between Malik Hasan and Qasim Barid: the title-holder"
+			},
+			"label": "Mahmud Szach"
+		},
+		{
+			"wd": "Q7267001",
+			"name": "Qasim Barid I",
+			"wiki": "Qasim_Barid_I",
+			"from": "1489",
+			"to": "1504",
+			"src": {
+				"via": "added",
+				"why": "de facto ruler, the sultans were his puppets"
+			}
+		},
+		{
+			"wd": "Q69753725",
+			"name": "Amir Barid I",
+			"wiki": "Amir_Barid_I",
+			"from": "1504",
+			"to": "1527",
+			"src": {
+				"via": "added",
+				"why": "de facto ruler, the sultans were his puppets"
+			}
+		}
+	]
+}

@@ -1,0 +1,387 @@
+{
+	"rulers": [
+		{
+			"wd": "Q14475864",
+			"name": "Sikandar Shah",
+			"wiki": "Sikandar_Shah",
+			"from": "1358",
+			"to": "1390",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"wd": "Q5556783",
+			"name": "Ghiyasuddin Azam Shah",
+			"wiki": "Ghiyasuddin_Azam_Shah",
+			"from": "1390",
+			"to": "1411",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"wd": "Q7400031",
+			"name": "Saifuddin Hamza Shah",
+			"wiki": "Saifuddin_Hamza_Shah",
+			"from": "1411",
+			"to": "1413",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"name": "Nasiruddin Muhammad Shah bin Hamza Shah",
+			"from": "1413",
+			"to": "1413",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"wd": "Q7496465",
+			"name": "Shihabuddin Bayazid Shah",
+			"wiki": "Shihabuddin_Bayazid_Shah",
+			"from": "1413",
+			"to": "1414",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"wd": "Q17281098",
+			"name": "Alauddin Firuz Shah I",
+			"wiki": "Alauddin_Firuz_Shah_I",
+			"from": "1414",
+			"to": "1414",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Ilyas Shahi dynasty (1342–1414)"
+			}
+		},
+		{
+			"wd": "Q7487783",
+			"name": "Shamsuddin Ahmad Shah",
+			"wiki": "Shamsuddin_Ahmad_Shah",
+			"from": "1433",
+			"to": "1435",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / House of Ganesha (1414–1435)"
+			}
+		},
+		{
+			"wd": "Q6734507",
+			"name": "Nasiruddin Mahmud Shah I",
+			"wiki": "Mahmud_Shah_(Sultan_of_Bengal)",
+			"from": "1435",
+			"to": "1459",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Restored Ilyas Shahi dynasty (1435–1487)"
+			},
+			"label": "Mahmud Shah"
+		},
+		{
+			"wd": "Q7378898",
+			"name": "Rukunuddin Barbak Shah",
+			"wiki": "Rukunuddin_Barbak_Shah",
+			"from": "1459",
+			"to": "1474",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Restored Ilyas Shahi dynasty (1435–1487)"
+			},
+			"label": "Ruknuddin Barbak Shah"
+		},
+		{
+			"wd": "Q7487788",
+			"name": "Shamsuddin Yusuf Shah",
+			"wiki": "Shamsuddin_Yusuf_Shah",
+			"from": "1474",
+			"to": "1481",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Restored Ilyas Shahi dynasty (1435–1487)"
+			}
+		},
+		{
+			"wd": "Q7513559",
+			"name": "Sikandar Shah II",
+			"wiki": "Sikandar_Shah_II",
+			"from": "1481",
+			"to": "1481",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Restored Ilyas Shahi dynasty (1435–1487)"
+			}
+		},
+		{
+			"wd": "Q6125987",
+			"name": "Jalaluddin Fateh Shah",
+			"wiki": "Jalaluddin_Fateh_Shah",
+			"from": "1481",
+			"to": "1487",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Restored Ilyas Shahi dynasty (1435–1487)"
+			}
+		},
+		{
+			"wd": "Q7462358",
+			"name": "Shahzada Barbak",
+			"wiki": "Shahzada_Barbak",
+			"from": "1487",
+			"to": "1487",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Habshi rule (1487–1494)"
+			}
+		},
+		{
+			"wd": "Q7400030",
+			"name": "Saifuddin Firuz Shah",
+			"wiki": "Saifuddin_Firuz_Shah",
+			"from": "1487",
+			"to": "1489",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Habshi rule (1487–1494)"
+			}
+		},
+		{
+			"wd": "Q16201136",
+			"name": "Mahmud Shah II",
+			"wiki": "Mahmud_Shah_II_of_Bengal",
+			"from": "1489",
+			"to": "1490",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Habshi rule (1487–1494)"
+			}
+		},
+		{
+			"wd": "Q7487787",
+			"name": "Shamsuddin Muzaffar Shah",
+			"wiki": "Shamsuddin_Muzaffar_Shah",
+			"from": "1490",
+			"to": "1494",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Habshi rule (1487–1494)"
+			}
+		},
+		{
+			"wd": "Q4060542",
+			"name": "Alauddin Hussain Shah",
+			"wiki": "Alauddin_Hussain_Shah",
+			"from": "1494",
+			"to": "1518",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Hussain Shahi dynasty (1494–1538)"
+			},
+			"label": "Alauddin Husain Shah"
+		},
+		{
+			"wd": "Q2572299",
+			"name": "Nasiruddin Nasrat Shah",
+			"wiki": "Nasiruddin_Nasrat_Shah",
+			"from": "1518",
+			"to": "1533",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Hussain Shahi dynasty (1494–1538)"
+			}
+		},
+		{
+			"wd": "Q16914122",
+			"name": "Alauddin Firuz Shah II",
+			"wiki": "Alauddin_Firuz_Shah_II",
+			"from": "1533",
+			"to": "1533",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Hussain Shahi dynasty (1494–1538)"
+			}
+		},
+		{
+			"wd": "Q2227256",
+			"name": "Ghiyasuddin Mahmud Shah",
+			"wiki": "Ghiyasuddin_Mahmud_Shah",
+			"from": "1533",
+			"to": "1538",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Hussain Shahi dynasty (1494–1538)"
+			}
+		},
+		{
+			"wd": "Q5556784",
+			"name": "Ghiyasuddin Bahadur Shah II",
+			"wiki": "Ghiyasuddin_Bahadur_Shah_II",
+			"from": "1555",
+			"to": "1561",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Muhammad Shahi dynasty (1554–1564)"
+			}
+		},
+		{
+			"wd": "Q13580798",
+			"name": "Ghiyasuddin Jalal Shah",
+			"wiki": "Ghiyasuddin_Jalal_Shah",
+			"from": "1561",
+			"to": "1563",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Muhammad Shahi dynasty (1554–1564)"
+			}
+		},
+		{
+			"name": "Ghiyasuddin Bahadur Shah III",
+			"from": "1563",
+			"to": "1564",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Muhammad Shahi dynasty (1554–1564)"
+			}
+		},
+		{
+			"wd": "Q7676709",
+			"name": "Taj Khan Karrani",
+			"wiki": "Taj_Khan_Karrani",
+			"from": "1564",
+			"to": "1566",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Karrani dynasty (1564–1576)"
+			}
+		},
+		{
+			"wd": "Q7635963",
+			"name": "Sulaiman Khan Karrani",
+			"wiki": "Sulaiman_Khan_Karrani",
+			"from": "1566",
+			"to": "1572",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Karrani dynasty (1564–1576)"
+			}
+		},
+		{
+			"wd": "Q4874370",
+			"name": "Bayazid Khan Karrani",
+			"wiki": "Bayazid_Khan_Karrani",
+			"from": "1572",
+			"to": "1572",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Karrani dynasty (1564–1576)"
+			}
+		},
+		{
+			"wd": "Q5227852",
+			"name": "Daud Khan Karrani",
+			"wiki": "Daud_Khan_Karrani",
+			"from": "1572",
+			"to": "1576",
+			"src": {
+				"page": "Bengal_Sultanate",
+				"rev": 1393280079,
+				"section": "List of rulers / Karrani dynasty (1564–1576)"
+			}
+		},
+		{
+			"wd": "Q7285440",
+			"name": "Raja Ganesha",
+			"wiki": "Raja_Ganesha",
+			"from": "1414",
+			"to": "1415",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q6126005",
+			"name": "Jalaluddin Muhammad Shah",
+			"wiki": "Jalaluddin_Muhammad_Shah",
+			"from": "1415",
+			"to": "1416",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7285440",
+			"name": "Raja Ganesha",
+			"wiki": "Raja_Ganesha",
+			"from": "1416",
+			"to": "1418",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q6126005",
+			"name": "Jalaluddin Muhammad Shah",
+			"wiki": "Jalaluddin_Muhammad_Shah",
+			"from": "1418",
+			"to": "1433",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q7487786",
+			"name": "Shamsuddin Ilyas Shah",
+			"wiki": "Shamsuddin_Ilyas_Shah",
+			"from": "1352",
+			"to": "1358",
+			"src": {
+				"via": "added"
+			}
+		},
+		{
+			"wd": "Q6932575",
+			"name": "Muhammad Khan Sur",
+			"wiki": "Muhammad_Khan_Sur",
+			"from": "1554",
+			"to": "1555",
+			"src": {
+				"via": "added"
+			}
+		}
+	]
+}
