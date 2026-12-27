@@ -293,8 +293,14 @@ const INTERLANG = /\s*\[\s*[a-z]{2,3}(?:\s*;\s*[a-z]{2,3})*\s*\]/g; // "Göran B
 const MONTH_BEFORE = /(?:\d{1,2} )?(?:january|february|march|april|may|june|july|august|september|october|november|december)\s+$/i;
 const NOT_RULERS = /^(references|sources|bibliography|see also|further reading|external links|notes|citations|footnotes|literature)/i;
 
+/** "Antipatrid dynasty (310–294 BC)": the dates below may leave the BC out. the innermost heading with an era decides */
+function bcHeading(path) {
+	const h = path.findLast((x) => /\d\s*(BCE?|CE|AD)\b|\b(CE|AD)\s*\d/.test(x));
+	return !!h && !/\b(CE|AD)\b/.test(h);
+}
+
 /** bullet lists ("Ziaelas 254–228 BC", "Hülëgü (1256–1265)"): a name first, then its reign */
-function rulersFromList(html) {
+function rulersFromList(html, bcHead = false) {
 	const out = [];
 	html = html.split(/<div[^>]*class="[^"]*(?:navbox|reflist)|<ol class="references"/)[0];
 	for (const m of html.matchAll(/<li(?:\s[^>]*)?>([\s\S]*?)<\/li>/g)) {
@@ -307,7 +313,7 @@ function rulersFromList(html) {
 		const open = t.lastIndexOf("(", at);
 		const month = MONTH_BEFORE.exec(t.slice(0, at))?.index; // "Nikolay Matveyev December 1921 – ..."
 		const from = open >= 0 && at - open < 14 ? open : (month ?? Math.max(at - 6, 0)); // "(November 1568 – 1570)" with its month
-		const span = reign(t.slice(from, at + 60));
+		const span = reign(t.slice(from, at + 60), bcHead);
 		if (!span) continue;
 		const l = link(item);
 		const head = t.slice(0, open < 0 && month ? month : at).split(/\s,|,\s|\s\(|\sfl\.|\s–\s|\s-\s/)[0].replace(/[\s,(:–-]*(c\.|ca\.|fl\.|r\.|reigned|d\.)?\s*$/i, "").trim();
@@ -326,6 +332,7 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 		if (sec.path.some((h) => NOT_RULERS.test(h))) continue;
 		const wanted = inSections(sec.path.length ? sec.path : [title], filters);
 		const before = out.length;
+		const bcSec = bcHeading(sec.path);
 		// wikitables, and plain tables without a class (Athens' dynasties) - never navboxes or infoboxes; innermost only
 		// (a layout table holds West and East Francia side by side)
 		for (const t of sec.html.matchAll(/<table(?![^>]*class="(?![^"]*wikitable))[^>]*>((?:(?!<table)[\s\S])*?)<\/table>/g)) {
@@ -351,7 +358,7 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 			const fi = headRow.findIndex((c) => FROM_HEAD.test(c.text));
 			const ti = headRow.findIndex((c, i) => i > fi && UNTIL_HEAD.test(c.text));
 			const notes = new Set(headRow.flatMap((c, i) => (NOTES_HEAD.test(c.text) ? [i] : [])));
-			const bcCol = (i) => /\bBCE?\b/.test(headRow[i]?.text ?? "") && !/\b(CE|AD)\b/.test(headRow[i].text); // "Tentative reign (BCE)"
+			const bcCol = (i) => bcSec || (/\bBCE?\b/.test(headRow[i]?.text ?? "") && !/\b(CE|AD)\b/.test(headRow[i].text)); // "Tentative reign (BCE)"
 			let pi = headRow.findIndex((c, i) => i !== ni && /personal name|birth name/i.test(c.text));
 			if (pi < 0 && nameHead) pi = headRow.findIndex((c, i) => i !== ni && /^name$/i.test(c.text.trim())); // "Title" chosen, the personal name is just "Name" (Qi)
 			const yearScore = score((c) => !!reign(c.text) && /\d/.test(c.text)).map((v, i) => (notes.has(i) || i === ni ? -1 : v)); // a name cell's "(1897–1938)" are life dates
@@ -391,7 +398,7 @@ export function rulersFromPage(html, filters, where, nameHead, title = "") {
 				for (const one of spans) out.push({ name, ...(l && { wiki: l.wiki }), ...one, section: sec.path.join(" / ") });
 			}
 		}
-		if (wanted && out.length === before) for (const r of rulersFromList(sec.html)) out.push({ ...r, section: sec.path.join(" / ") });
+		if (wanted && out.length === before) for (const r of rulersFromList(sec.html, bcSec)) out.push({ ...r, section: sec.path.join(" / ") });
 	}
 	return out;
 }

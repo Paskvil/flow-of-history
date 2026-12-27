@@ -120,3 +120,15 @@ test("a bullet with long other names before the reign", () => {
 	const html = `<ul><li>${a("King Ping of Chu")} ( 楚平王 ) (Xiong Qiji 熊弃疾 , changed to Xiong Ju 熊居 ) ruled 528–516 BC: younger brother of Zi'ao</li></ul>`;
 	assert.deepEqual(short(rulersFromPage(html)), ["King Ping of Chu -527..-515"]);
 });
+
+test("the era only in the section heading: BC for the dates below", () => {
+	const html = `${h(2, "Antipatrid dynasty (310–294 BC)")}${table(["Name", "Reign"], [a("Cassander"), "310 – 297"], [a("Philip IV"), "297"])}`;
+	assert.deepEqual(short(rulersFromPage(html)), ["Cassander -309..-296", "Philip IV -296..-296"]);
+	const list = `${h(2, "Kings (254–182 BC)")}<ul><li>${a("Ziaelas")} (254–228)</li></ul>`;
+	assert.deepEqual(short(rulersFromPage(list)), ["Ziaelas -253..-227"]);
+	// both eras in the heading, or a heading of its own era further in: the dates are left as they are
+	const both = `${h(2, "Kings (30 BC – 60 AD)")}${table(["Name", "Reign"], [a("A"), "20 – 60"])}`;
+	assert.deepEqual(short(rulersFromPage(both)), ["A 20..60"]);
+	const inner = `${h(2, "Kings (from 100 BC)")}${h(3, "Late kings (100–160 AD)")}${table(["Name", "Reign"], [a("B"), "110 – 160"])}`;
+	assert.deepEqual(short(rulersFromPage(inner)), ["B 110..160"]);
+});
