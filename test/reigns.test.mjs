@@ -118,3 +118,27 @@ test("a reign that ends in the year (or month) of the ruler's death ends on that
 	assert.deepEqual(terms(r("A", "1500", "1510", "1511-01-05")), ["A 1500..1510"]);
 	assert.deepEqual(terms(r("A", "1500", "1510", "1510")), ["A 1500..1510"]);
 });
+
+test("a bare month meets an exact day in that month only", () => {
+	const r = (wd, from, to) => ({ wd, name: wd, from, to });
+	const build = (...rulers) => buildRulers({ rulers }, { f: 1000, t: 1900 });
+	let [a, b] = build(r("A", "1490", "1500-07"), r("B", "1500-07-20", "1510"));
+	assert.equal(a.t, b.f);
+	assert.equal(a.to, "1500-07");
+	[a, b] = build(r("A", "1490", "1500-07"), r("B", "1500-09-20", "1510")); // stays in July
+	assert.ok(a.t < 1500.6 && b.f > 1500.7);
+	[a, b] = build(r("A", "1490", "1500-07-20"), r("B", "1500-07", "1510"));
+	assert.equal(b.f, a.t);
+	[a, b] = build(r("A", "1490", "1500"), r("B", "1500-07", "1510")); // a year meets a month
+	assert.equal(a.t, b.f);
+	[a, b] = build(r("A", "1490", "1500-07"), r("B", "1500", "1510"));
+	assert.equal(b.f, a.t);
+});
+
+test("nobody rules after their death, unless it's by years (the wrong person?) or a few days (calendars)", () => {
+	const end = (to, died) => buildRulers({ rulers: [{ wd: "A", name: "A", from: "1550", to, died }] }, { f: 1500, t: 1700 })[0].to;
+	assert.equal(end("1566-09-27", "1566-09-06"), "1566-09-06");
+	assert.equal(end("1567", "1566-09-06"), "1566-09-06");
+	assert.equal(end("1566-09-14", "1566-09-06"), "1566-09-14");
+	assert.equal(end("1581", "1566-09-06"), "1581");
+});

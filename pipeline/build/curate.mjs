@@ -24,8 +24,9 @@ export function curate({ sources, overrides, wpSources }) {
 	unlink(sources);
 	// ruler fixes in an override, applied to the track as shown (after the periods fold in, a period's own before it does): "rulerFixes": { "drop": [...],
 	// "move": { key: "<polity id>" }, "add": [{ name, from, to?, wd?, wiki?, why? }] }. a key is a Wikidata id (safer, labels
-	// change), the name as shown, or "via:<period id>" for all rulers a folded period brought (the Convention's presidents)
-	const fixMatches = (r, key) => r.wd === key || r.name === key || (key.startsWith("via:") && r.viaId === key.slice(4));
+	// change), the name as shown, or "via:<period id>" for all rulers a folded period brought (the Convention's presidents),
+	// or "office:<Q id>" for all holders of an office that isn't the polity's own (Danzig's is just "governor")
+	const fixMatches = (r, key) => r.wd === key || r.name === key || (key.startsWith("via:") && r.viaId === key.slice(4)) || (key.startsWith("office:") && r.office === key.slice(7));
 	const moved = [];
 	function applyFixes(s) {
 		const fx = s.rulerFixes;

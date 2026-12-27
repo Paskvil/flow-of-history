@@ -1,0 +1,1 @@
+{ "rulerFixes": { "drop": ["office:Q132050"], "add": [{ "name": "Jean Rapp", "wd": "Q1351171", "wiki": "Jean_Rapp", "from": "1807", "to": "1814-01-02", "why": "the French governor, the actual ruler of the city" }], "why": "Wikidata's office is just \"governor\", it brought the governors of other places" } }
