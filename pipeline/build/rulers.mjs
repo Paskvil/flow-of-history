@@ -95,6 +95,12 @@ export function buildRulers(s, sp) {
 			// no end: until the next holder of the same office, else (last holder) until the polity ends
 			const next = terms.slice(i + 1).find((n) => n.office === r.office && n.f > r.f);
 			to = next ? next.from : s.to;
+			// a guess never goes past the death ("next" can be a century later). a few days can be a mix-up of the calendars
+			if (r.died && (COARSE.test(r.died) || EXACT_DAY.test(r.died))) {
+				const d = parseDate(r.died);
+				const guess = to ? parseDate(to) : { y: NOW, fade: 0 };
+				if (d.y + d.fade / 2 >= r.f && d.y + d.fade / 2 < guess.y - guess.fade / 2 - 12 * DAY) to = r.died;
+			}
 			if (to) report.rulersEndInferred++;
 		}
 		const rs = span(r.from, to);

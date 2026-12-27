@@ -1,1 +1,1 @@
-{ "ended": { "how": "annexed", "by": "Q69323", "note": "after a vote, 1791" }}
+{ "ended": {"how": "annexed", "by": "Q69323", "note": "after a vote, 1791"}, "rulerFixes": {"drop": ["Q60769675"], "add": [{"name": "Filippo Casoni", "wd": "Q82376", "wiki": "Filippo_Casoni", "from": "1787", "to": "1790"}], "why": "the cardinal (1733-1811), Wikidata has the 17th century bishop of the same name"} }

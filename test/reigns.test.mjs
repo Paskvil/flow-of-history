@@ -142,3 +142,10 @@ test("nobody rules after their death, unless it's by years (the wrong person?) o
 	assert.equal(end("1566-09-14", "1566-09-06"), "1566-09-14");
 	assert.equal(end("1581", "1566-09-06"), "1581");
 });
+
+test("a guessed end never goes past the ruler's death", () => {
+	const ends = (...rulers) => buildRulers({ to: "1800", rulers: rulers.map((r) => ({ name: r.wd, office: "o", ...r })) }, { f: 1300, t: 1800 }).map((t) => `${t.wd} ${t.to}`);
+	assert.deepEqual(ends({ wd: "Ruprecht", from: "1389", died: "1394-07-06" }, { wd: "Hermann", from: "1498" }), ["Ruprecht 1394-07-06", "Hermann 1800"]);
+	assert.deepEqual(ends({ wd: "A", from: "1389", died: "1394" }, { wd: "B", from: "1498", died: "1508" }), ["A 1394", "B 1508"]);
+	assert.deepEqual(ends({ wd: "A", from: "1389", died: "1450" }, { wd: "B", from: "1400", died: "1380" }), ["A 1400", "B 1800"]); // deposed; a death before the reign is wrong
+});
