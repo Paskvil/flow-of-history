@@ -1,1 +1,1 @@
-{ "from": "1816-12-12", "why": "Naples and Sicily were merged in December 1816 (Jo)" }
+{ "from": "1816-12-12", "why": "Naples and Sicily were merged in December 1816 (Jo)", "rel": [{"type": "followedBy", "wd": "Q172579"}, {"type": "follows", "wd": "Q48779892"}, {"type": "replacedBy", "wd": "Q172579"}, {"type": "replaces", "wd": "Q188586"}] }
