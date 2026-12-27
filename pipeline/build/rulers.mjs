@@ -15,6 +15,35 @@ function someoneBetween(terms, wd, end, start) {
 	});
 }
 
+const YEAR_ONLY = /^-?\d+$/;
+const EXACT = /^-?\d+-\d\d/; // a month is enough
+const yearOf = (d) => (d ? /^-?\d+/.exec(d)[0] : null);
+
+/** "..1682" next to "1682-06-08..": a bare year is drawn at mid-year, so it overlaps its neighbour or leaves a gap. it takes the
+ * neighbour's exact date instead - only in the numbers, the dates as text stay what the source says. left alone where it isn't
+ * clear who followed whom: somebody else came or went in the same year without a date, or alongside */
+function meetNeighbours(terms) {
+	const same = terms.map((r) => ({ ...r })); // decide on the dates as they were
+	const oneDate = (r) => r.from === r.to;
+	const within = (y, year) => y >= +year && y < +year + 1.01; // 31 December rounds up; a term of one single month can reach into the next year
+	for (const [i, a] of same.entries()) {
+		if (oneDate(a)) continue;
+		if (a.to && YEAR_ONLY.test(a.to)) {
+			const starts = same.filter((o, j) => j !== i && yearOf(o.from) === a.to);
+			const next = starts.reduce((x, o) => (x && x.f <= o.f ? x : o), null);
+			const others = same.some((o, j) => j !== i && o.f < (next?.f ?? 0) && yearOf(o.to) === a.to && o !== next); // who did `next` follow?
+			if (next && next.wd !== a.wd && starts.every((o) => EXACT.test(o.from)) && !others && next.f > a.f && within(next.f, a.to)) Object.assign(terms[i], { t: next.f, tf: next.ff });
+		}
+		if (YEAR_ONLY.test(a.from)) {
+			const ends = same.filter((o, j) => j !== i && yearOf(o.to) === a.from);
+			const prev = ends.reduce((x, o) => (x && x.t >= o.t ? x : o), null);
+			const others = same.some((o, j) => j !== i && prev && (o.t ?? Infinity) > prev.t && yearOf(o.from) === a.from);
+			if (prev && prev.wd !== a.wd && ends.every((o) => EXACT.test(o.to)) && !others && prev.t < (a.t ?? Infinity) && within(prev.t, a.from)) Object.assign(terms[i], { f: prev.t, ff: prev.tf });
+		}
+	}
+	return terms.sort((a, b) => a.f - b.f);
+}
+
 /** a polity's ruler terms: outside ones dropped, missing ends inferred, one person's adjacent terms merged */
 export function buildRulers(s, sp) {
 	// Wikipedia lists often cover more than the polity (all presidents of Czechoslovakia): there only overlapping terms count
@@ -56,5 +85,5 @@ export function buildRulers(s, sp) {
 		const origin = { ...(r.via && { via: r.via }), ...(r.fix ? { src: "fix" } : r.wp ? { src: "wp" } : {}) };
 		out.push({ wd: r.wd, name: r.name, ...(r.wiki && { wiki: r.wiki }), ...(r.importance && { imp: r.importance }), ...(r.born && { born: r.born }), ...(r.died && { died: r.died }), ...origin, ...rs });
 	}
-	return out;
+	return meetNeighbours(out);
 }

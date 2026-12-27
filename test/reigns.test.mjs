@@ -78,3 +78,30 @@ test("two reigns of one person less than a year apart are one, unless somebody e
 	assert.deepEqual(terms(r("A", "1500", "1510"), r("A", "1511", "1520")), ["A 1500..1520"]);
 	assert.deepEqual(terms(r("A", "1500", "1510"), r("B", "1505", "1515"), r("A", "1511", "1520")), ["A 1500..1520", "B 1505..1515"]);
 });
+
+test("a bare year meets the exact date of its neighbour, the text stays", () => {
+	const r = (wd, from, to) => ({ wd, name: wd, from, to });
+	const build = (...rulers) => buildRulers({ rulers }, { f: 1000, t: 1900 });
+	const get = (terms, wd) => terms.find((t) => t.wd === wd);
+	// the end
+	let t = build(r("Feodor", "1676-02-08", "1682"), r("Sophia", "1682-06-08", "1689-09"));
+	assert.equal(get(t, "Feodor").t, get(t, "Sophia").f);
+	assert.equal(get(t, "Feodor").tf, 0);
+	assert.equal(get(t, "Feodor").to, "1682");
+	// the start
+	t = build(r("Henry", "1589", "1610-05-14"), r("Louis", "1610", "1643-05-14"));
+	assert.equal(get(t, "Louis").f, get(t, "Henry").t);
+	assert.equal(get(t, "Louis").from, "1610");
+	// exact on both sides, or years apart: a co-rule and an interregnum stay
+	t = build(r("A", "1500", "1510-08-01"), r("B", "1510-03-01", "1520"), r("C", "1522-01-01", "1530"));
+	assert.ok(get(t, "A").t > get(t, "B").f);
+	assert.equal(get(t, "B").t, 1520.5);
+	// two co-rulers end in that year, or two terms start in it: unclear who followed whom
+	t = build(r("A", "1500", "1510"), r("B", "1502", "1510"), r("C", "1510-03-01", "1520"));
+	assert.deepEqual([get(t, "A").t, get(t, "B").t], [1510.5, 1510.5]);
+	t = build(r("A", "1500", "1510"), r("B", "1510", "1520"), r("C", "1510-03-01", "1530"));
+	assert.equal(get(t, "A").t, 1510.5);
+	// three in one year: the one who left meets the first who came
+	t = build(r("A", "1500", "1510"), r("B", "1510-03-01", "1510-07-01"), r("C", "1510-07-01", "1520"));
+	assert.equal(get(t, "A").t, get(t, "B").f);
+});
