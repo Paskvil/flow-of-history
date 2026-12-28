@@ -45,6 +45,7 @@ export class Timeline {
 	layout: Layout = { groups: [], band: null, laneOf: new Map(), height: 0 };
 	minYear = -3500; // zoom-out and pan bounds - main sets them from the data
 	maxYear = Math.ceil(NOW) + 10;
+	panelW = 0; // px the info panel covers when open (main sets it)
 	pinnedYear: number | null = null;
 	highlight: string | null = null; // polity id, e.g. from the info panel
 	matches = new Set<Polity | Ruler>(); // search matches, outlined
@@ -101,7 +102,12 @@ export class Timeline {
 	get range(): [number, number] {
 		return [this.x0, this.year(this.w)];
 	}
-	minPpy = () => this.w / (this.maxYear - this.minYear);
+	/** the width next to the open info panel (at least half, for narrow windows) */
+	get freeW() {
+		return Math.max(this.w - this.panelW, this.w / 2);
+	}
+	/** zoomed out all the way, everything fits next to the open panel - also when it's closed, so opening it changes nothing */
+	minPpy = () => this.freeW / (this.maxYear - this.minYear);
 
 	/** height of the pinned band: all of it, up to a third of the plot */
 	get bandH() {

@@ -632,7 +632,10 @@ window.addEventListener("keydown", (e) => {
 // --- zoom buttons, start --------------------------------------------------------------
 $("#zoom-in").addEventListener("click", () => timeline.zoom(1.5));
 $("#zoom-out").addEventListener("click", () => timeline.zoom(1 / 1.5));
-$("#zoom-all").addEventListener("click", () => timeline.show(range[0], range[1] + (fullRange() ? 10 : 0)));
+$("#zoom-all").addEventListener("click", () => {
+	const [a, b] = [range[0], range[1] + (fullRange() ? 10 : 0)];
+	timeline.show(a, panel.hidden ? b : a + ((b - a) * timeline.width) / timeline.freeW); // all of it left of the open panel
+});
 $("#page-up").addEventListener("click", () => timeline.page(-1));
 $("#page-down").addEventListener("click", () => timeline.page(1));
 
@@ -695,6 +698,7 @@ function syncControls() {
 syncControls();
 
 timeline.minYear = FIRST_YEAR;
+timeline.panelW = parseFloat(getComputedStyle(panel).width) || 0; // in px, also while hidden
 buildFilters();
 relayout();
 const from = Number(hash.get("from"));
