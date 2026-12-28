@@ -42,7 +42,7 @@ export class Timeline {
 	x0 = 0; // year at the left edge
 	ppy = 1; // px per year
 	scrollY = 0;
-	layout: Layout = { groups: [], band: null, laneOf: new Map(), height: 0 };
+	layout: Layout = { groups: [], band: null, laneOf: new Map(), clusterOf: new Map(), height: 0 };
 	minYear = -3500; // zoom-out and pan bounds - main sets them from the data
 	maxYear = Math.ceil(NOW) + 10;
 	panelW = 0; // px the info panel covers when open (main sets it)
@@ -287,6 +287,11 @@ export class Timeline {
 		this.drawAxis(h - TICKS, false);
 	}
 
+	/** linked to the selected polity, directly or through others */
+	private lit(id: string) {
+		return !!this.highlight && !!this.layout.clusterOf.get(this.highlight)?.has(id);
+	}
+
 	private drawPolity(p: Polity, ly: number) {
 		const { ctx, c, w } = this;
 		const hue = this.hooks.hue(p);
@@ -295,11 +300,12 @@ export class Timeline {
 		const x1 = this.X(end + (p.tf ?? 0) / 2);
 		const by = ly + BAR_Y;
 		const hot = this.hover?.polity === p || this.highlight === p.id;
+		const lit = this.lit(p.id); // in the selected polity's cluster
 
 		// bar, with faded ends where the dates are uncertain
 		const fadeIn = this.X(p.f + p.ff / 2) - x0;
 		const fadeOut = x1 - this.X(end - (p.tf ?? 0) / 2);
-		const base = `hsl(${hue} 30% ${hot ? 24 : 19}%)`;
+		const base = `hsl(${hue} 30% ${lit ? 27 : hot ? 24 : 19}%)`;
 		ctx.fillStyle = this.fill(x0, x1, base, fadeIn, fadeOut);
 		ctx.fillRect(x0, by, x1 - x0, BAR_H);
 
@@ -317,7 +323,7 @@ export class Timeline {
 				const rx0 = this.X(rf);
 				const rx1 = Math.max(this.X(re), rx0 + 1);
 				const rhot = this.hover?.ruler === r;
-				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 46 : i % 2 ? 29 : 35}%)`;
+				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 50 : (i % 2 ? 29 : 35) + (lit ? 8 : 0)}%)`;
 				const [ry, h] = r.alone ? [by, BAR_H] : [by + r.row * rh, rh];
 				ctx.fillRect(rx0, ry + 0.5, rx1 - rx0 - (rx1 - rx0 > 3 ? 1 : 0), h - 1);
 				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, c.strong);
@@ -343,7 +349,7 @@ export class Timeline {
 			ctx.clip();
 			ctx.font = this.font.name;
 			ctx.textBaseline = "middle";
-			ctx.fillStyle = hot ? c.strong : `hsl(${hue} 40% 72%)`;
+			ctx.fillStyle = hot || lit ? c.strong : `hsl(${hue} 40% 72%)`;
 			ctx.fillText(p.name, nx, ly + NAME_H / 2 + 1);
 			ctx.restore();
 		}
@@ -510,13 +516,14 @@ export class Timeline {
 			if (Math.max(ax, bx) < 0 || Math.min(ax, bx) > this.w) continue;
 			const ay = laneY(from.group, from.lane) + this.areaTop(from.group) + BAR_Y + BAR_H / 2;
 			const by = laneY(to.group, to.lane) + this.areaTop(to.group) + BAR_Y + BAR_H / 2;
-			// long connectors cross everything in between: only for the polity in focus
+			// long connectors cross everything in between: only for the polity in focus and the selected one's cluster
 			const focus = [this.highlight, this.hover?.polity.id];
 			const hot = focus.includes(p.id) || focus.includes(id);
-			if (!hot && (from.group !== to.group || Math.abs(from.lane - to.lane) > 3)) continue;
+			const lit = this.lit(p.id) && this.lit(id);
+			if (!hot && !lit && (from.group !== to.group || Math.abs(from.lane - to.lane) > 3)) continue;
 			const dx = Math.max(Math.abs(bx - ax) / 2, 12);
-			ctx.strokeStyle = hot ? this.c.gold : this.c.dim;
-			ctx.globalAlpha = hot ? 0.9 : 0.35;
+			ctx.strokeStyle = hot || lit ? this.c.gold : this.c.dim;
+			ctx.globalAlpha = hot ? 0.9 : lit ? 0.5 : 0.35;
 			ctx.lineWidth = 1;
 			ctx.beginPath();
 			ctx.moveTo(ax, ay);
