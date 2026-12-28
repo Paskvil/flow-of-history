@@ -16,7 +16,7 @@ export interface Group {
 
 export interface Layout {
 	groups: Group[]; // the scrolling content
-	band: Group | null; // pinned lineages, frozen under the top axis
+	band: Group | null; // pinned clusters, frozen under the top axis
 	laneOf: Map<string, { group: Group; lane: number }>;
 	clusterOf: Map<string, Set<string>>; // the ids of a polity's cluster (all linked to each other, directly or not), itself included
 	height: number; // of the scrolling content
@@ -36,8 +36,8 @@ const PINNED: Region = { id: "pinned", name: "pinned" };
 const startOf = (p: Polity) => p.f - p.ff / 2;
 const stopOf = (p: Polity) => endOf(p) + (p.tf ?? 0) / 2;
 
-/** groups polities linked by `after`, directly or through others: the biggest first, then by start */
-function clusters(members: Polity[]): Polity[][] {
+/** polities linked by `after`, directly or through others: the biggest cluster first, then by start */
+export function clusters(members: Polity[]): Polity[][] {
 	const parent = new Map(members.map((p) => [p.id, p.id]));
 	const root = (id: string) => {
 		while (parent.get(id) !== id) id = parent.get(id)!;
@@ -85,7 +85,7 @@ function packCluster(members: Polity[]): Piece[] {
 	return [...at.values()];
 }
 
-export function layout(polities: Polity[], regions: Region[], visible: (p: Polity) => boolean, lineages: Polity[][]): Layout {
+export function layout(polities: Polity[], regions: Region[], visible: (p: Polity) => boolean, pins: Polity[][]): Layout {
 	const laneOf = new Map<string, { group: Group; lane: number }>();
 	const clusterOf = new Map<string, Set<string>>();
 	const mark = (cluster: Polity[]) => {
@@ -128,19 +128,19 @@ export function layout(polities: Polity[], regions: Region[], visible: (p: Polit
 		return finish(group);
 	};
 
-	const pinned = new Set(lineages.flat().map((p) => p.id));
+	const pinned = new Set(pins.flat().map((p) => p.id));
 	let band: Group | null = null;
-	if (lineages.length) {
+	if (pins.length) {
 		band = { region: PINNED, y: 0, lanes: [], pinned: true };
 		const done = new Set<string>();
-		for (const chain of lineages) {
-			const fresh = chain.filter((p) => !done.has(p.id)); // lineages can share polities
+		for (const cluster of pins) {
+			const fresh = cluster.filter((p) => !done.has(p.id)); // two pins can be in one cluster
 			fresh.forEach((p) => done.add(p.id));
-			// lanes of its own for each lineage
+			// lanes of its own for each cluster
 			put(band, packCluster(fresh.sort((a, b) => a.f - b.f || b.imp - a.imp)), band.lanes.length);
 		}
 		finish(band);
-		clusters([...new Set(lineages.flat())]).forEach(mark);
+		clusters([...new Set(pins.flat())]).forEach(mark);
 	}
 	const groups: Group[] = [];
 	let y = 0;

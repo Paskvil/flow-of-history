@@ -109,10 +109,10 @@ export class Timeline {
 	/** zoomed out all the way, everything fits next to the open panel - also when it's closed, so opening it changes nothing */
 	minPpy = () => this.freeW / (this.maxYear - this.minYear);
 
-	/** height of the pinned band: all of it, up to a third of the plot */
+	/** height of the pinned band: all of it, up to 60% of the plot */
 	get bandH() {
 		const b = this.layout.band;
-		return b ? Math.min(groupHeight(b), Math.round((this.h - 2 * AXIS) / 3)) : 0;
+		return b ? Math.min(groupHeight(b), Math.round((this.h - 2 * AXIS) * 0.6)) : 0;
 	}
 	private get plotTop() {
 		return AXIS + this.bandH;
@@ -304,6 +304,8 @@ export class Timeline {
 		// everything else is darker while a polity is selected (and shown)
 		const dim = !lit && !hot && this.layout.clusterOf.has(this.highlight ?? "") ? 0.8 : 1;
 
+		const text = hot || lit ? c.strong : `hsl(${hue} 40% ${72 * dim}%)`; // names, the polity's and its rulers'
+
 		// bar, with faded ends where the dates are uncertain
 		const fadeIn = this.X(p.f + p.ff / 2) - x0;
 		const fadeOut = x1 - this.X(end - (p.tf ?? 0) / 2);
@@ -328,7 +330,7 @@ export class Timeline {
 				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 50 : ((i % 2 ? 29 : 35) + (lit ? 8 : 0)) * dim}%)`;
 				const [ry, h] = r.alone ? [by, BAR_H] : [by + r.row * rh, rh];
 				ctx.fillRect(rx0, ry + 0.5, rx1 - rx0 - (rx1 - rx0 > 3 ? 1 : 0), h - 1);
-				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, c.strong);
+				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, text);
 				if (this.matches.has(r)) {
 					ctx.strokeStyle = c.gold;
 					ctx.strokeRect(Math.round(rx0) + 0.5, ry + 0.5, Math.max(Math.round(rx1 - rx0) - 1, 1), h - 1);
@@ -351,7 +353,7 @@ export class Timeline {
 			ctx.clip();
 			ctx.font = this.font.name;
 			ctx.textBaseline = "middle";
-			ctx.fillStyle = hot || lit ? c.strong : `hsl(${hue} 40% ${72 * dim}%)`;
+			ctx.fillStyle = text;
 			ctx.fillText(p.name, nx, ly + NAME_H / 2 + 1);
 			ctx.restore();
 		}

@@ -3,8 +3,7 @@ import "paskvil-design/tokens.css";
 import "./style.css";
 
 import { endOf, eventDates, formatDate, formatYear, loadData, loadEvents, loadRulers, type AxisItem, type HistEvent, type Membership, type Polity, type Ruler } from "./data";
-import { layout, topRegion } from "./layout";
-import { lineage } from "./lineage";
+import { clusters, layout, topRegion } from "./layout";
 import { buildIndex, search, type Entry } from "./search";
 import { dateRange, MAX_PPY, Timeline, type Hit } from "./timeline";
 
@@ -31,7 +30,7 @@ const stored = (() => {
 const checked = new Set(
 	location.hash.length > 1 ? leaves.map((l) => l.id) : (stored?.filter((id) => leaves.some((l) => l.id === id)) ?? leaves.filter((l) => l.id.startsWith("europe.")).map((l) => l.id)),
 );
-let pins: string[] = []; // polities whose lineage is pinned
+let pins: string[] = []; // polities whose cluster is pinned
 
 // detail: minimum number of Wikipedia languages; "with rulers" hides polities without any (concepts like "Yugoslavia")
 const DETAIL = { major: 50, more: 30, all: 10 } as const;
@@ -117,8 +116,16 @@ const passes = (p: Polity) => p.imp >= detail && (!withRulers || !!p.rc) && endO
 const visible = (p: Polity) => passes(p) && p.regions.some((r) => checked.has(r));
 const count = (leaf: string) => polities.filter((p) => p.regions.includes(leaf) && passes(p)).length;
 
+/** the clusters at this level of detail, whatever regions are checked: a pin stays when its region is unchecked */
+let clusterOf = new Map<string, Polity[]>();
+/** what pinning a polity pins: its cluster, or only itself if the filters hide it */
+const pinOf = (id: string) => clusterOf.get(id) ?? [byId.get(id)!];
+
 function relayout() {
-	timeline.setLayout(layout(polities, regions, visible, pins.map((id) => lineageOf(byId.get(id)!))));
+	clusterOf = new Map();
+	for (const r of regions)
+		for (const c of clusters(polities.filter((p) => topRegion(p) === r.id && passes(p)))) for (const p of c) clusterOf.set(p.id, c);
+	timeline.setLayout(layout(polities, regions, visible, pins.map(pinOf)));
 	// rulers of every top region with something checked, and of everything pinned
 	const chunks = new Set(regions.filter((r) => r.children?.some((c) => checked.has(c.id))).map((r) => r.id));
 	for (const id of pinned()) if (byId.get(id)!.rc) chunks.add(byId.get(id)!.rc!);
@@ -209,14 +216,12 @@ function buildFilters() {
 	syncFilters();
 }
 
-// --- pinned lineages -------------------------------------------------------------
-const lineageCache = new Map<string, Polity[]>();
-const lineageOf = (p: Polity) => lineageCache.get(p.id) ?? lineageCache.set(p.id, lineage(p, polities, byId)).get(p.id)!;
-const pinned = () => new Set(pins.flatMap((id) => lineageOf(byId.get(id)!).map((q) => q.id)));
+// --- pinned clusters -------------------------------------------------------------
+const pinned = () => new Set(pins.flatMap((id) => pinOf(id).map((q) => q.id)));
 const isPinned = (p: Polity) => pinned().has(p.id);
 
 function togglePin(p: Polity) {
-	if (isPinned(p)) pins = pins.filter((id) => !lineageOf(byId.get(id)!).includes(p));
+	if (isPinned(p)) pins = pins.filter((id) => !pinOf(id).includes(p));
 	else pins.push(p.id);
 	relayout();
 	if (selected) showPolity(byId.get(selected)!, undefined, true);
@@ -313,7 +318,7 @@ function showPolity(p: Polity, ruler?: Ruler, keepYear = false) {
 		el("h2", {}, p.name, qid(p.wd)),
 		el("p", { className: "dates", textContent: dateRange(p) }),
 		p.nominalTo ? el("p", { className: "dates nominal", textContent: `in name until ${formatDate(p.nominalTo)}` }) : "",
-		el("p", { className: "links" }, wikiLink(p.wiki), action(isPinned(p) ? "unpin lineage" : "pin lineage", () => togglePin(p))),
+		el("p", { className: "links" }, wikiLink(p.wiki), action(isPinned(p) ? "unpin group" : "pin group", () => togglePin(p))),
 	);
 	if (pred.length) parts.push(el("p", { className: "rel" }, "preceded by: ", ...join(pred.map(polityLink))));
 	if (succ.length) parts.push(el("p", { className: "rel" }, "succeeded by: ", ...join(succ.map(polityLink))));
@@ -561,7 +566,7 @@ function renderResults() {
 		...shown.map((e, i) => {
 			const s = e.ruler ?? e.period ?? e.polity;
 			const what = e.ruler ? e.polity.name + (e.also ? ` +${e.also}` : "") : e.period ? `period of ${e.polity.name}` : "polity";
-			const pin = el("button", { className: "pin", title: "pin lineage", textContent: isPinned(e.polity) ? "unpin" : "pin" });
+			const pin = el("button", { className: "pin", title: "pin group", textContent: isPinned(e.polity) ? "unpin" : "pin" });
 			pin.addEventListener("mousedown", (ev) => {
 				ev.preventDefault(); // keep the focus (and the list) in the search box
 				togglePin(e.polity);
