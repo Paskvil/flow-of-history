@@ -1,0 +1,621 @@
+{
+	"rulers": [
+		{
+			"wd": "Q378271",
+			"name": "Baldwin I",
+			"wiki": "Baldwin_I,_Margrave_of_Flanders",
+			"from": "862",
+			"to": "879",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin I, Margrave of Flanders"
+		},
+		{
+			"wd": "Q366998",
+			"name": "Baldwin II",
+			"wiki": "Baldwin_II,_Margrave_of_Flanders",
+			"from": "879",
+			"to": "918-09-10",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			}
+		},
+		{
+			"wd": "Q469638",
+			"name": "Arnulf I",
+			"wiki": "Arnulf_I,_Count_of_Flanders",
+			"from": "918-09-10",
+			"to": "964-03-27",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Arnulf I, Count of Flanders"
+		},
+		{
+			"wd": "Q382138",
+			"name": "Baldwin III",
+			"wiki": "Baldwin_III,_Count_of_Flanders",
+			"from": "958",
+			"to": "962",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin III, Count of Flanders"
+		},
+		{
+			"wd": "Q18988",
+			"name": "Arnulf II",
+			"wiki": "Arnulf_II,_Count_of_Flanders",
+			"from": "965",
+			"to": "987-03-30",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Arnulf II, count of Flanders"
+		},
+		{
+			"wd": "Q378177",
+			"name": "Baldwin IV",
+			"wiki": "Baldwin_IV,_Count_of_Flanders",
+			"from": "988",
+			"to": "1035-05-30",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			}
+		},
+		{
+			"wd": "Q333384",
+			"name": "Baldwin V",
+			"wiki": "Baldwin_V,_Count_of_Flanders",
+			"from": "1035-05-30",
+			"to": "1067-09-01",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin V of Flanders"
+		},
+		{
+			"wd": "Q266523",
+			"name": "Baldwin VI",
+			"wiki": "Baldwin_VI,_Count_of_Flanders",
+			"from": "1067-09-01",
+			"to": "1070-07-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin VI, Count of Flanders"
+		},
+		{
+			"wd": "Q378226",
+			"name": "Arnulf III",
+			"wiki": "Arnulf_III,_Count_of_Flanders",
+			"from": "1070-07-17",
+			"to": "1071-02-22",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Arnulf III, Count of Flanders"
+		},
+		{
+			"wd": "Q333346",
+			"name": "Robert I",
+			"wiki": "Robert_I,_Count_of_Flanders",
+			"from": "1071-02-22",
+			"to": "1093-10-13",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Robert I, Count of Flanders"
+		},
+		{
+			"wd": "Q333306",
+			"name": "Robert II",
+			"wiki": "Robert_II,_Count_of_Flanders",
+			"from": "1093-10-13",
+			"to": "1111-10-05",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			}
+		},
+		{
+			"wd": "Q469633",
+			"name": "Baldwin VII",
+			"wiki": "Baldwin_VII,_Count_of_Flanders",
+			"from": "1111-10-05",
+			"to": "1119-07-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin VII, Count of Flanders"
+		},
+		{
+			"wd": "Q378217",
+			"name": "Charles I",
+			"wiki": "Charles_the_Good",
+			"from": "1119",
+			"to": "1127-03-02",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Estridsen"
+			},
+			"label": "Charles I, Count of Flanders"
+		},
+		{
+			"wd": "Q378249",
+			"name": "William I",
+			"wiki": "William_Clito",
+			"from": "1127-03-02",
+			"to": "1128-07-28",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Normandy"
+			},
+			"label": "William Clito"
+		},
+		{
+			"wd": "Q224958",
+			"name": "Theoderic",
+			"wiki": "Thierry,_Count_of_Flanders",
+			"from": "1128-07-28",
+			"to": "1168-01-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Alsace or House of Metz"
+			},
+			"label": "Thierry of Lorraine, Count of Flanders"
+		},
+		{
+			"wd": "Q469588",
+			"name": "Philip I",
+			"wiki": "Philip_I,_Count_of_Flanders",
+			"from": "1168-01-17",
+			"to": "1191-08-01",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Alsace or House of Metz"
+			},
+			"label": "Philip I, Count of Flanders"
+		},
+		{
+			"wd": "Q465983",
+			"name": "Margaret I",
+			"wiki": "Margaret_I,_Countess_of_Flanders",
+			"from": "1191-08-01",
+			"to": "1194-11-15",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Alsace or House of Metz"
+			},
+			"label": "Margaret I, Countess of Flanders"
+		},
+		{
+			"wd": "Q469598",
+			"name": "Baldwin VIII",
+			"wiki": "Baldwin_V,_Count_of_Hainaut",
+			"from": "1191-08-01",
+			"to": "1194-12-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin V, Count of Hainaut"
+		},
+		{
+			"wd": "Q298896",
+			"name": "Baldwin IX",
+			"wiki": "Baldwin_I,_Latin_Emperor",
+			"from": "1194",
+			"to": "1205",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Baldwin I of Constantinople"
+		},
+		{
+			"wd": "Q466311",
+			"name": "Joan",
+			"wiki": "Joan,_Countess_of_Flanders",
+			"from": "1205",
+			"to": "1244-12-05",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Joan, Countess of Flanders"
+		},
+		{
+			"wd": "Q469622",
+			"name": "Ferdinand",
+			"wiki": "Ferdinand,_Count_of_Flanders",
+			"from": "1212",
+			"to": "1233-07-27",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Ferdinand of Portugal"
+		},
+		{
+			"wd": "Q29152",
+			"name": "Thomas",
+			"wiki": "Thomas,_Count_of_Flanders",
+			"from": "1237-04-02",
+			"to": "1244-12-05",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Thomas II, Regent of Savoy"
+		},
+		{
+			"wd": "Q467014",
+			"name": "Margaret II",
+			"wiki": "Margaret_II,_Countess_of_Flanders",
+			"from": "1244-12-05",
+			"to": "1278-12-29",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Flanders"
+			},
+			"label": "Margaret II, Countess of Flanders"
+		},
+		{
+			"wd": "Q28530",
+			"name": "William II",
+			"wiki": "William_II,_Count_of_Flanders",
+			"from": "1247",
+			"to": "1251-06-06",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			},
+			"label": "William II, Count of Flanders"
+		},
+		{
+			"wd": "Q28531",
+			"name": "Guy",
+			"wiki": "Guy,_Count_of_Flanders",
+			"from": "1251-06-06",
+			"to": "1305-03-07",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			}
+		},
+		{
+			"wd": "Q252724",
+			"name": "Robert III",
+			"wiki": "Robert_III,_Count_of_Flanders",
+			"from": "1305-03-07",
+			"to": "1322-09-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			},
+			"label": "Robert III, Count of Flanders"
+		},
+		{
+			"wd": "Q469643",
+			"name": "Louis I",
+			"wiki": "Louis_I,_Count_of_Flanders",
+			"from": "1322-09-17",
+			"to": "1346-08-26",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			}
+		},
+		{
+			"wd": "Q469648",
+			"name": "Louis II",
+			"wiki": "Louis_II,_Count_of_Flanders",
+			"from": "1346-08-26",
+			"to": "1384-01-30",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			},
+			"label": "Louis II, Count of Flanders"
+		},
+		{
+			"wd": "Q466252",
+			"name": "Margaret III",
+			"wiki": "Margaret_III,_Countess_of_Flanders",
+			"from": "1384-01-30",
+			"to": "1405-03-16",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Dampierre"
+			},
+			"label": "Margaret III, Countess of Flanders"
+		},
+		{
+			"wd": "Q298892",
+			"name": "Philip II",
+			"wiki": "Philip_the_Bold",
+			"from": "1384-01-30",
+			"to": "1404-04-27",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Burgundy"
+			},
+			"label": "Philip the Bold"
+		},
+		{
+			"wd": "Q298901",
+			"name": "John",
+			"wiki": "John_the_Fearless",
+			"from": "1404-04-27",
+			"to": "1419-09-10",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Burgundy"
+			},
+			"label": "John the Fearless"
+		},
+		{
+			"wd": "Q239337",
+			"name": "Philip III",
+			"wiki": "Philip_the_Good",
+			"from": "1419-09-10",
+			"to": "1467-06-15",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Burgundy"
+			},
+			"label": "Philip III the Good"
+		},
+		{
+			"wd": "Q151120",
+			"name": "Charles II",
+			"wiki": "Charles_the_Bold",
+			"from": "1467-06-15",
+			"to": "1477-01-05",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Burgundy"
+			},
+			"label": "Charles the Bold"
+		},
+		{
+			"wd": "Q157073",
+			"name": "Mary",
+			"wiki": "Mary_of_Burgundy",
+			"from": "1477-01-05",
+			"to": "1482-03-27",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Burgundy"
+			},
+			"label": "Mary of Burgundy"
+		},
+		{
+			"wd": "Q150726",
+			"name": "Maximilian I",
+			"wiki": "Maximilian_I,_Holy_Roman_Emperor",
+			"from": "1477-08-19",
+			"to": "1482-03-27",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			}
+		},
+		{
+			"wd": "Q157098",
+			"name": "Philip IV",
+			"wiki": "Philip_I_of_Castile",
+			"from": "1482-03-27",
+			"to": "1506-09-25",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Philip I of Castile"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles III",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"from": "1506-09-25",
+			"to": "1555-10-25",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Charles V, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip V",
+			"wiki": "Philip_II_of_Spain",
+			"from": "1556-01-16",
+			"to": "1598-05-06",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Philip II of Spain"
+		},
+		{
+			"wd": "Q158256",
+			"name": "Isabella Clara Eugenia",
+			"wiki": "Isabella_Clara_Eugenia",
+			"from": "1598-05-06",
+			"to": "1621-07-13",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Isabella Clara Eugenia of Spain"
+		},
+		{
+			"wd": "Q311452",
+			"name": "Albert",
+			"wiki": "Albert_VII,_Archduke_of_Austria",
+			"from": "1598-05-06",
+			"to": "1621-07-13",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Albert VII, Archduke of Austria"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip VI",
+			"wiki": "Philip_IV_of_Spain",
+			"from": "1621-07-13",
+			"to": "1665-09-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Philip IV of Spain"
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles IV",
+			"wiki": "Charles_II_of_Spain",
+			"from": "1665-09-17",
+			"to": "1700-11-01",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Charles II of Spain"
+		},
+		{
+			"wd": "Q170467",
+			"name": "Philip VII",
+			"wiki": "Philip_V_of_Spain",
+			"from": "1700-11-01",
+			"to": "1713-03-14",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Bourbon"
+			},
+			"label": "Philip V of Spain"
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles V",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"from": "1714-09-07",
+			"to": "1740-10-20",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Charles VI, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa",
+			"wiki": "Maria_Theresa",
+			"from": "1740-10-20",
+			"to": "1780-11-29",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Maria Theresa of Austria"
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"from": "1790-02-20",
+			"to": "1792-03-01",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Leopold II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis II",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1792-03-01",
+			"to": "1797-10-17",
+			"src": {
+				"page": "Count_of_Flanders",
+				"rev": 1388135624,
+				"section": "List of counts / House of Habsburg"
+			},
+			"label": "Francis II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q76555",
+			"name": "Joseph II",
+			"wiki": "Joseph_II,_Holy_Roman_Emperor",
+			"from": "1780-11-29",
+			"to": "1790-02-20",
+			"src": {
+				"via": "added",
+				"why": "only co-regent from 1765"
+			},
+			"label": "Joseph II, Holy Roman Emperor"
+		}
+	]
+}

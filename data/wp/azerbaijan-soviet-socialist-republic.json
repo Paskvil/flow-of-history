@@ -1,0 +1,187 @@
+{
+	"rulers": [
+		{
+			"wd": "Q1366710",
+			"name": "Mirza Davud Huseynov",
+			"wiki": "Mirza_Davud_Huseynov",
+			"from": "1920-02-12",
+			"to": "1920-10-23",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q555269",
+			"name": "Grigory Kaminsky",
+			"wiki": "Grigory_Kaminsky",
+			"from": "1920-10-23",
+			"to": "1921-07",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q207682",
+			"name": "Sergey Kirov",
+			"wiki": "Sergey_Kirov",
+			"from": "1921-07",
+			"to": "1926-01",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			},
+			"label": "Sergei Kirov"
+		},
+		{
+			"wd": "Q983603",
+			"name": "Levon Mirzoyan",
+			"wiki": "Levon_Mirzoyan",
+			"from": "1926-01",
+			"to": "1929-08",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q983512",
+			"name": "Nikolay Gikalo",
+			"wiki": "Nikolay_Gikalo",
+			"from": "1929-08",
+			"to": "1930-06",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q2028228",
+			"name": "Ruben Rubenov",
+			"wiki": "Ruben_Rubenov",
+			"from": "1933-01-01",
+			"to": "1933-12-12",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q2023770",
+			"name": "Mir Teymur Yaqubov",
+			"wiki": "Mir_Teymur_Yaqubov",
+			"from": "1953-07",
+			"to": "1954-02",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q2023740",
+			"name": "Imam Mustafayev",
+			"wiki": "Imam_Mustafayev",
+			"from": "1954-02-07",
+			"to": "1959-06-12",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q2023823",
+			"name": "Veli Akhundov",
+			"wiki": "Veli_Akhundov",
+			"from": "1959-07-11",
+			"to": "1969-07-14",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			},
+			"label": "Vali Akhundov"
+		},
+		{
+			"wd": "Q157451",
+			"name": "Heydar Aliyev",
+			"wiki": "Heydar_Aliyev",
+			"from": "1969-07-14",
+			"to": "1982-12-03",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q2028646",
+			"name": "Kamran Baghirov",
+			"wiki": "Kamran_Baghirov",
+			"from": "1982-12-03",
+			"to": "1988-05-21",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			}
+		},
+		{
+			"wd": "Q1968485",
+			"name": "Abdulrahman Vezirov",
+			"wiki": "Abdulrahman_Vezirov",
+			"from": "1988-05-21",
+			"to": "1990-01-20",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			},
+			"label": "Abdurrahman Vazirov"
+		},
+		{
+			"wd": "Q355850",
+			"name": "Ayaz Mütallibov",
+			"wiki": "Ayaz_Mütallibov",
+			"from": "1990-01-24",
+			"to": "1991-09-14",
+			"src": {
+				"page": "Azerbaijan_Communist_Party_(1920)",
+				"rev": 1388978995,
+				"section": "First secretaries of the Communist Party of Azerbaijan"
+			},
+			"label": "Ayaz Mutallibov"
+		},
+		{
+			"wd": "Q958064",
+			"name": "Vladimir Polonsky",
+			"wiki": "Vladimir_Polonsky",
+			"from": "1930-06",
+			"to": "1933-01-01",
+			"src": {
+				"via": "added",
+				"why": "the page has him until November 1933, next to Rubenov"
+			}
+		},
+		{
+			"wd": "Q1613935",
+			"name": "Mir Jafar Baghirov",
+			"wiki": "Mir_Jafar_Baghirov",
+			"from": "1933-12-12",
+			"to": "1953-07",
+			"src": {
+				"via": "added",
+				"why": "after Rubenov"
+			},
+			"label": "Mirjafar Baghirov"
+		}
+	]
+}

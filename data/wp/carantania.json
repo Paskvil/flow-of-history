@@ -1,0 +1,82 @@
+{
+	"rulers": [
+		{
+			"wd": "Q392984",
+			"name": "Boruth",
+			"from": "740?",
+			"to": "750?",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Boruth"
+		},
+		{
+			"name": "Cacatius",
+			"from": "750?",
+			"to": "751",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Cheitmar",
+			"from": "751",
+			"to": "769",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Valtunk",
+			"from": "772",
+			"to": "788",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Pribislav",
+			"from": "788",
+			"to": "799",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Pribislav"
+		},
+		{
+			"wd": "Q1238438",
+			"name": "Domitian of Carantania",
+			"from": "799",
+			"to": "802",
+			"src": {
+				"via": "note"
+			},
+			"wiki": "Domitian_of_Carantania",
+			"label": "Domitian von Kärnten"
+		},
+		{
+			"name": "Semik",
+			"from": "802",
+			"to": "808",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Stojmir",
+			"from": "808",
+			"to": "814",
+			"src": {
+				"via": "note"
+			}
+		},
+		{
+			"name": "Etgar",
+			"from": "814",
+			"to": "820?",
+			"src": {
+				"via": "note"
+			}
+		}
+	]
+}

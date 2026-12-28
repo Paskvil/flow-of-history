@@ -1,0 +1,287 @@
+{
+	"rulers": [
+		{
+			"name": "Adni-anda",
+			"from": "-1785",
+			"to": "-1785",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"wd": "Q3557798",
+			"name": "Aplah-anda I",
+			"wiki": "Aplahanda",
+			"from": "-1785?",
+			"to": "-1763",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			},
+			"label": "Aplahanda"
+		},
+		{
+			"wd": "Q3557769",
+			"name": "Yatar-Ami",
+			"wiki": "Yatar-Ami",
+			"from": "-1763?",
+			"to": "-1762",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Yahdun-Lim",
+			"from": "-1762?",
+			"to": "-1744",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Aplah-anda II",
+			"from": "-1749?",
+			"to": "-1739?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"wd": "Q264523",
+			"name": "Piyassili",
+			"wiki": "Piyassili",
+			"from": "-1319?",
+			"to": "-1309?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Ini-Teshub I",
+			"from": "-1238?",
+			"to": "-1229?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"wd": "Q432235",
+			"name": "Talmi-Teshub",
+			"wiki": "Talmi-Teshub",
+			"from": "-1204?",
+			"to": "-1194?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"wd": "Q962290",
+			"name": "Kuzi-Teshub",
+			"wiki": "Kuzi-Teshub",
+			"from": "-1174?",
+			"to": "-1164?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Ini-Teshub II",
+			"from": "-1104?",
+			"to": "-1094?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Tudhaliya",
+			"wiki": "Tudhaliya",
+			"from": "-1104?",
+			"to": "-1094?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Sapaziti",
+			"from": "-1029?",
+			"to": "-1019?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Uratarhunda",
+			"from": "-1004?",
+			"to": "-994?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Suhi I",
+			"wiki": "Suhi_I",
+			"from": "-979?",
+			"to": "-969?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Astuwalamanza",
+			"wiki": "Astuwalamanza",
+			"from": "-954?",
+			"to": "-944?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Suhi II",
+			"wiki": "Suhi_II",
+			"from": "-929?",
+			"to": "-919?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Katuwa",
+			"wiki": "Katuwa",
+			"from": "-904?",
+			"to": "-894?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Suhi III",
+			"from": "-894?",
+			"to": "-884?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"wd": "Q1294634",
+			"name": "Sangara",
+			"wiki": "Sangara_(King)",
+			"from": "-869?",
+			"to": "-847",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Isarwilamuwa",
+			"from": "-844?",
+			"to": "-836?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Kuwalanamuwa",
+			"from": "-836?",
+			"to": "-831?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Astiru",
+			"wiki": "Astiru",
+			"from": "-831?",
+			"to": "-824?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Yariri",
+			"wiki": "Yariri",
+			"from": "-819?",
+			"to": "-809?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Kamani",
+			"wiki": "Kamani_(king)",
+			"from": "-794?",
+			"to": "-784?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Sastura",
+			"wiki": "Sastura",
+			"from": "-764?",
+			"to": "-754?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		},
+		{
+			"name": "Pisiri",
+			"wiki": "Pisiri",
+			"from": "-738?",
+			"to": "-729?",
+			"src": {
+				"page": "Carchemish",
+				"rev": 1382456345,
+				"section": "Kings of Carchemish"
+			}
+		}
+	]
+}

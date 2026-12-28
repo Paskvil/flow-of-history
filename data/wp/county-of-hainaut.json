@@ -1,0 +1,431 @@
+{
+	"rulers": [
+		{
+			"wd": "Q266523",
+			"name": "Baldwin I",
+			"wiki": "Baldwin_VI_of_Flanders",
+			"from": "1051",
+			"to": "1070",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin VI, Count of Flanders"
+		},
+		{
+			"wd": "Q378226",
+			"name": "Arnulf I",
+			"wiki": "Arnulf_III_of_Flanders",
+			"from": "1070",
+			"to": "1071",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Arnulf III, Count of Flanders"
+		},
+		{
+			"wd": "Q704403",
+			"name": "Baldwin II",
+			"wiki": "Baldwin_II,_Count_of_Hainaut",
+			"from": "1071",
+			"to": "1098",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin II, Count of Hainaut"
+		},
+		{
+			"wd": "Q562553",
+			"name": "Baldwin III",
+			"wiki": "Baldwin_III,_Count_of_Hainaut",
+			"from": "1098",
+			"to": "1120",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin III, Count of Hainaut"
+		},
+		{
+			"wd": "Q703389",
+			"name": "Baldwin IV",
+			"wiki": "Baldwin_IV,_Count_of_Hainaut",
+			"from": "1120",
+			"to": "1171",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin IV, Count of Hainaut"
+		},
+		{
+			"wd": "Q469598",
+			"name": "Baldwin V",
+			"wiki": "Baldwin_V,_Count_of_Hainaut",
+			"from": "1171",
+			"to": "1195",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin V, Count of Hainaut"
+		},
+		{
+			"wd": "Q298896",
+			"name": "Baldwin VI",
+			"wiki": "Baldwin_I_of_Constantinople",
+			"from": "1195",
+			"to": "1205",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Baldwin I of Constantinople"
+		},
+		{
+			"wd": "Q466311",
+			"name": "Joan",
+			"wiki": "Joan,_Countess_of_Flanders",
+			"from": "1205",
+			"to": "1244",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Joan, Countess of Flanders"
+		},
+		{
+			"wd": "Q467014",
+			"name": "Margaret I",
+			"wiki": "Margaret_II_of_Flanders",
+			"from": "1244",
+			"to": "1253",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Margaret II, Countess of Flanders"
+		},
+		{
+			"wd": "Q983084",
+			"name": "John I",
+			"wiki": "John_I_of_Avesnes",
+			"from": "1253",
+			"to": "1257",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Avesnes"
+			},
+			"label": "John I, Count of Hainaut"
+		},
+		{
+			"wd": "Q467014",
+			"name": "Margaret I",
+			"wiki": "Margaret_I,_Countess_of_Hainaut",
+			"from": "1257",
+			"to": "1280",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Flanders"
+			},
+			"label": "Margaret II, Countess of Flanders"
+		},
+		{
+			"wd": "Q182028",
+			"name": "John II",
+			"wiki": "John_II,_Count_of_Holland",
+			"from": "1280",
+			"to": "1304",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Avesnes"
+			},
+			"label": "John I of Hainaut"
+		},
+		{
+			"wd": "Q617496",
+			"name": "William I",
+			"wiki": "William_I,_Count_of_Hainaut",
+			"from": "1304",
+			"to": "1337",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Avesnes"
+			},
+			"label": "William I, Count of Hainaut"
+		},
+		{
+			"wd": "Q737820",
+			"name": "William II",
+			"wiki": "William_II,_Count_of_Hainaut",
+			"from": "1337",
+			"to": "1345",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Avesnes"
+			},
+			"label": "William II of Hainaut"
+		},
+		{
+			"wd": "Q467019",
+			"name": "Margaret II",
+			"wiki": "Margaret_II,_Countess_of_Hainault",
+			"from": "1345",
+			"to": "1356",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Avesnes"
+			},
+			"label": "Margaret II, Countess of Hainaut"
+		},
+		{
+			"wd": "Q77247",
+			"name": "William IV",
+			"wiki": "William_II,_Duke_of_Bavaria-Straubing",
+			"from": "1404",
+			"to": "1417",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Bavaria"
+			},
+			"label": "William II, Duke of Bavaria"
+		},
+		{
+			"wd": "Q467007",
+			"name": "Jacqueline",
+			"wiki": "Jacqueline,_Countess_of_Hainaut",
+			"from": "1417",
+			"to": "1433",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Bavaria"
+			},
+			"label": "Jacqueline, Countess of Hainaut"
+		},
+		{
+			"wd": "Q239337",
+			"name": "Philip I the Good",
+			"wiki": "Philip_the_Good",
+			"from": "1433",
+			"to": "1467",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Burgundy"
+			},
+			"label": "Philip III the Good"
+		},
+		{
+			"wd": "Q151120",
+			"name": "Charles I the Bold",
+			"wiki": "Charles_the_Bold",
+			"from": "1467",
+			"to": "1477",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Burgundy"
+			},
+			"label": "Charles the Bold"
+		},
+		{
+			"wd": "Q157073",
+			"name": "Mary the Rich",
+			"wiki": "Mary_of_Burgundy",
+			"from": "1477",
+			"to": "1482",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Burgundy"
+			},
+			"label": "Mary of Burgundy"
+		},
+		{
+			"wd": "Q157098",
+			"name": "Philip II the Handsome",
+			"wiki": "Philip_I_of_Castile",
+			"from": "1482",
+			"to": "1506",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Philip I of Castile"
+		},
+		{
+			"wd": "Q32500",
+			"name": "Charles II",
+			"wiki": "Charles_V,_Holy_Roman_Emperor",
+			"from": "1506",
+			"to": "1555",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Charles V, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q34417",
+			"name": "Philip III",
+			"wiki": "Philip_II_of_Spain",
+			"from": "1555",
+			"to": "1598",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Philip II of Spain"
+		},
+		{
+			"wd": "Q158256",
+			"name": "Isabella Clara Eugenia",
+			"wiki": "Isabella_Clara_Eugenia",
+			"from": "1598",
+			"to": "1621",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Isabella Clara Eugenia of Spain"
+		},
+		{
+			"wd": "Q691402",
+			"name": "Philip IV",
+			"wiki": "Philip_IV_of_Spain",
+			"from": "1621",
+			"to": "1665",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Philip IV of Spain"
+		},
+		{
+			"wd": "Q36174",
+			"name": "Charles III",
+			"wiki": "Charles_II_of_Spain",
+			"from": "1665",
+			"to": "1700",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Charles II of Spain"
+		},
+		{
+			"wd": "Q150665",
+			"name": "Charles IV",
+			"wiki": "Charles_VI,_Holy_Roman_Emperor",
+			"from": "1714",
+			"to": "1740",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Charles VI, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q131706",
+			"name": "Maria Theresa",
+			"wiki": "Maria_Theresa_of_Austria",
+			"from": "1740",
+			"to": "1780",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Maria Theresa of Austria"
+		},
+		{
+			"wd": "Q76555",
+			"name": "Joseph I",
+			"wiki": "Joseph_II_of_Austria",
+			"from": "1780",
+			"to": "1790",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Joseph II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q151321",
+			"name": "Leopold I",
+			"wiki": "Leopold_II,_Holy_Roman_Emperor",
+			"from": "1790",
+			"to": "1792",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Leopold II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q130834",
+			"name": "Francis I",
+			"wiki": "Francis_II,_Holy_Roman_Emperor",
+			"from": "1792",
+			"to": "1835",
+			"src": {
+				"page": "Count_of_Hainaut",
+				"rev": 1393219412,
+				"section": "List of counts of Hainaut / House of Habsburg"
+			},
+			"label": "Francis II, Holy Roman Emperor"
+		},
+		{
+			"wd": "Q77244",
+			"name": "William III",
+			"wiki": "William_I,_Duke_of_Bavaria",
+			"from": "1356",
+			"to": "1358",
+			"src": {
+				"via": "added",
+				"why": "after his mother Margaret II; insane from 1358"
+			},
+			"label": "William I, Duke of Bavaria"
+		},
+		{
+			"wd": "Q77253",
+			"name": "Albert I",
+			"wiki": "Albert_I,_Duke_of_Bavaria",
+			"from": "1358",
+			"to": "1404",
+			"src": {
+				"via": "added",
+				"why": "regent for William, count from 1389"
+			},
+			"label": "Albert I, Duke of Bavaria"
+		}
+	]
+}
