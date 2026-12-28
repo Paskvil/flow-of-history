@@ -301,11 +301,13 @@ export class Timeline {
 		const by = ly + BAR_Y;
 		const hot = this.hover?.polity === p || this.highlight === p.id;
 		const lit = this.lit(p.id); // in the selected polity's cluster
+		// everything else is darker while a polity is selected (and shown)
+		const dim = !lit && !hot && this.layout.clusterOf.has(this.highlight ?? "") ? 0.8 : 1;
 
 		// bar, with faded ends where the dates are uncertain
 		const fadeIn = this.X(p.f + p.ff / 2) - x0;
 		const fadeOut = x1 - this.X(end - (p.tf ?? 0) / 2);
-		const base = `hsl(${hue} 30% ${lit ? 27 : hot ? 24 : 19}%)`;
+		const base = `hsl(${hue} 30% ${(lit ? 27 : hot ? 24 : 19) * dim}%)`;
 		ctx.fillStyle = this.fill(x0, x1, base, fadeIn, fadeOut);
 		ctx.fillRect(x0, by, x1 - x0, BAR_H);
 
@@ -323,7 +325,7 @@ export class Timeline {
 				const rx0 = this.X(rf);
 				const rx1 = Math.max(this.X(re), rx0 + 1);
 				const rhot = this.hover?.ruler === r;
-				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 50 : (i % 2 ? 29 : 35) + (lit ? 8 : 0)}%)`;
+				ctx.fillStyle = `hsl(${hue} 34% ${rhot ? 50 : ((i % 2 ? 29 : 35) + (lit ? 8 : 0)) * dim}%)`;
 				const [ry, h] = r.alone ? [by, BAR_H] : [by + r.row * rh, rh];
 				ctx.fillRect(rx0, ry + 0.5, rx1 - rx0 - (rx1 - rx0 > 3 ? 1 : 0), h - 1);
 				if (h >= 11) this.label(r.name, rx0, rx1, ry + h / 2, this.font.ruler, c.strong);
@@ -349,7 +351,7 @@ export class Timeline {
 			ctx.clip();
 			ctx.font = this.font.name;
 			ctx.textBaseline = "middle";
-			ctx.fillStyle = hot || lit ? c.strong : `hsl(${hue} 40% 72%)`;
+			ctx.fillStyle = hot || lit ? c.strong : `hsl(${hue} 40% ${72 * dim}%)`;
 			ctx.fillText(p.name, nx, ly + NAME_H / 2 + 1);
 			ctx.restore();
 		}
